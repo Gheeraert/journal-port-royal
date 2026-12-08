@@ -35,6 +35,8 @@ jobs:
         run: python -m aldines check aldines-jpr.json
       - name: Générer le site
         run: python -m aldines build aldines-jpr.json
+      - name: Ajouter les fichiers servis à la racine du site
+        run: cp -r racine/. _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
