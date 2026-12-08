@@ -31,6 +31,8 @@ Pandoc doit être installé.
 
 ## Licence
 
-Transcriptions, encodage et textes éditoriaux : [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr).
+Transcriptions, encodage TEI, manifeste et textes éditoriaux : [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr).
+
+Fichiers techniques (workflow de publication) : licence MIT, voir `LICENSE`.
 
 Le visuel d'accueil (BnF, Français 17775, f. 1) provient de Gallica : source gallica.bnf.fr / BnF, réutilisation selon les conditions de la BnF. Les fac-similés des six volumes sont consultables sur Gallica.
