@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1690.m08">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : août 1690 : trentain de M. de Pontchâteau ; services pour l'évêque de Coutances et M. Girard ; sacrements à Jeanne Foulon (fol. 299bisv–300r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1690.m08">
+<pb n="299bisv" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f646.item"/>
+<head><s xml:id="o.j6.a1690.m08.s001"><lb n="1"/>Aoust</s></head>
+<p><s xml:id="o.j6.a1690.m08.s002"><lb n="2"/>Le Mardy 1.er apres Vespres l'on dit Vespres et vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts sans chanter pour le trentin de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Pontchateau</s></p>
+<p><s xml:id="o.j6.a1690.m08.s003"><lb n="3"/>Le Mecredy 2.d Apres tierces l'on <del rend="strikethrough">dit</del> <add place="above">chanta</add> Laudes &amp; la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> auec le Libera sur la repre
+<pb n="300r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f647.item"/><fw type="head" place="top-right">1690 Aoust</fw><fw type="folio" place="top-right">300</fw><lb n="1"/>sentation qui etoit sur la sepulture auec les six chandeliers</s></p>
+<p><s xml:id="o.j6.a1690.m08.s004"><lb n="2"/>Le Lundy 7.e Apres Vespres l'on dit Vespres &amp; les trois <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Eueque de <del rend="strikethrough">Constance</del> <add place="above">Coutances</add> <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> Auury sa <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> ayant <del rend="strikethrough">apporté</del> fait vne aumone de 30. Ecus pour ce sujet</s></p>
+<p><s xml:id="o.j6.a1690.m08.s005"><lb n="3"/>Le Mardy 8. Apres tierces l'on chanta Laudes &amp; la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign>.</s>
+<s xml:id="o.j6.a1690.m08.s006">L'on joignit <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Girard a ce seruice</s></p>
+<p><s xml:id="o.j6.a1690.m08.s007"><lb n="4"/>Le Mecredy 9.e apres tierces l'on chanta vne Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Girard</s>
+<s xml:id="o.j6.a1690.m08.s008">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Villethierry qui etoit venu pour ce sujet ayant esté auerty trop tard du <del rend="strikethrough">celuy</del> <add place="above">seruice</add> de la veille.</s></p>
+<p><s xml:id="o.j6.a1690.m08.s009"><lb n="5"/>Le Lundy 21.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange donna le S. Viatique a la bonne femme Jeanne Foulon apres <del rend="strikethrough">le</del> Complies.</s>
+<s xml:id="o.j6.a1690.m08.s010"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner etoit parti le matin pour aller a Clairvaux</s></p>
+<p><s xml:id="o.j6.a1690.m08.s011"><lb n="6"/>Le Mardy 22 A la même heure il luy donna l'extreme Onction parce que l'on trouuoit qu'elle affoiblissoit</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1690.m08">
+<pb n="299bisv"/>
+<head><s xml:id="m.j6.a1690.m08.s001" corresp="#o.j6.a1690.m08.s001">Août.</s></head>
+<p><s xml:id="m.j6.a1690.m08.s002" corresp="#o.j6.a1690.m08.s002">Le mardi 1er, après vêpres, on dit les vêpres et un nocturne des morts sans chanter pour le trentain de M. de Pontchâteau.</s></p>
+<p><pb n="300r"/><s xml:id="m.j6.a1690.m08.s003" corresp="#o.j6.a1690.m08.s003">Le mercredi 2, après tierce, on chanta laudes et la messe de requiem avec le Libera sur la représentation qui était sur la sépulture, avec les six chandeliers.</s></p>
+<p><s xml:id="m.j6.a1690.m08.s004" corresp="#o.j6.a1690.m08.s004">Le lundi 7, après vêpres, on dit les vêpres et les trois nocturnes des morts pour M. l'évêque de Coutances, Mlle Auvry, sa sœur, ayant fait une aumône de trente écus pour cela.</s></p>
+<p><s xml:id="m.j6.a1690.m08.s005" corresp="#o.j6.a1690.m08.s005">Le mardi 8, après tierce, on chanta laudes et la messe de requiem.</s>
+<s xml:id="m.j6.a1690.m08.s006" corresp="#o.j6.a1690.m08.s006">On joignit M. Girard à ce service.</s></p>
+<p><s xml:id="m.j6.a1690.m08.s007" corresp="#o.j6.a1690.m08.s007">Le mercredi 9, après tierce, on chanta une messe de requiem pour M. Girard.</s>
+<s xml:id="m.j6.a1690.m08.s008" corresp="#o.j6.a1690.m08.s008">Ce fut M. de Villethierry, qui était venu pour cela, ayant été averti trop tard du service de la veille.</s></p>
+<p><s xml:id="m.j6.a1690.m08.s009" corresp="#o.j6.a1690.m08.s009">Le lundi 21, M. de La Grange donna le saint viatique à la bonne femme Jeanne Foulon après complies.</s>
+<s xml:id="m.j6.a1690.m08.s010" corresp="#o.j6.a1690.m08.s010">M. Marignier était parti le matin pour aller à Clairvaux.</s></p>
+<p><s xml:id="m.j6.a1690.m08.s011" corresp="#o.j6.a1690.m08.s011">Le mardi 22, à la même heure, il lui donna l'extrême-onction, parce qu'on trouvait qu'elle s'affaiblissait.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

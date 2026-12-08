@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1694.m03p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mars 1694 : billet de l'abbesse à l'archevêque sur la taxe du clergé (16 mars 1694) (fol. 347r–347v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1694.m03p">
+<pb n="347r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f741.item"/>
+<fw type="folio" place="top-right">347</fw>
+<head><s xml:id="o.j6.a1694.m03p.s001"><lb n="1"/><choice><abbr>M</abbr><expan>Monseigneur</expan></choice></s></head>
+<p type="piece"><s xml:id="o.j6.a1694.m03p.s002"><lb n="2"/>Nous auons appris auec beaucoup de <choice><abbr>reconnoissã</abbr><expan>reconnoissance</expan></choice> <choice><abbr>q.</abbr><expan>que</expan></choice> vostre <choice><abbr>G.</abbr><expan>Grandeur</expan></choice> n'a pas oublié dans la taxe du Clergé la promesse qu'elle auoit eu la bonté de nous faire de nous donner des marques de sa protection</s>
+<s xml:id="o.j6.a1694.m03p.s003">Nous nous y sommes confiées <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> &amp; nous n'auons pas esté trompées dans nos Esperances mais nous n'aurions <del rend="strikethrough">jamais</del> <add place="above">pas</add> crû en estre quitte pour si peu quoy que nous n'ayons jamais douté <del rend="strikethrough">d<gap reason="illisible"/></del> pouuoir de vostre <choice><abbr>G.</abbr><expan>Grandeur</expan></choice> &amp; <del rend="strikethrough">nos</del> cela nous donne confiance dans <choice><abbr>vre</abbr><expan>vostre</expan></choice> bonté paternel <del rend="strikethrough"><gap reason="illisible"/></del> que lors qu'il luy plaira elle nous en donne<add place="above">ra</add> des marques en choses de plus <choice><abbr>grād</abbr><expan>grande</expan></choice> consequences <choice><abbr>q.</abbr><expan>que</expan></choice> ne sont les biens temporelles</s>
+<s xml:id="o.j6.a1694.m03p.s004">nous ne cesserons point <choice><abbr>M.gr</abbr><expan>Monseigneur</expan></choice> de demander a Dieu qu'il vous l'inspire &amp; qu'il conserue vostre <add place="above"><choice><abbr>G.</abbr><expan>Grandeur</expan></choice></add> personne sacré &amp; la recompence de la Charité qu'elle nous vient de faire qui m'est vne nouuelle obligation de vous assurer du profond respect auec <choice><abbr>leq.l</abbr><expan>lequel</expan></choice> je suis</s></p>
+<p type="piece"><s xml:id="o.j6.a1694.m03p.s005"><lb n="3"/>Ce 16. Mars</s>
+<pb n="347v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f742.item"/></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1694.m03p">
+<pb n="347r"/>
+<head><s xml:id="m.j6.a1694.m03p.s001" corresp="#o.j6.a1694.m03p.s001">Monseigneur,</s></head>
+<p type="piece"><s xml:id="m.j6.a1694.m03p.s002" corresp="#o.j6.a1694.m03p.s002">Nous avons appris avec beaucoup de reconnaissance que Votre Grandeur n'a pas oublié, dans la taxe du clergé, la promesse qu'elle avait eu la bonté de nous faire, de nous donner des marques de sa protection.</s>
+<s xml:id="m.j6.a1694.m03p.s003" corresp="#o.j6.a1694.m03p.s003">Nous nous y sommes confiées, Monseigneur, et nous n'avons pas été trompées dans nos espérances ; mais nous n'aurions pas cru en être quittes pour si peu, quoique nous n'ayons jamais douté du pouvoir de Votre Grandeur ; et cela nous donne confiance en sa bonté paternelle que, lorsqu'il lui plaira, elle nous en donnera des marques en choses de plus grande conséquence que ne sont les biens temporels.</s>
+<s xml:id="m.j6.a1694.m03p.s004" corresp="#o.j6.a1694.m03p.s004">Nous ne cesserons point, Monseigneur, de demander à Dieu qu'il vous l'inspire, et qu'il conserve la personne sacrée de Votre Grandeur, en récompense de la charité qu'elle vient de nous faire, qui m'est une nouvelle obligation de vous assurer du profond respect avec lequel je suis…</s></p>
+<p type="piece"><s xml:id="m.j6.a1694.m03p.s005" corresp="#o.j6.a1694.m03p.s005">Ce 16 mars.</s>
+<pb n="347v"/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

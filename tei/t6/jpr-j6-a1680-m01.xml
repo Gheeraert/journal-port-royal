@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1680.m01">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : janvier 1680 (fol. 77r–77v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1680.m01">
+<pb n="77r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f179.item"/>
+<fw type="head" place="top-right">1680 Januier</fw>
+<fw type="folio" place="top-right">77</fw>
+<head><s xml:id="o.j6.a1680.m01.s001"><lb n="1"/>Année 1680</s></head>
+<head><s xml:id="o.j6.a1680.m01.s002"><lb n="2"/>Januier</s></head>
+<p><s xml:id="o.j6.a1680.m01.s003"><lb n="3"/>Le Samedy 20.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Poligné donna les sacremens apres None a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Louyse Anastasie.</s>
+<s xml:id="o.j6.a1680.m01.s004">Elle estoit tombée Malade le Mecredy precedent d'vne grande fieure auec heresipelle de paulmon.</s>
+<pb n="77v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f180.item"/></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1680.m01">
+<pb n="77r"/>
+<head><s xml:id="m.j6.a1680.m01.s001" corresp="#o.j6.a1680.m01.s001">Année 1680.</s></head>
+<head><s xml:id="m.j6.a1680.m01.s002" corresp="#o.j6.a1680.m01.s002">Janvier.</s></head>
+<p><s xml:id="m.j6.a1680.m01.s003" corresp="#o.j6.a1680.m01.s003">Le samedi 20, M. Poligné donna les sacrements, après none, à ma sœur Louise-Anastasie.</s>
+<s xml:id="m.j6.a1680.m01.s004" corresp="#o.j6.a1680.m01.s004">Elle était tombée malade le mercredi précédent d'une grande fièvre, avec un érysipèle du poumon.</s>
+<pb n="77v"/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

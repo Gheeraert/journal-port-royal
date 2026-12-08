@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1675.m12">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : décembre 1675 (fol. 202r–202r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1675.m12">
+<pb n="202r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f405.item"/>
+<fw type="head" place="top-right">1675. Decembre</fw>
+<fw type="folio" place="top-right">202</fw>
+<head><s xml:id="o.j5.a1675.m12.s001"><lb n="1"/>Decembre</s></head>
+<p><s xml:id="o.j5.a1675.m12.s002"><lb n="2"/>Le Jeudy 12.e Apres tierces on chanta une grande Messe de <hi rend="underline"><foreign xml:lang="la" rend="underline">Requiem</foreign></hi> pour <choice><abbr>M.re</abbr><expan>Maistre</expan></choice> Louys Boucher nostre Macon depuis plusieurs années qui estoit mort le Dimanche 1.er du Mois.</s></p>
+<p><s xml:id="o.j5.a1675.m12.s003"><lb n="3"/>Le Dimanche 15.e Apres Vespres <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe donna le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Viatique a Jacques Mallet Jardinier de la Maison qui estoit tombé malade le Jeudy precedent</s></p>
+<p><s xml:id="o.j5.a1675.m12.s004"><lb n="4"/>Le Mardy 17.e Apres Vespres <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Borel luy donna l'extreme Onction.</s></p>
+<p><s xml:id="o.j5.a1675.m12.s005"><lb n="5"/>Le Mecredy 18.e qui estoit le Septieme de sa maladie il mourut a Midy.</s></p>
+<p><s xml:id="o.j5.a1675.m12.s006"><lb n="6"/><note place="margin"><supplied reason="reliure">... p</supplied>our luy <choice><abbr>Vesp.</abbr><expan>Vespres</expan></choice> et <supplied reason="reliure">...</supplied> des Morts sans <supplied reason="reliure">chanter</supplied>. On n'a dit que <supplied reason="reliure">...</supplied></note>Le mesme Jour a l'heure de la lecture de Complies</s></p>
+<p><s xml:id="o.j5.a1675.m12.s007"><lb n="7"/>Le Jeudy 19.e Apres tierces les Messieurs firent le Convoy puis les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> psalmodierent Laudes des Morts &amp; chanterent en suitte la Messe de <hi rend="underline"><foreign xml:lang="la" rend="underline">Requiem</foreign></hi> apres laquelle on fit l'Enterrement au dehors</s>
+<s xml:id="o.j5.a1675.m12.s008">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Borel qui officia a tout.</s></p>
+<p><s xml:id="o.j5.a1675.m12.s009"><lb n="8"/>Le Mecredy 25.e Jour de Noel Apres l'Adoration On donna le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Viatique a Francois Chanu nostre Meusnier qui estoit demeuré fort malade le Vendredy precedent.</s>
+<s xml:id="o.j5.a1675.m12.s010">Il guerit de cette maladie</s></p>
+<p><s xml:id="o.j5.a1675.m12.s011"><lb n="9"/>Un des jours de ce Mois ou du precedent <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy chanta une grande Messe de <hi rend="underline"><foreign xml:lang="la" rend="underline">Requiem</foreign></hi> pour la Mere de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Vantmotel qui en avoit instamment prié</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1675.m12">
+<pb n="202r"/>
+<head><s xml:id="m.j5.a1675.m12.s001" corresp="#o.j5.a1675.m12.s001">Décembre.</s></head>
+<p><s xml:id="m.j5.a1675.m12.s002" corresp="#o.j5.a1675.m12.s002">Le jeudi 12, après Tierce, on chanta une grand-messe de Requiem pour maître Louis Boucher, notre maçon depuis plusieurs années, mort le dimanche 1er du mois.</s></p>
+<p><s xml:id="m.j5.a1675.m12.s003" corresp="#o.j5.a1675.m12.s003">Le dimanche 15, après Vêpres, M. de Sainte-Marthe donna le saint viatique à Jacques Mallet, jardinier de la maison, tombé malade le jeudi précédent.</s></p>
+<p><s xml:id="m.j5.a1675.m12.s004" corresp="#o.j5.a1675.m12.s004">Le mardi 17, après Vêpres, M. Borel lui donna l'extrême-onction.</s></p>
+<p><s xml:id="m.j5.a1675.m12.s005" corresp="#o.j5.a1675.m12.s005">Le mercredi 18, septième jour de sa maladie, il mourut à midi.</s></p>
+<p><s xml:id="m.j5.a1675.m12.s006" corresp="#o.j5.a1675.m12.s006">[Note marginale, en partie coupée : (On dit) pour lui les Vêpres et (…) des morts sans chanter. On n'a dit que (…).] Le même jour, à l'heure de la lecture de Complies.</s></p>
+<p><s xml:id="m.j5.a1675.m12.s007" corresp="#o.j5.a1675.m12.s007">Le jeudi 19, après Tierce, les Messieurs firent le convoi, puis les religieuses psalmodièrent les Laudes des morts et chantèrent ensuite la messe de Requiem, après laquelle on fit l'enterrement au-dehors.</s>
+<s xml:id="m.j5.a1675.m12.s008" corresp="#o.j5.a1675.m12.s008">Ce fut M. Borel qui officia en tout.</s></p>
+<p><s xml:id="m.j5.a1675.m12.s009" corresp="#o.j5.a1675.m12.s009">Le mercredi 25, jour de Noël, après l'adoration, on donna le saint viatique à François Chanu, notre meunier, tombé gravement malade le vendredi précédent.</s>
+<s xml:id="m.j5.a1675.m12.s010" corresp="#o.j5.a1675.m12.s010">Il guérit de cette maladie.</s></p>
+<p><s xml:id="m.j5.a1675.m12.s011" corresp="#o.j5.a1675.m12.s011">Un des jours de ce mois ou du précédent, M. de Sacy chanta une grand-messe de Requiem pour la mère de M. Vantmotel, qui l'en avait instamment prié.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

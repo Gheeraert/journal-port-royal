@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1670.m11">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : novembre 1670 (fol. 106v–107r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1670.m11">
+<pb n="106v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f214.item"/>
+<fw type="head" place="top-right">1670 Novembre</fw>
+<head><s xml:id="o.j5.a1670.m11.s001"><lb n="1"/>Novembre</s></head>
+<p><s xml:id="o.j5.a1670.m11.s002"><lb n="2"/>Le Dimanche 2.d Jour des Morts Marguerite <unclear>Cherm<supplied reason="reliure">ite</supplied></unclear>
+<lb n="3"/>qui estoit servante aux Granges y mourut a quatre
+<lb n="4"/>heures du Matin.</s></p>
+<p><s xml:id="o.j5.a1670.m11.s003"><lb n="5"/>Le Soir apres l'Adoration <del rend="strikethrough">M.r</del> on fit son convoy, tous le<supplied reason="reliure">s</supplied>
+<lb n="6"/>Messieurs sçavoir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Bourgis, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Borel <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> d<supplied reason="reliure">e</supplied>
+<lb n="7"/>Luzancy, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Mercier <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Charles <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire et tou<supplied reason="reliure">s</supplied>
+<lb n="8"/>nos domestiques d'en haut et d'embas furent aux Granges
+<lb n="9"/>querir le corps qu'ils apporterent en procession avec la Cro<supplied reason="reliure">ix</supplied>
+<lb n="10"/>et les chandeliers et chantant le <foreign xml:lang="la" rend="underline">Libera</foreign>.</s>
+<s xml:id="o.j5.a1670.m11.s004">En arrivant ic<supplied reason="reliure">y</supplied>
+<lb n="11"/>on sonna la grosse cloche et le corps estant posé dans l'Egl<supplied reason="reliure">ise</supplied>
+<lb n="12"/>les Religieuses chanterent Vespres des Morts, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de
+<lb n="13"/>Bourgis y presida et dit les oraisons.</s>
+<s xml:id="o.j5.a1670.m11.s005">En suitte de Vespres o<supplied reason="reliure">n</supplied>
+<lb n="14"/>l'enterra dans le Cimetiere de dehors, et ce fut les Messieur<supplied reason="reliure">s</supplied>
+<lb n="15"/>qui chanterent l'enterrement ou nous assistasmes seulem<supplied reason="reliure">ent</supplied>
+<lb n="16"/>dans les bas costez de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Laurens.</s></p>
+<p><s xml:id="o.j5.a1670.m11.s006"><lb n="17"/>Le Mardy 4.e Jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Charles l'on dit apres Vespres deux
+<lb n="18"/>Nocturnes des Morts sans chanter pour achever ses vigiles
+<lb n="19"/>dont on avoit dit Vespres le Dimanche comme il a esté dit.</s></p>
+<p><s xml:id="o.j5.a1670.m11.s007"><lb n="20"/><note place="margin">Service pour Marguerite <unclear>Chermite</unclear> Il auroit du estre fait le Lundy precedent Mais on ne l'avoit pû parce qu'il estoit la feste de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Marceau</note>Le Mecredy 5.e Apres Matines l'on dit le 3.e Et apres Tierces
+<lb n="21"/>l'on chanta Laudes et la Messe.</s></p>
+<p><s xml:id="o.j5.a1670.m11.s008"><lb n="22"/>Le Vendredy 7.e Nostre Mere proposa au Chapitre de
+<lb n="23"/>donner l'habit le jour de la Presentation a <choice><abbr>Mad.</abbr><expan>Madame</expan></choice> de
+<lb n="24"/>Bournonville &amp; a Mes Soeurs Couturier et du Tronchoy</s></p>
+<p><s xml:id="o.j5.a1670.m11.s009"><lb n="25"/>Le Jeudy 13.e Elle les fit venir toutes trois l'une apres
+<lb n="26"/>l'autre pour leur dire leur reception.</s></p>
+<p><s xml:id="o.j5.a1670.m11.s010"><lb n="27"/>Le Vendredy 21.e Jour de la Presentation <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benois<supplied reason="reliure">t</supplied>
+<lb n="28"/>leur donna l'habit</s>
+<s xml:id="o.j5.a1670.m11.s011">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Burlugay qui prescha
+<pb n="107r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f215.item"/><fw type="head" place="top-right">1670 Novembre</fw><fw type="folio" place="top-right">107</fw><lb n="1"/></s>
+<s xml:id="o.j5.a1670.m11.s012">On ne voulut avertir aucun de leurs proches afin que la
+<lb n="2"/>Ceremonie se fit avec moins de bruit,</s>
+<s xml:id="o.j5.a1670.m11.s013">Ce que l'on avoit dessein et ce
+<lb n="3"/>que l'on desiroit d'observer a l'avenir,</s>
+<s xml:id="o.j5.a1670.m11.s014">Ainsy elles furent menées par
+<lb n="4"/>des personnes de ceans <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sevigné mena <choice><abbr>Mad.</abbr><expan>Madame</expan></choice> de Bournon<lb n="5" break="no"/>ville <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de la Chesne Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Couturier, et Madame de
+<lb n="6"/>Miraumont Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> du Tronchoy.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1670.m11">
+<pb n="106v"/>
+<head><s xml:id="m.j5.a1670.m11.s001" corresp="#o.j5.a1670.m11.s001">Novembre.</s></head>
+<p><s xml:id="m.j5.a1670.m11.s002" corresp="#o.j5.a1670.m11.s002">Le dimanche 2, jour des Morts, Marguerite Chermite [lecture incertaine], qui était servante aux Granges, y mourut à quatre heures du matin.</s></p>
+<p><s xml:id="m.j5.a1670.m11.s003" corresp="#o.j5.a1670.m11.s003">Le soir, après l'adoration, on fit son convoi : tous ces messieurs, à savoir M. de Bourgis, M. Borel, M. de Luzancy, M. Mercier, M. Charles, M. Hilaire, et tous nos domestiques d'en haut et d'en bas allèrent aux Granges chercher le corps, qu'ils apportèrent en procession avec la croix et les chandeliers en chantant le Libera.</s>
+<s xml:id="m.j5.a1670.m11.s004" corresp="#o.j5.a1670.m11.s004">En arrivant ici, on sonna la grosse cloche, et le corps ayant été posé dans l'église, les religieuses chantèrent les Vêpres des morts ; M. de Bourgis y présida et dit les oraisons.</s>
+<s xml:id="m.j5.a1670.m11.s005" corresp="#o.j5.a1670.m11.s005">Après Vêpres, on l'enterra dans le cimetière du dehors, et ce furent ces messieurs qui chantèrent l'enterrement, auquel nous assistâmes seulement depuis les bas-côtés de Saint-Laurent.</s></p>
+<p><s xml:id="m.j5.a1670.m11.s006" corresp="#o.j5.a1670.m11.s006">Le mardi 4, jour de saint Charles, on dit après Vêpres deux nocturnes des morts sans chant pour achever ses vigiles, dont on avait dit les Vêpres le dimanche, comme on l'a dit.</s></p>
+<p><s xml:id="m.j5.a1670.m11.s007" corresp="#o.j5.a1670.m11.s007">[Note marginale : Service pour Marguerite Chermite. Il aurait dû être fait le lundi précédent, mais on ne l'avait pu parce que c'était la fête de saint Marceau.] Le mercredi 5, après Matines, on dit le troisième, et après Tierce, on chanta Laudes et la messe.</s></p>
+<p><s xml:id="m.j5.a1670.m11.s008" corresp="#o.j5.a1670.m11.s008">Le vendredi 7, notre Mère proposa au chapitre de donner l'habit le jour de la Présentation à Madame de Bournonville et à mes sœurs Couturier et du Tronchoy.</s></p>
+<p><s xml:id="m.j5.a1670.m11.s009" corresp="#o.j5.a1670.m11.s009">Le jeudi 13, elle les fit venir toutes trois l'une après l'autre pour leur annoncer leur réception.</s></p>
+<p><s xml:id="m.j5.a1670.m11.s010" corresp="#o.j5.a1670.m11.s010">Le vendredi 21, jour de la Présentation, M. de Saint-Benoît leur donna l'habit.</s>
+<pb n="107r"/><s xml:id="m.j5.a1670.m11.s011" corresp="#o.j5.a1670.m11.s011">Ce fut M. Burlugay qui prêcha.</s>
+<s xml:id="m.j5.a1670.m11.s012" corresp="#o.j5.a1670.m11.s012">On ne voulut avertir aucun de leurs proches, afin que la cérémonie se fît avec moins de bruit.</s>
+<s xml:id="m.j5.a1670.m11.s013" corresp="#o.j5.a1670.m11.s013">C'est ce que l'on avait dessein et désir d'observer à l'avenir.</s>
+<s xml:id="m.j5.a1670.m11.s014" corresp="#o.j5.a1670.m11.s014">Ainsi elles furent menées par des personnes de céans : M. de Sévigné mena Madame de Bournonville, Mlle de la Chesne ma sœur Couturier, et Madame de Miraumont ma sœur du Tronchoy.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

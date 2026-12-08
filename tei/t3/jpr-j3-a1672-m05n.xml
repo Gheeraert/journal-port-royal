@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j3.a1672.m05n">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. III : noms des sœurs et mémoire des actes (fin du volume) (fol. 302r–308r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17776</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b525094090</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j3.a1672.m05n">
+<pb n="302r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f611.item"/>
+<fw type="folio" place="top-right">302.</fw>
+<head><s xml:id="o.j3.a1672.m05n.s001"><lb n="1"/>Noms
+<lb n="2"/>De quelques Sœurs dont il est
+<lb n="3"/>parlé dans ce volume</s></head>
+<list>
+<item><s xml:id="o.j3.a1672.m05n.s002"><lb n="4"/>Caterine Agnés de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Paul Arnauld Abbesse</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s003"><lb n="5"/>Madeleine de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Agnes de Ligni, Abbesse</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s004"><lb n="6"/>Marie Dorotée de l'Incarnation le Conte
+<lb n="7"/>Prieure a Paris</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s005"><lb n="8"/>Marie de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Madeleine du Fargis Prieure
+<lb n="9"/>aux Champs.</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s006"><lb n="10"/>Angelique de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Jean <choice><abbr>Soup.</abbr><expan>Souprieure</expan></choice> Arnauld d'Andilly</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s007"><lb n="11"/>Marie Therese Arnauld d'Andilly</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s008"><lb n="12"/>Marie Charlotte de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Claire Arnauld d'Andilli</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s009"><lb n="13"/>Caterine de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Paul Goulas</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s010"><lb n="14"/>Madeleine Christine Briquet</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s011"><lb n="15"/>Marie de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Eustoquie de Brezy</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s012"><lb n="16"/>Madeleine Melthide Thomas</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s013"><lb n="17"/>Marie Dorotée de l'Incarnation le Conte</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s014"><lb n="18"/>Agnés de la Mere de Dieu de Choui de Garnieres</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s015"><lb n="19"/>Françoise de la Croix <unclear>Villume de Darmonté</unclear></s></item>
+<item><s xml:id="o.j3.a1672.m05n.s016"><lb n="20"/>Anne de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Eugenie Bologne <choice><abbr>v.e</abbr><expan>veuve</expan></choice> de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Ange</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s017"><lb n="21"/>Madeleine Candide le Cerf</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s018"><lb n="22"/>Anne Cecile de Boiscervoise</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s019"><lb n="23"/>Marguerite de la Passion Guimard</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s020"><lb n="24"/>Marguerite Gertrude Dupré</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s021"><lb n="25"/>Françoise Ludgarde</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s022"><lb n="26"/>Antoinette de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Augustin le Gros</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s023"><lb n="27"/>Marie Dorotée Perdreau Abbesse de Paris</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s024"><lb n="28"/>Caterine de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Flavie Passart <choice><abbr>Maît.</abbr><expan>Maîtresse</expan></choice> des Novices.</s>
+<pb n="303r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f615.item"/><fw type="folio" place="top-right">303.</fw></item>
+</list>
+<head><s xml:id="o.j3.a1672.m05n.s025"><lb n="1"/>Memoire
+<lb n="2"/>De tous les Actes faits par les Religieuses
+<lb n="3"/>de <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice> depuis le 5. Juillet 1664.
+<lb n="4"/>qui sont dans ce Volume.</s></head>
+<list>
+<item><s xml:id="o.j3.a1672.m05n.s026"><lb n="5"/><note place="margin">5. Juillet 1664.</note>Acte envoïé a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Archeveque contenant
+<lb n="6"/>la derniere resolution de la Communauté
+<lb n="7"/>touchant la Signature du formulaire <choice><abbr>ordõée</abbr><expan>ordonnée</expan></choice>
+<lb n="8"/>par son Mandement.</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s027"><lb n="9"/>Les deux autres du 10. et 28. Juillet ne sont
+<lb n="10"/>qu'une suite de l'Acte precedent.</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s028"><lb n="11"/><note place="margin">11. aout 1664.</note>La grande protestation dans laquelle est
+<lb n="12"/>inserée la Profession de foy du Concile de Trente.</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s029"><lb n="13"/><note place="margin">12. aout 1664.</note>Procuration pour protester, apeler et agir
+<lb n="14"/>au nom de la Communauté en cas de captivité.</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s030"><lb n="15"/><note place="margin">14. aout 1664.</note>Les Religieuses des Champs firent un pareil
+<lb n="16"/>acte le</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s031"><lb n="17"/><note place="margin">21. aout 1664.</note>Acte fait aussitot aprés l'interdiction des
+<lb n="18"/>Sacremens avec la protestation</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s032"><lb n="19"/><note place="margin">27. aout 1664.</note>Procés verbal de l'enlevement des Meres et
+<lb n="20"/>de quelques Religieuses.</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s033"><lb n="21"/><note place="margin">9. sept. 1664.</note>Acte d'apel comme d'abus fait par les <choice><abbr>Relig.es</abbr><expan>Religieuses</expan></choice>
+<lb n="22"/>des Champs lorsqu'elles eurent apris <choice><abbr>l'enlevem.t</abbr><expan>l'enlevement</expan></choice>
+<lb n="23"/>des Meres</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s034"><lb n="24"/>Il y a une confirmation du procés verbal du
+<lb n="25"/><choice><abbr>11.e</abbr><expan>onziéme</expan></choice> aout qui n'est pas dans ce volume, mais
+<lb n="26"/>elle ne contient rien de remarquable.</s>
+<s xml:id="o.j3.a1672.m05n.s035">Elle e du 5. Oct. 1664.</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s036"><lb n="27"/><note place="margin">31. Octob. 1664.</note>Desaveu de toutes Signatures extorquées des
+<lb n="28"/>Religieuses par violence dans un etat de captivité</s>
+<fw type="catch" place="bottom">Proc.</fw><pb n="303v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f616.item"/></item>
+<item><s xml:id="o.j3.a1672.m05n.s037"><lb n="1"/><note place="margin">18. Nov. 1664.</note>Procuration et apel des Religieuses de <choice><abbr>P. R. d. C.</abbr><expan>Port Royal des Champs</expan></choice>
+<lb n="2"/>de la Sentence a elles Signifiée de la part de
+<lb n="3"/><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> le 17. Novembre de <choice><abbr>lad.</abbr><expan>ladite</expan></choice> année
+<lb n="4"/>portant Interdiction des Sacremens <choice><abbr>&amp;c.</abbr><expan>et cetera</expan></choice></s></item>
+<item><s xml:id="o.j3.a1672.m05n.s038"><lb n="5"/><note place="margin">29. Nov. 1664.</note>Procés verbal de l'enlevement de trois <choice><abbr>Relig.es</abbr><expan>Religieuses</expan></choice>
+<lb n="6"/>Savoir <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Françoise Claire, Madeleine Melthide
+<lb n="7"/>et Anne Marie de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Eustoquie</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s039"><lb n="8"/><note place="margin">4. Decem. 1664.</note>Acte d'opposition et de renoncement à tout
+<lb n="9"/>ce qui pourroit être fait à l'avenir dans la
+<lb n="10"/>Maison qui ressentiroit l'interêt ou l'avarice</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s040"><lb n="11"/><note place="margin">4. Decem. 1664.</note>Acte Signé de quelques Sœurs pour justifier
+<lb n="12"/>la Signature de ma <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Marie Claire sur le
+<lb n="13"/>raport même de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Chamillard dans une
+<lb n="14"/>Conference qu'il fit a la Communauté.</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s041"><lb n="15"/><note place="margin">6. Decemb. 1664.</note>Requête des Religieuses de Paris envoyée à
+<lb n="16"/><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> pour l'obliger a s'expliquer.</s>
+<s xml:id="o.j3.a1672.m05n.s042"><lb n="17"/>Celles des Champs en firent une pour s'y
+<lb n="18"/>joindre avec leurs Sœurs.</s>
+<s xml:id="o.j3.a1672.m05n.s043">Elle est du 28 Decembre</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s044"><lb n="19"/><note place="margin">7. Decemb. 1664.</note>Procés verbal de la retractation de ma Sœur
+<lb n="20"/>Madeleine Melthide.</s>
+<s xml:id="o.j3.a1672.m05n.s045">Cet acte fut fait le
+<lb n="21"/>jour même de la retractation <choice><abbr>22.e</abbr><expan>vingt deuxiéme</expan></choice> Novembre
+<lb n="22"/>mais il ne put être Signé que le 7. Decembre</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s046"><lb n="23"/><note place="margin">19. Decem. 1664.</note>Procés verbal de l'enlevement de la <choice><abbr>S.</abbr><expan>Sœur</expan></choice>
+<lb n="24"/>Madeleine Christine Briquet.</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s047"><lb n="25"/><note place="margin">30. Decemb. 1664.</note>Procuration des Religieuses des <choice><abbr>Ch.</abbr><expan>Champs</expan></choice> pour
+<lb n="26"/>Sommer <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> de repondre à leur
+<lb n="27"/>Requete, et en cas de refus apeler à Lyon</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s048"><lb n="28"/><note place="margin">7. Janv. 1665.</note><choice><abbr>Procurãon</abbr><expan>Procuration</expan></choice> des <choice><abbr>Rel.es</abbr><expan>Religieuses</expan></choice> de Paris pour le même sujet.</s>
+<pb n="304r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f617.item"/><fw type="folio" place="top-right">304.</fw></item>
+<item><s xml:id="o.j3.a1672.m05n.s049"><lb n="1"/><note place="margin">19 May 1665.</note>Renoncement et desaveu de toute Signature
+<lb n="2"/>extorquée par Surprise a l'heure de la mort</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s050"><lb n="3"/><note place="margin">3. Juin 1665.</note>Apel et protestation contre le transport d'une partie
+<lb n="4"/>des Religieuses de Paris en cette Maison des <choice><abbr>Ch.</abbr><expan>Champs</expan></choice></s></item>
+<item><s xml:id="o.j3.a1672.m05n.s051"><lb n="5"/><note place="margin">1. Juillet 1665.</note>Protestation contre la resolution prise d'envoier
+<lb n="6"/>a <choice><abbr>P. R. des Ch.</abbr><expan>Port Royal des Champs</expan></choice> toutes les Religieuses a l'exception
+<lb n="7"/>de celles qui auroient Signé</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s052"><lb n="8"/><note place="margin">6 Juill. 1665.</note>Procuration et protestation des exilées pour
+<lb n="9"/>se joindre a tous les Actes precedens</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s053"><lb n="10"/><note place="margin">24. Juill. 1665.</note>Procés verbal du transport de la plus grande
+<lb n="11"/>partie de la Communauté au Monastere des
+<lb n="12"/>Champs les 3. 4. et 23 Juillet</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s054"><lb n="13"/>Etablissement des Sieurs du Saugey et
+<lb n="14"/>Briord pour Confesseurs et Chapelains et des
+<lb n="15"/>Gardes du Roy pour empecher tout comerce</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s055"><lb n="16"/>Visite de la Cloture par le Lieutenant Civil</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s056"><lb n="17"/>Introduction d'une Touriere etrangere
+<lb n="18"/>en la place de celle qui y etoit</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s057"><lb n="19"/><note place="margin">25. Juill. 1665.</note>Protestation Signé de la Mere Madeleine
+<lb n="20"/>de Sainte Agnes lors Abbesse et de ma Sœur
+<lb n="21"/>Anne Cecile pour se joindre à tous nos Actes
+<lb n="22"/>et apels precedens et apeler en particulier
+<lb n="23"/>du refus que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> a <choice><abbr>notred.</abbr><expan>notredite</expan></choice> Mere
+<lb n="24"/>de son titre d'abbesse</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s058"><lb n="25"/><note place="margin">31. Juill. 1665.</note>Procés verbal de l'arrivée de notredite
+<lb n="26"/>Mere Abbesse</s>
+<s xml:id="o.j3.a1672.m05n.s059">Apel de la Communauté
+<lb n="27"/>contre cette injustice de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> qui
+<lb n="28"/>lui refusoit le titre et qualité d'Abbesse.</s>
+<pb n="304v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f618.item"/></item>
+<item><s xml:id="o.j3.a1672.m05n.s060"><lb n="1"/><note place="margin">13. Aout 1665.</note>Procés verbal de deni de justice fait par le
+<lb n="2"/>Sieur du Saugey nonobstant sa promesse
+<lb n="3"/>de donner Acte de l'apel par nous interjetté
+<lb n="4"/>le jour de l'arrivée de <choice><abbr>notred.</abbr><expan>notredite</expan></choice> Mere Abbesse.</s>
+<s xml:id="o.j3.a1672.m05n.s061"><lb n="5"/>Reiteration de tous nos apels precedens contre
+<lb n="6"/>lui Sieur du Saugey.</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s062"><lb n="7"/><note place="margin">16. Aout 1665.</note>Derniere resolution de la Communauté
+<lb n="8"/>touchant le <choice><abbr>2.e</abbr><expan>second</expan></choice> Mandement de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice>
+<lb n="9"/>qui portoit trois mois de terme pour y
+<lb n="10"/>satisfaire dont le dernier jour echeoit le <choice><abbr>17.e</abbr><expan>dix septiéme</expan></choice>
+<lb n="11"/>de ce mois</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s063"><lb n="12"/><note place="margin">26. Aout 1665.</note>Procés verbal du transport fait le meme
+<lb n="13"/>jour de six de nos Sœurs en ce Monastere
+<lb n="14"/>des Champs.</s>
+<s xml:id="o.j3.a1672.m05n.s064">Plusieurs choses arrivées au
+<lb n="15"/>sujet de la maladie de ma Sœur <choice><abbr>Marg.te</abbr><expan>Marguerite</expan></choice>
+<lb n="16"/>de la Passion a qui on refusa les <choice><abbr>Sacrem.s</abbr><expan>Sacremens</expan></choice></s></item>
+<item><s xml:id="o.j3.a1672.m05n.s065"><lb n="17"/><note place="margin">28 Aout 1665.</note>Disposition de la Communauté à la
+<lb n="18"/>vie et à la mort touchant la Signature
+<lb n="19"/>du formulaire</s>
+<s xml:id="o.j3.a1672.m05n.s066">Ses Sentimens en cas de
+<lb n="20"/>refus des Sacremens a la mort.</s>
+<s xml:id="o.j3.a1672.m05n.s067">Conclusion
+<lb n="21"/>de cet Acte par une priere à <choice><abbr>J. C.</abbr><expan>Jesus Christ</expan></choice></s></item>
+<item><s xml:id="o.j3.a1672.m05n.s068"><lb n="22"/><note place="margin">6. Sept. 1665.</note>Procés verbal et apel de la Sentence
+<lb n="23"/>rendue par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Paris le 6 Septembre
+<lb n="24"/>portant defenses de chanter l'Office <choice><abbr>&amp;c.</abbr><expan>et cetera</expan></choice></s></item>
+<item><s xml:id="o.j3.a1672.m05n.s069"><lb n="25"/><note place="margin">12 Sept. 1665.</note>Procés verbal de la conduite et entreprise
+<lb n="26"/>du Sieur du Saugey touchant cette defense
+<lb n="27"/>de chanter <choice><abbr>&amp;c.</abbr><expan>et cetera</expan></choice></s></item>
+<item><s xml:id="o.j3.a1672.m05n.s070"><lb n="28"/>Refus du <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Briord d'entrer pour une malade
+<fw type="catch" place="bottom">a</fw><pb n="305r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f619.item"/><fw type="folio" place="top-right">305.</fw><lb n="1"/>à moins que d'être accompagné de la Touriere</s>
+<s xml:id="o.j3.a1672.m05n.s071"><lb n="2"/>Signification d'une Seconde Sentence pour le
+<lb n="3"/>chant de l'Office, faite par un apparitêur
+<lb n="4"/>de l'Officialité le jour precedent 11. Septembre</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s072"><lb n="5"/><note place="margin">13 Sept. 1665.</note>Declaration aux <choice><abbr>S.rs</abbr><expan>Sieurs</expan></choice> du Saugey et Briord des
+<lb n="6"/>raisons qui avoient porté à deferer a la <choice><abbr>Susd.</abbr><expan>Susdite</expan></choice> <choice><abbr>sent.ce</abbr><expan>sentence</expan></choice></s>
+<s xml:id="o.j3.a1672.m05n.s073"><lb n="7"/>Reiteration de nos apels a ce sujet, et en particulier
+<lb n="8"/>de la conduite du <choice><abbr>S.</abbr><expan>Sieur</expan></choice> du Saugey pris de nouveau
+<lb n="9"/>à partie</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s074"><lb n="10"/><note place="margin">18. Decem. 1665.</note>Acte d'opposition contre la pretendue élection
+<lb n="11"/>de la <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Dorotée faite le <choice><abbr>6.e</abbr><expan>sixiéme</expan></choice> Novembre, reception
+<lb n="12"/>de filles a la vêture et profession <choice><abbr>&amp;c.</abbr><expan>et cetera</expan></choice></s>
+<s xml:id="o.j3.a1672.m05n.s075">Cet acte
+<lb n="13"/>fut porté a <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'Archeveque par un Garde</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s076"><lb n="14"/><note place="margin">24. Decem. 1665.</note>Procés verbal de ce qui se passa avec
+<lb n="15"/>l'Exent et le Garde qui avoit été chargé de
+<lb n="16"/>cet Acte, et d'une Lettre aussi adressante a <choice><abbr>M.</abbr><expan>Monsieur</expan></choice>
+<lb n="17"/><choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice></s>
+<s xml:id="o.j3.a1672.m05n.s077">Declaration autentique <choice><abbr>dud.</abbr><expan>dudit</expan></choice>
+<lb n="18"/><choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice> en presence <choice><abbr>dud.</abbr><expan>dudit</expan></choice> Garde de ne
+<lb n="19"/>vouloir plus entendre parler de nous.</s>
+<s xml:id="o.j3.a1672.m05n.s078"><lb n="20"/>Refus du <choice><abbr>S.</abbr><expan>Sieur</expan></choice> du Saugey d'envoier un pareil
+<lb n="21"/>Acte a la <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Dorotée avec une Lettre aussi
+<lb n="22"/>adressante a elle, nonobstant l'offre par lui
+<lb n="23"/>faite peu auparavant d'envoier tout ce qu'on
+<lb n="24"/>voudroit.</s>
+<s xml:id="o.j3.a1672.m05n.s079">Raillerie dudit Ecclesiastique
+<lb n="25"/>sur le choix qu'il pretendoit nous être laissé
+<lb n="26"/>libre de choisir tel Confesseur qu'il nous
+<lb n="27"/>plairoit pourvû que nous ne nommassions
+<lb n="28"/>point la personne, mais seulement l'Ordre
+<fw type="catch" place="bottom">ou</fw><pb n="305v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f620.item"/><lb n="1"/>ou la Communauté d'où nous voulions
+<lb n="2"/>qu'on nous le donnât.</s>
+<s xml:id="o.j3.a1672.m05n.s080">Opposition au
+<lb n="3"/>partage que pretendoit faire la <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Dorotée
+<lb n="4"/>du bien de l'Abbaïe dont elle vouloit
+<lb n="5"/>assigner certaine somme pour cette Maison
+<lb n="6"/>des Champs, et se reserver le domaine
+<lb n="7"/>general de tout.</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s081"><lb n="8"/><note place="margin">30 Mars 1666.</note>Procés verbal de plusieurs choses arrivées
+<lb n="9"/>en l'etablissement de <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Veillac en la
+<lb n="10"/>place de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> Hoselette</s>
+<s xml:id="o.j3.a1672.m05n.s082">Difficultés faites à
+<lb n="11"/>une procuration demandée par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire
+<lb n="12"/>a laquelle on consentit neanmoins a condi<lb n="13" break="no"/>tion que les Meres y signeroient avec
+<lb n="14"/>leurs qualités d'Abbesse <choice><abbr>&amp;c.</abbr><expan>et cetera</expan></choice></s>
+<s xml:id="o.j3.a1672.m05n.s083">Refus du <choice><abbr>S.</abbr><expan>Sieur</expan></choice>
+<lb n="15"/>du Saugey de chanter et faire sonner à la
+<lb n="16"/>mort de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Charlier.</s>
+<s xml:id="o.j3.a1672.m05n.s084">Signification d'un
+<lb n="17"/>arrêt du Conseil pour le partage du bien
+<lb n="18"/>en datte du 12. fevrier 1666.</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s085"><lb n="19"/><note place="margin">31 Juill. 1666.</note>Procés verbal du refus fait à ma Sœur
+<lb n="20"/>Marguerite Gertrude des Sacremens à la
+<lb n="21"/>mort et de la Sepulture Ecclesiastique aprés
+<lb n="22"/>la mort.</s>
+<s xml:id="o.j3.a1672.m05n.s086">Refus de nous donner un <choice><abbr>Confess.r</abbr><expan>Confesseur</expan></choice>
+<lb n="23"/>a Pâques, de nous distribuer des Rameaux
+<lb n="24"/>et de nous aporter la Croix à adorer le Vendredy
+<lb n="25"/>Saint.</s>
+<s xml:id="o.j3.a1672.m05n.s087">De quelle maniere se celebrerent les
+<lb n="26"/>Ceremonies de la Semaine Sainte dans nôtre
+<lb n="27"/>Eglise, et ce qui se passa à la fête du Saint
+<lb n="28"/>Sacrement suivante et toute l'octave.</s>
+<s xml:id="o.j3.a1672.m05n.s088"><fw type="catch" place="bottom">Int.</fw><pb n="306r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f621.item"/><fw type="folio" place="top-right">306.</fw><lb n="1"/>Introduction d'une autre Touriere en la place
+<lb n="2"/>de <choice><abbr>Mad.lle</abbr><expan>Mademoiselle</expan></choice> de Veillac.</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s089"><lb n="3"/><note place="margin">2. Sept. 1666.</note>Petit Acte contenant la declaration
+<lb n="4"/>faite par le <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Soupiche du sujet qui l'avoit
+<lb n="5"/>obligé à refuser les Sacremens a ma Sœur
+<lb n="6"/>Françoise Ludgarde</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s090"><lb n="7"/><note place="margin">28. Octob. 1666.</note>Procés verbal de ce qui se passa a la
+<lb n="8"/>mort de cette Sœur.</s>
+<s xml:id="o.j3.a1672.m05n.s091">Ignorance Signalée du
+<lb n="9"/><choice><abbr>S.</abbr><expan>Sieur</expan></choice> Soupiche dans la conduite qu'il tint à
+<lb n="10"/>l'egard de ma <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Michelle Melanie qui
+<lb n="11"/>étoit fort malade et ce qu'il dit à une autre
+<lb n="12"/><choice><abbr>S.</abbr><expan>Sœur</expan></choice> Converse a qui il donna les Sacremens</s>
+<s xml:id="o.j3.a1672.m05n.s092"><lb n="13"/>Ordre donné à <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Vicaire de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Medard
+<lb n="14"/>par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Brunetiere de se faire
+<lb n="15"/>accompagner d'un des Ecclesiastiques de
+<lb n="16"/>la Maison en entrant pour les malades <choice><abbr>&amp;c.</abbr><expan>et cetera</expan></choice></s></item>
+<item><s xml:id="o.j3.a1672.m05n.s093"><lb n="17"/><note place="margin">26. Decem. 1666.</note>Procés verbal touchant la mort et
+<lb n="18"/>l'enterrement de ma <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Antoinette de <choice><abbr>S.t</abbr><expan>Saint</expan></choice>
+<lb n="19"/>Augustin.</s>
+<s xml:id="o.j3.a1672.m05n.s094">Enterrement de ma Sœur
+<lb n="20"/>Michelle Melanie par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Saugey
+<lb n="21"/>qui fit toutes les Ceremonies accoutumées
+<lb n="22"/>à l'exception qu'il ne voulut rien chanter</s>
+<s xml:id="o.j3.a1672.m05n.s095"><lb n="23"/>Refus de faire les Ceremonies aux trois
+<lb n="24"/>Messes de Noel.</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s096"><lb n="25"/><note place="margin">30 Mars 1667.</note>Declaration Signée de nos Meres
+<lb n="26"/>et donnée à <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire en arrêtant ses
+<lb n="27"/>Comtes de l'année precedente 1666. depuis
+<lb n="28"/>le partage du bien, que par cet arrêté elles
+<fw type="catch" place="bottom">n'avoient</fw><pb n="306v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f622.item"/><lb n="1"/>n'avoient pretendu autre chose que le décharger
+<lb n="2"/>mais qu'elles persistoient toujours apelantes <choice><abbr>&amp;c.</abbr><expan>et cetera</expan></choice></s></item>
+<item><s xml:id="o.j3.a1672.m05n.s097"><lb n="3"/><note place="margin">30 Juin 1667.</note>Procés verbal de la mort de ma <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Caterine
+<lb n="4"/>de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Paul qui fut enterrée comme les trois
+<lb n="5"/>autres sans ceremonies Ecclesiastiques.</s>
+<s xml:id="o.j3.a1672.m05n.s098">Etablis<lb n="6" break="no"/>sement d'un Exent et 4. Archers du grand
+<lb n="7"/>Prevôt en la place des Gardes du Corps.</s>
+<s xml:id="o.j3.a1672.m05n.s099"><lb n="8"/>Violence faite par eux pour ouvrir les portes
+<lb n="9"/>de notre jardin</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s100"><lb n="10"/><note place="margin">11. Juin 1668.</note>Acte d'oposition adressé a la <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Dorotée
+<lb n="11"/>contre sa pretendue nomination à l'abbaïe
+<lb n="12"/>et envoïé à elle même dans les hardes de
+<lb n="13"/>ma <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Marie Therese, avec une Lettre
+<lb n="14"/>adressante aux autres Sœurs restées à Paris</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s101"><lb n="15"/><note place="margin">24. Aout 1668.</note>Protestation secrette dressée et signée
+<lb n="16"/>en même tems que la requête qui devoit
+<lb n="17"/>être presentée à <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> pour la trans<lb n="18" break="no"/>lation dans le Diocese de Sens, par la<lb n="19" break="no"/>quelle il est declaré que c'est sans prejudice
+<lb n="20"/>de nos droits et pretentions <choice><abbr>&amp;c.</abbr><expan>et cetera</expan></choice></s></item>
+<item><s xml:id="o.j3.a1672.m05n.s102"><lb n="21"/><note place="margin">24 Sept. 1668.</note>Procuration pour s'opposer tant à
+<lb n="22"/>Rome que par tout ailleurs à toutes les
+<lb n="23"/>entreprises de la <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Dorotée et même à
+<lb n="24"/>l'obtention de ses Bulles <choice><abbr>&amp;c.</abbr><expan>et cetera</expan></choice></s></item>
+<item><s xml:id="o.j3.a1672.m05n.s103"><lb n="25"/><note place="margin">24. septemb. 1668.</note>Procuration particuliere de la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Agnés
+<lb n="26"/>pour poursuivre en son nom si besoin
+<lb n="27"/>etoit lesdites oppositions</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s104"><lb n="28"/><note place="margin">4. Avril 1669.</note>Nouvelle procuration passée à <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire
+<fw type="catch" place="bottom">aprés</fw><pb n="307r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f623.item"/><fw type="folio" place="top-right">307.</fw><lb n="1"/>aprés les Bulles de la <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Dorothée pour s'oposer
+<lb n="2"/>a Rome à l'expedition de celles qu'elle pourroit
+<lb n="3"/>demander pour permuter, comme on disoit
+<lb n="4"/>qu'elle en avoit le dessein, son titre d'abbesse
+<lb n="5"/>de <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice> avec quelqu'autre <choice><abbr>&amp;c.</abbr><expan>et cetera</expan></choice></s>
+<s xml:id="o.j3.a1672.m05n.s105"><choice><abbr>Cõme</abbr><expan>Comme</expan></choice> aussi
+<lb n="6"/>à la division qui pourroit etre faite de nos
+<lb n="7"/>deux Maisons de Paris et des <choice><abbr>Ch.</abbr><expan>Champs</expan></choice> partage de
+<lb n="8"/>biens, ou erection d'un nouveau titre dans
+<lb n="9"/>l'une ou l'autre des deux Maisons <choice><abbr>&amp;c.</abbr><expan>et cetera</expan></choice></s></item>
+<item><s xml:id="o.j3.a1672.m05n.s106"><lb n="10"/><note place="margin">24 Avril 1669.</note>Protestation et oposition nouvelle de la
+<lb n="11"/>Communauté sur l'avis donné qu'on alloit
+<lb n="12"/>travailler incessamment au partage du bien
+<lb n="13"/>et separation des deux Maisons</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s107"><lb n="14"/><note place="margin"><unclear>8</unclear> Juin 1669</note>Confirmation de l'Acte precedent.</s>
+<s xml:id="o.j3.a1672.m05n.s108"><lb n="15"/>Reiteration des opositions qu'il contient
+<lb n="16"/>faites par avance sur ce qui avoit été prevû,
+<lb n="17"/>dont l'execution nous venoit d'etre signifiée la
+<lb n="18"/>veille <choice><abbr>7.e</abbr><expan>septiéme</expan></choice> Juin par un Arrêt du Conseil en
+<lb n="19"/>datte du 13 May precedent, portant separa<lb n="20" break="no"/>tion et division de nos deux Monasteres, dont
+<lb n="21"/>l'un savoir celui de Paris seroit a la <choice><abbr>nominaõn</abbr><expan>nomination</expan></choice>
+<lb n="22"/>du Roy, et celui ci des Champs conserveroit
+<lb n="23"/>l'Election triennale <choice><abbr>&amp;c.</abbr><expan>et cetera</expan></choice></s>
+<s xml:id="o.j3.a1672.m05n.s109">Et de plus partage et
+<lb n="24"/>separation entiere des biens de l'abbaye un
+<lb n="25"/>tiers demeurant à la Maison de Paris
+<lb n="26"/>et les deux autres tiers à celle ci où est le
+<lb n="27"/>plus grand nombre de Religieuses.</s></item>
+<item><s xml:id="o.j3.a1672.m05n.s110"><lb n="28"/><note place="margin">28 Juin 1669.</note>Revocation de l'Acte ou <choice><abbr>procuraõn</abbr><expan>procuration</expan></choice>
+<fw type="catch" place="bottom">pass.</fw><pb n="307v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f624.item"/><lb n="1"/>passée au <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Hilaire le 4. Avril, a laquelle
+<lb n="2"/>revocation on obligea la Communauté sur
+<lb n="3"/>l'avis donné par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Lionne qu'à moins
+<lb n="4"/>de s'en desister on s'attireroit la colere du <choice><abbr>R.</abbr><expan>Roy</expan></choice></s></item>
+<item><s xml:id="o.j3.a1672.m05n.s111"><lb n="5"/><note place="margin">28 Juin 1669</note>Protestations secretes faites l'une <choice><abbr>devãt</abbr><expan>devant</expan></choice>
+<lb n="6"/>et l'autre aprés ce desistement pour declarer
+<lb n="7"/>que c'etoit la pure necessité et contrainte qui
+<lb n="8"/>y avoit fait resoudre et que l'on ne pretendoit
+<lb n="9"/>point qu'il put nuire ni prejudicier <choice><abbr>&amp;c.</abbr><expan>et cetera</expan></choice></s></item>
+<item><s xml:id="o.j3.a1672.m05n.s112"><lb n="10"/><note place="margin">4 May 1672.</note>Protestation contre les Bulles obtenues
+<lb n="11"/>de Rome par la <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Dorotée pour confir<lb n="12" break="no"/>mer le partage du bien et la separation
+<lb n="13"/>des deux Maisons</s>
+<s xml:id="o.j3.a1672.m05n.s113">Cet Acte a été
+<lb n="14"/>reconnu par deux Notaires du Châtelet.</s>
+<pb n="308r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f625.item"/><fw type="folio" place="top-right">308.</fw></item>
+</list>
+<p type="piece"><s xml:id="o.j3.a1672.m05n.s114"><lb n="1"/><choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Boisguilbert n'ose manifester
+<lb n="2"/>en ce moment son respect pour
+<lb n="3"/>Monsieur l'abbé des Essards que par
+<lb n="4"/>ce petit papier.</s></p>
+<list>
+<item><s xml:id="o.j3.a1672.m05n.s115"><lb n="5"/>le 24. <choice><abbr>10bre</abbr><expan>decembre</expan></choice> 1762.</s></item>
+</list>
+<p type="piece"><s xml:id="o.j3.a1672.m05n.s116"><lb n="6"/>Il faut s'informer de la
+<lb n="7"/>part de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'abbé
+<lb n="8"/>des Essarts si le <choice><abbr>journ.</abbr><expan>journal</expan></choice>
+<lb n="9"/><choice><abbr>mss.</abbr><expan>manuscrit</expan></choice> de port Royal in <choice><abbr>4.o</abbr><expan>quarto</expan></choice>
+<lb n="10"/>n'a pas eté emprunté de
+<lb n="11"/><choice><abbr>Mad.e</abbr><expan>Madame</expan></choice> de <gap reason="illisible"/><add place="above">pont</add> vieux ou
+<lb n="12"/><choice><abbr>Mad.e</abbr><expan>Madame</expan></choice> de Crevecoeur, ou
+<lb n="13"/>chez <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le prince de Tingry
+<lb n="14"/>leur heritier, et scavoir
+<lb n="15"/>s'ils le reclament où s'ils
+<lb n="16"/>veulent le laisser avec la
+<lb n="17"/>collection donnée a <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Germain
+<lb n="18"/>par <choice><abbr>lad.</abbr><expan>ladite</expan></choice> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Des Essarts</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j3.a1672.m05n">
+<pb n="302r"/>
+<head><s xml:id="m.j3.a1672.m05n.s001" corresp="#o.j3.a1672.m05n.s001">Noms de quelques sœurs dont il est parlé dans ce volume.</s></head>
+<list>
+<item><s xml:id="m.j3.a1672.m05n.s002" corresp="#o.j3.a1672.m05n.s002">Catherine-Agnès de Saint-Paul Arnauld, abbesse.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s003" corresp="#o.j3.a1672.m05n.s003">Madeleine de Sainte-Agnès de Ligny, abbesse.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s004" corresp="#o.j3.a1672.m05n.s004">Marie-Dorothée de l'Incarnation Le Conte, prieure à Paris.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s005" corresp="#o.j3.a1672.m05n.s005">Marie de Sainte-Madeleine du Fargis, prieure aux Champs.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s006" corresp="#o.j3.a1672.m05n.s006">Angélique de Saint-Jean Arnauld d'Andilly, sous-prieure.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s007" corresp="#o.j3.a1672.m05n.s007">Marie-Thérèse Arnauld d'Andilly.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s008" corresp="#o.j3.a1672.m05n.s008">Marie-Charlotte de Sainte-Claire Arnauld d'Andilly.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s009" corresp="#o.j3.a1672.m05n.s009">Catherine de Saint-Paul Goulas.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s010" corresp="#o.j3.a1672.m05n.s010">Madeleine-Christine Briquet.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s011" corresp="#o.j3.a1672.m05n.s011">Marie de Sainte-Eustoquie de Brégy.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s012" corresp="#o.j3.a1672.m05n.s012">Madeleine-Mechtilde Thomas.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s013" corresp="#o.j3.a1672.m05n.s013">Marie-Dorothée de l'Incarnation Le Conte.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s014" corresp="#o.j3.a1672.m05n.s014">Agnès de la Mère de Dieu de Chouy de Garnières.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s015" corresp="#o.j3.a1672.m05n.s015">Françoise de la Croix Villume de Darmonté (lecture incertaine).</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s016" corresp="#o.j3.a1672.m05n.s016">Anne de Sainte-Eugénie de Boulogne, veuve de Monsieur de Saint-Ange.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s017" corresp="#o.j3.a1672.m05n.s017">Madeleine-Candide Le Cerf.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s018" corresp="#o.j3.a1672.m05n.s018">Anne-Cécile de Boiscervoise.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s019" corresp="#o.j3.a1672.m05n.s019">Marguerite de la Passion Guimard.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s020" corresp="#o.j3.a1672.m05n.s020">Marguerite-Gertrude Dupré.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s021" corresp="#o.j3.a1672.m05n.s021">Françoise-Ludgarde.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s022" corresp="#o.j3.a1672.m05n.s022">Antoinette de Saint-Augustin Le Gros.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s023" corresp="#o.j3.a1672.m05n.s023">Marie-Dorothée Perdreau, abbesse de Paris.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s024" corresp="#o.j3.a1672.m05n.s024">Catherine de Sainte-Flavie Passart, maîtresse des novices.</s>
+<pb n="303r"/></item>
+</list>
+<head><s xml:id="m.j3.a1672.m05n.s025" corresp="#o.j3.a1672.m05n.s025">Mémoire de tous les actes faits par les religieuses de Port-Royal depuis le 5 juillet 1664, qui sont dans ce volume.</s></head>
+<list>
+<item><s xml:id="m.j3.a1672.m05n.s026" corresp="#o.j3.a1672.m05n.s026">5 juillet 1664 : acte envoyé à Monsieur l'Archevêque contenant la dernière résolution de la communauté touchant la signature du formulaire ordonnée par son mandement.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s027" corresp="#o.j3.a1672.m05n.s027">Les deux autres, du 10 et du 28 juillet, ne sont qu'une suite de l'acte précédent.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s028" corresp="#o.j3.a1672.m05n.s028">11 août 1664 : la grande protestation, dans laquelle est insérée la profession de foi du concile de Trente.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s029" corresp="#o.j3.a1672.m05n.s029">12 août 1664 : procuration pour protester, faire appel et agir au nom de la communauté en cas de captivité.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s030" corresp="#o.j3.a1672.m05n.s030">14 août 1664 : les religieuses des Champs firent un acte semblable le même jour.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s031" corresp="#o.j3.a1672.m05n.s031">21 août 1664 : acte fait aussitôt après l'interdiction des sacrements, avec la protestation.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s032" corresp="#o.j3.a1672.m05n.s032">27 août 1664 : procès-verbal de l'enlèvement des mères et de quelques religieuses.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s033" corresp="#o.j3.a1672.m05n.s033">9 septembre 1664 : acte d'appel comme d'abus fait par les religieuses des Champs lorsqu'elles eurent appris l'enlèvement des mères.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s034" corresp="#o.j3.a1672.m05n.s034">Il y a une confirmation du procès-verbal du 11 août qui n'est pas dans ce volume, mais elle ne contient rien de remarquable.</s>
+<s xml:id="m.j3.a1672.m05n.s035" corresp="#o.j3.a1672.m05n.s035">Elle est du 5 octobre 1664.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s036" corresp="#o.j3.a1672.m05n.s036">31 octobre 1664 : désaveu de toutes les signatures extorquées aux religieuses par violence dans un état de captivité.</s>
+<pb n="303v"/></item>
+<item><s xml:id="m.j3.a1672.m05n.s037" corresp="#o.j3.a1672.m05n.s037">18 novembre 1664 : procuration et appel des religieuses de Port-Royal-des-Champs contre la sentence qui leur fut signifiée de la part de Monsieur l'Archevêque le 17 novembre de ladite année, portant interdiction des sacrements, etc.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s038" corresp="#o.j3.a1672.m05n.s038">29 novembre 1664 : procès-verbal de l'enlèvement de trois religieuses, à savoir sœur Françoise-Claire, Madeleine-Mechtilde et Anne-Marie de Sainte-Eustoquie.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s039" corresp="#o.j3.a1672.m05n.s039">4 décembre 1664 : acte d'opposition et de renonciation à tout ce qui pourrait être fait à l'avenir dans la maison qui ressentirait l'intérêt ou l'avarice.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s040" corresp="#o.j3.a1672.m05n.s040">4 décembre 1664 : acte signé de quelques sœurs pour justifier la signature de ma sœur Marie-Claire, sur le rapport même de Monsieur Chamillard dans une conférence qu'il fit à la communauté.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s041" corresp="#o.j3.a1672.m05n.s041">6 décembre 1664 : requête des religieuses de Paris envoyée à Monsieur l'Archevêque pour l'obliger à s'expliquer.</s>
+<s xml:id="m.j3.a1672.m05n.s042" corresp="#o.j3.a1672.m05n.s042">Celles des Champs en firent une pour s'y joindre avec leurs sœurs.</s>
+<s xml:id="m.j3.a1672.m05n.s043" corresp="#o.j3.a1672.m05n.s043">Elle est du 28 décembre.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s044" corresp="#o.j3.a1672.m05n.s044">7 décembre 1664 : procès-verbal de la rétractation de ma sœur Madeleine-Mechtilde.</s>
+<s xml:id="m.j3.a1672.m05n.s045" corresp="#o.j3.a1672.m05n.s045">Cet acte fut fait le jour même de la rétractation, le 22 novembre, mais il ne put être signé que le 7 décembre.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s046" corresp="#o.j3.a1672.m05n.s046">19 décembre 1664 : procès-verbal de l'enlèvement de sœur Madeleine-Christine Briquet.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s047" corresp="#o.j3.a1672.m05n.s047">30 décembre 1664 : procuration des religieuses des Champs pour sommer Monsieur l'Archevêque de répondre à leur requête, et, en cas de refus, faire appel à Lyon.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s048" corresp="#o.j3.a1672.m05n.s048">7 janvier 1665 : procuration des religieuses de Paris pour le même sujet.</s>
+<pb n="304r"/></item>
+<item><s xml:id="m.j3.a1672.m05n.s049" corresp="#o.j3.a1672.m05n.s049">19 mai 1665 : renonciation et désaveu de toute signature extorquée par surprise à l'heure de la mort.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s050" corresp="#o.j3.a1672.m05n.s050">3 juin 1665 : appel et protestation contre le transport d'une partie des religieuses de Paris en cette maison des Champs.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s051" corresp="#o.j3.a1672.m05n.s051">1er juillet 1665 : protestation contre la résolution prise d'envoyer à Port-Royal-des-Champs toutes les religieuses, à l'exception de celles qui auraient signé.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s052" corresp="#o.j3.a1672.m05n.s052">6 juillet 1665 : procuration et protestation des exilées pour se joindre à tous les actes précédents.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s053" corresp="#o.j3.a1672.m05n.s053">24 juillet 1665 : procès-verbal du transport de la plus grande partie de la communauté au monastère des Champs, les 3, 4 et 23 juillet.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s054" corresp="#o.j3.a1672.m05n.s054">Établissement des sieurs du Sauget et Briord comme confesseurs et chapelains, et des gardes du roi pour empêcher tout commerce.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s055" corresp="#o.j3.a1672.m05n.s055">Visite de la clôture par le lieutenant civil.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s056" corresp="#o.j3.a1672.m05n.s056">Introduction d'une tourière étrangère à la place de celle qui y était.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s057" corresp="#o.j3.a1672.m05n.s057">25 juillet 1665 : protestation signée de la mère Madeleine de Sainte-Agnès, alors abbesse, et de ma sœur Anne-Cécile, pour se joindre à tous nos actes et appels précédents, et faire appel en particulier du refus que Monsieur l'Archevêque fait à notre mère de son titre d'abbesse.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s058" corresp="#o.j3.a1672.m05n.s058">31 juillet 1665 : procès-verbal de l'arrivée de notre mère abbesse.</s>
+<s xml:id="m.j3.a1672.m05n.s059" corresp="#o.j3.a1672.m05n.s059">Appel de la communauté contre cette injustice de Monsieur l'Archevêque, qui lui refusait le titre et la qualité d'abbesse.</s>
+<pb n="304v"/></item>
+<item><s xml:id="m.j3.a1672.m05n.s060" corresp="#o.j3.a1672.m05n.s060">13 août 1665 : procès-verbal de déni de justice fait par le sieur du Sauget, nonobstant sa promesse de donner acte de l'appel interjeté par nous le jour de l'arrivée de notre mère abbesse.</s>
+<s xml:id="m.j3.a1672.m05n.s061" corresp="#o.j3.a1672.m05n.s061">Réitération de tous nos appels précédents contre ledit sieur du Sauget.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s062" corresp="#o.j3.a1672.m05n.s062">16 août 1665 : dernière résolution de la communauté touchant le second mandement de Monsieur l'Archevêque, qui portait un délai de trois mois pour y satisfaire, dont le dernier jour échéait le 17 de ce mois.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s063" corresp="#o.j3.a1672.m05n.s063">26 août 1665 : procès-verbal du transport, fait le même jour, de six de nos sœurs en ce monastère des Champs.</s>
+<s xml:id="m.j3.a1672.m05n.s064" corresp="#o.j3.a1672.m05n.s064">Plusieurs choses arrivées au sujet de la maladie de ma sœur Marguerite de la Passion, à qui l'on refusa les sacrements.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s065" corresp="#o.j3.a1672.m05n.s065">28 août 1665 : disposition de la communauté, à la vie et à la mort, touchant la signature du formulaire.</s>
+<s xml:id="m.j3.a1672.m05n.s066" corresp="#o.j3.a1672.m05n.s066">Ses sentiments en cas de refus des sacrements à la mort.</s>
+<s xml:id="m.j3.a1672.m05n.s067" corresp="#o.j3.a1672.m05n.s067">Conclusion de cet acte par une prière à Jésus-Christ.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s068" corresp="#o.j3.a1672.m05n.s068">6 septembre 1665 : procès-verbal et appel de la sentence rendue par Monsieur de Paris le 6 septembre, portant défense de chanter l'office, etc.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s069" corresp="#o.j3.a1672.m05n.s069">12 septembre 1665 : procès-verbal de la conduite et des entreprises du sieur du Sauget touchant cette défense de chanter, etc.</s></item>
+<item><pb n="305r"/><s xml:id="m.j3.a1672.m05n.s070" corresp="#o.j3.a1672.m05n.s070">Refus du sieur Briord d'entrer pour une malade, à moins d'être accompagné de la tourière.</s>
+<s xml:id="m.j3.a1672.m05n.s071" corresp="#o.j3.a1672.m05n.s071">Signification d'une seconde sentence touchant le chant de l'office, faite par un appariteur de l'officialité le jour précédent, 11 septembre.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s072" corresp="#o.j3.a1672.m05n.s072">13 septembre 1665 : déclaration aux sieurs du Sauget et Briord des raisons qui nous avaient portées à déférer à ladite sentence.</s>
+<s xml:id="m.j3.a1672.m05n.s073" corresp="#o.j3.a1672.m05n.s073">Réitération de nos appels à ce sujet, et en particulier contre la conduite du sieur du Sauget, pris de nouveau à partie.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s074" corresp="#o.j3.a1672.m05n.s074">18 décembre 1665 : acte d'opposition contre la prétendue élection de sœur Dorothée, faite le 6 novembre, la réception de filles à la vêture et à la profession, etc.</s>
+<s xml:id="m.j3.a1672.m05n.s075" corresp="#o.j3.a1672.m05n.s075">Cet acte fut porté à Monsieur l'Archevêque par un garde.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s076" corresp="#o.j3.a1672.m05n.s076">24 décembre 1665 : procès-verbal de ce qui se passa avec l'exempt et le garde qui avait été chargé de cet acte et d'une lettre adressée également à Monsieur l'Archevêque.</s>
+<s xml:id="m.j3.a1672.m05n.s077" corresp="#o.j3.a1672.m05n.s077">Déclaration authentique dudit seigneur archevêque, en présence dudit garde, qu'il ne voulait plus entendre parler de nous.</s>
+<s xml:id="m.j3.a1672.m05n.s078" corresp="#o.j3.a1672.m05n.s078">Refus du sieur du Sauget d'envoyer un acte semblable à sœur Dorothée, avec une lettre qui lui était aussi adressée, nonobstant l'offre qu'il avait faite peu auparavant d'envoyer tout ce qu'on voudrait.</s>
+<pb n="305v"/><s xml:id="m.j3.a1672.m05n.s079" corresp="#o.j3.a1672.m05n.s079">Raillerie dudit ecclésiastique sur le choix qu'il prétendait nous laisser libre de prendre tel confesseur qu'il nous plairait, pourvu que nous ne nommions point la personne, mais seulement l'ordre ou la communauté d'où nous voulions qu'on nous le donnât.</s>
+<s xml:id="m.j3.a1672.m05n.s080" corresp="#o.j3.a1672.m05n.s080">Opposition au partage que prétendait faire sœur Dorothée du bien de l'abbaye, dont elle voulait assigner une certaine somme pour cette maison des Champs et se réserver le domaine général du tout.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s081" corresp="#o.j3.a1672.m05n.s081">30 mars 1666 : procès-verbal de plusieurs choses arrivées lors de l'établissement de Mademoiselle de Veillac à la place de Madame Hoselette.</s>
+<s xml:id="m.j3.a1672.m05n.s082" corresp="#o.j3.a1672.m05n.s082">Difficultés faites à une procuration demandée par Monsieur Hilaire, à laquelle on consentit néanmoins, à condition que les mères la signeraient avec leurs qualités d'abbesse, etc.</s>
+<s xml:id="m.j3.a1672.m05n.s083" corresp="#o.j3.a1672.m05n.s083">Refus du sieur du Sauget de chanter et de faire sonner à la mort de Monsieur Charlier.</s>
+<s xml:id="m.j3.a1672.m05n.s084" corresp="#o.j3.a1672.m05n.s084">Signification d'un arrêt du Conseil pour le partage du bien, daté du 12 février 1666.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s085" corresp="#o.j3.a1672.m05n.s085">31 juillet 1666 : procès-verbal du refus fait à ma sœur Marguerite-Gertrude des sacrements à la mort et de la sépulture ecclésiastique après la mort.</s>
+<s xml:id="m.j3.a1672.m05n.s086" corresp="#o.j3.a1672.m05n.s086">Refus de nous donner un confesseur à Pâques, de nous distribuer des rameaux et de nous apporter la croix à adorer le Vendredi saint.</s>
+<s xml:id="m.j3.a1672.m05n.s087" corresp="#o.j3.a1672.m05n.s087">De quelle manière se célébrèrent les cérémonies de la Semaine sainte dans notre église, et ce qui se passa à la fête du Saint-Sacrement suivante et pendant toute l'octave.</s>
+<pb n="306r"/><s xml:id="m.j3.a1672.m05n.s088" corresp="#o.j3.a1672.m05n.s088">Introduction d'une autre tourière à la place de Mademoiselle de Veillac.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s089" corresp="#o.j3.a1672.m05n.s089">2 septembre 1666 : petit acte contenant la déclaration faite par le sieur Soupiche du motif qui l'avait obligé à refuser les sacrements à ma sœur Françoise-Ludgarde.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s090" corresp="#o.j3.a1672.m05n.s090">28 octobre 1666 : procès-verbal de ce qui se passa à la mort de cette sœur.</s>
+<s xml:id="m.j3.a1672.m05n.s091" corresp="#o.j3.a1672.m05n.s091">Ignorance signalée du sieur Soupiche dans la conduite qu'il tint à l'égard de ma sœur Michelle-Mélanie, qui était fort malade, et ce qu'il dit à une autre sœur converse à qui il donna les sacrements.</s>
+<s xml:id="m.j3.a1672.m05n.s092" corresp="#o.j3.a1672.m05n.s092">Ordre donné à Monsieur le vicaire de Saint-Médard par Monsieur de La Brunetière de se faire accompagner d'un des ecclésiastiques de la maison quand il entrerait pour les malades, etc.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s093" corresp="#o.j3.a1672.m05n.s093">26 décembre 1666 : procès-verbal touchant la mort et l'enterrement de ma sœur Antoinette de Saint-Augustin.</s>
+<s xml:id="m.j3.a1672.m05n.s094" corresp="#o.j3.a1672.m05n.s094">Enterrement de ma sœur Michelle-Mélanie par Monsieur du Sauget, qui fit toutes les cérémonies accoutumées, à ceci près qu'il ne voulut rien chanter.</s>
+<s xml:id="m.j3.a1672.m05n.s095" corresp="#o.j3.a1672.m05n.s095">Refus de faire les cérémonies aux trois messes de Noël.</s></item>
+<item><pb n="306v"/><s xml:id="m.j3.a1672.m05n.s096" corresp="#o.j3.a1672.m05n.s096">30 mars 1667 : déclaration signée de nos mères et donnée à Monsieur Hilaire en arrêtant ses comptes de l'année précédente 1666, depuis le partage du bien, portant que par cet arrêté elles n'avaient prétendu autre chose que le décharger, mais qu'elles persistaient toujours comme appelantes, etc.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s097" corresp="#o.j3.a1672.m05n.s097">30 juin 1667 : procès-verbal de la mort de ma sœur Catherine de Saint-Paul, qui fut enterrée, comme les trois autres, sans cérémonies ecclésiastiques.</s>
+<s xml:id="m.j3.a1672.m05n.s098" corresp="#o.j3.a1672.m05n.s098">Établissement d'un exempt et de quatre archers du grand prévôt à la place des gardes du corps.</s>
+<s xml:id="m.j3.a1672.m05n.s099" corresp="#o.j3.a1672.m05n.s099">Violence faite par eux pour ouvrir les portes de notre jardin.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s100" corresp="#o.j3.a1672.m05n.s100">11 juin 1668 : acte d'opposition adressé à sœur Dorothée contre sa prétendue nomination à l'abbaye, et envoyé à elle-même dans les hardes de ma sœur Marie-Thérèse, avec une lettre adressée aux autres sœurs restées à Paris.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s101" corresp="#o.j3.a1672.m05n.s101">24 août 1668 : protestation secrète, dressée et signée en même temps que la requête qui devait être présentée à Monsieur l'Archevêque pour la translation dans le diocèse de Sens, par laquelle il est déclaré que c'est sans préjudice de nos droits et prétentions, etc.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s102" corresp="#o.j3.a1672.m05n.s102">24 septembre 1668 : procuration pour s'opposer, tant à Rome que partout ailleurs, à toutes les entreprises de sœur Dorothée, et même à l'obtention de ses bulles, etc.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s103" corresp="#o.j3.a1672.m05n.s103">24 septembre 1668 : procuration particulière de la mère Agnès pour poursuivre en son nom, si besoin était, lesdites oppositions.</s></item>
+<item><pb n="307r"/><s xml:id="m.j3.a1672.m05n.s104" corresp="#o.j3.a1672.m05n.s104">4 avril 1669 : nouvelle procuration passée à Monsieur Hilaire, après les bulles de sœur Dorothée, pour s'opposer à Rome à l'expédition de celles qu'elle pourrait demander pour permuter, comme on disait qu'elle en avait le dessein, son titre d'abbesse de Port-Royal avec quelque autre, etc.</s>
+<s xml:id="m.j3.a1672.m05n.s105" corresp="#o.j3.a1672.m05n.s105">Comme aussi à la division qui pourrait être faite de nos deux maisons de Paris et des Champs, au partage des biens, ou à l'érection d'un nouveau titre dans l'une ou l'autre des deux maisons, etc.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s106" corresp="#o.j3.a1672.m05n.s106">24 avril 1669 : protestation et opposition nouvelle de la communauté, sur l'avis donné qu'on allait travailler incessamment au partage du bien et à la séparation des deux maisons.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s107" corresp="#o.j3.a1672.m05n.s107">8 juin 1669 : confirmation de l'acte précédent.</s>
+<s xml:id="m.j3.a1672.m05n.s108" corresp="#o.j3.a1672.m05n.s108">Réitération des oppositions qu'il contient, faites par avance sur ce qui avait été prévu, et dont l'exécution venait de nous être signifiée la veille, 7 juin, par un arrêt du Conseil daté du 13 mai précédent, portant séparation et division de nos deux monastères, dont l'un, à savoir celui de Paris, serait à la nomination du roi, et celui-ci des Champs conserverait l'élection triennale, etc.</s>
+<s xml:id="m.j3.a1672.m05n.s109" corresp="#o.j3.a1672.m05n.s109">Et de plus le partage et la séparation entière des biens de l'abbaye, un tiers demeurant à la maison de Paris et les deux autres tiers à celle-ci, où se trouve le plus grand nombre des religieuses.</s></item>
+<item><pb n="307v"/><s xml:id="m.j3.a1672.m05n.s110" corresp="#o.j3.a1672.m05n.s110">28 juin 1669 : révocation de l'acte ou procuration passée au sieur Hilaire le 4 avril ; révocation à laquelle on obligea la communauté, sur l'avis donné par Monsieur de Lionne qu'à moins de s'en désister on s'attirerait la colère du roi.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s111" corresp="#o.j3.a1672.m05n.s111">28 juin 1669 : protestations secrètes, faites l'une avant et l'autre après ce désistement, pour déclarer que c'était la pure nécessité et la contrainte qui y avaient fait résoudre, et que l'on ne prétendait point qu'il pût nuire ni porter préjudice, etc.</s></item>
+<item><s xml:id="m.j3.a1672.m05n.s112" corresp="#o.j3.a1672.m05n.s112">4 mai 1672 : protestation contre les bulles obtenues de Rome par sœur Dorothée pour confirmer le partage du bien et la séparation des deux maisons.</s>
+<s xml:id="m.j3.a1672.m05n.s113" corresp="#o.j3.a1672.m05n.s113">Cet acte a été reconnu par deux notaires du Châtelet.</s>
+<pb n="308r"/></item>
+</list>
+<p type="piece"><s xml:id="m.j3.a1672.m05n.s114" corresp="#o.j3.a1672.m05n.s114">Mademoiselle de Boisguilbert n'ose manifester en ce moment son respect pour Monsieur l'abbé des Essarts que par ce petit papier.</s></p>
+<list>
+<item><s xml:id="m.j3.a1672.m05n.s115" corresp="#o.j3.a1672.m05n.s115">Le 24 décembre 1762.</s></item>
+</list>
+<p type="piece"><s xml:id="m.j3.a1672.m05n.s116" corresp="#o.j3.a1672.m05n.s116">Il faut s'informer de la part de Monsieur l'abbé des Essarts si le journal manuscrit de Port-Royal in-quarto n'a pas été emprunté à Madame de Pontvieux ou à Madame de Crèvecœur, ou chez Monsieur le prince de Tingry, leur héritier, et savoir s'ils le réclament ou s'ils veulent le laisser avec la collection donnée à Saint-Germain par ledit Monsieur des Essarts.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

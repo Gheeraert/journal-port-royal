@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1693.m07">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : juillet 1693 : maladie de ma sœur Euphémie (fol. 340r–340r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1693.m07">
+<pb n="340r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f727.item"/>
+<head><s xml:id="o.j6.a1693.m07.s001"><lb n="1"/>Juillet</s></head>
+<p><s xml:id="o.j6.a1693.m07.s002"><lb n="2"/>Le Mecredy 22. Apres la premiere Messe <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner donna les <choice><abbr>S.S.</abbr><expan>Saints Sacremens</expan></choice> a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Euphemie qui etoit fort malade de fieure auec vn mal de gorge que l'on craignoit estre esquilancie</s></p>
+<p><s xml:id="o.j6.a1693.m07.s003"><lb n="3"/>Le Jeudy 23.e Apres Complies <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner luy dit les prieres parce que l'on craignoit qu'elle ne passa pas la nuit.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1693.m07">
+<pb n="340r"/>
+<head><s xml:id="m.j6.a1693.m07.s001" corresp="#o.j6.a1693.m07.s001">Juillet.</s></head>
+<p><s xml:id="m.j6.a1693.m07.s002" corresp="#o.j6.a1693.m07.s002">Le mercredi 22, après la première messe, M. Marignier donna les saints sacrements à ma sœur Euphémie, qui était fort malade de fièvre, avec un mal de gorge qu'on craignait être une esquinancie.</s></p>
+<p><s xml:id="m.j6.a1693.m07.s003" corresp="#o.j6.a1693.m07.s003">Le jeudi 23, après complies, M. Marignier lui dit les prières, parce qu'on craignait qu'elle ne passât pas la nuit.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j1.annexe1">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. I : Acte de visite de M. le doyen (juillet-août 1661) (fol. 70v–71v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17774</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b9063803w</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j1.annexe1">
+<pb n="70v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f77.item"/>
+<head><s xml:id="o.j1.annexe1.s001"><lb n="1"/>Acte de Visite de <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> Le Doyen.</s></head>
+<p><s xml:id="o.j1.annexe1.s002"><lb n="2"/>Au nom du Pere, et du fils, et du <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Esprit.</s>
+<s xml:id="o.j1.annexe1.s003">Nous Jean Bapt<supplied reason="reliure">iste</supplied>
+<lb n="3"/>de Contes Prestre Doyen de l'Eglise Metropolitaine de Paris con<choice><abbr>s<hi rend="sup">r</hi></abbr><expan>seiller</expan></choice>
+<lb n="4"/><choice><abbr>ord<hi rend="sup">re</hi></abbr><expan>ordinaire</expan></choice> du Roy en ses <choice><abbr>cons<hi rend="sup">ls</hi></abbr><expan>conseils</expan></choice> et Vicaire <choice><abbr>g<hi rend="sup">nal</hi></abbr><expan>general</expan></choice> de <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> L'<choice><abbr>Em<hi rend="sup">me</hi></abbr><expan>Eminentissime</expan></choice> et Re<lb n="5" break="no"/><choice><abbr>ver<hi rend="sup">me</hi></abbr><expan>verendissime</expan></choice> <choice><abbr>Card.</abbr><expan>Cardinal</expan></choice> de Retz <choice><abbr>Archev.</abbr><expan>Archevesque</expan></choice> de Paris, assisté de <choice><abbr>M<hi rend="sup">e</hi></abbr><expan>Maistre</expan></choice> Louis
+<lb n="6"/>Bail Prestre Docteur en <choice><abbr>Theol.</abbr><expan>Theologie</expan></choice> et Visiteur par nous nommé des
+<lb n="7"/>deux Monasteres du <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> du <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> <choice><abbr>Sacrem<hi rend="sup">t</hi></abbr><expan>Sacrement</expan></choice> avons commencé la
+<lb n="8"/>Visite de celui de Paris le 12^e jour de juillet 1661. où aprés la
+<lb n="9"/><choice><abbr>celebra<hi rend="sup">on</hi></abbr><expan>celebration</expan></choice> de la Messe du <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Esprit avons visité le <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> <choice><abbr>Sacrem<hi rend="sup">t</hi></abbr><expan>Sacrement</expan></choice>
+<lb n="10"/>de l'autel, et estant venus au <choice><abbr>Chap.</abbr><expan>Chapitre</expan></choice> dud. Monastere auroient
+<lb n="11"/>comparües pardevant <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Abbesse et soix^te <choice><abbr>Relig<hi rend="sup">ses</hi></abbr><expan>Religieuses</expan></choice> du
+<lb n="12"/>Choeur, 5. novices du Choeur, et 17. Sœurs converses, ausquel<lb n="13" break="no"/>les assemblées audit Chapitre <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> aurions fait entendre le sujet
+<lb n="14"/>de notre visite, et icelles exhortées de nous dire <choice><abbr>sincerem<hi rend="sup">t</hi></abbr><expan>sincerement</expan></choice> et en
+<lb n="15"/>verité ce qui estoit de l'estat dudit Monastere tant au spi<lb n="16" break="no"/>rituel qu'au temporel afin d'y pourvoir ainsi qu'il apparti<lb n="17" break="no"/>endroit par raison.</s>
+<s xml:id="o.j1.annexe1.s004">Lesquelles <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> auroient promis de faire
+<lb n="18"/>en leur conscience, et donné un Catalogue desdites <choice><abbr>R<hi rend="sup">ses</hi></abbr><expan>Religieuses</expan></choice> professes,
+<lb n="19"/>Novices, et converses :</s>
+<s xml:id="o.j1.annexe1.s005">Lesquelles ensuite <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> avons toutes entendües
+<lb n="20"/>en un parloir dud. Monastere durant plusieurs jours ; et ensuite
+<lb n="21"/>Avons entré dans la cloture dudit Monastere de Paris icelle
+<lb n="22"/>visitée avec tous les lieux reguliers qui en dependent.</s></p>
+<p><s xml:id="o.j1.annexe1.s006"><lb n="23"/>Et le 22. du mois d'Aoust de la même année nous <choice><abbr>so<hi rend="sup">es</hi></abbr><expan>sommes</expan></choice> transpor<lb n="24" break="no"/>tez aud. Monastere du <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> des champs pour y <choice><abbr>f.</abbr><expan>faire</expan></choice> aussi la visite
+<lb n="25"/>où estant aprés avoir <choice><abbr>pareillem<hi rend="sup">t</hi></abbr><expan>pareillement</expan></choice> visité le <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> <choice><abbr>Sacrem<hi rend="sup">t</hi></abbr><expan>Sacrement</expan></choice> de l'autel
+<lb n="26"/>à l'issüe de la messe du <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Esprit seroient comparües pardevant
+<lb n="27"/><choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> à la grande grille du Choeur dud. Monastere la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Prieure
+<lb n="28"/>et les autres <choice><abbr>R<hi rend="sup">ses</hi></abbr><expan>Religieuses</expan></choice> professes du Chœur, une novice du Chœur, et
+<lb n="29"/>quelques Sœurs Converses, lesquelles <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> aurions exhortées comme
+<lb n="30"/>celles du Monastere de Paris, et ensuite icelles entendües et exa<lb n="31" break="no"/>minées en un parloir dudit Monastere des champs suivant
+<lb n="32"/>le Catalogue qui <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> avoit esté donné par lad. <choice><abbr>M.</abbr><expan>Mere</expan></choice> prieure contenant
+<lb n="33"/>les noms de 29. <choice><abbr>R<hi rend="sup">ses</hi></abbr><expan>Religieuses</expan></choice> professes du Chœur, d'une Novice, et de
+<lb n="34"/>huit Sœurs converses, et aprés ledit examen serions entrez dans
+<lb n="35"/>la clôture dud. Monastere et visité les lieux reguliers, et la
+<lb n="36"/>dite Clôture, et ayant oüi, leu, et examiné les dits et <choice><abbr>dispo<hi rend="sup">ons</hi></abbr><expan>dispositions</expan></choice>
+<fw type="catch" place="bottom">de la Mere</fw><pb n="71r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f77.item"/><fw type="folio" place="top-right">71.</fw><lb n="1"/>de la Mere
+<lb n="2"/>Religieuses de l'un et de l'autre desd. Monasteres, tout meurement
+<lb n="3"/>consideré avons ordonné ce qui ensuit.</s></p>
+<list>
+<item><s xml:id="o.j1.annexe1.s007"><lb n="4"/>1° Nous confirmons toutes <choice><abbr>constitu<hi rend="sup">ons</hi></abbr><expan>constitutions</expan></choice> et <choice><abbr>ordon<hi rend="sup">ces</hi></abbr><expan>ordonnances</expan></choice> données aux <choice><abbr>R<hi rend="sup">ses</hi></abbr><expan>Religieuses</expan></choice>
+<lb n="5"/>desd. Monasteres en la precedente Visite faite l'année 1657. le troisi<lb n="6" break="no"/>eme de Decembre et notament ce qui regarde la reception des filles
+<lb n="7"/>pour estre <choice><abbr>R<hi rend="sup">ses</hi></abbr><expan>Religieuses</expan></choice> en ce que le nombre en soit moderé, et que la maison
+<lb n="8"/>ne soit chargée pardessus ses facultez, et pour les autres raisons
+<lb n="9"/>contenües en ladite visite.</s></item>
+<item><s xml:id="o.j1.annexe1.s008"><lb n="10"/>2° Nous ordonnons que du moins une fois l'an il se fera d'un
+<lb n="11"/>Confesseur <choice><abbr>extraord<hi rend="sup">re</hi></abbr><expan>extraordinaire</expan></choice> qui sera envoyé de la part de <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> de Paris,
+<lb n="12"/>ou de ceux qui auront pouvoir de lui sur le <choice><abbr>gouvernem<hi rend="sup">t</hi></abbr><expan>gouvernement</expan></choice> de cette
+<lb n="13"/>maison auxquels toutes les <choice><abbr>R<hi rend="sup">ses</hi></abbr><expan>Religieuses</expan></choice> des 2. Monasteres seront tenües de se
+<lb n="14"/>presenter soit pour s'accuser de leurs pechez si elles pensent en avoir
+<lb n="15"/>besoin, soit pour lui demander <choice><abbr>simplem<hi rend="sup">t</hi></abbr><expan>simplement</expan></choice> la benediction, le confesseur
+<lb n="16"/><choice><abbr>ord<hi rend="sup">re</hi></abbr><expan>ordinaire</expan></choice> cessant alors sa fonction :</s>
+<s xml:id="o.j1.annexe1.s009">Et pour les malades elles demanderont
+<lb n="17"/><add place="above">Confesseur <choice><abbr>extraord<hi rend="sup">re</hi></abbr><expan>extraordinaire</expan></choice> en ce tems là si elles</add>
+<lb n="18"/>le veulent, et lui sera donné entrée à l'infirmerie y observant ce qui
+<lb n="19"/>est ordonné dans les constitutions, et ce qui a coutume d'estre observé
+<lb n="20"/>pour les entrées du confesseur.</s></item>
+<item><s xml:id="o.j1.annexe1.s010"><lb n="21"/>3° Aucun contract pour lequel la maison demeurera obligée au
+<lb n="22"/><choice><abbr>payem<hi rend="sup">t</hi></abbr><expan>payement</expan></choice> de quelques rentes, ou par lequel se feroit <choice><abbr>aliena<hi rend="sup">on</hi></abbr><expan>alienation</expan></choice> ou en<lb n="23" break="no"/><choice><abbr>gagem<hi rend="sup">t</hi></abbr><expan>gagement</expan></choice> de quelque fonds d'heritage ou autres revenus ne sera point
+<lb n="24"/>passé sans la permission de <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> L'<choice><abbr>Eminentiss<hi rend="sup">me</hi></abbr><expan>Eminentissime</expan></choice> <choice><abbr>Card.</abbr><expan>Cardinal</expan></choice> de Retz
+<lb n="25"/><choice><abbr>Archev.</abbr><expan>Archevesque</expan></choice> de Paris ou de <choice><abbr>M<hi rend="sup">rs</hi></abbr><expan>Messieurs</expan></choice> les grands Vicaires.</s></item>
+<item><s xml:id="o.j1.annexe1.s011"><lb n="26"/>4° Si <choice><abbr>pareillem<hi rend="sup">t</hi></abbr><expan>pareillement</expan></choice> des personnes seculieres veulent <choice><abbr>f.</abbr><expan>faire</expan></choice> quelque <choice><abbr>bastim<hi rend="sup">t</hi></abbr><expan>bastiment</expan></choice>
+<lb n="27"/>de nouveau dans le fonds desd. Monasteres, ou habiter ceux qui
+<lb n="28"/>sont dejà edifiez dans les premieres cours, il en sera communi<lb n="29" break="no"/>qué à <choice><abbr>Mond.</abbr><expan>Monditseigneur</expan></choice> <choice><abbr>Seig<hi rend="sup">r</hi></abbr><expan>Seigneur</expan></choice> L'<choice><abbr>Archev.</abbr><expan>Archevesque</expan></choice> ou à ses <choice><abbr>g.</abbr><expan>grands</expan></choice> vicaires.</s></item>
+<item><s xml:id="o.j1.annexe1.s012"><lb n="30"/>5° Pour pourvoir à ce qu'aucun Livre sous pretexte de pieté
+<lb n="31"/>ne soit lu qui enseigne ou insinüe les erreurs condamnées de
+<lb n="32"/>notre <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Pere le Pape en ces derniers tems sera dressé par nous
+<lb n="33"/>un Catalogue de certains livres lesquels elles se garderont d'avoir
+<lb n="34"/>ni retenir, et desquels l'abbesse ne permettra la lecture aux <choice><abbr>R<hi rend="sup">ses</hi></abbr><expan>Religieuses</expan></choice>
+<lb n="35"/>ni aux pensionnaires, lequel Catalogue <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> lui mettrons entre
+<lb n="36"/>les mains dans quelques jours.</s></item>
+<item><s xml:id="o.j1.annexe1.s013"><lb n="37"/>6° Ayant trouvé par la visite cette maison en un estat requis
+<pb n="71v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f78.item"/><lb n="1"/>et bien ordonné, une exacte observance des vœux, des regles et des con<lb n="2" break="no"/>stitutions, une grande union et charité entre les Sœurs, et la frequenta<supplied reason="reliure">tion</supplied>
+<lb n="3"/>des <choice><abbr>Sacrem<hi rend="sup">s</hi></abbr><expan>Sacremens</expan></choice> digne d'<choice><abbr>approba<hi rend="sup">on</hi></abbr><expan>approbation</expan></choice>, avec une soumission düe à notre
+<lb n="4"/><choice><abbr>S. P.</abbr><expan>Saint Pere</expan></choice> le Pape et à tous ses decrets par une foy ortodoxe et une obeïs<lb n="5" break="no"/>sance legitime qu'elles <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> ont temoigné luy avoir, n'ayant rien
+<lb n="6"/>reconnu en l'un et l'autre monastere qui soit contraire à lad. foy
+<lb n="7"/>ortodoxe, et à la doctrine de l'Eglise <choice><abbr>Cath.</abbr><expan>Catholique</expan></choice> <choice><abbr>Ap.</abbr><expan>Apostolique</expan></choice> et <choice><abbr>Rom.</abbr><expan>Romaine</expan></choice> ny aux
+<lb n="8"/>bonnes mœurs, mais plustost une grande simplicité sans cu<lb n="9" break="no"/>riosité dans les questions des controverses dont elles ne s'entretiennent
+<lb n="10"/>pas les superieures ayant eu soin de les en empescher.</s>
+<s xml:id="o.j1.annexe1.s014">Nous les ex<lb n="11" break="no"/>hortons toutes par les entrailles de <choice><abbr>N.S.J.C.</abbr><expan>Nostre Seigneur Jesus Christ</expan></choice> d'y perseverer consta<lb n="12" break="no"/>ment, et la Mere Abbesse d'y tenir la main.</s></item>
+<item><s xml:id="o.j1.annexe1.s015"><lb n="13"/>7° Les <choice><abbr>p<hi rend="sup">ntes</hi></abbr><expan>presentes</expan></choice> <choice><abbr>ordon<hi rend="sup">ces</hi></abbr><expan>ordonnances</expan></choice> avec celles de la precedente visite cy dessus
+<lb n="14"/>par <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> confirmées seront leües 4. fois l'année aux 4. tems.</s>
+<s xml:id="o.j1.annexe1.s016">Fait à
+<lb n="15"/>Paris audit Monastere de <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> ce <choice><abbr>2<hi rend="sup">e</hi></abbr><expan>deuxieme</expan></choice> <del rend="strikethrough">juillet</del> jour de
+<lb n="16"/>septembre 1661. et en même tems délivré à ladite <choice><abbr>M.</abbr><expan>Mere</expan></choice> Abbesse.</s>
+<s xml:id="o.j1.annexe1.s017"><lb n="17"/>Ainsi signé de Contes et Bail avec parafes.</s></item>
+</list>
+<p><s xml:id="o.j1.annexe1.s018"><lb n="18"/>Collationé à l'original, ce fait rendu par les Nottaires gardes
+<lb n="19"/>Notes au <choice><abbr>Ch<hi rend="sup">let</hi></abbr><expan>Chastelet</expan></choice> de Paris soussignez.</s>
+<s xml:id="o.j1.annexe1.s019">l'an mil six cens <choice><abbr>soix<hi rend="sup">te</hi></abbr><expan>soixante</expan></choice>
+<lb n="20"/>quatre Le <choice><abbr>7<hi rend="sup">e</hi></abbr><expan>septieme</expan></choice> jour d'Aoust.</s></p>
+<p><s xml:id="o.j1.annexe1.s020"><lb n="21"/>Simonet. Gallois.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j1.annexe1">
+<pb n="70v"/>
+<head><s xml:id="m.j1.annexe1.s001" corresp="#o.j1.annexe1.s001">Acte de visite de M. le doyen.</s></head>
+<p><s xml:id="m.j1.annexe1.s002" corresp="#o.j1.annexe1.s002">Au nom du Père, et du Fils, et du Saint-Esprit.</s>
+<s xml:id="m.j1.annexe1.s003" corresp="#o.j1.annexe1.s003">Nous, Jean-Baptiste de Contes, prêtre, doyen de l'Église métropolitaine de Paris, conseiller ordinaire du roi en ses conseils, et vicaire général de Mgr l'éminentissime et révérendissime cardinal de Retz, archevêque de Paris, assisté de maître Louis Bail, prêtre, docteur en théologie, et visiteur par nous nommé des deux monastères de Port-Royal du Saint-Sacrement, avons commencé la visite de celui de Paris le 12e jour de juillet 1661 ; où, après la célébration de la messe du Saint-Esprit, avons visité le saint sacrement de l'autel ; et étant venus au chapitre dudit monastère, auraient comparu par-devant nous la Mère abbesse et soixante religieuses du chœur, cinq novices du chœur et dix-sept sœurs converses ; auxquelles, assemblées audit chapitre, nous aurions fait entendre le sujet de notre visite, et icelles exhortées à nous dire sincèrement et en vérité ce qui était de l'état dudit monastère, tant au spirituel qu'au temporel, afin d'y pourvoir ainsi qu'il appartiendrait par raison.</s>
+<s xml:id="m.j1.annexe1.s004" corresp="#o.j1.annexe1.s004">Ce qu'elles nous auraient promis de faire en leur conscience, et donné un catalogue desdites religieuses professes, novices et converses.</s>
+<s xml:id="m.j1.annexe1.s005" corresp="#o.j1.annexe1.s005">Lesquelles ensuite nous avons toutes entendues en un parloir dudit monastère durant plusieurs jours ; et ensuite avons entré dans la clôture dudit monastère de Paris, et icelle visitée avec tous les lieux réguliers qui en dépendent.</s></p>
+<p><pb n="71r"/><s xml:id="m.j1.annexe1.s006" corresp="#o.j1.annexe1.s006">Et le 22 du mois d'août de la même année, nous nous sommes transportés audit monastère de Port-Royal des Champs pour y faire aussi la visite ; où étant, après avoir pareillement visité le saint sacrement de l'autel, à l'issue de la messe du Saint-Esprit, seraient comparues par-devant nous, à la grande grille du chœur dudit monastère, la Mère prieure et les autres religieuses professes du chœur, une novice du chœur et quelques sœurs converses ; lesquelles nous aurions exhortées comme celles du monastère de Paris, et ensuite icelles entendues et examinées en un parloir dudit monastère des Champs, suivant le catalogue qui nous avait été donné par ladite Mère prieure, contenant les noms de vingt-neuf religieuses professes du chœur, d'une novice et de huit sœurs converses ; et après ledit examen serions entrés dans la clôture dudit monastère et visité les lieux réguliers et ladite clôture ; et ayant ouï, lu et examiné les dits et dépositions de la Mère [et des] religieuses de l'un et de l'autre desdits monastères, tout mûrement considéré, avons ordonné ce qui ensuit.</s></p>
+<list>
+<item><s xml:id="m.j1.annexe1.s007" corresp="#o.j1.annexe1.s007">1° Nous confirmons toutes constitutions et ordonnances données aux religieuses desdits monastères en la précédente visite, faite l'année 1657 le troisième de décembre, et notamment ce qui regarde la réception des filles pour être religieuses, en ce que le nombre en soit modéré, et que la maison ne soit chargée par-dessus ses facultés, et pour les autres raisons contenues en ladite visite.</s></item>
+<item><s xml:id="m.j1.annexe1.s008" corresp="#o.j1.annexe1.s008">2° Nous ordonnons que du moins une fois l'an il se fera [visite] d'un confesseur extraordinaire, qui sera envoyé de la part de Mgr de Paris ou de ceux qui auront pouvoir de lui sur le gouvernement de cette maison, auquel toutes les religieuses des deux monastères seront tenues de se présenter, soit pour s'accuser de leurs péchés si elles pensent en avoir besoin, soit pour lui demander simplement la bénédiction, le confesseur ordinaire cessant alors sa fonction.</s>
+<s xml:id="m.j1.annexe1.s009" corresp="#o.j1.annexe1.s009">Et pour les malades, elles demanderont un confesseur extraordinaire en ce temps-là si elles le veulent, et lui sera donné entrée à l'infirmerie, y observant ce qui est ordonné dans les constitutions et ce qui a coutume d'être observé pour les entrées du confesseur.</s></item>
+<item><s xml:id="m.j1.annexe1.s010" corresp="#o.j1.annexe1.s010">3° Aucun contrat par lequel la maison demeurera obligée au paiement de quelques rentes, ou par lequel se ferait aliénation ou engagement de quelque fonds d'héritage ou autres revenus, ne sera passé sans la permission de Mgr l'éminentissime cardinal de Retz, archevêque de Paris, ou de MM. les grands vicaires.</s></item>
+<item><s xml:id="m.j1.annexe1.s011" corresp="#o.j1.annexe1.s011">4° Si pareillement des personnes séculières veulent faire quelque bâtiment de nouveau dans le fonds desdits monastères, ou habiter ceux qui sont déjà édifiés dans les premières cours, il en sera communiqué à mondit seigneur l'archevêque ou à ses grands vicaires.</s></item>
+<item><s xml:id="m.j1.annexe1.s012" corresp="#o.j1.annexe1.s012">5° Pour pourvoir à ce qu'aucun livre, sous prétexte de piété, ne soit lu qui enseigne ou insinue les erreurs condamnées par notre Saint-Père le pape en ces derniers temps, sera dressé par nous un catalogue de certains livres, lesquels elles se garderont d'avoir ni retenir, et desquels l'abbesse ne permettra la lecture ni aux religieuses ni aux pensionnaires ; lequel catalogue nous lui mettrons entre les mains dans quelques jours.</s></item>
+<item><pb n="71v"/><s xml:id="m.j1.annexe1.s013" corresp="#o.j1.annexe1.s013">6° Ayant trouvé par la visite cette maison en un état requis et bien ordonné, une exacte observance des vœux, des règles et des constitutions, une grande union et charité entre les sœurs, et la fréquentation des sacrements digne d'approbation, avec une soumission due à notre Saint-Père le pape et à tous ses décrets, par une foi orthodoxe et une obéissance légitime qu'elles nous ont témoigné lui avoir ; n'ayant rien reconnu en l'un et l'autre monastère qui soit contraire à ladite foi orthodoxe et à la doctrine de l'Église catholique, apostolique et romaine, ni aux bonnes mœurs, mais plutôt une grande simplicité, sans curiosité dans les questions des controverses, dont elles ne s'entretiennent pas, les supérieures ayant eu soin de les en empêcher.</s>
+<s xml:id="m.j1.annexe1.s014" corresp="#o.j1.annexe1.s014">Nous les exhortons toutes, par les entrailles de Notre-Seigneur Jésus-Christ, à y persévérer constamment, et la Mère abbesse à y tenir la main.</s></item>
+<item><s xml:id="m.j1.annexe1.s015" corresp="#o.j1.annexe1.s015">7° Les présentes ordonnances, avec celles de la précédente visite ci-dessus par nous confirmées, seront lues quatre fois l'année, aux quatre-temps.</s>
+<s xml:id="m.j1.annexe1.s016" corresp="#o.j1.annexe1.s016">Fait à Paris, audit monastère de Port-Royal, ce deuxième jour de septembre 1661, et en même temps délivré à ladite Mère abbesse.</s>
+<s xml:id="m.j1.annexe1.s017" corresp="#o.j1.annexe1.s017">Ainsi signé : de Contes et Bail, avec paraphes.</s></item>
+</list>
+<p><s xml:id="m.j1.annexe1.s018" corresp="#o.j1.annexe1.s018">Collationné à l'original, ce fait rendu, par les notaires gardes-notes au Châtelet de Paris soussignés,</s>
+<s xml:id="m.j1.annexe1.s019" corresp="#o.j1.annexe1.s019">l'an mil six cent soixante-quatre, le septième jour d'août.</s></p>
+<p><s xml:id="m.j1.annexe1.s020" corresp="#o.j1.annexe1.s020">Simonet. Gallois.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

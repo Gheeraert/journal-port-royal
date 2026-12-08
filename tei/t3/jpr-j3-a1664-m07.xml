@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j3.a1664.m07">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. III : juillet 1664 (fol. 1r–6r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17776</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b525094090</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j3.a1664.m07">
+<pb n="1r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f7.item"/>
+<fw type="folio" place="top-right">1.</fw>
+<head><s xml:id="o.j3.a1664.m07.s001"><lb n="1"/>Recueil De tous les Actes faits Par les Religieuses de P.R.</s></head>
+<head><s xml:id="o.j3.a1664.m07.s002"><lb n="2"/>Depuis le 5. Juillet 1664. Jusqu'au <unclear>4</unclear>.e May 1672.</s></head>
+<head><s xml:id="o.j3.a1664.m07.s003"><lb n="3"/>Premier Acte</s></head>
+<head><s xml:id="o.j3.a1664.m07.s004"><lb n="4"/>Du 5. Juillet 1664.</s></head>
+<p><s xml:id="o.j3.a1664.m07.s005"><lb n="5"/>Aujourd'hui 5. Juillet 1664. nous
+<lb n="6"/>nous sommes assemblées Capitulairement
+<lb n="7"/>pour déliberer de la reponse que nous pourrions
+<lb n="8"/>rendre a Monseigneur nostre Archevêque
+<lb n="9"/>pour satisfaire a l'ordre qu'il nous donna a
+<lb n="10"/>la fin de sa visite le 14.e du mois passé de
+<lb n="11"/>prier Dieu et d'écouter les raisons qu'on nous
+<lb n="12"/>pourroit dire pour nous resoudre les difficultés
+<lb n="13"/>de conscience que nous lui avions témoignées
+<lb n="14"/>avoir a la Signature du Formulaire, afin de
+<lb n="15"/>lui dire nostre derniere resolution dans le terme
+<lb n="16"/>porté par son Ordonnance, qui échoit le 9.e de
+<fw type="catch" place="bottom">ce</fw><pb n="1v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f8.item"/><lb n="1"/>ce present mois de Juillet.</s>
+<s xml:id="o.j3.a1664.m07.s006">Nous nous sommes
+<lb n="2"/>temoignées reciproquement les unes aux autres
+<lb n="3"/>que nous estions entrées dans la disposition <choice><abbr>q</abbr><expan>que</expan></choice>
+<lb n="4"/><choice><abbr>Mgr</abbr><expan>Monseigneur</expan></choice> l'Archevêque avoit exigée de nous qui étoit
+<lb n="5"/>de renoncer à toute préoccupation d'esprit, à
+<lb n="6"/>toutes considerations humaines, et à tout atta<lb n="7" break="no"/>chement à qui que ce soit.</s>
+<s xml:id="o.j3.a1664.m07.s007">Nous nous sommes
+<lb n="8"/>mises devant Dieu autant qu'il nous a été
+<lb n="9"/>possible dans le même depouillement où <choice><abbr>nõ</abbr><expan>nous</expan></choice>
+<lb n="10"/><choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> paroitrons à l'heure de la mort, ne pensant
+<lb n="11"/>qu'à l'etat où nous voudrons être alors, pour
+<lb n="12"/>oser nous presenter avec quelque confiance
+<lb n="13"/>devant son tribunal si redoutable.</s>
+<s xml:id="o.j3.a1664.m07.s008"><choice><abbr>N<hi rend="sup">o</hi></abbr><expan>Nous</expan></choice> avons
+<lb n="14"/>pensé que ce seroit alors la verité qui nous
+<lb n="15"/>accuseroit, ou qui prendroit notre defense, et
+<lb n="16"/>que notre propre conscience devant être
+<lb n="17"/>l'unique temoin de toutes les choses qui nous
+<lb n="18"/>pourroient être reprochées à cette heure
+<lb n="19"/>effroïable, nous ne devions rien faire dans
+<lb n="20"/>l'occasion presente contre le temoignage qu'<lb n="21" break="no"/>elle nous rend de nos devoirs et de nos obli<lb n="22" break="no"/>gations.</s>
+<s xml:id="o.j3.a1664.m07.s009">Nous nous sommes souvenues de
+<lb n="23"/>cet avis de S. Paul; que bienheureux est
+<lb n="24"/>celui qui ne se <choice><abbr>condãne</abbr><expan>condamne</expan></choice> point en ce qu'il em<lb n="25" break="no"/>brasse, et que celui qui mange des viandes
+<lb n="26"/>lors qu'il doute s'il lui est permis d'en man<lb n="27" break="no"/>ger est <choice><abbr>condãné</abbr><expan>condamné</expan></choice>.</s>
+<s xml:id="o.j3.a1664.m07.s010">Et nous avons fait beaucoup
+<lb n="28"/>de reflexions sur les avis que <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> l'Archevêque
+<fw type="catch" place="bottom">a eu</fw><pb n="2r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f9.item"/><fw type="folio" place="top-right">2.</fw><lb n="1"/>a eu la bonté de nous donner en nous ordonnant
+<lb n="2"/>de ne rien faire que de tres sincere, et nous enseig<lb n="3" break="no"/>nant qu'il n'étoit pas permis de signer <choice><abbr>absolum<hi rend="sup">t</hi></abbr><expan>absolument</expan></choice>
+<lb n="4"/>le Formulaire qu'il nous presentoit, si l'on n'avoit
+<lb n="5"/>veritablement dans l'esprit la disposition qu'il
+<lb n="6"/>demandoit tant à l'egard de la foi qu'à l'egard
+<lb n="7"/>des faits qu'il contient.</s>
+<s xml:id="o.j3.a1664.m07.s011">Ensuite examinant nôtre
+<lb n="8"/>disposition sur ces regles, nous nous sommes trou<lb n="9" break="no"/>vées toutes dans une parfaite soumission aux
+<lb n="10"/>Constitutions des Souverains Pontifes en ce
+<lb n="11"/>qui touche la foi, qui est la seule chose qui
+<lb n="12"/>nous puisse regarder.</s>
+<s xml:id="o.j3.a1664.m07.s012">Et pour en assurer <choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice>
+<lb n="13"/>l'Archevêque, nous lui protestons <choice><abbr>coẽ</abbr><expan>comme</expan></choice> nous
+<lb n="14"/>avons deja fait, que nous embrassons sans
+<lb n="15"/>reserve, sans exception, et avec toute sorte de
+<lb n="16"/>sincerité ce que les Souverains Pontifes en
+<lb n="17"/>ont defini dans leurs Constitutions: que <choice><abbr>nõ</abbr><expan>nous</expan></choice>
+<lb n="18"/>n'avons point et que nous n'aurons jamais
+<lb n="19"/>d'autre doctrine que celle de l'Eglise <choice><abbr>Catholiq</abbr><expan>Catholique</expan></choice>,
+<lb n="20"/>Apostolique, et Romaine, et que <choice><abbr>nõ</abbr><expan>nous</expan></choice> sommes
+<lb n="21"/>prêtes de mourir pour la moindre des verités
+<lb n="22"/>qu'elle enseigne à ses Enfans.</s>
+<s xml:id="o.j3.a1664.m07.s013">Et quant aux
+<lb n="23"/>faits qui sont l'unique objet de nôtre peine
+<lb n="24"/>nous avons écouté avec beaucoup de respect
+<lb n="25"/>tout ce que les Ecclesiastiques <choice><abbr>q</abbr><expan>que</expan></choice> <choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Arch.</abbr><expan>l'Archevêque</expan></choice>
+<lb n="26"/>de Paris nous a donnés pour nous en instru<lb n="27" break="no"/>ire, nous ont voulu representer sur ce sujet.</s>
+<s xml:id="o.j3.a1664.m07.s014"><lb n="28"/>Mais après tout ce qu'ils nous ont dit, nous
+<fw type="catch" place="bottom">n'av.</fw><pb n="2v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f10.item"/><lb n="1"/>n'avons pu vaincre la repugnance de nôtre Con<lb n="2" break="no"/>science, qui nous persuade toujours que ne sça<lb n="3" break="no"/>chant point si les heresies <choice><abbr>condãnées</abbr><expan>condamnées</expan></choice> sont dans
+<lb n="4"/>le Livre d'un Evêque catholique que nous sommes
+<lb n="5"/>incapables de lire; nous sommes incapables aussi de
+<lb n="6"/>rendre temoignage par une signature publique de
+<lb n="7"/>ce fait que nous savons être contesté entre les theo<lb n="8" break="no"/>logiens, et dont par nôtre état et nôtre profession
+<lb n="9"/>nous ne sommes point obligées de nous informer.</s>
+<s xml:id="o.j3.a1664.m07.s015"><lb n="10"/>C'est pourquoi la soumission et l'obeissance que nous
+<lb n="11"/>devons, et que nous avons toujours rendue à l'Eglise,
+<lb n="12"/>consistant à regarder ces choses, comme etant audessus
+<lb n="13"/>de nous sans y prendre part et sans blesser en rien
+<lb n="14"/>le respect dû aux Ministres de l'Eglise, <choice><abbr>nõ</abbr><expan>nous</expan></choice> croirions
+<lb n="15"/>non seulement offenser Dieu, mais blesser même
+<lb n="16"/>le respect que nous devons à <choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice> l'Archevêque si
+<lb n="17"/>nous lui dissimulions nôtre disposition, et si
+<lb n="18"/>nous <choice><abbr>nõ</abbr><expan>nous</expan></choice> servions d'aucuns termes qui en mar<lb n="19" break="no"/>quassent une autre que celle que nous lui expo<lb n="20" break="no"/>sons avec toute sorte d'humilité.</s>
+<s xml:id="o.j3.a1664.m07.s016">Ainsi envisa<lb n="21" break="no"/>geant avec un trouble de conscience insurmon<lb n="22" break="no"/>table, cette epreuve extraordinaire qu'il a plû à
+<lb n="23"/><choice><abbr>Mg<hi rend="sup">r.</hi></abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'Arch.</abbr><expan>l'Archevêque</expan></choice> de faire de nôtre obeissance, et
+<lb n="24"/>craignant de lui desobeir en une matiere infini<lb n="25" break="no"/>ment plus importante qui est le <choice><abbr>commandem<hi rend="sup">t.</hi></abbr><expan>commandement</expan></choice>
+<lb n="26"/>qu'il nous a fait apres l'Ecriture, de lui parler
+<lb n="27"/>avec la même sincerité que nous ferions à
+<lb n="28"/>Dieu même; nous nous sommes resolues, et
+<fw type="catch" place="bottom">nous</fw><pb n="3r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f11.item"/><fw type="folio" place="top-right">3.</fw><lb n="1"/>nous nous determinons presentement de nous
+<lb n="2"/>jetter entre les mains de Dieu, et aux pieds de
+<lb n="3"/><choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Arch.</abbr><expan>l'Archevêque</expan></choice> pour ne nous en relever point qu'il
+<lb n="4"/>ne nous ait donné sa benediction.</s>
+<s xml:id="o.j3.a1664.m07.s017"><choice><abbr>N<hi rend="sup">o.</hi></abbr><expan>Nous</expan></choice> implorons
+<lb n="5"/>avec larmes sa charité pastorale.</s>
+<s xml:id="o.j3.a1664.m07.s018">Nous le suppli<lb n="6" break="no"/>ons et nous le conjurons par la misericorde du
+<lb n="7"/>Souverain Pasteur, qui a donné sa vie pour ses
+<lb n="8"/>brebis, qu'il daigne condescendre à l'infirmité
+<lb n="9"/>de celles qu'il lui a commises, et dont il reconoitra
+<lb n="10"/>la docilité et l'obeissance toutes les fois qu'il lui
+<lb n="11"/>plaira de les éprouver en des choses moins extra<lb n="12" break="no"/>ordinaires que celles ci, et conformes à la sainteté
+<lb n="13"/>et à l'humilité de leur vocation, qui les dispense
+<lb n="14"/>de prendre part aux contestations qui <choice><abbr>s'élevẽt</abbr><expan>s'élevent</expan></choice>
+<lb n="15"/>dans l'Eglise, quand elles ne regardent point la
+<lb n="16"/>foi.</s>
+<s xml:id="o.j3.a1664.m07.s019">Elles lui adressent les memes paroles qu'un
+<lb n="17"/>peuple affligé disoit autrefois à un <choice><abbr>S<hi rend="sup">t.</hi></abbr><expan>Saint</expan></choice> Patriar<lb n="18" break="no"/>che qui fut apelé le Sauveur du monde: Notre
+<lb n="19"/>salut est entre vos mains.</s>
+<s xml:id="o.j3.a1664.m07.s020">Jettez sur nous, <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice>,
+<lb n="20"/>un regard de compassion, et nous servirons
+<lb n="21"/>Dieu avec joie.</s>
+<s xml:id="o.j3.a1664.m07.s021">Nous pouvons parler justement
+<lb n="22"/>comme ce peuple, puisque nous sommes reduites
+<lb n="23"/>dans la même extremité où il se trouvoit lors<lb n="24" break="no"/>qu'il parloit ainsi.</s>
+<s xml:id="o.j3.a1664.m07.s022">Nous pouvons assurer qu'<lb n="25" break="no"/>aiant toujours été resolües d'obeir à nos supe<lb n="26" break="no"/>rieurs Ecclesiastiques sans retardement et sans
+<lb n="27"/>reserve en tout ce que la conscience peut permettre,
+<lb n="28"/>nous avons fait par <del rend="strikethrough">par</del> nôtre signature du 28.
+<fw type="catch" place="bottom">Nov.</fw><pb n="3v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f12.item"/><lb n="1"/>Nov. 1661. generalement tout ce que nous <choice><abbr>pouviõs</abbr><expan>pouvions</expan></choice>
+<lb n="2"/>faire sans rien reserver, y aiant rendu un entier
+<lb n="3"/>temoignage de nôtre foi et de nôtre Soumission
+<lb n="4"/>à l'Eglise.</s>
+<s xml:id="o.j3.a1664.m07.s023">Si l'on nous demande quelque chose
+<lb n="5"/>audela, il nous est impossible de le donner; puis<lb n="6" break="no"/>qu'il ne nous reste plus rien que l'innocence de
+<lb n="7"/>nôtre conscience, qui apartient à Dieu seul, et
+<lb n="8"/>dont nous n'avons pas la liberté de disposer.</s>
+<s xml:id="o.j3.a1664.m07.s024"><lb n="9"/>Hors cela nous exposerons tout.</s>
+<s xml:id="o.j3.a1664.m07.s025">Mais <choice><abbr>nõ</abbr><expan>nous</expan></choice> esperons
+<lb n="10"/>que Dieu touchera le cœur de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archeveq</abbr><expan>l'Archevêque</expan></choice>
+<lb n="11"/>qu'il lui fera oublier son autorité de Maître
+<lb n="12"/>pour se souvenir de la bonté de Pere qui lui
+<lb n="13"/>est plus naturelle que la severité dont il nous
+<lb n="14"/>a menacées; laquelle seroit neanmoins tres
+<lb n="15"/>juste si nous refusions à son commandement
+<lb n="16"/>quelque chose qui dependit de nôtre volonté,
+<lb n="17"/>et qui ne nous fut pas impossible par la
+<lb n="18"/>repugnance de nôtre conscience.</s></p>
+<p><s xml:id="o.j3.a1664.m07.s026"><lb n="19"/>Fait en Notre Monastere de <choice><abbr>P. R.</abbr><expan>Port-Royal</expan></choice> de Paris
+<lb n="20"/>ce <unclear>4</unclear>. Juillet 1664.</s>
+<s xml:id="o.j3.a1664.m07.s027">Signé de la Mere Abbesse
+<lb n="21"/>et des Religieuses.</s></p>
+<head><s xml:id="o.j3.a1664.m07.s028"><lb n="22"/>2. Acte</s></head>
+<head><s xml:id="o.j3.a1664.m07.s029"><lb n="23"/>Du 10. Juillet 1664.</s></head>
+<p><s xml:id="o.j3.a1664.m07.s030"><lb n="24"/>NOUS Soussignées promettons une soumis<lb n="25" break="no"/>sion et creance sincere pour la foi: et sur le
+<lb n="26"/>fait, comme nous n'en pouvons avoir aucune
+<lb n="27"/>connoissance par nous mêmes nous n'en
+<lb n="28"/>formons point de jugement, mais nous
+<fw type="catch" place="bottom">dem.</fw><pb n="4r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f13.item"/><fw type="folio" place="top-right">4.</fw><lb n="1"/>demeurons dans le respect et le silence conforme
+<lb n="2"/>à nôtre condition et à nôtre état.</s></p>
+<p><s xml:id="o.j3.a1664.m07.s031"><lb n="3"/>Signé comme le precedent.</s></p>
+<p><s xml:id="o.j3.a1664.m07.s032"><lb n="4"/>Ces deux Actes furent presentez à <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Arch.</abbr><expan>l'Archevêque</expan></choice>
+<lb n="5"/>le 14. suivant.</s>
+<s xml:id="o.j3.a1664.m07.s033">Il ne temoigna pas en être mecon<lb n="6" break="no"/>tent, et il avoua que le premier l'avoit touché, et il
+<lb n="7"/>confirma ce qu'il avoit dit plusieurs fois qu'il
+<lb n="8"/>aimoit les Religieuses, qu'il ne leur feroit point
+<lb n="9"/>de mal par lui même, mais qu'il ne pourroit pas
+<lb n="10"/>empêcher que d'autres ne leur en fissent.</s></p>
+<head><s xml:id="o.j3.a1664.m07.s034"><lb n="11"/>3. Acte</s></head>
+<head><s xml:id="o.j3.a1664.m07.s035"><lb n="12"/>Du 28. Juillet 1664.</s></head>
+<p><s xml:id="o.j3.a1664.m07.s036"><lb n="13"/>Pour bien entendre cet Acte il faut savoir
+<lb n="14"/>quelle en a été l'occasion.</s>
+<s xml:id="o.j3.a1664.m07.s037">Le 9. Juillet <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>
+<lb n="15"/>Chamillard Docteur de Sorbonne donné aux
+<lb n="16"/>Religieuses pour Confesseur par <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice>
+<lb n="17"/>depuis sa visite leur proposa de signer le for<lb n="18" break="no"/>mulaire, en declarant qu'elles le faisoient pour
+<lb n="19"/>temoigner leur Soumission aux Constitutions
+<lb n="20"/>des Papes Innocent X. et Alexandre VII., et la
+<lb n="21"/>principale raison qu'il emploia pour leur faire
+<lb n="22"/>accepter cette proposition fut que d'un côté elles
+<lb n="23"/>ne donneroient point par là de prise sur elles à
+<lb n="24"/>ceux qui leur veulent du mal, et que de l'autre
+<lb n="25"/>cette Signature n'étoit point contraire à leur
+<lb n="26"/>disposition, parce que le mot de soumission se
+<lb n="27"/>pourroit entendre quant au droit d'une soumis<lb n="28" break="no"/>sion de creance, et quant au fait d'une soumission
+<fw type="catch" place="bottom">de</fw><pb n="4v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f14.item"/><lb n="1"/>de respect et de silence.</s>
+<s xml:id="o.j3.a1664.m07.s038">Mais les Religieuses
+<lb n="2"/>repondirent qu'elles desiroient en parlant à
+<lb n="3"/>l'Eglise, que ce qu'elles avoient dans le cœur parut
+<lb n="4"/>sur leurs levres, et qu'il leur étoit impossible de
+<lb n="5"/>dire une chose à dessein qu'elle fut entendüe par
+<lb n="6"/>les autres d'une autre maniere qu'elles ne l'enten<lb n="7" break="no"/>doient elles mêmes, que cela leur paroissoit une
+<lb n="8"/>équivoque.</s>
+<s xml:id="o.j3.a1664.m07.s039">Et que de plus <choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Arch.</abbr><expan>l'Archevêque</expan></choice> leur avoit
+<lb n="9"/>declaré ouvertement en general et en particulier
+<lb n="10"/>qu'il leur demandoit la creance interieure du fait
+<lb n="11"/>et que ceux qui signoient sans l'avoir, faisoient tres
+<lb n="12"/>mal.</s>
+<s xml:id="o.j3.a1664.m07.s040">Et ainsi on ne put alors leur faire accepter
+<lb n="13"/>cette proposition.</s></p>
+<p><s xml:id="o.j3.a1664.m07.s041"><lb n="14"/>Mais quelque tems après <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Chamillard
+<lb n="15"/>la leur fit encore faire par une Dame de grande
+<lb n="16"/>Condition de leurs amies, et ce fut ce qui obligea
+<lb n="17"/>les Religieuses d'y faire la reponse qui suit.</s></p>
+<p><s xml:id="o.j3.a1664.m07.s042"><lb n="18"/>NOUS avons apris d'un Saint et d'un grand
+<lb n="19"/>Pape de quelle sorte nous devons repondre
+<lb n="20"/>lors qu'on nous oblige de declarer que <choice><abbr>nõ</abbr><expan>nous</expan></choice> <choice><abbr>somes</abbr><expan>sommes</expan></choice>
+<lb n="21"/>soumises aux Constitutions des deux derniers
+<lb n="22"/>Papes.</s>
+<s xml:id="o.j3.a1664.m07.s043">C'est Saint Gregoire le Grand dont
+<lb n="23"/>nous savons les paroles par cœur, parceque
+<lb n="24"/>nous les recitons tres souvent dans nôtre office.</s>
+<s xml:id="o.j3.a1664.m07.s044"><lb n="25"/>Il met entre les dispositions qui doivent paroître
+<lb n="26"/>en un Elu, dont il fait un grand denombrement,
+<lb n="27"/>qu'il ne sçait ce que c'est que de repondre avec
+<fw type="catch" place="bottom">duplicit.</fw><pb n="5r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f15.item"/><fw type="folio" place="top-right">5.</fw><lb n="1"/>duplicité lors qu'on l'interroge de quelque chose.</s>
+<s xml:id="o.j3.a1664.m07.s045"><lb n="2"/><hi rend="underline"><foreign xml:lang="la" rend="underline">Et inquisitus, quodlibet eloqui dupliciter ignorat.</foreign></hi></s>
+<s xml:id="o.j3.a1664.m07.s046"><lb n="3"/>S'il faut avoir cette sincerité pour toute sorte de
+<lb n="4"/>personnes, on la doit bien davantage à l'Eglise,
+<lb n="5"/>et à un Superieur, sur tout à son Archevêque.</s></p>
+<p><s xml:id="o.j3.a1664.m07.s047"><lb n="6"/>Or rien n'est plus double que le terme de sou<lb n="7" break="no"/>mission qu'on nous propose, puis qu'on le choisit
+<lb n="8"/>expressement, parce, d'une part, qu'il peut être
+<lb n="9"/>entendu en deux manieres differentes, à l'egard du
+<lb n="10"/>droit et à l'egard des faits contenus dans les Consti<lb n="11" break="no"/>tutions, et que c'est par là qu'on croit qu'il doit sou<lb n="12" break="no"/>lager la peine de conscience que nous avons à signer
+<lb n="13"/>simplement le formulaire; et que d'autre part, il
+<lb n="14"/>peut être pris en un double sens par ceux qui
+<lb n="15"/>veulent et ceux qui ne veulent pas qu'on soit
+<lb n="16"/>obligé de croire interieurement le fait de <choice><abbr>Jansen<hi rend="sup">i.</hi></abbr><expan>Jansenius</expan></choice>
+<lb n="17"/>les uns devant prendre la soumission que nous
+<lb n="18"/>promettrions pour une soumission interieure,
+<lb n="19"/>les autres et nous mêmes ne pouvant l'entendre
+<lb n="20"/>que d'une soumission de respect et de discipline.</s></p>
+<p><s xml:id="o.j3.a1664.m07.s048"><lb n="21"/>S'il y avoit quelque chose qui nous put mettre
+<lb n="22"/>en peine dans une affaire de la nature de celle<lb n="23" break="no"/>ci, ce seroit de savoir si la disposition interieure
+<lb n="24"/>où nous sommes seroit bonne et sûre pour la
+<lb n="25"/>conscience: mais après en être persuadées, comme
+<lb n="26"/>nous le sommes en cette occasion par la grace de
+<lb n="27"/>Dieu, il ne nous reste point de difficulté sur la
+<lb n="28"/>maniere d'expliquer nos sentimens, quand on
+<fw type="catch" place="bottom">nous</fw><pb n="5v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f16.item"/><lb n="1"/>nous oblige de les dire, parce qu'il n'y a rien ce nous
+<lb n="2"/>semble de plus clair, que l'obligation que nous
+<lb n="3"/>avons de parler avec toute sorte de sincerité à ceux
+<lb n="4"/>qui nous tiennent la place de Dieu.</s>
+<s xml:id="o.j3.a1664.m07.s049">Et ainsi tout
+<lb n="5"/>le choix que <choice><abbr>nõ</abbr><expan>nous</expan></choice> voudrions faire des termes, pour nous
+<lb n="6"/>en expliquer, seroit de preferer toujours les plus respec<lb n="7" break="no"/>tueux et en même tems les plus intelligibles, et qui
+<lb n="8"/>font mieux comprendre nôtre pensée.</s>
+<s xml:id="o.j3.a1664.m07.s050">Et nous apre<lb n="9" break="no"/>nons encore cette conduite du même Pape <choice><abbr>S.</abbr><expan>Saint</expan></choice> Gregoire
+<lb n="10"/>au même lieu, où faisant une opposition des maximes
+<lb n="11"/>de la Sagesse du monde et de celles de la sagesse des
+<lb n="12"/>justes: il dit qu'une des regles de cette sagesse
+<lb n="13"/>mondaine est de cacher adroitement sa pensée
+<lb n="14"/>sous des paroles artificieuses, <hi rend="underline"><foreign xml:lang="la" rend="underline">Sensum verbis velare</foreign></hi>;
+<lb n="15"/>et qu'au contraire la regle de la sagesse divine qu'ob<lb n="16" break="no"/>servent les justes est d'exposer clairement leur senti<lb n="17" break="no"/>ment par des paroles sinceres, <hi rend="underline"><foreign xml:lang="la" rend="underline">sensum verbis aperire</foreign></hi>.</s>
+<s xml:id="o.j3.a1664.m07.s051"><lb n="18"/>Et il nous paroit qu'il y a sureté toute entiere à
+<lb n="19"/>suivre l'avis de ce <choice><abbr>g<hi rend="sup">d</hi></abbr><expan>grand</expan></choice> Saint, puisque non <choice><abbr>seulem<hi rend="sup">t.</hi></abbr><expan>seulement</expan></choice>
+<lb n="20"/>c'est un Pape qui parle, mais que de plus il a si
+<lb n="21"/>fort prevû à quoi l'on se pouvoit exposer en <choice><abbr>pratiquãt</abbr><expan>pratiquant</expan></choice>
+<lb n="22"/>cette simplicité Evangelique qu'on ne peut pas
+<lb n="23"/>dire qu'on en soit dispensé par les suites facheuses
+<lb n="24"/>qu'elle pourroit avoir en certaines occasions, puis<lb n="25" break="no"/>qu'il suppose deja d'une part, qu'une vertu si
+<lb n="26"/>pure passera pour une folie veritable <del rend="strikethrough"><gap reason="illisible"/></del> au
+<lb n="27"/>jugement des sages du monde, et qu'il veut de l'au<lb n="28" break="no"/>tre qu'un juste qui agit de la sorte estime comme
+<fw type="catch" place="bottom">un</fw><pb n="6r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f17.item"/><fw type="folio" place="top-right">6.</fw><lb n="1"/>un grand guain l'avantage de souffrir des opprobres
+<lb n="2"/>et des mepris pour la verité, <hi rend="underline"><foreign xml:lang="la" rend="underline">pro veritate lucrum</foreign></hi>
+<lb n="3"/><hi rend="underline"><foreign xml:lang="la" rend="underline">contumelias putare</foreign></hi>; qu'il se prepare sans cesse à la
+<lb n="4"/>patience, et que demeurant ferme dans la justice il
+<lb n="5"/>se rejouisse s'il est si heureux que de souffrir <choice><abbr>quelq</abbr><expan>quelque</expan></choice>
+<lb n="6"/>chose pour sa défense.</s>
+<s xml:id="o.j3.a1664.m07.s052"><hi rend="underline"><foreign xml:lang="la" rend="underline">Mentem semper ad <choice><abbr>patientiã</abbr><expan>patientiam</expan></choice></foreign></hi>
+<lb n="7"/><hi rend="underline"><foreign xml:lang="la" rend="underline">preparat et erectus pro justitia de perceptis contume</foreign></hi><lb n="8" break="no"/><hi rend="underline"><foreign xml:lang="la" rend="underline">liis exultat.</foreign></hi></s></p>
+<p><s xml:id="o.j3.a1664.m07.s053"><lb n="9"/>Voila les regles que nous devons observer, et pour
+<lb n="10"/>l'occasion presente, afin de ne parler qu'avec une
+<lb n="11"/>parfaite sincerité, et pour les suites auxquelles cette
+<lb n="12"/>conduite nous expose, afin de nous disposer à tout
+<lb n="13"/>souffrir, ou avec patience si nôtre charité est encore
+<lb n="14"/>foible, ou avec joie, s'il plait à Dieu d'augmenter
+<lb n="15"/>nôtre amour par l'epreuve de la souffrance, qui est
+<lb n="16"/>le feu qui le purifie et qui lui donne sa derniere
+<lb n="17"/>perfection.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j3.a1664.m07">
+<pb n="1r"/>
+<head><s xml:id="m.j3.a1664.m07.s001" corresp="#o.j3.a1664.m07.s001">Recueil de tous les actes faits par les religieuses de Port-Royal.</s></head>
+<head><s xml:id="m.j3.a1664.m07.s002" corresp="#o.j3.a1664.m07.s002">Depuis le 5 juillet 1664 jusqu'au 4 mai 1672.</s></head>
+<head><s xml:id="m.j3.a1664.m07.s003" corresp="#o.j3.a1664.m07.s003">Premier acte.</s></head>
+<head><s xml:id="m.j3.a1664.m07.s004" corresp="#o.j3.a1664.m07.s004">Du 5 juillet 1664.</s></head>
+<p><pb n="1v"/><s xml:id="m.j3.a1664.m07.s005" corresp="#o.j3.a1664.m07.s005">Aujourd'hui, 5 juillet 1664, nous nous sommes assemblées en chapitre pour délibérer de la réponse que nous pourrions rendre à Monseigneur notre archevêque, afin de satisfaire à l'ordre qu'il nous donna à la fin de sa visite, le 14 du mois passé, de prier Dieu et d'écouter les raisons qu'on pourrait nous dire pour résoudre les difficultés de conscience que nous lui avions dit avoir à signer le Formulaire, et de lui dire notre dernière résolution dans le délai fixé par son ordonnance, qui échoit le 9 de ce présent mois de juillet.</s>
+<s xml:id="m.j3.a1664.m07.s006" corresp="#o.j3.a1664.m07.s006">Nous nous sommes témoigné réciproquement les unes aux autres que nous étions entrées dans la disposition que Monseigneur l'archevêque avait exigée de nous, qui était de renoncer à toute prévention d'esprit, à toutes considérations humaines et à tout attachement à qui que ce soit.</s>
+<s xml:id="m.j3.a1664.m07.s007" corresp="#o.j3.a1664.m07.s007">Nous nous sommes mises devant Dieu, autant qu'il nous a été possible, dans le même dépouillement où nous paraîtrons à l'heure de la mort, ne pensant qu'à l'état où nous voudrons être alors pour oser nous présenter avec quelque confiance devant son tribunal si redoutable.</s>
+<s xml:id="m.j3.a1664.m07.s008" corresp="#o.j3.a1664.m07.s008">Nous avons pensé que ce serait alors la vérité qui nous accuserait ou qui prendrait notre défense, et que, notre propre conscience devant être l'unique témoin de toutes les choses qui pourraient nous être reprochées à cette heure effroyable, nous ne devions rien faire, dans l'occasion présente, contre le témoignage qu'elle nous rend de nos devoirs et de nos obligations.</s>
+<s xml:id="m.j3.a1664.m07.s009" corresp="#o.j3.a1664.m07.s009">Nous nous sommes souvenues de cet avis de saint Paul : bienheureux celui qui ne se condamne point en ce qu'il embrasse, et celui qui mange des viandes alors qu'il doute s'il lui est permis d'en manger est condamné.</s>
+<pb n="2r"/><s xml:id="m.j3.a1664.m07.s010" corresp="#o.j3.a1664.m07.s010">Et nous avons fait beaucoup de réflexions sur les avis que Monsieur l'archevêque a eu la bonté de nous donner, en nous ordonnant de ne rien faire que de très sincère et en nous enseignant qu'il n'était pas permis de signer absolument le Formulaire qu'il nous présentait si l'on n'avait véritablement dans l'esprit la disposition qu'il demandait, tant à l'égard de la foi qu'à l'égard des faits qu'il contient.</s>
+<s xml:id="m.j3.a1664.m07.s011" corresp="#o.j3.a1664.m07.s011">Ensuite, examinant notre disposition sur ces règles, nous nous sommes trouvées toutes dans une parfaite soumission aux constitutions des souverains pontifes en ce qui touche la foi, qui est la seule chose qui puisse nous regarder.</s>
+<s xml:id="m.j3.a1664.m07.s012" corresp="#o.j3.a1664.m07.s012">Et pour en assurer Monsieur l'archevêque, nous lui protestons, comme nous l'avons déjà fait, que nous embrassons sans réserve, sans exception et avec toute sorte de sincérité ce que les souverains pontifes en ont défini dans leurs constitutions, que nous n'avons point et n'aurons jamais d'autre doctrine que celle de l'Église catholique, apostolique et romaine, et que nous sommes prêtes à mourir pour la moindre des vérités qu'elle enseigne à ses enfants.</s>
+<s xml:id="m.j3.a1664.m07.s013" corresp="#o.j3.a1664.m07.s013">Et quant aux faits, qui sont l'unique objet de notre peine, nous avons écouté avec beaucoup de respect tout ce que les ecclésiastiques que Monsieur l'archevêque de Paris nous a donnés pour nous en instruire ont voulu nous représenter sur ce sujet.</s>
+<pb n="2v"/><s xml:id="m.j3.a1664.m07.s014" corresp="#o.j3.a1664.m07.s014">Mais après tout ce qu'ils nous ont dit, nous n'avons pu vaincre la répugnance de notre conscience, qui nous persuade toujours que, ne sachant point si les hérésies condamnées sont dans le livre d'un évêque catholique que nous sommes incapables de lire, nous sommes incapables aussi de rendre témoignage, par une signature publique, de ce fait que nous savons être contesté entre les théologiens et dont, par notre état et notre profession, nous ne sommes point obligées de nous informer.</s>
+<s xml:id="m.j3.a1664.m07.s015" corresp="#o.j3.a1664.m07.s015">C'est pourquoi, la soumission et l'obéissance que nous devons et que nous avons toujours rendues à l'Église consistant à regarder ces choses comme étant au-dessus de nous, sans y prendre part et sans blesser en rien le respect dû aux ministres de l'Église, nous croirions non seulement offenser Dieu, mais blesser même le respect que nous devons à Monsieur l'archevêque, si nous lui dissimulions notre disposition et si nous nous servions de termes qui en marqueraient une autre que celle que nous lui exposons avec toute sorte d'humilité.</s>
+<pb n="3r"/><s xml:id="m.j3.a1664.m07.s016" corresp="#o.j3.a1664.m07.s016">Ainsi, envisageant avec un trouble de conscience insurmontable cette épreuve extraordinaire qu'il a plu à Monseigneur l'archevêque de faire de notre obéissance, et craignant de lui désobéir en une matière infiniment plus importante, qui est le commandement qu'il nous a fait après l'Écriture de lui parler avec la même sincérité que nous le ferions à Dieu même, nous nous sommes résolues, et nous nous déterminons présentement à nous jeter entre les mains de Dieu et aux pieds de Monsieur l'archevêque, pour ne nous en relever point qu'il ne nous ait donné sa bénédiction.</s>
+<s xml:id="m.j3.a1664.m07.s017" corresp="#o.j3.a1664.m07.s017">Nous implorons avec larmes sa charité pastorale.</s>
+<s xml:id="m.j3.a1664.m07.s018" corresp="#o.j3.a1664.m07.s018">Nous le supplions et le conjurons, par la miséricorde du souverain Pasteur qui a donné sa vie pour ses brebis, de daigner condescendre à l'infirmité de celles qu'il lui a confiées, et dont il reconnaîtra la docilité et l'obéissance toutes les fois qu'il lui plaira de les éprouver en des choses moins extraordinaires que celles-ci et conformes à la sainteté et à l'humilité de leur vocation, qui les dispense de prendre part aux contestations qui s'élèvent dans l'Église quand elles ne regardent point la foi.</s>
+<s xml:id="m.j3.a1664.m07.s019" corresp="#o.j3.a1664.m07.s019">Elles lui adressent les mêmes paroles qu'un peuple affligé disait autrefois à un saint patriarche qui fut appelé le sauveur du monde : « Notre salut est entre vos mains.</s>
+<s xml:id="m.j3.a1664.m07.s020" corresp="#o.j3.a1664.m07.s020">Jetez sur nous, Monseigneur, un regard de compassion, et nous servirons Dieu avec joie. »</s>
+<s xml:id="m.j3.a1664.m07.s021" corresp="#o.j3.a1664.m07.s021">Nous pouvons parler justement comme ce peuple, puisque nous sommes réduites à la même extrémité où il se trouvait lorsqu'il parlait ainsi.</s>
+<pb n="3v"/><s xml:id="m.j3.a1664.m07.s022" corresp="#o.j3.a1664.m07.s022">Nous pouvons assurer que, ayant toujours été résolues à obéir à nos supérieurs ecclésiastiques sans retard et sans réserve en tout ce que la conscience peut permettre, nous avons fait, par notre signature du 28 novembre 1661, généralement tout ce que nous pouvions faire sans rien réserver, y ayant rendu un entier témoignage de notre foi et de notre soumission à l'Église.</s>
+<s xml:id="m.j3.a1664.m07.s023" corresp="#o.j3.a1664.m07.s023">Si l'on nous demande quelque chose au-delà, il nous est impossible de le donner, puisqu'il ne nous reste plus rien que l'innocence de notre conscience, qui appartient à Dieu seul et dont nous n'avons pas la liberté de disposer.</s>
+<s xml:id="m.j3.a1664.m07.s024" corresp="#o.j3.a1664.m07.s024">Hors cela, nous exposerons tout.</s>
+<s xml:id="m.j3.a1664.m07.s025" corresp="#o.j3.a1664.m07.s025">Mais nous espérons que Dieu touchera le cœur de Monsieur l'archevêque, qu'il lui fera oublier son autorité de maître pour se souvenir de la bonté de père, qui lui est plus naturelle que la sévérité dont il nous a menacées, laquelle serait néanmoins très juste si nous refusions à son commandement quelque chose qui dépendît de notre volonté et qui ne nous fût pas rendu impossible par la répugnance de notre conscience.</s></p>
+<p><s xml:id="m.j3.a1664.m07.s026" corresp="#o.j3.a1664.m07.s026">Fait en notre monastère de Port-Royal de Paris, ce 4 juillet 1664.</s>
+<s xml:id="m.j3.a1664.m07.s027" corresp="#o.j3.a1664.m07.s027">Signé de la mère abbesse et des religieuses.</s></p>
+<head><s xml:id="m.j3.a1664.m07.s028" corresp="#o.j3.a1664.m07.s028">Deuxième acte.</s></head>
+<head><s xml:id="m.j3.a1664.m07.s029" corresp="#o.j3.a1664.m07.s029">Du 10 juillet 1664.</s></head>
+<p><pb n="4r"/><s xml:id="m.j3.a1664.m07.s030" corresp="#o.j3.a1664.m07.s030">Nous, soussignées, promettons une soumission et une croyance sincères pour la foi ; et sur le fait, comme nous ne pouvons en avoir aucune connaissance par nous-mêmes, nous n'en formons point de jugement, mais nous demeurons dans le respect et le silence conformes à notre condition et à notre état.</s></p>
+<p><s xml:id="m.j3.a1664.m07.s031" corresp="#o.j3.a1664.m07.s031">Signé comme le précédent.</s></p>
+<p><s xml:id="m.j3.a1664.m07.s032" corresp="#o.j3.a1664.m07.s032">Ces deux actes furent présentés à Monsieur l'archevêque le 14 suivant.</s>
+<s xml:id="m.j3.a1664.m07.s033" corresp="#o.j3.a1664.m07.s033">Il ne témoigna pas en être mécontent, et il avoua que le premier l'avait touché ; il confirma ce qu'il avait dit plusieurs fois, qu'il aimait les religieuses, qu'il ne leur ferait point de mal par lui-même, mais qu'il ne pourrait pas empêcher que d'autres ne leur en fissent.</s></p>
+<head><s xml:id="m.j3.a1664.m07.s034" corresp="#o.j3.a1664.m07.s034">Troisième acte.</s></head>
+<head><s xml:id="m.j3.a1664.m07.s035" corresp="#o.j3.a1664.m07.s035">Du 28 juillet 1664.</s></head>
+<p><s xml:id="m.j3.a1664.m07.s036" corresp="#o.j3.a1664.m07.s036">Pour bien entendre cet acte, il faut savoir quelle en a été l'occasion.</s>
+<pb n="4v"/><s xml:id="m.j3.a1664.m07.s037" corresp="#o.j3.a1664.m07.s037">Le 9 juillet, Monsieur Chamillard, docteur de Sorbonne, donné aux religieuses pour confesseur par Monsieur l'archevêque depuis sa visite, leur proposa de signer le Formulaire en déclarant qu'elles le faisaient pour témoigner leur soumission aux constitutions des papes Innocent X et Alexandre VII ; et la principale raison qu'il employa pour leur faire accepter cette proposition fut que, d'un côté, elles ne donneraient point par là de prise sur elles à ceux qui leur veulent du mal, et que, de l'autre, cette signature n'était point contraire à leur disposition, parce que le mot de soumission pourrait s'entendre, quant au droit, d'une soumission de croyance et, quant au fait, d'une soumission de respect et de silence.</s>
+<s xml:id="m.j3.a1664.m07.s038" corresp="#o.j3.a1664.m07.s038">Mais les religieuses répondirent qu'elles désiraient, en parlant à l'Église, que ce qu'elles avaient dans le cœur parût sur leurs lèvres, et qu'il leur était impossible de dire une chose à dessein qu'elle fût entendue par les autres d'une autre manière qu'elles ne l'entendaient elles-mêmes, que cela leur paraissait une équivoque.</s>
+<s xml:id="m.j3.a1664.m07.s039" corresp="#o.j3.a1664.m07.s039">Et que de plus Monsieur l'archevêque leur avait déclaré ouvertement, en général et en particulier, qu'il leur demandait la croyance intérieure du fait, et que ceux qui signaient sans l'avoir faisaient très mal.</s>
+<s xml:id="m.j3.a1664.m07.s040" corresp="#o.j3.a1664.m07.s040">Et ainsi on ne put alors leur faire accepter cette proposition.</s></p>
+<p><s xml:id="m.j3.a1664.m07.s041" corresp="#o.j3.a1664.m07.s041">Mais quelque temps après, M. Chamillard la leur fit encore faire par une dame de grande condition de leurs amies, et ce fut ce qui obligea les religieuses à y faire la réponse qui suit.</s></p>
+<p><s xml:id="m.j3.a1664.m07.s042" corresp="#o.j3.a1664.m07.s042">Nous avons appris d'un saint et d'un grand pape de quelle sorte nous devons répondre lorsqu'on nous oblige à déclarer que nous sommes soumises aux constitutions des deux derniers papes.</s>
+<s xml:id="m.j3.a1664.m07.s043" corresp="#o.j3.a1664.m07.s043">C'est saint Grégoire le Grand, dont nous savons les paroles par cœur parce que nous les récitons très souvent dans notre office.</s>
+<pb n="5r"/><s xml:id="m.j3.a1664.m07.s044" corresp="#o.j3.a1664.m07.s044">Il met, parmi les dispositions qui doivent paraître en un élu et dont il fait un grand dénombrement, qu'il ne sait ce que c'est que de répondre avec duplicité lorsqu'on l'interroge de quelque chose.</s>
+<s xml:id="m.j3.a1664.m07.s045" corresp="#o.j3.a1664.m07.s045">Et inquisitus, quodlibet eloqui dupliciter ignorat.</s>
+<s xml:id="m.j3.a1664.m07.s046" corresp="#o.j3.a1664.m07.s046">S'il faut avoir cette sincérité pour toute sorte de personnes, on la doit bien davantage à l'Église et à un supérieur, surtout à son archevêque.</s></p>
+<p><s xml:id="m.j3.a1664.m07.s047" corresp="#o.j3.a1664.m07.s047">Or rien n'est plus double que le terme de soumission qu'on nous propose, puisqu'on le choisit expressément parce que, d'une part, il peut être entendu de deux manières différentes à l'égard du droit et à l'égard des faits contenus dans les constitutions, et que c'est par là qu'on croit qu'il doit soulager la peine de conscience que nous avons à signer simplement le Formulaire ; et que, d'autre part, il peut être pris en un double sens par ceux qui veulent et par ceux qui ne veulent pas qu'on soit obligé de croire intérieurement le fait de Jansénius, les uns devant prendre la soumission que nous promettrions pour une soumission intérieure, les autres, et nous-mêmes, ne pouvant l'entendre que d'une soumission de respect et de discipline.</s></p>
+<p><pb n="5v"/><s xml:id="m.j3.a1664.m07.s048" corresp="#o.j3.a1664.m07.s048">S'il y avait quelque chose qui pût nous mettre en peine dans une affaire de la nature de celle-ci, ce serait de savoir si la disposition intérieure où nous sommes serait bonne et sûre pour la conscience ; mais après en être persuadées, comme nous le sommes en cette occasion par la grâce de Dieu, il ne nous reste point de difficulté sur la manière d'expliquer nos sentiments, quand on nous oblige à les dire, parce qu'il n'y a rien, ce nous semble, de plus clair que l'obligation que nous avons de parler avec toute sorte de sincérité à ceux qui nous tiennent la place de Dieu.</s>
+<s xml:id="m.j3.a1664.m07.s049" corresp="#o.j3.a1664.m07.s049">Et ainsi tout le choix que nous voudrions faire des termes pour nous en expliquer serait de préférer toujours les plus respectueux et en même temps les plus intelligibles, et ceux qui font le mieux comprendre notre pensée.</s>
+<s xml:id="m.j3.a1664.m07.s050" corresp="#o.j3.a1664.m07.s050">Et nous apprenons encore cette conduite du même pape saint Grégoire, au même endroit où, opposant les maximes de la sagesse du monde à celles de la sagesse des justes, il dit qu'une des règles de cette sagesse mondaine est de cacher adroitement sa pensée sous des paroles artificieuses, sensum verbis velare, et qu'au contraire la règle de la sagesse divine qu'observent les justes est d'exposer clairement leur sentiment par des paroles sincères, sensum verbis aperire.</s>
+<pb n="6r"/><s xml:id="m.j3.a1664.m07.s051" corresp="#o.j3.a1664.m07.s051">Et il nous paraît qu'il y a une sûreté tout entière à suivre l'avis de ce grand saint, puisque non seulement c'est un pape qui parle, mais que de plus il a si bien prévu à quoi l'on pouvait s'exposer en pratiquant cette simplicité évangélique qu'on ne peut pas dire qu'on en soit dispensé par les suites fâcheuses qu'elle pourrait avoir en certaines occasions, puisqu'il suppose déjà, d'une part, qu'une vertu si pure passera pour une véritable folie au jugement des sages du monde, et qu'il veut, de l'autre, qu'un juste qui agit de la sorte estime comme un grand gain l'avantage de souffrir des opprobres et des mépris pour la vérité, pro veritate lucrum contumelias putare ; qu'il se prépare sans cesse à la patience et que, demeurant ferme dans la justice, il se réjouisse s'il est assez heureux pour souffrir quelque chose pour sa défense.</s>
+<s xml:id="m.j3.a1664.m07.s052" corresp="#o.j3.a1664.m07.s052">Mentem semper ad patientiam praeparat et erectus pro justitia de perceptis contumeliis exultat.</s></p>
+<p><s xml:id="m.j3.a1664.m07.s053" corresp="#o.j3.a1664.m07.s053">Voilà les règles que nous devons observer, et pour l'occasion présente, afin de ne parler qu'avec une parfaite sincérité, et pour les suites auxquelles cette conduite nous expose, afin de nous disposer à tout souffrir, ou avec patience si notre charité est encore faible, ou avec joie s'il plaît à Dieu d'augmenter notre amour par l'épreuve de la souffrance, qui est le feu qui le purifie et qui lui donne sa dernière perfection.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

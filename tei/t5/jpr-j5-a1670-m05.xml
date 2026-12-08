@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1670.m05">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : mai 1670 (fol. 94v–97r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1670.m05">
+<pb n="94v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f190.item"/>
+<fw type="head" place="top-right">1670. May</fw>
+<head><s xml:id="o.j5.a1670.m05.s001"><lb n="1"/>May.</s></head>
+<p><s xml:id="o.j5.a1670.m05.s002"><lb n="2"/>Le Jeudy 1.er <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Dessaux envoya de sa part a Port Roy<supplied reason="reliure">al</supplied>
+<lb n="3"/>demander reponce de la lettre que la Mere Agnes avoit écri<supplied reason="reliure">te</supplied>
+<lb n="4"/>a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Flavie.</s></p>
+<p><s xml:id="o.j5.a1670.m05.s003"><lb n="5"/>Le Vendredy 2.d Sur la fin de Tierces l'on appella la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> po<supplied reason="reliure">ur</supplied>
+<lb n="6"/>faire les prieres aupres de Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marie Marthe qui entroit en
+<lb n="7"/>l'agonie.</s>
+<s xml:id="o.j5.a1670.m05.s004">Apres qu'elles furent achevées les Soeurs retournerent <supplied reason="reliure">au</supplied>
+<lb n="8"/>Choeur entendre la grande Messe croyant <del rend="strikethrough">bien</del> en avoir le temp<supplied reason="reliure">s</supplied>
+<lb n="9"/>comme <add place="above">en effet</add> il arriva, Car estant revenues incontinent apre<supplied reason="reliure">s</supplied>
+<lb n="10"/>parce qu'elle tournoit tout a fait a la mort elle ne passa neantmoin<supplied reason="reliure">s</supplied>
+<lb n="11"/>que vers les onze heures, tout le monde y estant encore &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<lb n="12"/>de Boisbuisson aussy.</s></p>
+<p><s xml:id="o.j5.a1670.m05.s005"><lb n="13"/>Apres Vespres on dit Vespres et deux Nocturnes des Morts sans cha<supplied reason="reliure">nter</supplied></s>
+<s xml:id="o.j5.a1670.m05.s006"><lb n="14"/>A l'heure de la lecture de Complies on fit le Convoy A la fin duquel
+<lb n="15"/>on dit le 3.e Nocturne.</s></p>
+<p><s xml:id="o.j5.a1670.m05.s007"><lb n="16"/><note place="margin">Service pour Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marie Marthe</note>Le Samedy 3.me qui estoit le jour de l'Invention de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Croix Apres
+<lb n="17"/>Prime &amp; <foreign xml:lang="la" rend="underline">Pretiosa</foreign> on chanta Laudes &amp; la Messe &amp; puis l'Enterremen<supplied reason="reliure">t</supplied></s></p>
+<p><s xml:id="o.j5.a1670.m05.s008"><lb n="18"/>Le Mardy 6.e Apres Vespres on Chanta Vespres &amp; les 3. Nocturne<supplied reason="reliure">s</supplied>
+<lb n="19"/>des Morts pour Madame l'Abbesse de l'Eau</s></p>
+<p><s xml:id="o.j5.a1670.m05.s009"><lb n="20"/><note place="margin">Service pour Madame l'Abbesse de l'Eau</note>Le Mecredy 7.e Apres Tierces Laudes &amp; la Messe</s></p>
+<p><s xml:id="o.j5.a1670.m05.s010"><lb n="21"/>Le Mecredy 14.e dernier jour des Rogations.</s>
+<s xml:id="o.j5.a1670.m05.s011">La Procession de
+<lb n="22"/>Montigny arriva dans nostre Eglise durant que nous faisions <supplied reason="reliure">la</supplied>
+<lb n="23"/>nostre dans le Jardin.</s>
+<s xml:id="o.j5.a1670.m05.s012">Nous avions neantmoins avancé Prime
+<lb n="24"/>parce que l'on l'attendoit.</s>
+<s xml:id="o.j5.a1670.m05.s013"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé dit la Messe lors que n<supplied reason="reliure">ous</supplied>
+<lb n="25"/>fusmes de retour.</s></p>
+<p><s xml:id="o.j5.a1670.m05.s014"><lb n="26"/>A huit heures &amp; un quart environ celle de Magny arriva l'on <supplied reason="reliure">com=</supplied>
+<lb n="27"/>mença aussy tost Tierces &amp; puis <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé chanta la grande
+<lb n="28"/>Messe.</s>
+<s xml:id="o.j5.a1670.m05.s015">Il n'y en eut point d'autre que ces deux la.</s>
+<pb n="95r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f191.item"/><fw type="head" place="top-right">1670 May</fw><fw type="folio" place="top-right">95</fw></p>
+<p><s xml:id="o.j5.a1670.m05.s016"><lb n="1"/>Le Jeudy 15.e Jour de l'Ascension <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Bourgis chanta la <choice><abbr>g.de</abbr><expan>grande</expan></choice>
+<lb n="2"/>Messe et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de Magny prescha apres l'Adoration estant
+<lb n="3"/>arrivé trop tard pour le faire apres Nones</s></p>
+<p><s xml:id="o.j5.a1670.m05.s017"><lb n="4"/>Le Vendredy 16.e L'on commenca a abbattre le mur qui separoit
+<lb n="5"/>le Cimetiere d'avec le petit Jardin de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Paulin afin de travailler
+<lb n="6"/>au Cloistre dont l'on avoit resolu de faire deux costez.</s></p>
+<p><s xml:id="o.j5.a1670.m05.s018"><lb n="7"/>Le Lundy 19.e L'on commenca a fouiller les fondations.</s></p>
+<p><s xml:id="o.j5.a1670.m05.s019"><lb n="8"/>Le Mecredy 21.e A quatre heures apres Midy <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld benit
+<lb n="9"/>la premiere pierre qui fut mise par la Mere Agnes avec les prieres
+<lb n="10"/>ordinaires toutes nos Meres et quelques unes des Soeurs y estant
+<lb n="11"/>presentes.</s>
+<s xml:id="o.j5.a1670.m05.s020">Ce costé par ou l'on commenca a bastir est celuy qui conduit
+<lb n="12"/>au bastiment des Enfans &amp; aux Infirmeries &amp; il n'y avoit encore
+<lb n="13"/>que les fondations d'un des murs de ce costé la de faits lors que l'on
+<lb n="14"/>mit cette premiere pierre.</s>
+<s xml:id="o.j5.a1670.m05.s021">On a esté obligé de les fouiller de 6 pieds
+<lb n="15"/>pour trouver la terre ferme.</s></p>
+<p><s xml:id="o.j5.a1670.m05.s022"><lb n="16"/><note place="margin"><supplied reason="reliure">Mes</supplied>se de <foreign xml:lang="la" rend="underline">Requiem</foreign> pour <supplied reason="reliure">Ma</supplied> <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Catherine de <choice><abbr>S.</abbr><expan>Saint</expan></choice> <supplied reason="reliure">Paul</supplied> morte l'Année 1667 <supplied reason="reliure">le</supplied> 2.e du Mois de May.</note>Le Vendredy 23.e Nous chantasmes une Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> pour
+<lb n="17"/>Ma Soeur Catherine de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Paul qui est morte l'Année 1667 pendant
+<lb n="18"/>la persecution et pour qui l'on n'en <del rend="strikethrough">&amp;</del> <add place="above">avoit</add> point dit l'Année passée comme
+<lb n="19"/>l'on <del rend="strikethrough">&amp;</del> <add place="above">avoit</add> fait pour les quatre autres qui sont decedées dans le mesme
+<lb n="20"/>temps.</s></p>
+<p><s xml:id="o.j5.a1670.m05.s023"><lb n="21"/>Le Dimanche 25.e Jour de la Pentecoste Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy qui
+<lb n="22"/><del rend="strikethrough">a</del> fit l'Eaubeniste &amp; qui chanta la grande Messe.</s></p>
+<p><s xml:id="o.j5.a1670.m05.s024"><lb n="23"/>Le Mardy de la Pentecoste 27.e du Mois Un quart devant deux
+<lb n="24"/>heures la Procession des freres de la Confrairie du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement
+<lb n="25"/>arriva dans nostre Eglise.</s></p>
+<p><s xml:id="o.j5.a1670.m05.s025"><lb n="26"/>Ce mesme Jour il vint un homme expres de Port Royal de Paris
+<lb n="27"/>apporter a la Mere Agnes une reponce de Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Flavie dont
+<lb n="28"/>voicy la Copie.</s>
+<pb n="95v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f192.item"/><fw type="head" place="top-right">1670. May.</fw></p>
+<head><s xml:id="o.j5.a1670.m05.s026"><lb n="1"/><hi rend="underline">Gloire a Jesus au tres <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement</hi>
+<lb n="2"/>De <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> de Paris Ce 24. May 1670.</s></head>
+<p><s xml:id="o.j5.a1670.m05.s027"><lb n="3"/><hi rend="underline">Ma tres chere Mere</hi>
+<lb n="4"/><hi rend="underline">Comme je suis persuadée que tout ce que vous m'avez écrit da<supplied reason="reliure">ns</supplied></hi>
+<lb n="5"/><hi rend="underline">la lettre que l'on m'a rendue de vostre part vient de l'affection <supplied reason="reliure">que</supplied></hi>
+<lb n="6"/><hi rend="underline">vous avez tousjours eue pour moy je ne puis que je ne vous en <supplied reason="reliure">fasse</supplied></hi>
+<lb n="7"/><hi rend="underline">mes remercimens.</hi></s>
+<s xml:id="o.j5.a1670.m05.s028"><hi rend="underline">Cependant, Ma tres chere Mere, comme je <supplied reason="reliure">voy</supplied></hi>
+<lb n="8"/><hi rend="underline">que la plus part des choses dont elle est remplie ne tendent q<supplied reason="reliure">u'a</supplied></hi>
+<lb n="9"/><hi rend="underline">faire connoistre que vous plaignez beaucoup l'estat ou je suis, e<supplied reason="reliure">t la joie</supplied></hi>
+<lb n="10"/><hi rend="underline">que vous auriez de me voir marcher dans la voye ou malheure<supplied reason="reliure">usement</supplied></hi>
+<lb n="11"/><hi rend="underline">j'ay esté autrefois;</hi> <hi rend="underline">permettez moy de vous dire qu'en cela nou<supplied reason="reliure">s sommes</supplied></hi>
+<lb n="12"/><hi rend="underline">vous et moy d'un sentiment bien different.</hi></s>
+<s xml:id="o.j5.a1670.m05.s029"><hi rend="underline">Car vous devez est<supplied reason="reliure">re</supplied></hi>
+<lb n="13"/><hi rend="underline">persuadée Ma tres chere Mere qu'au milieu des maux <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> pla<supplied reason="reliure">ist a</supplied></hi>
+<lb n="14"/><hi rend="underline">mon Dieu que je souffre pour mes pechez, je n'ay point de consol<supplied reason="reliure">ation</supplied></hi>
+<lb n="15"/><hi rend="underline">plus grande que de penser que j'ay obei sincerement a mes s<supplied reason="reliure">uperieurs</supplied></hi>
+<lb n="16"/><hi rend="underline">legitimes:</hi> <hi rend="underline">quoy que je ne sois qu'une fille, je sçay que Dieu dit <supplied reason="reliure">dans</supplied></hi>
+<lb n="17"/><hi rend="underline">l'Ecriture, que quiconque les écoute l'écoute, et quiconque les</hi>
+<lb n="18"/><hi rend="underline">mesprise le mesprise.</hi></s>
+<s xml:id="o.j5.a1670.m05.s030"><hi rend="underline">Comment donc pourrois je n'avoir pas <supplied reason="reliure">une</supplied></hi>
+<lb n="19"/><hi rend="underline">joie sensible et une consolation sans pareille toutes les fois que <supplied reason="reliure">je</supplied></hi>
+<lb n="20"/><hi rend="underline">considere que j'ay fait ce que mon Dieu m'ordonne par ces par<supplied reason="reliure">oles</supplied></hi>
+<lb n="21"/><hi rend="underline">sur tout en une chose sur laquelle il est certain qu'il faut ecoute<supplied reason="reliure">r</supplied></hi>
+<lb n="22"/><hi rend="underline">les veritables pasteurs si jamais ils doivent estre écoutez.</hi></s>
+<s xml:id="o.j5.a1670.m05.s031"><hi rend="underline">Si je n'<supplied reason="reliure">en</supplied></hi>
+<lb n="23"/><hi rend="underline">avois pas usé comme j'ay fait, dittes moy Ma tres chere Mere</hi>
+<lb n="24"/><hi rend="underline">a quoy pourrois je moy mesme attribuer cela qu'a orgueil, qu'<supplied reason="reliure">a</supplied></hi>
+<lb n="25"/><hi rend="underline">une bonne opinion de moy mesme, et a un mepris manifeste <supplied reason="reliure">que</supplied></hi>
+<lb n="26"/><hi rend="underline">je ferois des sentimens de mes veritables Superieurs.</hi></s>
+<s xml:id="o.j5.a1670.m05.s032"><hi rend="underline">A Dieu</hi>
+<lb n="27"/><hi rend="underline">ne plaise que je m'eleve ainsi au dessus d'eux dans la connoi<supplied reason="reliure">ssance</supplied></hi>
+<lb n="28"/><hi rend="underline">des choses dont ils sont les juges et dans lesquelles outre que je n'<supplied reason="reliure">y</supplied></hi>
+<lb n="29"/><hi rend="underline">connois rien et que je n'y dois rien connoistre, je suis <add place="above">encore</add> obligé<supplied reason="reliure">e</supplied></hi>
+<pb n="96r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f193.item"/><fw type="head" place="top-right">1670. May</fw><fw type="folio" place="top-right">96</fw><lb n="1"/><hi rend="underline">par la profession que j'ay faitte de suivre leur lumiere</hi></s>
+<s xml:id="o.j5.a1670.m05.s033"><hi rend="underline">Vous</hi>
+<lb n="2"/><hi rend="underline">voyez donc par la Ma tres chere Mere combien vous et moy</hi>
+<lb n="3"/><hi rend="underline">sommes differentes dans nos sentimens.</hi></s>
+<s xml:id="o.j5.a1670.m05.s034"><hi rend="underline">Vous me plaignez de me</hi>
+<lb n="4"/><hi rend="underline">voir dans la voye en laquelle mes veritables pasteurs me conduisent</hi>
+<lb n="5"/><hi rend="underline">et moy je vous plains et je puis dire que je gemis de vous en voir</hi>
+<lb n="6"/><hi rend="underline">éloignée parce que je croy que c'est la la seule qui nous peut conduire</hi>
+<lb n="7"/><hi rend="underline">a une bienheureuse eternité.</hi></s>
+<s xml:id="o.j5.a1670.m05.s035"><hi rend="underline">Cessez donc je vous prie de me plaindr<supplied reason="reliure">e</supplied></hi>
+<lb n="8"/><hi rend="underline">pour ce regard Ma tres chere Mere, louez plustost Dieu avec moy</hi>
+<lb n="9"/><hi rend="underline">des graces qu'il me fait, et des consolations interieures qu'il</hi>
+<lb n="10"/><hi rend="underline">m'envoye toutes les fois que je pense que dans un esprit d'une veri=</hi>
+<lb n="11"/><hi rend="underline">table soumission a ses ordres, j'ay obei a ceux que sa providence</hi>
+<lb n="12"/><hi rend="underline">m'a donnez pour mes Superieurs.</hi></s>
+<s xml:id="o.j5.a1670.m05.s036"><hi rend="underline">Ah Ma tres chere Mere que</hi>
+<lb n="13"/><hi rend="underline">cette pensée doit a mon gré faire d'impression sur l'esprit d'une</hi>
+<lb n="14"/><hi rend="underline">bonne Religieuse qui marche dans la voye de simplicité</hi>
+<lb n="15"/><hi rend="underline">d'humilité et de detachement tant de soy mesme que des</hi>
+<lb n="16"/><hi rend="underline">personnes qui doivent en toutes manieres luy estre suspectes.</hi></s>
+<s xml:id="o.j5.a1670.m05.s037"><lb n="17"/><hi rend="underline">Voila, Ma tres chere Mere, ce que la maladie en laquelle je suis</hi>
+<lb n="18"/><hi rend="underline">presentement m'a permis de vous écrire.</hi></s>
+<s xml:id="o.j5.a1670.m05.s038"><hi rend="underline">Ne doutez point s'il</hi>
+<lb n="19"/><hi rend="underline">vous plaist que tant qu'il plaira a mon Dieu de me laisser</hi>
+<lb n="20"/><hi rend="underline">sur la terre, je n'emploie ce que j'auray de force et de vie pour</hi>
+<lb n="21"/><hi rend="underline">luy demander pour vous le contraire de ce que vous luy deman=</hi>
+<lb n="22"/><hi rend="underline">dez pour moy, estant persuadée que je ne sçaurois jamais</hi>
+<lb n="23"/><hi rend="underline">vous donner une plus grande preuve de la sincerité avec</hi>
+<lb n="24"/><hi rend="underline">laquelle j'ay tousjours esté.</hi>
+<lb n="25"/><hi rend="underline">Ma tres chere Mere</hi>
+<lb n="26"/><hi rend="underline">Vostre tres humble et tres obeissante servante</hi>
+<lb n="27"/><hi rend="underline">Soeur Catherine de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Flavie <choice><abbr>R.e</abbr><expan>Religieuse</expan></choice> <choice><abbr>Ind.</abbr><expan>Indigne</expan></choice></hi></s>
+<s xml:id="o.j5.a1670.m05.s039"><lb n="28"/><hi rend="underline">Excusez Ma tres chere Mere les griffons d'une pauvre</hi>
+<lb n="29"/><hi rend="underline">mourante selon l'avis de tous les Medecins &amp; la qualité de mon mal.</hi></s>
+<pb n="96v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f194.item"/><fw type="head" place="top-right">1670. May.</fw></p>
+<p><s xml:id="o.j5.a1670.m05.s040"><lb n="1"/>Le Jeudy 29.e La Mere Agnes ecrivit une seconde fois
+<lb n="2"/>pour repondre a cette lettre.</s>
+<s xml:id="o.j5.a1670.m05.s041">Voicy la Copie de la se<supplied reason="reliure">conde</supplied></s></p>
+<head><s xml:id="o.j5.a1670.m05.s042"><lb n="3"/>Ce 29.e May 1670</s></head>
+<p><s xml:id="o.j5.a1670.m05.s043"><lb n="4"/><hi rend="underline">J'ay de la joye d'une part Ma tres chere Soeur d'apprend<supplied reason="reliure">re</supplied></hi>
+<lb n="5"/><hi rend="underline">par des marques sensibles en voyant une si <del rend="strikethrough">longue</del> <add place="above">grande</add> lettre</hi>
+<lb n="6"/><hi rend="underline">de vostre main, que vous n'estes pas en l'estat ou nous vous</hi>
+<lb n="7"/><hi rend="underline">avions crue, et qu'il y a lieu d'esperer qu'un mal qui tire en</hi>
+<lb n="8"/><hi rend="underline">longueur pourra se guerir si c'est la volonté de Dieu.</hi></s>
+<s xml:id="o.j5.a1670.m05.s044"><hi rend="underline">Mais <supplied reason="reliure">d'un</supplied></hi>
+<lb n="9"/><hi rend="underline">autre costé je ne vous celeray <del rend="strikethrough">point</del> pas que j'ay de la dou<supplied reason="reliure">leur</supplied></hi>
+<lb n="10"/><hi rend="underline">de ce qu'il paroist par cette lettre que vostre esprit est si for<supplied reason="reliure">t</supplied></hi>
+<lb n="11"/><hi rend="underline">prevenu contre ce qui pourroit tendre a l'union et a la pa<supplied reason="reliure">ix</supplied></hi>
+<lb n="12"/><hi rend="underline">avec nous que vous taschez en quelque sorte de troubler c<supplied reason="reliure">elle</supplied></hi>
+<lb n="13"/><hi rend="underline">de l'Eglise par le discours inutile que vous faites sur u<supplied reason="reliure">n</supplied></hi>
+<lb n="14"/><hi rend="underline">sujet dont il ne s'agit aucunement, et dont je ne vous a<supplied reason="reliure">vois</supplied></hi>
+<lb n="15"/><hi rend="underline">pas mandé un seul mot.</hi></s>
+<s xml:id="o.j5.a1670.m05.s045"><hi rend="underline">Vous sçavez Ma tres chere Soeur</hi>
+<lb n="16"/><hi rend="underline">l'occasion particuliere qui m'a engagée a vous écrire, qu'elle <supplied reason="reliure">est</supplied></hi>
+<lb n="17"/><hi rend="underline">venue de vous, et que je ne m'y suis point portée de moy me<supplied reason="reliure">sme</supplied></hi></s>
+<s xml:id="o.j5.a1670.m05.s046"><lb n="18"/><hi rend="underline">J'aurois pû neantmoins le faire sans vous donner sujet de vou<supplied reason="reliure">s</supplied></hi>
+<lb n="19"/><hi rend="underline">en blesser, puisque je n'ay eu en veue en vous écrivant que</hi>
+<lb n="20"/><hi rend="underline">l'obligation indispensable ou est toute personne qui va se pre=</hi>
+<lb n="21"/><hi rend="underline">senter devant Dieu de se reconcilier avec son frere avant</hi>
+<lb n="22"/><hi rend="underline">de paroistre devant son juge.</hi></s>
+<s xml:id="o.j5.a1670.m05.s047"><hi rend="underline">Vostre conscience ne peut ignor<supplied reason="reliure">er</supplied></hi>
+<lb n="23"/><hi rend="underline">ce que le public mesme a sceu de vostre conduite envers n<supplied reason="reliure">ous</supplied></hi>
+<lb n="24"/><hi rend="underline">et on n'a veu de vostre part aucun desaveu de plusieurs fa<supplied reason="reliure">its</supplied></hi>
+<lb n="25"/><hi rend="underline">tout a fait contraires a la verité que l'on a publiez contre nous s<supplied reason="reliure">ur</supplied></hi>
+<lb n="26"/><hi rend="underline">vostre rapport et sous vostre nom.</hi></s>
+<s xml:id="o.j5.a1670.m05.s048"><hi rend="underline">Comment aurois je donc p<supplied reason="reliure">û</supplied></hi>
+<lb n="27"/><hi rend="underline">Ma tres chere Soeur, vous aimer comme je fais, et souhaitte<supplied reason="reliure">r</supplied></hi>
+<lb n="28"/><hi rend="underline">vostre salut comme le mien, si dans un peril aussy grand q<supplied reason="reliure">ue</supplied></hi>
+<lb n="29"/><hi rend="underline">celuy ou <del rend="strikethrough">le peril</del> <add place="above">l'extremité</add> de vostre maladie vous mettoit je n'avois</hi>
+<pb n="97r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f195.item"/><fw type="head" place="top-right">1670 May</fw><fw type="folio" place="top-right">97</fw><lb n="1"/><hi rend="underline">fait de ma part tout ce qui m'estoit possible pour vous offrir</hi>
+<lb n="2"/><hi rend="underline">la paix que vous ne sçauriez obtenir de Dieu si vous ne nous</hi>
+<lb n="3"/><hi rend="underline">l'avez demandée auparavant, puisque dans les fautes qui ont</hi>
+<lb n="4"/><hi rend="underline">blessé la Charité, Dieu ne reçoit aucune autre satisfaction avant</hi>
+<lb n="5"/><hi rend="underline">que l'on ait reparé le tort que l'on a fait aux personnes offencées.</hi></s>
+<s xml:id="o.j5.a1670.m05.s049"><lb n="6"/><hi rend="underline">C'est pour cela, Ma tres chere Soeur, que je vous disois que j'allois au</hi>
+<lb n="7"/><hi rend="underline">devant de vous vous embrasser de tout mon coeur afin de faire la</hi>
+<lb n="8"/><hi rend="underline">moitié du chemin que vous estiez obligée de faire vous mesme pour</hi>
+<lb n="9"/><hi rend="underline">vous reconcilier avec nous, et que si <del rend="strikethrough">l'infirm</del> l'extremité ou je me</hi>
+<lb n="10"/><hi rend="underline">figurois que vous estiez reduite ne vous donnoit pas le temps ou la</hi>
+<lb n="11"/><hi rend="underline">force de nous temoigner cette disposition, Dieu la pust voir au moins</hi>
+<lb n="12"/><hi rend="underline">dans vostre coeur par les sentimens de charité que vous pourroient</hi>
+<lb n="13"/><hi rend="underline">donner ces marques que vous receviez de la tendresse de nostre</hi>
+<lb n="14"/><hi rend="underline">affection pour vous.</hi></s>
+<s xml:id="o.j5.a1670.m05.s050"><hi rend="underline">Je croy avoir satisfait en quelque sorte par</hi>
+<lb n="15"/><hi rend="underline">la a ce que <choice><abbr>J.C.</abbr><expan>Jesus Christ</expan></choice> prescrit dans l'Evangile,</hi> <hi rend="underline">Et c'est la seule veue que</hi>
+<lb n="16"/><hi rend="underline">j'ay encore dans cette derniere reponse apres laquelle je me retire</hi>
+<lb n="17"/><hi rend="underline">et ne vous importuneray plus.</hi></s>
+<s xml:id="o.j5.a1670.m05.s051"><hi rend="underline">Mais en recompence, Ma tres chere</hi>
+<lb n="18"/><hi rend="underline">Soeur, je suis dans le dessein de presser la misericorde de <choice><abbr>D.</abbr><expan>Dieu</expan></choice> plus que</hi>
+<lb n="19"/><hi rend="underline">jamais afin d'obtenir pour vous ce qui despend d'elle.</hi></s>
+<s xml:id="o.j5.a1670.m05.s052"><hi rend="underline">Je sens le desir de</hi>
+<lb n="20"/><hi rend="underline">vostre salut si avant gravé dans mon coeur que je ne puis douter</hi>
+<lb n="21"/><hi rend="underline">que je ne sois tousjours tres sincerement, comme je vous en assure.</hi> //</s></p>
+<p><s xml:id="o.j5.a1670.m05.s053"><lb n="22"/>Le Vendredy 30.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Abbé d'Orleans arriva icy <del rend="strikethrough">com</del> durant que
+<lb n="23"/>l'on chantoit la grande Messe.</s>
+<s xml:id="o.j5.a1670.m05.s054">Comme il ne voulut pas attendre <choice><abbr>q.le</abbr><expan>qu'elle</expan></choice> fut
+<lb n="24"/>achevée <choice><abbr>p.r</abbr><expan>pour</expan></choice> dire la sienne il la dit a l'Autel de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Laurens a voix basse.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1670.m05">
+<pb n="94v"/>
+<head><s xml:id="m.j5.a1670.m05.s001" corresp="#o.j5.a1670.m05.s001">Mai.</s></head>
+<p><s xml:id="m.j5.a1670.m05.s002" corresp="#o.j5.a1670.m05.s002">Le jeudi 1er, M. Dessaux envoya de sa part à Port-Royal demander la réponse à la lettre que la Mère Agnès avait écrite à ma sœur Flavie.</s></p>
+<p><s xml:id="m.j5.a1670.m05.s003" corresp="#o.j5.a1670.m05.s003">Le vendredi 2, sur la fin de Tierce, on appela la communauté pour faire les prières auprès de ma sœur Marie-Marthe, qui entrait en agonie.</s>
+<s xml:id="m.j5.a1670.m05.s004" corresp="#o.j5.a1670.m05.s004">Après qu'elles furent achevées, les sœurs retournèrent au chœur entendre la grand-messe, croyant en avoir le temps, comme en effet il arriva ; car, étant revenues aussitôt après parce qu'elle tournait tout à fait à la mort, elle ne passa néanmoins que vers onze heures, tout le monde étant encore là, et M. de Boisbuisson aussi.</s></p>
+<p><s xml:id="m.j5.a1670.m05.s005" corresp="#o.j5.a1670.m05.s005">Après Vêpres, on dit Vêpres et deux nocturnes des morts sans chant.</s>
+<s xml:id="m.j5.a1670.m05.s006" corresp="#o.j5.a1670.m05.s006">À l'heure de la lecture de Complies, on fit le convoi, à la fin duquel on dit le troisième nocturne.</s></p>
+<p><s xml:id="m.j5.a1670.m05.s007" corresp="#o.j5.a1670.m05.s007">[Note marginale : Service pour ma sœur Marie-Marthe.] Le samedi 3, jour de l'Invention de la sainte Croix, après Prime et le Pretiosa, on chanta Laudes et la messe, puis l'enterrement.</s></p>
+<p><s xml:id="m.j5.a1670.m05.s008" corresp="#o.j5.a1670.m05.s008">Le mardi 6, après Vêpres, on chanta Vêpres et les trois nocturnes des morts pour Madame l'abbesse de l'Eau.</s></p>
+<p><s xml:id="m.j5.a1670.m05.s009" corresp="#o.j5.a1670.m05.s009">[Note marginale : Service pour Madame l'abbesse de l'Eau.] Le mercredi 7, après Tierce, Laudes et la messe.</s></p>
+<p><s xml:id="m.j5.a1670.m05.s010" corresp="#o.j5.a1670.m05.s010">Le mercredi 14, dernier jour des Rogations.</s>
+<s xml:id="m.j5.a1670.m05.s011" corresp="#o.j5.a1670.m05.s011">La procession de Montigny arriva dans notre église pendant que nous faisions la nôtre dans le jardin.</s>
+<s xml:id="m.j5.a1670.m05.s012" corresp="#o.j5.a1670.m05.s012">Nous avions néanmoins avancé Prime parce qu'on l'attendait.</s>
+<s xml:id="m.j5.a1670.m05.s013" corresp="#o.j5.a1670.m05.s013">M. le curé dit la messe quand nous fûmes de retour.</s></p>
+<p><s xml:id="m.j5.a1670.m05.s014" corresp="#o.j5.a1670.m05.s014">Vers huit heures et quart, celle de Magny arriva ; on commença aussitôt Tierce, puis M. le curé chanta la grand-messe.</s>
+<s xml:id="m.j5.a1670.m05.s015" corresp="#o.j5.a1670.m05.s015">Il n'y en eut point d'autre que ces deux-là.</s>
+<pb n="95r"/></p>
+<p><s xml:id="m.j5.a1670.m05.s016" corresp="#o.j5.a1670.m05.s016">Le jeudi 15, jour de l'Ascension, M. de Bourgis chanta la grand-messe, et M. le curé de Magny prêcha après l'adoration, étant arrivé trop tard pour le faire après None.</s></p>
+<p><s xml:id="m.j5.a1670.m05.s017" corresp="#o.j5.a1670.m05.s017">Le vendredi 16, on commença à abattre le mur qui séparait le cimetière du petit jardin de Saint-Paulin, afin de travailler au cloître, dont on avait résolu de faire deux côtés.</s></p>
+<p><s xml:id="m.j5.a1670.m05.s018" corresp="#o.j5.a1670.m05.s018">Le lundi 19, on commença à creuser les fondations.</s></p>
+<p><s xml:id="m.j5.a1670.m05.s019" corresp="#o.j5.a1670.m05.s019">Le mercredi 21, à quatre heures de l'après-midi, M. Arnauld bénit la première pierre, qui fut posée par la Mère Agnès avec les prières ordinaires, toutes nos Mères et quelques-unes des sœurs y étant présentes.</s>
+<s xml:id="m.j5.a1670.m05.s020" corresp="#o.j5.a1670.m05.s020">Ce côté par où l'on commença à bâtir est celui qui conduit au bâtiment des enfants et aux infirmeries, et seules les fondations d'un des murs de ce côté-là étaient faites lorsqu'on posa cette première pierre.</s>
+<s xml:id="m.j5.a1670.m05.s021" corresp="#o.j5.a1670.m05.s021">On a été obligé de les creuser à six pieds de profondeur pour trouver la terre ferme.</s></p>
+<p><s xml:id="m.j5.a1670.m05.s022" corresp="#o.j5.a1670.m05.s022">[Note marginale : Messe de Requiem pour ma sœur Catherine de Saint-Paul, morte l'année 1667, le 2 du mois de mai.] Le vendredi 23, nous chantâmes une messe de Requiem pour ma sœur Catherine de Saint-Paul, qui est morte en 1667 pendant la persécution, et pour qui l'on n'en avait point dit l'année passée, comme on l'avait fait pour les quatre autres qui sont décédées dans le même temps.</s></p>
+<p><s xml:id="m.j5.a1670.m05.s023" corresp="#o.j5.a1670.m05.s023">Le dimanche 25, jour de la Pentecôte, ce fut M. de Sacy qui fit l'eau bénite et qui chanta la grand-messe.</s></p>
+<p><s xml:id="m.j5.a1670.m05.s024" corresp="#o.j5.a1670.m05.s024">Le mardi de la Pentecôte, 27 du mois, un quart d'heure avant deux heures, la procession des frères de la confrérie du saint sacrement arriva dans notre église.</s></p>
+<p><s xml:id="m.j5.a1670.m05.s025" corresp="#o.j5.a1670.m05.s025">Ce même jour, il vint un homme exprès de Port-Royal de Paris apporter à la Mère Agnès une réponse de ma sœur Flavie, dont voici la copie.</s>
+<pb n="95v"/></p>
+<head><s xml:id="m.j5.a1670.m05.s026" corresp="#o.j5.a1670.m05.s026">Gloire à Jésus au très saint sacrement. De Port-Royal de Paris, ce 24 mai 1670.</s></head>
+<p><s xml:id="m.j5.a1670.m05.s027" corresp="#o.j5.a1670.m05.s027">« Ma très chère Mère, comme je suis persuadée que tout ce que vous m'avez écrit dans la lettre qu'on m'a rendue de votre part vient de l'affection que vous avez toujours eue pour moi, je ne puis m'empêcher de vous en faire mes remerciements.</s>
+<s xml:id="m.j5.a1670.m05.s028" corresp="#o.j5.a1670.m05.s028">Cependant, ma très chère Mère, comme je vois que la plupart des choses dont elle est remplie ne tendent qu'à faire connaître que vous plaignez beaucoup l'état où je suis, et la joie que vous auriez de me voir marcher dans la voie où malheureusement j'ai été autrefois, permettez-moi de vous dire qu'en cela nous sommes, vous et moi, d'un sentiment bien différent.</s>
+<s xml:id="m.j5.a1670.m05.s029" corresp="#o.j5.a1670.m05.s029">Car vous devez être persuadée, ma très chère Mère, qu'au milieu des maux qu'il plaît à mon Dieu que je souffre pour mes péchés, je n'ai point de consolation plus grande que de penser que j'ai obéi sincèrement à mes supérieurs légitimes : quoique je ne sois qu'une fille, je sais que Dieu dit dans l'Écriture que quiconque les écoute l'écoute, et que quiconque les méprise le méprise.</s>
+<s xml:id="m.j5.a1670.m05.s030" corresp="#o.j5.a1670.m05.s030">Comment donc pourrais-je n'avoir pas une joie sensible et une consolation sans pareille toutes les fois que je considère que j'ai fait ce que mon Dieu m'ordonne par ces paroles, surtout en une chose sur laquelle il est certain qu'il faut écouter les véritables pasteurs, si jamais ils doivent être écoutés ?</s>
+<s xml:id="m.j5.a1670.m05.s031" corresp="#o.j5.a1670.m05.s031">Si je n'en avais pas usé comme je l'ai fait, dites-moi, ma très chère Mère, à quoi pourrais-je moi-même attribuer cela, sinon à l'orgueil, à une bonne opinion de moi-même, et au mépris manifeste que je ferais des sentiments de mes véritables supérieurs ?</s>
+<pb n="96r"/><s xml:id="m.j5.a1670.m05.s032" corresp="#o.j5.a1670.m05.s032">À Dieu ne plaise que je m'élève ainsi au-dessus d'eux dans la connaissance des choses dont ils sont les juges, et dans lesquelles, outre que je n'y connais rien et que je n'y dois rien connaître, je suis encore obligée, par la profession que j'ai faite, de suivre leur lumière.</s>
+<s xml:id="m.j5.a1670.m05.s033" corresp="#o.j5.a1670.m05.s033">Vous voyez donc par là, ma très chère Mère, combien vous et moi sommes différentes dans nos sentiments.</s>
+<s xml:id="m.j5.a1670.m05.s034" corresp="#o.j5.a1670.m05.s034">Vous me plaignez de me voir dans la voie où mes véritables pasteurs me conduisent, et moi je vous plains, et je puis dire que je gémis de vous en voir éloignée, parce que je crois que c'est la seule qui puisse nous conduire à une bienheureuse éternité.</s>
+<s xml:id="m.j5.a1670.m05.s035" corresp="#o.j5.a1670.m05.s035">Cessez donc, je vous prie, de me plaindre à cet égard, ma très chère Mère ; louez plutôt Dieu avec moi des grâces qu'il me fait et des consolations intérieures qu'il m'envoie toutes les fois que je pense que, dans un esprit de véritable soumission à ses ordres, j'ai obéi à ceux que sa providence m'a donnés pour supérieurs.</s>
+<s xml:id="m.j5.a1670.m05.s036" corresp="#o.j5.a1670.m05.s036">Ah ! ma très chère Mère, que cette pensée doit, à mon gré, faire d'impression sur l'esprit d'une bonne religieuse qui marche dans la voie de la simplicité, de l'humilité et du détachement, tant d'elle-même que des personnes qui doivent de toutes manières lui être suspectes !</s>
+<s xml:id="m.j5.a1670.m05.s037" corresp="#o.j5.a1670.m05.s037">Voilà, ma très chère Mère, ce que la maladie dans laquelle je suis présentement m'a permis de vous écrire.</s>
+<s xml:id="m.j5.a1670.m05.s038" corresp="#o.j5.a1670.m05.s038">Ne doutez point, s'il vous plaît, que, tant qu'il plaira à mon Dieu de me laisser sur la terre, je n'emploie ce que j'aurai de force et de vie à lui demander pour vous le contraire de ce que vous lui demandez pour moi, étant persuadée que je ne saurais jamais vous donner une plus grande preuve de la sincérité avec laquelle j'ai toujours été, ma très chère Mère, votre très humble et très obéissante servante, sœur Catherine de Sainte-Flavie, religieuse indigne.</s>
+<s xml:id="m.j5.a1670.m05.s039" corresp="#o.j5.a1670.m05.s039">Excusez, ma très chère Mère, les griffonnages d'une pauvre mourante, selon l'avis de tous les médecins et la qualité de mon mal. »</s>
+<pb n="96v"/></p>
+<p><s xml:id="m.j5.a1670.m05.s040" corresp="#o.j5.a1670.m05.s040">Le jeudi 29, la Mère Agnès écrivit une seconde fois pour répondre à cette lettre.</s>
+<s xml:id="m.j5.a1670.m05.s041" corresp="#o.j5.a1670.m05.s041">Voici la copie de la seconde.</s></p>
+<head><s xml:id="m.j5.a1670.m05.s042" corresp="#o.j5.a1670.m05.s042">Ce 29 mai 1670.</s></head>
+<p><s xml:id="m.j5.a1670.m05.s043" corresp="#o.j5.a1670.m05.s043">« J'ai de la joie, d'une part, ma très chère sœur, d'apprendre par des marques sensibles, en voyant une si grande lettre de votre main, que vous n'êtes pas dans l'état où nous vous avions crue, et qu'il y a lieu d'espérer qu'un mal qui tire en longueur pourra se guérir, si c'est la volonté de Dieu.</s>
+<s xml:id="m.j5.a1670.m05.s044" corresp="#o.j5.a1670.m05.s044">Mais d'un autre côté, je ne vous cacherai pas que j'ai de la douleur de ce qu'il paraît par cette lettre que votre esprit est si fort prévenu contre ce qui pourrait tendre à l'union et à la paix avec nous que vous tâchez en quelque sorte de troubler celle de l'Église par le discours inutile que vous faites sur un sujet dont il ne s'agit aucunement, et dont je ne vous avais pas écrit un seul mot.</s>
+<s xml:id="m.j5.a1670.m05.s045" corresp="#o.j5.a1670.m05.s045">Vous savez, ma très chère sœur, l'occasion particulière qui m'a engagée à vous écrire, qu'elle est venue de vous, et que je ne m'y suis point portée de moi-même.</s>
+<s xml:id="m.j5.a1670.m05.s046" corresp="#o.j5.a1670.m05.s046">J'aurais pu néanmoins le faire sans vous donner sujet de vous en blesser, puisque je n'ai eu en vue, en vous écrivant, que l'obligation indispensable où est toute personne qui va se présenter devant Dieu de se réconcilier avec son frère avant de paraître devant son juge.</s>
+<s xml:id="m.j5.a1670.m05.s047" corresp="#o.j5.a1670.m05.s047">Votre conscience ne peut ignorer ce que le public même a su de votre conduite envers nous, et l'on n'a vu de votre part aucun désaveu de plusieurs faits tout à fait contraires à la vérité que l'on a publiés contre nous sur votre rapport et sous votre nom.</s>
+<pb n="97r"/><s xml:id="m.j5.a1670.m05.s048" corresp="#o.j5.a1670.m05.s048">Comment aurais-je donc pu, ma très chère sœur, vous aimer comme je le fais et souhaiter votre salut comme le mien si, dans un péril aussi grand que celui où l'extrémité de votre maladie vous mettait, je n'avais fait de ma part tout ce qui m'était possible pour vous offrir la paix, que vous ne sauriez obtenir de Dieu si vous ne nous l'avez demandée auparavant, puisque, dans les fautes qui ont blessé la charité, Dieu ne reçoit aucune autre satisfaction avant que l'on ait réparé le tort qu'on a fait aux personnes offensées ?</s>
+<s xml:id="m.j5.a1670.m05.s049" corresp="#o.j5.a1670.m05.s049">C'est pour cela, ma très chère sœur, que je vous disais que j'allais au-devant de vous vous embrasser de tout mon cœur, afin de faire la moitié du chemin que vous étiez obligée de faire vous-même pour vous réconcilier avec nous ; et que, si l'extrémité où je me figurais que vous étiez réduite ne vous donnait pas le temps ou la force de nous témoigner cette disposition, Dieu pût la voir au moins dans votre cœur, par les sentiments de charité que pourraient vous donner ces marques que vous receviez de la tendresse de notre affection pour vous.</s>
+<s xml:id="m.j5.a1670.m05.s050" corresp="#o.j5.a1670.m05.s050">Je crois avoir satisfait en quelque sorte par là à ce que Jésus-Christ prescrit dans l'Évangile, et c'est la seule vue que j'ai encore dans cette dernière réponse, après laquelle je me retire et ne vous importunerai plus.</s>
+<s xml:id="m.j5.a1670.m05.s051" corresp="#o.j5.a1670.m05.s051">Mais en récompense, ma très chère sœur, je suis dans le dessein de presser la miséricorde de Dieu plus que jamais, afin d'obtenir pour vous ce qui dépend d'elle.</s>
+<s xml:id="m.j5.a1670.m05.s052" corresp="#o.j5.a1670.m05.s052">Je sens le désir de votre salut si profondément gravé dans mon cœur que je ne puis douter que je ne sois toujours très sincèrement, comme je vous en assure… »</s></p>
+<p><s xml:id="m.j5.a1670.m05.s053" corresp="#o.j5.a1670.m05.s053">Le vendredi 30, M. l'abbé d'Orléans arriva ici pendant qu'on chantait la grand-messe.</s>
+<s xml:id="m.j5.a1670.m05.s054" corresp="#o.j5.a1670.m05.s054">Comme il ne voulut pas attendre qu'elle fût achevée pour dire la sienne, il la dit à l'autel de Saint-Laurent à voix basse.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

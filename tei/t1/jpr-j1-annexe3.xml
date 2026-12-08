@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j1.annexe3">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. I : Lettre sur l’élection de la Mère Madeleine de Sainte-Agnès (décembre 1661) (fol. 73v–73v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17774</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b9063803w</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j1.annexe3">
+<pb n="73v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f80.item"/>
+<p><s xml:id="o.j1.annexe3.s001"><lb n="1"/>Nostre affaire s'est passée le plus <choice><abbr>heureusem<hi rend="sup">t</hi></abbr><expan>heureusement</expan></choice> du monde
+<lb n="2"/>nonobstant que <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> eussions fait bien des jugements teme<lb n="3" break="no"/>raires qui <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> avoient cousté bien des apprehentions depuis
+<lb n="4"/>hier.</s>
+<s xml:id="o.j1.annexe3.s002">Mais enfin tant <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Doyen que <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> Bail ont
+<lb n="5"/>fort bien agi, et ils ont trouvé tant d'uniformité qu'il
+<lb n="6"/>n'y a point eu d'entrée à la division.</s>
+<s xml:id="o.j1.annexe3.s003">Nous avons donc
+<lb n="7"/>une nouvelle Mere qui est la mere Madeleine de Sainte
+<lb n="8"/>Agnes.</s>
+<s xml:id="o.j1.annexe3.s004">Elle est seule à plaindre dans cette occasion, si ce
+<lb n="9"/>n'est qu'estant arrivée au tems de la persecution on doit
+<lb n="10"/>dire que c'est desirer un bon œuvre que de vouloir bien
+<lb n="11"/>entrer dans les charges qui ne sont propres qu'à expo<lb n="12" break="no"/>ser celles qui les remplissent plus que toutes les autres.</s>
+<s xml:id="o.j1.annexe3.s005"><lb n="13"/>J'admire sa vertu, je l'avoüe, car elle est dans une douleur,
+<lb n="14"/>quoique extremement touchée, qui est tout à fait édifiante.</s>
+<s xml:id="o.j1.annexe3.s006"><lb n="15"/>C'est une grande marque de la protection de Dieu que
+<lb n="16"/>cette élection ait pu se faire dans une telle conjoncture.</s>
+<s xml:id="o.j1.annexe3.s007"><lb n="17"/>Nostre nouvelle Mere vous salüe tres humblement.</s>
+<s xml:id="o.j1.annexe3.s008"><lb n="18"/>Elle se promet d'avoir plus que jamais part à la charité
+<lb n="19"/>des personnes qui aiment <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> et les ames qui le com<lb n="20" break="no"/>posent.</s>
+<s xml:id="o.j1.annexe3.s009">On me dit de ne pas faire attendre et de ne
+<lb n="21"/>differer pas à diner.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j1.annexe3">
+<pb n="73v"/>
+<p><s xml:id="m.j1.annexe3.s001" corresp="#o.j1.annexe3.s001">Notre affaire s'est passée le plus heureusement du monde, nonobstant que nous eussions fait bien des jugements téméraires, qui nous avaient coûté bien des appréhensions depuis hier.</s>
+<s xml:id="m.j1.annexe3.s002" corresp="#o.j1.annexe3.s002">Mais enfin tant M. le doyen que M. Bail ont fort bien agi, et ils ont trouvé tant d'uniformité qu'il n'y a point eu d'entrée à la division.</s>
+<s xml:id="m.j1.annexe3.s003" corresp="#o.j1.annexe3.s003">Nous avons donc une nouvelle Mère, qui est la Mère Madeleine de Sainte-Agnès.</s>
+<s xml:id="m.j1.annexe3.s004" corresp="#o.j1.annexe3.s004">Elle est seule à plaindre dans cette occasion, si ce n'est qu'étant arrivée au temps de la persécution, on doit dire que c'est désirer une bonne œuvre que de vouloir bien entrer dans les charges, qui ne sont propres qu'à exposer celles qui les remplissent plus que toutes les autres.</s>
+<s xml:id="m.j1.annexe3.s005" corresp="#o.j1.annexe3.s005">J'admire sa vertu, je l'avoue, car elle est dans une douleur, quoique extrêmement touchée, qui est tout à fait édifiante.</s>
+<s xml:id="m.j1.annexe3.s006" corresp="#o.j1.annexe3.s006">C'est une grande marque de la protection de Dieu que cette élection ait pu se faire dans une telle conjoncture.</s>
+<s xml:id="m.j1.annexe3.s007" corresp="#o.j1.annexe3.s007">Notre nouvelle Mère vous salue très humblement.</s>
+<s xml:id="m.j1.annexe3.s008" corresp="#o.j1.annexe3.s008">Elle se promet d'avoir plus que jamais part à la charité des personnes qui aiment Port-Royal et les âmes qui le composent.</s>
+<s xml:id="m.j1.annexe3.s009" corresp="#o.j1.annexe3.s009">On me dit de ne pas faire attendre et de ne différer pas à dîner.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

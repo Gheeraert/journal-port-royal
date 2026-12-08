@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j4.a1668.m02">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. IV : février 1668 (fol. 4v–7v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17777</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509428c</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j4.a1668.m02">
+<pb n="4v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f14.item"/>
+<fw type="head" place="top-right">Fevrier 1.</fw>
+<head><s xml:id="o.j4.a1668.m02.s001"><lb n="1"/>Fevrier</s></head>
+<p><s xml:id="o.j4.a1668.m02.s002"><lb n="2"/>Le Mercredy <choice><abbr>1.er</abbr><expan>premier</expan></choice> jour du mois ma Soeur Angelique qui avoit eu soin de la Sacris<lb n="3" break="no"/>tie au deffaut de la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Prieure ... parla dez le matin à <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Rey pour sça<lb n="4" break="no"/>voir de luy s'il ne nous distribueroit pas les cierges à la grille.</s>
+<s xml:id="o.j4.a1668.m02.s003">il respondit
+<lb n="5"/>qu'il ne luy estoit pas permis de faire autrement que l'on avoit accoutu<lb n="6" break="no"/>mé de faire avant lui.</s>
+<s xml:id="o.j4.a1668.m02.s004">Elle repliqua que c'estoit cette raison qui luy
+<lb n="7"/>donnoit la liberté d'accorder ce que nous luy demandions parce que
+<lb n="8"/><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Saugey qui avoit esté deux ans ici à cette feste ... n'avoit au<lb n="9" break="no"/>cunne regle certaine de sa conduite ayant une année distribué les
+<lb n="10"/>cierges en la maniere ordinaire, et ne l'ayant pas voulu faire en
+<lb n="11"/>l'autre quoyque les choses fussent au mesme estat.</s>
+<s xml:id="o.j4.a1668.m02.s005">Qu'ainsi il pouvoit
+<lb n="12"/>choisir des deux exemples qu'il luy avoit donné celui qui estoit
+<lb n="13"/>le plus juste et le plus charitable.</s>
+<s xml:id="o.j4.a1668.m02.s006">Il repondit qu'il ne suivoit que
+<lb n="14"/>les ordres de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'Archevesque et que nous sçavions bien qu'il avoit
+<lb n="15"/>defendu de faire des ceremonies dans nostre Eglise.</s>
+<s xml:id="o.j4.a1668.m02.s007">Elle repartit
+<lb n="16"/>que la Sentence de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>L'Archev.</abbr><expan>L'Archevesque</expan></choice> sur quoi l'on pretendoit fonder
+<lb n="17"/>cette pretendüe deffense n'en disoit pas un mot ... que ... <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sau<lb n="18" break="no"/>gey ... l'avoit etendüe l'avoit etendüe à tout ce qu'il avoit voulu
+<lb n="19"/>...</s>
+<s xml:id="o.j4.a1668.m02.s008">Il lui dit qu'il y penseroit et qu'il lui diroit le soir à l'heu<lb n="20" break="no"/>re de Complies sa resolution.</s>
+<s xml:id="o.j4.a1668.m02.s009">Elle lui repliqua qu'elle le sup<lb n="21" break="no"/>plioit donc de ne prendre conseil que de Dieu et du devoir
+<lb n="22"/>de son ministere, et non pas de la touriere ....</s>
+<s xml:id="o.j4.a1668.m02.s010">Il haussa sa voix
+<lb n="23"/>pour dire, moy je prendrois avis d'une femme! ... o que Dieu me
+<lb n="24"/>garde que je prenne d'autre conseil que de ma conscience .....</s>
+<s xml:id="o.j4.a1668.m02.s011"><lb n="25"/>Mais croyez moi, ma sœur, que je ne parle de rien de tout cela
+<lb n="26"/>a <choice><abbr>M.e</abbr><expan>Madame</expan></choice> le Fevre ...</s>
+<s xml:id="o.j4.a1668.m02.s012">Ma Sœur Angelique repondit qu'il avoit
+<lb n="27"/>grande raison ... d'en user en la maniere qu'il venoit de dire,
+<lb n="28"/>de ne consulter que son devoir et les regles de l'Eglise.</s>
+<s xml:id="o.j4.a1668.m02.s013">Il repondit
+<lb n="29"/>que les regles d'un prestre estoit le droit <del rend="strikethrough">commun</del> Canonique ...</s>
+<s xml:id="o.j4.a1668.m02.s014"><lb n="30"/>Elle repondit qu'il ne l'observoit pas neanmoins en ce qui nous
+<lb n="31"/>regarde, puisque quand on auroit pris à la rigueur la
+<lb n="32"/>Sentence de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Paris pour un veritable interdit, ce qui
+<lb n="33"/>n'estoit pas il auroit vu par la regle du droit qu'il falloit
+<fw type="catch" place="bottom">chanter</fw><pb n="5r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f15.item"/><fw type="folio" place="top-right">5.</fw><fw type="head" place="top-right">Fevrier 1.</fw><lb n="1"/>chanter les messes à Noël à portes ouvertes et cloches sonnantes, ce
+<lb n="2"/>qu'il n'avoit pas voulu faire.</s>
+<s xml:id="o.j4.a1668.m02.s015">Il l'avoüa mais en disant que c'estoit
+<lb n="3"/>parce que les autres ne l'avoient pas fait avant lui.</s>
+<s xml:id="o.j4.a1668.m02.s016">Elle repartit
+<lb n="4"/>que c'estoit donc à cause qu'il ne se trouve point d'exemple dans
+<lb n="5"/>le droit Canonique d'une affaire comme la nostre, et d'un procedé
+<lb n="6"/>pareil à celui dont on use envers nous, l'Eglise n'ayant rien ordonné
+<lb n="7"/>en des cas semblables parce qu'elle n'en a jamais preveu de tels, il faut
+<lb n="8"/>que les prestres qu'on met ici empruntent les uns des autres la loy qu'ils
+<lb n="9"/>ont faite eux mesmes, s'obligeant à continuer ce qu'ils ont mal com<lb n="10" break="no"/>mencé sans en rendre d'autre raison sinon que quelque injuste
+<lb n="11"/>qu'il soit il s'est deja pratiqué.</s>
+<s xml:id="o.j4.a1668.m02.s017">Il receut tout cela ..... sans se
+<lb n="12"/>fascher disant toujours .... qu'il n'estoit pas le maistre.</s></p>
+<p><s xml:id="o.j4.a1668.m02.s018"><lb n="13"/>Le Soir ... il vint .. apres Complies ... et ma Sœur Angelique
+<lb n="14"/>lui demanda s'il avoit resolu quelque chose pour le lendemain.</s>
+<s xml:id="o.j4.a1668.m02.s019"><lb n="15"/>Ouy, ma Sœur, luy dit il, je m'en vas vous dire la verité, ce ma<lb n="16" break="no"/>tin apres vous avoir quittée comme je sortois d'icy, j'ay rencontré
+<lb n="17"/>ces messieurs sur le pavé devant la porte de l'Eglise, je dis <choice><abbr>Mess.rs</abbr><expan>Messieurs</expan></choice>
+<lb n="18"/>les gardes, vous entendez bien, croyez moy, tous deux meme sans
+<lb n="19"/>que je leur eusse rien dit, ils se sont adressez à moy, Monsieur, m'ont
+<lb n="20"/>ils dit, il est demain jour de Ceremonie, prenez garde à ce que vous ferez.
+<lb n="21"/>....</s>
+<s xml:id="o.j4.a1668.m02.s020">Voila ce qu'ils m'ont dit, croyez moi foi de prestre, je vous dis la ve<lb n="22" break="no"/>rité.</s>
+<s xml:id="o.j4.a1668.m02.s021">Ce n'est point Madame le Fevre qui m'en a parlé.</s>
+<s xml:id="o.j4.a1668.m02.s022">Je vous
+<lb n="23"/>en asseure foi de prestre, la chose est comme je vous la dis, vous me
+<lb n="24"/>devez croire.</s>
+<s xml:id="o.j4.a1668.m02.s023">En effet on eust bien dû l'en croire apres de tels sermens,
+<lb n="25"/>s'il n'y eust pas eu des prejugez aussi forts que ces affirmations pour
+<lb n="26"/>en douter ....</s>
+<s xml:id="o.j4.a1668.m02.s024">Il vouloit encore asseurer que cela s'estoit tout
+<lb n="27"/>comme il l'avoit dit, mais elle le supplia d'en demeurer là et de
+<lb n="28"/>lui dire seulement ce qu'il estoit resolu de faire le lendemain.</s>
+<s xml:id="o.j4.a1668.m02.s025"><lb n="29"/>Il dit qu'il beniroit simplement les cierges et qu'on nous les porteroit
+<lb n="30"/>à la porte .....</s>
+<s xml:id="o.j4.a1668.m02.s026">Il se mit à faire ensuite de grandes protestations
+<lb n="31"/>du regret qu'il avoit de ne pouvoir faire davantage .... et apres
+<lb n="32"/>en avoir bien dit il adjouta que c'estoit grand dommage qu'il n'y
+<lb n="33"/>eust qu'un seul petit point où nous manquions d'obeissance ...</s>
+<s xml:id="o.j4.a1668.m02.s027"><lb n="34"/>Ce qu'il sçait dire sur cela ne vaut pas la peine de le rapporter,
+<lb n="35"/>quoyqu'à chaque mot qu'on luy respond il dise toujours, je sçay
+<pb n="5v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f16.item"/><fw type="head" place="top-right">Fevrier 1 ... 14.</fw><lb n="1"/>tout cela, je sçay tout.</s>
+<s xml:id="o.j4.a1668.m02.s028">Jusques là que quand elle luy dit qu'au lieu
+<lb n="2"/>qu'il nous donnoit tant de loüanges dans tout le reste, et ne nous
+<lb n="3"/>blamoit qu'en un seul point, nous n'avions au contraire de l'asseu<lb n="4" break="no"/>rance que sur ce point et craignions beaucoup devant Dieu de nous
+<lb n="5"/>acquiter si imparfaitement de tous nos autres devoirs, mais que pour
+<lb n="6"/>celui là nostre conscience nous rendoit témoignage que nous n'y agissions
+<lb n="7"/>par aucun motif humain, et qu'il n'y avoit que l'apprehension de
+<lb n="8"/>l'offenser qui nous portast à nous exposer à tout souffrir et à tout perdre
+<lb n="9"/>plustost que d'agir contre la sincerité.</s>
+<s xml:id="o.j4.a1668.m02.s029">Il repliqua qu'il sçavoit aussy
+<lb n="10"/>tout cela que nous agissions par conscience, mais que le mal estoit que
+<lb n="11"/>nostre conscience estoit mal asseurée et que nous ne l'appuyions que
+<lb n="12"/>sur des raisons et des opinions bien lubriques.</s>
+<s xml:id="o.j4.a1668.m02.s030">Au beau mot ....
+<lb n="13"/>Elle l'interrompit en lui disant que le lieu ny l'heure n'estoient pas
+<lb n="14"/>propres à s'entretenir de ces matieres ...</s></p>
+<p><s xml:id="o.j4.a1668.m02.s031"><lb n="15"/>Le Mardy quatorzieme Nostre Mere demanda à <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Rey
+<lb n="16"/>s'il nous donneroit des cendres le lendemain premier jour de
+<lb n="17"/>Caresme.</s>
+<s xml:id="o.j4.a1668.m02.s032">il luy dit qu'il ne pouvoit encore lui repondre parce qu'il
+<lb n="18"/>n'avoit point receu de nouvelles de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Paris ...</s>
+<s xml:id="o.j4.a1668.m02.s033">Neanmoins
+<lb n="19"/>ajouta-t-il je vous puis dire que si je n'en reçois point de response
+<lb n="20"/>je vous donneray des cendres, mais ma <choice><abbr>R.de</abbr><expan>Reverende</expan></choice> Mere ce sera le
+<lb n="21"/>voile levé s'il vous plaist.</s>
+<s xml:id="o.j4.a1668.m02.s034">Je vous prie de croire que ce n'est point
+<lb n="22"/><choice><abbr>M.e</abbr><expan>Madame</expan></choice> le Fevre qui m'en a parlé, mais c'est que ma <choice><abbr>R.de</abbr><expan>Reverende</expan></choice> Mere
+<lb n="23"/>c'est la decence de ne se pas presenter voilée pour recevoir des cendres.</s>
+<s xml:id="o.j4.a1668.m02.s035"><lb n="24"/>Pour les recevoir dans une disposition qui ne soit pas messeante,
+<lb n="25"/>il faut s'y presenter avec humilité et decence.</s>
+<s xml:id="o.j4.a1668.m02.s036"><choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> luy dit que
+<lb n="26"/>rien n'estoit plus decent à des <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> que d'estre voilées, et que dans la
+<lb n="27"/>plus part des anciens monasteres l'on ne donne les cendres que sur
+<lb n="28"/>le voile, et qu'il n'y a quasi que dans les nouvelles maisons, comme
+<lb n="29"/>des Filles de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marie et des Ursulines que cela ne se fait point.</s>
+<s xml:id="o.j4.a1668.m02.s037"><lb n="30"/>Il repartit .... que comme il n'avoit pas encore 36. ans il n'avoit
+<lb n="31"/>pas esté dans tous les monasteres pour sçavoir ce qui s'y pratique
+<lb n="32"/>...</s>
+<s xml:id="o.j4.a1668.m02.s038">Qu'il avoit esté dans une maison de Religieuses fort
+<lb n="33"/>regulieres qui les reçoivent le voile levé ... ajoutant, Je vous
+<lb n="34"/>supplie de croire, ma <choice><abbr>R.de</abbr><expan>Reverende</expan></choice> Mere, que ce n'est point que je vous
+<lb n="35"/>veuille voir.</s>
+<s xml:id="o.j4.a1668.m02.s039">Vos Sœurs Converses ont cru il y a quelque tems
+<fw type="catch" place="bottom">que je les</fw><pb n="6r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f17.item"/><fw type="folio" place="top-right">6.</fw><fw type="head" place="top-right">Fevrier 14.</fw><lb n="1"/>que je les voulois regarder quand je tenois le flambeau à la
+<lb n="2"/>Communion.</s>
+<s xml:id="o.j4.a1668.m02.s040">Je vous avoüe que j'en ay eu veritablement bien
+<lb n="3"/>du ressentiment.</s>
+<s xml:id="o.j4.a1668.m02.s041">ho à Dieu ne plaise, ma <choice><abbr>R.de</abbr><expan>Reverende</expan></choice> Mere, que
+<lb n="4"/>moi qui suis un prestre je vous veuille regarder.</s>
+<s xml:id="o.j4.a1668.m02.s042">Mais ... quel
+<lb n="5"/>moyen de donner des cendres à un voile, ce n'est pas une chose
+<lb n="6"/>animée pour lui dire <hi rend="underline"><foreign xml:lang="la" rend="underline">Memento homo</foreign></hi>.</s>
+<s xml:id="o.j4.a1668.m02.s043">Mais j'espere bien
+<lb n="7"/>aussi que vous leverez vos voiles, et toujours je recevray ce soir
+<lb n="8"/>la reponce de <choice><abbr>Mgr.</abbr><expan>Monseigneur</expan></choice> qui me determinera ce que j'auray à faire.</s>
+<s xml:id="o.j4.a1668.m02.s044"><lb n="9"/><choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> luy dit, qu'il estoit facile de voir que c'estoit la touriere
+<lb n="10"/>qui l'avoit prevenu là dessus..</s>
+<s xml:id="o.j4.a1668.m02.s045">Il voulut dire que c'estoit ces Mes<lb n="11" break="no"/>sieurs...</s>
+<s xml:id="o.j4.a1668.m02.s046">Mais on lui dit que pas un d'eux n'estoit ceans l'an<lb n="12" break="no"/>née passée .....</s>
+<s xml:id="o.j4.a1668.m02.s047"><choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> luy dit ... que quand tout cela vi<lb n="13" break="no"/>endroit un jour à estre connu il ne lui seroit pas fort avanta<lb n="14" break="no"/>geux que l'on vist qu'il n'avoit fait ici que suivre les pas de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du
+<lb n="15"/>Saugey, et qu'il avoit observé comme une loy les choses les plus
+<lb n="16"/>injustes qu'il lui avoit plu de faire contre nous.</s>
+<s xml:id="o.j4.a1668.m02.s048">Que voulez vous
+<lb n="17"/>dire, Ma <choice><abbr>R.de</abbr><expan>Reverende</expan></choice> Mere, que cela se sçaura un jour?</s>
+<s xml:id="o.j4.a1668.m02.s049">quel jour
+<lb n="18"/>pensez vous que ce soit?</s>
+<s xml:id="o.j4.a1668.m02.s050">C'est donc celui du jugement?</s>
+<s xml:id="o.j4.a1668.m02.s051">C'en est
+<lb n="19"/>un grand, repartit ma Sœur Angelique, et il merite bien
+<lb n="20"/>que l'on pense dès à present à ce qui y sera découvert.</s>
+<s xml:id="o.j4.a1668.m02.s052">La
+<lb n="21"/>Captivité dans laquelle on nous retient à cette heure, dit <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice>,
+<lb n="22"/>n'empeschera point que tout ce que l'on nous fait ne soit con<lb n="23" break="no"/>nu de tout le monde; et pour moi je vous conseille ..... de ne
+<lb n="24"/>point donner sujet au monde de dire .. que vous n'avez fait
+<lb n="25"/>ici que suivre <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> du Saugey dans des choses où il n'a agi que
+<lb n="26"/>par passion.</s>
+<s xml:id="o.j4.a1668.m02.s053">Ha, ma <choice><abbr>R.de</abbr><expan>Reverende</expan></choice> Mere s'ecria-t-il en riant, verita<lb n="27" break="no"/>blement vostre conseil est bon.</s>
+<s xml:id="o.j4.a1668.m02.s054">Mais je ne puis faire autrement.</s>
+<s xml:id="o.j4.a1668.m02.s055"><lb n="28"/>Je suis ici par l'ordre de <choice><abbr>Mgr.</abbr><expan>Monseigneur</expan></choice> il faut que je luy obeïsse ...</s>
+<s xml:id="o.j4.a1668.m02.s056"><choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice>
+<lb n="29"/>luy representa que quand mesme il luy auroit fait ce com<lb n="30" break="no"/>mandement, lui n'auroit pas esté obligé d'y deferer puis qu'il
+<lb n="31"/>estoit injuste.</s>
+<s xml:id="o.j4.a1668.m02.s057">Il repondit, ho ma <choice><abbr>R.de</abbr><expan>Reverende</expan></choice> Mere, je sçay bien, je
+<lb n="32"/>sçay bien on ne doit point obeïr en ce qui est de mauvais ou
+<lb n="33"/>qui seroit contre les commandemens de Dieu;</s>
+<s xml:id="o.j4.a1668.m02.s058">Et aussi si <choice><abbr>M.</abbr><expan>Monsieur</expan></choice>
+<lb n="34"/>de Paris me vouloit commander quelque chose qui y fust con<lb n="35" break="no"/>traire je ne luy obeïrois pas, je lui dirois, <choice><abbr>Mgr.</abbr><expan>Monseigneur</expan></choice> je suis
+<pb n="6v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f18.item"/><fw type="head" place="top-right">Fevrier 14.</fw><lb n="1"/>prestre, je dois obeïr à Dieu ...</s>
+<s xml:id="o.j4.a1668.m02.s059">Car je sçay ma <choice><abbr>R.de</abbr><expan>Reverende</expan></choice> Mere que
+<lb n="2"/>je dois avoir deux principes pour regle de ma conduitte.</s>
+<s xml:id="o.j4.a1668.m02.s060">Le
+<lb n="3"/>premier c'est Dieu à qui je dois obeïr par dessus toutes choses.</s>
+<s xml:id="o.j4.a1668.m02.s061">Le
+<lb n="4"/>second c'est mes Superieurs par le moyen desquels Dieu me fait
+<lb n="5"/>connoitre ce qu'il demande de moy.</s>
+<s xml:id="o.j4.a1668.m02.s062">Car voyez vous, ma <choice><abbr>R.de</abbr><expan>Reverende</expan></choice> Mere,
+<lb n="6"/>Dieu ne nous parle pas par lui mesme ...</s>
+<s xml:id="o.j4.a1668.m02.s063">Et ainsi je suis asseu<lb n="7" break="no"/>ré que tant que je ne feray que suivre les ordres de mes Supe<lb n="8" break="no"/>rieurs, je ne sçaurois manquer ..</s>
+<s xml:id="o.j4.a1668.m02.s064">Et tout de mesme, ma <choice><abbr>R.de</abbr><expan>Reverende</expan></choice>
+<lb n="9"/>Mere, que ... vous dites que vous avez vostre conscience qui
+<lb n="10"/>vous oblige et qui vous retient, aussi <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Paris de son costé croit
+<lb n="11"/>estre obligé en conscience de vous traitter comme il vous traitte.</s>
+<s xml:id="o.j4.a1668.m02.s065"><lb n="12"/>... S'il me permet de vous donner des cendres je le feray, et
+<lb n="13"/>mesme en tout cas, si je n'en reçois point de reponse je vous les
+<lb n="14"/>donneray, car vous leverez vos voiles, n'est ce pas Ma <choice><abbr>R.de</abbr><expan>Reverende</expan></choice> Mere?</s>
+<s xml:id="o.j4.a1668.m02.s066"><lb n="15"/><choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> luy dit encore que cela ne se pouvoit ...</s>
+<s xml:id="o.j4.a1668.m02.s067">Il dit ... ce qui
+<lb n="16"/>est en coustume doit toujours estre observé, <hi rend="underline"><foreign xml:lang="la" rend="underline">Consuetudo habet</foreign></hi>
+<lb n="17"/><hi rend="underline"><foreign xml:lang="la" rend="underline">vim legis</foreign></hi>, la Sœur Angelique entend bien ce latin.</s>
+<s xml:id="o.j4.a1668.m02.s068">Elle luy
+<lb n="18"/>dit que cette regle pouvoit estre mieux appliquée à nostre
+<lb n="19"/>avantage sur le sujet dont il s'agissoit, ... que la coustume
+<lb n="20"/>de recevoir des cendres sur le voile mesme estoit observée
+<lb n="21"/>depuis long tems dans les maisons les plus regulieres, entre
+<lb n="22"/>autres les Celestes où elle a demeuré durant son exil.</s>
+<s xml:id="o.j4.a1668.m02.s069">il dit
+<lb n="23"/>que ... il n'y avoit pourtant pas moyen de le faire ceans.</s>
+<s xml:id="o.j4.a1668.m02.s070"><lb n="24"/><choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> le pressa fort de lui dire ce qu'il y avoit de commun
+<lb n="25"/>en cette Ceremonie avec la Signature, pour faire qu'il fust
+<lb n="26"/>mal à propos de recevoir des cendres sur le voile quand on n'a
+<lb n="27"/>pas signé, au lieu que cela est permis et approuvé dans les
+<lb n="28"/>monasteres où l'on a signé ....</s>
+<s xml:id="o.j4.a1668.m02.s071">il persistoit à <unclear>dire</unclear> asseurer
+<lb n="29"/>que la touriere n'avoit point contribué à luy faire prendre
+<lb n="30"/>cette resolution ...</s>
+<s xml:id="o.j4.a1668.m02.s072">Il repartit Ma <choice><abbr>R.de</abbr><expan>Reverende</expan></choice> Mere vous croirez
+<lb n="31"/>ce qu'il vous plaira ....</s>
+<s xml:id="o.j4.a1668.m02.s073">Et si vous ne laissez pas de dire que
+<lb n="32"/>c'est <choice><abbr>M.e</abbr><expan>Madame</expan></choice> le Fevre, je ne dois pas m'en mettre en peine, et
+<lb n="33"/>j'auray sujet de dire en faisant mon devoir <hi rend="underline"><foreign xml:lang="la" rend="underline">Supra dorsum</foreign></hi>
+<lb n="34"/><hi rend="underline"><foreign xml:lang="la" rend="underline">meum fabricaverunt peccatores</foreign></hi>.</s>
+<s xml:id="o.j4.a1668.m02.s074"><choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> lui dit ... qu'encore
+<lb n="35"/>qu'il soit tres veritable que nous ne sommes que des peche<fw type="catch" place="bottom">resses</fw><pb n="7r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f19.item"/><fw type="folio" place="top-right">7.</fw><fw type="head" place="top-right">Febvrier 14. 15-16. 21.</fw><lb n="1" break="no"/>resses, comme nous le reconnoissons devant Dieu, ce n'est pas
+<lb n="2"/>neanmoins en ce que nous croyons que <choice><abbr>M.e</abbr><expan>Madame</expan></choice> le Fevre luy a peut
+<lb n="3"/>estre dit pour le porter à ne nous vouloir pas donner des cendres
+<lb n="4"/>si nous ne levions nos voiles.</s>
+<s xml:id="o.j4.a1668.m02.s075">Il repartit, ho ma <choice><abbr>R.de</abbr><expan>Reverende</expan></choice> Mere, je
+<lb n="5"/>m'entens bien ...</s>
+<s xml:id="o.j4.a1668.m02.s076">ce n'est pas que je ne sois tout à fait bien edifié de
+<lb n="6"/>vous ...</s>
+<s xml:id="o.j4.a1668.m02.s077">Mais je dis ma <choice><abbr>R.de</abbr><expan>Reverende</expan></choice> Mere, que sur ce point là, si vous
+<lb n="7"/>dites que c'est <choice><abbr>M.e</abbr><expan>Madame</expan></choice> le Fevre ... je pourray dire sur ce sujet <hi rend="underline"><foreign xml:lang="la" rend="underline">Supra</foreign></hi>
+<lb n="8"/><hi rend="underline"><foreign xml:lang="la" rend="underline">dorsum meum fabricaverunt peccatores</foreign></hi> .....</s></p>
+<p><s xml:id="o.j4.a1668.m02.s078"><lb n="9"/>.... On luy demanda pour ce qui estoit des sept Pseaumes
+<lb n="10"/>s'il ne les diroit pas avec nous selon la coutume.</s>
+<s xml:id="o.j4.a1668.m02.s079">Il dit que
+<lb n="11"/>non parce que cela nous donneroit occasion de lui repondre
+<lb n="12"/>et qu'il ne le devoit pas.</s>
+<s xml:id="o.j4.a1668.m02.s080">On lui dit que nous luy avions
+<lb n="13"/>bien repondu il y avoit peu de jours à l'enterrement de ma
+<lb n="14"/>Sœur Catherine Eugenie.</s>
+<s xml:id="o.j4.a1668.m02.s081">Il repliqua que ce n'estoit pas de
+<lb n="15"/>mesme ....</s></p>
+<p><s xml:id="o.j4.a1668.m02.s082"><lb n="16"/>Le Mercredy <choice><abbr>15.e</abbr><expan>quinziesme</expan></choice> premier jour de Caresme il resolut
+<lb n="17"/>de ne donner des cendres qu'aux seculieres ....</s></p>
+<p><s xml:id="o.j4.a1668.m02.s083"><lb n="18"/>Ce mesme jour l'on commença à ne disner qu'à 5. heures
+<lb n="19"/>au soir <choice><abbr>&amp;c.</abbr><expan>et cetera</expan></choice> comme l'on avoit fait les 2. caresmes prece<lb n="20" break="no"/>dens ...</s></p>
+<p><s xml:id="o.j4.a1668.m02.s084"><lb n="21"/>Le Jeudy <choice><abbr>16.e</abbr><expan>seiziesme</expan></choice> <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Hilaire aprit à nos meres la
+<lb n="22"/>mort de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> le Comte frere de la Mere prieure de Paris dont
+<lb n="23"/>nous n'avions sçu quoique ce soit encore qu'il y eut deja un an,
+<lb n="24"/>ce qui est une grande preuve de nostre captivité .....</s>
+<s xml:id="o.j4.a1668.m02.s085">Ensuitte
+<lb n="25"/>on dit à <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de la Ferté qui estoit present que puisque l'occasion
+<lb n="26"/>s'en presentoit il falloit verifier une chose que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Rey avoit
+<lb n="27"/>dite ...</s>
+<s xml:id="o.j4.a1668.m02.s086">on luy raporta l'histoire qu'il avoit faitte à ma Sœur
+<lb n="28"/>Angelique de ce que les gardes lui avoient dit pour l'empescher
+<lb n="29"/>de faire la ceremonie, et comme il l'avoit asseuré foy de
+<lb n="30"/>prestre <choice><abbr>&amp;c.</abbr><expan>et cetera</expan></choice> ....</s>
+<s xml:id="o.j4.a1668.m02.s087"><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de la Ferté interrompit .... avec eton<lb n="31" break="no"/>nement, quoi, <choice><abbr>Mad.e</abbr><expan>Madame</expan></choice>, il vous a dit cela, et il ajouta, Nous ne
+<lb n="32"/>nous meslons que de nostre fait, ces choses là ne nous regar<lb n="33" break="no"/>dent point ...</s></p>
+<p><s xml:id="o.j4.a1668.m02.s088"><lb n="34"/>Le Mardy <choice><abbr>21.e</abbr><expan>vingt et uniesme</expan></choice> l'exempt demanda nostre mere ... à qui il
+<lb n="35"/>dit qu'il avoit appris de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Hilaire que nous desirions de
+<pb n="7v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f20.item"/><lb n="1"/>continuer le mur du petit jardin sur quoi donnent les fenestres du
+<lb n="2"/>tour, de la cuisine <choice><abbr>&amp;c.</abbr><expan>et cetera</expan></choice>, et de changer la porte de place afin qu'il
+<lb n="3"/>fust tout à fait de closture ...</s>
+<s xml:id="o.j4.a1668.m02.s089">que ... elle pouvoit y faire travailler
+<lb n="4"/>....</s>
+<s xml:id="o.j4.a1668.m02.s090">Mais que pour ce qui estoit du jardin de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Antoine ... il en avoit
+<lb n="5"/>parlé à <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <choice><abbr>L'Archev.</abbr><expan>l'Archevesque</expan></choice> .... à cause des murs qui tiennent à la basse
+<lb n="6"/>Cour, et que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <choice><abbr>L'Archev.</abbr><expan>l'Archevesque</expan></choice> ... le trouvoit bon, pourveu qu'il en gardast
+<lb n="7"/>toujours la clef, et qu'il y pust entrer quand il seroit necessaire ....</s>
+<s xml:id="o.j4.a1668.m02.s091"><lb n="8"/><choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> respondit ... que la closture n'y seroit point tant qu'il en
+<lb n="9"/>auroit les clefs ...</s>
+<s xml:id="o.j4.a1668.m02.s092">Il l'asseura avec serment que ni lui ni qui que ce
+<lb n="10"/>soit n'y entreroit jamais ...</s>
+<s xml:id="o.j4.a1668.m02.s093">qu'il l'enfermeroit dans sa chambre
+<lb n="11"/>...</s>
+<s xml:id="o.j4.a1668.m02.s094">que nous pouvions y faire mettre telles barricades qu'il nous
+<lb n="12"/>plairoit ...</s>
+<s xml:id="o.j4.a1668.m02.s095">qu'il ne nous demandoit autre chose sinon que la
+<lb n="13"/>porte ne fust point murée ...</s>
+<s xml:id="o.j4.a1668.m02.s096">On rejetta cette proposition avec
+<lb n="14"/>horreur.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j4.a1668.m02">
+<pb n="4v"/>
+<head><s xml:id="m.j4.a1668.m02.s001" corresp="#o.j4.a1668.m02.s001">Février.</s></head>
+<p><s xml:id="m.j4.a1668.m02.s002" corresp="#o.j4.a1668.m02.s002">Le mercredi, premier jour du mois, ma sœur Angélique, qui avait eu soin de la sacristie en l'absence de la mère prieure, parla dès le matin à Monsieur Rey pour savoir de lui s'il ne nous distribuerait pas les cierges à la grille.</s>
+<s xml:id="m.j4.a1668.m02.s003" corresp="#o.j4.a1668.m02.s003">Il répondit qu'il ne lui était pas permis de faire autrement qu'on avait accoutumé de faire avant lui.</s>
+<s xml:id="m.j4.a1668.m02.s004" corresp="#o.j4.a1668.m02.s004">Elle répliqua que c'était justement cette raison qui lui donnait la liberté d'accorder ce que nous lui demandions, parce que Monsieur du Sauget, qui avait été ici deux ans à cette fête, n'avait suivi aucune règle certaine dans sa conduite, ayant une année distribué les cierges de la manière ordinaire et n'ayant pas voulu le faire l'autre, bien que les choses fussent dans le même état.</s>
+<s xml:id="m.j4.a1668.m02.s005" corresp="#o.j4.a1668.m02.s005">Qu'ainsi il pouvait choisir, des deux exemples qu'il lui avait donnés, celui qui était le plus juste et le plus charitable.</s>
+<s xml:id="m.j4.a1668.m02.s006" corresp="#o.j4.a1668.m02.s006">Il répondit qu'il ne suivait que les ordres de Monsieur l'Archevêque, et que nous savions bien qu'il avait défendu de faire des cérémonies dans notre église.</s>
+<s xml:id="m.j4.a1668.m02.s007" corresp="#o.j4.a1668.m02.s007">Elle repartit que la sentence de Monsieur l'Archevêque, sur laquelle on prétendait fonder cette prétendue défense, n'en disait pas un mot, et que Monsieur du Sauget l'avait étendue à tout ce qu'il avait voulu.</s>
+<s xml:id="m.j4.a1668.m02.s008" corresp="#o.j4.a1668.m02.s008">Il lui dit qu'il y penserait et qu'il lui dirait le soir, à l'heure de complies, sa résolution.</s>
+<s xml:id="m.j4.a1668.m02.s009" corresp="#o.j4.a1668.m02.s009">Elle lui répliqua qu'elle le suppliait donc de ne prendre conseil que de Dieu et du devoir de son ministère, et non de la tourière.</s>
+<s xml:id="m.j4.a1668.m02.s010" corresp="#o.j4.a1668.m02.s010">Il haussa la voix pour dire : « Moi, je prendrais avis d'une femme ! Oh ! que Dieu me garde de prendre d'autre conseil que celui de ma conscience !</s>
+<s xml:id="m.j4.a1668.m02.s011" corresp="#o.j4.a1668.m02.s011">Mais croyez-moi, ma sœur, je ne parle de rien de tout cela à Madame Le Fèvre. »</s>
+<s xml:id="m.j4.a1668.m02.s012" corresp="#o.j4.a1668.m02.s012">Ma sœur Angélique répondit qu'il avait grande raison d'en user de la manière qu'il venait de dire, et de ne consulter que son devoir et les règles de l'Église.</s>
+<s xml:id="m.j4.a1668.m02.s013" corresp="#o.j4.a1668.m02.s013">Il répondit que les règles d'un prêtre étaient le droit canonique.</s>
+<pb n="5r"/><s xml:id="m.j4.a1668.m02.s014" corresp="#o.j4.a1668.m02.s014">Elle répondit qu'il ne l'observait pourtant pas en ce qui nous regardait, puisque, quand même on aurait pris à la rigueur la sentence de Monsieur de Paris pour un véritable interdit, ce qu'elle n'était pas, il aurait vu par la règle du droit qu'il fallait chanter les messes à Noël portes ouvertes et cloches sonnantes, ce qu'il n'avait pas voulu faire.</s>
+<s xml:id="m.j4.a1668.m02.s015" corresp="#o.j4.a1668.m02.s015">Il l'avoua, mais en disant que c'était parce que les autres ne l'avaient pas fait avant lui.</s>
+<s xml:id="m.j4.a1668.m02.s016" corresp="#o.j4.a1668.m02.s016">Elle repartit que c'était donc parce qu'il ne se trouve point d'exemple dans le droit canonique d'une affaire comme la nôtre et d'un procédé pareil à celui dont on use envers nous, l'Église n'ayant rien ordonné en des cas semblables parce qu'elle n'en a jamais prévu de tels, qu'il faut que les prêtres qu'on met ici empruntent les uns aux autres la loi qu'ils ont faite eux-mêmes, s'obligeant à continuer ce qu'ils ont mal commencé, sans en rendre d'autre raison sinon que, quelque injuste que ce soit, cela s'est déjà pratiqué.</s>
+<s xml:id="m.j4.a1668.m02.s017" corresp="#o.j4.a1668.m02.s017">Il reçut tout cela sans se fâcher, disant toujours qu'il n'était pas le maître.</s></p>
+<p><s xml:id="m.j4.a1668.m02.s018" corresp="#o.j4.a1668.m02.s018">Le soir, il vint après complies, et ma sœur Angélique lui demanda s'il avait résolu quelque chose pour le lendemain.</s>
+<s xml:id="m.j4.a1668.m02.s019" corresp="#o.j4.a1668.m02.s019">« Oui, ma sœur, lui dit-il, je m'en vais vous dire la vérité : ce matin, après vous avoir quittée, comme je sortais d'ici, j'ai rencontré ces messieurs sur le pavé devant la porte de l'église, je veux dire messieurs les gardes, vous m'entendez bien ; croyez-moi, tous deux, sans même que je leur eusse rien dit, se sont adressés à moi : "Monsieur, m'ont-ils dit, c'est demain jour de cérémonie, prenez garde à ce que vous ferez."</s>
+<s xml:id="m.j4.a1668.m02.s020" corresp="#o.j4.a1668.m02.s020">Voilà ce qu'ils m'ont dit ; croyez-moi, foi de prêtre, je vous dis la vérité.</s>
+<s xml:id="m.j4.a1668.m02.s021" corresp="#o.j4.a1668.m02.s021">Ce n'est point Madame Le Fèvre qui m'en a parlé.</s>
+<s xml:id="m.j4.a1668.m02.s022" corresp="#o.j4.a1668.m02.s022">Je vous en assure, foi de prêtre, la chose est comme je vous la dis, vous devez me croire. »</s>
+<s xml:id="m.j4.a1668.m02.s023" corresp="#o.j4.a1668.m02.s023">En effet, on aurait bien dû l'en croire après de tels serments, s'il n'y avait eu, pour en douter, des préjugés aussi forts que ces affirmations.</s>
+<s xml:id="m.j4.a1668.m02.s024" corresp="#o.j4.a1668.m02.s024">Il voulait encore assurer que tout s'était passé comme il l'avait dit, mais elle le supplia d'en demeurer là et de lui dire seulement ce qu'il était résolu de faire le lendemain.</s>
+<s xml:id="m.j4.a1668.m02.s025" corresp="#o.j4.a1668.m02.s025">Il dit qu'il bénirait simplement les cierges et qu'on nous les porterait à la porte.</s>
+<s xml:id="m.j4.a1668.m02.s026" corresp="#o.j4.a1668.m02.s026">Il se mit ensuite à faire de grandes protestations du regret qu'il avait de ne pouvoir faire davantage, et, après en avoir bien dit, il ajouta que c'était grand dommage qu'il n'y eût qu'un seul petit point sur lequel nous manquions d'obéissance.</s>
+<pb n="5v"/><s xml:id="m.j4.a1668.m02.s027" corresp="#o.j4.a1668.m02.s027">Ce qu'il sait dire là-dessus ne vaut pas la peine d'être rapporté, quoique, à chaque mot qu'on lui répond, il dise toujours : « Je sais tout cela, je sais tout. »</s>
+<s xml:id="m.j4.a1668.m02.s028" corresp="#o.j4.a1668.m02.s028">Jusque-là que, quand elle lui dit qu'au lieu qu'il nous donnait tant de louanges sur tout le reste et ne nous blâmait que sur un seul point, nous n'avions au contraire d'assurance que sur ce point, et craignions beaucoup devant Dieu de nous acquitter si imparfaitement de tous nos autres devoirs, mais que pour celui-là notre conscience nous rendait témoignage que nous n'y agissions par aucun motif humain, et qu'il n'y avait que la crainte de l'offenser qui nous portât à nous exposer à tout souffrir et à tout perdre plutôt que d'agir contre la sincérité.</s>
+<s xml:id="m.j4.a1668.m02.s029" corresp="#o.j4.a1668.m02.s029">Il répliqua qu'il savait aussi tout cela, que nous agissions par conscience, mais que le mal était que notre conscience était mal assurée et que nous ne l'appuyions que sur des raisons et des opinions bien glissantes.</s>
+<s xml:id="m.j4.a1668.m02.s030" corresp="#o.j4.a1668.m02.s030">À ce beau mot, elle l'interrompit en lui disant que ni le lieu ni l'heure n'étaient propres à s'entretenir de ces matières.</s></p>
+<p><s xml:id="m.j4.a1668.m02.s031" corresp="#o.j4.a1668.m02.s031">Le mardi quatorze, notre mère demanda à Monsieur Rey s'il nous donnerait les cendres le lendemain, premier jour du carême.</s>
+<s xml:id="m.j4.a1668.m02.s032" corresp="#o.j4.a1668.m02.s032">Il lui dit qu'il ne pouvait encore lui répondre, parce qu'il n'avait point reçu de nouvelles de Monsieur de Paris.</s>
+<s xml:id="m.j4.a1668.m02.s033" corresp="#o.j4.a1668.m02.s033">« Néanmoins, ajouta-t-il, je puis vous dire que, si je ne reçois point de réponse, je vous donnerai les cendres ; mais, ma révérende mère, ce sera le voile levé, s'il vous plaît.</s>
+<s xml:id="m.j4.a1668.m02.s034" corresp="#o.j4.a1668.m02.s034">Je vous prie de croire que ce n'est point Madame Le Fèvre qui m'en a parlé ; mais c'est que, ma révérende mère, la décence veut qu'on ne se présente pas voilée pour recevoir les cendres.</s>
+<s xml:id="m.j4.a1668.m02.s035" corresp="#o.j4.a1668.m02.s035">Pour les recevoir dans une disposition qui ne soit pas malséante, il faut s'y présenter avec humilité et décence. »</s>
+<s xml:id="m.j4.a1668.m02.s036" corresp="#o.j4.a1668.m02.s036">Notre mère lui dit que rien n'était plus décent pour des religieuses que d'être voilées, que dans la plupart des anciens monastères on ne donne les cendres que sur le voile, et que ce n'est guère que dans les nouvelles maisons, comme chez les Filles de Sainte-Marie et les Ursulines, que cela ne se fait point.</s>
+<s xml:id="m.j4.a1668.m02.s037" corresp="#o.j4.a1668.m02.s037">Il repartit que, comme il n'avait pas encore trente-six ans, il n'avait pas été dans tous les monastères pour savoir ce qui s'y pratique.</s>
+<s xml:id="m.j4.a1668.m02.s038" corresp="#o.j4.a1668.m02.s038">Qu'il avait été dans une maison de religieuses fort régulières qui les reçoivent le voile levé ; et il ajouta : « Je vous supplie de croire, ma révérende mère, que ce n'est point que je veuille vous voir.</s>
+<pb n="6r"/><s xml:id="m.j4.a1668.m02.s039" corresp="#o.j4.a1668.m02.s039">Vos sœurs converses ont cru, il y a quelque temps, que je voulais les regarder quand je tenais le flambeau à la communion.</s>
+<s xml:id="m.j4.a1668.m02.s040" corresp="#o.j4.a1668.m02.s040">Je vous avoue que j'en ai eu vraiment bien du ressentiment.</s>
+<s xml:id="m.j4.a1668.m02.s041" corresp="#o.j4.a1668.m02.s041">Oh ! à Dieu ne plaise, ma révérende mère, que moi, qui suis prêtre, je veuille vous regarder.</s>
+<s xml:id="m.j4.a1668.m02.s042" corresp="#o.j4.a1668.m02.s042">Mais quel moyen de donner les cendres à un voile ? Ce n'est pas une chose animée, pour lui dire Memento homo.</s>
+<s xml:id="m.j4.a1668.m02.s043" corresp="#o.j4.a1668.m02.s043">Mais j'espère bien aussi que vous lèverez vos voiles ; et de toute façon je recevrai ce soir la réponse de Monseigneur, qui me décidera sur ce que j'aurai à faire. »</s>
+<s xml:id="m.j4.a1668.m02.s044" corresp="#o.j4.a1668.m02.s044">Notre mère lui dit qu'il était facile de voir que c'était la tourière qui l'avait prévenu là-dessus.</s>
+<s xml:id="m.j4.a1668.m02.s045" corresp="#o.j4.a1668.m02.s045">Il voulut dire que c'étaient ces messieurs.</s>
+<s xml:id="m.j4.a1668.m02.s046" corresp="#o.j4.a1668.m02.s046">Mais on lui dit que pas un d'eux n'était céans l'année passée.</s>
+<s xml:id="m.j4.a1668.m02.s047" corresp="#o.j4.a1668.m02.s047">Notre mère lui dit que, quand tout cela viendrait un jour à être connu, il ne lui serait pas fort avantageux qu'on vît qu'il n'avait fait ici que suivre les pas de Monsieur du Sauget, et qu'il avait observé comme une loi les choses les plus injustes qu'il avait plu à celui-ci de faire contre nous.</s>
+<s xml:id="m.j4.a1668.m02.s048" corresp="#o.j4.a1668.m02.s048">« Que voulez-vous dire, ma révérende mère, que cela se saura un jour ?</s>
+<s xml:id="m.j4.a1668.m02.s049" corresp="#o.j4.a1668.m02.s049">Quel jour pensez-vous que ce soit ?</s>
+<s xml:id="m.j4.a1668.m02.s050" corresp="#o.j4.a1668.m02.s050">C'est donc celui du jugement ? »</s>
+<s xml:id="m.j4.a1668.m02.s051" corresp="#o.j4.a1668.m02.s051">« C'en est un grand, repartit ma sœur Angélique, et il mérite bien qu'on pense dès à présent à ce qui y sera découvert. »</s>
+<s xml:id="m.j4.a1668.m02.s052" corresp="#o.j4.a1668.m02.s052">« La captivité dans laquelle on nous retient à cette heure, dit notre mère, n'empêchera point que tout ce qu'on nous fait ne soit connu de tout le monde ; et pour moi, je vous conseille de ne point donner sujet au monde de dire que vous n'avez fait ici que suivre Monsieur du Sauget dans des choses où il n'a agi que par passion. »</s>
+<s xml:id="m.j4.a1668.m02.s053" corresp="#o.j4.a1668.m02.s053">« Ah ! ma révérende mère, s'écria-t-il en riant, vraiment votre conseil est bon.</s>
+<s xml:id="m.j4.a1668.m02.s054" corresp="#o.j4.a1668.m02.s054">Mais je ne puis faire autrement.</s>
+<s xml:id="m.j4.a1668.m02.s055" corresp="#o.j4.a1668.m02.s055">Je suis ici par l'ordre de Monseigneur, il faut que je lui obéisse. »</s>
+<s xml:id="m.j4.a1668.m02.s056" corresp="#o.j4.a1668.m02.s056">Notre mère lui représenta que, quand même il lui aurait fait ce commandement, il n'aurait pas été obligé d'y déférer, puisqu'il était injuste.</s>
+<s xml:id="m.j4.a1668.m02.s057" corresp="#o.j4.a1668.m02.s057">Il répondit : « Oh ! ma révérende mère, je sais bien, je sais bien qu'on ne doit point obéir en ce qui est mauvais ou qui serait contre les commandements de Dieu ;</s>
+<pb n="6v"/><s xml:id="m.j4.a1668.m02.s058" corresp="#o.j4.a1668.m02.s058">Et aussi, si Monsieur de Paris voulait me commander quelque chose qui y fût contraire, je ne lui obéirais pas ; je lui dirais : Monseigneur, je suis prêtre, je dois obéir à Dieu.</s>
+<s xml:id="m.j4.a1668.m02.s059" corresp="#o.j4.a1668.m02.s059">Car je sais, ma révérende mère, que je dois avoir deux principes pour règle de ma conduite.</s>
+<s xml:id="m.j4.a1668.m02.s060" corresp="#o.j4.a1668.m02.s060">Le premier, c'est Dieu, à qui je dois obéir par-dessus toutes choses.</s>
+<s xml:id="m.j4.a1668.m02.s061" corresp="#o.j4.a1668.m02.s061">Le second, ce sont mes supérieurs, par le moyen desquels Dieu me fait connaître ce qu'il demande de moi.</s>
+<s xml:id="m.j4.a1668.m02.s062" corresp="#o.j4.a1668.m02.s062">Car, voyez-vous, ma révérende mère, Dieu ne nous parle pas par lui-même.</s>
+<s xml:id="m.j4.a1668.m02.s063" corresp="#o.j4.a1668.m02.s063">Et ainsi je suis assuré que, tant que je ne ferai que suivre les ordres de mes supérieurs, je ne saurais manquer.</s>
+<s xml:id="m.j4.a1668.m02.s064" corresp="#o.j4.a1668.m02.s064">Et de même, ma révérende mère, que vous dites avoir votre conscience qui vous oblige et qui vous retient, Monsieur de Paris, de son côté, croit aussi être obligé en conscience de vous traiter comme il vous traite.</s>
+<s xml:id="m.j4.a1668.m02.s065" corresp="#o.j4.a1668.m02.s065">S'il me permet de vous donner les cendres, je le ferai ; et même, en tout cas, si je ne reçois point de réponse, je vous les donnerai, car vous lèverez vos voiles, n'est-ce pas, ma révérende mère ? »</s>
+<s xml:id="m.j4.a1668.m02.s066" corresp="#o.j4.a1668.m02.s066">Notre mère lui dit encore que cela ne se pouvait.</s>
+<s xml:id="m.j4.a1668.m02.s067" corresp="#o.j4.a1668.m02.s067">Il dit que ce qui est en coutume doit toujours être observé, Consuetudo habet vim legis ; la sœur Angélique entend bien ce latin.</s>
+<s xml:id="m.j4.a1668.m02.s068" corresp="#o.j4.a1668.m02.s068">Elle lui dit que cette règle pouvait être mieux appliquée à notre avantage dans le sujet dont il s'agissait, puisque la coutume de recevoir les cendres sur le voile même était observée depuis longtemps dans les maisons les plus régulières, entre autres chez les Célestes, où elle a demeuré durant son exil.</s>
+<s xml:id="m.j4.a1668.m02.s069" corresp="#o.j4.a1668.m02.s069">Il dit qu'il n'y avait pourtant pas moyen de le faire céans.</s>
+<s xml:id="m.j4.a1668.m02.s070" corresp="#o.j4.a1668.m02.s070">Notre mère le pressa fort de lui dire ce que cette cérémonie avait de commun avec la signature, pour qu'il fût mal à propos de recevoir les cendres sur le voile quand on n'a pas signé, alors que cela est permis et approuvé dans les monastères où l'on a signé.</s>
+<s xml:id="m.j4.a1668.m02.s071" corresp="#o.j4.a1668.m02.s071">Il persistait à assurer que la tourière n'avait point contribué à lui faire prendre cette résolution.</s>
+<s xml:id="m.j4.a1668.m02.s072" corresp="#o.j4.a1668.m02.s072">Il repartit : « Ma révérende mère, vous croirez ce qu'il vous plaira.</s>
+<s xml:id="m.j4.a1668.m02.s073" corresp="#o.j4.a1668.m02.s073">Et si vous ne laissez pas de dire que c'est Madame Le Fèvre, je ne dois pas m'en mettre en peine, et j'aurai sujet de dire, en faisant mon devoir : Supra dorsum meum fabricaverunt peccatores. »</s>
+<pb n="7r"/><s xml:id="m.j4.a1668.m02.s074" corresp="#o.j4.a1668.m02.s074">Notre mère lui dit que, quoiqu'il soit très vrai que nous ne sommes que des pécheresses, comme nous le reconnaissons devant Dieu, ce n'est pourtant pas en ce que nous croyons que Madame Le Fèvre lui a peut-être dit pour le porter à ne pas vouloir nous donner les cendres si nous ne levions nos voiles.</s>
+<s xml:id="m.j4.a1668.m02.s075" corresp="#o.j4.a1668.m02.s075">Il repartit : « Oh ! ma révérende mère, je m'entends bien.</s>
+<s xml:id="m.j4.a1668.m02.s076" corresp="#o.j4.a1668.m02.s076">Ce n'est pas que je ne sois tout à fait édifié de vous.</s>
+<s xml:id="m.j4.a1668.m02.s077" corresp="#o.j4.a1668.m02.s077">Mais je dis, ma révérende mère, que sur ce point-là, si vous dites que c'est Madame Le Fèvre, je pourrai dire à ce sujet : Supra dorsum meum fabricaverunt peccatores. »</s></p>
+<p><s xml:id="m.j4.a1668.m02.s078" corresp="#o.j4.a1668.m02.s078">On lui demanda, pour ce qui était des sept psaumes, s'il ne les dirait pas avec nous selon la coutume.</s>
+<s xml:id="m.j4.a1668.m02.s079" corresp="#o.j4.a1668.m02.s079">Il dit que non, parce que cela nous donnerait l'occasion de lui répondre, et qu'il ne le devait pas.</s>
+<s xml:id="m.j4.a1668.m02.s080" corresp="#o.j4.a1668.m02.s080">On lui dit que nous lui avions bien répondu, il y avait peu de jours, à l'enterrement de ma sœur Catherine de Sainte-Eugénie.</s>
+<s xml:id="m.j4.a1668.m02.s081" corresp="#o.j4.a1668.m02.s081">Il répliqua que ce n'était pas la même chose.</s></p>
+<p><s xml:id="m.j4.a1668.m02.s082" corresp="#o.j4.a1668.m02.s082">Le mercredi quinze, premier jour du carême, il résolut de ne donner les cendres qu'aux séculières.</s></p>
+<p><s xml:id="m.j4.a1668.m02.s083" corresp="#o.j4.a1668.m02.s083">Ce même jour, on commença à ne dîner qu'à cinq heures du soir, etc., comme on l'avait fait les deux carêmes précédents.</s></p>
+<p><s xml:id="m.j4.a1668.m02.s084" corresp="#o.j4.a1668.m02.s084">Le jeudi seize, Monsieur de Saint-Hilaire apprit à nos mères la mort de Monsieur le comte, frère de la mère prieure de Paris, dont nous n'avions rien su, bien qu'il y eût déjà un an : ce qui est une grande preuve de notre captivité.</s>
+<s xml:id="m.j4.a1668.m02.s085" corresp="#o.j4.a1668.m02.s085">Ensuite on dit à Monsieur de La Ferté, qui était présent, que, puisque l'occasion s'en présentait, il fallait vérifier une chose que Monsieur Rey avait dite.</s>
+<s xml:id="m.j4.a1668.m02.s086" corresp="#o.j4.a1668.m02.s086">On lui rapporta l'histoire qu'il avait faite à ma sœur Angélique de ce que les gardes lui avaient dit pour l'empêcher de faire la cérémonie, et comment il l'en avait assurée foi de prêtre, etc.</s>
+<s xml:id="m.j4.a1668.m02.s087" corresp="#o.j4.a1668.m02.s087">Monsieur de La Ferté l'interrompit avec étonnement : « Quoi, madame, il vous a dit cela ? » et il ajouta : « Nous ne nous mêlons que de notre affaire, ces choses-là ne nous regardent point. »</s></p>
+<p><pb n="7v"/><s xml:id="m.j4.a1668.m02.s088" corresp="#o.j4.a1668.m02.s088">Le mardi vingt et un, l'exempt demanda notre mère ; il lui dit qu'il avait appris de Monsieur Hilaire que nous désirions continuer le mur du petit jardin sur lequel donnent les fenêtres du tour, de la cuisine, etc., et changer la porte de place afin qu'il fût tout à fait de clôture.</s>
+<s xml:id="m.j4.a1668.m02.s089" corresp="#o.j4.a1668.m02.s089">Qu'elle pouvait y faire travailler.</s>
+<s xml:id="m.j4.a1668.m02.s090" corresp="#o.j4.a1668.m02.s090">Mais que, pour ce qui était du jardin de Saint-Antoine, il en avait parlé à Monsieur l'Archevêque, à cause des murs qui tiennent à la basse-cour, et que Monsieur l'Archevêque le trouvait bon, pourvu qu'il en gardât toujours la clef et qu'il pût y entrer quand il serait nécessaire.</s>
+<s xml:id="m.j4.a1668.m02.s091" corresp="#o.j4.a1668.m02.s091">Notre mère répondit que la clôture n'y serait point tant qu'il en aurait les clefs.</s>
+<s xml:id="m.j4.a1668.m02.s092" corresp="#o.j4.a1668.m02.s092">Il l'assura avec serment que ni lui ni qui que ce soit n'y entrerait jamais.</s>
+<s xml:id="m.j4.a1668.m02.s093" corresp="#o.j4.a1668.m02.s093">Qu'il enfermerait la clef dans sa chambre.</s>
+<s xml:id="m.j4.a1668.m02.s094" corresp="#o.j4.a1668.m02.s094">Que nous pouvions y faire mettre telles barricades qu'il nous plairait.</s>
+<s xml:id="m.j4.a1668.m02.s095" corresp="#o.j4.a1668.m02.s095">Qu'il ne nous demandait rien d'autre sinon que la porte ne fût point murée.</s>
+<s xml:id="m.j4.a1668.m02.s096" corresp="#o.j4.a1668.m02.s096">On rejeta cette proposition avec horreur.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

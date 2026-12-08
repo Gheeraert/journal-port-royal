@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1681.m03">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mars 1681 (fol. 116r–116r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1681.m03">
+<pb n="116r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f271.item"/>
+<fw type="head" place="top-right">1681. Mars</fw>
+<fw type="folio" place="top-right">116</fw>
+<head><s xml:id="o.j6.a1681.m03.s001"><lb n="1"/>Mars</s></head>
+<p><s xml:id="o.j6.a1681.m03.s002"><lb n="2"/>Le Mecredy de la 3.e Semaine de Caresme jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Gregoire <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite donna le <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Viatique a <choice><abbr>Ma S.r</abbr><expan>Ma Sœur</expan></choice> Marie de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Ignace a qui il auoit pris vn accident que l'on croyoit estre vne attaque d'apoplexie &amp; dont la suite fut vne fieure tierce</s></p>
+<p><s xml:id="o.j6.a1681.m03.s003"><lb n="3"/>Le Vendredy 21.e Jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> <del rend="strikethrough">Bernard</del> <add place="above">Benoist</add> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite porta les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thiboust accompagné de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert qui venoit de chanter la grande Messe</s></p>
+<p><s xml:id="o.j6.a1681.m03.s004"><lb n="4"/>Le Mardy 25.e Jour de l'Annonciation l'on ne chanta point de Messe a la Chappelle n'y ayant point d'Ecclesiastiques pour en dire vne troisieme</s></p>
+<p><s xml:id="o.j6.a1681.m03.s005"><lb n="5"/>Le Dimanche des Rameaux 30.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite officia au Seruice &amp; vn Ecclesiastique que l'on auoit fait venir de paris exprés fit le Diacre &amp; chanta la passion dans vne grande diligence.</s>
+<s xml:id="o.j6.a1681.m03.s006">Il s'appelle le Vasseur &amp; est de la paroisse de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1681.m03">
+<pb n="116r"/>
+<head><s xml:id="m.j6.a1681.m03.s001" corresp="#o.j6.a1681.m03.s001">Mars.</s></head>
+<p><s xml:id="m.j6.a1681.m03.s002" corresp="#o.j6.a1681.m03.s002">Le mercredi de la troisième semaine de carême, jour de saint Grégoire, M. L'Hermite donna le saint viatique à ma sœur Marie de Saint-Ignace, qui avait été prise d'un accident qu'on croyait être une attaque d'apoplexie, et dont la suite fut une fièvre tierce.</s></p>
+<p><s xml:id="m.j6.a1681.m03.s003" corresp="#o.j6.a1681.m03.s003">Le vendredi 21, jour de saint Benoît, M. L'Hermite porta les sacrements à M. Thiboust, accompagné de M. le curé de Saint-Lambert, qui venait de chanter la grand-messe.</s></p>
+<p><s xml:id="m.j6.a1681.m03.s004" corresp="#o.j6.a1681.m03.s004">Le mardi 25, jour de l'Annonciation, on ne chanta point de messe à la chapelle, faute d'ecclésiastiques pour en dire une troisième.</s></p>
+<p><s xml:id="m.j6.a1681.m03.s005" corresp="#o.j6.a1681.m03.s005">Le dimanche des Rameaux, 30, M. L'Hermite officia au service, et un ecclésiastique qu'on avait fait venir exprès de Paris fit le diacre et chanta la Passion avec une grande diligence.</s>
+<s xml:id="m.j6.a1681.m03.s006" corresp="#o.j6.a1681.m03.s006">Il s'appelle Le Vasseur et il est de la paroisse de Saint-Benoît.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1672.m12">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : décembre 1672 (fol. 144r–144v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1672.m12">
+<pb n="144r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f289.item"/>
+<fw type="head" place="top-right">1672 Decembre</fw>
+<fw type="folio" place="top-right">144</fw>
+<head><s xml:id="o.j5.a1672.m12.s001"><lb n="1"/>Decembre</s></head>
+<p><s xml:id="o.j5.a1672.m12.s002"><lb n="2"/>Le Vendredy 9.e qui estoit le 37.e jour de la maladie de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Giroust il tourna tout a fait a la mort,</s>
+<s xml:id="o.j5.a1672.m12.s003">Nous dismes pour luy au Choeur les prieres auparavant que de commencer None, Et devant Vespres on les repetta encore parce qu'il entroit en l'agonie.</s>
+<s xml:id="o.j5.a1672.m12.s004">Il mourut comme on les achevoit.</s></p>
+<p><s xml:id="o.j5.a1672.m12.s005"><lb n="3"/>Le mesme Jour apres Complies on chanta Vespres des Morts pour luy.</s></p>
+<p><s xml:id="o.j5.a1672.m12.s006"><lb n="4"/><note place="margin"><supplied reason="reliure">Servi</supplied>ce pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Giroust</note>Le Samedy 10.e On avança Tierces En suitte desquelles on fit le Convoy puis on chanta Laudes &amp; la Messe &amp; l'enterrement <del rend="strikethrough">apres</del> qui se fit dans l'Eglise mesme &amp; en la mesme maniere qui s'observe pour les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> c'est a dire en chantant les 3 <choice><abbr>R.</abbr><expan>Repons</expan></choice> <hi rend="underline"><foreign xml:lang="la" rend="underline">Clementissime</foreign></hi> &amp;c,</s>
+<s xml:id="o.j5.a1672.m12.s007">Ce fut le dedans qui chanta toutes les <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> estant rangées devant la grille avec des cierges allumez.</s>
+<s xml:id="o.j5.a1672.m12.s008">Il fut enterré en laique comme il l'avoit demandé</s></p>
+<p><s xml:id="o.j5.a1672.m12.s009"><lb n="5"/>Apres None on chanta les trois Nocturnes avec les repons Et le soir apres Complies on dit pour luy les sept pseaumes prosternées</s></p>
+<p><s xml:id="o.j5.a1672.m12.s010"><lb n="6"/><note place="margin"><supplied reason="reliure">Je n'ay</supplied> point non plus remar<supplied reason="reliure">qué les</supplied> jours que ces 4 Novices <supplied reason="reliure">Conve</supplied>rses ont esté au chapitre <supplied reason="reliure">pendant</supplied> leur année de Noviciat.</note>Le Lundy 12.e Nostre Mere proposa pour la profession Mes <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> Anne Lidie &amp; Anne Ursule</s></p>
+<p><s xml:id="o.j5.a1672.m12.s011"><lb n="7"/>Le Mecredy 14.e Apres Vespres l'on chanta Vespres et un Nocturne avec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour le Voeu fait l'Année 1668 de faire un Service cinq ans durant pour les morts</s>
+<s xml:id="o.j5.a1672.m12.s012">Ce qui a esté observé depuis cette année jusqu'a celle cy 1672 que le terme du voeu est escheu, duquel nous <del rend="strikethrough">receusmes</del><add place="above">avons receu</add> un promp<supplied reason="reliure">t</supplied> effet</s>
+<s xml:id="o.j5.a1672.m12.s013">Car il estoit pour nos affaires &amp; le restablissement <supplied reason="reliure">qui</supplied> se fit au commencement de l'année suivante 1669</s></p>
+<p><s xml:id="o.j5.a1672.m12.s014"><lb n="8"/><note place="margin"><supplied reason="reliure">Derni</supplied>ere année du voeu fait <supplied reason="reliure">en 16</supplied>68 pour cinq ans.</note>Le Jeudy 15.e Apres Tierces on chanta Laudes &amp; la Messe</s>
+<pb n="144v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f290.item"/><fw type="head" place="top-right">1672 Decembre</fw></p>
+<p><s xml:id="o.j5.a1672.m12.s015"><lb n="1"/>Le Samedy 17.e On tira les voix pour <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Anne <supplied reason="reliure">Lidie</supplied> &amp; <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Anne Ursule Et ayant esté receues on les fit v<supplied reason="reliure">enir</supplied> le mesme Jour au Chapitre</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1672.m12">
+<pb n="144r"/>
+<head><s xml:id="m.j5.a1672.m12.s001" corresp="#o.j5.a1672.m12.s001">Décembre</s></head>
+<p><s xml:id="m.j5.a1672.m12.s002" corresp="#o.j5.a1672.m12.s002">Le vendredi 9, trente-septième jour de la maladie de M. Giroust, il tourna tout à fait à la mort.</s>
+<s xml:id="m.j5.a1672.m12.s003" corresp="#o.j5.a1672.m12.s003">Nous dîmes pour lui au chœur les prières avant de commencer None, et avant Vêpres on les répéta encore, parce qu'il entrait en agonie.</s>
+<s xml:id="m.j5.a1672.m12.s004" corresp="#o.j5.a1672.m12.s004">Il mourut comme on les achevait.</s></p>
+<p><s xml:id="m.j5.a1672.m12.s005" corresp="#o.j5.a1672.m12.s005">Le même jour, après Complies, on chanta pour lui les Vêpres des morts.</s></p>
+<p><s xml:id="m.j5.a1672.m12.s006" corresp="#o.j5.a1672.m12.s006">[Note marginale : Service pour M. Giroust.] Le samedi 10, on avança Tierce, après laquelle on fit le convoi, puis on chanta Laudes et la messe, et l'enterrement, qui se fit dans l'église même et de la même manière qu'on l'observe pour les religieuses, c'est-à-dire en chantant les trois répons Clementissime, etc.</s>
+<s xml:id="m.j5.a1672.m12.s007" corresp="#o.j5.a1672.m12.s007">Ce fut le dedans qui chanta, toutes les sœurs étant rangées devant la grille avec des cierges allumés.</s>
+<s xml:id="m.j5.a1672.m12.s008" corresp="#o.j5.a1672.m12.s008">Il fut enterré en laïc, comme il l'avait demandé.</s></p>
+<p><s xml:id="m.j5.a1672.m12.s009" corresp="#o.j5.a1672.m12.s009">Après None, on chanta les trois nocturnes avec les répons, et le soir, après Complies, on dit pour lui les sept psaumes, prosternées.</s></p>
+<p><s xml:id="m.j5.a1672.m12.s010" corresp="#o.j5.a1672.m12.s010">[Note marginale : Je n'ai pas remarqué non plus les jours où ces quatre novices converses ont été au chapitre pendant leur année de noviciat.] Le lundi 12, notre Mère proposa pour la profession mes sœurs Anne-Lydie et Anne-Ursule.</s></p>
+<p><s xml:id="m.j5.a1672.m12.s011" corresp="#o.j5.a1672.m12.s011">Le mercredi 14, après Vêpres, on chanta les Vêpres et un nocturne avec les répons pour le vœu fait en 1668 de faire un service pendant cinq ans pour les morts.</s>
+<s xml:id="m.j5.a1672.m12.s012" corresp="#o.j5.a1672.m12.s012">Ce qui a été observé depuis cette année-là jusqu'à celle-ci, 1672, où le terme du vœu est échu, et dont nous avons reçu un prompt effet.</s>
+<s xml:id="m.j5.a1672.m12.s013" corresp="#o.j5.a1672.m12.s013">Car il était fait pour nos affaires et le rétablissement, qui se fit au commencement de l'année suivante, 1669.</s></p>
+<p><s xml:id="m.j5.a1672.m12.s014" corresp="#o.j5.a1672.m12.s014">[Note marginale : Dernière année du vœu fait en 1668 pour cinq ans.] Le jeudi 15, après Tierce, on chanta Laudes et la messe.</s>
+<pb n="144v"/></p>
+<p><s xml:id="m.j5.a1672.m12.s015" corresp="#o.j5.a1672.m12.s015">Le samedi 17, on recueillit les voix pour ma sœur Anne-Lydie et ma sœur Anne-Ursule, et, ayant été reçues, on les fit venir le jour même au chapitre.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

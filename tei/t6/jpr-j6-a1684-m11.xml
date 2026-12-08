@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1684.m11">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : novembre 1684 : M. de La Grange supérieur ; service de Mme de Luynes ; mort et enterrement de M. Thomas ; trentain de M. Taconnet (fol. 230v–233v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1684.m11">
+<pb n="230v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f504.item"/>
+<head><s xml:id="o.j6.a1684.m11.s001"><lb n="1"/>Nouembre</s></head>
+<p><s xml:id="o.j6.a1684.m11.s002"><lb n="2"/>Le Mecredy <choice><abbr>1.er</abbr><expan>premier</expan></choice> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange officia</s>
+<s xml:id="o.j6.a1684.m11.s003">Il étoit <del rend="strikethrough">venu la veille au soir ayant</del> auoit esté étably Superieur de cette Maison par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> quelques jours auparauant &amp; en cette qualité il étoit venu la veille pour voir <choice><abbr>N.M.</abbr><expan>Nostre Mere</expan></choice> &amp; la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice></s>
+<s xml:id="o.j6.a1684.m11.s004"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Santueil qui auoit voulu l'accompagner seruit de <add place="above">Sou</add>Diacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Boquilo de Sousdiacre</s>
+<s xml:id="o.j6.a1684.m11.s005"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange prescha l'apresdinée</s></p>
+<p><s xml:id="o.j6.a1684.m11.s006"><lb n="3"/><del rend="strikethrough">Le Vendredy apres</del> Le Jeudy <choice><abbr>2.d</abbr><expan>second</expan></choice> du Mois l'on fit au dehors la Procession au Cimetiere pendant que nous faisions la nôtre.</s>
+<s xml:id="o.j6.a1684.m11.s007"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange y officia</s></p>
+<p><s xml:id="o.j6.a1684.m11.s008"><lb n="4"/>Le Vendredy 3.e Apres la grande Messe que l'on auança pour ce sujet <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange parla a la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> au Parloir</s></p>
+<p><s xml:id="o.j6.a1684.m11.s009"><lb n="5"/><del rend="strikethrough">Le Samedy 4.e Les deux <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Victor s'en retournerent</del></s></p>
+<p><s xml:id="o.j6.a1684.m11.s010"><lb n="6"/>Le Jeudy 9.e l'on fit le seruice <choice><abbr>p.r</abbr><expan>pour</expan></choice> <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Luynes qui étoit morte le Dimanche 29.e du Mois precedent</s>
+<s xml:id="o.j6.a1684.m11.s011">L'on s'étoit crû obligé de prier <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange d'y vouloir assister, &amp; il vint pour ce sujet ce jour cy,</s>
+<s xml:id="o.j6.a1684.m11.s012">Il officia &amp; aux Vigiles que l'on chanta entierement excepté le dernier <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> qui fut remis au lendemain.</s>
+<s xml:id="o.j6.a1684.m11.s013">L'on auoit auancé l'Adoration qui auoit été faite deuant Vespres</s></p>
+<p><s xml:id="o.j6.a1684.m11.s014"><lb n="7"/>Le Vendredy 10. Apres tierces On chanta ce Nocturne</s>
+<s xml:id="o.j6.a1684.m11.s015">les Ecclesiastiques dirent les leçons.</s>
+<s xml:id="o.j6.a1684.m11.s016">Apres le
+<pb n="233r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f509.item"/><fw type="head" place="top-right">1684. Nouembre</fw><fw type="folio" place="top-right">233</fw><lb n="1"/><choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> on chanta Laudes pendant lesquelles <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Luynes <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Boisleau &amp;c arriuerent.</s>
+<s xml:id="o.j6.a1684.m11.s017">L'on attendoit <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Bournonuille &amp; les petits <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice></s>
+<s xml:id="o.j6.a1684.m11.s018">Mais ils ne vinrent point</s>
+<s xml:id="o.j6.a1684.m11.s019">Il étoit arriué par Versailles le jour precedent vn de leurs precepteurs <add place="above"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Fouquet</add> qui seruit de <del rend="strikethrough">Sous</del>diacre a la Messe &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <del rend="strikethrough">Eustace de Sousdiacre</del> Bocquilot de Sousdiacre</s></p>
+<p><s xml:id="o.j6.a1684.m11.s020"><lb n="2"/>Le Samedy 11.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange prescha <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> des Touches l'ayant retenu pour cela</s></p>
+<p><s xml:id="o.j6.a1684.m11.s021"><lb n="3"/>Le Dimanche 12.e L'on apprit la mort de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thomas arriuée dés le Vendredy precedent &amp; que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Fossé demandoit a faire amener le corps le lendemain Lundy.</s>
+<s xml:id="o.j6.a1684.m11.s022">Cette nouuelle fut mandée a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <unclear>Bouretin</unclear> <choice><abbr>R.x</abbr><expan>Religieux</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Victor &amp; Cousin germain de la defunte lequel pria <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange de demeurer pour assister a tout le seruice</s></p>
+<p><s xml:id="o.j6.a1684.m11.s023"><lb n="4"/>Le Lundy 13. Le Corps arriua vers deux heures comme ils l'auoient mandé.</s>
+<s xml:id="o.j6.a1684.m11.s024">Il fut receu par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange &amp; presenté par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Vicaire de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Estienne qui l'auoit accompagné auec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <unclear>Longpré</unclear> qui est le proprietaire de la Maison ou logeoit <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thomas.</s>
+<s xml:id="o.j6.a1684.m11.s025">Quand le Corps fut posé dans l'Eglise l'on commença au dedans Vespres des Morts apres lesquelles l'on fit vne petite espace pour laisser reposer &amp; chauffer la Compagnie.</s>
+<s xml:id="o.j6.a1684.m11.s026">Apres cet espace l'on chanta deux <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> auec tous les <choice><abbr>R.</abbr><expan>Repons</expan></choice> &amp; puis l'Enterrement ou l'on fit vn encensement</s>
+<s xml:id="o.j6.a1684.m11.s027"><del rend="strikethrough">&amp; puis</del> <add place="above">En suite</add> l'on entra &amp; porta le Corps a la sepulture chantant <foreign xml:lang="la" rend="underline">In exitu</foreign>, puis le <choice><abbr>Ps.</abbr><expan>Pseaume</expan></choice> <foreign xml:lang="la" rend="underline">Domine probasti</foreign> &amp; <foreign xml:lang="la" rend="underline">Clementissime</foreign></s>
+<s xml:id="o.j6.a1684.m11.s028">l'on s'en retourna sans chanter dire Vespres au Choeur</s></p>
+<p><s xml:id="o.j6.a1684.m11.s029"><lb n="5"/><note place="margin">Il y auoit d'Ecclesiastiques <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la G<supplied reason="reliure">range</supplied> 2. <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <gap reason="illisible"/> 3. <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <gap reason="illisible"/> 4. <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace <gap reason="illisible"/> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thiboust <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Boquilo</note> 7. <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite le Vicaire de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Estienne.</s></p>
+<p><s xml:id="o.j6.a1684.m11.s030"><lb n="6"/>Le corps étoit porté par 1. <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Charles 2. <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon 3. <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Fontenelle 4. <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Carré <gap reason="illisible"/></s>
+<pb n="233v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f510.item"/><fw type="head" place="top-right">1684 Decembre</fw></p>
+<p><s xml:id="o.j6.a1684.m11.s031"><lb n="1"/>Le Mardy 14.e L'on dit Laudes ensuite de Matines</s>
+<s xml:id="o.j6.a1684.m11.s032">A 6. heures le 3.e <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> auec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> chantez puis la Messe &amp; Prime</s>
+<s xml:id="o.j6.a1684.m11.s033">Apres tierces Laudes &amp; la Messe <add place="above"><foreign xml:lang="la" rend="underline">Requiem</foreign></add> pendant lesquels la representation fut sur le Corps auec les herses &amp; 4. Chandel<supplied reason="reliure">iers</supplied></s>
+<s xml:id="o.j6.a1684.m11.s034">la grille de la Chappelle ouuerte ou l'on dit durant des Messes <del rend="strikethrough">Apres la Messe</del></s>
+<s xml:id="o.j6.a1684.m11.s035">Pendant le <foreign xml:lang="la" rend="underline">Libera</foreign> les officians qui étoient <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Boq<supplied reason="reliure">uilot</supplied> entrerent pour venir a la sepulture</s></p>
+<p><s xml:id="o.j6.a1684.m11.s036"><lb n="2"/>L'on a fait son trentin au Reffectoir &amp; vn Annuel a la Messe,</s>
+<s xml:id="o.j6.a1684.m11.s037">Mais on n'a point dit les 7. <choice><abbr>ps.</abbr><expan>pseaumes</expan></choice> ny chanté <foreign xml:lang="la" rend="underline">Libera</foreign> pendant le trentin</s></p>
+<p><s xml:id="o.j6.a1684.m11.s038"><lb n="3"/>Le Jeudy 23.e Apres l'adoration l'on dit Vespres &amp; vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts sans chanter pour le trentin de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Taconnet.</s></p>
+<p><s xml:id="o.j6.a1684.m11.s039"><lb n="4"/>Le Vendredy 24.e Apres tierces <add place="above">on chanta</add> Laudes la Messe <foreign xml:lang="la" rend="underline">Liber<supplied reason="reliure">a</supplied></foreign></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1684.m11">
+<pb n="230v"/>
+<head><s xml:id="m.j6.a1684.m11.s001" corresp="#o.j6.a1684.m11.s001">Novembre.</s></head>
+<p><s xml:id="m.j6.a1684.m11.s002" corresp="#o.j6.a1684.m11.s002">Le mercredi 1er, M. de La Grange officia.</s>
+<s xml:id="m.j6.a1684.m11.s003" corresp="#o.j6.a1684.m11.s003">Il avait été établi supérieur de cette maison par M. l'Archevêque quelques jours auparavant, et c'est en cette qualité qu'il était venu la veille pour voir notre Mère et la communauté.</s>
+<s xml:id="m.j6.a1684.m11.s004" corresp="#o.j6.a1684.m11.s004">M. de Santeul, qui avait voulu l'accompagner, servit de diacre, et M. Bocquillot de sous-diacre.</s>
+<s xml:id="m.j6.a1684.m11.s005" corresp="#o.j6.a1684.m11.s005">M. de La Grange prêcha l'après-dînée.</s></p>
+<p><s xml:id="m.j6.a1684.m11.s006" corresp="#o.j6.a1684.m11.s006">Le jeudi 2 du mois, on fit au-dehors la procession au cimetière, pendant que nous faisions la nôtre.</s>
+<s xml:id="m.j6.a1684.m11.s007" corresp="#o.j6.a1684.m11.s007">M. de La Grange y officia.</s></p>
+<p><s xml:id="m.j6.a1684.m11.s008" corresp="#o.j6.a1684.m11.s008">Le vendredi 3, après la grand-messe, que l'on avança pour ce sujet, M. de La Grange parla à la communauté au parloir.</s></p>
+<p><s xml:id="m.j6.a1684.m11.s009" corresp="#o.j6.a1684.m11.s009">[Biffé : Le samedi 4, les deux messieurs de Saint-Victor s'en retournèrent.]</s></p>
+<p><s xml:id="m.j6.a1684.m11.s010" corresp="#o.j6.a1684.m11.s010">Le jeudi 9, on fit le service pour Mme de Luynes, qui était morte le dimanche 29 du mois précédent.</s>
+<s xml:id="m.j6.a1684.m11.s011" corresp="#o.j6.a1684.m11.s011">On s'était cru obligé de prier M. de La Grange de vouloir y assister, et il vint pour ce sujet ce jour-là.</s>
+<s xml:id="m.j6.a1684.m11.s012" corresp="#o.j6.a1684.m11.s012">Il officia, et aux vigiles, que l'on chanta entièrement, excepté le dernier nocturne, qui fut remis au lendemain.</s>
+<s xml:id="m.j6.a1684.m11.s013" corresp="#o.j6.a1684.m11.s013">On avait avancé l'adoration, qui avait été faite avant vêpres.</s></p>
+<p><s xml:id="m.j6.a1684.m11.s014" corresp="#o.j6.a1684.m11.s014">Le vendredi 10, après tierce, on chanta ce nocturne.</s>
+<s xml:id="m.j6.a1684.m11.s015" corresp="#o.j6.a1684.m11.s015">Les ecclésiastiques dirent les leçons.</s>
+<pb n="233r"/><s xml:id="m.j6.a1684.m11.s016" corresp="#o.j6.a1684.m11.s016">Après le nocturne, on chanta laudes, pendant lesquelles arrivèrent Mlle de Luynes, M. Boisleau, etc.</s>
+<s xml:id="m.j6.a1684.m11.s017" corresp="#o.j6.a1684.m11.s017">On attendait Mme de Bournonville et les petits messieurs.</s>
+<s xml:id="m.j6.a1684.m11.s018" corresp="#o.j6.a1684.m11.s018">Mais ils ne vinrent point.</s>
+<s xml:id="m.j6.a1684.m11.s019" corresp="#o.j6.a1684.m11.s019">L'un de leurs précepteurs, M. Fouquet, était arrivé par Versailles le jour précédent ; il servit de diacre à la messe, et M. Bocquillot de sous-diacre.</s></p>
+<p><s xml:id="m.j6.a1684.m11.s020" corresp="#o.j6.a1684.m11.s020">Le samedi 11, M. de La Grange prêcha, M. des Touches l'ayant retenu pour cela.</s></p>
+<p><s xml:id="m.j6.a1684.m11.s021" corresp="#o.j6.a1684.m11.s021">Le dimanche 12, on apprit la mort de M. Thomas, arrivée dès le vendredi précédent, et que M. du Fossé demandait à faire amener le corps le lendemain lundi.</s>
+<s xml:id="m.j6.a1684.m11.s022" corresp="#o.j6.a1684.m11.s022">Cette nouvelle fut mandée à M. de La Grange par M. Bouretin [?], chanoine de Saint-Victor et cousin germain du défunt, qui pria M. de La Grange de demeurer pour assister à tout le service.</s></p>
+<p><s xml:id="m.j6.a1684.m11.s023" corresp="#o.j6.a1684.m11.s023">Le lundi 13, le corps arriva vers deux heures, comme ils l'avaient mandé.</s>
+<s xml:id="m.j6.a1684.m11.s024" corresp="#o.j6.a1684.m11.s024">Il fut reçu par M. de La Grange et présenté par M. le vicaire de Saint-Étienne, qui l'avait accompagné avec M. de Longpré [?], propriétaire de la maison où logeait M. Thomas.</s>
+<s xml:id="m.j6.a1684.m11.s025" corresp="#o.j6.a1684.m11.s025">Quand le corps eut été posé dans l'église, on commença au-dedans les vêpres des morts, après lesquelles on fit un petit intervalle pour laisser la compagnie se reposer et se chauffer.</s>
+<s xml:id="m.j6.a1684.m11.s026" corresp="#o.j6.a1684.m11.s026">Après cet intervalle, on chanta deux nocturnes avec tous les répons, puis l'enterrement, où l'on fit un encensement.</s>
+<s xml:id="m.j6.a1684.m11.s027" corresp="#o.j6.a1684.m11.s027">Ensuite on entra et l'on porta le corps à la sépulture en chantant In exitu, puis le psaume Domine probasti et Clementissime.</s>
+<s xml:id="m.j6.a1684.m11.s028" corresp="#o.j6.a1684.m11.s028">On s'en retourna sans chanter, pour dire vêpres au chœur.</s></p>
+<p><s xml:id="m.j6.a1684.m11.s029" corresp="#o.j6.a1684.m11.s029">[En marge, rognée : Il y avait comme ecclésiastiques M. de La Grange, 2. M. […], 3. M. […], 4. M. Eustace, […] M. Thiboust, M. Bocquillot,] 7. M. L'Hermite, le vicaire de Saint-Étienne.</s></p>
+<p><s xml:id="m.j6.a1684.m11.s030" corresp="#o.j6.a1684.m11.s030">Le corps était porté par 1. M. Charles, 2. M. Hamon, 3. M. Fontenelle, 4. M. Carré […].</s>
+<pb n="233v"/></p>
+<p><s xml:id="m.j6.a1684.m11.s031" corresp="#o.j6.a1684.m11.s031">Le mardi 14, on dit laudes à la suite de matines.</s>
+<s xml:id="m.j6.a1684.m11.s032" corresp="#o.j6.a1684.m11.s032">À six heures, le troisième nocturne avec les répons chantés, puis la messe et prime.</s>
+<s xml:id="m.j6.a1684.m11.s033" corresp="#o.j6.a1684.m11.s033">Après tierce, laudes et la messe de Requiem, pendant lesquelles la représentation fut sur le corps avec les herses et quatre chandeliers.</s>
+<s xml:id="m.j6.a1684.m11.s034" corresp="#o.j6.a1684.m11.s034">La grille de la chapelle était ouverte, où l'on dit quelques messes.</s>
+<s xml:id="m.j6.a1684.m11.s035" corresp="#o.j6.a1684.m11.s035">Pendant le Libera, les officiants, qui étaient M. de La Grange, M. Eustace et M. Bocquillot, entrèrent pour venir à la sépulture.</s></p>
+<p><s xml:id="m.j6.a1684.m11.s036" corresp="#o.j6.a1684.m11.s036">On a fait son trentain au réfectoire et un annuel à la messe.</s>
+<s xml:id="m.j6.a1684.m11.s037" corresp="#o.j6.a1684.m11.s037">Mais on n'a point dit les sept psaumes ni chanté le Libera pendant le trentain.</s></p>
+<p><s xml:id="m.j6.a1684.m11.s038" corresp="#o.j6.a1684.m11.s038">Le jeudi 23, après l'adoration, on dit sans chanter les vêpres et un nocturne des morts pour le trentain de M. Taconnet.</s></p>
+<p><s xml:id="m.j6.a1684.m11.s039" corresp="#o.j6.a1684.m11.s039">Le vendredi 24, après tierce, on chanta laudes, la messe et le Libera.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

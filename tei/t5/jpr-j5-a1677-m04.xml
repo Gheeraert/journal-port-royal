@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1677.m04">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : avril 1677 (fol. 223v–225v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1677.m04">
+<pb n="223v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f448.item"/>
+<fw type="head" place="top-right">1677. Auril.</fw>
+<head><s xml:id="o.j5.a1677.m04.s001"><lb n="1"/>Auril.</s></head>
+<p><s xml:id="o.j5.a1677.m04.s002"><lb n="2"/>Le Mardy de la Passion 6.e du Mois.</s>
+<s xml:id="o.j5.a1677.m04.s003">On leut a la lecture de Complies la Bulle et le Mandement de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Paris pour <supplied reason="reliure">le</supplied> second Jubilé dont on deuoit faire l'ouuerture le lendemain Mecredy.</s></p>
+<p><s xml:id="o.j5.a1677.m04.s004"><lb n="3"/>Le mesme Jour Mardy on prit les voix pour Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Pepin qui a<supplied reason="reliure">voit</supplied> esté proposée au Chapitre il y avoit huit jours, Elle fut receue <supplied reason="reliure">et</supplied> <choice><abbr>N.M.</abbr><expan>Nostre Mere</expan></choice> l'auertit sur l'heure de sa reception.</s>
+<s xml:id="o.j5.a1677.m04.s005">Elle proposa en me<supplied reason="reliure">sme</supplied> temps de donner l'habit a Mes Soeurs Anne Geneuieue Françoise Darie &amp; Marie Geneuieue.</s></p>
+<p><s xml:id="o.j5.a1677.m04.s006"><lb n="4"/>Le Mecredy 7.e Apres tierces on chanta <hi rend="underline"><foreign xml:lang="la" rend="underline">Veni Creator</foreign></hi>, pour l'ou<supplied reason="reliure">uer</supplied>ture du Jubilé, et en suitte la Messe de la ferie solemnellem<supplied reason="reliure">ent</supplied> et a deux Chantres.</s></p>
+<p><s xml:id="o.j5.a1677.m04.s007"><lb n="5"/>La Bulle ne portoit qu'une Station et trois jeusnes, Mais on <supplied reason="reliure">fit</supplied> ceans trois Stations en trois differens jours trois a chaque jo<supplied reason="reliure">ur</supplied>.</s>
+<s xml:id="o.j5.a1677.m04.s008">Celle de ce jour Mecredy commenca par le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement, <supplied reason="reliure">puis</supplied> on fut au Cloistre deuant le tableau de la Sepulture, et <supplied reason="reliure">en</supplied> suitte aux petits enfans.</s>
+<s xml:id="o.j5.a1677.m04.s009">On chanta en tous ces lieux c<supplied reason="reliure">e</supplied> que l'on avoit accoutumé de chanter au premier Jubilé.</s>
+<s xml:id="o.j5.a1677.m04.s010">Les Stations des deux autres jours Vendredy &amp; Samed<supplied reason="reliure">y</supplied> se <del rend="strikethrough">x</del>firent comme il est marqué dans ce Reglement qui n<supplied reason="reliure">ous</supplied> est demeuré et qui fut exposé alors dans l'Avant Choeur.</s></p>
+<head><s xml:id="o.j5.a1677.m04.s011"><lb n="6"/>Ordre des Stations.</s></head>
+<head><s xml:id="o.j5.a1677.m04.s012"><lb n="7"/>Vendredy.</s></head>
+<p><s xml:id="o.j5.a1677.m04.s013"><lb n="8"/>1. Au bon Pasteur.</s>
+<s xml:id="o.j5.a1677.m04.s014">L'on chantera <hi rend="underline"><foreign xml:lang="la" rend="underline">Bone pastor</foreign></hi> &amp;c <supplied reason="reliure">{gap}</supplied>
+<lb n="9"/>l'oraison <hi rend="underline"><foreign xml:lang="la" rend="underline">Deus qui errantibus</foreign></hi> &amp; <hi rend="underline"><foreign xml:lang="la" rend="underline">Omnipotens sempiter<supplied reason="reliure">ne</supplied></foreign></hi>
+<lb n="10"/><hi rend="underline"><foreign xml:lang="la" rend="underline">Deus qui facis mirabilia</foreign></hi> &amp;c pour les Euesques.</s>
+<s xml:id="o.j5.a1677.m04.s015">Pseaume <hi rend="underline"><foreign xml:lang="la" rend="underline">Qui regis Israel</foreign></hi> &amp;c</s>
+<pb n="224r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f449.item"/><fw type="head" place="top-right">1677 Auril.</fw><fw type="folio" place="top-right">224</fw></p>
+<p><s xml:id="o.j5.a1677.m04.s016"><lb n="1"/>2. A Nostre Dame de Pitié l'on y chantera <hi rend="underline"><foreign xml:lang="la" rend="underline">Stabat</foreign></hi>
+<lb n="2"/>1. Oraison <hi rend="underline"><foreign xml:lang="la" rend="underline">Interueniat</foreign></hi> 2. <hi rend="underline"><foreign xml:lang="la" rend="underline">Omnipotens sempiterne</foreign></hi>
+<lb n="3"/><hi rend="underline"><foreign xml:lang="la" rend="underline">Deus moestorum</foreign></hi> &amp;c 3. <hi rend="underline"><foreign xml:lang="la" rend="underline">Deus qui charitatis dona</foreign></hi>.</s></p>
+<p><s xml:id="o.j5.a1677.m04.s017"><lb n="4"/>3. Au petit Choeur deuant l'Autel de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Laurens, l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> <hi rend="underline"><foreign xml:lang="la" rend="underline">In craticula</foreign></hi> c'est celle de <foreign xml:lang="la" rend="underline">Benedictus</foreign>.</s>
+<s xml:id="o.j5.a1677.m04.s018">1. L'oraison du Saint 2. Celle du Roy 3. Celle de la Paix.</s></p>
+<head><s xml:id="o.j5.a1677.m04.s019"><lb n="5"/>Samedy.</s></head>
+<p><s xml:id="o.j5.a1677.m04.s020"><lb n="6"/>1. Station a la Chappelle de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Vierge l'on chantera les trois derniers versets de l'hymne de la Compassion
+<lb n="7"/><hi rend="underline"><foreign xml:lang="la" rend="underline">O Passionis mutuae</foreign></hi> &amp;c.</s>
+<s xml:id="o.j5.a1677.m04.s021">1. Oraison <hi rend="underline"><foreign xml:lang="la" rend="underline">Interueniat</foreign></hi>
+<lb n="8"/>2. <hi rend="underline"><foreign xml:lang="la" rend="underline">Ecclesiae</foreign></hi> 3. Contre les payens.</s></p>
+<p><s xml:id="o.j5.a1677.m04.s022"><lb n="9"/>2. Aux Saintes Reliques L'on chantera <hi rend="underline"><foreign xml:lang="la" rend="underline">Mortui estis</foreign></hi>
+<lb n="10"/>1.<choice><abbr>ere</abbr><expan>ere</expan></choice> Oraison <hi rend="underline"><foreign xml:lang="la" rend="underline">Propitiare</foreign></hi> 2. <hi rend="underline"><foreign xml:lang="la" rend="underline">Excita</foreign></hi> pour <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist &amp; <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Bernard 3. <hi rend="underline"><foreign xml:lang="la" rend="underline">Deus qui justificas impium</foreign></hi>.</s></p>
+<p><s xml:id="o.j5.a1677.m04.s023"><lb n="11"/>3.e Station au Cimetiere.</s>
+<s xml:id="o.j5.a1677.m04.s024">L'on dira le Pseaume <hi rend="underline"><foreign xml:lang="la" rend="underline">Quemadmodum</foreign></hi> Ensuitte <hi rend="underline"><foreign xml:lang="la" rend="underline">Saluatorem expectamus</foreign></hi> 1. Oraison <hi rend="underline"><foreign xml:lang="la" rend="underline">Gratiam Spiritus Sancti</foreign></hi>.
+<lb n="12"/>2. <hi rend="underline"><foreign xml:lang="la" rend="underline">Da nobis quaesumus Domine in tua voluntate famulatum</foreign></hi> &amp;c 3. <hi rend="underline"><foreign xml:lang="la" rend="underline">Deus cujus miseratione</foreign></hi></s></p>
+<p><s xml:id="o.j5.a1677.m04.s025"><lb n="13"/>En allant a ces Stations on disoit les Sept pseaumes et les Graduels, Et a la fin de chacune le <foreign xml:lang="la" rend="underline">Pater</foreign> tout haut comme a l'autre Jubilé, Mais au lieu de Cinq on n'en disoit que trois a celuy cy.</s></p>
+<p><s xml:id="o.j5.a1677.m04.s026"><lb n="14"/>Le Dimanche des Rameaux 11.e du Mois Apres Vespres <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe fit une exhortation a nos gens pour les preparer a gaigner le Jubilé dont ils commencoient les Stations ce jour la.</s>
+<s xml:id="o.j5.a1677.m04.s027">Ils n'avoient point eu celuy
+<pb n="224v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f450.item"/><fw type="head" place="top-right">1677 Auril</fw><lb n="1"/>de l'Année Sainte qui n'avoit point esté donné aux parroisses de la Campagne.</s></p>
+<p><s xml:id="o.j5.a1677.m04.s028"><lb n="2"/>Toute la Communauté assista a cette exhortation de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <supplied reason="reliure">de</supplied> <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe et en suitte aux Stations ou tout le dehors <supplied reason="reliure">se</supplied> trouua <del rend="strikethrough">aussy</del> tant les Messieurs que les gens.</s>
+<s xml:id="o.j5.a1677.m04.s029">On les commenca par l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> <hi rend="underline"><foreign xml:lang="la" rend="underline">O Pretiosum</foreign></hi> que les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> chanter<supplied reason="reliure">ent</supplied> &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe le verset &amp; les oraisons.</s>
+<s xml:id="o.j5.a1677.m04.s030">Apres cette premiere Station au <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement ils commencerent les 7. ps<supplied reason="reliure">eaumes</supplied> dont ils dirent trois en allant a leur Seconde qui estoit a l<supplied reason="reliure">a</supplied> Chappelle de la Vierge ou les Soeurs se transporterent auss<supplied reason="reliure">y</supplied> et chanterent <hi rend="underline"><foreign xml:lang="la" rend="underline">O Passionis mutuae</foreign></hi> et les deux versets suiv<supplied reason="reliure">ans</supplied>.</s>
+<s xml:id="o.j5.a1677.m04.s031">Apres le verset &amp; les oraisons, ils dirent encore deux psea<supplied reason="reliure">umes</supplied> en allant a l'Autel de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Laurens, ou estant arrivez on ch<supplied reason="reliure">anta</supplied> l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> <hi rend="underline"><foreign xml:lang="la" rend="underline">Probasti</foreign></hi> &amp; en suitte le verset &amp; l'oraison du Saint, p<supplied reason="reliure">uis</supplied> acheuerent ce qui restoit des sept pseaumes.</s></p>
+<p><s xml:id="o.j5.a1677.m04.s032"><lb n="3"/>Au commencement de chaque station <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe disoit une Oraison fort longue en francois, &amp; a la fin tou<supplied reason="reliure">t</supplied> le monde disoit ensemble et tout haut les trois <foreign xml:lang="la" rend="underline">Paters</foreign> et trois <foreign xml:lang="la" rend="underline">Aues</foreign>.</s></p>
+<p><s xml:id="o.j5.a1677.m04.s033"><lb n="4"/>Le Mecredy Saint 14.e A trois heures apres Midy <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois donna les Sacremens au berger des Granges nommé Bonenfant, lequel y estoit malade depuis quel<supplied reason="reliure">ques</supplied> Mois d'une langueur que l'on croyoit ne deuoir plus gueres durer.</s></p>
+<p><s xml:id="o.j5.a1677.m04.s034"><lb n="5"/>Le mesme Jour Mecredy Saint <choice><abbr>N.M.</abbr><expan>Nostre Mere</expan></choice> auertit au Chapitre Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Darie &amp; Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Anne Geneuieue qu'elles estoient receues pour l'habit.</s>
+<s xml:id="o.j5.a1677.m04.s035">Et elle dit a la <choice><abbr>Com.té</abbr><expan>Communauté</expan></choice> que pour Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marie Geneuieue qu'elle avoit aussy proposée, on n'y penseroit pas presentement quelques Soeurs ayant temoign<supplied reason="reliure">é</supplied>
+<pb n="225r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f451.item"/><fw type="head" place="top-right">1677. Auril.</fw><fw type="folio" place="top-right">225</fw><lb n="1"/>qu'elles souhaittoient qu'on luy donnast du temps.</s></p>
+<p><s xml:id="o.j5.a1677.m04.s036"><lb n="2"/>Le Jeudy Saint 15.e les Stations de dehors se firent <del rend="strikethrough">en la</del> apres le Seruice en la mesme maniere que le Dimanche, Ce qui dura jusqu'a une heure apres Midy.</s></p>
+<p><s xml:id="o.j5.a1677.m04.s037"><lb n="3"/>Le Vendredy Saint 16.e Apres Prime, On les fit pour le dernier jour et ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson qui presida, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe deuant prescher qui monta en chaire incontinent apres &amp; fit son Sermon de deux heures, apres lequel on fit une fort petite espace deuant que de commencer le Seruice ou <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy officia, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson chanta la Passion &amp; <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Eart &amp; Tillemont les reproches.</s></p>
+<p><s xml:id="o.j5.a1677.m04.s038"><lb n="4"/>Durant l'Adoration de la Croix on vint promptement des Granges auertir que Bon Enfant se mourroit, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Charles y fut aussy tost qui arriua assez a temps pour l'assister dans ce dernier besoin estant mort incontinent apres, enuiron un quart deuant une heure, et auparauant que l'on fut de retour du seruice.</s></p>
+<p><s xml:id="o.j5.a1677.m04.s039"><lb n="5"/>Le Samedy Saint 17.e a deux heures apres Midy, On fut querir le corps du deffunt aux Granges, les <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> chanterent le Conuoy puis Vespres des Morts, &amp; l'enterrement.</s>
+<s xml:id="o.j5.a1677.m04.s040">C'est tout ce que l'on a dit pour luy n'ayant point eu de seruice a cause de la grande feste, ny de sonnerie qu'a l'heure de son Conuoy et de l'enterrement.</s></p>
+<p><s xml:id="o.j5.a1677.m04.s041"><lb n="6"/>Le Lundy de Pasques 19.e du Mois <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert amena icy sa Parroisse chantant l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> <hi rend="underline"><foreign xml:lang="la" rend="underline">Regina coeli</foreign></hi>, apres laquelle il chanta Vespres selon l'usage de Rome, et s'en retourna disant les Litanies des Saints.</s></p>
+<p><s xml:id="o.j5.a1677.m04.s042"><lb n="7"/>Le mesme Jour Lundy de Pasques a six heures au matin <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy porta la Communion a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Paulin qui n'avoit point releué ny communié depuis ses Sacremens.</s>
+<pb n="225v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f452.item"/><fw type="head" place="top-right">1677. Auril</fw></p>
+<p><s xml:id="o.j5.a1677.m04.s043"><lb n="1"/>Le mesme Jour apres la grande Messe <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy donna les Sacremens a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Borel qui auoit une grande fieure tie<supplied reason="reliure">rce</supplied> que l'on croyoit le mettre en peril.</s>
+<s xml:id="o.j5.a1677.m04.s044"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> les Ecclesiastiques y assisterent tous en surplis.</s></p>
+<p><s xml:id="o.j5.a1677.m04.s045"><lb n="2"/>Le Mardy de Pasques <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de Magny ne vint point <supplied reason="reliure">auec</supplied> sa Parroisse.</s>
+<s xml:id="o.j5.a1677.m04.s046">Il s'en excusa a cause des affaires que luy don<supplied reason="reliure">noient</supplied> le Jubilé.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1677.m04">
+<pb n="223v"/>
+<head><s xml:id="m.j5.a1677.m04.s001" corresp="#o.j5.a1677.m04.s001">AVRIL</s></head>
+<p><s xml:id="m.j5.a1677.m04.s002" corresp="#o.j5.a1677.m04.s002">Le mardi de la Passion, 6 du mois.</s>
+<s xml:id="m.j5.a1677.m04.s003" corresp="#o.j5.a1677.m04.s003">On lut à la lecture de complies la bulle et le mandement de Monsieur de Paris pour le second jubilé, dont on devait faire l'ouverture le lendemain mercredi.</s></p>
+<p><s xml:id="m.j5.a1677.m04.s004" corresp="#o.j5.a1677.m04.s004">Le même jour, mardi, on prit les voix pour ma sœur Pepin, qui avait été proposée au chapitre huit jours auparavant ; elle fut reçue, et notre Mère l'avertit sur l'heure de sa réception.</s>
+<s xml:id="m.j5.a1677.m04.s005" corresp="#o.j5.a1677.m04.s005">Elle proposa en même temps de donner l'habit à mes sœurs Anne-Geneviève, Françoise Darie [lecture incertaine] et Marie-Geneviève.</s></p>
+<p><s xml:id="m.j5.a1677.m04.s006" corresp="#o.j5.a1677.m04.s006">Le mercredi 7, après tierce, on chanta le Veni Creator pour l'ouverture du jubilé, et ensuite la messe de la férie, solennellement et à deux chantres.</s></p>
+<p><s xml:id="m.j5.a1677.m04.s007" corresp="#o.j5.a1677.m04.s007">La bulle ne prescrivait qu'une station et trois jeûnes, mais on fit céans trois stations en trois jours différents, trois chaque jour.</s>
+<s xml:id="m.j5.a1677.m04.s008" corresp="#o.j5.a1677.m04.s008">Celle de ce mercredi commença par le Saint-Sacrement, puis on alla au cloître devant le tableau de la Sépulture, et ensuite chez les petits enfants.</s>
+<s xml:id="m.j5.a1677.m04.s009" corresp="#o.j5.a1677.m04.s009">On chanta en tous ces lieux ce que l'on avait coutume de chanter au premier jubilé.</s>
+<s xml:id="m.j5.a1677.m04.s010" corresp="#o.j5.a1677.m04.s010">Les stations des deux autres jours, vendredi et samedi, se firent comme il est marqué dans ce règlement, qui nous est resté et qui fut alors affiché dans l'avant-chœur.</s></p>
+<head><s xml:id="m.j5.a1677.m04.s011" corresp="#o.j5.a1677.m04.s011">ORDRE DES STATIONS</s></head>
+<head><s xml:id="m.j5.a1677.m04.s012" corresp="#o.j5.a1677.m04.s012">VENDREDI</s></head>
+<p><s xml:id="m.j5.a1677.m04.s013" corresp="#o.j5.a1677.m04.s013">1. Au Bon Pasteur.</s>
+<s xml:id="m.j5.a1677.m04.s014" corresp="#o.j5.a1677.m04.s014">On chantera Bone pastor, etc. ; l'oraison Deus qui errantibus, et Omnipotens sempiterne Deus qui facis mirabilia, etc., pour les évêques.</s>
+<s xml:id="m.j5.a1677.m04.s015" corresp="#o.j5.a1677.m04.s015">Psaume Qui regis Israel, etc.</s>
+<pb n="224r"/></p>
+<p><s xml:id="m.j5.a1677.m04.s016" corresp="#o.j5.a1677.m04.s016">2. À Notre-Dame de Pitié, on y chantera le Stabat ; 1. oraison Interveniat ; 2. Omnipotens sempiterne Deus, maestorum, etc. ; 3. Deus qui caritatis dona.</s></p>
+<p><s xml:id="m.j5.a1677.m04.s017" corresp="#o.j5.a1677.m04.s017">3. Au petit chœur, devant l'autel de saint Laurent, l'antienne In craticula, qui est celle du Benedictus.</s>
+<s xml:id="m.j5.a1677.m04.s018" corresp="#o.j5.a1677.m04.s018">1. L'oraison du saint ; 2. celle pour le roi ; 3. celle pour la paix.</s></p>
+<head><s xml:id="m.j5.a1677.m04.s019" corresp="#o.j5.a1677.m04.s019">SAMEDI</s></head>
+<p><s xml:id="m.j5.a1677.m04.s020" corresp="#o.j5.a1677.m04.s020">1re station, à la chapelle de la sainte Vierge : on chantera les trois derniers versets de l'hymne de la Compassion, O Passionis mutuae, etc.</s>
+<s xml:id="m.j5.a1677.m04.s021" corresp="#o.j5.a1677.m04.s021">1. Oraison Interveniat ; 2. Ecclesiae ; 3. contre les païens.</s></p>
+<p><s xml:id="m.j5.a1677.m04.s022" corresp="#o.j5.a1677.m04.s022">2. Aux saintes reliques, on chantera Mortui estis ; 1re oraison Propitiare ; 2. Excita, pour saint Benoît et saint Bernard ; 3. Deus qui justificas impium.</s></p>
+<p><s xml:id="m.j5.a1677.m04.s023" corresp="#o.j5.a1677.m04.s023">3e station, au cimetière.</s>
+<s xml:id="m.j5.a1677.m04.s024" corresp="#o.j5.a1677.m04.s024">On dira le psaume Quemadmodum, ensuite Salvatorem exspectamus ; 1. oraison Gratiam Spiritus Sancti ; 2. Da nobis, quaesumus, Domine, in tua voluntate famulatum, etc. ; 3. Deus cujus miseratione.</s></p>
+<p><s xml:id="m.j5.a1677.m04.s025" corresp="#o.j5.a1677.m04.s025">En allant à ces stations, on disait les sept psaumes et les graduels, et à la fin de chacune le Pater tout haut, comme à l'autre jubilé, mais au lieu de cinq on n'en disait que trois à celui-ci.</s></p>
+<p><s xml:id="m.j5.a1677.m04.s026" corresp="#o.j5.a1677.m04.s026">Le dimanche des Rameaux, 11 du mois, après vêpres, M. de Sainte-Marthe fit une exhortation à nos gens pour les préparer à gagner le jubilé, dont ils commençaient les stations ce jour-là.</s>
+<pb n="224v"/><s xml:id="m.j5.a1677.m04.s027" corresp="#o.j5.a1677.m04.s027">Ils n'avaient point eu celui de l'Année sainte, qui n'avait pas été donné aux paroisses de la campagne.</s></p>
+<p><s xml:id="m.j5.a1677.m04.s028" corresp="#o.j5.a1677.m04.s028">Toute la communauté assista à cette exhortation de M. de Sainte-Marthe, et ensuite aux stations, où tout le dehors se trouva, tant les Messieurs que les gens.</s>
+<s xml:id="m.j5.a1677.m04.s029" corresp="#o.j5.a1677.m04.s029">On les commença par l'antienne O Pretiosum, que les religieuses chantèrent, et M. de Sainte-Marthe dit le verset et les oraisons.</s>
+<s xml:id="m.j5.a1677.m04.s030" corresp="#o.j5.a1677.m04.s030">Après cette première station, au Saint-Sacrement, ils commencèrent les sept psaumes, dont ils dirent trois en allant à leur seconde station, qui était à la chapelle de la Vierge, où les sœurs se transportèrent aussi et chantèrent O Passionis mutuae et les deux versets suivants.</s>
+<s xml:id="m.j5.a1677.m04.s031" corresp="#o.j5.a1677.m04.s031">Après le verset et les oraisons, ils dirent encore deux psaumes en allant à l'autel de saint Laurent, où, une fois arrivés, on chanta l'antienne Probasti, et ensuite le verset et l'oraison du saint ; puis ils achevèrent ce qui restait des sept psaumes.</s></p>
+<p><s xml:id="m.j5.a1677.m04.s032" corresp="#o.j5.a1677.m04.s032">Au commencement de chaque station, M. de Sainte-Marthe disait une fort longue oraison en français, et à la fin tout le monde disait ensemble et tout haut les trois Pater et les trois Ave.</s></p>
+<p><s xml:id="m.j5.a1677.m04.s033" corresp="#o.j5.a1677.m04.s033">Le mercredi saint 14, à trois heures après midi, M. Bourgeois donna les sacrements au berger des Granges, nommé Bonenfant, qui y était malade depuis quelques mois d'une langueur que l'on croyait ne devoir plus guère durer.</s></p>
+<p><s xml:id="m.j5.a1677.m04.s034" corresp="#o.j5.a1677.m04.s034">Le même jour, mercredi saint, notre Mère avertit au chapitre ma sœur Darie et ma sœur Anne-Geneviève qu'elles étaient reçues pour l'habit.</s>
+<pb n="225r"/><s xml:id="m.j5.a1677.m04.s035" corresp="#o.j5.a1677.m04.s035">Et elle dit à la communauté que, pour ma sœur Marie-Geneviève, qu'elle avait aussi proposée, on n'y penserait pas présentement, quelques sœurs ayant témoigné qu'elles souhaitaient qu'on lui donnât du temps.</s></p>
+<p><s xml:id="m.j5.a1677.m04.s036" corresp="#o.j5.a1677.m04.s036">Le jeudi saint 15, les stations de dehors se firent après l'office, de la même manière que le dimanche, ce qui dura jusqu'à une heure après midi.</s></p>
+<p><s xml:id="m.j5.a1677.m04.s037" corresp="#o.j5.a1677.m04.s037">Le vendredi saint 16, après prime, on les fit pour le dernier jour, et ce fut M. de Boisbuisson qui présida, M. de Sainte-Marthe, qui devait prêcher, étant monté en chaire aussitôt après et ayant fait son sermon de deux heures ; après quoi on laissa un fort petit intervalle avant de commencer l'office, où M. de Sacy officia ; M. de Boisbuisson chanta la Passion, et MM. Eart [lecture incertaine] et Tillemont les impropères.</s></p>
+<p><s xml:id="m.j5.a1677.m04.s038" corresp="#o.j5.a1677.m04.s038">Pendant l'adoration de la Croix, on vint en hâte des Granges avertir que Bonenfant se mourait ; M. Charles y alla aussitôt et arriva assez à temps pour l'assister dans ce dernier besoin, car il mourut aussitôt après, vers une heure moins le quart, et avant que l'on fût revenu de l'office.</s></p>
+<p><s xml:id="m.j5.a1677.m04.s039" corresp="#o.j5.a1677.m04.s039">Le samedi saint 17, à deux heures après midi, on alla chercher le corps du défunt aux Granges ; les Messieurs chantèrent le convoi, puis les vêpres des morts, et l'enterrement.</s>
+<s xml:id="m.j5.a1677.m04.s040" corresp="#o.j5.a1677.m04.s040">C'est tout ce que l'on a dit pour lui, n'y ayant point eu de service à cause de la grande fête, ni de sonnerie, sinon à l'heure de son convoi et de l'enterrement.</s></p>
+<p><s xml:id="m.j5.a1677.m04.s041" corresp="#o.j5.a1677.m04.s041">Le lundi de Pâques, 19 du mois, M. de Saint-Lambert amena ici sa paroisse en chantant l'antienne Regina caeli, après laquelle il chanta vêpres selon l'usage de Rome, et s'en retourna en disant les litanies des saints.</s></p>
+<p><s xml:id="m.j5.a1677.m04.s042" corresp="#o.j5.a1677.m04.s042">Le même jour, lundi de Pâques, à six heures du matin, M. de Sacy porta la communion à M. Paulin, qui ne s'était point relevé ni n'avait communié depuis ses sacrements.</s>
+<pb n="225v"/></p>
+<p><s xml:id="m.j5.a1677.m04.s043" corresp="#o.j5.a1677.m04.s043">Le même jour, après la grand-messe, M. de Sacy donna les sacrements à M. Borel, qui avait une forte fièvre tierce que l'on croyait le mettre en péril.</s>
+<s xml:id="m.j5.a1677.m04.s044" corresp="#o.j5.a1677.m04.s044">Messieurs les ecclésiastiques y assistèrent tous en surplis.</s></p>
+<p><s xml:id="m.j5.a1677.m04.s045" corresp="#o.j5.a1677.m04.s045">Le mardi de Pâques, M. le curé de Magny ne vint point avec sa paroisse.</s>
+<s xml:id="m.j5.a1677.m04.s046" corresp="#o.j5.a1677.m04.s046">Il s'en excusa à cause des affaires que lui donnait le jubilé.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

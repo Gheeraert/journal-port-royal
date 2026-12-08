@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j3.a1665.m01">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. III : janvier 1665 (fol. 64v–65v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17776</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b525094090</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j3.a1665.m01">
+<head><s xml:id="o.j3.a1665.m01.s001"><lb n="1"/>20. Acte Du sept <choice><abbr>Janv.</abbr><expan>Janvier</expan></choice> 1665.</s></head>
+<p><s xml:id="o.j3.a1665.m01.s002"><lb n="2"/><add place="above">+</add> Aujourd'hui septieme Janvier 1665.
+<lb n="3"/>Nous Religieuses de <choice><abbr>P. R.</abbr><expan>Port-Royal</expan></choice> du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement
+<lb n="4"/>assemblées dans l'état d'opression où nous <choice><abbr>sõmes</abbr><expan>sommes</expan></choice>
+<lb n="5"/>pour conferer sur ce que nous avons à faire ensuite
+<lb n="6"/>de la Requête que nous avons presentée à <choice><abbr>Mg<hi rend="sup">r.</hi></abbr><expan>Monseigneur</expan></choice>
+<fw type="catch" place="bottom">l'Ar</fw><pb n="64v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f134.item"/><lb n="1"/><choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> de Paris le 28. Decembre dernier, pour
+<lb n="2"/>le suplier de declarer clairement et juridiquement
+<lb n="3"/>si par la signature du formulaire qu'il nous
+<lb n="4"/>demande et pour laquelle il detruit notre Monas<lb n="5" break="no"/>tere il entend exiger de nous la creance interieure
+<lb n="6"/>du fait de Jansenius, ou s'il ne la demande pas
+<lb n="7"/>conformement à la Requête qui lui a été pre<lb n="8" break="no"/>sentée par nos Sœurs des Champs. Et après
+<lb n="9"/>avoir consideré qu'au lieu de repondre <choice><abbr>juridiquem<hi rend="sup">t.</hi></abbr><expan>juridiquement</expan></choice>
+<lb n="10"/>à une demande si équitable, <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice>
+<lb n="11"/>poura bien enlever encore de notre Monastere
+<lb n="12"/>quelques unes de nous ou possible toutes, com<lb n="13" break="no"/>me celles de nos Sœurs qui ont signé et les
+<lb n="14"/>filles de Sainte Marie qui sont dans <choice><abbr>nôtred.</abbr><expan>nôtredit</expan></choice>
+<lb n="15"/>Monastere nous ont declaré qu'il arriveroit
+<lb n="16"/>pour nous disperser en plusieurs Monasteres
+<lb n="17"/>du Roiaume, où il nous ôtera toutes sortes
+<lb n="18"/>de communication, soit les unes avec les autres,
+<lb n="19"/>soit avec des personnes de conseil, pour empê<lb n="20" break="no"/>cher que nous ne poursuivions contre lui
+<lb n="21"/>l'apel comme d'abus que nous avons <choice><abbr>cidevãt</abbr><expan>cidevant</expan></choice>
+<lb n="22"/>interjetté de ses violences, et même l'apel sim<lb n="23" break="no"/>ple que nous entendons interjetter du deni
+<lb n="24"/>de justice qu'il nous fait en refusant de repon<lb n="25" break="no"/>dre juridiquement à nôtre Requête, de le
+<lb n="26"/>relever pardevant <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> de Lion
+<lb n="27"/>Primat des Gaules, et de poursuivre même
+<lb n="28"/>l'apel à Rome de ce qui poura être ordonné
+<fw type="catch" place="bottom">à la pri</fw><pb n="65r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f135.item"/><fw type="folio" place="top-right">65.</fw><lb n="1"/>à la Primatie, ou du deni de nous y faire justice.</s>
+<s xml:id="o.j3.a1665.m01.s003"><lb n="2"/>Pour prevenir donc ce malheur, et mettre nos
+<lb n="3"/>affaires en etat d'etre poursuivies, en cas que nôtre
+<lb n="4"/>dispersion arrive, Nous avons fait et constitué
+<lb n="5"/>nôtre Procureur général et special <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> N. au<lb n="6" break="no"/>quel nous avons donné pouvoir de poursuivre au
+<lb n="7"/>Parlement et partout ailleurs qu'il aparti<lb n="8" break="no"/>endra <choice><abbr>notred.</abbr><expan>notredit</expan></choice> apel comme d'abus jusqu'à
+<lb n="9"/>Arrêt definitif, et ensuite le retablissement
+<lb n="10"/>dans nôtre Monastere de nos Meres et de
+<lb n="11"/>nos Sœurs et de nous mêmes ou de quelques
+<lb n="12"/>unes de nous en cas que nous en soions enlevées
+<lb n="13"/>faire audit Seigneur toutes sommations
+<lb n="14"/>necessaires de parler juridiquement sur
+<lb n="15"/>nôtre Requête et sur celle qui lui a été pre<lb n="16" break="no"/>sentée par nos Sœurs des Champs auxquelles
+<lb n="17"/>nous nous joignons: apeler en nôtre nom du
+<lb n="18"/>deny de justice qu'il en poura faire; relever
+<lb n="19"/>ledit apel à la Primatie de Lion, et en cas
+<lb n="20"/>qu'on n'y fasse pas de justice apeler, ou de
+<lb n="21"/>la sentence qui y sera rendue, ou du deni
+<lb n="22"/>de justice qui y sera fait, et relever ledit
+<lb n="23"/>apel à Rome: poursuivre icelui demander
+<lb n="24"/>à Sa Sainteté tels Commissaires que <choice><abbr>led.</abbr><expan>ledit</expan></choice>
+<lb n="25"/>Procureur jugera à propos pour juger ce
+<lb n="26"/>different, et generalement faire pour nous
+<lb n="27"/>et en nôtre nom tout ce qu'il appartiendra,
+<lb n="28"/>plaider, oposer, apeler, elire domicile, substituer
+<fw type="catch" place="bottom">un</fw><pb n="65v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f136.item"/><lb n="1"/>un ou plusieurs Procureurs, sans que nous puis<lb n="2" break="no"/>sions revoquer la presente procuration que toutes
+<lb n="3"/>ensemble et aiant été retablies dans nôtre Mo<lb n="4" break="no"/>nastere, cassant et annulant par la presente
+<lb n="5"/>tout acte contraire que l'on pourroit extorquer de
+<lb n="6"/>nous, soit par surprise, soit par les violences,
+<lb n="7"/>et les duretez que l'on poura exercer sur nous
+<lb n="8"/>à quoi nous voulons qu'on n'ait aucun égard.</s>
+<s xml:id="o.j3.a1665.m01.s004"><lb n="9"/>Fait, deliberé relu et signé de nos seings
+<lb n="10"/>ordinaires pour n'avoir pu avoir aucun <choice><abbr>Not<hi rend="sup">re.</hi></abbr><expan>Notaire</expan></choice>
+<lb n="11"/>à cause de nôtre captivité, en nôtre Mo<lb n="12" break="no"/>nastere de Paris ce sept Janvier 1665.</s></p>
+<p><s xml:id="o.j3.a1665.m01.s005"><lb n="13"/>Signé par quarante Religieuses.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j3.a1665.m01">
+<head><s xml:id="m.j3.a1665.m01.s001" corresp="#o.j3.a1665.m01.s001">Vingtième acte, du 7 janvier 1665.</s></head>
+<p><pb n="64v"/><pb n="65r"/><s xml:id="m.j3.a1665.m01.s002" corresp="#o.j3.a1665.m01.s002">Aujourd'hui, septième janvier 1665, nous, religieuses de Port-Royal du Saint-Sacrement, nous sommes assemblées, dans l'état d'oppression où nous sommes, pour conférer sur ce que nous avons à faire à la suite de la requête que nous avons présentée à Monseigneur l'archevêque de Paris le 28 décembre dernier, pour le supplier de déclarer clairement et juridiquement si, par la signature du formulaire qu'il nous demande et pour laquelle il détruit notre monastère, il entend exiger de nous la croyance intérieure du fait de Jansénius, ou s'il ne la demande pas, conformément à la requête qui lui a été présentée par nos sœurs des Champs ; et nous avons considéré qu'au lieu de répondre juridiquement à une demande si équitable, Monseigneur l'archevêque pourra bien enlever encore de notre monastère quelques-unes de nous, ou peut-être toutes, comme celles de nos sœurs qui ont signé et les filles de Sainte-Marie qui sont dans notredit monastère nous ont déclaré qu'il arriverait, pour nous disperser en plusieurs monastères du royaume, où il nous ôtera toute sorte de communication, soit les unes avec les autres, soit avec des personnes de conseil, pour empêcher que nous ne poursuivions contre lui l'appel comme d'abus que nous avons ci-devant interjeté de ses violences, et même l'appel simple que nous entendons interjeter du déni de justice qu'il nous fait en refusant de répondre juridiquement à notre requête, de le relever par-devant Monseigneur l'archevêque de Lyon, primat des Gaules, et de poursuivre même l'appel à Rome de ce qui pourra être ordonné à la primatie, ou du déni qu'on y ferait de nous rendre justice.</s>
+<pb n="65v"/><s xml:id="m.j3.a1665.m01.s003" corresp="#o.j3.a1665.m01.s003">Pour prévenir donc ce malheur, et mettre nos affaires en état d'être poursuivies au cas où notre dispersion arriverait, nous avons fait et constitué notre procureur général et spécial M. N., à qui nous avons donné pouvoir de poursuivre au Parlement, et partout ailleurs où il appartiendra, notredit appel comme d'abus jusqu'à arrêt définitif, et ensuite le rétablissement dans notre monastère de nos mères et de nos sœurs, et de nous-mêmes ou de quelques-unes de nous, au cas où nous en serions enlevées ; de faire audit seigneur toutes sommations nécessaires de se prononcer juridiquement sur notre requête et sur celle qui lui a été présentée par nos sœurs des Champs, auxquelles nous nous joignons ; d'appeler en notre nom du déni de justice qu'il pourra commettre ; de relever ledit appel à la primatie de Lyon, et, au cas où l'on n'y ferait pas justice, d'appeler soit de la sentence qui y sera rendue, soit du déni de justice qui y sera fait, et de relever ledit appel à Rome ; de le poursuivre, de demander à Sa Sainteté tels commissaires que ledit procureur jugera à propos pour juger ce différend, et généralement de faire pour nous et en notre nom tout ce qu'il appartiendra : plaider, former opposition, faire appel, élire domicile, substituer un ou plusieurs procureurs, sans que nous puissions révoquer la présente procuration autrement que toutes ensemble et après avoir été rétablies dans notre monastère ; cassant et annulant par la présente tout acte contraire que l'on pourrait extorquer de nous, soit par surprise, soit par les violences et les duretés que l'on pourra exercer sur nous, actes auxquels nous voulons qu'on n'ait aucun égard.</s>
+<s xml:id="m.j3.a1665.m01.s004" corresp="#o.j3.a1665.m01.s004">Fait, délibéré, relu et signé de nos seings ordinaires, faute d'avoir pu avoir aucun notaire à cause de notre captivité, en notre monastère de Paris, ce sept janvier 1665.</s></p>
+<p><s xml:id="m.j3.a1665.m01.s005" corresp="#o.j3.a1665.m01.s005">Signé par quarante religieuses.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1675.m07">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : juillet 1675 (fol. 193v–198r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1675.m07">
+<pb n="193v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f388.item"/>
+<fw type="head" place="top-right">1675 Juillet</fw>
+<head><s xml:id="o.j5.a1675.m07.s001"><lb n="1"/>Juillet.</s></head>
+<p><s xml:id="o.j5.a1675.m07.s002"><lb n="2"/>Le Mardy 2.d A Minuit et un quart la petite Jeanne C<supplied reason="reliure">harlote</supplied> alla a Dieu sans que l'on pust avoir le temps d'appeller <supplied reason="reliure">que</supplied> la Mere Prieure que l'on fut querir a l'instant que l'on s'apper<supplied reason="reliure">ceut</supplied> qu'elle agonisoit l'ayant trouvée deja morte.</s>
+<s xml:id="o.j5.a1675.m07.s003">L'apres disnée o<supplied reason="reliure">n l'ouvrit</supplied> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon l'ayant souhaitté,</s>
+<s xml:id="o.j5.a1675.m07.s004">On trouva toutes les parties du corp<supplied reason="reliure">s</supplied> saines et mesme le paulmon du costé droit,</s>
+<s xml:id="o.j5.a1675.m07.s005">Mais le gauche esto<supplied reason="reliure">it beau</supplied>coup diminué par la pourriture et tout ce costé plein d'eau et <supplied reason="reliure">de pus</supplied> dont on retira demy sceau.</s>
+<s xml:id="o.j5.a1675.m07.s006">On n'ouvrit pas la teste n'y ayan<supplied reason="reliure">t pas</supplied> assez de temps quoy que l'on doutast qu'elle fut saine ayant vu<supplied reason="reliure">idé</supplied> comme un abces par l'oreille les derniers jours de sa malad<supplied reason="reliure">ie</supplied>.</s></p>
+<p><s xml:id="o.j5.a1675.m07.s007"><lb n="3"/>Apres l'Adoration <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy qui l'avoit faitte entra pour le <supplied reason="reliure">Convoy</supplied> assisté de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson et de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Constant.</s>
+<s xml:id="o.j5.a1675.m07.s008">Ce fut au Cloi<supplied reason="reliure">stre</supplied> dans l'allée des Morts ou on <del rend="strikethrough">les</del> n'en avoit point encore fait q<supplied reason="reliure">ue</supplied> ceux du coeur de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Longueville et des entrailles de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> <supplied reason="reliure">la</supplied> Princesse de Conty.</s>
+<s xml:id="o.j5.a1675.m07.s009">Apres le Convoy on chanta Vespres et les 3. <supplied reason="reliure">Nocturnes</supplied> des Morts avec les <choice><abbr>R.</abbr><expan>Repons</expan></choice></s>
+<s xml:id="o.j5.a1675.m07.s010">Les Enfans officierent et chanterent <supplied reason="reliure">toutes</supplied> les lecons et les <choice><abbr>R.</abbr><expan>Repons</expan></choice></s>
+<s xml:id="o.j5.a1675.m07.s011">La <choice><abbr>Com.té</abbr><expan>Communauté</expan></choice> ne laissa pas d'y assister et de c<supplied reason="reliure">hanter</supplied> aussy avec elles.</s>
+<s xml:id="o.j5.a1675.m07.s012">Il estoit quasy six heures et demie qu'an<supplied reason="reliure">d</supplied> l'on en revint</s></p>
+<p><s xml:id="o.j5.a1675.m07.s013"><lb n="4"/>Le Mecredy 3.e Apres Prime et <foreign xml:lang="la" rend="underline">Pretiosa</foreign> l'on chanta <del rend="strikethrough">la M</del> Laude<supplied reason="reliure">s, la</supplied> Messe de la mesme maniere &amp; l'Enterrement en suitte qui se <supplied reason="reliure">fit</supplied> comme celuy des seculiers en chantant seulement <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi> &amp; <hi rend="underline"><foreign xml:lang="la" rend="underline"><supplied reason="reliure">De</supplied></foreign></hi>
+<lb n="5"/><hi rend="underline"><foreign xml:lang="la" rend="underline">profundis</foreign></hi> et rien au retour du Cimetiere</s>
+<s xml:id="o.j5.a1675.m07.s014">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de B<supplied reason="reliure">oisbuisson</supplied> qui y officia.</s></p>
+<p><s xml:id="o.j5.a1675.m07.s015"><lb n="6"/>Apres la grande Messe on ne laissa pas de chanter <hi rend="underline"><foreign xml:lang="la" rend="underline">Congr<supplied reason="reliure">egavit</supplied></foreign></hi> comme a l'ordinaire</s>
+<pb n="194r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f389.item"/><fw type="head" place="top-right">1675. Juillet</fw><fw type="folio" place="top-right">194</fw></p>
+<p><s xml:id="o.j5.a1675.m07.s016"><lb n="1"/>Le Jeudy 4.e Apres None Monsieur de Boisbuisson donna les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marie Leocade</s>
+<s xml:id="o.j5.a1675.m07.s017">Elle n'estoit point sortie de l'infirmerie depuis une maladie qu'elle avoit eue l'année passée ayant toujours esté dans une langueur continuelle et tres peu sans fievre qu'elle avoit tantost moindre et tantost plus grande, et cela avec une toux frequente et quelques fois oppression.</s>
+<s xml:id="o.j5.a1675.m07.s018">Elle ne laissoit pas avec tout ce mal de se tenir levée et de se trainer a l'Eglise, et mesme quand elle le pouvoit a la Cuisine pour eplucher et faire quelque chose de semblable.</s>
+<s xml:id="o.j5.a1675.m07.s019">Mais depuis quinze jours ou trois Semaines se sentant fort empirer, et ne pouvant plus marcher elle s'estoit resolue de ne plus essayer a aller a l'Eglise d'ou elle avoit eu bien de la peine a revenir le jour de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Jean,</s>
+<s xml:id="o.j5.a1675.m07.s020">Et l'on pensoit a la communier les festes dans son lit, lors que tout d'un coup une <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> parlant a elle l'apres disnée de ce jour cy 4.e de Juillet elle la trouva si mal et si oppressée qu'elle crut devoir appeller du monde.</s>
+<s xml:id="o.j5.a1675.m07.s021">La malade qui ne s'en effrayoit pas voulut en mesme temps faire un mouvement dans lequel elle changea si fort que l'on ne pust douter qu'elle n'entrast en l'agonie ayant le rasle avec l'oppression, &amp; la sueur paroissant deja sur son visage.</s>
+<s xml:id="o.j5.a1675.m07.s022">Tout ce que l'on pust faire dans cette surprise fut de la coucher promptement et de la faire confesser en diligence pendant que l'on disposeroit toutes choses pour les Sacremens.</s>
+<s xml:id="o.j5.a1675.m07.s023">Il estoit environ deux heures et demie quand on l'apperceut dans cet estat,</s>
+<s xml:id="o.j5.a1675.m07.s024">on luy donna les Sacremens entre None et Vespres,</s>
+<s xml:id="o.j5.a1675.m07.s025">Et comme l'on alloit a l'Adoration elle tourna tout a fait a la mort.</s>
+<s xml:id="o.j5.a1675.m07.s026">On rappella <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson, et la Communauté y estant retournée apres l'Adoration elle mourut presque aussy tost a cinq heures du soir environ.</s></p>
+<p><s xml:id="o.j5.a1675.m07.s027"><lb n="2"/>Le Vendredy 5.e Apres tierces on fit le Convoy puis on chanta Laudes et la Messe de <hi rend="underline"><foreign xml:lang="la" rend="underline">Requiem</foreign></hi> sur le corps.</s></p>
+<p><s xml:id="o.j5.a1675.m07.s028"><lb n="3"/>Au sortir de cette Messe on porta les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> a un domestique de
+<pb n="194v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f390.item"/><fw type="head" place="top-right">1675. Juillet</fw><lb n="1"/>l'hostel de Longueville nommé Philippe le Bel.</s>
+<s xml:id="o.j5.a1675.m07.s029">Il estoit au<supplied reason="reliure">trefois</supplied> au service de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Poncet et avoit esté Sommelier de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le <gap reason="illisible"/> de Liancourt.</s></p>
+<p><s xml:id="o.j5.a1675.m07.s030"><lb n="2"/>Apres Vespres on dit Vespres et les trois Nocturnes des Mor<supplied reason="reliure">ts</supplied> sans chanter pour nostre <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> defunte, et puis on fit l'enterre<supplied reason="reliure">ment</supplied> ou assisterent sept Ecclesiastiques en surplis, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de B<supplied reason="reliure">oisbuisson</supplied> qui officioit, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Borel, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bur<supplied reason="reliure">eau</supplied> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Tillemont <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Constant et un autre Ecclesiastique.</s></p>
+<p><s xml:id="o.j5.a1675.m07.s031"><lb n="3"/>Le Samedy 6.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Evesque d'Aulonne confirma apres tierces la petite le Mercier, et au dehors Francois Beau<gap reason="illisible"/> Jardinier avec encore un autre.</s>
+<s xml:id="o.j5.a1675.m07.s032">Il fit auparavant une ex<supplied reason="reliure">horta</supplied>tion qui dura plus d'une demie heure et qui fut tres belle</s></p>
+<p><s xml:id="o.j5.a1675.m07.s033"><lb n="4"/>Le Dimanche 7.e A Cinq heures du soir Philippe le Bel mou<supplied reason="reliure">rut</supplied> a l'hostel de Longueville</s></p>
+<p><s xml:id="o.j5.a1675.m07.s034"><lb n="5"/>Le Lundy 8.e Apres Vespres les Messieurs de ceans firent s<supplied reason="reliure">on</supplied> Convoy en suite duquel ils psalmodierent Vespres et un Noc<supplied reason="reliure">turne des</supplied> Morts et puis chanterent l'enterrement.</s>
+<s xml:id="o.j5.a1675.m07.s035">Le deffunt fut mi<supplied reason="reliure">s dans</supplied> le Cimetiere de dehors,</s>
+<s xml:id="o.j5.a1675.m07.s036"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe officia a tout.</s></p>
+<p><s xml:id="o.j5.a1675.m07.s037"><lb n="6"/>Le Mardy 9.e Apres prime et <foreign xml:lang="la" rend="underline">pretiosa</foreign> ils chanterent Lau<supplied reason="reliure">des des</supplied> Morts et la Messe apres laquelle ils allerent au Cimetiere <supplied reason="reliure">chan</supplied>tant le <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi>.</s>
+<s xml:id="o.j5.a1675.m07.s038">L'aumosnier de Madame chanta la M<supplied reason="reliure">esse</supplied></s>
+<s xml:id="o.j5.a1675.m07.s039"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Borel fut Diacre et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson Chantre.</s></p>
+<p><s xml:id="o.j5.a1675.m07.s040"><lb n="7"/>Les Religieuses ne laisserent pas de chanter apres tierces <supplied reason="reliure">la</supplied> Messe de l'octave de la Dedicace.</s></p>
+<p><s xml:id="o.j5.a1675.m07.s041"><lb n="8"/>Le Dimanche 14.e Jour de l'octave Comme l'on chantoit les Versets de None apres lesquelles on devoit prescher, la paroisse <supplied reason="reliure">du</supplied> Mesnil <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Denis arriva en procession dans nostre Eglise chant<supplied reason="reliure">ant</supplied> <hi rend="underline"><foreign xml:lang="la" rend="underline">Ave Maris stella</foreign></hi>, En suitte duquel le Curé dit une Oraison,</s>
+<s xml:id="o.j5.a1675.m07.s042">L<supplied reason="reliure">e</supplied> predicateur qui estoit un Recolé ne laissa pas de monter en
+<pb n="197r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f395.item"/><fw type="head" place="top-right">1675. Juillet</fw><fw type="folio" place="top-right">197</fw><lb n="1"/><supplied reason="reliure">chaire</supplied> la paroisse ayant temoigné vouloir assister au Sermon.</s>
+<s xml:id="o.j5.a1675.m07.s043">Lors qu'il fut achevé ils commencerent <hi rend="underline"><foreign xml:lang="la" rend="underline">Pange lingua</foreign></hi> repettant deux fois ce premier verset, et ils firent de mesme a <hi rend="underline"><foreign xml:lang="la" rend="underline">Tantum ergo</foreign></hi>, et sortirent de l'Eglise en le chantant la seconde fois.</s>
+<s xml:id="o.j5.a1675.m07.s044">Apres qu'ils furent partis on commenca Vespres au Choeur.</s>
+<s xml:id="o.j5.a1675.m07.s045">En suitte desquelles <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson porta les Sacremens a Estienne Blotin Basteur des Granges qui y estoit demeuré malade depuis quatre jours d'une heresipelle de paulmon.</s></p>
+<p><s xml:id="o.j5.a1675.m07.s046"><lb n="2"/>Le Vendredy 19.e on decendit a Paris la chasse de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Genevieve</s></p>
+<p><s xml:id="o.j5.a1675.m07.s047"><lb n="3"/>Le Lundy 22.e Estienne Blotin mourut a deux heures apres Minuit.</s>
+<s xml:id="o.j5.a1675.m07.s048">Le Soir en suitte de Complies que l'on sonna un quart devant 7. heures sans faire de lecture les <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> firent le Convoy, &amp; le Corps estant posé dans l'Eglise chanterent Vesp<supplied reason="reliure">res</supplied> et le premier <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts avec les <choice><abbr>R.</abbr><expan>Repons</expan></choice></s>
+<s xml:id="o.j5.a1675.m07.s049"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Bourgis presida, et fut chantre avec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Borel,</s>
+<s xml:id="o.j5.a1675.m07.s050">Ils chanterent chacun une lecon &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bureau la premiere.</s>
+<s xml:id="o.j5.a1675.m07.s051">L'enterrement se fit apres ce Nocturne.</s>
+<s xml:id="o.j5.a1675.m07.s052">Il estoit huit heures et demie lors que l'on en revint.</s></p>
+<p><s xml:id="o.j5.a1675.m07.s053"><lb n="4"/>Le Mardy 23.e Apres Prime les Messieurs chanterent Laudes et la Messe qui fut ditte par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson Chantre avec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Borel.</s></p>
+<p><s xml:id="o.j5.a1675.m07.s054"><lb n="5"/>Apres la Messe ils furent au Cimetiere sur la fosse du deffunt chantant le <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi> tout entier, et puis <hi rend="underline"><foreign xml:lang="la" rend="underline">De profundis</foreign></hi>.</s>
+<s xml:id="o.j5.a1675.m07.s055">Il estoit quasy huit heures et demie quand tout fut achevé</s></p>
+<p><s xml:id="o.j5.a1675.m07.s056"><lb n="6"/>Le Mecredy 24.e Nostre Mere fit venir Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Maxime au Chapitre pour la premiere fois selon la coutume d'interroger les filles sur la Regle.</s>
+<pb n="197v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f396.item"/><fw type="head" place="top-right">1675. Juillet</fw></p>
+<p><s xml:id="o.j5.a1675.m07.s057"><lb n="1"/>Le Dimanche 28.e Jour de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Anne apres la premiere M<supplied reason="reliure">esse</supplied> l'on exposa les <choice><abbr>S.tes</abbr><expan>Saintes</expan></choice> Reliques pour commencer les prieres de 4<supplied reason="reliure">0</supplied> heures pour l'Election.</s>
+<s xml:id="o.j5.a1675.m07.s058">On chanta pour cela l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> <hi rend="underline"><foreign xml:lang="la" rend="underline">Veni S<supplied reason="reliure">ancte</supplied></foreign></hi>
+<lb n="2"/><hi rend="underline"><foreign xml:lang="la" rend="underline">Spiritus</foreign></hi> avec l'oraison du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Esprit, Et puis <hi rend="underline"><foreign xml:lang="la" rend="underline">Salvator mu<supplied reason="reliure">ndi</supplied></foreign></hi> a tous les Saints.</s>
+<s xml:id="o.j5.a1675.m07.s059">Le Soir apres Complies l'on en fit la rep<supplied reason="reliure">osition</supplied> apres avoir chanté l'hymne <hi rend="underline"><foreign xml:lang="la" rend="underline">Devota Sanctorum fides</foreign></hi> &amp;c</s></p>
+<p><s xml:id="o.j5.a1675.m07.s060"><lb n="3"/><note place="margin">Pendant tous ces jours que les Reliques furent exposées l'on chantoit a toutes les heures de l'office devant que d'entrer au Choeur <hi rend="underline"><foreign xml:lang="la" rend="underline">Mortui estis</foreign></hi> &amp;c</note>Le Lundy 29.e On les exposa encore apres la premiere M<supplied reason="reliure">esse</supplied> et on chanta <hi rend="underline"><foreign xml:lang="la" rend="underline">Salvator mundi</foreign></hi> &amp;c.</s>
+<s xml:id="o.j5.a1675.m07.s061">Et le soir apres Complies <hi rend="underline"><foreign xml:lang="la" rend="underline">Sanctorum fides</foreign></hi> comme la veille,</s>
+<s xml:id="o.j5.a1675.m07.s062">Mais <del rend="strikethrough">elles</del> on ne les resserra <supplied reason="reliure">pas</supplied> et elles demeurerent exposées toute la nuit.</s></p>
+<p><s xml:id="o.j5.a1675.m07.s063"><lb n="4"/>Le Soir l'on eut une allarme qui fit craindre d'estre obligées <supplied reason="reliure">de</supplied> differer l'Election.</s>
+<s xml:id="o.j5.a1675.m07.s064"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire ayant esté ce jour la a <choice><abbr>S.</abbr><expan>Saint</expan></choice> Germain pour obtenir de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archevesque</expan></choice> la continuation du pouv<supplied reason="reliure">oir de</supplied> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Benoist dont le temps de la superiorité estoit expi<supplied reason="reliure">ré</supplied> il en revint sans l'avoir pû obtenir, <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Paris faisant dif<supplied reason="reliure">ficulté</supplied> sur ce que l'on demandoit que cet acte portast qu'il accordoit <supplied reason="reliure">ce</supplied> pouvoir a la requeste des <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice>, ce que son predecesseur n'avoi<supplied reason="reliure">t</supplied> exprimé dans les deux precedens, et ainsy il <del rend="strikethrough">tenoit</del> <add place="above">demeuroit</add> ferme a ne rien faire de nouveau, et a se tenir aux mesmes termes.</s>
+<s xml:id="o.j5.a1675.m07.s065"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire ayant rapporté cette reponce on se trouva tres embaras<supplied reason="reliure">sé</supplied></s>
+<s xml:id="o.j5.a1675.m07.s066"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist qui estoit arrivé des la veille ne pouvant a<supplied reason="reliure">gir</supplied> vallablement <del rend="strikethrough">puisque</del> <add place="above">parce</add> que le temps de sa commission estoit expiré <supplied reason="reliure">a</supplied> la Madeleine, et y ayant sujet de craindre si on differoit l'E<supplied reason="reliure">lection</supplied> la Cour estant a <choice><abbr>S.</abbr><expan>Saint</expan></choice> Germain &amp; tout le monde scachant qu<supplied reason="reliure">e le</supplied> temps de la faire estoit expiré.</s>
+<s xml:id="o.j5.a1675.m07.s067">L'on se resolut de tenter encore nouvelles instances vers <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archevesque</expan></choice> &amp; <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Hilaire promit de retourner le lendemain de grand matin a <choice><abbr>S.</abbr><expan>Saint</expan></choice> Germain et d'estre icy a onze heures.</s>
+<pb n="198r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f397.item"/><fw type="head" place="top-right">1675. Juillet</fw><fw type="folio" place="top-right">198</fw></p>
+<p><s xml:id="o.j5.a1675.m07.s068"><lb n="1"/>Le Mardy 30.e Apres la premiere Messe l'on fit le salut des <choice><abbr>S.tes</abbr><expan>Saintes</expan></choice> Reliques comme les jours precedens.</s></p>
+<p><s xml:id="o.j5.a1675.m07.s069"><lb n="2"/>A dix heures et demie <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire arriva de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Germain avec une permission de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Paris addressante a <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist pour pouvoir agir dans cet action comme deputé de luy et non comme Superieur.</s>
+<s xml:id="o.j5.a1675.m07.s070">On ne perdit point de temps, aussy tost que l'on eut cette nouvelle on sonna Sexte, et la demission ayant esté faitte en suitte selon la coutume, on chanta apres la Messe du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Esprit qui avoit esté differée jusques la</s>
+<s xml:id="o.j5.a1675.m07.s071">L'Election se fit en suitte a laquelle assista <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Arnauld Bourgeois, de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe, de Boisbuisson &amp; un Notaire de l'Archevesché</s>
+<s xml:id="o.j5.a1675.m07.s072">La Mere Marie de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Madeleine fut eleue pour la 3.e fois.</s>
+<s xml:id="o.j5.a1675.m07.s073">Il y avoit 59. vocales.</s>
+<s xml:id="o.j5.a1675.m07.s074">Il estoit une heure quand on sortit de l'Eglise apres la reconnoissance</s></p>
+<p><s xml:id="o.j5.a1675.m07.s075"><lb n="3"/>Le Soir l'on resserra les <choice><abbr>S.tes</abbr><expan>Saintes</expan></choice> Reliques apres avoir chanté comme les autres jours l'hymne <hi rend="underline"><foreign xml:lang="la" rend="underline">Devota Sanctorum fides</foreign></hi></s></p>
+<p><s xml:id="o.j5.a1675.m07.s076"><lb n="4"/>Le Mecredy 31. Elles furent encore exposées tout le jour et l'on fit comme a l'ordinaire le salut le matin &amp; le soir.</s>
+<s xml:id="o.j5.a1675.m07.s077">Apres la grande Messe l'on chanta <hi rend="underline"><foreign xml:lang="la" rend="underline">Te Deum Patrem</foreign></hi> l'officiant dit l'oraison d'action de graces et une pour la Mere Abbesse</s>
+<s xml:id="o.j5.a1675.m07.s078">Le lendemain Jeudy l'on chanta de mesme ce <hi rend="underline"><foreign xml:lang="la" rend="underline">Te Deum</foreign></hi>
+<lb n="5"/><hi rend="underline"><foreign xml:lang="la" rend="underline">Patrem</foreign></hi>.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1675.m07">
+<pb n="193v"/>
+<head><s xml:id="m.j5.a1675.m07.s001" corresp="#o.j5.a1675.m07.s001">Juillet.</s></head>
+<p><s xml:id="m.j5.a1675.m07.s002" corresp="#o.j5.a1675.m07.s002">Le mardi 2, à minuit et quart, la petite Jeanne-Charlotte alla à Dieu sans qu'on pût avoir le temps d'appeler d'autre personne que la Mère prieure, qu'on alla chercher à l'instant où l'on s'aperçut qu'elle agonisait, et qui la trouva déjà morte.</s>
+<s xml:id="m.j5.a1675.m07.s003" corresp="#o.j5.a1675.m07.s003">L'après-dînée, on l'ouvrit, M. Hamon l'ayant souhaité.</s>
+<s xml:id="m.j5.a1675.m07.s004" corresp="#o.j5.a1675.m07.s004">On trouva saines toutes les parties du corps, et même le poumon du côté droit.</s>
+<s xml:id="m.j5.a1675.m07.s005" corresp="#o.j5.a1675.m07.s005">Mais le gauche était fort diminué par la pourriture, et tout ce côté plein d'eau et de pus, dont on retira un demi-seau.</s>
+<s xml:id="m.j5.a1675.m07.s006" corresp="#o.j5.a1675.m07.s006">On n'ouvrit pas la tête, faute de temps, quoiqu'on doutât qu'elle fût saine, car elle avait vidé comme un abcès par l'oreille dans les derniers jours de sa maladie.</s></p>
+<p><s xml:id="m.j5.a1675.m07.s007" corresp="#o.j5.a1675.m07.s007">Après l'adoration, M. de Sacy, qui l'avait faite, entra pour le convoi, assisté de M. de Boisbuisson et de M. Constant.</s>
+<s xml:id="m.j5.a1675.m07.s008" corresp="#o.j5.a1675.m07.s008">Ce fut au cloître, dans l'allée des morts, où l'on n'avait encore fait que ceux du cœur de M. de Longueville et des entrailles de Madame la princesse de Conti.</s>
+<s xml:id="m.j5.a1675.m07.s009" corresp="#o.j5.a1675.m07.s009">Après le convoi, on chanta les Vêpres et les trois nocturnes des morts avec les répons.</s>
+<s xml:id="m.j5.a1675.m07.s010" corresp="#o.j5.a1675.m07.s010">Les enfants officièrent et chantèrent toutes les leçons et les répons.</s>
+<s xml:id="m.j5.a1675.m07.s011" corresp="#o.j5.a1675.m07.s011">La communauté ne laissa pas d'y assister et de chanter aussi avec elles.</s>
+<s xml:id="m.j5.a1675.m07.s012" corresp="#o.j5.a1675.m07.s012">Il était presque six heures et demie quand on en revint.</s></p>
+<p><s xml:id="m.j5.a1675.m07.s013" corresp="#o.j5.a1675.m07.s013">Le mercredi 3, après Prime et le Pretiosa, on chanta de la même manière Laudes et la messe, puis l'enterrement, qui se fit comme celui des séculiers, en chantant seulement le Libera et le De profundis, et rien au retour du cimetière.</s>
+<s xml:id="m.j5.a1675.m07.s014" corresp="#o.j5.a1675.m07.s014">Ce fut M. de Boisbuisson qui y officia.</s></p>
+<p><s xml:id="m.j5.a1675.m07.s015" corresp="#o.j5.a1675.m07.s015">Après la grand-messe, on ne laissa pas de chanter le Congregavit comme d'ordinaire.</s>
+<pb n="194r"/></p>
+<p><s xml:id="m.j5.a1675.m07.s016" corresp="#o.j5.a1675.m07.s016">Le jeudi 4, après None, M. de Boisbuisson donna les sacrements à ma sœur Marie-Léocade.</s>
+<s xml:id="m.j5.a1675.m07.s017" corresp="#o.j5.a1675.m07.s017">Elle n'était pas sortie de l'infirmerie depuis une maladie qu'elle avait eue l'année passée, étant toujours restée dans une langueur continuelle, très rarement sans fièvre, celle-ci tantôt plus faible, tantôt plus forte, avec une toux fréquente et parfois de l'oppression.</s>
+<s xml:id="m.j5.a1675.m07.s018" corresp="#o.j5.a1675.m07.s018">Avec tout ce mal, elle ne laissait pas de rester levée et de se traîner à l'église, et même, quand elle le pouvait, à la cuisine, pour éplucher et faire quelque chose de semblable.</s>
+<s xml:id="m.j5.a1675.m07.s019" corresp="#o.j5.a1675.m07.s019">Mais depuis quinze jours ou trois semaines, se sentant fort empirer et ne pouvant plus marcher, elle avait résolu de ne plus essayer d'aller à l'église, d'où elle avait eu bien de la peine à revenir le jour de la Saint-Jean.</s>
+<s xml:id="m.j5.a1675.m07.s020" corresp="#o.j5.a1675.m07.s020">Et l'on pensait à lui donner la communion les jours de fête dans son lit, lorsque tout d'un coup une sœur, parlant avec elle l'après-dînée de ce jour, 4 juillet, la trouva si mal et si oppressée qu'elle crut devoir appeler du monde.</s>
+<s xml:id="m.j5.a1675.m07.s021" corresp="#o.j5.a1675.m07.s021">La malade, qui ne s'en effrayait pas, voulut au même moment faire un mouvement dans lequel elle changea si fort qu'on ne put douter qu'elle n'entrât en agonie, ayant le râle avec l'oppression, et la sueur paraissant déjà sur son visage.</s>
+<s xml:id="m.j5.a1675.m07.s022" corresp="#o.j5.a1675.m07.s022">Tout ce qu'on put faire dans cette surprise fut de la coucher promptement et de la faire confesser en hâte pendant qu'on disposait toutes choses pour les sacrements.</s>
+<s xml:id="m.j5.a1675.m07.s023" corresp="#o.j5.a1675.m07.s023">Il était environ deux heures et demie quand on la vit dans cet état.</s>
+<s xml:id="m.j5.a1675.m07.s024" corresp="#o.j5.a1675.m07.s024">On lui donna les sacrements entre None et Vêpres.</s>
+<s xml:id="m.j5.a1675.m07.s025" corresp="#o.j5.a1675.m07.s025">Et comme on allait à l'adoration, elle tourna tout à fait à la mort.</s>
+<s xml:id="m.j5.a1675.m07.s026" corresp="#o.j5.a1675.m07.s026">On rappela M. de Boisbuisson, et la communauté y étant retournée après l'adoration, elle mourut presque aussitôt, vers cinq heures du soir.</s></p>
+<p><s xml:id="m.j5.a1675.m07.s027" corresp="#o.j5.a1675.m07.s027">Le vendredi 5, après Tierce, on fit le convoi, puis on chanta Laudes et la messe de Requiem sur le corps.</s></p>
+<p><pb n="194v"/><s xml:id="m.j5.a1675.m07.s028" corresp="#o.j5.a1675.m07.s028">Au sortir de cette messe, on porta les sacrements à un domestique de l'hôtel de Longueville nommé Philippe Le Bel.</s>
+<s xml:id="m.j5.a1675.m07.s029" corresp="#o.j5.a1675.m07.s029">Il avait été autrefois au service de M. Poncet et avait été sommelier de M. le [...] de Liancourt.</s></p>
+<p><s xml:id="m.j5.a1675.m07.s030" corresp="#o.j5.a1675.m07.s030">Après Vêpres, on dit sans chanter les Vêpres et les trois nocturnes des morts pour notre sœur défunte, puis on fit l'enterrement, auquel assistèrent sept ecclésiastiques en surplis : M. de Boisbuisson, qui officiait, M. de Sainte-Marthe, M. Borel, M. Bureau, M. de Tillemont, M. Constant et un autre ecclésiastique.</s></p>
+<p><s xml:id="m.j5.a1675.m07.s031" corresp="#o.j5.a1675.m07.s031">Le samedi 6, M. l'évêque d'Aulonne confirma après Tierce la petite Le Mercier, et au-dehors François Beau[...], jardinier, avec encore un autre.</s>
+<s xml:id="m.j5.a1675.m07.s032" corresp="#o.j5.a1675.m07.s032">Il fit auparavant une exhortation qui dura plus d'une demi-heure et qui fut très belle.</s></p>
+<p><s xml:id="m.j5.a1675.m07.s033" corresp="#o.j5.a1675.m07.s033">Le dimanche 7, à cinq heures du soir, Philippe Le Bel mourut à l'hôtel de Longueville.</s></p>
+<p><s xml:id="m.j5.a1675.m07.s034" corresp="#o.j5.a1675.m07.s034">Le lundi 8, après Vêpres, les Messieurs de céans firent son convoi, après lequel ils psalmodièrent les Vêpres et un nocturne des morts, puis chantèrent l'enterrement.</s>
+<s xml:id="m.j5.a1675.m07.s035" corresp="#o.j5.a1675.m07.s035">Le défunt fut mis dans le cimetière du dehors.</s>
+<s xml:id="m.j5.a1675.m07.s036" corresp="#o.j5.a1675.m07.s036">M. de Sainte-Marthe officia en tout.</s></p>
+<p><s xml:id="m.j5.a1675.m07.s037" corresp="#o.j5.a1675.m07.s037">Le mardi 9, après Prime et le Pretiosa, ils chantèrent les Laudes des morts et la messe, après laquelle ils allèrent au cimetière en chantant le Libera.</s>
+<s xml:id="m.j5.a1675.m07.s038" corresp="#o.j5.a1675.m07.s038">L'aumônier de Madame chanta la messe.</s>
+<s xml:id="m.j5.a1675.m07.s039" corresp="#o.j5.a1675.m07.s039">M. Borel fut diacre et M. de Boisbuisson chantre.</s></p>
+<p><s xml:id="m.j5.a1675.m07.s040" corresp="#o.j5.a1675.m07.s040">Les religieuses ne laissèrent pas de chanter après Tierce la messe de l'octave de la Dédicace.</s></p>
+<p><s xml:id="m.j5.a1675.m07.s041" corresp="#o.j5.a1675.m07.s041">La paroisse du Mesnil-Saint-Denis arriva alors en procession dans notre église en chantant l'Ave Maris stella, après quoi le curé dit une oraison.</s>
+<pb n="197r"/><s xml:id="m.j5.a1675.m07.s042" corresp="#o.j5.a1675.m07.s042">Le prédicateur, qui était un récollet, ne laissa pas de monter en chaire, la paroisse ayant témoigné vouloir assister au sermon.</s>
+<s xml:id="m.j5.a1675.m07.s043" corresp="#o.j5.a1675.m07.s043">Quand il fut achevé, ils commencèrent le Pange lingua, en répétant deux fois le premier verset, firent de même au Tantum ergo, et sortirent de l'église en le chantant la seconde fois.</s>
+<s xml:id="m.j5.a1675.m07.s044" corresp="#o.j5.a1675.m07.s044">Après leur départ, on commença Vêpres au chœur.</s>
+<s xml:id="m.j5.a1675.m07.s045" corresp="#o.j5.a1675.m07.s045">Après quoi M. de Boisbuisson porta les sacrements à Étienne Blotin, batteur des Granges, qui y était resté malade depuis quatre jours d'une fluxion de poitrine.</s></p>
+<p><s xml:id="m.j5.a1675.m07.s046" corresp="#o.j5.a1675.m07.s046">Le vendredi 19, on descendit à Paris la châsse de sainte Geneviève.</s></p>
+<p><s xml:id="m.j5.a1675.m07.s047" corresp="#o.j5.a1675.m07.s047">Le lundi 22, Étienne Blotin mourut à deux heures après minuit.</s>
+<s xml:id="m.j5.a1675.m07.s048" corresp="#o.j5.a1675.m07.s048">Le soir, après Complies, que l'on sonna un quart d'heure avant sept heures, sans faire de lecture, les Messieurs firent le convoi, et, le corps posé dans l'église, chantèrent les Vêpres et le premier nocturne des morts avec les répons.</s>
+<s xml:id="m.j5.a1675.m07.s049" corresp="#o.j5.a1675.m07.s049">M. de Bourgis présida et fut chantre avec M. Borel.</s>
+<s xml:id="m.j5.a1675.m07.s050" corresp="#o.j5.a1675.m07.s050">Ils chantèrent chacun une leçon, et M. Bureau la première.</s>
+<s xml:id="m.j5.a1675.m07.s051" corresp="#o.j5.a1675.m07.s051">L'enterrement se fit après ce nocturne.</s>
+<s xml:id="m.j5.a1675.m07.s052" corresp="#o.j5.a1675.m07.s052">Il était huit heures et demie quand on en revint.</s></p>
+<p><s xml:id="m.j5.a1675.m07.s053" corresp="#o.j5.a1675.m07.s053">Le mardi 23, après Prime, les Messieurs chantèrent Laudes et la messe, qui fut dite par M. de Sainte-Marthe, M. de Boisbuisson étant chantre avec M. Borel.</s></p>
+<p><s xml:id="m.j5.a1675.m07.s054" corresp="#o.j5.a1675.m07.s054">Après la messe, ils allèrent au cimetière sur la fosse du défunt en chantant le Libera tout entier, puis le De profundis.</s>
+<s xml:id="m.j5.a1675.m07.s055" corresp="#o.j5.a1675.m07.s055">Il était presque huit heures et demie quand tout fut achevé.</s></p>
+<p><s xml:id="m.j5.a1675.m07.s056" corresp="#o.j5.a1675.m07.s056">Le mercredi 24, notre Mère fit venir ma sœur Maxime au chapitre pour la première fois, selon la coutume d'interroger les filles sur la Règle.</s>
+<pb n="197v"/></p>
+<p><s xml:id="m.j5.a1675.m07.s057" corresp="#o.j5.a1675.m07.s057">Le dimanche 28, jour de sainte Anne, après la première messe, on exposa les saintes reliques pour commencer les prières de quarante heures pour l'élection.</s>
+<s xml:id="m.j5.a1675.m07.s058" corresp="#o.j5.a1675.m07.s058">On chanta pour cela l'antienne Veni Sancte Spiritus avec l'oraison du Saint-Esprit, puis le Salvator mundi à tous les saints.</s>
+<s xml:id="m.j5.a1675.m07.s059" corresp="#o.j5.a1675.m07.s059">Le soir, après Complies, on les remit en place après avoir chanté l'hymne Devota Sanctorum fides, etc.</s></p>
+<p><s xml:id="m.j5.a1675.m07.s060" corresp="#o.j5.a1675.m07.s060">[Note marginale : Pendant tous ces jours où les reliques furent exposées, on chantait à toutes les heures de l'office, avant d'entrer au chœur, Mortui estis, etc.] Le lundi 29, on les exposa encore après la première messe, et l'on chanta le Salvator mundi, etc.</s>
+<s xml:id="m.j5.a1675.m07.s061" corresp="#o.j5.a1675.m07.s061">Et le soir, après Complies, le Sanctorum fides comme la veille.</s>
+<s xml:id="m.j5.a1675.m07.s062" corresp="#o.j5.a1675.m07.s062">Mais on ne les renferma pas, et elles demeurèrent exposées toute la nuit.</s></p>
+<p><s xml:id="m.j5.a1675.m07.s063" corresp="#o.j5.a1675.m07.s063">Le soir, on eut une alarme qui fit craindre d'être obligées de différer l'élection.</s>
+<s xml:id="m.j5.a1675.m07.s064" corresp="#o.j5.a1675.m07.s064">M. Hilaire, étant allé ce jour-là à Saint-Germain pour obtenir de M. l'archevêque la prolongation du pouvoir de M. de Saint-Benoît, dont le temps de supériorité était expiré, en revint sans avoir pu l'obtenir, M. de Paris faisant difficulté sur ce que l'on demandait que cet acte portât qu'il accordait ce pouvoir à la requête des religieuses, ce que son prédécesseur n'avait pas exprimé dans les deux précédents ; ainsi il demeurait ferme à ne rien faire de nouveau et à s'en tenir aux mêmes termes.</s>
+<s xml:id="m.j5.a1675.m07.s065" corresp="#o.j5.a1675.m07.s065">M. Hilaire ayant rapporté cette réponse, on se trouva très embarrassé.</s>
+<s xml:id="m.j5.a1675.m07.s066" corresp="#o.j5.a1675.m07.s066">M. de Saint-Benoît, arrivé dès la veille, ne pouvait agir valablement, parce que le temps de sa commission avait expiré à la Madeleine, et il y avait sujet de craindre si l'on différait l'élection, la cour étant à Saint-Germain et tout le monde sachant que le temps de la faire était expiré.</s>
+<s xml:id="m.j5.a1675.m07.s067" corresp="#o.j5.a1675.m07.s067">On résolut de tenter encore de nouvelles instances auprès de M. l'archevêque, et M. Hilaire promit de retourner le lendemain de grand matin à Saint-Germain et d'être ici à onze heures.</s>
+<pb n="198r"/></p>
+<p><s xml:id="m.j5.a1675.m07.s068" corresp="#o.j5.a1675.m07.s068">Le mardi 30, après la première messe, on fit le salut des saintes reliques comme les jours précédents.</s></p>
+<p><s xml:id="m.j5.a1675.m07.s069" corresp="#o.j5.a1675.m07.s069">À dix heures et demie, M. Hilaire arriva de Saint-Germain avec une permission de M. de Paris adressée à M. de Saint-Benoît, l'autorisant à agir en cette occasion comme son délégué et non comme supérieur.</s>
+<s xml:id="m.j5.a1675.m07.s070" corresp="#o.j5.a1675.m07.s070">On ne perdit point de temps : aussitôt la nouvelle reçue, on sonna Sexte, et, la démission ayant été faite ensuite selon la coutume, on chanta la messe du Saint-Esprit, qui avait été différée jusque-là.</s>
+<s xml:id="m.j5.a1675.m07.s071" corresp="#o.j5.a1675.m07.s071">L'élection se fit ensuite ; y assistèrent MM. Arnauld, Bourgeois, de Sainte-Marthe, de Boisbuisson et un notaire de l'archevêché.</s>
+<s xml:id="m.j5.a1675.m07.s072" corresp="#o.j5.a1675.m07.s072">La Mère Marie de Sainte-Madeleine fut élue pour la troisième fois.</s>
+<s xml:id="m.j5.a1675.m07.s073" corresp="#o.j5.a1675.m07.s073">Il y avait cinquante-neuf vocales.</s>
+<s xml:id="m.j5.a1675.m07.s074" corresp="#o.j5.a1675.m07.s074">Il était une heure quand on sortit de l'église après la reconnaissance.</s></p>
+<p><s xml:id="m.j5.a1675.m07.s075" corresp="#o.j5.a1675.m07.s075">Le soir, on renferma les saintes reliques après avoir chanté, comme les autres jours, l'hymne Devota Sanctorum fides.</s></p>
+<p><s xml:id="m.j5.a1675.m07.s076" corresp="#o.j5.a1675.m07.s076">Le mercredi 31, elles furent encore exposées tout le jour, et l'on fit comme d'ordinaire le salut le matin et le soir.</s>
+<s xml:id="m.j5.a1675.m07.s077" corresp="#o.j5.a1675.m07.s077">Après la grand-messe, on chanta le Te Deum Patrem ; l'officiant dit l'oraison d'action de grâces et une pour la Mère abbesse.</s>
+<s xml:id="m.j5.a1675.m07.s078" corresp="#o.j5.a1675.m07.s078">Le lendemain jeudi, on chanta de même ce Te Deum Patrem.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

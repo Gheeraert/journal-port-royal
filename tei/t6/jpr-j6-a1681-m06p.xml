@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1681.m06p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : juin 1681 : relation de l'abbesse sur sa lettre du 6 mai et la réponse de l'archevêque (1er juin) (fol. 122r–123v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1681.m06p">
+<pb n="122r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f283.item"/>
+<fw type="head" place="top-right">1. de Juin. 81</fw>
+<fw type="folio" place="top-right">122</fw>
+<p><s xml:id="o.j6.a1681.m06p.s001"><lb n="1"/>L'inquietude ou j'estois de <choice><abbr>ma S.r</abbr><expan>ma Soeur</expan></choice> J. A. que je croyois qui pourroit bien mourir sans y penser dans l'extreme langueur ou elle estoit alors, me porta a luy procurer vn secours que je croyois luy pouuoir estre necessaire mais que je voyois bien en mesme temps que l'on ne pouuoit presque esperer,</s>
+<s xml:id="o.j6.a1681.m06p.s002">je vis que je deuois tenter d'escrire a M. l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> pour le demander, mais je n'en pris aucun auis de peur de les trouuer partagez</s>
+<s xml:id="o.j6.a1681.m06p.s003">&amp; comme je ne voyois point que cela pust faire de mal j'hazarday la lettre dont je n'ay gardé que ce mechant brouillon.</s>
+<s xml:id="o.j6.a1681.m06p.s004">Je l'addressay a M. Morange son secretaire en luy enuoyant vn pasté de lieure par le pouruoyeur &amp; le priay par vn billet de la presenter &amp; d'en solliciter la reponce.</s>
+<s xml:id="o.j6.a1681.m06p.s005">La sienne est icy qui est bien honneste.</s>
+<s xml:id="o.j6.a1681.m06p.s006">Huit jours apres Jean retourna le voir</s>
+<s xml:id="o.j6.a1681.m06p.s007">il luy dit que M. l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> a qui il alla parler sur l'heure mandoit qu'on retournast la querir le lendemain matin.</s>
+<s xml:id="o.j6.a1681.m06p.s008">Il y retourna &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Morange luy dit que M. l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice>, <del rend="strikethrough">me mandoit</del> <del rend="strikethrough">qu'il</del> ne vouloit pas repondre par escrit mais qu'il me mandoit que je luy enuoyasse quelque personne en qui j'eusse confiance &amp; en qui il en pust auoir aussy &amp; qu'il luy diroit sa
+<pb n="122v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f284.item"/><lb n="1"/>reponce.</s>
+<s xml:id="o.j6.a1681.m06p.s009">M. Hilaire m'auoit mandé de paris qu'il deuoit dans deux jours voir M. l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice></s>
+<s xml:id="o.j6.a1681.m06p.s010">Je creus que ce Prelat ne manqueroit pas de luy en parler &amp; qu'il valoit mieux que je <del rend="strikethrough">l'en priasse</del> luy fisse moy mesme cette confiance.</s>
+<s xml:id="o.j6.a1681.m06p.s011">Je luy mandé donc par vn billet de l'aller voir de ma part &amp; d'estre la personne de confiance qu'il me demandoit.</s>
+<s xml:id="o.j6.a1681.m06p.s012">Il me dit a son retour que M. l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> luy auoit dit que sur le premier point de ma lettre qui regardoit M. de Sacy il n'auoit pu y repondre de luy mesme parce que l'ordre qui l'auoit eloigné d'icy ne venoit pas de luy</s>
+<s xml:id="o.j6.a1681.m06p.s013">Qu'ainsy il en auoit parlé au Roy qui auoit repondu qu'il n'estoit pas encore temps de rien changer &amp; que les choses demeurassent presentement comme elles sont.</s>
+<s xml:id="o.j6.a1681.m06p.s014">Que neantmoins il <del rend="strikethrough">&amp;</del> vouloit (luy <choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice>) donner a la malade dont je luy ecriuois l'assistance dont elle auoit besoin qu'elle choisist telle personne qu'elle voudroit dans Paris entre tant de Curez de Docteurs, de Religieux elle en trouueroit
+<pb n="123r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f285.item"/><fw type="folio" place="top-right">123</fw><lb n="1"/>bien vn en qui elle pourroit prendre confiance</s>
+<s xml:id="o.j6.a1681.m06p.s015">Qu'il ne pretendoit point se decharger de la sollicitude qu'il deuoit auoir pour cette partie de son troupeau, ce qu'il disoit par rapport a vne parole de ma lettre.</s></p>
+<p><s xml:id="o.j6.a1681.m06p.s016"><lb n="2"/>Sur le second Article des Confesseurs; qu'il nous auoit deja marqué qu'il nous laissoit le choix libre pourueu que la personne ne pust point luy estre suspecte &amp; qu'il vouloit aussy qu'elle ne nous fut point desagreable</s>
+<s xml:id="o.j6.a1681.m06p.s017">Mais qu'on ne deuoit plus le jouer comme on auoit voulu faire en luy presentant <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Moine</s>
+<s xml:id="o.j6.a1681.m06p.s018">qu'il s'estonnoit que nous &amp; vn Prestre mesme eussent vsé de supercherie en cela, mais qu'il vouloit l'oublier &amp; n'en parloit plus qu'afin qu'on en vsast mieux a l'auenir</s>
+<s xml:id="o.j6.a1681.m06p.s019">Et qu'il nous mandoit donc encore vne fois de choisir quelqu'vn.</s>
+<s xml:id="o.j6.a1681.m06p.s020">Qu'au reste il n'auoit pas voulu repondre par escrit parce qu'on tourne les lettres comme on veut, &amp; qu'on en tire auantage</s>
+<s xml:id="o.j6.a1681.m06p.s021">Voila le resultat de cette affaire.</s>
+<s xml:id="o.j6.a1681.m06p.s022">Je ne m'en <add place="above">suis</add>
+<pb n="123v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f286.item"/><lb n="1"/>vantee qu'apres en auoir veu l'euenement.</s>
+<s xml:id="o.j6.a1681.m06p.s023">Graces a Dieu la malade s'est mieux portee pendant ces allees &amp; venues.</s>
+<s xml:id="o.j6.a1681.m06p.s024">Peut estre que Dieu luy reserue vn temps plus fauorable.</s>
+<s xml:id="o.j6.a1681.m06p.s025">Toujours cela suspend la peine ou j'estois d'elle &amp; j'espere qu'elle se guerira tout a fait</s></p>
+<p><s xml:id="o.j6.a1681.m06p.s026"><lb n="2"/>Pour ce qui est d'vn Confesseur l'on trauaille a celuy dont je vous ay deja escrit.</s>
+<s xml:id="o.j6.a1681.m06p.s027">Voila la lettre que je receus auant hier sur ce sujet</s>
+<s xml:id="o.j6.a1681.m06p.s028">Je souhaitte vne conclusion car il est mal de tant tarder a rendre reponce a M. l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice></s></p>
+<p><s xml:id="o.j6.a1681.m06p.s029"><lb n="3"/>Il en a parlé ces jours cy a M. le <choice><abbr>C.</abbr><expan>Curé</expan></choice> de Magny qui luy disoit qu'il nous auoit enuoyé vn Ecclesiastique de sa paroisse ces festes de la Pentecoste pour faire l'office.</s>
+<s xml:id="o.j6.a1681.m06p.s030">Ce que le Prelat approuua &amp; adjousta que de sa part il ne croyoit pas pouuoir mieux faire pour nous contenter que de nous <add place="above">offrir</add> <del rend="strikethrough">de</del> <add place="above">ou que luy</add> nommeroit douze Ecclesiastiques entre lesquels nous en choisirions vn; ou <del rend="strikethrough">de</del> que nous luy en nommerions douze <del rend="strikethrough">on</del> <add place="above">&amp;</add> qu'il en choisiroit vn.</s>
+<s xml:id="o.j6.a1681.m06p.s031">Je ne scay s'il nous fera cette proposition, c'est ce que l'on appelle les choisir a la douzaine,</s>
+<s xml:id="o.j6.a1681.m06p.s032">Ni Auila ni <choice><abbr>S.</abbr><expan>Saint</expan></choice> francois de Sales qui a rencheri sur luy ne se contenteroient pas de cette offre eux qui veulent qu'on choisisse entre mille &amp; <add place="above">dix mille</add></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1681.m06p">
+<pb n="122r"/>
+<p><s xml:id="m.j6.a1681.m06p.s001" corresp="#o.j6.a1681.m06p.s001">L'inquiétude où j'étais au sujet de ma sœur J. A., que je croyais pouvoir mourir sans y penser, dans l'extrême langueur où elle était alors, me porta à lui procurer un secours que je croyais pouvoir lui être nécessaire, mais que, je le voyais bien en même temps, on ne pouvait guère espérer.</s>
+<s xml:id="m.j6.a1681.m06p.s002" corresp="#o.j6.a1681.m06p.s002">Je vis que je devais tenter d'écrire à M. l'Archevêque pour le demander, mais je n'en pris l'avis de personne, de peur de trouver les avis partagés ;</s>
+<s xml:id="m.j6.a1681.m06p.s003" corresp="#o.j6.a1681.m06p.s003">et comme je ne voyais point que cela pût faire de mal, je hasardai la lettre, dont je n'ai gardé que ce méchant brouillon.</s>
+<s xml:id="m.j6.a1681.m06p.s004" corresp="#o.j6.a1681.m06p.s004">Je l'adressai à M. Morange, son secrétaire, en lui envoyant un pâté de lièvre par le pourvoyeur, et le priai par un billet de la présenter et d'en solliciter la réponse.</s>
+<s xml:id="m.j6.a1681.m06p.s005" corresp="#o.j6.a1681.m06p.s005">La sienne est ici ; elle est bien honnête.</s>
+<s xml:id="m.j6.a1681.m06p.s006" corresp="#o.j6.a1681.m06p.s006">Huit jours après, Jean retourna le voir.</s>
+<s xml:id="m.j6.a1681.m06p.s007" corresp="#o.j6.a1681.m06p.s007">Il lui dit que M. l'Archevêque, à qui il alla parler sur l'heure, faisait dire qu'on retournât la chercher le lendemain matin.</s>
+<pb n="122v"/><s xml:id="m.j6.a1681.m06p.s008" corresp="#o.j6.a1681.m06p.s008">Il y retourna, et M. Morange lui dit que M. l'Archevêque ne voulait pas répondre par écrit, mais qu'il me faisait dire de lui envoyer quelque personne en qui j'eusse confiance et en qui il pût en avoir aussi, et qu'il lui dirait sa réponse.</s>
+<s xml:id="m.j6.a1681.m06p.s009" corresp="#o.j6.a1681.m06p.s009">M. Hilaire m'avait fait savoir de Paris qu'il devait voir M. l'Archevêque dans deux jours.</s>
+<s xml:id="m.j6.a1681.m06p.s010" corresp="#o.j6.a1681.m06p.s010">Je crus que ce prélat ne manquerait pas de lui en parler, et qu'il valait mieux que je lui fisse moi-même cette confidence.</s>
+<s xml:id="m.j6.a1681.m06p.s011" corresp="#o.j6.a1681.m06p.s011">Je lui fis donc dire par un billet d'aller le voir de ma part et d'être la personne de confiance qu'il me demandait.</s>
+<s xml:id="m.j6.a1681.m06p.s012" corresp="#o.j6.a1681.m06p.s012">Il me dit à son retour que M. l'Archevêque lui avait dit que, sur le premier point de ma lettre, qui regardait M. de Sacy, il n'avait pu répondre de lui-même, parce que l'ordre qui l'avait éloigné d'ici ne venait pas de lui ;</s>
+<s xml:id="m.j6.a1681.m06p.s013" corresp="#o.j6.a1681.m06p.s013">qu'ainsi il en avait parlé au roi, qui avait répondu qu'il n'était pas encore temps de rien changer et que les choses devaient demeurer pour le présent comme elles sont.</s>
+<pb n="123r"/><s xml:id="m.j6.a1681.m06p.s014" corresp="#o.j6.a1681.m06p.s014">Que néanmoins il voulait (lui, l'archevêque) donner à la malade dont je lui écrivais l'assistance dont elle avait besoin ; qu'elle choisît telle personne qu'elle voudrait dans Paris : parmi tant de curés, de docteurs, de religieux, elle en trouverait bien un en qui elle pourrait prendre confiance.</s>
+<s xml:id="m.j6.a1681.m06p.s015" corresp="#o.j6.a1681.m06p.s015">Qu'il ne prétendait point se décharger de la sollicitude qu'il devait avoir pour cette partie de son troupeau, ce qu'il disait par allusion à une parole de ma lettre.</s></p>
+<p><s xml:id="m.j6.a1681.m06p.s016" corresp="#o.j6.a1681.m06p.s016">Sur le second article, celui des confesseurs : qu'il nous avait déjà marqué qu'il nous laissait le libre choix, pourvu que la personne ne pût lui être suspecte, et qu'il voulait aussi qu'elle ne nous fût point désagréable ;</s>
+<s xml:id="m.j6.a1681.m06p.s017" corresp="#o.j6.a1681.m06p.s017">mais qu'on ne devait plus se jouer de lui comme on avait voulu le faire en lui présentant M. Le Moine ;</s>
+<s xml:id="m.j6.a1681.m06p.s018" corresp="#o.j6.a1681.m06p.s018">qu'il s'étonnait que nous, et un prêtre même, eussions usé de supercherie en cela, mais qu'il voulait l'oublier et n'en parlait plus qu'afin qu'on en usât mieux à l'avenir ;</s>
+<s xml:id="m.j6.a1681.m06p.s019" corresp="#o.j6.a1681.m06p.s019">et qu'il nous faisait donc dire encore une fois de choisir quelqu'un.</s>
+<s xml:id="m.j6.a1681.m06p.s020" corresp="#o.j6.a1681.m06p.s020">Qu'au reste il n'avait pas voulu répondre par écrit, parce qu'on tourne les lettres comme on veut et qu'on en tire avantage.</s>
+<s xml:id="m.j6.a1681.m06p.s021" corresp="#o.j6.a1681.m06p.s021">Voilà le résultat de cette affaire.</s>
+<pb n="123v"/><s xml:id="m.j6.a1681.m06p.s022" corresp="#o.j6.a1681.m06p.s022">Je ne m'en suis vantée qu'après en avoir vu l'issue.</s>
+<s xml:id="m.j6.a1681.m06p.s023" corresp="#o.j6.a1681.m06p.s023">Grâce à Dieu, la malade s'est mieux portée pendant ces allées et venues.</s>
+<s xml:id="m.j6.a1681.m06p.s024" corresp="#o.j6.a1681.m06p.s024">Peut-être Dieu lui réserve-t-il un temps plus favorable.</s>
+<s xml:id="m.j6.a1681.m06p.s025" corresp="#o.j6.a1681.m06p.s025">En tout cas, cela suspend la peine où j'étais à son sujet, et j'espère qu'elle guérira tout à fait.</s></p>
+<p><s xml:id="m.j6.a1681.m06p.s026" corresp="#o.j6.a1681.m06p.s026">Pour ce qui est d'un confesseur, on travaille à celui dont je vous ai déjà écrit.</s>
+<s xml:id="m.j6.a1681.m06p.s027" corresp="#o.j6.a1681.m06p.s027">Voilà la lettre que j'ai reçue avant-hier à ce sujet.</s>
+<s xml:id="m.j6.a1681.m06p.s028" corresp="#o.j6.a1681.m06p.s028">Je souhaite une conclusion, car il est mal de tant tarder à rendre réponse à M. l'Archevêque.</s></p>
+<p><s xml:id="m.j6.a1681.m06p.s029" corresp="#o.j6.a1681.m06p.s029">Il en a parlé ces jours-ci à M. le curé de Magny, qui lui disait qu'il nous avait envoyé un ecclésiastique de sa paroisse pendant ces fêtes de la Pentecôte pour faire l'office.</s>
+<s xml:id="m.j6.a1681.m06p.s030" corresp="#o.j6.a1681.m06p.s030">Ce que le prélat approuva ; et il ajouta que, de son côté, il ne croyait pas pouvoir mieux faire pour nous contenter que de nous nommer douze ecclésiastiques, entre lesquels nous en choisirions un, ou de nous laisser lui en nommer douze, entre lesquels il en choisirait un.</s>
+<s xml:id="m.j6.a1681.m06p.s031" corresp="#o.j6.a1681.m06p.s031">Je ne sais s'il nous fera cette proposition ; c'est ce qu'on appelle les choisir à la douzaine.</s>
+<s xml:id="m.j6.a1681.m06p.s032" corresp="#o.j6.a1681.m06p.s032">Ni Ávila ni saint François de Sales, qui a renchéri sur lui, ne se contenteraient de cette offre, eux qui veulent qu'on choisisse entre mille, et dix mille.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1694.m07">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : juillet 1694 : service pour M. de la Pierre ; mort de l'abbé du Vallois, enterré à Port-Royal (fol. 355v–356v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1694.m07">
+<pb n="355v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f758.item"/>
+<fw type="head" place="top-right">1694</fw>
+<head><s xml:id="o.j6.a1694.m07.s001"><lb n="1"/>Juillet</s></head>
+<p><s xml:id="o.j6.a1694.m07.s002"><lb n="2"/>Le Mardy 13.e Apres None l'on dit Vespres et les 3. <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans chanter pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Pierre <add place="above">autrefois</add> valet de chambre de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Grenet, Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist lequel nous a laissé 200 <choice><abbr>lt</abbr><expan>liures</expan></choice> par son testament qui portoit qu'il deuoit estre enterré ceans, et qu'en ce cas il nous laissoit 1000 <choice><abbr>lt</abbr><expan>liures</expan></choice></s>
+<s xml:id="o.j6.a1694.m07.s003"><del rend="strikethrough">Mtes</del> Mais ces 200 <choice><abbr>lt</abbr><expan>liures</expan></choice> n'etoient qu'au cas qu'on le refusa,</s>
+<s xml:id="o.j6.a1694.m07.s004">Mais les parens et heritiers du deffunt l'ont fait enterrer a leur paroisse sans en auertir ny informer la Maison de ce que portoit <choice><abbr>led.</abbr><expan>ledit</expan></choice> testament</s></p>
+<p><s xml:id="o.j6.a1694.m07.s005"><lb n="3"/>Le Mecredy 14.e Apres tierces l'on dit Laudes et la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> sans chanter parce que ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange qui étoit arriué de la veille a cause de la <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Octauie et deuoit s'en retourner l'apresdinée</s>
+<s xml:id="o.j6.a1694.m07.s006">Ensuite de la Messe l'on chanta <foreign xml:lang="la" rend="underline">Libera</foreign></s>
+<s xml:id="o.j6.a1694.m07.s007">ce fut le dedans qui dit l'Oraison</s></p>
+<p><s xml:id="o.j6.a1694.m07.s008"><lb n="4"/>Le Vendredy 16. Entre deux et trois heures apres Midy l'on apprit par vn homme enuoyé exprés la mort de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Abbé du Vallois arriuée le Matin a trois heures, et que le Corps arriueroit icy la nuit ou le lendemain matin le deffunt ayant souhaitté d'estre enterré ceans.</s>
+<s xml:id="o.j6.a1694.m07.s009">L'on donna <del rend="strikethrough">Le Samedy</del> ordre dés le soir que celuy qui gardoit les bleds la nuit vint auertir aussi tôt qu'il apperceuroit les carosses</s></p>
+<p><s xml:id="o.j6.a1694.m07.s010"><lb n="5"/><note place="margin">Il étoit tombé malade le Jeudy 1.er du Mois, son mal paroissoit peu de chose d'abord et jusques au 7. Il n'auoit point eu de frisson jusqu'a la <add place="above">veille</add> <del rend="strikethrough">jour</del> de sa mort</note></s>
+<pb n="356r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f759.item"/><fw type="head" place="top-right">Juillet 1694</fw><fw type="folio" place="top-right">356</fw></p>
+<p><s xml:id="o.j6.a1694.m07.s011"><lb n="1"/>Le Samedy 17. Philippe Jardinier des Granges qui veilloit n'apperceut les Carosses que comme ils etoient deja proches</s>
+<s xml:id="o.j6.a1694.m07.s012">Il vint auertir enuiron a deux heures trois quarts, l'on disoit alors a Matines le dernier <foreign xml:lang="la" rend="underline">Confitemini</foreign></s>
+<s xml:id="o.j6.a1694.m07.s013">L'on commenca aussi tôt a sonner les cloches, et bientôt apres les Carosses arriuerent,</s>
+<s xml:id="o.j6.a1694.m07.s014">Il se passa vn peu de temps deuant que tout le dehors fut leué et toutes choses disposées</s>
+<s xml:id="o.j6.a1694.m07.s015">Ainsi on eut le temps d'acheuer Matines <add place="above">jusqu'apres les lecons et le corps entra dans l'Eglise pendant le <foreign xml:lang="la" rend="underline">Te Deum</foreign></add> <del rend="strikethrough">deuant le Conuoy</del></s></p>
+<p><s xml:id="o.j6.a1694.m07.s016"><lb n="2"/><note place="margin"><supplied reason="reliure">jusq</supplied>u'apres les <supplied reason="reliure">lecons</supplied> et le corps <supplied reason="reliure">entra</supplied> dans l'<choice><abbr>Egl.</abbr><expan>Eglise</expan></choice> <supplied reason="reliure">pend</supplied>ant le <foreign xml:lang="la" rend="underline">Te Deum</foreign> <supplied reason="reliure">que</supplied> l'on acheua <supplied reason="reliure">e</supplied>n particulier <supplied reason="reliure">en</supplied> allant querir <supplied reason="reliure">les m</supplied>anteaux et <supplied reason="reliure">c</supplied>ierges pour <supplied reason="reliure">ve</supplied>nir rendre <supplied reason="reliure">a la</supplied> grille et <supplied reason="reliure">re</supplied>ceuoir le <supplied reason="reliure">corp</supplied>s</note></s></p>
+<p><s xml:id="o.j6.a1694.m07.s017"><lb n="3"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Moutier Vicaire de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Seuerin presenta le Corps, et harangua <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace qui le receut accompagné de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner et de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> L'hermite.</s>
+<s xml:id="o.j6.a1694.m07.s018">Il y auoit auec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Vicaire <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Mancel precepteur du deffunt <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Ibert son Confesseur, et le valet de chambre et vn laquais tenant deux flambeaux.</s>
+<s xml:id="o.j6.a1694.m07.s019">Les deux Carosses auoient chacun 4. cheuaux, l'vn s'en retourna le matin du même jour et l'autre le lendemain apres diner <del rend="strikethrough">apres l'Enterrement</del></s>
+<s xml:id="o.j6.a1694.m07.s020">Apres le Conuoy l'on dit Laudes du jour</s></p>
+<p><s xml:id="o.j6.a1694.m07.s021"><lb n="4"/>Le même jour Samedy 17.e l'on sonna tierces a huit heures.</s>
+<s xml:id="o.j6.a1694.m07.s022">L'on chanta ensuite Laudes des Morts ou <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Vicaire officia,</s>
+<s xml:id="o.j6.a1694.m07.s023">Il chanta la Messe, et fit apres l'Enterrement qui fut fait comme celuy des Prestres</s>
+<s xml:id="o.j6.a1694.m07.s024"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace fut Diacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner Soudiacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> L'hermite Acolite <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Mansel et Ibert <add place="above">prestres de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Seuerin</add> assistans</s>
+<pb n="356v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f760.item"/></p>
+<p><s xml:id="o.j6.a1694.m07.s025"><lb n="1"/><note place="margin">les <choice><abbr>Ecclesiast.</abbr><expan>Ecclesiastiques</expan></choice> n'officierent point</note></s></p>
+<p><s xml:id="o.j6.a1694.m07.s026"><lb n="2"/>Le même Jour apres None l'on chanta Vespres et deux <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans les <choice><abbr>R.</abbr><expan>Respons</expan></choice> pour le seruice</s>
+<s xml:id="o.j6.a1694.m07.s027">A l'heure de la lecture on chanta le 3.e Nocturne &amp; seulement le dernier <choice><abbr>R.</abbr><expan>Respons</expan></choice> <foreign xml:lang="la" rend="underline">Libera me</foreign> &amp;c</s>
+<s xml:id="o.j6.a1694.m07.s028">L'on luy a fait vn trentin a la Messe et a <foreign xml:lang="la" rend="underline">Pretiosa</foreign> Mais point au Reffectoir</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1694.m07">
+<pb n="355v"/>
+<head><s xml:id="m.j6.a1694.m07.s001" corresp="#o.j6.a1694.m07.s001">Juillet.</s></head>
+<p><s xml:id="m.j6.a1694.m07.s002" corresp="#o.j6.a1694.m07.s002">Le mardi 13, après none, l'on dit vêpres et les trois nocturnes des morts sans chanter pour M. de la Pierre, autrefois valet de chambre de M. Grenet, curé de Saint-Benoît, lequel nous a laissé 200 livres par son testament, qui portait qu'il devait être enterré céans, et qu'en ce cas il nous laissait 1 000 livres.</s>
+<s xml:id="m.j6.a1694.m07.s003" corresp="#o.j6.a1694.m07.s003">Mais ces 200 livres n'étaient qu'au cas qu'on le refusât.</s>
+<s xml:id="m.j6.a1694.m07.s004" corresp="#o.j6.a1694.m07.s004">Mais les parents et héritiers du défunt l'ont fait enterrer à leur paroisse sans en avertir ni informer la maison de ce que portait ledit testament.</s></p>
+<p><s xml:id="m.j6.a1694.m07.s005" corresp="#o.j6.a1694.m07.s005">Le mercredi 14, après tierce, l'on dit laudes et la messe de Requiem sans chanter, parce que ce fut M. de la Grange, qui était arrivé de la veille à cause de la sœur Octavie et devait s'en retourner l'après-dînée.</s>
+<s xml:id="m.j6.a1694.m07.s006" corresp="#o.j6.a1694.m07.s006">Ensuite de la messe, l'on chanta Libera.</s>
+<s xml:id="m.j6.a1694.m07.s007" corresp="#o.j6.a1694.m07.s007">Ce fut le dedans qui dit l'oraison.</s></p>
+<p><s xml:id="m.j6.a1694.m07.s008" corresp="#o.j6.a1694.m07.s008">Le vendredi 16, entre deux et trois heures après midi, l'on apprit par un homme envoyé exprès la mort de M. l'abbé du Vallois, arrivée le matin à trois heures, et que le corps arriverait ici la nuit ou le lendemain matin, le défunt ayant souhaité d'être enterré céans.</s>
+<s xml:id="m.j6.a1694.m07.s009" corresp="#o.j6.a1694.m07.s009">L'on donna ordre dès le soir que celui qui gardait les blés la nuit vînt avertir aussitôt qu'il apercevrait les carrosses.</s></p>
+<p><s xml:id="m.j6.a1694.m07.s010" corresp="#o.j6.a1694.m07.s010">[En marge : Il était tombé malade le jeudi 1er du mois ; son mal parut peu de chose d'abord et jusqu'au 7. Il n'avait point eu de frisson jusqu'à la veille de sa mort.]</s>
+<pb n="356r"/></p>
+<p><s xml:id="m.j6.a1694.m07.s011" corresp="#o.j6.a1694.m07.s011">Le samedi 17, Philippe, jardinier des Granges, qui veillait, n'aperçut les carrosses que comme ils étaient déjà proches.</s>
+<s xml:id="m.j6.a1694.m07.s012" corresp="#o.j6.a1694.m07.s012">Il vint avertir environ à deux heures trois quarts ; l'on disait alors à matines le dernier Confitemini.</s>
+<s xml:id="m.j6.a1694.m07.s013" corresp="#o.j6.a1694.m07.s013">L'on commença aussitôt à sonner les cloches, et bientôt après les carrosses arrivèrent.</s>
+<s xml:id="m.j6.a1694.m07.s014" corresp="#o.j6.a1694.m07.s014">Il se passa un peu de temps avant que tout le dehors fût levé et toutes choses disposées.</s>
+<s xml:id="m.j6.a1694.m07.s015" corresp="#o.j6.a1694.m07.s015">Ainsi on eut le temps d'achever matines jusqu'après les leçons, et le corps entra dans l'église pendant le Te Deum.</s></p>
+<p><s xml:id="m.j6.a1694.m07.s016" corresp="#o.j6.a1694.m07.s016">[En marge : … jusqu'après les leçons, et le corps entra dans l'église pendant le Te Deum, que l'on acheva en particulier en allant querir les manteaux et les cierges pour venir se rendre à la grille et recevoir le corps.]</s></p>
+<p><s xml:id="m.j6.a1694.m07.s017" corresp="#o.j6.a1694.m07.s017">M. du Moutier, vicaire de Saint-Séverin, présenta le corps et harangua M. Eustace, qui le reçut accompagné de M. Marigner et de M. L'Hermite.</s>
+<s xml:id="m.j6.a1694.m07.s018" corresp="#o.j6.a1694.m07.s018">Il y avait avec M. le vicaire M. Mancel, précepteur du défunt, M. Ibert, son confesseur, et le valet de chambre et un laquais tenant deux flambeaux.</s>
+<s xml:id="m.j6.a1694.m07.s019" corresp="#o.j6.a1694.m07.s019">Les deux carrosses avaient chacun quatre chevaux ; l'un s'en retourna le matin du même jour et l'autre le lendemain après dîner.</s>
+<s xml:id="m.j6.a1694.m07.s020" corresp="#o.j6.a1694.m07.s020">Après le convoi, l'on dit laudes du jour.</s></p>
+<p><s xml:id="m.j6.a1694.m07.s021" corresp="#o.j6.a1694.m07.s021">Le même jour, samedi 17, l'on sonna tierce à huit heures.</s>
+<s xml:id="m.j6.a1694.m07.s022" corresp="#o.j6.a1694.m07.s022">L'on chanta ensuite laudes des morts, où M. le vicaire officia.</s>
+<s xml:id="m.j6.a1694.m07.s023" corresp="#o.j6.a1694.m07.s023">Il chanta la messe, et fit après l'enterrement, qui fut fait comme celui des prêtres.</s>
+<s xml:id="m.j6.a1694.m07.s024" corresp="#o.j6.a1694.m07.s024">M. Eustace fut diacre, M. Marigner sous-diacre, M. L'Hermite acolyte, MM. Mansel et Ibert, prêtres de Saint-Séverin, assistants.</s>
+<pb n="356v"/></p>
+<p><s xml:id="m.j6.a1694.m07.s025" corresp="#o.j6.a1694.m07.s025">[En marge : Les ecclésiastiques n'officièrent point.]</s></p>
+<p><s xml:id="m.j6.a1694.m07.s026" corresp="#o.j6.a1694.m07.s026">Le même jour, après none, l'on chanta vêpres et deux nocturnes des morts, sans les répons, pour le service.</s>
+<s xml:id="m.j6.a1694.m07.s027" corresp="#o.j6.a1694.m07.s027">À l'heure de la lecture, on chanta le troisième nocturne et seulement le dernier répons, Libera me, etc.</s>
+<s xml:id="m.j6.a1694.m07.s028" corresp="#o.j6.a1694.m07.s028">L'on lui a fait un trentain à la messe et à Pretiosa, mais point au réfectoire.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

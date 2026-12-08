@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1690.m06">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : juin 1690 : octave du Saint-Sacrement ; sacrements à la sœur Mechtilde ; mort de M. de Pontchâteau (« M. Mercier ») et son inhumation (fol. 297r–299bisr)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1690.m06">
+<pb n="297r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f639.item"/>
+<head><s xml:id="o.j6.a1690.m06.s001"><lb n="1"/>Juin</s></head>
+<p><s xml:id="o.j6.a1690.m06.s002"><lb n="2"/>Le Jeudy 1.er Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Beaupuits qui porta le <choice><abbr>S. S.</abbr><expan>Saint Sacrement</expan></choice></s>
+<s xml:id="o.j6.a1690.m06.s003"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Marsolier &amp; Santueil porterent l'Epistolier &amp; le liure des Euangiles etant Diacre
+<pb n="297v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f640.item"/><fw type="head" place="top-right">Juin 1690</fw><lb n="1"/>et Soudiacre.</s>
+<s xml:id="o.j6.a1690.m06.s004">Le Daix fut porté par <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Sanson, Janvier, l'hermite, &amp; du Breuil Vicaire de Montigny.</s>
+<s xml:id="o.j6.a1690.m06.s005">Le Curé &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace étoient a côté de l'officiant.</s>
+<s xml:id="o.j6.a1690.m06.s006"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner encensoit &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Framery portoit vn Cierge &amp; la Nauette.</s>
+<s xml:id="o.j6.a1690.m06.s007">Ce qui fait onze personnes</s></p>
+<p><s xml:id="o.j6.a1690.m06.s008"><lb n="2"/>Le Vendredy 9.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace donna les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Mechtilde apres None que l'on auança pour ce sujet.</s>
+<s xml:id="o.j6.a1690.m06.s009">Elle auoit la fieure tierce depuis quelques jours Mais estant deuenue continue et ayant auec cela depuis deux jours vn rhume qui luy donnoit de l'oppression on craignit qu'elle ne put porter ce mal</s></p>
+<head><s xml:id="o.j6.a1690.m06.s010"><lb n="3"/><del rend="strikethrough">Juillet</del></s></head>
+<p><s xml:id="o.j6.a1690.m06.s011"><lb n="4"/>Le Samedy 24.e jour de S. Jean Nous apprismes la maladie de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Mercier <add place="margin"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Pontchateau</add> qui <add place="above">a</add> la fieure auoit pris le Mardy precedent au soir.</s>
+<s xml:id="o.j6.a1690.m06.s012">L'on enuoya Rose a Paris parce que l'on le demandoit pour seruir le malade.</s>
+<s xml:id="o.j6.a1690.m06.s013">Il ne partit qu'apres la grand Messe parce qu'il n'auoit pas entendu la premiere</s>
+<s xml:id="o.j6.a1690.m06.s014">La maniere dont l'on auoit ecrit faisant craindre la fin de cette maladie on jugea qu'il etoit bon que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Dessaux y allast aussi pour voir s'il n'a<supplied reason="reliure">uoit</supplied> rien a dire de particulier.</s>
+<s xml:id="o.j6.a1690.m06.s015">Ils partirent donc ensemble dans la Chaise.</s>
+<pb n="299bisr" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f645.item"/><fw type="head" place="top-right">Juin Juillet 1690</fw><fw type="folio" place="top-right">299</fw></p>
+<p><s xml:id="o.j6.a1690.m06.s016"><lb n="1"/>Le Dimanche 25. <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Dessaux reuint a la fin de la grande Messe.</s>
+<s xml:id="o.j6.a1690.m06.s017">Il rapporta l'extremité et que l'on perdoit presque esperance, Mais que l'on demandoit <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hecquet qui partit apres Midy.</s></p>
+<p><s xml:id="o.j6.a1690.m06.s018"><lb n="2"/><del rend="strikethrough">Le Mardy 27.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bodart apport<supplied reason="reliure">a</supplied></del> Le Mecredy <add place="above">28.</add> au soir Nous apprimes <add place="above">la mort</add> <del rend="strikethrough">la mort arriuée la veille 27.e et</del> que le corps venoit et <del rend="strikethrough">deuoit</del> <add place="above">partir a 4. heures de Paris</add>.</s>
+<s xml:id="o.j6.a1690.m06.s019">Il arriua a Minuit conduit par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Vicaire de S. Geruais.</s>
+<s xml:id="o.j6.a1690.m06.s020">Il y auoit vn autre Carosse ou estoient <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Akakia <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Fonpertuis <choice><abbr>M.e</abbr><expan>Madame</expan></choice> Mare <choice><abbr>M.e</abbr><expan>Madame</expan></choice> Gallier</s>
+<s xml:id="o.j6.a1690.m06.s021">Ils estoient partis de Paris a 4. heures Mais vn limon du Carosse s'étant rompu il fallut venir querir icy du secours</s>
+<s xml:id="o.j6.a1690.m06.s022">On fit le Conuoy et on dit en suite Matines</s>
+<s xml:id="o.j6.a1690.m06.s023">Le Matin l'on dit la premiere Messe des Apostres et apres tierces Laudes &amp; la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign></s>
+<s xml:id="o.j6.a1690.m06.s024">Apres None que l'on auansa d'vn quart d'heure on dit Vespres <del rend="strikethrough">&amp; vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice></del> des Morts &amp; puis on fit l'enterrement.</s>
+<s xml:id="o.j6.a1690.m06.s025">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace.</s>
+<s xml:id="o.j6.a1690.m06.s026">Outre les <choice><abbr>Ecclesiastiq.</abbr><expan>Ecclesiastiques</expan></choice> de la Maison il s'y trouua <add place="margin"><gap reason="illisible"/></add> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Noir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bocquillot</s></p>
+<p><s xml:id="o.j6.a1690.m06.s027"><lb n="3"/>Le Vendredy 30.e apres None on dit <del rend="strikethrough">les 3.</del> Deux <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice></s>
+<s xml:id="o.j6.a1690.m06.s028">les <choice><abbr>R.</abbr><expan>Repons</expan></choice> furent chantez &amp; le 3.e a l'heure de la lecture.</s>
+<s xml:id="o.j6.a1690.m06.s029">Les <choice><abbr>Ecclesiastiq.</abbr><expan>Ecclesiastiques</expan></choice> officierent a ce <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1690.m06">
+<pb n="297r"/>
+<head><s xml:id="m.j6.a1690.m06.s001" corresp="#o.j6.a1690.m06.s001">Juin.</s></head>
+<p><s xml:id="m.j6.a1690.m06.s002" corresp="#o.j6.a1690.m06.s002">Le jeudi 1er, ce fut M. de Beaupuis qui porta le saint sacrement.</s>
+<pb n="297v"/><s xml:id="m.j6.a1690.m06.s003" corresp="#o.j6.a1690.m06.s003">MM. Marsolier et Santeul portèrent l'épistolier et le livre des Évangiles, étant diacre et sous-diacre.</s>
+<s xml:id="m.j6.a1690.m06.s004" corresp="#o.j6.a1690.m06.s004">Le dais fut porté par MM. Sanson, Janvier, L'Hermite et du Breuil, vicaire de Montigny.</s>
+<s xml:id="m.j6.a1690.m06.s005" corresp="#o.j6.a1690.m06.s005">Le curé et M. Eustace étaient à côté de l'officiant.</s>
+<s xml:id="m.j6.a1690.m06.s006" corresp="#o.j6.a1690.m06.s006">M. Marignier encensait, et M. Framery portait un cierge et la navette.</s>
+<s xml:id="m.j6.a1690.m06.s007" corresp="#o.j6.a1690.m06.s007">Ce qui fait onze personnes.</s></p>
+<p><s xml:id="m.j6.a1690.m06.s008" corresp="#o.j6.a1690.m06.s008">Le vendredi 9, M. Eustace donna les sacrements à ma sœur Mechtilde après none, qu'on avança pour cela.</s>
+<s xml:id="m.j6.a1690.m06.s009" corresp="#o.j6.a1690.m06.s009">Elle avait la fièvre tierce depuis quelques jours, mais celle-ci étant devenue continue, et ayant en outre depuis deux jours un rhume qui lui donnait de l'oppression, on craignit qu'elle ne pût supporter ce mal.</s></p>
+<head><s xml:id="m.j6.a1690.m06.s010" corresp="#o.j6.a1690.m06.s010">[Juillet, barré.]</s></head>
+<p><s xml:id="m.j6.a1690.m06.s011" corresp="#o.j6.a1690.m06.s011">Le samedi 24, jour de saint Jean, nous apprîmes la maladie de M. Mercier [en marge : M. de Pontchâteau], qui avait pris la fièvre le mardi précédent au soir.</s>
+<s xml:id="m.j6.a1690.m06.s012" corresp="#o.j6.a1690.m06.s012">On envoya Rose à Paris, parce qu'on le demandait pour servir le malade.</s>
+<s xml:id="m.j6.a1690.m06.s013" corresp="#o.j6.a1690.m06.s013">Il ne partit qu'après la grand-messe, parce qu'il n'avait pas entendu la première.</s>
+<s xml:id="m.j6.a1690.m06.s014" corresp="#o.j6.a1690.m06.s014">La manière dont on avait écrit faisant craindre la fin de cette maladie, on jugea bon que M. Dessaux y allât aussi, pour voir s'il n'avait rien à dire de particulier.</s>
+<s xml:id="m.j6.a1690.m06.s015" corresp="#o.j6.a1690.m06.s015">Ils partirent donc ensemble dans la chaise.</s>
+<pb n="299bisr"/></p>
+<p><s xml:id="m.j6.a1690.m06.s016" corresp="#o.j6.a1690.m06.s016">Le dimanche 25, M. Dessaux revint à la fin de la grand-messe.</s>
+<s xml:id="m.j6.a1690.m06.s017" corresp="#o.j6.a1690.m06.s017">Il rapporta l'extrémité [du malade], et qu'on perdait presque espérance, mais qu'on demandait M. Hecquet, qui partit après midi.</s></p>
+<p><s xml:id="m.j6.a1690.m06.s018" corresp="#o.j6.a1690.m06.s018">Le mercredi 28 au soir, nous apprîmes la mort, et que le corps venait et devait partir de Paris à quatre heures.</s>
+<s xml:id="m.j6.a1690.m06.s019" corresp="#o.j6.a1690.m06.s019">Il arriva à minuit, conduit par M. le vicaire de Saint-Gervais.</s>
+<s xml:id="m.j6.a1690.m06.s020" corresp="#o.j6.a1690.m06.s020">Il y avait un autre carrosse, où étaient M. Akakia, Mme de Fontpertuis, Mme Mare [?] et Mme Gallier.</s>
+<s xml:id="m.j6.a1690.m06.s021" corresp="#o.j6.a1690.m06.s021">Ils étaient partis de Paris à quatre heures, mais un limon du carrosse s'étant rompu, il fallut venir chercher ici du secours.</s>
+<s xml:id="m.j6.a1690.m06.s022" corresp="#o.j6.a1690.m06.s022">On fit le convoi, et on dit ensuite matines.</s>
+<s xml:id="m.j6.a1690.m06.s023" corresp="#o.j6.a1690.m06.s023">Le matin, on dit la première messe des Apôtres, et après tierce les laudes et la messe de requiem.</s>
+<s xml:id="m.j6.a1690.m06.s024" corresp="#o.j6.a1690.m06.s024">Après none, qu'on avança d'un quart d'heure, on dit les vêpres des morts, et puis on fit l'enterrement.</s>
+<s xml:id="m.j6.a1690.m06.s025" corresp="#o.j6.a1690.m06.s025">Ce fut M. Eustace [qui officia].</s>
+<s xml:id="m.j6.a1690.m06.s026" corresp="#o.j6.a1690.m06.s026">Outre les ecclésiastiques de la maison, il s'y trouva […] M. Le Noir et M. Bocquillot.</s></p>
+<p><s xml:id="m.j6.a1690.m06.s027" corresp="#o.j6.a1690.m06.s027">Le vendredi 30, après none, on dit deux nocturnes.</s>
+<s xml:id="m.j6.a1690.m06.s028" corresp="#o.j6.a1690.m06.s028">Les répons furent chantés, et le troisième [nocturne fut dit] à l'heure de la lecture.</s>
+<s xml:id="m.j6.a1690.m06.s029" corresp="#o.j6.a1690.m06.s029">Les ecclésiastiques officièrent à ce nocturne.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

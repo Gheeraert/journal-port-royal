@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1688.m01">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : janvier 1688 : maladie et mort de la sœur Geneviève-Thérèse ; sacrements à la sœur Marie de Saint-Joseph ; bout de l'an de M. Borel (fol. 273r–274r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1688.m01">
+<pb n="273r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f589.item"/>
+<head><s xml:id="o.j6.a1688.m01.s001"><lb n="1"/>Janvier 1688.</s></head>
+<p><s xml:id="o.j6.a1688.m01.s002"><lb n="2"/>Le Lundy 19.e <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Geneuieue Therese vint a l'Infirmerie &amp; s'allicta pour vn grand rhume qu'elle auoit depuis quelques jours et pour lequel elle auoit esté saignée.</s>
+<s xml:id="o.j6.a1688.m01.s003">Elle étoit si mal ce jour que l'on la veilla la nuit suiuante et celle du Mardy au Mecredy.</s>
+<s xml:id="o.j6.a1688.m01.s004">Mais comme elle parut mieux ce jour la et qu'on la crut hors de peril on ne le fit point celle du Mecredy au Jeudy.</s>
+<s xml:id="o.j6.a1688.m01.s005">Le Jeudy apres disnée <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Bray Medecin de Montlhery estant venu parce que s'étant rencontré a Gif il auoit creu <add place="above">deuoir</add> offrir son seruice que l'on auoit accepté, on luy fit voir cette <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> <add place="above">a</add> qui <del rend="strikethrough">luy</del> <add place="above">il</add> trouua la poitrine fort engagée, parut surpris de ce qu'elle auoit pris de la casse ce jour la &amp; luy ordonna vne saignée, et deux si elle ne se degageoit.</s>
+<s xml:id="o.j6.a1688.m01.s006">La nuit elle eut peu de repos &amp; sur les onze heures elle commença a rasler</s>
+<s xml:id="o.j6.a1688.m01.s007">Les Malades qui couchoient dans la même Chambre l'ayant entendue vouloient appeller quelqu'vn,</s>
+<s xml:id="o.j6.a1688.m01.s008">Mais elle ne le voulut point en partie parce qu'elle craignoit de faire du bruit luy ayant esté fort recommandé le soir de n'en point faire a cause d'vne Soeur qui auoit pris vn grain et qui étoit couchée au dessus
+<pb n="273v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f590.item"/><fw type="head" place="top-right">1688. Mars</fw><lb n="1"/>Enfin pendant Matines se sentant plus mal elle consentit qu'on alla querir l'Infirmiere laquelle étant venue voulut auoir l'auis d'autres <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> &amp; puis enuoya querir la <choice><abbr>M.P.</abbr><expan>Mere Prieure</expan></choice></s>
+<s xml:id="o.j6.a1688.m01.s009">Tout cela estant long il étoit vn quart deuant 3. heures quand on alla querir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marignier pour la confesser, &amp; 3 heures quand il entra.</s>
+<s xml:id="o.j6.a1688.m01.s010">Il fut enuiron vn quart et demy auec elle et au sortir alla auertir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite pour les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> &amp; le sonneur pour sonner aussitôt que l'on seroit prest.</s>
+<s xml:id="o.j6.a1688.m01.s011">L'apprest ayant esté trop long pour l'état ou étoit la Malade quoy que cela ne dura qu'enuiron vn quart et demy ou vne petite demie heure, il arriua par <del rend="strikethrough">vne mer</del> l'ordre de Dieu dont les jugemens <del rend="strikethrough">de Dieu</del> sont impenetrables que comme l'on arriuoit a la Chambre et que la Croix entroit <del rend="strikethrough">&amp;</del> il luy tomba quelque chose de la teste qui fit peur a l'Infirmiere</s>
+<s xml:id="o.j6.a1688.m01.s012">Elle l'appella par son nom, Mais elle ne repondit point parce qu'elle expiroit</s>
+<s xml:id="o.j6.a1688.m01.s013">L'on pressa <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace d'entrer.</s>
+<s xml:id="o.j6.a1688.m01.s014">Il eut encore le temps de luy donner trois onctions deuant qu'elle fut entierement passée</s>
+<s xml:id="o.j6.a1688.m01.s015">Et enfin l'on fut reduit a luy chanter <foreign xml:lang="la" rend="underline">Subuenite</foreign> pendant que le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Viatique étoit la present.</s></p>
+<p><s xml:id="o.j6.a1688.m01.s016"><lb n="2"/><del rend="strikethrough">L'on</del> <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Marie de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Joseph estant aussi fort mal l'on deuoit par la même occasion luy donner les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice></s>
+<s xml:id="o.j6.a1688.m01.s017">Ainsi elle les receut ensuite</s>
+<s xml:id="o.j6.a1688.m01.s018">Bien tost apres et deuant tierce <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace les donna <add place="above">encore</add> a vne fille postulante nommée Louyse Claire qui auoit vn mal fort extraordin<supplied reason="reliure">aire</supplied></s>
+<pb n="274r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f591.item"/><fw type="head" place="top-right">1688. Mars</fw><fw type="folio" place="top-right">274</fw></p>
+<p><s xml:id="o.j6.a1688.m01.s019"><lb n="1"/>Le même Jour Vendredy 23. L'on fit le Conuoy apres <del rend="strikethrough">tierces</del> <add place="above">None</add> &amp; en suite l'on <del rend="strikethrough">chanta Laudes &amp; la Messe</del> <add place="above">dit</add> Vespres &amp; les 3. <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> entiers sans chanter</s></p>
+<p><s xml:id="o.j6.a1688.m01.s020"><lb n="2"/>Le Samedy 24. Apres tierces que l'on sonna a huit heures et demie l'on chanta Laudes &amp; la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> &amp; en suite l'enterrement ou assisterent les 4 Ecclesiastiques de la <del rend="strikethrough">Messe</del> <add place="above">Maison</add> &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Girard qui seruit de Diacre a la Messe.</s>
+<s xml:id="o.j6.a1688.m01.s021">Il étoit Midy quand on alla au Reffectoir</s></p>
+<p><s xml:id="o.j6.a1688.m01.s022"><lb n="3"/>Le Mardy 27.e Apres Vespres l'on dit Vespres et vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts sans chanter pour le bout de l'an de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Borel decedé l'année passée le 28. du Mois</s></p>
+<p><s xml:id="o.j6.a1688.m01.s023"><lb n="4"/>Le Mecredy 28.e Apres tierces l'on chanta Laudes &amp; la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> auec <foreign xml:lang="la" rend="underline">Libera</foreign></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1688.m01">
+<pb n="273r"/>
+<head><s xml:id="m.j6.a1688.m01.s001" corresp="#o.j6.a1688.m01.s001">Janvier 1688.</s></head>
+<p><s xml:id="m.j6.a1688.m01.s002" corresp="#o.j6.a1688.m01.s002">Le lundi 19, ma sœur Geneviève-Thérèse vint à l'infirmerie et s'alita pour un grand rhume qu'elle avait depuis quelques jours et pour lequel elle avait été saignée.</s>
+<s xml:id="m.j6.a1688.m01.s003" corresp="#o.j6.a1688.m01.s003">Elle était si mal ce jour-là qu'on la veilla la nuit suivante et celle du mardi au mercredi.</s>
+<s xml:id="m.j6.a1688.m01.s004" corresp="#o.j6.a1688.m01.s004">Mais comme elle parut mieux ce jour-là et qu'on la crut hors de péril, on ne le fit point celle du mercredi au jeudi.</s>
+<s xml:id="m.j6.a1688.m01.s005" corresp="#o.j6.a1688.m01.s005">Le jeudi après-dînée, M. de Bray, médecin de Montlhéry, étant venu, parce que, s'étant trouvé à Gif, il avait cru devoir offrir ses services, qu'on avait acceptés, on lui fit voir cette sœur ; il lui trouva la poitrine fort engagée, parut surpris qu'elle eût pris de la casse ce jour-là, et lui ordonna une saignée, et deux si elle ne se dégageait pas.</s>
+<s xml:id="m.j6.a1688.m01.s006" corresp="#o.j6.a1688.m01.s006">La nuit, elle eut peu de repos, et vers onze heures elle commença à râler.</s>
+<s xml:id="m.j6.a1688.m01.s007" corresp="#o.j6.a1688.m01.s007">Les malades qui couchaient dans la même chambre, l'ayant entendue, voulaient appeler quelqu'un.</s>
+<pb n="273v"/><s xml:id="m.j6.a1688.m01.s008" corresp="#o.j6.a1688.m01.s008">Mais elle ne le voulut point, en partie parce qu'elle craignait de faire du bruit, ayant été fort priée le soir de n'en point faire à cause d'une sœur qui avait pris un grain et qui était couchée au-dessus ; enfin, pendant matines, se sentant plus mal, elle consentit qu'on allât quérir l'infirmière, laquelle, étant venue, voulut avoir l'avis d'autres sœurs, puis envoya quérir la Mère prieure.</s>
+<s xml:id="m.j6.a1688.m01.s009" corresp="#o.j6.a1688.m01.s009">Tout cela étant long, il était trois heures moins un quart quand on alla quérir M. Marignier pour la confesser, et trois heures quand il entra.</s>
+<s xml:id="m.j6.a1688.m01.s010" corresp="#o.j6.a1688.m01.s010">Il fut environ un quart d'heure et demi avec elle, et au sortir il alla avertir M. Eustace et M. L'Hermite pour les sacrements, et le sonneur pour sonner aussitôt qu'on serait prêt.</s>
+<s xml:id="m.j6.a1688.m01.s011" corresp="#o.j6.a1688.m01.s011">Les préparatifs ayant été trop longs pour l'état où était la malade, quoiqu'ils ne durassent qu'environ un quart d'heure et demi ou une petite demi-heure, il arriva par l'ordre de Dieu, dont les jugements sont impénétrables, que, comme on arrivait à la chambre et que la croix entrait, il lui tomba quelque chose de la tête, ce qui fit peur à l'infirmière.</s>
+<s xml:id="m.j6.a1688.m01.s012" corresp="#o.j6.a1688.m01.s012">Elle l'appela par son nom, mais elle ne répondit point, parce qu'elle expirait.</s>
+<s xml:id="m.j6.a1688.m01.s013" corresp="#o.j6.a1688.m01.s013">On pressa M. Eustace d'entrer.</s>
+<s xml:id="m.j6.a1688.m01.s014" corresp="#o.j6.a1688.m01.s014">Il eut encore le temps de lui donner trois onctions avant qu'elle fût entièrement passée.</s>
+<s xml:id="m.j6.a1688.m01.s015" corresp="#o.j6.a1688.m01.s015">Et enfin on en fut réduit à lui chanter le Subvenite, pendant que le saint viatique était là présent.</s></p>
+<p><s xml:id="m.j6.a1688.m01.s016" corresp="#o.j6.a1688.m01.s016">Ma sœur Marie de Saint-Joseph étant aussi fort mal, on devait par la même occasion lui donner les sacrements.</s>
+<s xml:id="m.j6.a1688.m01.s017" corresp="#o.j6.a1688.m01.s017">Ainsi elle les reçut ensuite.</s>
+<s xml:id="m.j6.a1688.m01.s018" corresp="#o.j6.a1688.m01.s018">Bientôt après, et avant tierce, M. Eustace les donna encore à une jeune postulante nommée Louise-Claire, qui avait un mal fort extraordinaire.</s>
+<pb n="274r"/></p>
+<p><s xml:id="m.j6.a1688.m01.s019" corresp="#o.j6.a1688.m01.s019">Le même jour, vendredi 23, on fit le convoi après none, et ensuite on dit les vêpres et les trois nocturnes entiers sans chanter.</s></p>
+<p><s xml:id="m.j6.a1688.m01.s020" corresp="#o.j6.a1688.m01.s020">Le samedi 24, après tierce, qu'on sonna à huit heures et demie, on chanta laudes et la messe de Requiem, et ensuite l'enterrement, où assistèrent les quatre ecclésiastiques de la maison et M. Girard, qui servit de diacre à la messe.</s>
+<s xml:id="m.j6.a1688.m01.s021" corresp="#o.j6.a1688.m01.s021">Il était midi quand on alla au réfectoire.</s></p>
+<p><s xml:id="m.j6.a1688.m01.s022" corresp="#o.j6.a1688.m01.s022">Le mardi 27, après vêpres, on dit les vêpres et un nocturne des morts sans chanter pour le bout de l'an de M. Borel, décédé l'année passée le 28 du mois.</s></p>
+<p><s xml:id="m.j6.a1688.m01.s023" corresp="#o.j6.a1688.m01.s023">Le mercredi 28, après tierce, on chanta laudes et la messe de Requiem, avec le Libera.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1675.m07p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : juillet 1675, pièce insérée (fol. 195r–196v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1675.m07p">
+<pb n="195r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f391.item"/>
+<p><lb n="1"/><fw type="head" place="top-right">Descente de la chasse de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Genevieve</fw>
+<fw type="folio" place="top-right">195</fw></p>
+<head><s xml:id="o.j5.a1675.m07p.s001"><lb n="2"/>Ce 19 Juillet 1675.</s></head>
+<p><s xml:id="o.j5.a1675.m07p.s002"><lb n="3"/>Je me trouvay hier, Monsieur, a une si grande action que je ne puis m'empescher de vous en faire le recit.</s>
+<s xml:id="o.j5.a1675.m07p.s003">Je commenceray s'il vous plaist par le grand concours de peuple qui <del rend="strikethrough">fut a</del> <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Genevieve quelques jours avant la descente de sa chasse et il s'augmenta de beaucoup la veille de la ceremonie parce que le peuple esperoit de demeurer a l'Eglise pour estre present a cette <del rend="strikethrough">ceremonie</del> <add place="above">action</add>.</s>
+<s xml:id="o.j5.a1675.m07p.s004">Mais les Exempts tant du guet que du grand Prevost les fit tous sortir en sorte qu'il n'y demeura soit par faveur ou autrement que vingt ou vingt cinq personnes dans une des petites chapelles ou l'on nous envoya.</s>
+<s xml:id="o.j5.a1675.m07p.s005">Les Religieux dirent matines et laudes ce soir la d'assez bonne heure avec grande solemnité et se retirerent ensuite pour reposer un peu pendant quoy quelques Religieux freres mais entendus preparerent les choses pour la descente.</s>
+<s xml:id="o.j5.a1675.m07p.s006">Sur les onze heures on sonna une petite cloche environ une heure que l'on dit qui est destinée a cette ceremonie.</s>
+<s xml:id="o.j5.a1675.m07p.s007">A minuit les Religieux en grand nombre vinrent au choeur pieds nuds et dirent Primes Tierce, Sexte et None tout de suite en psalmodiant.</s>
+<s xml:id="o.j5.a1675.m07p.s008"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Abbé alla ensuite dans la Sacristie pour se vestir <del rend="strikethrough">de</del> d'ornemens, et accompagné de plusieurs Religieux vint se prosterner devant l'autel et commenca les Sept pseaumes qui furent continuez tout de suite et a voix basses par tous les Religieux prosternez;</s>
+<s xml:id="o.j5.a1675.m07p.s009">A la fin <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Abbé se leva et fit comme une maniere d'absoute ainsi qu'au Jeudy Saint.</s>
+<s xml:id="o.j5.a1675.m07p.s010">Ce fut a peu pres dans ce temps que <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> les Lieutenant Civil et Criminel, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Renie et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Procureur du Roy du Chastelet tous en robe rouge arriverent et se mirent a costé du grand autel pour demeurer en ostages</s>
+<s xml:id="o.j5.a1675.m07p.s011"><del rend="strikethrough"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice></del> l'Abbé <del rend="strikethrough">se leva</del> entonna ensuite une Antienne de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Genevieve pour la descente.</s>
+<s xml:id="o.j5.a1675.m07p.s012">et comme toutes choses estoient disposées pour
+<pb n="195v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f392.item"/><lb n="1"/>cet effet ce fut alors que l'on commenca a y donner le premier mouvement par une poulie qui est dans les voutes,</s>
+<s xml:id="o.j5.a1675.m07p.s013">et dans ce mesme moment toutes les cloches sonnerent et six trompettes que <del rend="strikethrough">estoient</del> <add place="above">l'on avoit placées</add> dans le Jubé.</s>
+<s xml:id="o.j5.a1675.m07p.s014">Tout ce bruit joint aux voix de tous les Religieux faisoient une harmonie assez agreable quoyque meslangée d'instrumens si differens:</s>
+<s xml:id="o.j5.a1675.m07p.s015">Ce qui excitoit de telle sorte la joye et la devotion du peuple mesme qui estoit dehors qu'il y auroit volontiers joint leurs acclamations.</s>
+<s xml:id="o.j5.a1675.m07p.s016">Les <del rend="strikethrough">tro</del> seules trompettes cesserent et la chasse estant a demy descendue, ce qui se faisoit tres gravement elles recommencerent leur concert et cesserent comme devant:</s>
+<s xml:id="o.j5.a1675.m07p.s017">Et quand enfin cette precieuse relique <del rend="strikethrough">fut</del> <add place="above">eut esté</add> receue par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Abbé et les anciens Religieux les trompettes recommencerent leur concert, ce qu'ils firent ainsi a trois differentes reprises.</s>
+<s xml:id="o.j5.a1675.m07p.s018">On la porta sur une espece de trosne que l'on avoit <del rend="strikethrough">preparé</del> derriere les pilliers de marbres qui la soutiennent,</s>
+<s xml:id="o.j5.a1675.m07p.s019"><add place="above"><unclear>l'ordre</unclear></add> du <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Abbé et tous ses Religieux toujours pieds nuds luy furent rendre leurs respects et baiserent la chasse, <del rend="strikethrough">ce que</del> <add place="above">ainsi que</add> firent ensuite <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> <del rend="strikethrough">les</del> <add place="above">en</add> Ostages qui prirent possession <del rend="strikethrough">de la chasse</del></s>
+<s xml:id="o.j5.a1675.m07p.s020">et la petite troupe qui avoit passé la nuit dans l'eglise eut aussi le mesme bonheur et je l'eus plusieurs fois tant pour moy que pour mes amis.</s>
+<s xml:id="o.j5.a1675.m07p.s021">Cela fait On commenca la Grande messe environ a une heure qui dura jusqu'au grand jour parce que tous les Religieux y communierent avec l'etole et plusieurs Ecclesiastiques.</s>
+<s xml:id="o.j5.a1675.m07p.s022">A la fin de la messe et apres les actions de graces les Religieux se retirerent.</s>
+<s xml:id="o.j5.a1675.m07p.s023">Ils revinrent sur les six heures <del rend="strikethrough">et</del> et prirent tous le costé gauche du choeur pour laisser le droit a <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> de Nostre Dame.</s>
+<s xml:id="o.j5.a1675.m07p.s024">Ce fut environ dans ce temps que les Cours Souveraines vinrent <add place="above">tous</add> en robe rouge rendre leurs respects suivis de tous leurs officiers
+<pb n="196r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f393.item"/><fw type="folio" place="top-right">196</fw><lb n="1"/>qui baiserent tous la chasse:</s>
+<s xml:id="o.j5.a1675.m07p.s025">et <del rend="strikethrough">M</del> toutes ces Compagnies se rendirent dans le cloistre pour y attendre la procession</s>
+<s xml:id="o.j5.a1675.m07p.s026"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Premier President et des <choice><abbr>Pres.</abbr><expan>Presidens</expan></choice> au Mortier revinrent dans l'eglise pour voir toutes les raretez de la chasse qui leur furent montrées par deux Religieux anciens qui y estoient toujours.</s>
+<s xml:id="o.j5.a1675.m07p.s027">Ils y virent entre autres choses ce bouquet de diamans et une croix sans prix que la feu Reyne mere y donna il y a quelques années.</s>
+<s xml:id="o.j5.a1675.m07p.s028">Les processions commencerent alors ou chacune apportoit tout ce qu'elle avoit de chasses et de Reliques.</s>
+<s xml:id="o.j5.a1675.m07p.s029">Enfin celle de Nostre Dame vint qui entra elle seule par la porte du choeur et prit le costé droit en entrant en sorte qu'elle se trouva avoir le costé gauche durant la procession.</s>
+<s xml:id="o.j5.a1675.m07p.s030">Elle chanta une antienne et on ne scait pourquoy aucun d'eux ny mesme <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Archevesque ne revererent la chasse ainsi qu'on le croyoit, mais <del rend="strikethrough">seulement</del> la chasse de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Marcel qui fit le tour du grand autel sur lequel elle fut posée.</s>
+<s xml:id="o.j5.a1675.m07p.s031">Toutes les processions estoient cependant hors l'eglise qui attendoient celle de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Genevieve dont on mit la chasse sur un grand brancard mais on eut tant de peine a l'accommoder a cause de sa grande pesanteur qu'il estoit plus d'onze heures qu'elle n'estoit pas encore <del rend="strikethrough">p</del> sortie.</s>
+<s xml:id="o.j5.a1675.m07p.s032">Elle partit enfin au son des trompettes des cloches et des acclamations d'un nombre innombrable de peuple qui estoit dans tous les endroits des maisons d'ou l'on pouvoit voir cette sainte ceremonie.</s>
+<s xml:id="o.j5.a1675.m07p.s033">Je sortis alors de l'Eglise pour suivre la procession dont la marche fut fort longue.</s>
+<s xml:id="o.j5.a1675.m07p.s034">En passant devant la maison ou estoit Monsieur le Duc d'Orleans et Madame ses porteurs qui estoient les Marchands orfevres tous pieds nuds vestus de blanc et couronnez de fleurs s'arresterent tant pour se reposer que pour donner le temps a
+<pb n="196v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f394.item"/><lb n="1"/><fw type="head" place="top-right"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Guelphe Relation de la ceremonie de la descente de la chasse de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Genevieve</fw>
+<lb n="2"/>Monsieur et a Madame de considerer les deux chasses de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Marcel et de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Genevieve qui se costoyoient toujours dans la marche, <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Genevieve ayant la droite</s>
+<s xml:id="o.j5.a1675.m07p.s035">(Une petite remarque que quelques uns firent c'est que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Archevesque en passant <del rend="strikethrough">par</del> apercut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> et <choice><abbr>M.e</abbr><expan>Madame</expan></choice> et leur fit un fort grand signe de croix)</s>
+<s xml:id="o.j5.a1675.m07p.s036">On continua la marche sans s'arrester jusqu'a Nostre Dame que je trouvay si pleine de monde qu'il me fut impossible de demeurer dans l'eglise.</s>
+<s xml:id="o.j5.a1675.m07p.s037">On chanta la Messe solemnellement qui a peine pouvoit s'entendre a cause du grand bruit du peuple.</s>
+<s xml:id="o.j5.a1675.m07p.s038">Voila Monsieur ou finira ma relation.</s>
+<s xml:id="o.j5.a1675.m07p.s039">Ne me blasmez point s'il vous plaist de cette liberté mais jugez plustost par cette petite marque de mon respect pour vous quelle joye j'aurois de vous en donner de plus grandes.</s></p>
+<p><s xml:id="o.j5.a1675.m07p.s040"><lb n="3"/>J'apprens que le numero des pierreries dont les orfevres ornerent la chasse de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Marcel estoit de deux millions</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1675.m07p">
+<pb n="195r"/>
+<p></p>
+<head><s xml:id="m.j5.a1675.m07p.s001" corresp="#o.j5.a1675.m07p.s001">Ce 19 juillet 1675.</s></head>
+<p><s xml:id="m.j5.a1675.m07p.s002" corresp="#o.j5.a1675.m07p.s002">Je me trouvai hier, Monsieur, à une si grande cérémonie que je ne puis m'empêcher de vous en faire le récit.</s>
+<s xml:id="m.j5.a1675.m07p.s003" corresp="#o.j5.a1675.m07p.s003">Je commencerai, s'il vous plaît, par le grand concours de peuple qui [se pressa] à Sainte-Geneviève quelques jours avant la descente de sa châsse ; il s'accrut de beaucoup la veille de la cérémonie, parce que le peuple espérait demeurer dans l'église pour assister à cette action.</s>
+<s xml:id="m.j5.a1675.m07p.s004" corresp="#o.j5.a1675.m07p.s004">Mais les exempts, tant du guet que du grand prévôt, les firent tous sortir, en sorte qu'il ne resta, par faveur ou autrement, que vingt ou vingt-cinq personnes dans une des petites chapelles, où l'on nous envoya.</s>
+<s xml:id="m.j5.a1675.m07p.s005" corresp="#o.j5.a1675.m07p.s005">Les religieux dirent Matines et Laudes ce soir-là d'assez bonne heure, avec grande solennité, et se retirèrent ensuite pour reposer un peu, pendant que quelques frères religieux, mais experts, préparaient les choses pour la descente.</s>
+<s xml:id="m.j5.a1675.m07p.s006" corresp="#o.j5.a1675.m07p.s006">Vers onze heures, on sonna pendant environ une heure une petite cloche qui, dit-on, est destinée à cette cérémonie.</s>
+<s xml:id="m.j5.a1675.m07p.s007" corresp="#o.j5.a1675.m07p.s007">À minuit, les religieux vinrent en grand nombre au chœur, pieds nus, et dirent Prime, Tierce, Sexte et None tout de suite en psalmodiant.</s>
+<s xml:id="m.j5.a1675.m07p.s008" corresp="#o.j5.a1675.m07p.s008">M. l'abbé alla ensuite à la sacristie se revêtir des ornements, et, accompagné de plusieurs religieux, vint se prosterner devant l'autel et commença les sept psaumes, qui furent continués tout de suite et à voix basse par tous les religieux prosternés.</s>
+<s xml:id="m.j5.a1675.m07p.s009" corresp="#o.j5.a1675.m07p.s009">À la fin, M. l'abbé se leva et fit comme une sorte d'absoute, comme le Jeudi saint.</s>
+<s xml:id="m.j5.a1675.m07p.s010" corresp="#o.j5.a1675.m07p.s010">Ce fut à peu près à ce moment que MM. les lieutenants civil et criminel, M. de La Reynie et M. le procureur du roi au Châtelet arrivèrent, tous en robe rouge, et se placèrent à côté du grand autel pour demeurer en otages.</s>
+<s xml:id="m.j5.a1675.m07p.s011" corresp="#o.j5.a1675.m07p.s011">M. l'abbé entonna ensuite une antienne de sainte Geneviève pour la descente.</s>
+<pb n="195v"/><s xml:id="m.j5.a1675.m07p.s012" corresp="#o.j5.a1675.m07p.s012">Et comme toutes choses étaient disposées pour cela, on commença alors à la mettre en mouvement au moyen d'une poulie qui est dans les voûtes.</s>
+<s xml:id="m.j5.a1675.m07p.s013" corresp="#o.j5.a1675.m07p.s013">Au même moment, toutes les cloches sonnèrent, ainsi que six trompettes que l'on avait placées dans le jubé.</s>
+<s xml:id="m.j5.a1675.m07p.s014" corresp="#o.j5.a1675.m07p.s014">Tout ce bruit, joint aux voix de tous les religieux, faisait une harmonie assez agréable, quoique mêlée d'instruments si différents.</s>
+<s xml:id="m.j5.a1675.m07p.s015" corresp="#o.j5.a1675.m07p.s015">Ce qui excitait tellement la joie et la dévotion du peuple, même de celui qui était dehors, qu'il y aurait volontiers joint ses acclamations.</s>
+<s xml:id="m.j5.a1675.m07p.s016" corresp="#o.j5.a1675.m07p.s016">Les trompettes seules cessèrent, et, la châsse étant à demi descendue, ce qui se faisait très gravement, elles reprirent leur concert et cessèrent comme auparavant.</s>
+<s xml:id="m.j5.a1675.m07p.s017" corresp="#o.j5.a1675.m07p.s017">Et quand enfin cette précieuse relique eut été reçue par M. l'abbé et les anciens religieux, les trompettes reprirent leur concert, ce qu'elles firent ainsi à trois reprises.</s>
+<s xml:id="m.j5.a1675.m07p.s018" corresp="#o.j5.a1675.m07p.s018">On la porta sur une sorte de trône que l'on avait dressé derrière les piliers de marbre qui la soutiennent.</s>
+<s xml:id="m.j5.a1675.m07p.s019" corresp="#o.j5.a1675.m07p.s019">[Lecture incertaine : par l'ordre de] M. l'abbé, tous ses religieux, toujours pieds nus, allèrent lui rendre leurs respects et baisèrent la châsse, ainsi que le firent ensuite MM. les otages, qui en prirent possession.</s>
+<s xml:id="m.j5.a1675.m07p.s020" corresp="#o.j5.a1675.m07p.s020">Et la petite troupe qui avait passé la nuit dans l'église eut aussi le même bonheur, et je l'eus plusieurs fois, tant pour moi que pour mes amis.</s>
+<s xml:id="m.j5.a1675.m07p.s021" corresp="#o.j5.a1675.m07p.s021">Cela fait, on commença la grand-messe vers une heure ; elle dura jusqu'au grand jour, parce que tous les religieux y communièrent avec l'étole, ainsi que plusieurs ecclésiastiques.</s>
+<s xml:id="m.j5.a1675.m07p.s022" corresp="#o.j5.a1675.m07p.s022">À la fin de la messe et après les actions de grâces, les religieux se retirèrent.</s>
+<s xml:id="m.j5.a1675.m07p.s023" corresp="#o.j5.a1675.m07p.s023">Ils revinrent vers six heures et prirent tous le côté gauche du chœur pour laisser le droit à MM. de Notre-Dame.</s>
+<pb n="196r"/><s xml:id="m.j5.a1675.m07p.s024" corresp="#o.j5.a1675.m07p.s024">Ce fut vers ce moment que les cours souveraines vinrent toutes en robe rouge rendre leurs respects, suivies de tous leurs officiers, qui baisèrent tous la châsse.</s>
+<s xml:id="m.j5.a1675.m07p.s025" corresp="#o.j5.a1675.m07p.s025">Et toutes ces compagnies se rendirent dans le cloître pour y attendre la procession.</s>
+<s xml:id="m.j5.a1675.m07p.s026" corresp="#o.j5.a1675.m07p.s026">M. le premier président et des présidents à mortier revinrent dans l'église pour voir toutes les raretés de la châsse, qui leur furent montrées par deux anciens religieux qui s'y tenaient toujours.</s>
+<s xml:id="m.j5.a1675.m07p.s027" corresp="#o.j5.a1675.m07p.s027">Ils y virent entre autres ce bouquet de diamants et une croix sans prix que la feue reine mère y donna il y a quelques années.</s>
+<s xml:id="m.j5.a1675.m07p.s028" corresp="#o.j5.a1675.m07p.s028">Les processions commencèrent alors, chacune apportant tout ce qu'elle avait de châsses et de reliques.</s>
+<s xml:id="m.j5.a1675.m07p.s029" corresp="#o.j5.a1675.m07p.s029">Enfin celle de Notre-Dame vint ; elle entra seule par la porte du chœur et prit le côté droit en entrant, en sorte qu'elle se trouva avoir le côté gauche pendant la procession.</s>
+<s xml:id="m.j5.a1675.m07p.s030" corresp="#o.j5.a1675.m07p.s030">Elle chanta une antienne, et l'on ne sait pourquoi aucun d'eux, ni même M. l'archevêque, ne vénéra la châsse comme on le croyait, mais seulement la châsse de saint Marcel, qui fit le tour du grand autel, sur lequel elle fut posée.</s>
+<s xml:id="m.j5.a1675.m07p.s031" corresp="#o.j5.a1675.m07p.s031">Toutes les processions attendaient cependant hors de l'église celle de sainte Geneviève, dont on mit la châsse sur un grand brancard ; mais on eut tant de peine à l'y installer, à cause de sa grande pesanteur, qu'à plus de onze heures elle n'était pas encore sortie.</s>
+<s xml:id="m.j5.a1675.m07p.s032" corresp="#o.j5.a1675.m07p.s032">Elle partit enfin au son des trompettes, des cloches et des acclamations d'une foule innombrable, qui occupait tous les endroits des maisons d'où l'on pouvait voir cette sainte cérémonie.</s>
+<s xml:id="m.j5.a1675.m07p.s033" corresp="#o.j5.a1675.m07p.s033">Je sortis alors de l'église pour suivre la procession, dont la marche fut fort longue.</s>
+<pb n="196v"/><s xml:id="m.j5.a1675.m07p.s034" corresp="#o.j5.a1675.m07p.s034">En passant devant la maison où se trouvaient Monsieur le duc d'Orléans et Madame, ses porteurs, qui étaient les marchands orfèvres, tous pieds nus, vêtus de blanc et couronnés de fleurs, s'arrêtèrent, tant pour se reposer que pour donner à Monsieur et à Madame le temps de considérer les deux châsses de saint Marcel et de sainte Geneviève, qui allaient toujours côte à côte dans la marche, sainte Geneviève ayant la droite.</s>
+<s xml:id="m.j5.a1675.m07p.s035" corresp="#o.j5.a1675.m07p.s035">(Une petite remarque que quelques-uns firent : M. l'archevêque, en passant, aperçut Monsieur et Madame et leur fit un fort grand signe de croix.)</s>
+<s xml:id="m.j5.a1675.m07p.s036" corresp="#o.j5.a1675.m07p.s036">On continua la marche sans s'arrêter jusqu'à Notre-Dame, que je trouvai si pleine de monde qu'il me fut impossible de rester dans l'église.</s>
+<s xml:id="m.j5.a1675.m07p.s037" corresp="#o.j5.a1675.m07p.s037">On chanta solennellement la messe, qu'on pouvait à peine entendre à cause du grand bruit du peuple.</s>
+<s xml:id="m.j5.a1675.m07p.s038" corresp="#o.j5.a1675.m07p.s038">Voilà, Monsieur, où finira ma relation.</s>
+<s xml:id="m.j5.a1675.m07p.s039" corresp="#o.j5.a1675.m07p.s039">Ne me blâmez point, s'il vous plaît, de cette liberté, mais jugez plutôt par cette petite marque de mon respect pour vous quelle joie j'aurais de vous en donner de plus grandes.</s></p>
+<p><s xml:id="m.j5.a1675.m07p.s040" corresp="#o.j5.a1675.m07p.s040">J'apprends que la valeur des pierreries dont les orfèvres ornèrent la châsse de saint Marcel était de deux millions.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1683.m07">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : juillet 1683 : les anciennes reliques retrouvées et portées en procession pour obtenir le beau temps (fol. 201r–201r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1683.m07">
+<pb n="201r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f445.item"/>
+<fw type="head" place="top-right">1683.</fw>
+<fw type="folio" place="top-right">201</fw>
+<head><s xml:id="o.j6.a1683.m07.s001"><lb n="1"/>Juillet</s></head>
+<p><s xml:id="o.j6.a1683.m07.s002"><lb n="2"/>Le Dimanche 4.e jour de la Dedicace <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> D'Arnaudin chanta la grande Messe &amp; prescha a l'Euangile</s></p>
+<p><s xml:id="o.j6.a1683.m07.s003"><lb n="3"/>Le Dimanche 11.e ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson qui dit la Messe</s>
+<s xml:id="o.j6.a1683.m07.s004"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite se trouuoit mal</s></p>
+<p><s xml:id="o.j6.a1683.m07.s005"><lb n="4"/>Le Dimanche 18.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite la chanta</s>
+<s xml:id="o.j6.a1683.m07.s006">Apres le Credo il auertit qu'il n'y auoit point de feste jusqu'au Dimanche suiuant qu'il étoit <choice><abbr>S.</abbr><expan>saint</expan></choice> Jacques.</s></p>
+<p><s xml:id="o.j6.a1683.m07.s007"><lb n="5"/>Le Vendredy 16.e l'on trouua les anciennes Reliques qui auoient été enterrées autrefois auec <choice><abbr>Ma S.r</abbr><expan>ma soeur</expan></choice> Anne <unclear>Mad.|Madeleine</unclear> en <unclear>1645</unclear>.</s>
+<s xml:id="o.j6.a1683.m07.s008">Elles étoient dans le même état qu'elles y auoient été mises &amp; les taffetas encore entiers.</s></p>
+<p><s xml:id="o.j6.a1683.m07.s009"><lb n="6"/>Le même jour apres la Conference on les porta en procession <add place="above">dans le cloistre</add> en chantant les hymnes des <choice><abbr>S.tes</abbr><expan>saintes</expan></choice> Reliques &amp; de la feste de tous les saints <del rend="strikethrough">&amp;</del></s>
+<s xml:id="o.j6.a1683.m07.s010">Elles étoient dans vne boite que <del rend="strikethrough">deux</del> <choice><abbr>S.rs</abbr><expan>soeurs</expan></choice> porterent auec la ciuiere sur leurs epaules</s></p>
+<p><s xml:id="o.j6.a1683.m07.s011"><lb n="7"/>Le samedy 17. Apres Vespres Notre Mere les mit toutes sur l'autel des <choice><abbr>S.tes</abbr><expan>saintes</expan></choice> Reliques ou toutes les <choice><abbr>S.rs</abbr><expan>soeurs</expan></choice> furent les vnes apres les autres les reuerer pendant qu'on chantoit les mêmes hymnes.</s>
+<s xml:id="o.j6.a1683.m07.s012">L'on auoit chanté auparauant <add place="margin">Te Deum <unclear>Patrem</unclear> en action de graces de les auoir trouuées</add></s></p>
+<p><s xml:id="o.j6.a1683.m07.s013"><lb n="8"/>Le Dimanche 18. apres la Conference l'on fit la Procession <add place="above">de</add> la même maniere que le vendredy portant les <choice><abbr>S.tes</abbr><expan>saintes</expan></choice> Reliques</s>
+<s xml:id="o.j6.a1683.m07.s014">Vne des intentions étoit pour demander a Dieu par l'intercession de ces <choice><abbr>S.tes</abbr><expan>saintes</expan></choice> le beau temps dont on auoit vn extreme besoin ne pouuant faire les foins a cause de la pluye</s></p>
+<p><s xml:id="o.j6.a1683.m07.s015"><lb n="9"/><note place="margin">Depuis ce Dim. il plut encore Mais commença a faire beau le lendemain il n'a <choice><abbr>p.t</abbr><expan>point</expan></choice> plu au moins de pluyes qui aient incommodé &amp; empesché de trauailler.</note></s></p>
+<p><s xml:id="o.j6.a1683.m07.s016"><lb n="10"/>Le Mecredy 21. Apres Vespres on fit la 3. Procession ou on porta encore les Reliques</s>
+<s xml:id="o.j6.a1683.m07.s017">ce fut a la même intention</s>
+<s xml:id="o.j6.a1683.m07.s018">On ne l'auoit pû faire plustost parce que le Lundy on auoit fait celle des Anges &amp; le Mardy celle de <choice><abbr>S.</abbr><expan>saint</expan></choice> Bernard</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1683.m07">
+<pb n="201r"/>
+<head><s xml:id="m.j6.a1683.m07.s001" corresp="#o.j6.a1683.m07.s001">Juillet.</s></head>
+<p><s xml:id="m.j6.a1683.m07.s002" corresp="#o.j6.a1683.m07.s002">Le dimanche 4, jour de la Dédicace, M. d'Arnaudin chanta la grand-messe et prêcha à l'évangile.</s></p>
+<p><s xml:id="m.j6.a1683.m07.s003" corresp="#o.j6.a1683.m07.s003">Le dimanche 11, ce fut M. Sanson qui dit la messe.</s>
+<s xml:id="m.j6.a1683.m07.s004" corresp="#o.j6.a1683.m07.s004">M. L'Hermite se trouvait mal.</s></p>
+<p><s xml:id="m.j6.a1683.m07.s005" corresp="#o.j6.a1683.m07.s005">Le dimanche 18, M. L'Hermite la chanta.</s>
+<s xml:id="m.j6.a1683.m07.s006" corresp="#o.j6.a1683.m07.s006">Après le Credo, il avertit qu'il n'y avait point de fête jusqu'au dimanche suivant, qui était la Saint-Jacques.</s></p>
+<p><s xml:id="m.j6.a1683.m07.s007" corresp="#o.j6.a1683.m07.s007">Le vendredi 16, on trouva les anciennes reliques qui avaient été enterrées autrefois avec ma sœur Anne-Madeleine [?] en 1645 [?].</s>
+<s xml:id="m.j6.a1683.m07.s008" corresp="#o.j6.a1683.m07.s008">Elles étaient dans le même état où on les y avait mises, et les taffetas encore entiers.</s></p>
+<p><s xml:id="m.j6.a1683.m07.s009" corresp="#o.j6.a1683.m07.s009">Le même jour, après la conférence, on les porta en procession dans le cloître en chantant les hymnes des saintes reliques et de la fête de tous les saints.</s>
+<s xml:id="m.j6.a1683.m07.s010" corresp="#o.j6.a1683.m07.s010">Elles étaient dans une boîte que [des] sœurs portèrent sur leurs épaules avec la civière.</s></p>
+<p><s xml:id="m.j6.a1683.m07.s011" corresp="#o.j6.a1683.m07.s011">Le samedi 17, après vêpres, notre Mère les mit toutes sur l'autel des saintes reliques, où toutes les sœurs allèrent les unes après les autres les vénérer pendant qu'on chantait les mêmes hymnes.</s>
+<s xml:id="m.j6.a1683.m07.s012" corresp="#o.j6.a1683.m07.s012">On avait chanté auparavant le Te Deum [Patrem ?] en action de grâces de les avoir trouvées.</s></p>
+<p><s xml:id="m.j6.a1683.m07.s013" corresp="#o.j6.a1683.m07.s013">Le dimanche 18, après la conférence, on fit la procession de la même manière que le vendredi, en portant les saintes reliques.</s>
+<s xml:id="m.j6.a1683.m07.s014" corresp="#o.j6.a1683.m07.s014">Une des intentions était de demander à Dieu, par l'intercession de ces saintes, le beau temps dont on avait un extrême besoin, ne pouvant faire les foins à cause de la pluie.</s></p>
+<p><s xml:id="m.j6.a1683.m07.s015" corresp="#o.j6.a1683.m07.s015">[En marge : Depuis ce dimanche il plut encore, mais il commença à faire beau le lendemain ; il n'a point plu depuis, du moins de pluies qui aient incommodé et empêché de travailler.]</s></p>
+<p><s xml:id="m.j6.a1683.m07.s016" corresp="#o.j6.a1683.m07.s016">Le mercredi 21, après vêpres, on fit la troisième procession, où l'on porta encore les reliques.</s>
+<s xml:id="m.j6.a1683.m07.s017" corresp="#o.j6.a1683.m07.s017">Ce fut à la même intention.</s>
+<s xml:id="m.j6.a1683.m07.s018" corresp="#o.j6.a1683.m07.s018">On n'avait pu la faire plus tôt parce que le lundi on avait fait celle des Anges et le mardi celle de saint Bernard.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

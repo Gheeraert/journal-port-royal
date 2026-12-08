@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1690.m04">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : avril 1690 : procession de Saint-Lambert ; services pour les sœurs Marie-Agathe et Eulalie et pour M. Pajot (fol. 294v–294v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1690.m04">
+<pb n="294v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f634.item"/>
+<head><s xml:id="o.j6.a1690.m04.s001"><lb n="1"/>Auril</s></head>
+<p><s xml:id="o.j6.a1690.m04.s002"><lb n="2"/><note place="margin">Le <choice><abbr>Dim.</abbr><expan>Dimanche</expan></choice> 2.d <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de S. Lambert vint auec sa paroisse a 2 heures et demie. Ils n'auoient pû venir le Lundy parce que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé auoit mal a la jambe Ils dirent <choice><abbr>Vesp.</abbr><expan>Vespres</expan></choice> a l'ordinaire</note></s></p>
+<p><s xml:id="o.j6.a1690.m04.s003"><lb n="3"/>Le Vendredy 7.e Apres vespres l'on dit Vespres et les trois <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> sans chanter pour nos deux <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Marie Agathe &amp; <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Eulalie</s></p>
+<p><s xml:id="o.j6.a1690.m04.s004"><lb n="4"/>Le Samedy 8. l'on ne chanta point Laudes Mais seulement la Messe</s>
+<s xml:id="o.j6.a1690.m04.s005">Apres None on dit les 7. pseaumes</s></p>
+<p><s xml:id="o.j6.a1690.m04.s006"><lb n="5"/>Le Vendredy 14. l'on dit Vespres &amp; les 3. <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Pajo qui nous a laissé 1000<choice><abbr>lt.</abbr><expan>liures</expan></choice></s></p>
+<p><s xml:id="o.j6.a1690.m04.s007"><lb n="6"/>Le Samedy 15. l'on chanta Laudes &amp; la Messe</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1690.m04">
+<pb n="294v"/>
+<head><s xml:id="m.j6.a1690.m04.s001" corresp="#o.j6.a1690.m04.s001">Avril.</s></head>
+<p><s xml:id="m.j6.a1690.m04.s002" corresp="#o.j6.a1690.m04.s002">[En marge : Le dimanche 2, M. le curé de Saint-Lambert vint avec sa paroisse à deux heures et demie. Ils n'avaient pu venir le lundi parce que M. le curé avait mal à la jambe. Ils dirent les vêpres à l'ordinaire.]</s></p>
+<p><s xml:id="m.j6.a1690.m04.s003" corresp="#o.j6.a1690.m04.s003">Le vendredi 7, après vêpres, on dit les vêpres et les trois nocturnes sans chanter pour nos deux sœurs, ma sœur Marie-Agathe et ma sœur Eulalie.</s></p>
+<p><s xml:id="m.j6.a1690.m04.s004" corresp="#o.j6.a1690.m04.s004">Le samedi 8, on ne chanta point laudes, mais seulement la messe.</s>
+<s xml:id="m.j6.a1690.m04.s005" corresp="#o.j6.a1690.m04.s005">Après none, on dit les sept psaumes.</s></p>
+<p><s xml:id="m.j6.a1690.m04.s006" corresp="#o.j6.a1690.m04.s006">Le vendredi 14, on dit les vêpres et les trois nocturnes pour M. Pajot, qui nous a laissé mille livres.</s></p>
+<p><s xml:id="m.j6.a1690.m04.s007" corresp="#o.j6.a1690.m04.s007">Le samedi 15, on chanta laudes et la messe.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j3.a1665.m06">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. III : juin 1665 (fol. 70r–70v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17776</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b525094090</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j3.a1665.m06">
+<head><s xml:id="o.j3.a1665.m06.s001"><lb n="1"/>22 Acte Du 30. Juin 1665.</s></head>
+<p><s xml:id="o.j3.a1665.m06.s002"><lb n="2"/><add place="above">+</add> Nous soûsignées Religieuses du <choice><abbr>S.</abbr><expan>Saint</expan></choice>
+<lb n="3"/>Sacrement de <choice><abbr>P. R.</abbr><expan>Port-Royal</expan></choice> à Paris assemblées en la
+<lb n="4"/>maniere que nous avons pu, dans l'étrange
+<lb n="5"/>captivité où nous sommes reduites; sur ce
+<lb n="6"/>que nous avons apris Dimanche dernier <del rend="strikethrough">que</del>
+<lb n="7"/>de <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> qu'il est resolu d'enlever
+<lb n="8"/>une partie de nous, pour les transporter à
+<lb n="9"/><choice><abbr>P. R.</abbr><expan>Port-Royal</expan></choice> des <choice><abbr>Ch.</abbr><expan>Champs</expan></choice> et que cela s'executeroit dès
+<lb n="10"/>Mecredy prochain. Ce qui nous a d'autant
+<lb n="11"/>plus surprises que <choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice> Chamillard deux
+<lb n="12"/>jours auparavant nous avoit extremement
+<lb n="13"/>sollicitées de demander cela comme une
+<lb n="14"/>grace, en nous menaçant que si nous n'en
+<lb n="15"/>écrivions à l'heure même à <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice>
+<lb n="16"/>nous n'y serions plus reçues, parcequ'il alloit
+<lb n="17"/>faire ses visites.</s></p>
+<p><s xml:id="o.j3.a1665.m06.s003"><lb n="18"/>Nous declarons que nous ne consentons
+<lb n="19"/>en aucune sorte à ce transport projetté
+<fw type="catch" place="bottom">par</fw><pb n="70r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f145.item"/><fw type="folio" place="top-right">70.</fw><lb n="1"/>par mondit Seigneur, ni à toutes les suites qu'il
+<lb n="2"/>poura avoir.</s>
+<s xml:id="o.j3.a1665.m06.s004">Premierement parceque nous
+<lb n="3"/>croions que ces choses extraordinaires ont besoin
+<lb n="4"/>d'etre faittes par l'autorité de Notre Mere Ab<lb n="5" break="no"/>besse qu'on a arraché d'entre nous, et qui
+<lb n="6"/>n'est plus en état de nous pouvoir donner ses
+<lb n="7"/>ordres.</s>
+<s xml:id="o.j3.a1665.m06.s005">Secondement parceque nous voyons
+<lb n="8"/>que la fin que l'on se propose dans cette sepa<lb n="9" break="no"/>ration est d'affoiblir par toutes sortes de
+<lb n="10"/>mauvais traitemens celles d'entre nous
+<lb n="11"/>qu'on retiendra à Paris, afin de les reduire
+<lb n="12"/>à trahir leur conscience par une signature
+<lb n="13"/>forcée.</s>
+<s xml:id="o.j3.a1665.m06.s006">C'est pourquoi pour nous opposer en
+<lb n="14"/>tant qu'il est en nôtre pouvoir à un dessein
+<lb n="15"/>si contraire à l'equité, nous en apelons <choice><abbr>cõme</abbr><expan>comme</expan></choice>
+<lb n="16"/>d'abus au Parlement, et pour ce faire nous
+<lb n="17"/>constituons nôtre Procureur.</s></p>
+<p><s xml:id="o.j3.a1665.m06.s007"><lb n="18"/>Nous protestons de nullité tant dudit
+<lb n="19"/>transport que de toutes les suites qu'il pour<lb n="20" break="no"/>roit avoir, comme seroient le changement
+<lb n="21"/>de nos Constitutions et reglemens, <choice><abbr>receptiõs</abbr><expan>receptions</expan></choice>
+<lb n="22"/>de Novices, professions, <del rend="strikethrough">intrusion</del> élections ou
+<lb n="23"/>intrusion d'abbesse, Prieure et Officieres, ou
+<lb n="24"/>autres choses de cette nature.</s>
+<s xml:id="o.j3.a1665.m06.s008">Et pour nous
+<lb n="25"/>premunir contre les mauvais effets de cette
+<lb n="26"/>cruelle separation, nous nous resolvons
+<lb n="27"/>d'un commun accord que celles qui seront
+<lb n="28"/>transportées ne cesseront de poursuivre en
+<fw type="catch" place="bottom">tout</fw><pb n="70v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f146.item"/><lb n="1"/>toutes les manieres qui leur seront possibles la
+<lb n="2"/>delivrance de celles qui demeureront captives
+<lb n="3"/>à Paris ou ailleurs et ne feront aucun
+<lb n="4"/>acte touchant la signature sans leur par<lb n="5" break="no"/>ticipation: et que de même celles qui demeu<lb n="6" break="no"/>reront à Paris soutiendront les Regles et les
+<lb n="7"/>Constitutions de la Maison en s'opposant
+<lb n="8"/>à tous les changemens et alteration qu'on y
+<lb n="9"/>voudroit faire, et declareront à toutes les solli<lb n="10" break="no"/>citations qu'on emploieroit pour les porter
+<lb n="11"/>à signer, qu'elles ne peuvent rien faire
+<lb n="12"/>sur ce sujet qu'on ne les ait reunies avec leurs
+<lb n="13"/>Meres et Sœurs qui seront aux Champs,
+<lb n="14"/>afin d'entretenir la sainte union que Dieu
+<lb n="15"/>avoit si heureusement établie dans ce Monas<lb n="16" break="no"/>tere, et que les hommes s'efforcent de troubler
+<lb n="17"/>par de si etranges voyes.</s>
+<s xml:id="o.j3.a1665.m06.s009">Fait en nôtredit
+<lb n="18"/>Monastere de Paris ce 30. Juin 1665.</s>
+<s xml:id="o.j3.a1665.m06.s010"><lb n="19"/>Signé <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Caterine de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Paul, et 40. autres
+<lb n="20"/>Religieuses.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j3.a1665.m06">
+<head><s xml:id="m.j3.a1665.m06.s001" corresp="#o.j3.a1665.m06.s001">Vingt-deuxième acte, du 30 juin 1665.</s></head>
+<p><s xml:id="m.j3.a1665.m06.s002" corresp="#o.j3.a1665.m06.s002">Nous soussignées, religieuses du Saint-Sacrement de Port-Royal à Paris, assemblées comme nous l'avons pu dans l'étrange captivité où nous sommes réduites, avons appris dimanche dernier de Monseigneur l'archevêque qu'il est résolu à enlever une partie de nous pour les transporter à Port-Royal des Champs, et que cela s'exécuterait dès mercredi prochain ; ce qui nous a d'autant plus surprises que M. Chamillard, deux jours auparavant, nous avait vivement pressées de demander cela comme une grâce, en nous menaçant que, si nous n'en écrivions pas sur l'heure à Monseigneur l'archevêque, nous n'y serions plus reçues, parce qu'il allait faire ses visites.</s></p>
+<p><pb n="70r"/><s xml:id="m.j3.a1665.m06.s003" corresp="#o.j3.a1665.m06.s003">Nous déclarons que nous ne consentons en aucune sorte à ce transport projeté par mondit seigneur, ni à toutes les suites qu'il pourra avoir.</s>
+<s xml:id="m.j3.a1665.m06.s004" corresp="#o.j3.a1665.m06.s004">Premièrement, parce que nous croyons que ces choses extraordinaires ont besoin d'être faites par l'autorité de notre mère abbesse, qu'on a arrachée d'entre nous, et qui n'est plus en état de pouvoir nous donner ses ordres.</s>
+<s xml:id="m.j3.a1665.m06.s005" corresp="#o.j3.a1665.m06.s005">Secondement, parce que nous voyons que la fin que l'on se propose dans cette séparation est d'affaiblir par toutes sortes de mauvais traitements celles d'entre nous qu'on retiendra à Paris, afin de les réduire à trahir leur conscience par une signature forcée.</s>
+<s xml:id="m.j3.a1665.m06.s006" corresp="#o.j3.a1665.m06.s006">C'est pourquoi, pour nous opposer, autant qu'il est en notre pouvoir, à un dessein si contraire à l'équité, nous en appelons comme d'abus au Parlement, et pour ce faire nous constituons notre procureur.</s></p>
+<p><s xml:id="m.j3.a1665.m06.s007" corresp="#o.j3.a1665.m06.s007">Nous protestons de la nullité tant dudit transport que de toutes les suites qu'il pourrait avoir, comme seraient le changement de nos constitutions et règlements, des réceptions de novices, des professions, ⟦intrusion⟧ des élections ou l'intrusion d'une abbesse, d'une prieure et d'officières, ou d'autres choses de cette nature.</s>
+<pb n="70v"/><s xml:id="m.j3.a1665.m06.s008" corresp="#o.j3.a1665.m06.s008">Et pour nous prémunir contre les mauvais effets de cette cruelle séparation, nous résolvons d'un commun accord que celles qui seront transportées ne cesseront de poursuivre de toutes les manières qui leur seront possibles la délivrance de celles qui demeureront captives à Paris ou ailleurs, et ne feront aucun acte touchant la signature sans leur participation ; et que de même celles qui demeureront à Paris soutiendront les règles et les constitutions de la maison en s'opposant à tous les changements et altérations qu'on voudrait y faire, et déclareront, face à toutes les sollicitations qu'on emploierait pour les porter à signer, qu'elles ne peuvent rien faire à ce sujet tant qu'on ne les aura pas réunies à leurs mères et sœurs qui seront aux Champs ; afin d'entretenir la sainte union que Dieu avait si heureusement établie dans ce monastère, et que les hommes s'efforcent de troubler par des voies si étranges.</s>
+<s xml:id="m.j3.a1665.m06.s009" corresp="#o.j3.a1665.m06.s009">Fait en notredit monastère de Paris ce 30 juin 1665.</s>
+<s xml:id="m.j3.a1665.m06.s010" corresp="#o.j3.a1665.m06.s010">Signé : sœur Catherine de Saint-Paul, et quarante autres religieuses.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

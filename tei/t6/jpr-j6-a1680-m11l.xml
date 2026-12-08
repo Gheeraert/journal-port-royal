@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1680.m11l">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : novembre 1680 : lettre du curé de Saint-Louis à l'abbesse sur le choix d'un confesseur (fol. 113r–114v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1680.m11l">
+<pb n="113r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f259.item"/>
+<fw type="folio" place="top-right">113</fw>
+<p><s xml:id="o.j6.a1680.m11l.s001"><lb n="1"/>Madame &amp; tres Reuerende Mere</s></p>
+<p><s xml:id="o.j6.a1680.m11l.s002"><lb n="2"/>Je viens de voir <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Bellisy qui m'a prié de vous escrire dans la crainte qu'elle a qu'on ne se soit pas bien expliqué sur l'affaire de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Noël, &amp; sur ce que je luy ay dit que la conclusion de cette affaire dependoit de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Benoist.</s>
+<s xml:id="o.j6.a1680.m11l.s003"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Noël vous aura dit que je vis <choice><abbr>Mgr.</abbr><expan>Monseigneur</expan></choice> mardi dernier lequel apres quelque temoignage de bonté me dit qu'il auoit voulu attendre mon retour pour terminer vne affaire, qui estoit, que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Grenet luy ayant parlé d'vn ecclesiastique, que je luy auois presenté autrefois pour le faire approuuer pour la confession dans ma Paroisse, pour estre confesseur a <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice></s>
+<s xml:id="o.j6.a1680.m11l.s004">Je n'auois pas voulu absolument luy accorder sans auoir sceu de moy auparauant ce que c'estoit que cet ecclesiastique &amp; si je croiois qu'il fut capable de cet employ;</s>
+<s xml:id="o.j6.a1680.m11l.s005">a quoy je luy repondis qu'il etoit fort homme de bien &amp; fort eclairé, &amp; que je le croiois tres capable; que j'estois assuré qu'il n'en auroit point de deplaisir, que je m'en faisois fort &amp; qu'au cas on luy diroit quelque chose a son desauantage que je le suppliois de me le faire scauoir parceque je serois toujours prest de luy rendre raison de sa conduite, l'ayant toujours connu pour vn homme tres sage fort desinteressé &amp; sans intrigue;</s>
+<s xml:id="o.j6.a1680.m11l.s006">Il me dit qu'il ne luy demandoit que deux choses, la premiere que la
+<pb n="113v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f260.item"/><pb n="114r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f261.item"/><fw type="folio" place="top-right">114</fw><lb n="1"/>communauté fut contente de luy &amp; qu'il fut content de la communauté; la deuxieme que de temps en temps il luy rendit compte en general ou par luy méme ou par moy de l'état de la maison en general seulement car il repeta par deux fois qu'il ne demandoit rien du particulier.</s>
+<s xml:id="o.j6.a1680.m11l.s007">Ayant fait le raport de toute cette conferance a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Noël je luy dis que pour terminer cette affaire, il estoit a propos que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Benoist prit la paine de voir <choice><abbr>Mgr</abbr><expan>Monseigneur</expan></choice> qui luy diroit ses intentions;</s>
+<s xml:id="o.j6.a1680.m11l.s008">car comme il ne m'auoit parlé que pour auoir mon temoignage il ne falloit pas prendre ce qu'il m'auoit dit pour vne decision;</s>
+<s xml:id="o.j6.a1680.m11l.s009">peut estre cela est il fait puisque <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Benoist estoit arriué icy auant le depart de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Noël;</s>
+<s xml:id="o.j6.a1680.m11l.s010">ainsy Madame &amp; tres honorée mere je croy que cette lettre ne seruira qu'au cas <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Benoist n'eut pas encore veu <choice><abbr>Mgr</abbr><expan>Monseigneur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice></s>
+<s xml:id="o.j6.a1680.m11l.s011">mais toujours elle seruira pour vous donner des assurances de mes tres humbles respects &amp; de l'affection tres sincere que j'ay pour vostre sainte maison.</s>
+<s xml:id="o.j6.a1680.m11l.s012">J'ay beaucoup de confiance en vos prieres &amp; de la communauté; &amp; j'en ay vn fort grand besoin;</s>
+<s xml:id="o.j6.a1680.m11l.s013">je vous supplie de me les accorder &amp; de me croire</s></p>
+<p><s xml:id="o.j6.a1680.m11l.s014"><lb n="2"/>Madame &amp; tres honorée Mere</s></p>
+<p><s xml:id="o.j6.a1680.m11l.s015"><lb n="3"/>Vostre tres humble &amp; tres obeissant seruiteur <unclear>Crol</unclear> Curé de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Louis</s>
+<pb n="114v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f262.item"/></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1680.m11l">
+<pb n="113r"/>
+<p><s xml:id="m.j6.a1680.m11l.s001" corresp="#o.j6.a1680.m11l.s001">Madame et très révérende Mère,</s></p>
+<p><s xml:id="m.j6.a1680.m11l.s002" corresp="#o.j6.a1680.m11l.s002">Je viens de voir Mme de Bellisy, qui m'a prié de vous écrire, dans la crainte qu'elle a qu'on ne se soit pas bien expliqué sur l'affaire de M. Noël, et sur ce que je lui ai dit, que la conclusion de cette affaire dépendait de M. de Saint-Benoist.</s>
+<s xml:id="m.j6.a1680.m11l.s003" corresp="#o.j6.a1680.m11l.s003">M. Noël vous aura dit que je vis Monseigneur mardi dernier ; après quelques témoignages de bonté, il me dit qu'il avait voulu attendre mon retour pour terminer une affaire : M. Grenet lui ayant parlé, pour être confesseur à Port-Royal, d'un ecclésiastique que je lui avais présenté autrefois pour le faire approuver pour la confession dans ma paroisse,</s>
+<s xml:id="m.j6.a1680.m11l.s004" corresp="#o.j6.a1680.m11l.s004">« je n'avais pas voulu absolument le lui accorder, dit-il, sans avoir su de vous auparavant ce qu'était cet ecclésiastique, et si vous le croyiez capable de cet emploi. »</s>
+<s xml:id="m.j6.a1680.m11l.s005" corresp="#o.j6.a1680.m11l.s005">À quoi je lui répondis qu'il était fort homme de bien et fort éclairé, et que je le croyais très capable ; que j'étais assuré qu'il n'en aurait point de déplaisir, que je m'en portais garant, et qu'au cas où on lui dirait quelque chose à son désavantage, je le suppliais de me le faire savoir, parce que je serais toujours prêt à lui rendre raison de sa conduite, l'ayant toujours connu pour un homme très sage, fort désintéressé et sans intrigue.</s>
+<pb n="113v"/><pb n="114r"/><s xml:id="m.j6.a1680.m11l.s006" corresp="#o.j6.a1680.m11l.s006">Il me dit qu'il ne lui demandait que deux choses : la première, que la communauté fût contente de lui et qu'il fût content de la communauté ; la seconde, que de temps en temps il lui rendît compte, par lui-même ou par moi, de l'état de la maison en général seulement, car il répéta par deux fois qu'il ne demandait rien du particulier.</s>
+<s xml:id="m.j6.a1680.m11l.s007" corresp="#o.j6.a1680.m11l.s007">Ayant fait le rapport de toute cette conférence à M. Noël, je lui dis que, pour terminer cette affaire, il était à propos que M. de Saint-Benoist prît la peine de voir Monseigneur, qui lui dirait ses intentions ;</s>
+<s xml:id="m.j6.a1680.m11l.s008" corresp="#o.j6.a1680.m11l.s008">car, comme il ne m'avait parlé que pour avoir mon témoignage, il ne fallait pas prendre ce qu'il m'avait dit pour une décision.</s>
+<s xml:id="m.j6.a1680.m11l.s009" corresp="#o.j6.a1680.m11l.s009">Peut-être cela est-il fait, puisque M. de Saint-Benoist était arrivé ici avant le départ de M. Noël ;</s>
+<s xml:id="m.j6.a1680.m11l.s010" corresp="#o.j6.a1680.m11l.s010">ainsi, Madame et très honorée Mère, je crois que cette lettre ne servira qu'au cas où M. de Saint-Benoist n'aurait pas encore vu Monseigneur l'Archevêque,</s>
+<s xml:id="m.j6.a1680.m11l.s011" corresp="#o.j6.a1680.m11l.s011">mais elle servira toujours à vous donner les assurances de mes très humbles respects et de l'affection très sincère que j'ai pour votre sainte maison.</s>
+<s xml:id="m.j6.a1680.m11l.s012" corresp="#o.j6.a1680.m11l.s012">J'ai beaucoup de confiance en vos prières et en celles de la communauté, et j'en ai un fort grand besoin ;</s>
+<s xml:id="m.j6.a1680.m11l.s013" corresp="#o.j6.a1680.m11l.s013">je vous supplie de me les accorder et de me croire,</s></p>
+<p><s xml:id="m.j6.a1680.m11l.s014" corresp="#o.j6.a1680.m11l.s014">Madame et très honorée Mère,</s></p>
+<p><s xml:id="m.j6.a1680.m11l.s015" corresp="#o.j6.a1680.m11l.s015">votre très humble et très obéissant serviteur, [?] Crol, curé de Saint-Louis.</s>
+<pb n="114v"/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1676.m12">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : décembre 1676 (fol. 217v–218v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1676.m12">
+<pb n="217v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f436.item"/>
+<fw type="head" place="top-right">1676. Decembre</fw>
+<head><s xml:id="o.j5.a1676.m12.s001"><lb n="1"/>Decembre.</s></head>
+<p><s xml:id="o.j5.a1676.m12.s002"><lb n="2"/>Le Mecredy 2.d <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy dit une grande Messe de <hi rend="underline"><foreign xml:lang="la" rend="underline">Requi<supplied reason="reliure">em</supplied></foreign></hi> pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Rebergues mort au Moustier ou il demeuroit a<supplied reason="reliure">vec</supplied> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Tillemont qui souhaitta et demanda que l'on dit cette <supplied reason="reliure">Messe</supplied> pour luy.</s>
+<s xml:id="o.j5.a1676.m12.s003">Il estoit mort le jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> André &amp; fut enterré a <supplied reason="reliure">{S.|Saint}</supplied> Lambert.</s></p>
+<p><s xml:id="o.j5.a1676.m12.s004"><lb n="3"/>Le Dimanche 6.e Apres Vespres <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe donna <supplied reason="reliure">les</supplied> Sacremens a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Lancelot.</s></p>
+<p><s xml:id="o.j5.a1676.m12.s005"><lb n="4"/>Le Dimanche 13.e Apres Vespres <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy les donna a M<supplied reason="reliure">a {S.r|Soeur}</supplied> Geneuieve de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Thecle qui estoit tombée malade le Mecredy p<supplied reason="reliure">recedent</supplied> d'une grosse fieure avec fluxion sur la poitrine.</s></p>
+<p><s xml:id="o.j5.a1676.m12.s006"><lb n="5"/>Le Mardy 15.e <del rend="strikethrough">elle tourna</del> A Minuit elle tourna tout d'un cou<supplied reason="reliure">p</supplied> a la mort, et ce fut tout ce que la Communauté pust faire que de <supplied reason="reliure">s'y trouver</supplied> assez a temps pour dire les prieres, pendant lesquelles comme o<supplied reason="reliure">n</supplied> acheuoit elle <del rend="strikethrough">les</del> mourut, auparavant que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe qu<supplied reason="reliure">'on</supplied> estoit allé auertir fut arrivé.</s>
+<s xml:id="o.j5.a1676.m12.s007">Il ne laissa pas d'entrer <supplied reason="reliure">pour</supplied> luy donner de l'Eau beniste, Mais le <hi rend="underline"><foreign xml:lang="la" rend="underline">Subuenite</foreign></hi> estoit deja dit.</s></p>
+<p><s xml:id="o.j5.a1676.m12.s008"><lb n="6"/>Le mesme jour apres None on fit le Conuoy suivi de Vespres &amp; des Nocturnes que l'on chanta tous avec les Repons.</s>
+<s xml:id="o.j5.a1676.m12.s009">Et en suitte V<supplied reason="reliure">espres</supplied> du jour avec l'Antienne <hi rend="underline"><foreign xml:lang="la" rend="underline">O Sapientia</foreign></hi> comme a l'ordinaire.</s></p>
+<p><s xml:id="o.j5.a1676.m12.s010"><lb n="7"/>Le <del rend="strikethrough">Mardy</del> <add place="above">Mecredy</add> 16.e Apres tierces on chanta Laudes la Messe &amp; puis l'enterrement que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy fit accompagné de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> M<supplied reason="reliure">arthe</supplied> &amp; de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Tillement, et en surplis <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Bourgeois, Thiboust, <supplied reason="reliure">de</supplied> Boisbuisson, Borel, Feideau, Constant &amp; Rutdens.</s>
+<s xml:id="o.j5.a1676.m12.s011">Ils avoi<supplied reason="reliure">ent</supplied> tous des dominos &amp; il faisoit si etrangement froid que la ter<supplied reason="reliure">re</supplied> estoit gelée de plus d'un grand pied, et il fallut faire du feu dans l'allée du Cimetiere pour temperer un peu la grande froidure.</s>
+<pb n="218r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f437.item"/><fw type="head" place="top-right">1676. Decembre</fw><fw type="folio" place="top-right">218</fw></p>
+<p><s xml:id="o.j5.a1676.m12.s012"><lb n="1"/>Le Lundy 28.e En allant a tierces on appella la Communauté pour faire les prieres aupres de Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Lancelot que l'on pensoit qui entroit a l'agonie.</s>
+<s xml:id="o.j5.a1676.m12.s013">Apres que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe les eust acheuées tout le monde se retira voyant bien qu'elle dureroit encore.</s></p>
+<p><s xml:id="o.j5.a1676.m12.s014"><lb n="2"/>Le Mardy 29.e Presque a la mesme heure, car on ne faisoit que commencer tierces elle entra tout a fait a l'agonie ou elle demeura jusqu'a Midy et un quart.</s>
+<s xml:id="o.j5.a1676.m12.s015">Les <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> qui ne chantoient point furent appellées des cette heure avec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe qui dit les <choice><abbr>R.ons</abbr><expan>Recommandations</expan></choice> de l'ame l'Oraison de <choice><abbr>N.S.</abbr><expan>Nostre Seigneur</expan></choice> au Jardin, la Passion, diuers Pseaumes &amp; plusieurs autres prieres.</s>
+<s xml:id="o.j5.a1676.m12.s016">Apres la Messe <del rend="strikethrough">celles</del> <add place="above">celles</add> qui estoient au Choeur se rendirent a la <choice><abbr>Chamb.</abbr><expan>Chambre</expan></choice> de la mourante ou elles furent toujours jusqu'a un quart deuant Midy qu'elles allerent <del rend="strikethrough">dire</del> <del rend="strikethrough">la</del> Sexte.</s>
+<s xml:id="o.j5.a1676.m12.s017">Apres lesquelles comme on entroit au Reffectoir on vint rappeller une derniere fois pour cette fille qui expira incontinent apres.</s></p>
+<p><s xml:id="o.j5.a1676.m12.s018"><lb n="3"/>Apres Vespres que l'on sonna a trois heures on dit Vespres &amp; trois <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> sans Chanter.</s></p>
+<p><s xml:id="o.j5.a1676.m12.s019"><lb n="4"/>Le Mecredy 30.e Apres tierces <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe fit le Conuoy, les postulantes Conuerses porterent la defunte qui estoit dans une bierre enseuelie comme une seculiere.</s>
+<s xml:id="o.j5.a1676.m12.s020">Apres le Conuoy on chanta Laudes &amp; la Messe, puis l'enterrement avec le grand <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi> &amp; <hi rend="underline"><foreign xml:lang="la" rend="underline">De profundis</foreign></hi> &amp; rien dauantage.</s>
+<s xml:id="o.j5.a1676.m12.s021">Il y assista 8. Ecclesiastiques outre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe qui officioit &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Tillemont qui seruoit seul de Diacre &amp; Soudiacre.</s>
+<s xml:id="o.j5.a1676.m12.s022">Ces Ecclesiastiques estoient <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> 1. Bourgeois 2. Thiboust, 3. Borel 4. de Boisbuisson 5. Feideau 6. Flambart 7. Constant &amp; Rutdens.</s></p>
+<p><s xml:id="o.j5.a1676.m12.s023"><lb n="5"/>La defunte fut mise dans le Cloistre aupres des anciennes tombes a cause de la grande gelée et de la neige qui avoit commencé le lendemain de l'enterrement de Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Geneuieue de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Thecle &amp; dont il y avoit un grand pied dans le Cimetiere.</s></p>
+<p><s xml:id="o.j5.a1676.m12.s024"><lb n="6"/>On n'a point fait de trentin ny d'aumosne pour cette fille.</s>
+<pb n="218v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f438.item"/><fw type="head" place="top-right">1676. Decembre</fw></p>
+<p><s xml:id="o.j5.a1676.m12.s025"><lb n="1"/>Le Jeudy 31.e Apres None <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois donna les <choice><abbr>S.</abbr><expan>Saints</expan></choice> <supplied reason="reliure">Sacremens</supplied> a François Chanu nostre Meusnier qui estoit tombé malad<supplied reason="reliure">e le</supplied> Mardy precedent d'une grande fieure avec heresipelle su<supplied reason="reliure">r</supplied> la poitrine.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1676.m12">
+<pb n="217v"/>
+<head><s xml:id="m.j5.a1676.m12.s001" corresp="#o.j5.a1676.m12.s001">DÉCEMBRE</s></head>
+<p><s xml:id="m.j5.a1676.m12.s002" corresp="#o.j5.a1676.m12.s002">Le mercredi 2, M. de Sacy dit une grand-messe de Requiem pour M. de Rebergues [lecture incertaine], mort au Moustier, où il demeurait avec M. de Tillemont, qui souhaita et demanda que l'on dît cette messe pour lui.</s>
+<s xml:id="m.j5.a1676.m12.s003" corresp="#o.j5.a1676.m12.s003">Il était mort le jour de saint André et fut enterré à Saint-Lambert.</s></p>
+<p><s xml:id="m.j5.a1676.m12.s004" corresp="#o.j5.a1676.m12.s004">Le dimanche 6, après vêpres, M. de Sainte-Marthe donna les sacrements à ma sœur Lancelot.</s></p>
+<p><s xml:id="m.j5.a1676.m12.s005" corresp="#o.j5.a1676.m12.s005">Le dimanche 13, après vêpres, M. de Sacy les donna à ma sœur Geneviève de Sainte-Thècle, qui était tombée malade le mercredi précédent d'une forte fièvre avec fluxion de poitrine.</s></p>
+<p><s xml:id="m.j5.a1676.m12.s006" corresp="#o.j5.a1676.m12.s006">Le mardi 15, à minuit, elle tourna tout d'un coup à la mort, et tout ce que put faire la communauté fut de s'y trouver assez à temps pour dire les prières, pendant lesquelles, comme on les achevait, elle mourut, avant que M. de Sainte-Marthe, qu'on était allé avertir, fût arrivé.</s>
+<s xml:id="m.j5.a1676.m12.s007" corresp="#o.j5.a1676.m12.s007">Il ne laissa pas d'entrer pour lui donner de l'eau bénite, mais le Subvenite était déjà dit.</s></p>
+<p><s xml:id="m.j5.a1676.m12.s008" corresp="#o.j5.a1676.m12.s008">Le même jour, après none, on fit le convoi, suivi des vêpres et des nocturnes, que l'on chanta tous avec les répons.</s>
+<s xml:id="m.j5.a1676.m12.s009" corresp="#o.j5.a1676.m12.s009">Et ensuite les vêpres du jour, avec l'antienne O Sapientia, comme à l'ordinaire.</s></p>
+<p><s xml:id="m.j5.a1676.m12.s010" corresp="#o.j5.a1676.m12.s010">Le mercredi 16 [ms. mardi corrigé en mercredi], après tierce, on chanta laudes, la messe, puis l'enterrement, que fit M. de Sacy accompagné de M. de Sainte-Marthe et de M. de Tillemont, et en surplis MM. Bourgeois, Thiboust, de Boisbuisson, Borel, Feydeau, Constant et Rutdens.</s>
+<s xml:id="m.j5.a1676.m12.s011" corresp="#o.j5.a1676.m12.s011">Ils avaient tous des dominos, et il faisait un froid si extraordinaire que la terre était gelée sur plus d'un grand pied ; il fallut faire du feu dans l'allée du cimetière pour tempérer un peu la grande froidure.</s>
+<pb n="218r"/></p>
+<p><s xml:id="m.j5.a1676.m12.s012" corresp="#o.j5.a1676.m12.s012">Le lundi 28, en allant à tierce, on appela la communauté pour faire les prières auprès de ma sœur Lancelot, que l'on pensait entrer en agonie.</s>
+<s xml:id="m.j5.a1676.m12.s013" corresp="#o.j5.a1676.m12.s013">Après que M. de Sainte-Marthe les eut achevées, tout le monde se retira, voyant bien qu'elle durerait encore.</s></p>
+<p><s xml:id="m.j5.a1676.m12.s014" corresp="#o.j5.a1676.m12.s014">Le mardi 29, presque à la même heure, car on ne faisait que commencer tierce, elle entra tout à fait en agonie, où elle demeura jusqu'à midi et quart.</s>
+<s xml:id="m.j5.a1676.m12.s015" corresp="#o.j5.a1676.m12.s015">Les sœurs qui ne chantaient point furent appelées dès cette heure avec M. de Sainte-Marthe, qui dit les recommandations de l'âme, l'oraison de Notre-Seigneur au jardin, la Passion, divers psaumes et plusieurs autres prières.</s>
+<s xml:id="m.j5.a1676.m12.s016" corresp="#o.j5.a1676.m12.s016">Après la messe, celles qui étaient au chœur se rendirent à la chambre de la mourante, où elles restèrent jusqu'à un quart d'heure avant midi, qu'elles allèrent dire sexte.</s>
+<s xml:id="m.j5.a1676.m12.s017" corresp="#o.j5.a1676.m12.s017">Après quoi, comme on entrait au réfectoire, on vint rappeler une dernière fois pour cette fille, qui expira aussitôt après.</s></p>
+<p><s xml:id="m.j5.a1676.m12.s018" corresp="#o.j5.a1676.m12.s018">Après vêpres, que l'on sonna à trois heures, on dit les vêpres et trois nocturnes [des morts] sans chanter.</s></p>
+<p><s xml:id="m.j5.a1676.m12.s019" corresp="#o.j5.a1676.m12.s019">Le mercredi 30, après tierce, M. de Sainte-Marthe fit le convoi ; les postulantes converses portèrent la défunte, qui était dans une bière, ensevelie comme une séculière.</s>
+<s xml:id="m.j5.a1676.m12.s020" corresp="#o.j5.a1676.m12.s020">Après le convoi, on chanta laudes et la messe, puis l'enterrement avec le grand Libera et le De profundis, et rien davantage.</s>
+<s xml:id="m.j5.a1676.m12.s021" corresp="#o.j5.a1676.m12.s021">Huit ecclésiastiques y assistèrent, outre M. de Sainte-Marthe, qui officiait, et M. de Tillemont, qui servait seul de diacre et de sous-diacre.</s>
+<s xml:id="m.j5.a1676.m12.s022" corresp="#o.j5.a1676.m12.s022">Ces ecclésiastiques étaient MM. 1. Bourgeois, 2. Thiboust, 3. Borel, 4. de Boisbuisson, 5. Feydeau, 6. Flambart, 7. Constant et [8.] Rutdens.</s></p>
+<p><s xml:id="m.j5.a1676.m12.s023" corresp="#o.j5.a1676.m12.s023">La défunte fut mise dans le cloître, auprès des anciennes tombes, à cause de la grande gelée et de la neige, qui avait commencé le lendemain de l'enterrement de ma sœur Geneviève de Sainte-Thècle et dont il y avait un grand pied dans le cimetière.</s></p>
+<p><s xml:id="m.j5.a1676.m12.s024" corresp="#o.j5.a1676.m12.s024">On n'a fait ni trentain ni aumône pour cette fille.</s>
+<pb n="218v"/></p>
+<p><s xml:id="m.j5.a1676.m12.s025" corresp="#o.j5.a1676.m12.s025">Le jeudi 31, après none, M. Bourgeois donna les saints sacrements à François Chanu, notre meunier, qui était tombé malade le mardi précédent d'une forte fièvre avec un érysipèle sur la poitrine.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

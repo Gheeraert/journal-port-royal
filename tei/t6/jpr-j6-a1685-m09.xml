@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1685.m09">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : septembre 1685 : obit de M. d'Andilly (fol. 242r–242r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1685.m09">
+<pb n="242r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f527.item"/>
+<head><s xml:id="o.j6.a1685.m09.s001"><lb n="1"/>Septembre</s></head>
+<p><s xml:id="o.j6.a1685.m09.s002"><lb n="2"/>Le Jeudy 27.e apres l'Adoration on dit Vespres et vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts sans chanter pour l'obit de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> D'Andilly</s></p>
+<p><s xml:id="o.j6.a1685.m09.s003"><lb n="3"/>Le Vendredy 28. apres tierces Laudes &amp; la Messe aussi sans chanter.</s>
+<s xml:id="o.j6.a1685.m09.s004">On chanta seulement <foreign xml:lang="la" rend="underline">Libera</foreign> sur la sepulture ou il n'y auoit point de representa<supplied reason="reliure">tion</supplied></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1685.m09">
+<pb n="242r"/>
+<head><s xml:id="m.j6.a1685.m09.s001" corresp="#o.j6.a1685.m09.s001">Septembre.</s></head>
+<p><s xml:id="m.j6.a1685.m09.s002" corresp="#o.j6.a1685.m09.s002">Le jeudi 27, après l'adoration, on dit sans chanter les vêpres et un nocturne des morts pour l'obit de M. d'Andilly.</s></p>
+<p><s xml:id="m.j6.a1685.m09.s003" corresp="#o.j6.a1685.m09.s003">Le vendredi 28, après tierce, laudes et la messe, aussi sans chanter.</s>
+<s xml:id="m.j6.a1685.m09.s004" corresp="#o.j6.a1685.m09.s004">On chanta seulement le Libera sur la sépulture, où il n'y avait point de représentation.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

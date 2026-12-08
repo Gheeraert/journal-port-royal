@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1676.m10">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : octobre 1676 (fol. 215r–216r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1676.m10">
+<pb n="215r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f431.item"/>
+<fw type="head" place="top-right">1676. Octobre</fw>
+<fw type="folio" place="top-right">215</fw>
+<head><s xml:id="o.j5.a1676.m10.s001"><lb n="1"/>Octobre</s></head>
+<p><s xml:id="o.j5.a1676.m10.s002"><lb n="2"/>Le Lundy 5.e On prit les voix pour Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe</s></p>
+<p><s xml:id="o.j5.a1676.m10.s003"><lb n="3"/>Le Mardy 6. <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Benoist arriva le soir, Mais comme il estoit fort las il ne put faire le lendemain l'ouverture de la visite.</s></p>
+<p><s xml:id="o.j5.a1676.m10.s004"><lb n="4"/>Le Jeudy 8.e Il dit la Messe d'apres <del rend="strikethrough">Sexte</del> <add place="above">Tierces</add> qui ne fut point chantée parce qu'on ne faisoit point du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement a cause de la Vigile de <choice><abbr>S.</abbr><expan>Saint</expan></choice> <del rend="strikethrough">Placide</del> Denis.</s>
+<s xml:id="o.j5.a1676.m10.s005">Apres la Messe il vint a la grille parler a la Communauté, &amp; tout le monde se retira au dehors.</s>
+<s xml:id="o.j5.a1676.m10.s006">Son exhortation finie il retourna a l'Autel pour faire la visite du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement selon la coutume,</s>
+<s xml:id="o.j5.a1676.m10.s007">On sonna nostre petite cloche com<supplied reason="reliure">me</supplied> pour l'Adoration, &amp; en mesme temps <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Sacristin alluma les Cierges,</s>
+<s xml:id="o.j5.a1676.m10.s008">Tout estant prest les Chantres commencerent <hi rend="underline"><foreign xml:lang="la" rend="underline">Tantum</foreign></hi>
+<lb n="5"/><hi rend="underline"><foreign xml:lang="la" rend="underline">ergo</foreign></hi> &amp;c Et apres le verset &amp; l'oraison <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Benoist donna la benediction avec le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement pendant que l'on chantoit <hi rend="underline"><foreign xml:lang="la" rend="underline">Benedicat nos</foreign></hi>.</s>
+<s xml:id="o.j5.a1676.m10.s009">A la fin duquel on chanta <hi rend="underline"><foreign xml:lang="la" rend="underline">Veni creator</foreign></hi> avec l'oraison du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Esprit, puis on se retira,</s>
+<s xml:id="o.j5.a1676.m10.s010">&amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist commenca le scrutin par Nostre Mere.</s></p>
+<p><s xml:id="o.j5.a1676.m10.s011"><lb n="6"/>Le Vendredy 16.e Apres Vespres on dit Vespres et un <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts sans chanter pour le trentin de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> d'Espinoy.</s></p>
+<p><s xml:id="o.j5.a1676.m10.s012"><lb n="7"/>Le Samedy 17. Apres tierces Laudes &amp; la Messe, avec la Prose &amp; le <hi rend="underline"><foreign xml:lang="la" rend="underline">libera</foreign></hi> pendant lequel <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy qui officioit &amp; <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Borel, Thiboust, Gerard &amp; Rutdens entrerent pour venir a la fosse du deffunt ou estoit la representation avec le poisle et quatre chandeliers</s></p>
+<p><s xml:id="o.j5.a1676.m10.s013"><lb n="8"/>Le Mardy 20.e Nostre Mere fit lire a l'Assemblée le Chapitre XVII. de la Regle qui traitte de l'obligation de dire le <choice><abbr>Ps.</abbr><expan>Pseautier</expan></choice> toutes les semaines,</s>
+<s xml:id="o.j5.a1676.m10.s014">En suitte duquel elle dit qu'ayant deja parlé plusieurs fois de la pensée que l'on avoit de mettre ce Chapitre de la Regle en pratique
+<pb n="215v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f432.item"/><fw type="head" place="top-right">1676. Octobre</fw><lb n="1"/>elle avoit cru que cette occasion de la visite estoit propre a <supplied reason="reliure">en</supplied> obtenir la permission parce que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist estant icy <supplied reason="reliure">pour</supplied> quelques jours il seroit facile de luy proposer et de luy faire agr<supplied reason="reliure">eer</supplied></s>
+<s xml:id="o.j5.a1676.m10.s015">que neantmoins elle n'avoit pas voulu luy en parler sans e<supplied reason="reliure">n</supplied> avoir auparavant <del rend="strikethrough"><gap reason="illisible"/></del> <add place="above">averti</add> la <choice><abbr>Com.té</abbr><expan>Communauté</expan></choice>, qu'il falloit que chacu<supplied reason="reliure">ne</supplied> recommanda cela a Dieu quelques jours durant, qu'elle donn<supplied reason="reliure">oit</supplied> pour le faire jusqu'au Samedy ou Lundy que l'on tireroit les <supplied reason="reliure">voix</supplied>.</s></p>
+<p><s xml:id="o.j5.a1676.m10.s016"><lb n="2"/>Elle ajouta qu'en mesme temps on feroit venir au Chapitre <supplied reason="reliure">Ma</supplied> <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marguerite Lucie pour estre interrogée selon la coutume, E<supplied reason="reliure">t que</supplied> pour Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Bertrand on jugeoit a propos de la differer.</s></p>
+<p><s xml:id="o.j5.a1676.m10.s017"><lb n="3"/>Le Jeudy 22.e que l'on faisoit la Commemoration du jour q<supplied reason="reliure">ue</supplied> l'on a pris l'habit du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist n'ayan<supplied reason="reliure">t</supplied> plus que trois ou quatre Soeurs a voir, et le temps estant ass<supplied reason="reliure">ez</supplied> beau, on crut le devoir prier de faire ce jour la visite de la Clos<supplied reason="reliure">ture</supplied> au moins ce qu'il pourroit ne pouvant <del rend="strikethrough">tout</del> faire tout a la fo<supplied reason="reliure">is</supplied> selon la coutume.</s>
+<s xml:id="o.j5.a1676.m10.s018">Il l'accepta craignant que le beau temps ne dura pas.</s>
+<s xml:id="o.j5.a1676.m10.s019">Il entra donc pour ce sujet a deux heures apres Midy, accompagné de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy et de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <del rend="strikethrough">le</del> Bourgeois, et fut receu <supplied reason="reliure">de</supplied> la Communauté a la porte des Sacremens en la maniere que les porte les Constitutions.</s>
+<s xml:id="o.j5.a1676.m10.s020">Apres le <hi rend="underline"><foreign xml:lang="la" rend="underline">Benedictus</foreign></hi> &amp; l'oraison il visitta les <choice><abbr>S.tes</abbr><expan>Saintes</expan></choice> Reliques pendant que l'on chantoit l'hymne <hi rend="underline"><foreign xml:lang="la" rend="underline">Devota Sanctorum fides</foreign></hi> &amp;c et une Oraison.</s>
+<s xml:id="o.j5.a1676.m10.s021">La <choice><abbr>Com.té</abbr><expan>Communauté</expan></choice> se reti<supplied reason="reliure">ra</supplied> en suitte pour aller dire None et il commenca a visiter les Con<supplied reason="reliure">fessionnaires</supplied> &amp; les grilles du Choeur, Puis la basse Cour, le Moulin, le four, les Chambres des Enfans tous les Jardins.</s>
+<s xml:id="o.j5.a1676.m10.s022">Ce qui dura quasi jusqu'a l'Adoration qu'il sortit remettant le reste a un autre jour.</s></p>
+<p><s xml:id="o.j5.a1676.m10.s023"><lb n="4"/>Le Vendredy 13.e Il acheva le matin le scrutin.</s></p>
+<p><s xml:id="o.j5.a1676.m10.s024"><lb n="5"/>Le Lundy 26.e A deux heures apres Midy Il entra accom<supplied reason="reliure">pagné</supplied>
+<pb n="216r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f433.item"/><fw type="head" place="top-right">1676. Octobre</fw><fw type="folio" place="top-right">216</fw><lb n="1"/>encore de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy et de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois pour acheuer le reste de la visite de la Maison.</s></p>
+<p><s xml:id="o.j5.a1676.m10.s025"><lb n="2"/>Le mesme jour a l'assemblée Nostre Mere parla a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marguerite Lucie.</s>
+<s xml:id="o.j5.a1676.m10.s026">Et elle dit en suitte a la Communauté que l'on ne tireroit point les voix pour le Psautier, parce que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist a qui elle en avoit parlé ne croyoit pas qu'il fut le temps de penser a ce changement, qu'il ne falloit pas laisser neantmoins de le beaucoup recommander a Dieu.</s></p>
+<p><s xml:id="o.j5.a1676.m10.s027"><lb n="3"/>Le Mecredy 28.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist fit professe Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe son oncle la prescha, &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Tillemont furent Diacre &amp; Soudiacre.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1676.m10">
+<pb n="215r"/>
+<head><s xml:id="m.j5.a1676.m10.s001" corresp="#o.j5.a1676.m10.s001">Octobre.</s></head>
+<p><s xml:id="m.j5.a1676.m10.s002" corresp="#o.j5.a1676.m10.s002">Le lundi 5, on prit les voix pour ma sœur de Sainte-Marthe.</s></p>
+<p><s xml:id="m.j5.a1676.m10.s003" corresp="#o.j5.a1676.m10.s003">Le mardi 6, M. de Saint-Benoît arriva le soir ; mais comme il était fort las, il ne put faire le lendemain l'ouverture de la visite.</s></p>
+<p><s xml:id="m.j5.a1676.m10.s004" corresp="#o.j5.a1676.m10.s004">Le jeudi 8, il dit la messe d'après Tierce, qui ne fut pas chantée, parce qu'on ne faisait pas l'office du saint sacrement à cause de la vigile de saint Denis.</s>
+<s xml:id="m.j5.a1676.m10.s005" corresp="#o.j5.a1676.m10.s005">Après la messe, il vint à la grille parler à la communauté, et tout le monde se retira au-dehors.</s>
+<s xml:id="m.j5.a1676.m10.s006" corresp="#o.j5.a1676.m10.s006">Son exhortation finie, il retourna à l'autel pour faire la visite du saint sacrement selon la coutume.</s>
+<s xml:id="m.j5.a1676.m10.s007" corresp="#o.j5.a1676.m10.s007">On sonna notre petite cloche comme pour l'adoration, et en même temps M. le sacristain alluma les cierges.</s>
+<s xml:id="m.j5.a1676.m10.s008" corresp="#o.j5.a1676.m10.s008">Tout étant prêt, les chantres commencèrent le Tantum ergo, etc., et après le verset et l'oraison, M. de Saint-Benoît donna la bénédiction avec le saint sacrement pendant qu'on chantait Benedicat nos.</s>
+<s xml:id="m.j5.a1676.m10.s009" corresp="#o.j5.a1676.m10.s009">À la fin, on chanta le Veni Creator avec l'oraison du Saint-Esprit, puis on se retira.</s>
+<s xml:id="m.j5.a1676.m10.s010" corresp="#o.j5.a1676.m10.s010">Et M. de Saint-Benoît commença le scrutin par notre Mère.</s></p>
+<p><s xml:id="m.j5.a1676.m10.s011" corresp="#o.j5.a1676.m10.s011">Le vendredi 16, après Vêpres, on dit sans chanter les Vêpres et un nocturne des morts pour le trentain de M. d'Espinoy.</s></p>
+<p><s xml:id="m.j5.a1676.m10.s012" corresp="#o.j5.a1676.m10.s012">Le samedi 17, après Tierce, Laudes et la messe avec la prose, et le Libera, pendant lequel M. de Sacy, qui officiait, et MM. Borel, Thiboust, Gérard et Rutdens entrèrent pour venir à la fosse du défunt, où étaient la représentation avec le poêle et quatre chandeliers.</s></p>
+<p><s xml:id="m.j5.a1676.m10.s013" corresp="#o.j5.a1676.m10.s013">Le mardi 20, notre Mère fit lire à l'assemblée le chapitre XVII de la Règle, qui traite de l'obligation de dire le psautier chaque semaine.</s>
+<pb n="215v"/><s xml:id="m.j5.a1676.m10.s014" corresp="#o.j5.a1676.m10.s014">À la suite de quoi elle dit qu'ayant déjà parlé plusieurs fois du dessein que l'on avait de mettre ce chapitre de la Règle en pratique, elle avait cru que l'occasion de la visite était propre à en obtenir la permission, parce que M. de Saint-Benoît, étant ici pour quelques jours, il serait facile de le lui proposer et de le lui faire agréer.</s>
+<s xml:id="m.j5.a1676.m10.s015" corresp="#o.j5.a1676.m10.s015">Que néanmoins elle n'avait pas voulu lui en parler sans en avoir d'abord averti la communauté ; qu'il fallait que chacune recommandât cela à Dieu pendant quelques jours, qu'elle donnait pour le faire jusqu'au samedi ou au lundi, où l'on recueillerait les voix.</s></p>
+<p><s xml:id="m.j5.a1676.m10.s016" corresp="#o.j5.a1676.m10.s016">Elle ajouta qu'en même temps on ferait venir au chapitre ma sœur Marguerite-Lucie pour être interrogée selon la coutume, et que pour ma sœur Bertrand on jugeait à propos de différer.</s></p>
+<p><s xml:id="m.j5.a1676.m10.s017" corresp="#o.j5.a1676.m10.s017">Le jeudi 22, où l'on faisait la commémoration du jour où l'on a pris l'habit du Saint-Sacrement, M. de Saint-Benoît n'ayant plus que trois ou quatre sœurs à voir, et le temps étant assez beau, on crut devoir le prier de faire ce jour-là la visite de la clôture, au moins ce qu'il pourrait, ne pouvant tout faire à la fois selon la coutume.</s>
+<s xml:id="m.j5.a1676.m10.s018" corresp="#o.j5.a1676.m10.s018">Il accepta, craignant que le beau temps ne durât pas.</s>
+<s xml:id="m.j5.a1676.m10.s019" corresp="#o.j5.a1676.m10.s019">Il entra donc à cet effet à deux heures après midi, accompagné de M. de Sacy et de M. Bourgeois, et fut reçu par la communauté à la porte des sacrements de la manière que prescrivent les Constitutions.</s>
+<s xml:id="m.j5.a1676.m10.s020" corresp="#o.j5.a1676.m10.s020">Après le Benedictus et l'oraison, il visita les saintes reliques pendant qu'on chantait l'hymne Devota Sanctorum fides, etc., et une oraison.</s>
+<s xml:id="m.j5.a1676.m10.s021" corresp="#o.j5.a1676.m10.s021">La communauté se retira ensuite pour aller dire None, et il commença à visiter les confessionnaux et les grilles du chœur, puis la basse-cour, le moulin, le four, les chambres des enfants et tous les jardins.</s>
+<s xml:id="m.j5.a1676.m10.s022" corresp="#o.j5.a1676.m10.s022">Ce qui dura presque jusqu'à l'adoration, où il sortit, remettant le reste à un autre jour.</s></p>
+<p><s xml:id="m.j5.a1676.m10.s023" corresp="#o.j5.a1676.m10.s023">Le vendredi 23 [ms. 13], il acheva le matin le scrutin.</s></p>
+<p><pb n="216r"/><s xml:id="m.j5.a1676.m10.s024" corresp="#o.j5.a1676.m10.s024">Le lundi 26, à deux heures après midi, il entra, accompagné encore de M. de Sacy et de M. Bourgeois, pour achever le reste de la visite de la maison.</s></p>
+<p><s xml:id="m.j5.a1676.m10.s025" corresp="#o.j5.a1676.m10.s025">Le même jour, à l'assemblée, notre Mère parla à ma sœur Marguerite-Lucie.</s>
+<s xml:id="m.j5.a1676.m10.s026" corresp="#o.j5.a1676.m10.s026">Et elle dit ensuite à la communauté que l'on ne recueillerait point les voix pour le psautier, parce que M. de Saint-Benoît, à qui elle en avait parlé, ne croyait pas qu'il fût temps de penser à ce changement ; qu'il ne fallait pas néanmoins laisser de le recommander instamment à Dieu.</s></p>
+<p><s xml:id="m.j5.a1676.m10.s027" corresp="#o.j5.a1676.m10.s027">Le mercredi 28, M. de Saint-Benoît fit professe ma sœur de Sainte-Marthe ; M. de Sainte-Marthe, son oncle, prêcha, et M. de Sacy et M. de Tillemont furent diacre et sous-diacre.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

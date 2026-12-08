@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1669.m01">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : janvier 1669 (fol. 6r–6v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1669.m01">
+<pb n="6r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f15.item"/>
+<fw type="folio" place="top-right">6</fw>
+<head><s xml:id="o.j5.a1669.m01.s001"><lb n="1"/>Journal de l'Année 1669.</s></head>
+<head><s xml:id="o.j5.a1669.m01.s002"><lb n="2"/>Janvier</s></head>
+<p><s xml:id="o.j5.a1669.m01.s003"><lb n="3"/>Le Mardy premier jour de l'Année l'on nous apprit la mort de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<lb n="4"/>de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Gilles qui n'avoit esté malade que depuis la veille de Noel
+<lb n="5"/>jusqu'au 30.e Decembre.</s></p>
+<p><s xml:id="o.j5.a1669.m01.s004"><lb n="6"/>Le Jeudy 3.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire partit pour aller à Paris où il fut voir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<lb n="7"/>l'<choice><abbr>Arch.</abbr><expan>Archevêque</expan></choice> à qui il fit ses complimens &amp; ceux de la Maison.</s>
+<s xml:id="o.j5.a1669.m01.s005">Et comme il luy
+<lb n="8"/>temoigna que nous luy souhaittions toutes une bonne année Il luy repondit
+<lb n="9"/>qu'il prioit Dieu de nous la donner telle.</s>
+<s xml:id="o.j5.a1669.m01.s006">Ensuitte <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire luy demanda
+<lb n="10"/>s'il n'y avoit rien de nouveau touchant les affaires, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archevêque</expan></choice> luy dit que
+<lb n="11"/>non, que tout le monde estoit dans l'attente du Courier et que chacun
+<lb n="12"/>esperoit bien de son costé.</s>
+<s xml:id="o.j5.a1669.m01.s007"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire luy demanda encore s'il ne nous
+<lb n="13"/>feroit point sentir des effets de sa bonté dans ce commencement d'année.</s>
+<s xml:id="o.j5.a1669.m01.s008"><lb n="14"/>Il luy dit qu'il ne pouvoit que faire jusqu'à ce que le Courier fut revenu de Rome,
+<lb n="15"/>que l'on verroit alors comment le pape parleroit et qu'en attendant il luy
+<lb n="16"/>fit ses recommandations et nous dit de bien prier Dieu afin que les choses
+<lb n="17"/>tournassent d'une maniere que tout le monde fut en repos et content.</s></p>
+<p><s xml:id="o.j5.a1669.m01.s009"><lb n="18"/><note place="margin">pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Gilles</note> Le Vendredy 4.e Apres Vespres nous chantasmes Vespres, les 3. Nocturnes
+<lb n="19"/>des Morts avec les Reponds pour feu <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Gilles.</s></p>
+<p><s xml:id="o.j5.a1669.m01.s010"><lb n="20"/>Le Samedy 5. Apres Tierce Laudes des Morts &amp; apres la Messe basse
+<lb n="21"/>de <foreign xml:lang="la" rend="underline">Requiem</foreign> la Prose <hi rend="underline"><foreign xml:lang="la" rend="underline">Dies iræ &amp;c</foreign></hi> &amp; le <hi rend="underline"><foreign xml:lang="la" rend="underline">Clementissime</foreign></hi> des <choice><abbr>Enterrem.ts</abbr><expan>Enterremens</expan></choice></s>
+<s xml:id="o.j5.a1669.m01.s011"><lb n="22"/>En suitte dequoy nous dismes les 7. pseaumes prosternées &amp; à voix
+<lb n="23"/>basse comme nous avons accoustumé de le faire pour toutes nos Sœurs.</s></p>
+<p><s xml:id="o.j5.a1669.m01.s012"><lb n="24"/>Le Mardy 15.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire fut à Paris voir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Meaux qui
+<lb n="25"/>venoit d'arriver de son Diocese lequel luy conseilla d'aller chez <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<lb n="26"/>l'<choice><abbr>Arch.</abbr><expan>Archevêque</expan></choice> pour sçavoir en quelle disposition il estoit sur nos affaires
+<pb n="6v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f16.item"/><fw type="head" place="top-right">1669 Janvier</fw><lb n="1"/></s>
+<s xml:id="o.j5.a1669.m01.s013">Il y fut le lendemain, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Paris luy dit encore qu'il n'y avoit rien de
+<lb n="2"/>nouveau et que l'on attendoit toujours le Courier.</s>
+<s xml:id="o.j5.a1669.m01.s014"><del rend="strikethrough">Il luy parla en sui</del> <add place="above">Et</add>
+<lb n="3"/><add place="above">luy parla</add> de diverses choses, à quoy il ajousta qu'il venoit de la Cour où il avoit veu
+<lb n="4"/>un Gentilhomme de grande qualité dans la <choice><abbr>Chamb.</abbr><expan>Chambre</expan></choice> du Roy qui luy
+<lb n="5"/>avoit dit pour certain que la proposition que l'on avoit faitte pour
+<lb n="6"/>l'echange du Lys avec <choice><abbr>P.R.</abbr><expan>Port-Royal</expan></choice> n'estoit qu'une feinte et que l'on avoit dess<supplied reason="reliure">ein</supplied>
+<lb n="7"/>de revenir contre.</s>
+<s xml:id="o.j5.a1669.m01.s015"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <choice><abbr>Hil.</abbr><expan>Hilaire</expan></choice> l'asseura fort que l'on avoit proposé cet
+<lb n="8"/>expedient fort sincerement et sans aucune veue de retour à Paris, Il
+<lb n="9"/>luy dit que la personne qui luy avoit dit cela en estoit mieux inform<supplied reason="reliure">ée</supplied>
+<lb n="10"/>que luy.</s>
+<s xml:id="o.j5.a1669.m01.s016"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <choice><abbr>Hil.</abbr><expan>Hilaire</expan></choice> repliqua que personne ne le pouvoit estre mieux
+<lb n="11"/>que luy puisqu'il l'estoit par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Meaux qui estoit un prelat tres sinc<supplied reason="reliure">ere</supplied>
+<lb n="12"/>et son amy et aussy par des personnes d'honneur dont il connoissoit
+<lb n="13"/>l'integrité et avec qui <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Meaux en avoit conferé.</s>
+<s xml:id="o.j5.a1669.m01.s017">Et de plus qu'il
+<lb n="14"/>l'estoit par les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> mesme de <choice><abbr>P.R.</abbr><expan>Port-Royal</expan></choice></s>
+<s xml:id="o.j5.a1669.m01.s018">Qu'il pouvoit l'asseurer que toutes ces
+<lb n="15"/>personnes l'avoient proposé de bonne foy pour trouver un moyen de sortir
+<lb n="16"/>d'affaires.</s>
+<s xml:id="o.j5.a1669.m01.s019">Mais que pour luy il luy avouoit qu'il avoit bien de la joye
+<lb n="17"/>de ce que <del rend="strikethrough">cela</del> ce dessein n'avoit pas reussy dans le temps qu'on l'avoit
+<lb n="18"/>proposé parce qu'il auroit eu bien de la douleur de nous voir sortir
+<lb n="19"/>de son Diocese et qu'il ne doutoit pas que ce ne fut à luy mesme
+<lb n="20"/>quelque jour toute sa consolation de n'y avoir pas consenty.</s>
+<s xml:id="o.j5.a1669.m01.s020"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<lb n="21"/>l'<choice><abbr>Arch.</abbr><expan>Archevêque</expan></choice> repondit à cela qu'il ne falloit plus penser à translat<supplied reason="reliure">ion</supplied>.</s></p>
+<p><s xml:id="o.j5.a1669.m01.s021"><lb n="22"/>En suite <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <choice><abbr>Hil.</abbr><expan>Hilaire</expan></choice> fut chez <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Meaux à qui il <del rend="strikethrough">il</del> rapporta c<supplied reason="reliure">et</supplied>
+<lb n="23"/>entretien et qui luy dit qu'il falloit avoir patience et que l'on esp<supplied reason="reliure">eroit</supplied>
+<lb n="24"/>bien, que les dernieres nouvelles que l'on avoit receues estoient fort
+<lb n="25"/>bonnes et que l'on voyoit bien par la disposition de la Cour de Rome
+<lb n="26"/>qu'elle vouloit que tout cela finit.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1669.m01">
+<pb n="6r"/>
+<head><s xml:id="m.j5.a1669.m01.s001" corresp="#o.j5.a1669.m01.s001">Journal de l'année 1669.</s></head>
+<head><s xml:id="m.j5.a1669.m01.s002" corresp="#o.j5.a1669.m01.s002">Janvier.</s></head>
+<p><s xml:id="m.j5.a1669.m01.s003" corresp="#o.j5.a1669.m01.s003">Le mardi, premier jour de l'année, l'on nous apprit la mort de Monsieur de Saint-Gilles, qui n'avait été malade que depuis la veille de Noël jusqu'au 30 décembre.</s></p>
+<p><s xml:id="m.j5.a1669.m01.s004" corresp="#o.j5.a1669.m01.s004">Le jeudi trois, Monsieur Hilaire partit pour aller à Paris, où il alla voir Monsieur l'Archevêque, à qui il fit ses compliments et ceux de la maison.</s>
+<s xml:id="m.j5.a1669.m01.s005" corresp="#o.j5.a1669.m01.s005">Et comme il lui témoigna que nous lui souhaitions toutes une bonne année, il lui répondit qu'il priait Dieu de nous la donner telle.</s>
+<s xml:id="m.j5.a1669.m01.s006" corresp="#o.j5.a1669.m01.s006">Ensuite Monsieur Hilaire lui demanda s'il n'y avait rien de nouveau touchant les affaires ; Monsieur l'Archevêque lui dit que non, que tout le monde était dans l'attente du courrier et que chacun espérait bien de son côté.</s>
+<s xml:id="m.j5.a1669.m01.s007" corresp="#o.j5.a1669.m01.s007">Monsieur Hilaire lui demanda encore s'il ne nous ferait point sentir les effets de sa bonté en ce commencement d'année.</s>
+<s xml:id="m.j5.a1669.m01.s008" corresp="#o.j5.a1669.m01.s008">Il lui dit qu'il n'y pouvait rien faire jusqu'à ce que le courrier fût revenu de Rome, que l'on verrait alors comment le pape parlerait, et, en attendant, il le chargea de ses recommandations et nous fit dire de bien prier Dieu, afin que les choses tournassent de manière que tout le monde fût en repos et content.</s></p>
+<p><s xml:id="m.j5.a1669.m01.s009" corresp="#o.j5.a1669.m01.s009">Le vendredi quatre, après vêpres, nous chantâmes les vêpres et les trois nocturnes des morts avec les répons pour feu Monsieur de Saint-Gilles.</s></p>
+<p><s xml:id="m.j5.a1669.m01.s010" corresp="#o.j5.a1669.m01.s010">Le samedi cinq, après tierce, les laudes des morts, et après la messe basse de Requiem, la prose Dies iræ, etc., et le Clementissime des enterrements.</s>
+<s xml:id="m.j5.a1669.m01.s011" corresp="#o.j5.a1669.m01.s011">Ensuite de quoi nous dîmes les sept psaumes, prosternées et à voix basse, comme nous avons accoutumé de le faire pour toutes nos sœurs.</s></p>
+<p><pb n="6v"/><s xml:id="m.j5.a1669.m01.s012" corresp="#o.j5.a1669.m01.s012">Le mardi quinze, Monsieur Hilaire alla à Paris voir Monsieur de Meaux, qui venait d'arriver de son diocèse, lequel lui conseilla d'aller chez Monsieur l'Archevêque pour savoir en quelle disposition il était sur nos affaires.</s>
+<s xml:id="m.j5.a1669.m01.s013" corresp="#o.j5.a1669.m01.s013">Il y alla le lendemain ; Monsieur de Paris lui dit encore qu'il n'y avait rien de nouveau et que l'on attendait toujours le courrier.</s>
+<s xml:id="m.j5.a1669.m01.s014" corresp="#o.j5.a1669.m01.s014">Et il lui parla de diverses choses, à quoi il ajouta qu'il venait de la cour, où il avait vu dans la chambre du roi un gentilhomme de grande qualité, qui lui avait dit pour certain que la proposition que l'on avait faite pour l'échange du Lys avec Port-Royal n'était qu'une feinte, et que l'on avait dessein de revenir dessus.</s>
+<s xml:id="m.j5.a1669.m01.s015" corresp="#o.j5.a1669.m01.s015">Monsieur Hilaire l'assura fort que l'on avait proposé cet expédient très sincèrement et sans aucune vue de retour à Paris ; il lui dit que la personne qui lui avait dit cela en était mieux informée que lui.</s>
+<s xml:id="m.j5.a1669.m01.s016" corresp="#o.j5.a1669.m01.s016">Monsieur Hilaire répliqua que personne ne pouvait l'être mieux que lui, puisqu'il l'était par Monsieur de Meaux, qui était un prélat très sincère et son ami, et aussi par des personnes d'honneur dont il connaissait l'intégrité et avec qui Monsieur de Meaux en avait conféré.</s>
+<s xml:id="m.j5.a1669.m01.s017" corresp="#o.j5.a1669.m01.s017">Et de plus, qu'il l'était par les religieuses mêmes de Port-Royal.</s>
+<s xml:id="m.j5.a1669.m01.s018" corresp="#o.j5.a1669.m01.s018">Il pouvait l'assurer que toutes ces personnes l'avaient proposé de bonne foi pour trouver un moyen de sortir d'affaire.</s>
+<s xml:id="m.j5.a1669.m01.s019" corresp="#o.j5.a1669.m01.s019">Mais pour lui, il lui avouait qu'il avait bien de la joie de ce que ce dessein n'avait pas réussi dans le temps qu'on l'avait proposé, parce qu'il aurait eu bien de la douleur de nous voir sortir de son diocèse, et il ne doutait pas que ce ne fût un jour toute sa consolation à lui-même de n'y avoir pas consenti.</s>
+<s xml:id="m.j5.a1669.m01.s020" corresp="#o.j5.a1669.m01.s020">Monsieur l'Archevêque répondit à cela qu'il ne fallait plus penser à la translation.</s></p>
+<p><s xml:id="m.j5.a1669.m01.s021" corresp="#o.j5.a1669.m01.s021">Ensuite Monsieur Hilaire alla chez Monsieur de Meaux, à qui il rapporta cet entretien, et qui lui dit qu'il fallait avoir patience et que l'on espérait bien ; que les dernières nouvelles que l'on avait reçues étaient fort bonnes et que l'on voyait bien, par la disposition de la cour de Rome, qu'elle voulait que tout cela finît.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

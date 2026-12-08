@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1682.m04p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : avril–mai 1682 : lettre de M. Le Tourneux (3 avril) ; lettres de Mme de Fontpertuis (8 avril et 15 mai) (fol. 159r–167v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1682.m04p">
+<pb n="159r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f357.item"/>
+<fw type="head" place="top-right">M. le Tourneux. Confesseur. Trois R.ses de Liesse en deuant sortir pour venir a P.R.</fw>
+<fw type="head" place="top-right">3. auril 1682.</fw>
+<fw type="folio" place="top-right">159</fw>
+<p><s xml:id="o.j6.a1682.m04p.s001"><lb n="1"/>Je parlay hier a <choice><abbr>Monseig.r</abbr><expan>Monseigneur</expan></choice> l'<choice><abbr>Archeuesq.</abbr><expan>Archeuesque</expan></choice>, Ma Reuerende Mere, et parce qu'il estoit fort tard, nous n'eusmes pas le temps de parler de vos affaires.</s>
+<s xml:id="o.j6.a1682.m04p.s002">Il ne m'en dit rien, mais en partant je luy demanday ce qu'il seroit de vous pendant <choice><abbr>q.</abbr><expan>que</expan></choice> je serois ailleurs, et par vn mot qu'il me repondit, il me parut <choice><abbr>q.</abbr><expan>qu'</expan></choice>il s'en rapporteroit a moy en partie pour vostre confesseur.</s>
+<s xml:id="o.j6.a1682.m04p.s003">Il estoit temps qu'il disnast, ce qui me fit luy dire <choice><abbr>q.</abbr><expan>que</expan></choice> je luy demanderois encore vne demi heure d'audience pour cela <choice><abbr>quelq.</abbr><expan>quelque</expan></choice> autre jour; il me la promit, et ce sera quand je voudray; mais je pourray bien vous voir auparauant.</s>
+<s xml:id="o.j6.a1682.m04p.s004">Car je luy parlay de Liesse, et je taschay de detourner la dispersion dont je les voyois menacées.</s>
+<s xml:id="o.j6.a1682.m04p.s005">Le fruit de ma negociation fut de vous en donner trois si vous y consentez qui seront la mere du Pile, ma soeur <unclear>Cathaux</unclear> et la soeur des defuntes Soeurs Marcelline et Darie.</s>
+<s xml:id="o.j6.a1682.m04p.s006">J'ay creu <choice><abbr>q.</abbr><expan>que</expan></choice> ces 2 dernieres vous seroient agreables, et <choice><abbr>q.</abbr><expan>que</expan></choice> vous receurez l'autre auec charité, comme celle qui est le plus en butte, qui
+<pb n="159v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f358.item"/><lb n="1"/>souhaitte le plus, et qui a le plus de besoin d'vne telle retraite.</s>
+<s xml:id="o.j6.a1682.m04p.s007">Repondez moy donc s'il vous plaist et <choice><abbr>q.</abbr><expan>que</expan></choice> j'aye demain vostre reponse, afin <choice><abbr>q.</abbr><expan>que</expan></choice> s'il est possible j'acheue cette bonne oeuure auant mon depart.</s>
+<s xml:id="o.j6.a1682.m04p.s008">Proposez la chose a vos Soeurs, et en mesme temps recommandez le secret.</s>
+<s xml:id="o.j6.a1682.m04p.s009">Mardy si les choses reussissent comme je l'espere, je vous meneray peut estre moy mesme la nouuelle colonie.</s>
+<s xml:id="o.j6.a1682.m04p.s010">Recommandez moy bien aux prieres de vos Soeurs, s'il vous plaist, et assurez les <choice><abbr>q.</abbr><expan>que</expan></choice> je ne les abandonneray pas tant qu'elles seront orfelines, et <choice><abbr>q.</abbr><expan>que</expan></choice> je pourray les assister.</s>
+<s xml:id="o.j6.a1682.m04p.s011">Je vous prie de dire a <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertus <choice><abbr>q.</abbr><expan>que</expan></choice> j'ay encore fait ses remerciemens, et de luy presenter mes respects.</s>
+<s xml:id="o.j6.a1682.m04p.s012"><choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> l'<choice><abbr>Archeu.</abbr><expan>Archeuesque</expan></choice> me demanda encore si Monsieur de Sacy n'auoit point confessé de religieuses en son dernier voyage.</s>
+<s xml:id="o.j6.a1682.m04p.s013">Je me recommande instamment aux prieres de la mere Prieure et aux vostres, et je suis Ma Reuerende Mere, tout a vous.</s></p>
+<p><s xml:id="o.j6.a1682.m04p.s014"><lb n="2"/>Ce 3 Auril matin 1682.</s>
+<pb n="160r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f359.item"/><fw type="folio" place="top-right">160</fw></p>
+<p><s xml:id="o.j6.a1682.m04p.s015"><lb n="1"/>A la Reuerende Mere</s></p>
+<p><s xml:id="o.j6.a1682.m04p.s016"><lb n="2"/>La Reuerende Mere Abbesse A Port royal des champs</s>
+<pb n="160v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f360.item"/><pb n="163r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f365.item"/><fw type="head" place="top-right">Ce 15 may au soir</fw><fw type="folio" place="top-right">163</fw></p>
+<p><s xml:id="o.j6.a1682.m04p.s017"><lb n="1"/>Pardonnez moy Ma chere Mere s'il <supplied reason="reliure">n</supplied>e se trouue ny sens ny raison dans ce <supplied reason="reliure">q</supplied>ue j'escriray car quel moyen de n'estre pas <supplied reason="reliure">t</supplied>roublée &amp; quelle douleur pour moy d'auoir <supplied reason="reliure">a</supplied> vous mander de si tristes nouuelles</s>
+<s xml:id="o.j6.a1682.m04p.s018">helas j'ay toujours ce malheur la ce me <supplied reason="reliure">s</supplied>emble</s>
+<s xml:id="o.j6.a1682.m04p.s019">mais pour le faire auec quelque ordre je commenceray par vous dire que j'eus hier auis qu'on jugeroit aujourd'huy quatre ou cinq des prisonniers,</s>
+<s xml:id="o.j6.a1682.m04p.s020">de la il estoit <supplied reason="reliure">a</supplied>isé de conclure qu'ils seroient transferez &amp; vn homme de <choice><abbr>n.re</abbr><expan>nostre</expan></choice> connoissance estant <supplied reason="reliure">a</supplied>llé a six heures du matin au chatellet il a appris qu'ils y estoient &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de La Reynie des cinq heures,</s>
+<s xml:id="o.j6.a1682.m04p.s021">il y est demeuré auec bien du peuple &amp; sans paroistre interuenu jusques a dix &amp; pendant tout ce temps on les faisoit <del rend="strikethrough">attendre</del> <add place="above">entrer</add> l'vn apres l'autre &amp; sans qu'ils se voyent veus dans la chambre criminelle, ou <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourdin &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Du Bois ont parlé dit on admirablement, <supplied reason="reliure">de</supplied>mandé leur renuoy deuant des juges Ecclesiastiques &amp;c</s>
+<pb n="163v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f366.item"/></p>
+<p><s xml:id="o.j6.a1682.m04p.s022"><lb n="1"/>Il faut estre chanoine Regulier pour gouuerner nostre Curé &amp; <choice><abbr>c.e</abbr><expan>comme</expan></choice> <choice><abbr>v.s</abbr><expan>vous</expan></choice> verrez ailleurs Ma tres chere Mere <choice><abbr>n.s</abbr><expan>nous</expan></choice> auons tout sujet de contentement la dessus.</s>
+<s xml:id="o.j6.a1682.m04p.s023">ce nom ne <choice><abbr>v.s</abbr><expan>vous</expan></choice> doit pas estre inconnu car il est souuent repeté dans <del rend="strikethrough"><gap reason="illisible"/></del> dans la verité</s>
+<s xml:id="o.j6.a1682.m04p.s024">c'est parce qu'il est vn peu trop honneste homme que <choice><abbr>n.s</abbr><expan>nous</expan></choice> l'auons,</s>
+<s xml:id="o.j6.a1682.m04p.s025">pour le consoler vn peu je luy ay promis <add place="above">de luy chercher</add> vn bon Vicaire &amp; on a bien fait rire ce matin <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> d'Orleans en luy rapportant que j'auois promis de luy en trouuer vn doré sur tranche</s>
+<s xml:id="o.j6.a1682.m04p.s026">mais scauez <choice><abbr>v.s</abbr><expan>vous</expan></choice> Ma chere Mere la pensée qui m'est venue sur ce que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Lambert m'a asseuré qu'il quittoit &amp; qu'il n'auoit encore aucune veue ce seroit de le donner a ce bon pere,</s>
+<s xml:id="o.j6.a1682.m04p.s027">je croy qu'il ne s'y deplairoit pas qu'il trouueroit beaucoup de douceur auec luy &amp; qu'il seroit vtile a bien des gens</s>
+<s xml:id="o.j6.a1682.m04p.s028">dittes luy en quelque chose je <choice><abbr>v.s</abbr><expan>vous</expan></choice> supplie Ma chere Mere, ou qu'au moins il <choice><abbr>n.s</abbr><expan>nous</expan></choice> trouue ce que <choice><abbr>n.s</abbr><expan>nous</expan></choice> cherchons pour remplir cette place.</s>
+<s xml:id="o.j6.a1682.m04p.s029">Voila vn billet dont on m'a chargée &amp; la personne m'a escrit quelque chose de ce que <choice><abbr>v.s</abbr><expan>vous</expan></choice> m'en mander mais sans s'expliquer tout a fait.</s>
+<s xml:id="o.j6.a1682.m04p.s030">Le pere Desmares est a Paris pour son polype qui luy bouche entierement le nez.</s>
+<s xml:id="o.j6.a1682.m04p.s031">il viendra disner icy la semaine qui vient.</s>
+<s xml:id="o.j6.a1682.m04p.s032">on a fortement sollicité pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourdin.</s>
+<s xml:id="o.j6.a1682.m04p.s033">J'enuoyay hier <choice><abbr>v.re</abbr><expan>vostre</expan></choice> lettre &amp; ce m'est vn soulagement de penser que <del rend="strikethrough"><gap reason="illisible"/></del> cela <choice><abbr>v.s</abbr><expan>vous</expan></choice> consolera vn peu.</s>
+<s xml:id="o.j6.a1682.m04p.s034">Bonsoir Ma tres chere Mere car il est tard</s>
+<s xml:id="o.j6.a1682.m04p.s035">je suis autant que l'on peut estre vostre tres humble &amp; tres obeissante fille &amp; seruante.</s>
+<pb n="164r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f367.item"/><fw type="folio" place="top-right">164</fw></p>
+<p><s xml:id="o.j6.a1682.m04p.s036"><lb n="1"/>pareilles <del rend="strikethrough">qui</del> <add place="above">choses</add> seront perdus sans autre forme de procez &amp; quatre voix ont esté a la mort de ces 2 <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice></s>
+<s xml:id="o.j6.a1682.m04p.s037">la personne qui les a veus en estoit tout penetré sur tout de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourdin car pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Du Bois il dit qu'il paroist se bien porter &amp; estoit assez propre,</s>
+<s xml:id="o.j6.a1682.m04p.s038">mais pour ce premier ils l'ont amené dans tout l'equipage auec lequel on l'a pris, sans qu'il en ait changé depuis deux ans qu'il est la, en sorte que sa Crauatte qui est de Mousseline est aussi jaune que de l'or &amp; tout le reste a proportion, vne barbe <choice><abbr>c.e</abbr><expan>comme</expan></choice> vn Capucin car on ne la fait point a la Bastille &amp; chacun l'a pris pour vn fol.</s>
+<s xml:id="o.j6.a1682.m04p.s039">J'ay demandé tantost a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Denis si c'est qu'on l'auoit donc laissé manquer d'habits &amp; il m'a assuré qu'on luy en auoit fait faire d'Ecclesiastique &amp; bien payez aux officiers de la Bastille, mais qu'on ne luy auoit jamais rien voulu donner.</s>
+<s xml:id="o.j6.a1682.m04p.s040">Mademoiselle de Vertu a pris la peine de m'escrire</s>
+<s xml:id="o.j6.a1682.m04p.s041">mais voulez vous bien me permettre Ma tres chere Mere de l'asseurer icy que je feray <add place="above">tout</add> ce qu'elle m'ordonne &amp; que je la supplie de m'excuser si je n'ay point l'honneur de luy escrire par cette voye.</s>
+<pb n="164v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f368.item"/><pb n="165r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f369.item"/><fw type="head" place="top-right">Ce 8 auril 1682</fw><fw type="folio" place="top-right">165</fw></p>
+<p><s xml:id="o.j6.a1682.m04p.s042"><lb n="1"/>L'accablement ou est Monsieur le tourneux de son depart est cause Ma tres chere Mere qu'il ne peut vous rendre compte de la visite qu'il a faite ce matin, &amp; qu'il m'a chargée de me donner l'honneur de vous escrire pour vous mander que comme Monsieur de Paris estoit extremement occupé il n'a pu entrer auec luy dans vn certain particulier qu'il souhaittoit, que cependant il auoit tout sujet d'en estre satisfait parce qu'en ce peu de temps il estoit conuenu de tout ce qu'il luy auoit proposé &amp; d'vne maniere tres obligeante, c'est a dire la continuation d'estre confesseur a <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> &amp; a Liesse, la permission d'y faire toutes sortes de fonctions benir ornements &amp;c. et en vn mot l'a approuué en plusieurs manieres,</s>
+<s xml:id="o.j6.a1682.m04p.s043">a l'egard des 4 Religieuses de Liesse, il luy a representé la douleur ou il les auoit laissées, luy a beaucoup temoigné la charité auec laquelle vous auez receu les trois qu'il a enuoyées &amp; celle que vous auiez pour les autres, l'asseurant qu'il les y pouuoit enuoyer quand il voudroit &amp; que l'on les receuroit d'aussi bon coeur que les premieres,</s>
+<s xml:id="o.j6.a1682.m04p.s044">tout
+<pb n="165v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f370.item"/><pb n="166r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f371.item"/><fw type="folio" place="top-right">166</fw><lb n="1"/>cela a paru luy agréer beaucoup mais il n'a neanmoins rien conclu autre chose sinon que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le tourneux le verroit plus amplement a son premier retour qui selon ce que j'en voy ne passera pas vn mois.</s>
+<s xml:id="o.j6.a1682.m04p.s045">Au reste ma tres chere Mere il m'a encore ordonné de vous supplier de faire escrire la mere du Pille a <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> ses parents pour euiter le bruit qu'ils pourroient faire en prenant ce qui est arriué comme vn enleuement &amp; vne espece de punition ce qui pourroit choquer <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Paris par l'euenement,</s>
+<s xml:id="o.j6.a1682.m04p.s046">elle mesme en par<supplied reason="reliure">la</supplied> ainsi dans le carosse c'est a dire qu'a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> son frere l'abbé pres ils estoient gens a en vser ainsi.</s>
+<s xml:id="o.j6.a1682.m04p.s047">Nous arriuasmes hier icy heureusement graces a Dieu, mais vn peu tard parce que les cheuaux estoient fatiguez,</s>
+<s xml:id="o.j6.a1682.m04p.s048">nous nous en sommes aussi vn peu sentis aujourd'huy de lassitude, mais il faudroit que la peine fut bien grande pour y auoir regret.</s>
+<s xml:id="o.j6.a1682.m04p.s049">Nous ne scaurions auoir de reponse positiue de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Maurus qu'au 25.e de ce mois</s>
+<s xml:id="o.j6.a1682.m04p.s050">nous sommes seulement asseurez de sa bonne volonté &amp; qu'il y est tout resolu pour ce qui le regarde mais il attend <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'abbé de Moussi pour l'execution,</s>
+<s xml:id="o.j6.a1682.m04p.s051">cependant Ma tres chere Mere j'espere ne pas tant differer a retourner dans ma solitude &amp; que j'auray bien tost l'honneur de vous asseurer de viue voix que je seray toute ma vie <choice><abbr>v.re</abbr><expan>vostre</expan></choice> tres humble &amp; tres obeissante fille &amp; seruante</s>
+<pb n="166v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f372.item"/></p>
+<p><s xml:id="o.j6.a1682.m04p.s052"><lb n="1"/>A Ma tres chere Mere</s></p>
+<p><s xml:id="o.j6.a1682.m04p.s053"><lb n="2"/>La Reuerende Mere Abbesse A Port royal des champs</s>
+<pb n="167r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f373.item"/><fw type="head" place="top-right">27. Auril 1682.</fw><fw type="folio" place="top-right">167</fw></p>
+<p><s xml:id="o.j6.a1682.m04p.s054"><lb n="1"/>Ayant appris que vous auez bien voulu procurer a <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Akakia qui depuis beaucoup d'années prend le soin des affaires de ce Monastere la liberté d'y venir pour arrester des Comptes auec nous, je ne scaurois differer <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> de vous en remercier tres humblement quelque apprehension que j'aie de me rendre importune par mes lettres trop frequentes,</s>
+<s xml:id="o.j6.a1682.m04p.s055">Je me serois interdit cette liberté si <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Tourneux eut été icy, son entremise pouuant suppleer a tout auantageuement,</s>
+<s xml:id="o.j6.a1682.m04p.s056">je me sers neanmoins aussy de son absence pour vous temoigner <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> la reconnoissance tres sensible de toute nostre Communauté de ce que vous le chargez de prendre soin de nous.</s>
+<s xml:id="o.j6.a1682.m04p.s057">Il sera peut estre difficile qu'il puisse nous donner tout le temps &amp; l'application dont chacune croiroit auoir besoin,</s>
+<s xml:id="o.j6.a1682.m04p.s058">Mais dans les grandes necessitez on apprend a se passer de peu &amp; a receuoir auec action de graces ce qu'il plaist a Dieu de nous donner,</s>
+<s xml:id="o.j6.a1682.m04p.s059">les années ne seront peut estre pas toutes si steriles que les trois dernieres &amp; si toutes les prieres que nous faisons pour vous <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> montent jusques a Dieu il vous remplira de tant de benedictions que vous les repandrez sur les terres les plus seiches &amp; les plus desertes comme est la nostre afin qu'elle deuienne de plus grand rapport &amp; par le nombre &amp; par le merite &amp; <del rend="strikethrough"><gap reason="illisible"/></del> plus capable en suitte de vous attirer <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> de nouuelles graces,</s>
+<s xml:id="o.j6.a1682.m04p.s060">C'est ce que je demande a Dieu auec autant d'ardeur que je suis auec respect.</s>
+<pb n="167v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f374.item"/></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1682.m04p">
+<pb n="159r"/>
+<p><s xml:id="m.j6.a1682.m04p.s001" corresp="#o.j6.a1682.m04p.s001">J'ai parlé hier à Monseigneur l'Archevêque, ma Révérende Mère, et comme il était fort tard, nous n'avons pas eu le temps de parler de vos affaires.</s>
+<s xml:id="m.j6.a1682.m04p.s002" corresp="#o.j6.a1682.m04p.s002">Il ne m'en a rien dit, mais en partant je lui ai demandé ce qu'il en serait de vous pendant que je serais ailleurs, et par un mot qu'il m'a répondu, il m'a semblé qu'il s'en remettrait en partie à moi pour votre confesseur.</s>
+<s xml:id="m.j6.a1682.m04p.s003" corresp="#o.j6.a1682.m04p.s003">Il était temps qu'il dînât, ce qui m'a fait lui dire que je lui demanderais encore pour cela une demi-heure d'audience un autre jour ; il me l'a promise, et ce sera quand je voudrai ; mais je pourrai bien vous voir auparavant.</s>
+<s xml:id="m.j6.a1682.m04p.s004" corresp="#o.j6.a1682.m04p.s004">Car je lui ai parlé de Liesse, et j'ai tâché de détourner la dispersion dont je les voyais menacées.</s>
+<s xml:id="m.j6.a1682.m04p.s005" corresp="#o.j6.a1682.m04p.s005">Le fruit de ma négociation a été de vous en donner trois, si vous y consentez : ce seront la mère du Pile, ma sœur Cathaux [Catherine-Thérèse ?] et la sœur des défuntes sœurs Marcelline et Darie.</s>
+<pb n="159v"/><s xml:id="m.j6.a1682.m04p.s006" corresp="#o.j6.a1682.m04p.s006">J'ai cru que ces deux dernières vous seraient agréables, et que vous recevriez l'autre avec charité, comme celle qui est le plus en butte [aux difficultés], qui souhaite le plus une telle retraite et en a le plus besoin.</s>
+<s xml:id="m.j6.a1682.m04p.s007" corresp="#o.j6.a1682.m04p.s007">Répondez-moi donc, s'il vous plaît, et que j'aie demain votre réponse, afin que, s'il est possible, j'achève cette bonne œuvre avant mon départ.</s>
+<s xml:id="m.j6.a1682.m04p.s008" corresp="#o.j6.a1682.m04p.s008">Proposez la chose à vos sœurs, et en même temps recommandez le secret.</s>
+<s xml:id="m.j6.a1682.m04p.s009" corresp="#o.j6.a1682.m04p.s009">Mardi, si les choses réussissent comme je l'espère, je vous mènerai peut-être moi-même la nouvelle colonie.</s>
+<s xml:id="m.j6.a1682.m04p.s010" corresp="#o.j6.a1682.m04p.s010">Recommandez-moi bien aux prières de vos sœurs, s'il vous plaît, et assurez-les que je ne les abandonnerai pas tant qu'elles seront orphelines et que je pourrai les assister.</s>
+<s xml:id="m.j6.a1682.m04p.s011" corresp="#o.j6.a1682.m04p.s011">Je vous prie de dire à Mademoiselle de Vertus que j'ai encore fait ses remerciements, et de lui présenter mes respects.</s>
+<s xml:id="m.j6.a1682.m04p.s012" corresp="#o.j6.a1682.m04p.s012">Monseigneur l'Archevêque m'a encore demandé si M. de Sacy n'avait point confessé de religieuses lors de son dernier voyage.</s>
+<s xml:id="m.j6.a1682.m04p.s013" corresp="#o.j6.a1682.m04p.s013">Je me recommande instamment aux prières de la Mère prieure et aux vôtres, et je suis, ma Révérende Mère, tout à vous.</s></p>
+<p><s xml:id="m.j6.a1682.m04p.s014" corresp="#o.j6.a1682.m04p.s014">Ce 3 avril au matin, 1682.</s>
+<pb n="160r"/></p>
+<p><s xml:id="m.j6.a1682.m04p.s015" corresp="#o.j6.a1682.m04p.s015">À la Révérende Mère,</s></p>
+<p><s xml:id="m.j6.a1682.m04p.s016" corresp="#o.j6.a1682.m04p.s016">la Révérende Mère abbesse, à Port-Royal-des-Champs.</s>
+<pb n="160v"/>
+<pb n="163r"/></p>
+<p><s xml:id="m.j6.a1682.m04p.s017" corresp="#o.j6.a1682.m04p.s017">Pardonnez-moi, ma chère Mère, s'il ne se trouve ni sens ni raison dans ce que j'écrirai ; car quel moyen de n'être pas troublée, et quelle douleur pour moi d'avoir à vous mander de si tristes nouvelles !</s>
+<s xml:id="m.j6.a1682.m04p.s018" corresp="#o.j6.a1682.m04p.s018">Hélas, j'ai toujours ce malheur-là, ce me semble.</s>
+<s xml:id="m.j6.a1682.m04p.s019" corresp="#o.j6.a1682.m04p.s019">Mais, pour le faire avec quelque ordre, je commencerai par vous dire que j'ai été avertie hier qu'on jugerait aujourd'hui quatre ou cinq des prisonniers.</s>
+<s xml:id="m.j6.a1682.m04p.s020" corresp="#o.j6.a1682.m04p.s020">De là il était aisé de conclure qu'ils seraient transférés ; et un homme de notre connaissance, étant allé à six heures du matin au Châtelet, a appris qu'ils y étaient, et M. de La Reynie dès cinq heures.</s>
+<s xml:id="m.j6.a1682.m04p.s021" corresp="#o.j6.a1682.m04p.s021">Il y est demeuré, avec beaucoup de peuple, et sans paraître intervenir, jusqu'à dix heures ; et pendant tout ce temps on les faisait entrer l'un après l'autre, sans qu'ils se voient, dans la chambre criminelle, où M. Bourdin et M. Du Bois ont parlé, dit-on, admirablement, et ont demandé leur renvoi devant des juges ecclésiastiques, etc.</s>
+<pb n="163v"/></p>
+<p><s xml:id="m.j6.a1682.m04p.s022" corresp="#o.j6.a1682.m04p.s022">Il faut être chanoine régulier pour gouverner notre curé, et, comme vous le verrez ailleurs, ma très chère Mère, nous avons tout sujet d'être contents là-dessus.</s>
+<s xml:id="m.j6.a1682.m04p.s023" corresp="#o.j6.a1682.m04p.s023">Ce nom ne doit pas vous être inconnu, car il est souvent répété, à dire vrai.</s>
+<s xml:id="m.j6.a1682.m04p.s024" corresp="#o.j6.a1682.m04p.s024">C'est parce qu'il est un peu trop honnête homme que nous l'avons.</s>
+<s xml:id="m.j6.a1682.m04p.s025" corresp="#o.j6.a1682.m04p.s025">Pour le consoler un peu, je lui ai promis de lui chercher un bon vicaire, et l'on a bien fait rire ce matin M. d'Orléans en lui rapportant que j'avais promis de lui en trouver un doré sur tranche.</s>
+<s xml:id="m.j6.a1682.m04p.s026" corresp="#o.j6.a1682.m04p.s026">Mais savez-vous, ma chère Mère, la pensée qui m'est venue, sur ce que M. de Saint-Lambert m'a assuré qu'il quittait et qu'il n'avait encore aucune vue : ce serait de le donner à ce bon père.</s>
+<s xml:id="m.j6.a1682.m04p.s027" corresp="#o.j6.a1682.m04p.s027">Je crois qu'il ne s'y déplairait pas, qu'il trouverait beaucoup de douceur avec lui, et qu'il serait utile à bien des gens.</s>
+<s xml:id="m.j6.a1682.m04p.s028" corresp="#o.j6.a1682.m04p.s028">Dites-lui-en quelque chose, je vous en supplie, ma chère Mère ; ou du moins qu'il nous trouve ce que nous cherchons pour remplir cette place.</s>
+<s xml:id="m.j6.a1682.m04p.s029" corresp="#o.j6.a1682.m04p.s029">Voilà un billet dont on m'a chargée, et la personne m'a écrit quelque chose de ce que vous m'en mandez, mais sans s'expliquer tout à fait.</s>
+<s xml:id="m.j6.a1682.m04p.s030" corresp="#o.j6.a1682.m04p.s030">Le père Desmares est à Paris pour son polype, qui lui bouche entièrement le nez.</s>
+<s xml:id="m.j6.a1682.m04p.s031" corresp="#o.j6.a1682.m04p.s031">Il viendra dîner ici la semaine prochaine.</s>
+<s xml:id="m.j6.a1682.m04p.s032" corresp="#o.j6.a1682.m04p.s032">On a fortement sollicité pour M. Bourdin.</s>
+<s xml:id="m.j6.a1682.m04p.s033" corresp="#o.j6.a1682.m04p.s033">J'ai envoyé hier votre lettre, et c'est un soulagement pour moi de penser que cela vous consolera un peu.</s>
+<s xml:id="m.j6.a1682.m04p.s034" corresp="#o.j6.a1682.m04p.s034">Bonsoir, ma très chère Mère, car il est tard.</s>
+<s xml:id="m.j6.a1682.m04p.s035" corresp="#o.j6.a1682.m04p.s035">Je suis, autant qu'on peut l'être, votre très humble et très obéissante fille et servante.</s>
+<pb n="164r"/></p>
+<p><s xml:id="m.j6.a1682.m04p.s036" corresp="#o.j6.a1682.m04p.s036">[…] pareilles choses seront perdues sans autre forme de procès, et quatre voix ont été pour la mort de ces deux messieurs.</s>
+<s xml:id="m.j6.a1682.m04p.s037" corresp="#o.j6.a1682.m04p.s037">La personne qui les a vus en était tout pénétrée, surtout de M. Bourdin ; car pour M. Du Bois, il dit qu'il paraît se bien porter et était assez propre.</s>
+<s xml:id="m.j6.a1682.m04p.s038" corresp="#o.j6.a1682.m04p.s038">Mais pour le premier, on l'a amené dans tout l'équipage où on l'avait pris, sans qu'il en ait changé depuis deux ans qu'il est là, de sorte que sa cravate, qui est de mousseline, est aussi jaune que de l'or, et tout le reste à proportion, avec une barbe de capucin, car on ne la fait point à la Bastille ; et chacun l'a pris pour un fou.</s>
+<s xml:id="m.j6.a1682.m04p.s039" corresp="#o.j6.a1682.m04p.s039">J'ai demandé tantôt à M. Denis si l'on l'avait donc laissé manquer d'habits, et il m'a assuré qu'on lui en avait fait faire d'ecclésiastique, bien payés aux officiers de la Bastille, mais qu'on ne lui avait jamais rien voulu donner.</s>
+<s xml:id="m.j6.a1682.m04p.s040" corresp="#o.j6.a1682.m04p.s040">Mademoiselle de Vertus a pris la peine de m'écrire.</s>
+<s xml:id="m.j6.a1682.m04p.s041" corresp="#o.j6.a1682.m04p.s041">Mais voulez-vous bien me permettre, ma très chère Mère, de l'assurer ici que je ferai tout ce qu'elle m'ordonne, et que je la supplie de m'excuser si je n'ai pas l'honneur de lui écrire par cette voie.</s>
+<pb n="164v"/>
+<pb n="165r"/></p>
+<p><s xml:id="m.j6.a1682.m04p.s042" corresp="#o.j6.a1682.m04p.s042">L'accablement où est M. Le Tourneux à cause de son départ fait, ma très chère Mère, qu'il ne peut vous rendre compte de la visite qu'il a faite ce matin, et il m'a chargée de me donner l'honneur de vous écrire pour vous mander que, M. de Paris étant extrêmement occupé, il n'a pu entrer avec lui dans un certain détail qu'il souhaitait ; que cependant il avait tout sujet d'en être satisfait, parce qu'en ce peu de temps il était convenu de tout ce qu'il lui avait proposé, et d'une manière très obligeante : c'est-à-dire qu'il continuera d'être confesseur à Port-Royal et à Liesse, avec la permission d'y faire toutes sortes de fonctions, bénir des ornements, etc. ; en un mot, il l'a approuvé de plusieurs manières.</s>
+<s xml:id="m.j6.a1682.m04p.s043" corresp="#o.j6.a1682.m04p.s043">À l'égard des quatre religieuses de Liesse, il lui a représenté la douleur où il les avait laissées, lui a beaucoup fait valoir la charité avec laquelle vous avez reçu les trois qu'il a envoyées, et celle que vous aviez pour les autres, en l'assurant qu'il pouvait les y envoyer quand il voudrait et qu'on les recevrait d'aussi bon cœur que les premières.</s>
+<pb n="165v"/><pb n="166r"/><s xml:id="m.j6.a1682.m04p.s044" corresp="#o.j6.a1682.m04p.s044">Tout cela a paru lui agréer beaucoup ; mais il n'a néanmoins rien conclu d'autre, sinon que M. Le Tourneux le verrait plus amplement à son premier retour, qui, à ce que j'en vois, n'ira pas au-delà d'un mois.</s>
+<s xml:id="m.j6.a1682.m04p.s045" corresp="#o.j6.a1682.m04p.s045">Au reste, ma très chère Mère, il m'a encore ordonné de vous supplier de faire écrire la Mère du Pile à messieurs ses parents, pour éviter le bruit qu'ils pourraient faire en prenant ce qui est arrivé pour un enlèvement et une espèce de punition, ce qui pourrait par l'événement choquer M. de Paris.</s>
+<s xml:id="m.j6.a1682.m04p.s046" corresp="#o.j6.a1682.m04p.s046">Elle-même en parla ainsi dans le carrosse : c'est-à-dire qu'à part M. l'abbé, son frère, ce sont gens à en user ainsi.</s>
+<s xml:id="m.j6.a1682.m04p.s047" corresp="#o.j6.a1682.m04p.s047">Nous sommes arrivés hier ici heureusement, grâce à Dieu, mais un peu tard, parce que les chevaux étaient fatigués.</s>
+<s xml:id="m.j6.a1682.m04p.s048" corresp="#o.j6.a1682.m04p.s048">Nous nous en sommes aussi un peu ressentis aujourd'hui de lassitude ; mais il faudrait que la peine fût bien grande pour qu'on y eût regret.</s>
+<s xml:id="m.j6.a1682.m04p.s049" corresp="#o.j6.a1682.m04p.s049">Nous ne saurions avoir de réponse positive de M. Maurus avant le 25 de ce mois.</s>
+<s xml:id="m.j6.a1682.m04p.s050" corresp="#o.j6.a1682.m04p.s050">Nous sommes seulement assurés de sa bonne volonté, et qu'il y est tout résolu pour ce qui le regarde ; mais il attend M. l'abbé de Moussy pour l'exécution.</s>
+<s xml:id="m.j6.a1682.m04p.s051" corresp="#o.j6.a1682.m04p.s051">Cependant, ma très chère Mère, j'espère ne pas tarder tant à retourner dans ma solitude, et avoir bientôt l'honneur de vous assurer de vive voix que je serai toute ma vie votre très humble et très obéissante fille et servante.</s>
+<pb n="166v"/></p>
+<p><s xml:id="m.j6.a1682.m04p.s052" corresp="#o.j6.a1682.m04p.s052">À ma très chère Mère,</s></p>
+<p><s xml:id="m.j6.a1682.m04p.s053" corresp="#o.j6.a1682.m04p.s053">la Révérende Mère abbesse, à Port-Royal-des-Champs.</s>
+<pb n="167r"/></p>
+<p><s xml:id="m.j6.a1682.m04p.s054" corresp="#o.j6.a1682.m04p.s054">Ayant appris que vous avez bien voulu procurer à M. Akakia, qui depuis de nombreuses années prend soin des affaires de ce monastère, la liberté d'y venir pour arrêter des comptes avec nous, je ne saurais différer, Monseigneur, de vous en remercier très humblement, quelque crainte que j'aie de me rendre importune par mes lettres trop fréquentes.</s>
+<s xml:id="m.j6.a1682.m04p.s055" corresp="#o.j6.a1682.m04p.s055">Je me serais interdit cette liberté si M. Le Tourneux avait été ici, son entremise pouvant tout suppléer avantageusement.</s>
+<s xml:id="m.j6.a1682.m04p.s056" corresp="#o.j6.a1682.m04p.s056">Je me sers néanmoins aussi de son absence pour vous témoigner, Monseigneur, la reconnaissance très vive de toute notre communauté de ce que vous le chargez de prendre soin de nous.</s>
+<s xml:id="m.j6.a1682.m04p.s057" corresp="#o.j6.a1682.m04p.s057">Il lui sera peut-être difficile de nous donner tout le temps et toute l'application dont chacune croirait avoir besoin.</s>
+<s xml:id="m.j6.a1682.m04p.s058" corresp="#o.j6.a1682.m04p.s058">Mais dans les grandes nécessités on apprend à se contenter de peu et à recevoir avec action de grâces ce qu'il plaît à Dieu de nous donner.</s>
+<s xml:id="m.j6.a1682.m04p.s059" corresp="#o.j6.a1682.m04p.s059">Les années ne seront peut-être pas toutes aussi stériles que les trois dernières ; et si toutes les prières que nous faisons pour vous, Monseigneur, montent jusqu'à Dieu, il vous remplira de tant de bénédictions que vous les répandrez sur les terres les plus sèches et les plus désertes, comme est la nôtre, afin qu'elle devienne d'un plus grand rapport, et par le nombre et par le mérite, et plus capable ensuite de vous attirer, Monseigneur, de nouvelles grâces.</s>
+<s xml:id="m.j6.a1682.m04p.s060" corresp="#o.j6.a1682.m04p.s060">C'est ce que je demande à Dieu avec autant d'ardeur que je suis avec respect…</s>
+<pb n="167v"/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1695.m08l">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : août 1695 : lettre de M. Racine à sa tante, du 30 août, sur son audience chez M. de Noailles (fol. 368r–369r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1695.m08l">
+<pb n="368r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f785.item"/>
+<fw type="folio" place="top-right">368</fw>
+<head><s xml:id="o.j6.a1695.m08l.s001"><lb n="1"/>A Paris le 30. Aoust 95</s></head>
+<p type="piece"><s xml:id="o.j6.a1695.m08l.s002"><lb n="2"/>J'ay eu l'honneur Ma tres chere tante de voir de votre part <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> de Paris et de l'assurer de vos tres humbles respects et de ceux de votre Maison.</s>
+<s xml:id="o.j6.a1695.m08l.s003">Je luy ay dit même toutes les actions de graces que vous auiez rendues a Dieu pour <supplied reason="reliure">a</supplied>uoir donné a son Eglise vn Prelat selon son coeur</s>
+<s xml:id="o.j6.a1695.m08l.s004"><supplied reason="reliure">I</supplied>l a receu tout cela auec vne bonté extraordinaire <supplied reason="reliure">e</supplied>t m'a chargé d'assurer votre Maison qu'il l'esti<supplied reason="reliure">m</supplied>oit tres particulierement me repettant plusieurs <supplied reason="reliure">f</supplied>ois qu'il esperoit de vous en donner des marques <supplied reason="reliure">d</supplied>ans tout ce qui dependroit de luy.</s>
+<s xml:id="o.j6.a1695.m08l.s005">Ensuite je luy ay <supplied reason="reliure">r</supplied>endu conte de toutes les demarches que vous auiez <supplied reason="reliure">f</supplied>aites aupres de son Predecesseur pour obtenir de luy <supplied reason="reliure">v</supplied>n Superieur.</s>
+<s xml:id="o.j6.a1695.m08l.s006">Je ne luy ay rien caché de tous les <supplied reason="reliure">e</supplied>ntretiens que j'auois eu auec luy sur ce sujet, et du <supplied reason="reliure">d</supplied>essein que vous auiez eu enfin de luy faire parler <supplied reason="reliure">e</supplied>ncore lors qu'il mourut, pour luy demander <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <add place="above">le Curé</add> de <supplied reason="reliure">{S.|Saint}</supplied> Seuerin.</s>
+<s xml:id="o.j6.a1695.m08l.s007">Il me dit que ce choix etoit tres bon, et que <supplied reason="reliure">c'</supplied>etoit vn tres vertueux Ecclesiastique.</s>
+<s xml:id="o.j6.a1695.m08l.s008">Je luy ay de<supplied reason="reliure">m</supplied>andé la dessus son conseil sur la conduite que vous <supplied reason="reliure">au</supplied>iez a tenir en cette occasion, et luy ay dit que <supplied reason="reliure">co</supplied>mme vous auiez vne extreme confiance en sa justice <supplied reason="reliure">e</supplied>t en sa bonté vous pensiez ne deuoir rien faire sans <supplied reason="reliure">s</supplied>on auis.</s>
+<s xml:id="o.j6.a1695.m08l.s009">Que d'ailleurs n'etant pas tout a fait <supplied reason="reliure">p</supplied>ressées d'auoir vn Superieur vous aimeriez bien
+<pb n="368v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f786.item"/><lb n="1"/>autant attendre qu'il eut ses Bulles s'il le jugeoit a propos afin de vous adresser a luy même.</s>
+<s xml:id="o.j6.a1695.m08l.s010">Il me repondi<supplied reason="reliure">t</supplied> en souriant qu'il croioit en effet que vous feriez bien de ne vous point presser et de demeurer comm<supplied reason="reliure">e</supplied> vous estiez en attendant qu'il pust luy même s'appliqu<supplied reason="reliure">er</supplied> aux besoins de votre Maison.</s>
+<s xml:id="o.j6.a1695.m08l.s011">Je luy temoignay l'apprehension ou vous estiez que des personnes seculieres ne prissent ce temps cy pour obtenir des permissions d'entrer chez vous.</s>
+<s xml:id="o.j6.a1695.m08l.s012">Il loua extremement votre sagesse dans cette occasion, et m'assura qu'il seconderoit de tout son pouuoir votre zele pour la regularité laquelle ne s'accordoit gueres auec ce<supplied reason="reliure">s</supplied> sortes de visites.</s>
+<s xml:id="o.j6.a1695.m08l.s013">Je luy demanday s'il ne trouuer<supplied reason="reliure">oit</supplied> pas bon au cas qu'on importunat <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> les Grand<supplied reason="reliure">s</supplied> Vicaires pour de semblables permissions, que vous vo<supplied reason="reliure">us</supplied> seruissiez de son nom et que vous fissiez entendr<supplied reason="reliure">e</supplied> a ces <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> que ce n'étoit point son intention qu'o<supplied reason="reliure">n</supplied> en donnast a personne.</s>
+<s xml:id="o.j6.a1695.m08l.s014">Il repondit qu'il vouloi<supplied reason="reliure">t</supplied> tres bien que vous fissiez connoistre ses sentimens la dessus <del rend="strikethrough">xx</del> si vous jugiez qu'il en fut besoin.</s>
+<s xml:id="o.j6.a1695.m08l.s015">Je lu<supplied reason="reliure">y</supplied> dis enfin que vous auiez eu dessein de luy enuoyer <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace votre Confesseur.</s>
+<s xml:id="o.j6.a1695.m08l.s016">Il me dit que cela et<supplied reason="reliure">oit</supplied> inutile, qu'il etoit persuadé de tout ce que je luy auois dit de votre part.</s>
+<s xml:id="o.j6.a1695.m08l.s017">Il ajouta encore vne fois
+<pb n="369r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f787.item"/><fw type="folio" place="top-right">369</fw><lb n="1"/>en me quittant que votre Maison seroit contente de luy.</s>
+<s xml:id="o.j6.a1695.m08l.s018">Je croy en effet Ma tres chere <del rend="strikethrough">Mere</del> tante que vous auez tout lieu d'estre en repos.</s>
+<s xml:id="o.j6.a1695.m08l.s019">Je scay même par des personnes qui connoissent a fond ses sentimens qu'il est tres resolu de vous rendre justice</s>
+<s xml:id="o.j6.a1695.m08l.s020">Mais ces personnes vous conseillent de le laisser faire et de ne point temoigner au public vne joie et vn empressement qui ne seruiroient qu'a le mettre hors d'état d'executer ses bonnes intentions.</s>
+<s xml:id="o.j6.a1695.m08l.s021">Je scay qu'il n'est pas besoin de vous donner de pareils auis, et qu'on peut s'en reposer sur votre extreme moderation.</s>
+<s xml:id="o.j6.a1695.m08l.s022">Mais on craint auec raison l'indiscrete joie de quelques vns de vos amis et de vos amies, a qui on ne peut trop recommander de garder vn profond silence sur toutes vos affaires &amp;c</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1695.m08l">
+<pb n="368r"/>
+<head><s xml:id="m.j6.a1695.m08l.s001" corresp="#o.j6.a1695.m08l.s001">À Paris, le 30 août 1695.</s></head>
+<p type="piece"><s xml:id="m.j6.a1695.m08l.s002" corresp="#o.j6.a1695.m08l.s002">J'ai eu l'honneur, ma très chère tante, de voir de votre part Monseigneur l'archevêque de Paris et de l'assurer de vos très humbles respects et de ceux de votre maison.</s>
+<s xml:id="m.j6.a1695.m08l.s003" corresp="#o.j6.a1695.m08l.s003">Je lui ai dit même toutes les actions de grâces que vous aviez rendues à Dieu pour avoir donné à son Église un prélat selon son cœur.</s>
+<s xml:id="m.j6.a1695.m08l.s004" corresp="#o.j6.a1695.m08l.s004">Il a reçu tout cela avec une bonté extraordinaire et m'a chargé d'assurer votre maison qu'il l'estimait très particulièrement, me répétant plusieurs fois qu'il espérait vous en donner des marques en tout ce qui dépendrait de lui.</s>
+<s xml:id="m.j6.a1695.m08l.s005" corresp="#o.j6.a1695.m08l.s005">Ensuite je lui ai rendu compte de toutes les démarches que vous aviez faites auprès de son prédécesseur pour obtenir de lui un supérieur.</s>
+<s xml:id="m.j6.a1695.m08l.s006" corresp="#o.j6.a1695.m08l.s006">Je ne lui ai rien caché de tous les entretiens que j'avais eus avec lui sur ce sujet, ni du dessein que vous aviez eu enfin de lui faire parler encore, lorsqu'il mourut, pour lui demander M. le curé de Saint-Séverin.</s>
+<s xml:id="m.j6.a1695.m08l.s007" corresp="#o.j6.a1695.m08l.s007">Il me dit que ce choix était très bon, et que c'était un très vertueux ecclésiastique.</s>
+<s xml:id="m.j6.a1695.m08l.s008" corresp="#o.j6.a1695.m08l.s008">Je lui ai demandé là-dessus son conseil sur la conduite que vous aviez à tenir en cette occasion, et lui ai dit que, comme vous aviez une extrême confiance en sa justice et en sa bonté, vous pensiez ne devoir rien faire sans son avis.</s>
+<pb n="368v"/><s xml:id="m.j6.a1695.m08l.s009" corresp="#o.j6.a1695.m08l.s009">Que d'ailleurs, n'étant pas tout à fait pressées d'avoir un supérieur, vous aimeriez bien autant attendre qu'il eût ses bulles, s'il le jugeait à propos, afin de vous adresser à lui-même.</s>
+<s xml:id="m.j6.a1695.m08l.s010" corresp="#o.j6.a1695.m08l.s010">Il me répondit en souriant qu'il croyait en effet que vous feriez bien de ne vous point presser et de demeurer comme vous étiez, en attendant qu'il pût lui-même s'appliquer aux besoins de votre maison.</s>
+<s xml:id="m.j6.a1695.m08l.s011" corresp="#o.j6.a1695.m08l.s011">Je lui témoignai l'appréhension où vous étiez que des personnes séculières ne prissent ce temps-ci pour obtenir des permissions d'entrer chez vous.</s>
+<s xml:id="m.j6.a1695.m08l.s012" corresp="#o.j6.a1695.m08l.s012">Il loua extrêmement votre sagesse dans cette occasion, et m'assura qu'il seconderait de tout son pouvoir votre zèle pour la régularité, laquelle ne s'accordait guère avec ces sortes de visites.</s>
+<s xml:id="m.j6.a1695.m08l.s013" corresp="#o.j6.a1695.m08l.s013">Je lui demandai s'il ne trouverait pas bon, au cas qu'on importunât MM. les grands vicaires pour de semblables permissions, que vous vous servissiez de son nom et que vous fissiez entendre à ces messieurs que ce n'était point son intention qu'on en donnât à personne.</s>
+<s xml:id="m.j6.a1695.m08l.s014" corresp="#o.j6.a1695.m08l.s014">Il répondit qu'il voulait très bien que vous fissiez connaître ses sentiments là-dessus, si vous jugiez qu'il en fût besoin.</s>
+<s xml:id="m.j6.a1695.m08l.s015" corresp="#o.j6.a1695.m08l.s015">Je lui dis enfin que vous aviez eu dessein de lui envoyer M. Eustace, votre confesseur.</s>
+<s xml:id="m.j6.a1695.m08l.s016" corresp="#o.j6.a1695.m08l.s016">Il me dit que cela était inutile, qu'il était persuadé de tout ce que je lui avais dit de votre part.</s>
+<pb n="369r"/><s xml:id="m.j6.a1695.m08l.s017" corresp="#o.j6.a1695.m08l.s017">Il ajouta encore une fois, en me quittant, que votre maison serait contente de lui.</s>
+<s xml:id="m.j6.a1695.m08l.s018" corresp="#o.j6.a1695.m08l.s018">Je crois en effet, ma très chère tante, que vous avez tout lieu d'être en repos.</s>
+<s xml:id="m.j6.a1695.m08l.s019" corresp="#o.j6.a1695.m08l.s019">Je sais même, par des personnes qui connaissent à fond ses sentiments, qu'il est très résolu à vous rendre justice.</s>
+<s xml:id="m.j6.a1695.m08l.s020" corresp="#o.j6.a1695.m08l.s020">Mais ces personnes vous conseillent de le laisser faire et de ne point témoigner au public une joie et un empressement qui ne serviraient qu'à le mettre hors d'état d'exécuter ses bonnes intentions.</s>
+<s xml:id="m.j6.a1695.m08l.s021" corresp="#o.j6.a1695.m08l.s021">Je sais qu'il n'est pas besoin de vous donner de pareils avis, et qu'on peut s'en reposer sur votre extrême modération.</s>
+<s xml:id="m.j6.a1695.m08l.s022" corresp="#o.j6.a1695.m08l.s022">Mais on craint avec raison l'indiscrète joie de quelques-uns de vos amis et de vos amies, à qui on ne peut trop recommander de garder un profond silence sur toutes vos affaires, etc.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

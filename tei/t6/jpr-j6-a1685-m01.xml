@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1685.m01">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : janvier 1685 : mort de la sœur Dorothée à Port-Royal de Paris ; services anniversaires de M. de Sacy, de la Mère Angélique de Saint-Jean et de M. de Luzancy (fol. 234v–237v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1685.m01">
+<pb n="234v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f512.item"/>
+<fw type="head" place="top-right">1685. Januier</fw>
+<head><s xml:id="o.j6.a1685.m01.s001"><lb n="1"/>1685.</s></head>
+<head><s xml:id="o.j6.a1685.m01.s002"><lb n="2"/>Januier</s></head>
+<p><s xml:id="o.j6.a1685.m01.s003"><lb n="3"/>Le <del rend="strikethrough">Dimanche 7.e</del> <add place="above">Samedy 6.e</add> au soir l'on apprit <del rend="strikethrough">par vn <unclear>charretier</unclear> <gap reason="illisible"/></del> que <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Dorothée étoit morte le Jeudy precedent 4.e du Mois a 6. heures du soir apres vne maladie de <gap reason="illisible"/> jours estant demeurée le <gap reason="illisible"/></s></p>
+<p><s xml:id="o.j6.a1685.m01.s004"><lb n="4"/>Le Lundy 9.e Apres <choice><abbr>Vesp.</abbr><expan>Vespres</expan></choice> l'on dit Vespres &amp; vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts sans chanter pour elle</s></p>
+<p><s xml:id="o.j6.a1685.m01.s005"><lb n="5"/>Le Mardy 10.e Apres tierces on chanta Laudes &amp; la Messe &amp; le soir a l'heure de la lecture on dit les sept pseaumes.</s>
+<s xml:id="o.j6.a1685.m01.s006">On a fait son trentin a <foreign xml:lang="la" rend="underline">Pretiosa</foreign> Mais non au Reffectoir &amp; on n'a point demandé la misericorde</s></p>
+<p><s xml:id="o.j6.a1685.m01.s007"><lb n="6"/>Le Mecredy 11.e Apres Vespres l'on chanta Vespres &amp; vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts auec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour le bout de l'an de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy,</s>
+<s xml:id="o.j6.a1685.m01.s008">Les Ecclesiastiques officierent &amp; dirent les leçons,</s>
+<s xml:id="o.j6.a1685.m01.s009">Le Seruice fut solemnel a deux Chantres.</s></p>
+<p><s xml:id="o.j6.a1685.m01.s010"><lb n="7"/><note place="margin">La permission de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bocquillot pour confesser est dattée du 5. Januier</note></s></p>
+<p><s xml:id="o.j6.a1685.m01.s011"><lb n="8"/>Le Jeudy 12.e L'on joignit Laudes a Matines,</s>
+<s xml:id="o.j6.a1685.m01.s012">On sonna Prime a six heures suiuies de <foreign xml:lang="la" rend="underline">Pretiosa</foreign> apres lequel on chanta Laudes &amp; la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> &amp; le <foreign xml:lang="la" rend="underline">Libera</foreign></s>
+<s xml:id="o.j6.a1685.m01.s013">les Ecclesiastiques entrerent pour venir a la sepulture ou il y auoit la representation &amp; les herses,</s>
+<s xml:id="o.j6.a1685.m01.s014"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace officia, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bocquilo Diacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson Sousdiacre &amp; auec des Cierges <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thiboust <del rend="strikethrough"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert</del>, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite</s>
+<pb n="237r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f517.item"/><fw type="head" place="top-right">1685. Januier</fw><fw type="folio" place="top-right">237</fw></p>
+<p><s xml:id="o.j6.a1685.m01.s015"><lb n="1"/>On fut obligé de faire ce seruice ce jour la parce que <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Thomas étoient arriuez pour y assister dés le Mardy au soir, trop tard pour le pouuoir commencer <del rend="strikethrough">le</del> &amp; vouloient s'en aller le Jeudy de bonne heure a cause des mechans chemins.</s>
+<s xml:id="o.j6.a1685.m01.s016">Sans cela on n'auroit pas pris vn Jeudy.</s></p>
+<p><s xml:id="o.j6.a1685.m01.s017"><lb n="2"/>Le Lundy 29. propre jour du bout de l'an de feu Notre Mere On dit Laudes des Morts &amp; la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> apres tierces</s>
+<s xml:id="o.j6.a1685.m01.s018"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Pomponne étant venu expres pour <del rend="strikethrough"><gap reason="illisible"/></del> <add place="above"><unclear>le soir</unclear> la veille</add> Dimanche a six heures du soir.</s>
+<s xml:id="o.j6.a1685.m01.s019">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange qui la chanta <del rend="strikethrough">qu'il</del> <add place="above">qui</add> étoit venu aussi pour y assister</s>
+<s xml:id="o.j6.a1685.m01.s020"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace fut Diacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bocquilo Sousdiacre.</s>
+<s xml:id="o.j6.a1685.m01.s021"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de Dampierre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert <del rend="strikethrough">y vinrent</del> furent priez aussy &amp; s'y trouuerent,</s>
+<s xml:id="o.j6.a1685.m01.s022">Mais <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert ne put demeurer tout du long parce que l'on le vint querir pour assister vn de ses paroissiens qui se mouroit.</s></p>
+<p><s xml:id="o.j6.a1685.m01.s023"><lb n="3"/><note place="margin">On pria le Curé de Montigny Mais il ne vint point</note></s></p>
+<p><s xml:id="o.j6.a1685.m01.s024"><lb n="4"/>Apres la Messe on chanta <foreign xml:lang="la" rend="underline">Libera</foreign></s>
+<s xml:id="o.j6.a1685.m01.s025">les Ecclesiastiques cy dessus nommez y entrerent, <del rend="strikethrough"><gap reason="illisible"/></del> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thiboust <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite</s></p>
+<p><s xml:id="o.j6.a1685.m01.s026"><lb n="5"/>L'apresdinée apres None on chanta Vespres &amp; vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts auec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour acheuer le seruice.</s>
+<s xml:id="o.j6.a1685.m01.s027">On sonna les deux cloches Mais <del rend="strikethrough">pour le</del> ce fut les semainieres de <foreign xml:lang="la" rend="underline">Deus</foreign> &amp; d'jnuitatoire qui officierent</s></p>
+<p><s xml:id="o.j6.a1685.m01.s028"><lb n="6"/>Pendant le seruice il y eut sur la fosse les six chandeliers auec des cierges allumez</s></p>
+<p><s xml:id="o.j6.a1685.m01.s029"><lb n="7"/>Le Mardy 30.e On fit celuy de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Luzancy</s>
+<s xml:id="o.j6.a1685.m01.s030">&amp; parce que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Pomponne vouloit s'en retourner le jour même on joignit Laudes a Matines pour dire celles des Morts &amp; la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> apres <foreign xml:lang="la" rend="underline">Pretiosa</foreign></s>
+<s xml:id="o.j6.a1685.m01.s031">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange
+<pb n="237v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f518.item"/><fw type="head" place="top-right">1685. Feurier Mars</fw><lb n="1"/>qui officia <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace Diacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson Soudiacre &amp; assistans <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Thiboust &amp; l'hermite.</s>
+<s xml:id="o.j6.a1685.m01.s032">On n'en pria pas d'autres a cause de l'heure.</s></p>
+<p><s xml:id="o.j6.a1685.m01.s033"><lb n="2"/>L'apresdinée apres None On dit Vespres &amp; le <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> comme a Notre Mere,</s>
+<s xml:id="o.j6.a1685.m01.s034">tout fut chanté,</s>
+<s xml:id="o.j6.a1685.m01.s035"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Pomponne s'en étoit retourné.</s>
+<s xml:id="o.j6.a1685.m01.s036">Il y auoit la representation sur la sepulture auec les herses &amp; quatre chandeliers.</s>
+<s xml:id="o.j6.a1685.m01.s037">Les Ecclesiastiques entrerent,</s>
+<s xml:id="o.j6.a1685.m01.s038">Tous nos domestiques <del rend="strikethrough">entrerent</del> <add place="above">assisterent</add> a ces deux <del rend="strikethrough">Enterremens</del> Seruices anniuersaires</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1685.m01">
+<pb n="234v"/>
+<head><s xml:id="m.j6.a1685.m01.s001" corresp="#o.j6.a1685.m01.s001">1685.</s></head>
+<head><s xml:id="m.j6.a1685.m01.s002" corresp="#o.j6.a1685.m01.s002">Janvier.</s></head>
+<p><s xml:id="m.j6.a1685.m01.s003" corresp="#o.j6.a1685.m01.s003">Le samedi 6 au soir, on apprit que ma sœur Dorothée était morte le jeudi précédent, 4 du mois, à six heures du soir, après une maladie de […] jours, étant demeurée le […]</s></p>
+<p><s xml:id="m.j6.a1685.m01.s004" corresp="#o.j6.a1685.m01.s004">Le lundi 8 [le manuscrit porte « 9 »], après vêpres, on dit sans chanter les vêpres et un nocturne des morts pour elle.</s></p>
+<p><s xml:id="m.j6.a1685.m01.s005" corresp="#o.j6.a1685.m01.s005">Le mardi 9 [« 10 »], après tierce, on chanta laudes et la messe, et le soir, à l'heure de la lecture, on dit les sept psaumes.</s>
+<s xml:id="m.j6.a1685.m01.s006" corresp="#o.j6.a1685.m01.s006">On a fait son trentain à Pretiosa, mais non au réfectoire, et on n'a point demandé la miséricorde.</s></p>
+<p><s xml:id="m.j6.a1685.m01.s007" corresp="#o.j6.a1685.m01.s007">Le mercredi 10 [« 11 »], après vêpres, on chanta les vêpres et un nocturne des morts avec les répons pour le bout de l'an de M. de Sacy.</s>
+<s xml:id="m.j6.a1685.m01.s008" corresp="#o.j6.a1685.m01.s008">Les ecclésiastiques officièrent et dirent les leçons.</s>
+<s xml:id="m.j6.a1685.m01.s009" corresp="#o.j6.a1685.m01.s009">Le service fut solennel, à deux chantres.</s></p>
+<p><s xml:id="m.j6.a1685.m01.s010" corresp="#o.j6.a1685.m01.s010">[En marge : La permission de M. Bocquillot pour confesser est datée du 5 janvier.]</s></p>
+<p><s xml:id="m.j6.a1685.m01.s011" corresp="#o.j6.a1685.m01.s011">Le jeudi 11 [« 12 »], on joignit laudes à matines.</s>
+<s xml:id="m.j6.a1685.m01.s012" corresp="#o.j6.a1685.m01.s012">On sonna prime à six heures, suivie de Pretiosa, après quoi on chanta laudes, la messe de Requiem et le Libera.</s>
+<s xml:id="m.j6.a1685.m01.s013" corresp="#o.j6.a1685.m01.s013">Les ecclésiastiques entrèrent pour venir à la sépulture, où il y avait la représentation et les herses.</s>
+<s xml:id="m.j6.a1685.m01.s014" corresp="#o.j6.a1685.m01.s014">M. Eustace officia, M. Bocquillot diacre, M. Sanson sous-diacre, et avec des cierges M. Thiboust [biffé : M. de Saint-Lambert] et M. L'Hermite.</s>
+<pb n="237r"/></p>
+<p><s xml:id="m.j6.a1685.m01.s015" corresp="#o.j6.a1685.m01.s015">On fut obligé de faire ce service ce jour-là parce que MM. Thomas étaient arrivés pour y assister dès le mardi soir, trop tard pour pouvoir le commencer, et voulaient s'en aller le jeudi de bonne heure à cause des mauvais chemins.</s>
+<s xml:id="m.j6.a1685.m01.s016" corresp="#o.j6.a1685.m01.s016">Sans cela on n'aurait pas pris un jeudi.</s></p>
+<p><s xml:id="m.j6.a1685.m01.s017" corresp="#o.j6.a1685.m01.s017">Le lundi 29, jour même du bout de l'an de feu notre Mère, on dit laudes des morts et la messe de Requiem après tierce.</s>
+<s xml:id="m.j6.a1685.m01.s018" corresp="#o.j6.a1685.m01.s018">M. de Pomponne était venu exprès [pour y assister] la veille, dimanche, à six heures du soir.</s>
+<s xml:id="m.j6.a1685.m01.s019" corresp="#o.j6.a1685.m01.s019">Ce fut M. de La Grange qui la chanta ; il était venu aussi pour y assister.</s>
+<s xml:id="m.j6.a1685.m01.s020" corresp="#o.j6.a1685.m01.s020">M. Eustace fut diacre, M. Bocquillot sous-diacre.</s>
+<s xml:id="m.j6.a1685.m01.s021" corresp="#o.j6.a1685.m01.s021">M. le curé de Dampierre et M. de Saint-Lambert furent priés aussi et s'y trouvèrent.</s>
+<s xml:id="m.j6.a1685.m01.s022" corresp="#o.j6.a1685.m01.s022">Mais M. de Saint-Lambert ne put demeurer jusqu'au bout, parce qu'on vint le chercher pour assister un de ses paroissiens qui se mourait.</s></p>
+<p><s xml:id="m.j6.a1685.m01.s023" corresp="#o.j6.a1685.m01.s023">[En marge : On pria le curé de Montigny, mais il ne vint point.]</s></p>
+<p><s xml:id="m.j6.a1685.m01.s024" corresp="#o.j6.a1685.m01.s024">Après la messe on chanta le Libera.</s>
+<s xml:id="m.j6.a1685.m01.s025" corresp="#o.j6.a1685.m01.s025">Les ecclésiastiques nommés ci-dessus y entrèrent, avec M. Thiboust, M. Sanson et M. L'Hermite.</s></p>
+<p><s xml:id="m.j6.a1685.m01.s026" corresp="#o.j6.a1685.m01.s026">L'après-dînée, après none, on chanta les vêpres et un nocturne des morts avec les répons, pour achever le service.</s>
+<s xml:id="m.j6.a1685.m01.s027" corresp="#o.j6.a1685.m01.s027">On sonna les deux cloches, mais ce furent les semainières du Deus [in adjutorium] et de l'invitatoire qui officièrent.</s></p>
+<p><s xml:id="m.j6.a1685.m01.s028" corresp="#o.j6.a1685.m01.s028">Pendant le service il y eut sur la fosse les six chandeliers avec des cierges allumés.</s></p>
+<p><s xml:id="m.j6.a1685.m01.s029" corresp="#o.j6.a1685.m01.s029">Le mardi 30, on fit celui de M. de Luzancy.</s>
+<s xml:id="m.j6.a1685.m01.s030" corresp="#o.j6.a1685.m01.s030">Et parce que M. de Pomponne voulait s'en retourner le jour même, on joignit laudes à matines pour dire celles des morts, et la messe de Requiem après Pretiosa.</s>
+<pb n="237v"/><s xml:id="m.j6.a1685.m01.s031" corresp="#o.j6.a1685.m01.s031">Ce fut M. de La Grange qui officia, M. Eustace diacre, M. Sanson sous-diacre, et assistants MM. Thiboust et L'Hermite.</s>
+<s xml:id="m.j6.a1685.m01.s032" corresp="#o.j6.a1685.m01.s032">On n'en pria pas d'autres à cause de l'heure.</s></p>
+<p><s xml:id="m.j6.a1685.m01.s033" corresp="#o.j6.a1685.m01.s033">L'après-dînée, après none, on dit les vêpres et le nocturne comme pour notre Mère.</s>
+<s xml:id="m.j6.a1685.m01.s034" corresp="#o.j6.a1685.m01.s034">Tout fut chanté.</s>
+<s xml:id="m.j6.a1685.m01.s035" corresp="#o.j6.a1685.m01.s035">M. de Pomponne s'en était retourné.</s>
+<s xml:id="m.j6.a1685.m01.s036" corresp="#o.j6.a1685.m01.s036">Il y avait la représentation sur la sépulture, avec les herses et quatre chandeliers.</s>
+<s xml:id="m.j6.a1685.m01.s037" corresp="#o.j6.a1685.m01.s037">Les ecclésiastiques entrèrent.</s>
+<s xml:id="m.j6.a1685.m01.s038" corresp="#o.j6.a1685.m01.s038">Tous nos domestiques assistèrent à ces deux services anniversaires.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="j4">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal (1661-1696). Tome IV : 1668 (extraits)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+      </titleStmt>
+      <publicationStmt><publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability></publicationStmt>
+      <sourceDesc><p>BnF, ms. Français 17777 (ark:/12148/btv1b52509428c).</p></sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <xi:include href="jpr-j4-a1668-m01.xml"/>
+  <xi:include href="jpr-j4-a1668-m02.xml"/>
+  <xi:include href="jpr-j4-a1668-m03.xml"/>
+  <xi:include href="jpr-j4-a1668-m04.xml"/>
+  <xi:include href="jpr-j4-a1668-m05.xml"/>
+  <xi:include href="jpr-j4-a1668-m06.xml"/>
+  <xi:include href="jpr-j4-a1668-m07.xml"/>
+  <xi:include href="jpr-j4-a1668-m08.xml"/>
+  <xi:include href="jpr-j4-a1668-m09.xml"/>
+  <xi:include href="jpr-j4-a1668-m10.xml"/>
+  <xi:include href="jpr-j4-a1668-m11.xml"/>
+  <xi:include href="jpr-j4-a1668-m12.xml"/>
+  <xi:include href="jpr-j4-a1668-m12p.xml"/>
+</teiCorpus>

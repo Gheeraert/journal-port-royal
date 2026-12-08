@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1669.m08p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : août 1669, billet collé (fol. 49v–49v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1669.m08p">
+<pb n="49v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f102.item"/>
+<fw type="folio" place="top-right">50</fw>
+<head><s xml:id="o.j5.a1669.m08p.s001"><lb n="1"/>+ le 14. Aoust 1669 <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice>
+<lb n="2"/>Benoist écrivit ce billet a <choice><abbr>N.M.</abbr><expan>Nostre Mere</expan></choice>
+<lb n="3"/>qui apparemment luy avoit
+<lb n="4"/>parlé de faire des Novices.</s></head>
+<p><s xml:id="o.j5.a1669.m08p.s002"><lb n="5"/><hi rend="underline">Au reste j'ay fort observé ce que</hi>
+<lb n="6"/><hi rend="underline">vous m'ecrivez des Novices en suitte</hi>
+<lb n="7"/><hi rend="underline">de la Declaration du Roy.</hi></s>
+<s xml:id="o.j5.a1669.m08p.s003"><hi rend="underline">Je sçay</hi>
+<lb n="8"/><hi rend="underline">maintenant qu'elle n'est que generale</hi>
+<lb n="9"/><hi rend="underline">cette deffence d'en recevoir, que vous</hi>
+<lb n="10"/><hi rend="underline">n'y avez pas plus de part que toutes</hi>
+<lb n="11"/><hi rend="underline">les autres Maisons Religieuses et que</hi>
+<lb n="12"/><hi rend="underline">vous n'en estes aucunement distinguées</hi></s>
+<s xml:id="o.j5.a1669.m08p.s004"><lb n="13"/><hi rend="underline">En suitte de quoy et supposé ce qu'on</hi>
+<lb n="14"/><hi rend="underline">m'a dit se passer icy et ailleurs dans</hi>
+<lb n="15"/><hi rend="underline">les autres maisons regulieres je ne doute</hi>
+<lb n="16"/><hi rend="underline">pas que vous n'en puissiez recevoir.</hi></s>
+<s xml:id="o.j5.a1669.m08p.s005"><lb n="17"/><hi rend="underline">Ma pensée neantmoins seroit de ne</hi>
+<lb n="18"/><hi rend="underline">vous pas presser jusqu'a ce qu'en tout</hi>
+<lb n="19"/><hi rend="underline">cas <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archevesque</expan></choice> en ayant par respect</hi>
+<lb n="20"/><hi rend="underline">esté consulté l'eust approuvé et cela</hi>
+<lb n="21"/><hi rend="underline">pour temoigner vostre soumission</hi>
+<lb n="22"/><hi rend="underline">aux volontez du Roy, justifier vostre</hi>
+<lb n="23"/><hi rend="underline">conduite a Mondit Seigneur et pour</hi>
+<lb n="24"/><hi rend="underline">enfin oster toute prise sur vous et sur</hi>
+<lb n="25"/><hi rend="underline">ceux qui prennent vos interests.</hi></s>
+<lb n="26"/><gap reason="illisible"/></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1669.m08p">
+<pb n="49v"/>
+<head><s xml:id="m.j5.a1669.m08p.s001" corresp="#o.j5.a1669.m08p.s001">Le 14 août 1669, Monsieur de Saint-Benoît écrivit ce billet à notre mère, qui apparemment lui avait parlé de prendre des novices.</s></head>
+<p><s xml:id="m.j5.a1669.m08p.s002" corresp="#o.j5.a1669.m08p.s002">Au reste, j'ai bien noté ce que vous m'écrivez des novices à la suite de la déclaration du roi.</s>
+<s xml:id="m.j5.a1669.m08p.s003" corresp="#o.j5.a1669.m08p.s003">Je sais maintenant que cette défense d'en recevoir n'est que générale, que vous n'y avez pas plus de part que toutes les autres maisons religieuses, et que vous n'en êtes aucunement distinguées.</s>
+<s xml:id="m.j5.a1669.m08p.s004" corresp="#o.j5.a1669.m08p.s004">Sur quoi, et compte tenu de ce qu'on m'a dit se passer ici et ailleurs dans les autres maisons régulières, je ne doute pas que vous ne puissiez en recevoir.</s>
+<s xml:id="m.j5.a1669.m08p.s005" corresp="#o.j5.a1669.m08p.s005">Mon avis néanmoins serait de ne pas vous presser, jusqu'à ce que, en tout état de cause, Monseigneur l'archevêque, ayant été consulté par respect, l'eût approuvé, et cela pour témoigner votre soumission aux volontés du roi, justifier votre conduite auprès de mondit seigneur et, enfin, ôter toute prise sur vous et sur ceux qui prennent vos intérêts.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

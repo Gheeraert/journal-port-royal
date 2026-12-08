@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1682.m10">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : octobre 1682 : maladie de M. Hamon ; permission pour les reliques de saint Bernard (fol. 186v–186bisv)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1682.m10">
+<pb n="186v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f414.item"/>
+<fw type="head" place="top-right">1682</fw>
+<fw type="head" place="top-right">octobre</fw>
+<head><s xml:id="o.j6.a1682.m10.s001"><lb n="1"/>Octobre.</s></head>
+<p><s xml:id="o.j6.a1682.m10.s002"><lb n="2"/>Le Lundy 12.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le tourneux donna l'Extreme onction a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon a l'heure de Vespres</s>
+<s xml:id="o.j6.a1682.m10.s003">Il estoit mal<add place="above">ade</add> <del rend="strikethrough">d'vne p</del> des le Vendredy 26. Septembre d'vne fieure tierce qui auoit paru tres peu de chose.</s>
+<s xml:id="o.j6.a1682.m10.s004">Il auoit mesme voulu la veille Dimanche venir au sermon de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Clerc qui auoit presché Mais on ne luy auoit pas accor<supplied reason="reliure">dé</supplied>.</s>
+<s xml:id="o.j6.a1682.m10.s005">Cependant ce jour cy vers deux heures apres Midy il se trouua dans vn tel estat qu'ayant la teste tout a fait prise on ne le jugea pas capable de receuoir le Viatique,</s>
+<s xml:id="o.j6.a1682.m10.s006">D'abord que cet accident luy prit il repondoit encore a ce qu'on luy demandoit,</s>
+<s xml:id="o.j6.a1682.m10.s007">Mais son assoupissement augmenta si fort durant que l'on disposoit toutes choses pour les <choice><abbr>S.S.</abbr><expan>Saints Sacremens</expan></choice> et pour auoir du secours ayant enuoyé promptement au Menil pour auoir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Guerbois &amp; a <unclear>Ath<supplied reason="reliure">…</supplied></unclear> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Leteur, et a Paris <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Leger que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le tourneux voyant empirer de cette sorte creut luy deuoir donner l'extreme onction au moins <del rend="strikethrough">afin</del> <add place="above">auant</add> que d'essayer aucun remede ne scachant s'il les pourroit porter</s>
+<s xml:id="o.j6.a1682.m10.s008">Apres l'extreme onction on le saigna, <supplied reason="reliure">on</supplied> le scarifia on luy donna <del rend="strikethrough">l'extreme onc</del> du vin Emetique</s>
+<s xml:id="o.j6.a1682.m10.s009"><supplied reason="reliure">mais</supplied> cela n'eut pas grand effet,</s>
+<s xml:id="o.j6.a1682.m10.s010">il passa toute la nuit presque au mesme etat.</s></p>
+<p><s xml:id="o.j6.a1682.m10.s011"><lb n="3"/>Le lendemain Mardy 13. Il se trouua vn peu mieux et auec plus de connoissance sur le Matin de sorte qu'on luy donna le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Viatique.</s>
+<s xml:id="o.j6.a1682.m10.s012">L'apres disnée il retomb<supplied reason="reliure">a</supplied> encore dans le mesme accident qui luy dura encore la nuit,</s>
+<s xml:id="o.j6.a1682.m10.s013">Mais depuis le Mecredy il fut de mieux en mieux et sa teste ne se rengagea plus.</s>
+<pb n="186bisr" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f415.item"/></p>
+<p><s xml:id="o.j6.a1682.m10.s014"><lb n="1"/>Le 2. Octobr 1682 <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Grenet demanda a <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> la permission verbale d'honorer les Reliques de la Coule &amp; du Cilice &amp;c.</s>
+<s xml:id="o.j6.a1682.m10.s015">Il manda a <choice><abbr>N.M.</abbr><expan>Nostre Mere</expan></choice> qu'il l'auoit eue</s>
+<pb n="186bisv" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f416.item"/></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1682.m10">
+<pb n="186v"/>
+<head><s xml:id="m.j6.a1682.m10.s001" corresp="#o.j6.a1682.m10.s001">Octobre.</s></head>
+<p><s xml:id="m.j6.a1682.m10.s002" corresp="#o.j6.a1682.m10.s002">Le lundi 12, M. Le Tourneux donna l'extrême-onction à M. Hamon à l'heure des vêpres.</s>
+<s xml:id="m.j6.a1682.m10.s003" corresp="#o.j6.a1682.m10.s003">Il était malade depuis le vendredi 26 septembre d'une fièvre tierce qui avait paru très peu de chose.</s>
+<s xml:id="m.j6.a1682.m10.s004" corresp="#o.j6.a1682.m10.s004">Il avait même voulu, la veille, dimanche, venir au sermon de M. Le Clerc, qui avait prêché, mais on ne le lui avait pas permis.</s>
+<s xml:id="m.j6.a1682.m10.s005" corresp="#o.j6.a1682.m10.s005">Cependant ce jour-ci, vers deux heures après midi, il se trouva dans un tel état qu'ayant la tête tout à fait prise, on ne le jugea pas capable de recevoir le viatique.</s>
+<s xml:id="m.j6.a1682.m10.s006" corresp="#o.j6.a1682.m10.s006">Au moment où cet accident le prit, il répondait encore à ce qu'on lui demandait.</s>
+<s xml:id="m.j6.a1682.m10.s007" corresp="#o.j6.a1682.m10.s007">Mais son assoupissement augmenta si fort pendant qu'on disposait toutes choses pour les saints sacrements, et qu'on envoyait en hâte chercher du secours, au Mesnil M. Guerbois, à Ath[…] [?] M. Leteur, et à Paris M. Léger, que M. Le Tourneux, le voyant empirer de la sorte, crut devoir lui donner l'extrême-onction au moins avant d'essayer aucun remède, ne sachant s'il pourrait les supporter.</s>
+<s xml:id="m.j6.a1682.m10.s008" corresp="#o.j6.a1682.m10.s008">Après l'extrême-onction, on le saigna, on le scarifia, on lui donna du vin émétique.</s>
+<s xml:id="m.j6.a1682.m10.s009" corresp="#o.j6.a1682.m10.s009">Mais cela n'eut pas grand effet.</s>
+<s xml:id="m.j6.a1682.m10.s010" corresp="#o.j6.a1682.m10.s010">Il passa toute la nuit à peu près dans le même état.</s></p>
+<p><s xml:id="m.j6.a1682.m10.s011" corresp="#o.j6.a1682.m10.s011">Le lendemain mardi 13, il se trouva un peu mieux, avec plus de connaissance, vers le matin, de sorte qu'on lui donna le saint viatique.</s>
+<s xml:id="m.j6.a1682.m10.s012" corresp="#o.j6.a1682.m10.s012">L'après-dînée, il retomba encore dans le même accident, qui lui dura encore la nuit.</s>
+<s xml:id="m.j6.a1682.m10.s013" corresp="#o.j6.a1682.m10.s013">Mais depuis le mercredi, il alla de mieux en mieux, et sa tête ne se prit plus.</s>
+<pb n="186bisr"/></p>
+<p><s xml:id="m.j6.a1682.m10.s014" corresp="#o.j6.a1682.m10.s014">Le 2 octobre 1682, M. Grenet demanda à M. l'Archevêque la permission verbale d'honorer les reliques de la coule et du cilice, etc.</s>
+<s xml:id="m.j6.a1682.m10.s015" corresp="#o.j6.a1682.m10.s015">Il manda à notre Mère qu'il l'avait obtenue.</s>
+<pb n="186bisv"/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

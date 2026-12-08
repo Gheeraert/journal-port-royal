@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1681.m05">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mai 1681 (fol. 117v–121r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1681.m05">
+<pb n="117v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f274.item"/>
+<fw type="head" place="top-right">1681. May.</fw>
+<head><s xml:id="o.j6.a1681.m05.s001"><lb n="1"/>May</s></head>
+<p><s xml:id="o.j6.a1681.m05.s002"><lb n="2"/>Le Vendredy 9.e Apres Vespres on chanta Vespres &amp; les 3. <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans les <choice><abbr>℟</abbr><expan>Repons</expan></choice> pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Meaux decedé en son diocese le Dimanche 27.e du Mois precedent</s></p>
+<p><s xml:id="o.j6.a1681.m05.s003"><lb n="3"/>Le Samedy 10.e Apres tierces Laudes la Messe le <foreign xml:lang="la" rend="underline">Libera</foreign></s></p>
+<p><s xml:id="o.j6.a1681.m05.s004"><lb n="4"/><note place="margin"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist chanta la grande Messe, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite Diacre</note></s></p>
+<p><s xml:id="o.j6.a1681.m05.s005"><lb n="5"/>Le Lundy le Mardy &amp; le Mecredy des Rogations on fit les Processions au Jardin <del rend="strikethrough">comme</del> aux mesmes lieux marquez dans le Journal de l'Année 1678.</s>
+<s xml:id="o.j6.a1681.m05.s006">On ne les sonna qu'a cinq heures trois quarts</s></p>
+<p><s xml:id="o.j6.a1681.m05.s007"><lb n="6"/>Le Mardy des Rogations 13.e Apres la grande Messe <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Benoist fit l'ouuerture de la visite que <choice><abbr>N.M.</abbr><expan>Nostre Mere</expan></choice> l'auoit prié de faire,</s>
+<s xml:id="o.j6.a1681.m05.s008">Il parla d'abord a la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> sur ce sujet a la grande grille du <choice><abbr>Ch.r</abbr><expan>Choeur</expan></choice> accompagné de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite, &amp; puis il fit la visite du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement pendant que les <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> chanterent selon la coutume</s>
+<s xml:id="o.j6.a1681.m05.s009">Il commença en suite le scrutin par Nostre Mere.</s></p>
+<p><s xml:id="o.j6.a1681.m05.s010"><lb n="7"/>Le Mecredy des Rogations 14.e A cinq heures &amp; demie la procession de Montigny arriua chantant <foreign xml:lang="la" rend="underline">Regina</foreign>,</s>
+<s xml:id="o.j6.a1681.m05.s011">Le Curé dit en suite la Messe puis ils s'en retournerent chantant les Litanies des Saints,</s>
+<s xml:id="o.j6.a1681.m05.s012">Nostre procession n'estoit pas encore de retour.</s></p>
+<p><s xml:id="o.j6.a1681.m05.s013"><lb n="8"/>Le Vendredy 16.e Le Lundy 19.e &amp; le Jeudy 22.e on fit trois processions chantant les <foreign xml:lang="la" rend="underline">Miserere</foreign> pour demander a Dieu de la pluye dont on auoit vn extreme besoin.</s>
+<s xml:id="o.j6.a1681.m05.s014">Les deux premieres se firent au Cloistre &amp; la 3.e au Jardin</s>
+<s xml:id="o.j6.a1681.m05.s015">On auança Vespres d'vn quart d'heure a cause de l'Adoration.</s></p>
+<p><s xml:id="o.j6.a1681.m05.s016"><lb n="9"/>Le Dimanche 25.e Jour de la pentecoste Ce fut
+<pb n="121r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f281.item"/><fw type="head" place="top-right">1681. May</fw><fw type="folio" place="top-right">121</fw><lb n="1"/>vn Ecclesiastique de la paroisse de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jacques que l'on alla querir exprés a paris qui officia a la grande Messe <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist se trouuant mal de sa poitrine et d'vn saignement de nez a quoy il est sujet presentement, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite seruit de Diacre.</s></p>
+<p><s xml:id="o.j6.a1681.m05.s017"><lb n="2"/><note place="margin">Il se nomme <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Puits.</note></s></p>
+<p><s xml:id="o.j6.a1681.m05.s018"><lb n="3"/>Le Mardy de la pentecoste 27.e Monsieur du Puits, retourna a paris, &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite chanta la Messe sans diacre ny Sousdiacre.</s></p>
+<p><s xml:id="o.j6.a1681.m05.s019"><lb n="4"/>Le mesme Jour la procession de Poissy arriua ceans a Midy, et celle de Chasteaufort vers vne heure et demie.</s>
+<s xml:id="o.j6.a1681.m05.s020">La parroisse de Poissy chantoit en entrant dans l'Eglise le <choice><abbr>V.</abbr><expan>Verset</expan></choice> <foreign xml:lang="la" rend="underline">Accende lumen sensibus</foreign> &amp;c de l'hymne <foreign xml:lang="la" rend="underline">Veni Creator</foreign>, qu'ils auoient commencée en chemin.</s>
+<s xml:id="o.j6.a1681.m05.s021">Apres l'auoir acheuée &amp; le <choice><abbr>V.</abbr><expan>Verset</expan></choice> &amp; l'oraison <foreign xml:lang="la" rend="underline">Deus qui corda</foreign> ils chanterent 3. fois <foreign xml:lang="la" rend="underline">Domine saluum fac regem</foreign> &amp;c auec le <foreign xml:lang="la" rend="underline">Gloria patri</foreign>,</s>
+<s xml:id="o.j6.a1681.m05.s022">Puis <foreign xml:lang="la" rend="underline">Regina coeli</foreign> le verset &amp; l'oraison, &amp; en suite s'en retournerent apres auoir commencé les grandes Litanies &amp; chanté trois fois <foreign xml:lang="la" rend="underline">Sancte Laurenti</foreign>.</s></p>
+<p><s xml:id="o.j6.a1681.m05.s023"><lb n="5"/>Celle de Chasteaufort chanta d'abord le <choice><abbr>R.</abbr><expan>Repons</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Laurens <foreign xml:lang="la" rend="underline">Beatus Laurentius bonum opus</foreign> &amp;c C'est le premier des Matines de l'ancien Breuiaire</s>
+<s xml:id="o.j6.a1681.m05.s024">Et apres le verset &amp; l'oraison du <choice><abbr>S.t</abbr><expan>Saint</expan></choice> <foreign xml:lang="la" rend="underline">Regina coeli</foreign> puis les grandes Litanies en s'en retournant, &amp; comme les autres dirent 3. fois <foreign xml:lang="la" rend="underline">Sancte Laurenti</foreign> apres auoir dit <foreign xml:lang="la" rend="underline">Sancta Maria</foreign>.</s></p>
+<p><s xml:id="o.j6.a1681.m05.s025"><lb n="6"/>Le mesme Jour et les <del rend="strikethrough">quatre</del> <add place="above">trois</add> suiuans jusqu'au Samedy veille de la trinité l'on fit apres Complies vne procession en psalmodiant les sept pseaumes et les Litanies pour demander a Dieu la pluye que l'on n'auoit point encore obtenue</s>
+<s xml:id="o.j6.a1681.m05.s026">Elles se firent au Jardin</s>
+<s xml:id="o.j6.a1681.m05.s027">Il plut le jour de la trinité.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1681.m05">
+<pb n="117v"/>
+<head><s xml:id="m.j6.a1681.m05.s001" corresp="#o.j6.a1681.m05.s001">Mai.</s></head>
+<p><s xml:id="m.j6.a1681.m05.s002" corresp="#o.j6.a1681.m05.s002">Le vendredi 9, après vêpres, on chanta les vêpres et les trois nocturnes des morts, sans les répons, pour M. de Meaux, décédé dans son diocèse le dimanche 27 du mois précédent.</s></p>
+<p><s xml:id="m.j6.a1681.m05.s003" corresp="#o.j6.a1681.m05.s003">Le samedi 10, après tierce, laudes, la messe et le Libera.</s></p>
+<p><s xml:id="m.j6.a1681.m05.s004" corresp="#o.j6.a1681.m05.s004">[En marge : M. de Saint-Benoist chanta la grand-messe, M. L'Hermite fut diacre.]</s></p>
+<p><s xml:id="m.j6.a1681.m05.s005" corresp="#o.j6.a1681.m05.s005">Le lundi, le mardi et le mercredi des Rogations, on fit les processions au jardin, aux mêmes endroits que ceux qui sont marqués dans le journal de l'année 1678.</s>
+<s xml:id="m.j6.a1681.m05.s006" corresp="#o.j6.a1681.m05.s006">On ne les sonna qu'à cinq heures trois quarts.</s></p>
+<p><s xml:id="m.j6.a1681.m05.s007" corresp="#o.j6.a1681.m05.s007">Le mardi des Rogations, 13, après la grand-messe, M. de Saint-Benoist fit l'ouverture de la visite que notre Mère l'avait prié de faire.</s>
+<s xml:id="m.j6.a1681.m05.s008" corresp="#o.j6.a1681.m05.s008">Il parla d'abord à la communauté sur ce sujet, à la grande grille du chœur, accompagné de M. L'Hermite, puis il fit la visite du Saint-Sacrement pendant que les sœurs chantaient selon la coutume.</s>
+<s xml:id="m.j6.a1681.m05.s009" corresp="#o.j6.a1681.m05.s009">Il commença ensuite le scrutin par notre Mère.</s></p>
+<p><s xml:id="m.j6.a1681.m05.s010" corresp="#o.j6.a1681.m05.s010">Le mercredi des Rogations, 14, à cinq heures et demie, la procession de Montigny arriva en chantant le Regina.</s>
+<s xml:id="m.j6.a1681.m05.s011" corresp="#o.j6.a1681.m05.s011">Le curé dit ensuite la messe, puis ils s'en retournèrent en chantant les litanies des saints.</s>
+<s xml:id="m.j6.a1681.m05.s012" corresp="#o.j6.a1681.m05.s012">Notre procession n'était pas encore de retour.</s></p>
+<p><s xml:id="m.j6.a1681.m05.s013" corresp="#o.j6.a1681.m05.s013">Le vendredi 16, le lundi 19 et le jeudi 22, on fit trois processions en chantant le Miserere, pour demander à Dieu de la pluie, dont on avait un extrême besoin.</s>
+<s xml:id="m.j6.a1681.m05.s014" corresp="#o.j6.a1681.m05.s014">Les deux premières se firent au cloître, et la troisième au jardin.</s>
+<s xml:id="m.j6.a1681.m05.s015" corresp="#o.j6.a1681.m05.s015">On avança vêpres d'un quart d'heure à cause de l'adoration.</s></p>
+<p><pb n="121r"/><s xml:id="m.j6.a1681.m05.s016" corresp="#o.j6.a1681.m05.s016">Le dimanche 25, jour de la Pentecôte, ce fut un ecclésiastique de la paroisse Saint-Jacques, qu'on alla chercher exprès à Paris, qui officia à la grand-messe, M. de Saint-Benoist se trouvant mal de la poitrine et d'un saignement de nez, auquel il est sujet à présent ; M. L'Hermite servit de diacre.</s></p>
+<p><s xml:id="m.j6.a1681.m05.s017" corresp="#o.j6.a1681.m05.s017">[En marge : Il se nomme M. du Puits.]</s></p>
+<p><s xml:id="m.j6.a1681.m05.s018" corresp="#o.j6.a1681.m05.s018">Le mardi de la Pentecôte, 27, M. du Puits retourna à Paris, et M. L'Hermite chanta la messe sans diacre ni sous-diacre.</s></p>
+<p><s xml:id="m.j6.a1681.m05.s019" corresp="#o.j6.a1681.m05.s019">Le même jour, la procession de Poissy arriva céans à midi, et celle de Châteaufort vers une heure et demie.</s>
+<s xml:id="m.j6.a1681.m05.s020" corresp="#o.j6.a1681.m05.s020">La paroisse de Poissy chantait, en entrant dans l'église, le verset Accende lumen sensibus, etc., de l'hymne Veni Creator, qu'ils avaient commencée en chemin.</s>
+<s xml:id="m.j6.a1681.m05.s021" corresp="#o.j6.a1681.m05.s021">Après l'avoir achevée, avec le verset et l'oraison Deus qui corda, ils chantèrent trois fois Domine salvum fac regem, etc., avec le Gloria Patri ;</s>
+<s xml:id="m.j6.a1681.m05.s022" corresp="#o.j6.a1681.m05.s022">puis le Regina caeli, le verset et l'oraison ; ensuite ils s'en retournèrent après avoir commencé les grandes litanies et chanté trois fois Sancte Laurenti.</s></p>
+<p><s xml:id="m.j6.a1681.m05.s023" corresp="#o.j6.a1681.m05.s023">Celle de Châteaufort chanta d'abord le répons de saint Laurent Beatus Laurentius bonum opus, etc. ; c'est le premier des matines de l'ancien bréviaire.</s>
+<s xml:id="m.j6.a1681.m05.s024" corresp="#o.j6.a1681.m05.s024">Puis, après le verset et l'oraison du saint, le Regina caeli, puis les grandes litanies en s'en retournant ; et, comme les autres, ils dirent trois fois Sancte Laurenti après avoir dit Sancta Maria.</s></p>
+<p><s xml:id="m.j6.a1681.m05.s025" corresp="#o.j6.a1681.m05.s025">Le même jour et les trois suivants, jusqu'au samedi veille de la Trinité, on fit après complies une procession en psalmodiant les sept psaumes et les litanies, pour demander à Dieu la pluie, qu'on n'avait pas encore obtenue.</s>
+<s xml:id="m.j6.a1681.m05.s026" corresp="#o.j6.a1681.m05.s026">Elles se firent au jardin.</s>
+<s xml:id="m.j6.a1681.m05.s027" corresp="#o.j6.a1681.m05.s027">Il plut le jour de la Trinité.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

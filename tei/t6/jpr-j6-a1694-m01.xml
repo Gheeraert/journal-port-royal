@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1694.m01">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : janvier 1694 : service de ma sœur Denise ; mort de ma sœur Claire-Martine, religieuse de Saintes ; Mlle Caillon reçoit les sacrements (fol. 344v–345v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1694.m01">
+<pb n="344v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f736.item"/>
+<head><s xml:id="o.j6.a1694.m01.s001"><lb n="1"/>1694.</s></head>
+<head><s xml:id="o.j6.a1694.m01.s002"><lb n="2"/>Janvier</s></head>
+<p><s xml:id="o.j6.a1694.m01.s003"><lb n="3"/>Le Lundy <del rend="strikethrough">4.e</del> quatrieme du Mois Apres tierces l'on chanta Laudes &amp; la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> pour le Seruice de <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Denise.</s>
+<s xml:id="o.j6.a1694.m01.s004">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace qui la dit <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner Diacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> L'hermite Soudiacre</s></p>
+<p><s xml:id="o.j6.a1694.m01.s005"><lb n="4"/>Apres None l'on dit les trois <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> sans chanter excepté le Libera qui le fut tout du long.</s>
+<s xml:id="o.j6.a1694.m01.s006">L'on ne repetta point Vespres qui auoient esté dittes deuant l'enterrement</s></p>
+<p><s xml:id="o.j6.a1694.m01.s007"><lb n="5"/>A l'heure de la lecture l'on dit les sept pseaumes</s></p>
+<p><s xml:id="o.j6.a1694.m01.s008"><lb n="6"/>Le Mardy 5.e Notre Mere deposa <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Anastasie de sa Charge de seconde Souprieure ne la pouuant tenir auec celle de Cellerierre ou elle auoit esté établie le premier Jour de l'An</s>
+<s xml:id="o.j6.a1694.m01.s009">Elle n'en a point remis a sa place, Cét office n'étant pas necessaire.</s></p>
+<p><s xml:id="o.j6.a1694.m01.s010"><lb n="7"/>Le Samedy 9.e <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Claire Martine de <unclear>Maurine</unclear> <choice><abbr>R.se</abbr><expan>Religieuse</expan></choice> de Xaintes tomba malade l'apres dinée par vn grand frisson</s>
+<s xml:id="o.j6.a1694.m01.s011">Elle fut encore le lendemain <choice><abbr>Dim.</abbr><expan>Dimanche</expan></choice> a la 1.ere Messe et ce jour la demanda vn lit a l'Infirmerie.</s>
+<s xml:id="o.j6.a1694.m01.s012">La fieure parut tres forte dés ce jour, Mais sans accident n'ayant point de mal de côté</s>
+<s xml:id="o.j6.a1694.m01.s013">Elle ne crachoit point du tout, et se plaignoit seulement de mal de poitrine &amp; de douleur d'entrailles.</s>
+<pb n="345r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f737.item"/><fw type="head" place="top-right">Janvier 1694.</fw><fw type="folio" place="top-right">345</fw></p>
+<p><s xml:id="o.j6.a1694.m01.s014"><lb n="1"/>Le Mardy 12.e Elle commenca vn peu a raler surtout quand on luy faisoit des mouuemens</s>
+<s xml:id="o.j6.a1694.m01.s015">Le soir sur les 6. heures elle demanda les <choice><abbr>S.S.</abbr><expan>Saints Sacremens</expan></choice> auec empressement.</s>
+<s xml:id="o.j6.a1694.m01.s016">Comme il étoit tard et que l'on ne la jugeoit pas si proche de sa fin on pensoit a differer au lendemain.</s>
+<s xml:id="o.j6.a1694.m01.s017">Mais la Malade continuant a les demander, et étant assez mal pour juger qu'elle n'en pourroit reuenir, on les luy accorda et elle les receut apres Complies.</s>
+<s xml:id="o.j6.a1694.m01.s018">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner qui les luy donna, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> des Essarts &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> L'hermite y assisterent</s></p>
+<p><s xml:id="o.j6.a1694.m01.s019"><lb n="2"/>Le Mecredy 13. A trois heures <del rend="strikethrough">et demie</del> du matin venant encore de parler aux veilleuses elle voulut se retourner comme pour dormir du côté de la ruelle.</s>
+<s xml:id="o.j6.a1694.m01.s020">Dans ce grand mouuement elle passa sans que la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> y pust estre presente, Mais seulement les Malades qui se leuerent de leur lit.</s></p>
+<p><s xml:id="o.j6.a1694.m01.s021"><lb n="3"/>Le même jour apres None que l'on sonna a vne heure trois quarts, l'on dit Vespres et deux <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans chanter.</s></p>
+<p><s xml:id="o.j6.a1694.m01.s022"><lb n="4"/>A trois heures et vn quart Vespres du jour qui <del rend="strikethrough">Puis</del> étoient les premieres de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Hilaire dont on faisoit <add place="above">l'office</add> le lendemain Jeudy parce qu'il est double</s>
+<s xml:id="o.j6.a1694.m01.s023">Apres Vespres l'on fit le Conuoy dans la Galerie</s>
+<s xml:id="o.j6.a1694.m01.s024">Puis l'on chanta le 3.e <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> <del rend="strikethrough">sans</del> auec tous les Repons.</s></p>
+<p><s xml:id="o.j6.a1694.m01.s025"><lb n="5"/>Le Jeudy 14.e L'on dit Laudes en suite de Matines.</s>
+<s xml:id="o.j6.a1694.m01.s026">Tierces a huit heures et demie, suiuie
+<pb n="345v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f738.item"/><fw type="head" place="top-right">Janvier 1694.</fw><lb n="1"/>de Laudes et de la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> et puis l'enterrement.</s>
+<s xml:id="o.j6.a1694.m01.s027">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner qui officia, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> des Essarts Diacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace Soudiacre <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> L'hermite Acolites.</s>
+<s xml:id="o.j6.a1694.m01.s028">Il fit fort beau ce jour la <add place="above">la terre etoit gelée seulement de 6. ou 7 pouces.</add></s></p>
+<p><s xml:id="o.j6.a1694.m01.s029"><lb n="2"/>A l'heure de la lecture l'on dit les 7. pseaumes</s></p>
+<p><s xml:id="o.j6.a1694.m01.s030"><lb n="3"/><add place="above">Le Dimanche 17.e a neuf heures du soir</add> <del rend="strikethrough">Le Lundy 18.</del> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace donna les <choice><abbr>S.S.</abbr><expan>Saints Sacremens</expan></choice> a <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> Caillon qui depuis quelques temps étoit mal d'vne fieure quarte qui étoit deuenue continue auec quelques accidens, ayant de l'oppression, et ne gardant point de nourriture.</s>
+<s xml:id="o.j6.a1694.m01.s031"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Saue qui l'a traittée dans d'autres maladies etoit venu de Paris ce soir la même auec <choice><abbr>Mad.</abbr><expan>Madame</expan></choice> Caillon sa Mere et son frere aussy.</s>
+<s xml:id="o.j6.a1694.m01.s032">Et ce fut eux qui conclurent les <choice><abbr>S.S.</abbr><expan>Saints Sacremens</expan></choice> la teste de la malade commencant a s'engager.</s></p>
+<p><s xml:id="o.j6.a1694.m01.s033"><lb n="4"/>Le Vendredy 15.e Apres None on dit Vespres et les 3. <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans chanter pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Gallois decedé le de Decembre</s></p>
+<p><s xml:id="o.j6.a1694.m01.s034"><lb n="5"/>Le Samedy 16. on chanta Laudes &amp; la Messe auec le Libera.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1694.m01">
+<pb n="344v"/>
+<head><s xml:id="m.j6.a1694.m01.s001" corresp="#o.j6.a1694.m01.s001">1694.</s></head>
+<head><s xml:id="m.j6.a1694.m01.s002" corresp="#o.j6.a1694.m01.s002">Janvier.</s></head>
+<p><s xml:id="m.j6.a1694.m01.s003" corresp="#o.j6.a1694.m01.s003">Le lundi quatrième du mois, après tierce, on chanta les laudes et la messe de Requiem pour le service de ma sœur Denise.</s>
+<s xml:id="m.j6.a1694.m01.s004" corresp="#o.j6.a1694.m01.s004">Ce fut M. Eustace qui la dit, M. Marignier diacre, M. L'Hermite sous-diacre.</s></p>
+<p><s xml:id="m.j6.a1694.m01.s005" corresp="#o.j6.a1694.m01.s005">Après none, on dit les trois nocturnes sans chanter, excepté le Libera, qui le fut tout du long.</s>
+<s xml:id="m.j6.a1694.m01.s006" corresp="#o.j6.a1694.m01.s006">On ne répéta point les vêpres, qui avaient été dites avant l'enterrement.</s></p>
+<p><s xml:id="m.j6.a1694.m01.s007" corresp="#o.j6.a1694.m01.s007">À l'heure de la lecture, on dit les sept psaumes.</s></p>
+<p><s xml:id="m.j6.a1694.m01.s008" corresp="#o.j6.a1694.m01.s008">Le mardi 5, notre mère déchargea ma sœur Anastasie de sa charge de seconde sous-prieure, ne la pouvant tenir avec celle de cellérière, où elle avait été établie le premier jour de l'an.</s>
+<s xml:id="m.j6.a1694.m01.s009" corresp="#o.j6.a1694.m01.s009">Elle n'en a point remis à sa place, cet office n'étant pas nécessaire.</s></p>
+<p><s xml:id="m.j6.a1694.m01.s010" corresp="#o.j6.a1694.m01.s010">Le samedi 9, ma sœur Claire-Martine de Maurine [?], religieuse de Saintes, tomba malade l'après-dînée par un grand frisson.</s>
+<s xml:id="m.j6.a1694.m01.s011" corresp="#o.j6.a1694.m01.s011">Elle alla encore le lendemain dimanche à la première messe, et ce jour-là demanda un lit à l'infirmerie.</s>
+<s xml:id="m.j6.a1694.m01.s012" corresp="#o.j6.a1694.m01.s012">La fièvre parut très forte dès ce jour, mais sans accident, n'ayant point de mal de côté.</s>
+<s xml:id="m.j6.a1694.m01.s013" corresp="#o.j6.a1694.m01.s013">Elle ne crachait point du tout, et se plaignait seulement de mal de poitrine et de douleur d'entrailles.</s>
+<pb n="345r"/></p>
+<p><s xml:id="m.j6.a1694.m01.s014" corresp="#o.j6.a1694.m01.s014">Le mardi 12, elle commença un peu à râler, surtout quand on lui faisait faire des mouvements.</s>
+<s xml:id="m.j6.a1694.m01.s015" corresp="#o.j6.a1694.m01.s015">Le soir, sur les six heures, elle demanda les saints sacrements avec empressement.</s>
+<s xml:id="m.j6.a1694.m01.s016" corresp="#o.j6.a1694.m01.s016">Comme il était tard, et qu'on ne la jugeait pas si proche de sa fin, on pensait à différer au lendemain.</s>
+<s xml:id="m.j6.a1694.m01.s017" corresp="#o.j6.a1694.m01.s017">Mais la malade continuant à les demander, et étant assez mal pour faire juger qu'elle n'en pourrait revenir, on les lui accorda, et elle les reçut après complies.</s>
+<s xml:id="m.j6.a1694.m01.s018" corresp="#o.j6.a1694.m01.s018">Ce fut M. Marignier qui les lui donna ; M. Eustace, M. des Essarts et M. L'Hermite y assistèrent.</s></p>
+<p><s xml:id="m.j6.a1694.m01.s019" corresp="#o.j6.a1694.m01.s019">Le mercredi 13, à trois heures du matin, venant encore de parler aux veilleuses, elle voulut se retourner comme pour dormir du côté de la ruelle.</s>
+<s xml:id="m.j6.a1694.m01.s020" corresp="#o.j6.a1694.m01.s020">Dans ce grand mouvement, elle passa sans que la communauté y pût être présente, mais seulement les malades, qui se levèrent de leur lit.</s></p>
+<p><s xml:id="m.j6.a1694.m01.s021" corresp="#o.j6.a1694.m01.s021">Le même jour, après none, qu'on sonna à une heure trois quarts, on dit les vêpres et deux nocturnes des morts sans chanter.</s></p>
+<p><s xml:id="m.j6.a1694.m01.s022" corresp="#o.j6.a1694.m01.s022">À trois heures et quart, les vêpres du jour, qui étaient les premières de saint Hilaire, dont on faisait l'office le lendemain jeudi parce qu'il est double.</s>
+<s xml:id="m.j6.a1694.m01.s023" corresp="#o.j6.a1694.m01.s023">Après vêpres, on fit le convoi dans la galerie.</s>
+<s xml:id="m.j6.a1694.m01.s024" corresp="#o.j6.a1694.m01.s024">Puis on chanta le troisième nocturne avec tous les répons.</s></p>
+<p><s xml:id="m.j6.a1694.m01.s025" corresp="#o.j6.a1694.m01.s025">Le jeudi 14, on dit les laudes à la suite de matines.</s>
+<pb n="345v"/><s xml:id="m.j6.a1694.m01.s026" corresp="#o.j6.a1694.m01.s026">Tierce à huit heures et demie, suivie des laudes et de la messe de Requiem, et puis l'enterrement.</s>
+<s xml:id="m.j6.a1694.m01.s027" corresp="#o.j6.a1694.m01.s027">Ce fut M. Marignier qui officia, M. des Essarts diacre, M. Eustace sous-diacre, MM. L'Hermite acolytes.</s>
+<s xml:id="m.j6.a1694.m01.s028" corresp="#o.j6.a1694.m01.s028">Il fit fort beau ce jour-là ; la terre était gelée seulement de six ou sept pouces.</s></p>
+<p><s xml:id="m.j6.a1694.m01.s029" corresp="#o.j6.a1694.m01.s029">À l'heure de la lecture, on dit les sept psaumes.</s></p>
+<p><s xml:id="m.j6.a1694.m01.s030" corresp="#o.j6.a1694.m01.s030">Le dimanche 17, à neuf heures du soir, M. Eustace donna les saints sacrements à Mlle Caillon, qui depuis quelque temps était malade d'une fièvre quarte devenue continue, avec quelques accidents, ayant de l'oppression et ne gardant point de nourriture.</s>
+<s xml:id="m.j6.a1694.m01.s031" corresp="#o.j6.a1694.m01.s031">M. Save, qui l'a traitée dans d'autres maladies, était venu de Paris ce soir-là même, avec Mme Caillon, sa mère, et son frère aussi.</s>
+<s xml:id="m.j6.a1694.m01.s032" corresp="#o.j6.a1694.m01.s032">Et ce furent eux qui conclurent aux sacrements, la tête de la malade commençant à s'engager.</s></p>
+<p><s xml:id="m.j6.a1694.m01.s033" corresp="#o.j6.a1694.m01.s033">Le vendredi 15, après none, on dit les vêpres et les trois nocturnes des morts sans chanter pour M. Gallois, décédé le [date en blanc] décembre.</s></p>
+<p><s xml:id="m.j6.a1694.m01.s034" corresp="#o.j6.a1694.m01.s034">Le samedi 16, on chanta les laudes et la messe avec le Libera.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

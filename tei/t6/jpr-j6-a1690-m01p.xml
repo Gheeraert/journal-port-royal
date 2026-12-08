@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1690.m01p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : pièces insérées (fol. 289–292) : prière de la supérieure à « Mon très saint père » ; billet de Notre Mère à la communauté (23 janvier 1690) (fol. 289r–292v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1690.m01p">
+<pb n="289r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f623.item"/>
+<fw type="folio" place="top-right">289</fw>
+<head><s xml:id="o.j6.a1690.m01p.s001"><lb n="1"/>Gloire a Jesus au tres <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Sacrement</s></head>
+<head><s xml:id="o.j6.a1690.m01p.s002"><lb n="2"/>Ce 2 Aoust</s></head>
+<p type="piece"><s xml:id="o.j6.a1690.m01p.s003"><lb n="3"/>Souffrez Mon tres <choice><abbr>S.t</abbr><expan>Saint</expan></choice> pere que ie me iette encore a vos pieds auec toute cette Communauté dont on m'a confié le soin &amp; qu'apres vous auoir exposé tous les besoins generaux &amp; particuliers de nos ames que vous voyez dans la lumiere de Dieu ie vous conjure de nous obtenir a toutes vn renouuellement de ferueur &amp; de Charité pour marcher plus fidellement que nous ne faisons dans le Chemin estroit de la vie <choice><abbr>R.se</abbr><expan>Religieuse</expan></choice>.</s>
+<s xml:id="o.j6.a1690.m01p.s004">Fermez s'il vous plaist Mon <choice><abbr>S.t</abbr><expan>Saint</expan></choice> pere les portes de cette Maison &amp; celles de nos Coeurs a l'Esprit du Monde &amp; aux maximes relaschées &amp; corrompues que le Demon voudroit y introduire.</s>
+<s xml:id="o.j6.a1690.m01p.s005">Obtenez nous la grace d'estre oubliées &amp; negligées des personnes du Monde.</s>
+<s xml:id="o.j6.a1690.m01p.s006">faites nous aymer le silence la Morti
+<pb n="289v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f624.item"/><lb n="1"/>fication &amp; le recueillement.</s>
+<s xml:id="o.j6.a1690.m01p.s007">Je vous demande tres humblement pour moy la grace que ie puisse connoistre ce que que Dieu demande de moy pour la conduitte des ames.</s>
+<s xml:id="o.j6.a1690.m01p.s008">Obtenez moy l'esprit de zele &amp; de force pour reprimer les relaschemens &amp; pour ne me pas affoiblir auec les foibles.</s>
+<s xml:id="o.j6.a1690.m01p.s009">Obtenez moy encore s'il vous plaist la deliurance des tentations dont i'ay esté agittée depuis peu &amp; la force de les surmonter.</s>
+<s xml:id="o.j6.a1690.m01p.s010">Et sur tout obtenez moy la grace d'vne bonne Mort &amp; que ie puisse connoistre ce que ie dois faire pour m'y preparer en reparant les fautes de ma vie passée.</s>
+<s xml:id="o.j6.a1690.m01p.s011">Je vous demande la conuersion de ma Niece &amp; celle de quelques vnes de nos Soeurs et en particulier la mienne en ayant plus besoin que pas vne</s>
+<pb n="290r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f625.item"/><fw type="folio" place="top-right">290</fw><pb n="290v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f626.item"/><pb n="291r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f627.item"/><fw type="folio" place="top-right">291</fw></p>
+<head><s xml:id="o.j6.a1690.m01p.s012"><lb n="1"/>C'est Nostre Mere qui a fait ecrire cecy a la Communauté</s></head>
+<head><s xml:id="o.j6.a1690.m01p.s013"><lb n="2"/>Gloire a Jesus au tres <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement</s></head>
+<head><s xml:id="o.j6.a1690.m01p.s014"><lb n="3"/>Mes Soeurs</s></head>
+<p type="piece"><s xml:id="o.j6.a1690.m01p.s015"><lb n="4"/>Puis qu'il semble que Dieu me veuille laisser encore vn peu de tems pour me preparer a luy rendre conte j'ai cru que votre charité trouueroit bon que je prisse la liberté de vous demander encore vne fois le secours de vos prieres &amp; de vous supplier en meme tems de m'aider a m'appliquer serieusement a ce <del rend="strikethrough">deuoir</del> grand deuoir et pour cela de me laisser plus en solitude en ne <supplied reason="reliure">v</supplied>enant icy que pour des choses tout a fait <supplied reason="reliure">n</supplied>ecessaires &amp; en ne me parlant point de nou<supplied reason="reliure">u</supplied>elles ni d'affaires qui ne me regardent plus</s>
+<s xml:id="o.j6.a1690.m01p.s016"><supplied reason="reliure">J</supplied>e vous supplie de contribuer au desir que j'ai de <supplied reason="reliure">n</supplied>e m'appliquer plus qu'a l'vnique necessaire au<supplied reason="reliure">q</supplied>uel je ne me suis pas assez appliquée</s>
+<s xml:id="o.j6.a1690.m01p.s017">vous ne
+<pb n="291v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f628.item"/><pb n="292r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f629.item"/><fw type="folio" place="top-right">292</fw><lb n="1"/>pouuez mes tres cheres Soeurs me faire vne plus grande charité qu'en m'accordant cette grace &amp; en retranchant auec moy certaines <supplied reason="reliure">p</supplied>aroles de bonté que votre amitié vous fait dire &amp; qui pouroient affoiblir en moy les sentimens <supplied reason="reliure">d'</supplied>humiliation &amp; de penitence auec lesquels je <supplied reason="reliure">s</supplied>ouhaite viure &amp; mourir</s>
+<s xml:id="o.j6.a1690.m01p.s018">obtenez m'en la grace <supplied reason="reliure">m</supplied>es tres cheres Soeurs je vous en supplie &amp; je <supplied reason="reliure">t</supplied>acherai de la reconnoitre si j'obtiens de Dieu la <supplied reason="reliure">m</supplied>isericorde que j'espere que vous luy demanderez <supplied reason="reliure">p</supplied>our moy.</s></p>
+<p type="piece"><s xml:id="o.j6.a1690.m01p.s019"><lb n="2"/><supplied reason="reliure">Ce</supplied> Billet Mes Soeurs ne vous doit point empes<supplied reason="reliure">c</supplied>her de venir voir Nostre Mere quand vous aurez <supplied reason="reliure">be</supplied>soins de luy parler pourueu que cela ne soit <supplied reason="reliure">pas</supplied> long sa charité aura tousjours esgard a nos <supplied reason="reliure">be</supplied>soins</s>
+<pb n="292v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f630.item"/></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1690.m01p">
+<pb n="289r"/>
+<head><s xml:id="m.j6.a1690.m01p.s001" corresp="#o.j6.a1690.m01p.s001">Gloire à Jésus au très saint sacrement.</s></head>
+<head><s xml:id="m.j6.a1690.m01p.s002" corresp="#o.j6.a1690.m01p.s002">Ce 2 août.</s></head>
+<p type="piece"><s xml:id="m.j6.a1690.m01p.s003" corresp="#o.j6.a1690.m01p.s003">Souffrez, mon très saint père, que je me jette encore à vos pieds avec toute cette communauté dont on m'a confié le soin, et qu'après vous avoir exposé tous les besoins généraux et particuliers de nos âmes, que vous voyez dans la lumière de Dieu, je vous conjure de nous obtenir à toutes un renouvellement de ferveur et de charité, pour marcher plus fidèlement que nous ne faisons dans le chemin étroit de la vie religieuse.</s>
+<s xml:id="m.j6.a1690.m01p.s004" corresp="#o.j6.a1690.m01p.s004">Fermez, s'il vous plaît, mon saint père, les portes de cette maison et celles de nos cœurs à l'esprit du monde et aux maximes relâchées et corrompues que le démon voudrait y introduire.</s>
+<s xml:id="m.j6.a1690.m01p.s005" corresp="#o.j6.a1690.m01p.s005">Obtenez-nous la grâce d'être oubliées et négligées des personnes du monde.</s>
+<pb n="289v"/><s xml:id="m.j6.a1690.m01p.s006" corresp="#o.j6.a1690.m01p.s006">Faites-nous aimer le silence, la mortification et le recueillement.</s>
+<s xml:id="m.j6.a1690.m01p.s007" corresp="#o.j6.a1690.m01p.s007">Je vous demande très humblement pour moi la grâce de pouvoir connaître ce que Dieu demande de moi pour la conduite des âmes.</s>
+<s xml:id="m.j6.a1690.m01p.s008" corresp="#o.j6.a1690.m01p.s008">Obtenez-moi l'esprit de zèle et de force pour réprimer les relâchements et pour ne pas m'affaiblir avec les faibles.</s>
+<s xml:id="m.j6.a1690.m01p.s009" corresp="#o.j6.a1690.m01p.s009">Obtenez-moi encore, s'il vous plaît, la délivrance des tentations dont j'ai été agitée depuis peu, et la force de les surmonter.</s>
+<s xml:id="m.j6.a1690.m01p.s010" corresp="#o.j6.a1690.m01p.s010">Et surtout obtenez-moi la grâce d'une bonne mort, et que je puisse connaître ce que je dois faire pour m'y préparer en réparant les fautes de ma vie passée.</s>
+<s xml:id="m.j6.a1690.m01p.s011" corresp="#o.j6.a1690.m01p.s011">Je vous demande la conversion de ma nièce et celle de quelques-unes de nos sœurs, et en particulier la mienne, qui en ai plus besoin que pas une.</s>
+<pb n="290r"/>
+<pb n="290v"/>
+<pb n="291r"/></p>
+<head><s xml:id="m.j6.a1690.m01p.s012" corresp="#o.j6.a1690.m01p.s012">C'est notre mère qui a fait écrire ceci à la communauté.</s></head>
+<head><s xml:id="m.j6.a1690.m01p.s013" corresp="#o.j6.a1690.m01p.s013">Gloire à Jésus au très saint sacrement.</s></head>
+<head><s xml:id="m.j6.a1690.m01p.s014" corresp="#o.j6.a1690.m01p.s014">Mes sœurs,</s></head>
+<p type="piece"><s xml:id="m.j6.a1690.m01p.s015" corresp="#o.j6.a1690.m01p.s015">Puisqu'il semble que Dieu me veuille laisser encore un peu de temps pour me préparer à lui rendre compte, j'ai cru que votre charité trouverait bon que je prisse la liberté de vous demander encore une fois le secours de vos prières, et de vous supplier en même temps de m'aider à m'appliquer sérieusement à ce grand devoir, et pour cela de me laisser davantage en solitude, en ne venant ici que pour des choses tout à fait nécessaires, et en ne me parlant point de nouvelles ni d'affaires qui ne me regardent plus.</s>
+<s xml:id="m.j6.a1690.m01p.s016" corresp="#o.j6.a1690.m01p.s016">Je vous supplie de contribuer au désir que j'ai de ne m'appliquer plus qu'à l'unique nécessaire, auquel je ne me suis pas assez appliquée.</s>
+<pb n="291v"/><pb n="292r"/><s xml:id="m.j6.a1690.m01p.s017" corresp="#o.j6.a1690.m01p.s017">Vous ne pouvez, mes très chères sœurs, me faire une plus grande charité qu'en m'accordant cette grâce, et en retranchant avec moi certaines paroles de bonté que votre amitié vous fait dire, et qui pourraient affaiblir en moi les sentiments d'humiliation et de pénitence avec lesquels je souhaite vivre et mourir.</s>
+<s xml:id="m.j6.a1690.m01p.s018" corresp="#o.j6.a1690.m01p.s018">Obtenez-m'en la grâce, mes très chères sœurs, je vous en supplie, et je tâcherai de la reconnaître, si j'obtiens de Dieu la miséricorde que j'espère que vous lui demanderez pour moi.</s></p>
+<p type="piece"><s xml:id="m.j6.a1690.m01p.s019" corresp="#o.j6.a1690.m01p.s019">Ce billet, mes sœurs, ne doit point vous empêcher de venir voir notre mère quand vous aurez besoin de lui parler, pourvu que cela ne soit pas long : sa charité aura toujours égard à nos besoins.</s>
+<pb n="292v"/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

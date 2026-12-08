@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1683.m10">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : octobre 1683 : obit de M. d'Andilly ; fête chômée de sainte Ursule et procession aux reliques (fol. 211r–211r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1683.m10">
+<pb n="211r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f465.item"/>
+<head><s xml:id="o.j6.a1683.m10.s001"><lb n="1"/>Octobre</s></head>
+<p><s xml:id="o.j6.a1683.m10.s002"><lb n="2"/><del rend="strikethrough">Le lendemain</del> <add place="above">Le vendredy <choice><abbr>1.er</abbr><expan>premier</expan></choice> Octobre</add> l'on chanta apres tierces Laudes &amp; la Messe &amp; le Libera en suite pendant lequel les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> furent a la Sepulture</s>
+<s xml:id="o.j6.a1683.m10.s003">Mais les Ecclesiastiques n'entrerent point &amp; ne dirent point non plus les Oraisons</s></p>
+<p><s xml:id="o.j6.a1683.m10.s004"><lb n="3"/>Le Jeudy 21. Jour de <choice><abbr>S.te</abbr><expan>sainte</expan></choice> Vrsule on fit feste chaumée ce que l'on ne faisoit plus depuis quelques années</s>
+<s xml:id="o.j6.a1683.m10.s005">La commemoration de l'habit fut auancée d'vne semaine pour ce sujet</s></p>
+<p><s xml:id="o.j6.a1683.m10.s006"><lb n="4"/><note place="margin"><supplied reason="reliure">Le m</supplied>ême Jour la <supplied reason="reliure">Com.te</supplied> fit vne procession <supplied reason="reliure">au Ci</supplied>metiere de <choice><abbr>S.t</abbr><expan>saint</expan></choice> <supplied reason="reliure">Ber</supplied>nard <choice><abbr>p.r</abbr><expan>pour</expan></choice> honorer <supplied reason="reliure">les Re</supplied>liques &amp;c. <gap reason="illisible"/> le tour ordinaire <gap reason="illisible"/> par le <gap reason="illisible"/> tous les <gap reason="illisible"/> la priere <supplied reason="reliure">au</supplied> retour <gap reason="illisible"/> toute l'octaue<gap reason="illisible"/> chanta <foreign xml:lang="la" rend="underline">Sexaginta sunt reginae</foreign> &amp;c. dans le même lieu</note></s></p>
+<p><s xml:id="o.j6.a1683.m10.s007"><lb n="5"/><note place="margin">Voir <unclear>tom. 1.</unclear> <gap reason="illisible"/> <unclear>pag.</unclear> 18 mois d'octobre pour la visite au <unclear>Nonce</unclear></note></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1683.m10">
+<pb n="211r"/>
+<head><s xml:id="m.j6.a1683.m10.s001" corresp="#o.j6.a1683.m10.s001">Octobre.</s></head>
+<p><s xml:id="m.j6.a1683.m10.s002" corresp="#o.j6.a1683.m10.s002">Le vendredi 1er octobre, on chanta après tierce laudes et la messe, et le Libera ensuite, pendant lequel les religieuses allèrent à la sépulture.</s>
+<s xml:id="m.j6.a1683.m10.s003" corresp="#o.j6.a1683.m10.s003">Mais les ecclésiastiques n'entrèrent point et ne dirent point non plus les oraisons.</s></p>
+<p><s xml:id="m.j6.a1683.m10.s004" corresp="#o.j6.a1683.m10.s004">Le jeudi 21, jour de sainte Ursule, on fit fête chômée, ce qu'on ne faisait plus depuis quelques années.</s>
+<s xml:id="m.j6.a1683.m10.s005" corresp="#o.j6.a1683.m10.s005">La commémoration de la prise d'habit fut avancée d'une semaine pour ce sujet.</s></p>
+<p><s xml:id="m.j6.a1683.m10.s006" corresp="#o.j6.a1683.m10.s006">[En marge, rognée : Le même jour, la communauté fit une procession au cimetière de saint Bernard pour honorer les reliques, etc. […] le tour ordinaire […] la prière au retour […] toute l'octave […] on chanta Sexaginta sunt reginae (« Il y a soixante reines »), etc., au même lieu.]</s></p>
+<p><s xml:id="m.j6.a1683.m10.s007" corresp="#o.j6.a1683.m10.s007">[En marge, renvoi : Voir tome 1 [?] […] page 18, mois d'octobre, pour la visite au nonce [?].]</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1673.m03">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : mars 1673 (fol. 147r–147r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1673.m03">
+<pb n="147r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f295.item"/>
+<fw type="head" place="top-right">1673. Mars</fw>
+<fw type="folio" place="top-right">147</fw>
+<head><s xml:id="o.j5.a1673.m03.s001"><lb n="1"/>Mars</s></head>
+<p><s xml:id="o.j5.a1673.m03.s002"><lb n="2"/><note place="margin"><supplied reason="reliure">Je n'a</supplied>y point remarqué les <supplied reason="reliure">jours</supplied> que <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Raingarde <supplied reason="reliure">a esté</supplied> au <choice><abbr>Chap.</abbr><expan>Chapitre</expan></choice> pendant <supplied reason="reliure">son an</supplied>née</note>Le Vendredy 17.e On prit les voix pour <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Elizabeth Ludgarde &amp; Anne Raingarde dont l'année de Noviciat s'achevoit aussy.</s></p>
+<p><s xml:id="o.j5.a1673.m03.s003"><lb n="3"/>Le Samedy 18.e Elles <del rend="strikethrough">firent</del> vinrent au Chapitre pour estre averties de leur reception</s></p>
+<p><s xml:id="o.j5.a1673.m03.s004"><lb n="4"/>Le Vendredy 24.e veille de l'Annonciation Nostre Mere fit professe <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Elizabeth Ludgarde &amp; <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Anne Marine qui avoit esté receue le 10.e du Mois passé</s></p>
+<p><s xml:id="o.j5.a1673.m03.s005"><lb n="5"/>La Ceremonie se fit apres l'Enclin de <foreign xml:lang="la" rend="underline">Pretiosa</foreign> que l'on dit ce jour la au Choeur et en suitte de Prime</s></p>
+<p><s xml:id="o.j5.a1673.m03.s006"><lb n="6"/>On faisoit ce jour la la Commemoration du 1.er Miracle &amp; on ne laissa pas de faire la Procession d'action de grace apres la grande Messe</s></p>
+<p><s xml:id="o.j5.a1673.m03.s007"><lb n="7"/>Le Dimanche des Rameaux 26.e du Mois Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois qui officia</s>
+<s xml:id="o.j5.a1673.m03.s008"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Borel servit de Diacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bureau de Soudiacre</s></p>
+<p><s xml:id="o.j5.a1673.m03.s009"><lb n="8"/>Le Jeudy Saint 30.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy fit le service <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Bourgis estant Diacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Borel Soudiacre</s></p>
+<p><s xml:id="o.j5.a1673.m03.s010"><lb n="9"/>Le Vendredy Saint 31.e Ce fut encore <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy qui officia</s>
+<s xml:id="o.j5.a1673.m03.s011"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Borel fut Diacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois chanta les reproches.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1673.m03">
+<pb n="147r"/>
+<head><s xml:id="m.j5.a1673.m03.s001" corresp="#o.j5.a1673.m03.s001">Mars</s></head>
+<p><s xml:id="m.j5.a1673.m03.s002" corresp="#o.j5.a1673.m03.s002">[Note marginale : Je n'ai pas remarqué les jours où ma sœur Raingarde a été au chapitre pendant son année.] Le vendredi 17, on prit les voix pour ma sœur Élisabeth-Ludgarde et ma sœur Anne-Raingarde, dont l'année de noviciat s'achevait aussi.</s></p>
+<p><s xml:id="m.j5.a1673.m03.s003" corresp="#o.j5.a1673.m03.s003">Le samedi 18, elles vinrent au chapitre pour être averties de leur réception.</s></p>
+<p><s xml:id="m.j5.a1673.m03.s004" corresp="#o.j5.a1673.m03.s004">Le vendredi 24, veille de l'Annonciation, notre Mère reçut la profession de ma sœur Élisabeth-Ludgarde et de ma sœur Anne-Marine, qui avait été reçue le 10 du mois passé.</s></p>
+<p><s xml:id="m.j5.a1673.m03.s005" corresp="#o.j5.a1673.m03.s005">La cérémonie se fit après l'inclination du Pretiosa, que l'on dit ce jour-là au chœur, à la suite de Prime.</s></p>
+<p><s xml:id="m.j5.a1673.m03.s006" corresp="#o.j5.a1673.m03.s006">On faisait ce jour-là la commémoration du premier miracle, et l'on ne laissa pas de faire la procession d'action de grâces après la grand-messe.</s></p>
+<p><s xml:id="m.j5.a1673.m03.s007" corresp="#o.j5.a1673.m03.s007">Le dimanche des Rameaux, 26 du mois, ce fut M. Bourgeois qui officia.</s>
+<s xml:id="m.j5.a1673.m03.s008" corresp="#o.j5.a1673.m03.s008">M. Borel servit de diacre et M. Bureau de sous-diacre.</s></p>
+<p><s xml:id="m.j5.a1673.m03.s009" corresp="#o.j5.a1673.m03.s009">Le Jeudi saint, 30, M. de Sacy fit l'office, M. de Bourgis étant diacre et M. Borel sous-diacre.</s></p>
+<p><s xml:id="m.j5.a1673.m03.s010" corresp="#o.j5.a1673.m03.s010">Le Vendredi saint, 31, ce fut encore M. de Sacy qui officia.</s>
+<s xml:id="m.j5.a1673.m03.s011" corresp="#o.j5.a1673.m03.s011">M. Borel fut diacre, et M. Bourgeois chanta les Impropères.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

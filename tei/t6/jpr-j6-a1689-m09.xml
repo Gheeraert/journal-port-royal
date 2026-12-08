@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1689.m09">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : septembre 1689 : refonte et bénédiction des cloches ; morts de la sœur Louise-Valérie et de Jacques Guérinet (fol. 282v–285r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1689.m09">
+<pb n="282v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f610.item"/>
+<fw type="head" place="top-right">Septembre 1689</fw>
+<head><s xml:id="o.j6.a1689.m09.s001"><lb n="1"/>Septembre</s></head>
+<p><s xml:id="o.j6.a1689.m09.s002"><lb n="2"/><del rend="strikethrough">Le Lundy 12.e</del> Le Vendredy 2.d <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Carné tomba d'vn échaffaut écriuant dans le Cloître</s></p>
+<p><s xml:id="o.j6.a1689.m09.s003"><lb n="3"/>Le Samedy 10.e L'on decendit la grosse cloche</s>
+<s xml:id="o.j6.a1689.m09.s004">Ce fut apres la 1.re Messe l'on n'en dit qu'vne ce jour la afin d'auoir plus de temps a trauailler &amp; que l'Eglise pût estre balayée et nettoyée ce jour la.</s>
+<s xml:id="o.j6.a1689.m09.s005">On fit battre le battan de l'horloge sur les timbres des quarts.</s></p>
+<p><s xml:id="o.j6.a1689.m09.s006"><lb n="4"/><note place="margin">On fit vn trou a la voute de la largeur de la cloche en rond</note></s></p>
+<p><s xml:id="o.j6.a1689.m09.s007"><lb n="5"/><note place="margin">La grosse cloche pesoit 800 <choice><abbr>l.</abbr><expan>liures</expan></choice> moins <choice><abbr>qq.</abbr><expan>quelques</expan></choice> liures Elle pese <choice><abbr>presentem.t</abbr><expan>presentement</expan></choice> 839 liures La petite pesoit 164. liures. Elle pese <choice><abbr>presentem.t</abbr><expan>presentement</expan></choice> 456. liures</note></s></p>
+<p><s xml:id="o.j6.a1689.m09.s008"><lb n="6"/>Le Lundy 12.e qui étoit le jour destiné a fondre l'on decendit la petite apres la grand Messe et depuis l'on ne se seruit plus que de la cloche des Exercices pour l'Office.</s>
+<s xml:id="o.j6.a1689.m09.s009">Les fondeurs <del rend="strikethrough">commencerent</del> <add place="above">employerent la matinée a</add> enterrerent les <del rend="strikethrough">cloches</del> <add place="above">moules</add> &amp; faire le conduit pour faire couler le metail.</s>
+<s xml:id="o.j6.a1689.m09.s010">Vers onze heures ils commencerent a mettre le feu au fourneau pour la fonte.</s>
+<s xml:id="o.j6.a1689.m09.s011">L'on auanca None afin que <del rend="strikethrough">tout</del> <add place="above">l'on</add> fut <unclear>prest</unclear> pour la benediction lors qu'il en seroit le temps.</s>
+<s xml:id="o.j6.a1689.m09.s012">En effet le metail se trouua en état apres qu'elles furent acheuées.</s>
+<s xml:id="o.j6.a1689.m09.s013"><del rend="strikethrough">L'on</del> La <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> decendit dans la Cour auec la Croix &amp; les Chandeliers, &amp; les Ecclesiastiques qui étoient <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Brun.</s>
+<s xml:id="o.j6.a1689.m09.s014">La grosse Cloche étant faitte, les fondeurs remirent promptement le Metail pour la petite d<supplied reason="reliure">ans</supplied> le fourneau qui étoit encore tout en feu.</s>
+<s xml:id="o.j6.a1689.m09.s015">De sorte qu'en moins d'vne heure et demie il fut fondu &amp; l'on en fit la benediction aussi tôt apres Vespres.</s>
+<s xml:id="o.j6.a1689.m09.s016">Vers huit heures l'on commenca
+<pb n="284r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f613.item"/><fw type="head" place="top-right">Septembre 1689</fw><fw type="folio" place="top-right">284</fw><lb n="1"/>a deterrer les Cloches &amp; elles le furent deuant Neuf heures.</s>
+<s xml:id="o.j6.a1689.m09.s017">On les trouua bien faites &amp; sans faute excepté quelque petite chose que l'on ne croit pas considerable</s></p>
+<p><s xml:id="o.j6.a1689.m09.s018"><lb n="2"/><note place="margin"><supplied reason="reliure">La</supplied> grosse a esté faite de son metail auec la plus grande partie du metail de la petite</note></s></p>
+<p><s xml:id="o.j6.a1689.m09.s019"><lb n="3"/>Le même Jour a sept heures du soir l'on porta le S. Viatique a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hecquet qui étoit malade depuis le Jeudy 1.er du Mois</s></p>
+<p><s xml:id="o.j6.a1689.m09.s020"><lb n="4"/>Le Mecredy 14.e Apres Complies <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace donna l'extreme onction a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Louise Valerie qui étoit tombée malade d'vne fieure <add place="above">tierce</add> presque en même temps <add place="above">que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hecquet</add> Et qui ce soir la même entre 6. &amp; 7. parlant encore a son Infirmiere auoit tout d'vn coup perdu la parole et la Connoissance.</s>
+<s xml:id="o.j6.a1689.m09.s021">Elle ne luy reuint <choice><abbr>p.t</abbr><expan>point</expan></choice> du tout &amp; l'oppression etant venue en suite auec la sueur sur les onze heures on appella la <choice><abbr>Com.</abbr><expan>Communauté</expan></choice> pour faire les prieres</s>
+<s xml:id="o.j6.a1689.m09.s022"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace y vint aussy &amp; elle passa comme Minuit sonnoit.</s></p>
+<p><s xml:id="o.j6.a1689.m09.s023"><lb n="5"/>Le Jeudy 15. Apres tierces on fit le Conuoy, puis l'on dit Laudes des Morts sans chanter, Et en suite la Messe qui fut chantée.</s>
+<s xml:id="o.j6.a1689.m09.s024">Apres None on dit Vespres des Morts &amp; deux Nocturnes.</s>
+<s xml:id="o.j6.a1689.m09.s025">Et apres Vespres que l'on sonna a trois heures et demie le 3.e <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> et l'enterrement en suite.</s>
+<s xml:id="o.j6.a1689.m09.s026">L'on fit vn <choice><abbr>encensem.t</abbr><expan>encensement</expan></choice> &amp; en suite l'on chanta l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> Chorus &amp; le <choice><abbr>Ps.</abbr><expan>Pseaume</expan></choice> In exitu en allant a la sepulture,</s>
+<s xml:id="o.j6.a1689.m09.s027">Apres l'oraison marquée l'on chanta <foreign xml:lang="la" rend="underline">Domine probasti me</foreign> au lieu des Oraisons qui se disent pour les <choice><abbr>R.es</abbr><expan>Religieuses</expan></choice>, puis <foreign xml:lang="la" rend="underline">Clementissime</foreign>.</s>
+<s xml:id="o.j6.a1689.m09.s028">L'on s'en retourna sans chanter</s>
+<s xml:id="o.j6.a1689.m09.s029">L'on ne fit point l'Adoration ce jour la</s>
+<pb n="283v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f612.item"/><fw type="head" place="top-right">Septembre 1689</fw></p>
+<p><s xml:id="o.j6.a1689.m09.s030"><lb n="1"/>Le Mardy 20.e Apres la 1.re Messe <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marignier porta les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> a Guerinet qui étoit retombé malade le Jeudy de la semaine precedente de sa fluxion sur la poitrine et ne prenoit plus aucune nourr<supplied reason="reliure">iture</supplied></s></p>
+<p><s xml:id="o.j6.a1689.m09.s031"><lb n="2"/>Le Mecredy 21. A la même heure <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace donna le S. Viatique a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Carré a qui il auoit pris vn grand mal de côté que l'on craignoit qui fut fausse pluresie, son mal n'étant pas causé a ce que l'on croyoit de sa cheute, parce que c'étoit a l'opposite.</s></p>
+<p><s xml:id="o.j6.a1689.m09.s032"><lb n="3"/>Le même Jour apres la grande Messe l'on fit la benediction des Cloches.</s>
+<s xml:id="o.j6.a1689.m09.s033">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grang<supplied reason="reliure">e</supplied>.</s>
+<s xml:id="o.j6.a1689.m09.s034">Il fit auparauant vne petite exhortation sur la Ceremonie.</s>
+<s xml:id="o.j6.a1689.m09.s035"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Pomponne &amp; <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Luynes a la place de <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertu nommerent la grosse &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Gué auec <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Bell<gap reason="illisible"/> la petite.</s>
+<s xml:id="o.j6.a1689.m09.s036"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Emé prestre de S. Jacq<supplied reason="reliure">ues</supplied> fut Diacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Santueil sousdiacre <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Marigner &amp; l'hermite Acolites</s>
+<s xml:id="o.j6.a1689.m09.s037">La Ceremonie fut acheuée a <del rend="strikethrough">dix</del> onze heures</s>
+<s xml:id="o.j6.a1689.m09.s038"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Bournonville y assista étant venue auec <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> sa soeur.</s>
+<s xml:id="o.j6.a1689.m09.s039">Il y eut assez de monde Mais pas tant que si ce auoit été a vne autre heure a cause des Messes de paroisse.</s>
+<s xml:id="o.j6.a1689.m09.s040">Le Carré depuis la grille jusqu'a la Cloche etoit tout plein.</s></p>
+<p><s xml:id="o.j6.a1689.m09.s041"><lb n="4"/>Le Jeudy <add place="above">22</add> entre trois et quatre du Matin Jacques Guerinet mourut, L'on dit apres
+<pb n="285r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f615.item"/><fw type="head" place="top-right">Septembre 1689</fw><fw type="folio" place="top-right">285</fw><lb n="1"/>Prime vne Messe basse de <foreign xml:lang="la" rend="underline">Requiem</foreign> <add place="above">pour luy</add>.</s>
+<s xml:id="o.j6.a1689.m09.s042">Puis l'on se mit en deuoir de <del rend="strikethrough">monter</del> ferrer les hunes des cloches &amp; en suite de les monter</s>
+<s xml:id="o.j6.a1689.m09.s043">La petite fut montée vers vne heure &amp; la grosse vers Quatre heures,</s>
+<s xml:id="o.j6.a1689.m09.s044">Mais comme nous n'auions pas les palliers des tourrillons et qu'il y auoit encore plusieurs choses a faire pour les mettre en etat <add place="above">d'estre pendues</add> on ne les sonna point pour le seruice de Guerinet.</s>
+<s xml:id="o.j6.a1689.m09.s045">Apres Vespres on fit le Conuoy apres lequel on dit Vespres des Morts &amp; deux Nocturnes.</s></p>
+<p><s xml:id="o.j6.a1689.m09.s046"><lb n="2"/>Le Vendredy 23.e Apres Prime &amp; Pretiosa que l'on auanca d'vn quart d'heure l'on dit Laudes des Morts et en suite l'on chanta la Messe puis l'Enterrement</s></p>
+<p><s xml:id="o.j6.a1689.m09.s047"><lb n="3"/><note place="margin"><supplied reason="reliure">O</supplied>n luy a fait <supplied reason="reliure">vn</supplied> trentin a la <supplied reason="reliure">Mes</supplied>se a Pretiosa <supplied reason="reliure">e</supplied>t au Reffectoir</note></s></p>
+<p><s xml:id="o.j6.a1689.m09.s048"><lb n="4"/>Vers Midy l'on <del rend="strikethrough">sonna</del> essaya les Cloches &amp; on sonna l'<foreign xml:lang="la" rend="underline">Angelus</foreign>.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1689.m09">
+<pb n="282v"/>
+<head><s xml:id="m.j6.a1689.m09.s001" corresp="#o.j6.a1689.m09.s001">Septembre.</s></head>
+<p><s xml:id="m.j6.a1689.m09.s002" corresp="#o.j6.a1689.m09.s002">Le vendredi 2, M. Carné [Carré ?] tomba d'un échafaud en écrivant dans le cloître.</s></p>
+<p><s xml:id="m.j6.a1689.m09.s003" corresp="#o.j6.a1689.m09.s003">Le samedi 10, on descendit la grosse cloche.</s>
+<s xml:id="m.j6.a1689.m09.s004" corresp="#o.j6.a1689.m09.s004">Ce fut après la première messe ; on n'en dit qu'une ce jour-là, afin d'avoir plus de temps pour travailler et que l'église pût être balayée et nettoyée ce jour-là.</s>
+<s xml:id="m.j6.a1689.m09.s005" corresp="#o.j6.a1689.m09.s005">On fit battre le battant de l'horloge sur les timbres des quarts.</s></p>
+<p><s xml:id="m.j6.a1689.m09.s006" corresp="#o.j6.a1689.m09.s006">[En marge : On fit un trou rond à la voûte, de la largeur de la cloche.]</s></p>
+<p><s xml:id="m.j6.a1689.m09.s007" corresp="#o.j6.a1689.m09.s007">[En marge : La grosse cloche pesait huit cents livres moins quelques livres ; elle pèse présentement huit cent trente-neuf livres. La petite pesait cent soixante-quatre livres ; elle pèse présentement quatre cent cinquante-six livres.]</s></p>
+<p><s xml:id="m.j6.a1689.m09.s008" corresp="#o.j6.a1689.m09.s008">Le lundi 12, qui était le jour destiné à la fonte, on descendit la petite après la grand-messe, et depuis on ne se servit plus que de la cloche des exercices pour l'office.</s>
+<s xml:id="m.j6.a1689.m09.s009" corresp="#o.j6.a1689.m09.s009">Les fondeurs employèrent la matinée à enterrer les moules et à faire le conduit pour faire couler le métal.</s>
+<s xml:id="m.j6.a1689.m09.s010" corresp="#o.j6.a1689.m09.s010">Vers onze heures, ils commencèrent à mettre le feu au fourneau pour la fonte.</s>
+<s xml:id="m.j6.a1689.m09.s011" corresp="#o.j6.a1689.m09.s011">On avança none afin d'être prêtes [?] pour la bénédiction quand il en serait temps.</s>
+<s xml:id="m.j6.a1689.m09.s012" corresp="#o.j6.a1689.m09.s012">En effet, le métal se trouva prêt après qu'elles furent achevées.</s>
+<s xml:id="m.j6.a1689.m09.s013" corresp="#o.j6.a1689.m09.s013">La communauté descendit dans la cour avec la croix et les chandeliers, et les ecclésiastiques, qui étaient M. Eustace, M. L'Hermite, M. Sanson et M. Le Brun.</s>
+<s xml:id="m.j6.a1689.m09.s014" corresp="#o.j6.a1689.m09.s014">La grosse cloche étant faite, les fondeurs remirent promptement le métal pour la petite dans le fourneau, qui était encore tout en feu.</s>
+<s xml:id="m.j6.a1689.m09.s015" corresp="#o.j6.a1689.m09.s015">De sorte qu'en moins d'une heure et demie il fut fondu, et on en fit la bénédiction aussitôt après vêpres.</s>
+<pb n="284r"/><s xml:id="m.j6.a1689.m09.s016" corresp="#o.j6.a1689.m09.s016">Vers huit heures, on commença à déterrer les cloches, et elles le furent avant neuf heures.</s>
+<s xml:id="m.j6.a1689.m09.s017" corresp="#o.j6.a1689.m09.s017">On les trouva bien faites et sans défaut, excepté quelque petite chose qu'on ne croit pas considérable.</s></p>
+<p><s xml:id="m.j6.a1689.m09.s018" corresp="#o.j6.a1689.m09.s018">[En marge : La grosse a été faite de son métal avec la plus grande partie du métal de la petite.]</s></p>
+<p><s xml:id="m.j6.a1689.m09.s019" corresp="#o.j6.a1689.m09.s019">Le même jour, à sept heures du soir, on porta le saint viatique à M. Hecquet, qui était malade depuis le jeudi 1er du mois.</s></p>
+<p><s xml:id="m.j6.a1689.m09.s020" corresp="#o.j6.a1689.m09.s020">Le mercredi 14, après complies, M. Eustace donna l'extrême-onction à ma sœur Louise-Valérie, qui était tombée malade d'une fièvre tierce presque en même temps que M. Hecquet, et qui, ce soir-là même, entre six et sept heures, parlant encore à son infirmière, avait tout d'un coup perdu la parole et la connaissance.</s>
+<s xml:id="m.j6.a1689.m09.s021" corresp="#o.j6.a1689.m09.s021">Elle ne lui revint point du tout, et l'oppression étant venue ensuite avec la sueur, sur les onze heures on appela la communauté pour faire les prières.</s>
+<s xml:id="m.j6.a1689.m09.s022" corresp="#o.j6.a1689.m09.s022">M. Eustace y vint aussi, et elle passa comme minuit sonnait.</s></p>
+<p><s xml:id="m.j6.a1689.m09.s023" corresp="#o.j6.a1689.m09.s023">Le jeudi 15, après tierce, on fit le convoi, puis on dit les laudes des morts sans chanter, et ensuite la messe, qui fut chantée.</s>
+<s xml:id="m.j6.a1689.m09.s024" corresp="#o.j6.a1689.m09.s024">Après none, on dit les vêpres des morts et deux nocturnes.</s>
+<s xml:id="m.j6.a1689.m09.s025" corresp="#o.j6.a1689.m09.s025">Et après vêpres, qu'on sonna à trois heures et demie, le troisième nocturne, et l'enterrement ensuite.</s>
+<s xml:id="m.j6.a1689.m09.s026" corresp="#o.j6.a1689.m09.s026">On fit un encensement, et ensuite on chanta l'antienne Chorus et le psaume In exitu en allant à la sépulture.</s>
+<s xml:id="m.j6.a1689.m09.s027" corresp="#o.j6.a1689.m09.s027">Après l'oraison marquée, on chanta Domine probasti me au lieu des oraisons qui se disent pour les religieuses, puis Clementissime.</s>
+<s xml:id="m.j6.a1689.m09.s028" corresp="#o.j6.a1689.m09.s028">On s'en retourna sans chanter.</s>
+<s xml:id="m.j6.a1689.m09.s029" corresp="#o.j6.a1689.m09.s029">On ne fit point l'adoration ce jour-là.</s>
+<pb n="283v"/></p>
+<p><s xml:id="m.j6.a1689.m09.s030" corresp="#o.j6.a1689.m09.s030">Le mardi 20, après la première messe, M. Marignier porta les sacrements à Guérinet, qui était retombé malade de sa fluxion de poitrine le jeudi de la semaine précédente et ne prenait plus aucune nourriture.</s></p>
+<p><s xml:id="m.j6.a1689.m09.s031" corresp="#o.j6.a1689.m09.s031">Le mercredi 21, à la même heure, M. Eustace donna le saint viatique à M. Carré, à qui il avait pris un grand point de côté qu'on craignait être une fausse pleurésie, son mal n'étant pas causé, à ce qu'on croyait, par sa chute, parce qu'il était du côté opposé.</s></p>
+<p><s xml:id="m.j6.a1689.m09.s032" corresp="#o.j6.a1689.m09.s032">Le même jour, après la grand-messe, on fit la bénédiction des cloches.</s>
+<s xml:id="m.j6.a1689.m09.s033" corresp="#o.j6.a1689.m09.s033">Ce fut M. de La Grange.</s>
+<s xml:id="m.j6.a1689.m09.s034" corresp="#o.j6.a1689.m09.s034">Il fit auparavant une petite exhortation sur la cérémonie.</s>
+<s xml:id="m.j6.a1689.m09.s035" corresp="#o.j6.a1689.m09.s035">M. de Pomponne et Mlle de Luynes, à la place de Mlle de Vertus, nommèrent la grosse, et M. du Gué avec Mme de Bell[…] la petite.</s>
+<s xml:id="m.j6.a1689.m09.s036" corresp="#o.j6.a1689.m09.s036">M. Emé, prêtre de Saint-Jacques, fut diacre, M. de Santeul sous-diacre, MM. Marignier et L'Hermite acolytes.</s>
+<s xml:id="m.j6.a1689.m09.s037" corresp="#o.j6.a1689.m09.s037">La cérémonie fut achevée à onze heures.</s>
+<s xml:id="m.j6.a1689.m09.s038" corresp="#o.j6.a1689.m09.s038">M. [sic] de Bournonville y assista, étant venue avec Mlle sa sœur.</s>
+<s xml:id="m.j6.a1689.m09.s039" corresp="#o.j6.a1689.m09.s039">Il y eut assez de monde, mais pas autant que si c'eût été à une autre heure, à cause des messes de paroisse.</s>
+<s xml:id="m.j6.a1689.m09.s040" corresp="#o.j6.a1689.m09.s040">Le carré, depuis la grille jusqu'à la cloche, était tout plein.</s></p>
+<p><pb n="285r"/><s xml:id="m.j6.a1689.m09.s041" corresp="#o.j6.a1689.m09.s041">Le jeudi 22, entre trois et quatre heures du matin, Jacques Guérinet mourut ; on dit après prime une messe basse de requiem pour lui.</s>
+<s xml:id="m.j6.a1689.m09.s042" corresp="#o.j6.a1689.m09.s042">Puis on se mit en devoir de ferrer les hunes des cloches et ensuite de les monter.</s>
+<s xml:id="m.j6.a1689.m09.s043" corresp="#o.j6.a1689.m09.s043">La petite fut montée vers une heure et la grosse vers quatre heures ;</s>
+<s xml:id="m.j6.a1689.m09.s044" corresp="#o.j6.a1689.m09.s044">mais comme nous n'avions pas les paliers des tourillons et qu'il y avait encore plusieurs choses à faire pour les mettre en état d'être pendues, on ne les sonna point pour le service de Guérinet.</s>
+<s xml:id="m.j6.a1689.m09.s045" corresp="#o.j6.a1689.m09.s045">Après vêpres, on fit le convoi, après lequel on dit les vêpres des morts et deux nocturnes.</s></p>
+<p><s xml:id="m.j6.a1689.m09.s046" corresp="#o.j6.a1689.m09.s046">Le vendredi 23, après prime et Pretiosa, qu'on avança d'un quart d'heure, on dit les laudes des morts, et ensuite on chanta la messe, puis [on fit] l'enterrement.</s></p>
+<p><s xml:id="m.j6.a1689.m09.s047" corresp="#o.j6.a1689.m09.s047">[En marge : On lui a fait un trentain à la messe, à Pretiosa et au réfectoire.]</s></p>
+<p><s xml:id="m.j6.a1689.m09.s048" corresp="#o.j6.a1689.m09.s048">Vers midi, on essaya les cloches, et on sonna l'Angélus.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1691.m05">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mai 1691 : érysipèle et dernière maladie de la Mère Marie de Sainte-Madeleine du Fargis (fol. 312r–312v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1691.m05">
+<pb n="312r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f671.item"/>
+<head><s xml:id="o.j6.a1691.m05.s001"><lb n="1"/>May</s></head>
+<p><s xml:id="o.j6.a1691.m05.s002"><lb n="2"/>Le Mecredy des Rogations 23.e du Mois la Procession de Montigny vint selon sa coutume.</s></p>
+<p><s xml:id="o.j6.a1691.m05.s003"><lb n="3"/>Ce même jour sur les deux heures du Matin il vint vn heresipelle a la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Marie de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> <choice><abbr>Mad.</abbr><expan>Madelene</expan></choice> qui donna des la aprehension de la suite,</s>
+<s xml:id="o.j6.a1691.m05.s004">C'estoit l'Anniuersaire du jour qu'elle tomba malade il y a quatre ans.</s>
+<s xml:id="o.j6.a1691.m05.s005">Estant beaucoup augmenté et n'échauffant point <del rend="strikethrough">comme</del> l'on s'imagina que ce froid étoit vn frisson, <add place="above">de sorte que</add> l'on differa de la saigner jusqu'au lendemain matin six heures.</s>
+<s xml:id="o.j6.a1691.m05.s006">Cependant on enuoya querir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Bray qui arriua apres Midy et en ordonna encore vne pour le soir.</s>
+<s xml:id="o.j6.a1691.m05.s007">Et le lendemain en partant vne 3.me qui fut faite le soir.</s>
+<s xml:id="o.j6.a1691.m05.s008">Mais n'en ayant eu aucun soulagement
+<pb n="312v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f672.item"/><fw type="head" place="top-right">Juin 1691.</fw><lb n="1"/>et paroissant que la fieure augmentoit &amp; l'heresipelle rentroit.</s></p>
+<p><s xml:id="o.j6.a1691.m05.s009"><lb n="2"/>Le Samedy 26.e Monsieur Eustace luy donna apres la <choice><abbr>1.ere</abbr><expan>premiere</expan></choice> Messe le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Viatique.</s>
+<s xml:id="o.j6.a1691.m05.s010">Elle eut vn peu de mieux ce luy sembloit, Mais la fieure ne desistant point &amp; les forces commencant a diminuer, <add place="margin">Le Mardy 29.e</add> on luy donna l'extreme Onction a vne heure apres Midy.</s>
+<s xml:id="o.j6.a1691.m05.s011"><choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Lesdiguieres s'y trouua étant arriuée la veille Lundy parce que l'on luy auoit mandé ce nouuel accident que l'on jugeoit bien deuoir estre la fin.</s>
+<s xml:id="o.j6.a1691.m05.s012">Elle partit en suite sans parler dauantage a la Mere</s></p>
+<p><s xml:id="o.j6.a1691.m05.s013"><lb n="3"/><note place="margin">Pendant cette semaine de l'Ascension l'on a fait trois processions au Jardin pour demander de la pluye et de la chaleur le temps étant fort froid et gelant souuent.</note></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1691.m05">
+<pb n="312r"/>
+<head><s xml:id="m.j6.a1691.m05.s001" corresp="#o.j6.a1691.m05.s001">Mai.</s></head>
+<p><s xml:id="m.j6.a1691.m05.s002" corresp="#o.j6.a1691.m05.s002">Le mercredi des Rogations, 23 du mois, la procession de Montigny vint selon sa coutume.</s></p>
+<p><s xml:id="m.j6.a1691.m05.s003" corresp="#o.j6.a1691.m05.s003">Ce même jour, sur les deux heures du matin, il vint un érysipèle à la Mère Marie de Sainte-Madeleine, qui donna dès lors de l'appréhension pour la suite.</s>
+<s xml:id="m.j6.a1691.m05.s004" corresp="#o.j6.a1691.m05.s004">C'était l'anniversaire du jour où elle tomba malade il y a quatre ans.</s>
+<s xml:id="m.j6.a1691.m05.s005" corresp="#o.j6.a1691.m05.s005">Comme il était beaucoup augmenté et qu'elle ne se réchauffait point, on s'imagina que ce froid était un frisson, de sorte qu'on différa de la saigner jusqu'au lendemain matin, six heures.</s>
+<s xml:id="m.j6.a1691.m05.s006" corresp="#o.j6.a1691.m05.s006">Cependant on envoya quérir M. de Bray, qui arriva après midi et en ordonna encore une pour le soir.</s>
+<s xml:id="m.j6.a1691.m05.s007" corresp="#o.j6.a1691.m05.s007">Et le lendemain, en partant, une troisième, qui fut faite le soir.</s>
+<pb n="312v"/><s xml:id="m.j6.a1691.m05.s008" corresp="#o.j6.a1691.m05.s008">Mais, comme elle n'en eut aucun soulagement et qu'il paraissait que la fièvre augmentait et que l'érysipèle rentrait […].</s></p>
+<p><s xml:id="m.j6.a1691.m05.s009" corresp="#o.j6.a1691.m05.s009">Le samedi 26, M. Eustace lui donna après la première messe le saint viatique.</s>
+<s xml:id="m.j6.a1691.m05.s010" corresp="#o.j6.a1691.m05.s010">Elle eut un peu de mieux, lui semblait-il ; mais, la fièvre ne cessant point et les forces commençant à diminuer, le mardi 29 [date en marge] on lui donna l'extrême-onction à une heure après midi.</s>
+<s xml:id="m.j6.a1691.m05.s011" corresp="#o.j6.a1691.m05.s011">Mme de Lesdiguières s'y trouva, étant arrivée la veille, lundi, parce qu'on lui avait mandé ce nouvel accident, qu'on jugeait bien devoir être la fin.</s>
+<s xml:id="m.j6.a1691.m05.s012" corresp="#o.j6.a1691.m05.s012">Elle repartit ensuite sans parler davantage à la Mère.</s></p>
+<p><s xml:id="m.j6.a1691.m05.s013" corresp="#o.j6.a1691.m05.s013">[En marge : Pendant cette semaine de l'Ascension, on a fait trois processions au jardin pour demander de la pluie et de la chaleur, le temps étant fort froid et gelant souvent.]</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,1032 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j3.a1667.m06">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. III : juin 1667 (fol. 259v–273r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17776</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b525094090</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j3.a1667.m06">
+<head><s xml:id="o.j3.a1667.m06.s001"><lb n="1"/>42. Acte Du 30 Juin 1667.</s></head>
+<p><s xml:id="o.j3.a1667.m06.s002"><lb n="2"/>Nous soussignées Abbesse, Prieures
+<lb n="3"/>et Religieuses de l'Abbaye et Monastere
+<lb n="4"/>de <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice> du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement nous trouvons
+<fw type="catch" place="bottom">encore</fw><pb n="259v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f522.item"/><lb n="1"/>encore de nouveau obligées a reiterer les apellations
+<lb n="2"/>que nous avons deja plusieurs fois interjettées, non
+<lb n="3"/>seulement a tous les tribunaux de la terre où il
+<lb n="4"/>plairoit a Dieu de permettre que nous pussions avoir
+<lb n="5"/>accés, mais encore au tribunal supreme du souverain
+<lb n="6"/>Juge qui est aussi nôtre sauveur et notre pere entre
+<lb n="7"/>les mains duquel nous avons entierement abandonné
+<lb n="8"/>la defense de notre cause qui est la sienne même;
+<lb n="9"/>n'attendant que de lui seul la justification de
+<lb n="10"/>notre innocence étant disposées par sa grace a <choice><abbr>nō</abbr><expan>nous</expan></choice>
+<lb n="11"/>soumettre de bon cœur à la conduite qu'il lui plaira
+<lb n="12"/>de tenir sur nous, quand même l'opression que
+<lb n="13"/>nous souffrons devroit durer aussi long tems que
+<lb n="14"/>notre vie et qu'il voudroit ne nous en delivrer que
+<lb n="15"/>lorsqu'il <choice><abbr>ns</abbr><expan>nous</expan></choice> aura affranchies des liens de la mort et
+<lb n="16"/>du peché pour nous faire entrer dans la felicité
+<lb n="17"/>et la paix de son Royaume dont l'attente nous
+<lb n="18"/>est une si douce consolation dans nos maux, que
+<lb n="19"/>nous nous tiendrions fort heureuses de les souffrir
+<lb n="20"/>sans nous en plaindre, si lui même en nous
+<lb n="21"/>commandant de n'esperer qu'en lui seul ne nous
+<lb n="22"/>avoit assujetties neanmoins aux loix qu'il a
+<lb n="23"/>voulu qui fussent etablies dans le monde pour
+<lb n="24"/>faire rendre la justice aux personnes oprimées
+<lb n="25"/>et etablir ou conserver les maisons qui sont
+<lb n="26"/>consacrées a son service.</s>
+<s xml:id="o.j3.a1667.m06.s003">C'est la raison pour la<lb n="27" break="no"/>quelle nous continuons à informer de tout ce
+<lb n="28"/>que l'on fait contre nous, sans avoir egard que
+<fw type="catch" place="bottom">toutes</fw><pb n="260r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f525.item"/><fw type="folio" place="top-right">260.</fw><lb n="1"/>toutes ces formalitez nous sont à present fort
+<lb n="2"/>inutiles et que meme nos ennemis en ont quelquefois
+<lb n="3"/>pris occasion de nous insulter avec mepris et de
+<lb n="4"/>nous traiter encore plus mal.</s>
+<s xml:id="o.j3.a1667.m06.s004">Et nous serons conten<lb n="5" break="no"/>tes si Dieu le veut de n'en tirer aucun avantage
+<lb n="6"/>en ce monde, estimant que ce nous en sera <choice><abbr>toujrs</abbr><expan>toujours</expan></choice>
+<lb n="7"/>un assez grand qu'elles nous servent à nous
+<lb n="8"/>acquiter de ce qu'il demande de nous.</s>
+<s xml:id="o.j3.a1667.m06.s005">Nous
+<lb n="9"/>avons fait voir jusqu'ici toute la suite de la
+<lb n="10"/>conduite que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'Archevêque a tenue sur
+<lb n="11"/>nous depuis trois ans qu'il ne travaille sans
+<lb n="12"/>cesse qu'à chercher les moyens de nous accabler
+<lb n="13"/>de toute sorte d'afflictions et de peines, jus<lb n="14" break="no"/>qu'a nous reduire dans un abandonnement
+<lb n="15"/>universel de tous les secours de l'Eglise a la
+<lb n="16"/>vie et a la mort.</s>
+<s xml:id="o.j3.a1667.m06.s006">Et que pour nous oter toute
+<lb n="17"/>occasion d'esperer de la protection ou meme de
+<lb n="18"/>la consolation de ceux a qui nous pourrions <choice><abbr>dōner</abbr><expan>donner</expan></choice>
+<lb n="19"/>connoissance de ce que nous souffrons, il a
+<lb n="20"/>procuré que nous fussions etroitement gardées
+<lb n="21"/>dans notre Maison comme dans une prison
+<lb n="22"/>jusqu'à autoriser pour ce sujet le violement de
+<lb n="23"/>nôtre clôture, a laquelle il y a deux ans qu'on
+<lb n="24"/>fait une playe si notable.</s>
+<s xml:id="o.j3.a1667.m06.s007">Mais il faut faire
+<lb n="25"/>voir à present de quelle maniere elle vient
+<lb n="26"/>encore d'etre renouvelée par une violence qui
+<lb n="27"/>fera horreur a toutes les personnes qui ont de
+<lb n="28"/>la pieté et qui savent les loix et les Canons que
+<fw type="catch" place="bottom">l'Egl.</fw><pb n="260v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f526.item"/><lb n="1"/>l'Eglise a si saintement établies pour la rendre
+<lb n="2"/>inviolable.</s>
+<s xml:id="o.j3.a1667.m06.s008">Avant neanmoins de parler de cela
+<lb n="3"/>nous raporterons premierement ce qui s'est passé à
+<lb n="4"/>la mort d'une de nos Sœurs nommée <choice><abbr>Sr</abbr><expan>Sœur</expan></choice> Caterine
+<lb n="5"/>de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Paul Ancienne de nôtre Monastere qui est
+<lb n="6"/>decedée le <choice><abbr>22e</abbr><expan>vingt-deuxième</expan></choice> de ce present mois de May agée de
+<lb n="7"/>82 ans dont il y en avoit plus de soixante cinq
+<lb n="8"/>qu'elle s'etoit donnée à Dieu par la Profession
+<lb n="9"/>Religieuse.</s>
+<s xml:id="o.j3.a1667.m06.s009">Nous avons representé par nôtre acte
+<lb n="10"/>du <choice><abbr>29e</abbr><expan>vingt-neuvième</expan></choice> Decembre de la precedente année 1666
+<lb n="11"/>que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> ne voulant plus entendre
+<lb n="12"/>parler de nous, nous avoit mandé expressement
+<lb n="13"/>au sujet d'une de nous qui se mouroit et qui
+<lb n="14"/>demandoit un Confesseur qu'il etoit inutile que
+<lb n="15"/>nous lui demandassions des Confesseurs tant
+<lb n="16"/>que nous persevererions dans la disposition où
+<lb n="17"/>nous sommes.</s>
+<s xml:id="o.j3.a1667.m06.s010">Ce qui nous donnoit sujet de
+<lb n="18"/>croire, qu'aiant fait sur ce point tout ce que nous
+<lb n="19"/>etions obligées pour satisfaire à nôtre devoir
+<lb n="20"/>il nous seroit inutile à l'avenir aprés un tel
+<lb n="21"/>refus fait de vive voix et par écrit de plus im<lb n="22" break="no"/>portuner ledit <choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice> lorsque quelques
+<lb n="23"/>unes de nous seroient en cet état.</s>
+<s xml:id="o.j3.a1667.m06.s011">Neanmoins
+<lb n="24"/>lorsque cette bonne Mere demeura malade
+<lb n="25"/>son grand âge aiant fait craindre d'abord que
+<lb n="26"/>la maladie ne fut perilleuse, <choice><abbr>N. M.</abbr><expan>notre Mere</expan></choice> prit occasion
+<lb n="27"/>de faire dire audit <choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> par le <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Hilaire qui
+<lb n="28"/>alloit le trouver pour d'autres choses, que cette bonne
+<fw type="catch" place="bottom">ancienne</fw><pb n="261r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f527.item"/><fw type="folio" place="top-right">261.</fw><lb n="1"/>ancienne etoit dangereusement malade et qu'elle
+<lb n="2"/>se croiroit obligée de le suplier de lui envoyer un
+<lb n="3"/>Confesseur, n'étoit la defense expresse qu'il nous
+<lb n="4"/>avoit faite et qui nous donnoit sujet de croire que
+<lb n="5"/>ce seroit inutilement.</s>
+<s xml:id="o.j3.a1667.m06.s012">Ce qui ne parut que trop
+<lb n="6"/>veritable, car il ne nous fit faire aucune reponse
+<lb n="7"/>sur ce point, quoiqu'il repondit à d'autres qui
+<lb n="8"/>étoient sans comparaison de moindre <choice><abbr>consēqce</abbr><expan>consequence</expan></choice>.</s>
+<s xml:id="o.j3.a1667.m06.s013"><lb n="9"/>Ainsi nous fumes confirmées dans la creance que
+<lb n="10"/>nous n'avions plus aucun secours a attendre
+<lb n="11"/>sinon de Dieu non pas même dans cette derni<lb n="12" break="no"/>ere extremité où les plus miserables ne sont
+<lb n="13"/>pas abandonnez des ministres de l'Eglise, quand
+<lb n="14"/>leur necessité peut venir a leur connoissance.</s>
+<s xml:id="o.j3.a1667.m06.s014"><lb n="15"/>D'autre part notredite ancienne ne souhaitta
+<lb n="16"/>point qu'on insistat davantage sachant bien
+<lb n="17"/>que quand on auroit pu obtenir par importunité
+<lb n="18"/>de <choice><abbr>Mgr</abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> qu'il lui envoyât quelque
+<lb n="19"/>Ecclesiastique, ce ne seroit jamais une <choice><abbr>persōne</abbr><expan>personne</expan></choice>
+<lb n="20"/>en qui elle put prendre la moindre confiance
+<lb n="21"/>et elle <choice><abbr>nō</abbr><expan>nous</expan></choice> temoigna de plus, que se voyant pro<lb n="22" break="no"/>che de sa fin, elle ne vouloit point exposer la paix
+<lb n="23"/>de son esprit en s'embarrassant a écouter ces
+<lb n="24"/>sortes de personnes, dont elle n'avoit deja que
+<lb n="25"/>trop connu les mauvais desseins à nôtre égard
+<lb n="26"/>par la triste experience qu'elle en avoit faite.</s>
+<s xml:id="o.j3.a1667.m06.s015"><lb n="27"/>Car il faut savoir que notredite ancienne étant
+<lb n="28"/>demeurée en nôtre Maison de Paris aprés
+<fw type="catch" place="bottom">l'enlev.</fw><pb n="261v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f528.item"/><lb n="1"/>l'enlevement de nos Meres qui fut fait le 26
+<lb n="2"/>Août de l'année 1664 ceux qui travaillent
+<lb n="3"/>avec tant de soin pour nous seduire et qui ne
+<lb n="4"/>manquant pas de couvrir de l'apparence de bien
+<lb n="5"/>le mal qu'ils nous veulent persuader surprirent
+<lb n="6"/>de telle sorte sa simplicité par leurs fausses
+<lb n="7"/>raisons et par les etranges menaces qu'ils luy
+<lb n="8"/>firent qu'elle alloit être excommuniée et qu'elle
+<lb n="9"/>seroit damnée si elle n'obeissoit a <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice>
+<lb n="10"/>que cette pauvre fille en etant toute renversée
+<lb n="11"/>se laissa aller a signer le formulaire le 28
+<lb n="12"/>Janvier de l'année 1665.</s>
+<s xml:id="o.j3.a1667.m06.s016">Mais Dieu qui
+<lb n="13"/>enseigne les humbles et ceux qui ont le cœur
+<lb n="14"/>droit eut bientôt pitié d'une ame qui n'avoit
+<lb n="15"/>manqué que de lumiere et qui ne cherchoit que
+<lb n="16"/>lui, il lui fit reconnoitre sa faute, et elle
+<lb n="17"/>se retracta de sa Signature dés le mois de Mars
+<lb n="18"/>suivant, <choice><abbr>cōme</abbr><expan>comme</expan></choice> il se verra par l'Acte ci joint.</s>
+<s xml:id="o.j3.a1667.m06.s017"><lb n="19"/>Depuis ce tems elle s'eloigna entierement de
+<lb n="20"/>celles de nos Sœurs qui s'étoient separées de
+<lb n="21"/>nous et auxquelles Dieu n'avoit pas fait la
+<lb n="22"/>même misericorde qu'à elle, et elle se unit de
+<lb n="23"/>telle sorte avec la Communauté que lorsque
+<lb n="24"/>ledit <choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> Archevêque nous transporta toutes en
+<lb n="25"/>cette Maison des Champs le 3 Juillet 1665 elle
+<lb n="26"/>ne put se resoudre de demeurer dans celle de
+<lb n="27"/>Paris où il lui promettoit qu'elle seroit assistée
+<lb n="28"/>et entretenue avec tout le soin possible au lieu
+<fw type="catch" place="bottom">qu'il</fw><pb n="262r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f529.item"/><fw type="folio" place="top-right">262.</fw><lb n="1"/>qu'il craignoit qu'étant malade et paralitique de
+<lb n="2"/>la moitié du corps, elle ne put sans peril s'exposer
+<lb n="3"/>a faire ce voiage, dont il aprehendoit d'être
+<lb n="4"/>responsable s'il lui arrivoit quelque accident.</s>
+<s xml:id="o.j3.a1667.m06.s018"><lb n="5"/>Mais cette bonne fille aprehendant beaucoup
+<lb n="6"/>moins un peril qui n'exposeroit que sa vie
+<lb n="7"/>que celui qui exposeroit son ame à quelque
+<lb n="8"/>nouvelle tentation, ne cessa de l'importuner
+<lb n="9"/>par de si instantes prieres qu'enfin elle obtint
+<lb n="10"/>son obeissance pour venir ici le lendemain, et
+<lb n="11"/>dans l'aprehension que <choice><abbr>led.</abbr><expan>ledit</expan></choice> <choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice> ne
+<lb n="12"/>changeât d'avis, parcequ'il n'avoit pris cette
+<lb n="13"/>resolution qu'avec peine en craignant l'<choice><abbr>évenemt;</abbr><expan>évenement;</expan></choice>
+<lb n="14"/>elle eut soin de se faire decendre de l'infir<lb n="15" break="no"/>merie haute où elle étoit, pour se trouver proche
+<lb n="16"/>de la porte quand ledit <choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> arriveroit au
+<lb n="17"/>Monastere, où il devoit venir pour faire partir
+<lb n="18"/>celles qu'il envoioit encore ici.</s>
+<s xml:id="o.j3.a1667.m06.s019">Son courage lui
+<lb n="19"/>obtint ainsi d'être de ce nombre.</s>
+<s xml:id="o.j3.a1667.m06.s020">Il la fallut
+<lb n="20"/>porter dans le Carosse comme on auroit fait
+<lb n="21"/>un corps mort, mais elle ne laissa pas de
+<lb n="22"/>faire le voiage avec beaucoup de joie et
+<lb n="23"/>arriva ici le <choice><abbr>4e</abbr><expan>quatrième</expan></choice> du susdit mois de Juillet.</s>
+<s xml:id="o.j3.a1667.m06.s021"><lb n="24"/>Aussitot elle nous temoigna en toutes en
+<lb n="25"/>general et en particulier le regret sincere
+<lb n="26"/>qu'elle avoit de sa Signature et ne se conten<lb n="27" break="no"/>tant pas encore de cela, elle se fit porter au
+<lb n="28"/>Chapitre peu de jours aprés où elle s'en
+<fw type="catch" place="bottom">accusa</fw><pb n="262v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f530.item"/><lb n="1"/>accusa et en demanda penitence avec tant
+<lb n="2"/>d'humilité et de douleur, qu'elle nous porta
+<lb n="3"/>toutes a meler nos larmes avec les siennes et
+<lb n="4"/>a nous efforcer de la consoler, en l'assurant
+<lb n="5"/>que nous nous chargions toutes de <choice><abbr>satisfre</abbr><expan>satisfaire</expan></choice>
+<lb n="6"/>a Dieu pour elle.</s>
+<s xml:id="o.j3.a1667.m06.s022">Ce qui n'empecha pas
+<lb n="7"/>qu'elle ne conservât un sentiment si vif
+<lb n="8"/>de cette faute qu'il n'y a quasi point eu de
+<lb n="9"/>jour de sa vie qu'elle ne l'ait pleurée avec
+<lb n="10"/>un regret toujours nouveau, et il ne
+<lb n="11"/>s'offroit jamais d'occasion de s'en souvenir
+<lb n="12"/>qu'elle ne fut la premiere à en ouvrir le
+<lb n="13"/>discours, pour recommencer à en temoigner
+<lb n="14"/>la douleur qu'elle en avoit par ses paroles
+<lb n="15"/>et par ses larmes, aussi bien devant les
+<lb n="16"/>dernieres de la Maison que devant les plus
+<lb n="17"/>anciennes.</s>
+<s xml:id="o.j3.a1667.m06.s023">Elle avoit eu toute sa vie beaucoup
+<lb n="18"/>d'aprehension des Jugemens de Dieu: et même
+<lb n="19"/>au commencement de sa derniere maladie
+<lb n="20"/>qui a duré prés de trois mois, elle temoignoit
+<lb n="21"/>craindre la mort dans la vûe de ses pechés.</s>
+<s xml:id="o.j3.a1667.m06.s024"><lb n="22"/>Mais environ six semaines avant de mourir
+<lb n="23"/>Dieu remplit son esprit d'une si grande
+<lb n="24"/>consolation qu'elle espera que Dieu lui
+<lb n="25"/>avoit pardonné ses pechés.</s>
+<s xml:id="o.j3.a1667.m06.s025">Et depuis elle entra
+<lb n="26"/>dans une telle confiance en sa misericorde
+<lb n="27"/>qu'elle lui fit desirer ce passage avec autant
+<lb n="28"/>d'ardeur qu'elle en avoit eu de crainte.</s>
+<s xml:id="o.j3.a1667.m06.s026">Le
+<fw type="catch" place="bottom">Jeudy</fw><pb n="263r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f531.item"/><fw type="folio" place="top-right">263.</fw><lb n="1"/>Le Jeudy <choice><abbr>12e</abbr><expan>douzième</expan></choice> de ce present mois nous nous
+<lb n="2"/>assemblames auprés d'elle pour y dire les sept
+<lb n="3"/>Pseaumes, les Litanies et les autres prieres que
+<lb n="4"/>l'on a coutume de reciter lorsque l'on donne
+<lb n="5"/>l'extreme onction, afin qu'en tout ce qui
+<lb n="6"/>depend de nous nous n'obmettions rien de toutes
+<lb n="7"/>les assistances que nous pouvons rendre à
+<lb n="8"/>celles d'entre nous que l'on prive avec tant
+<lb n="9"/>d'injustice des Sacremens de l'Eglise.</s>
+<s xml:id="o.j3.a1667.m06.s027">huit jours
+<lb n="10"/>aprés, savoir le jour de l'Ascension <choice><abbr>19e</abbr><expan>dix-neuvième</expan></choice> du
+<lb n="11"/>même mois, se trouvant fort affoiblie, elle
+<lb n="12"/>desira que l'on fit auprés d'elle les prieres de
+<lb n="13"/>la recommandation de l'ame pendant
+<lb n="14"/>qu'elle avoit encore la connoissance, afin
+<lb n="15"/>de les pouvoir entendre, elle y eut une
+<lb n="16"/>application continuelle qu'elle temoignoit
+<lb n="17"/>par divers signes et en inclinant la tête
+<lb n="18"/>lors qu'on nommoit les Saints et les Saintes
+<lb n="19"/>auxquels elle avoit une particuliere
+<lb n="20"/>devotion.</s>
+<s xml:id="o.j3.a1667.m06.s028">Il y avoit deja plusieurs jours
+<lb n="21"/>qu'elle avoit dit a nos Meres et a <choice><abbr>quelq.</abbr><expan>quelques</expan></choice>
+<lb n="22"/>Sœurs qu'elle desiroit que quand elle
+<lb n="23"/>seroit à l'agonie, on lui mit dans la
+<lb n="24"/>main avec le Cierge benit la profession
+<lb n="25"/>de foi du Concile de Trente qu'elle avoit
+<lb n="26"/>signée et la retractation qu'elle avoit faite
+<lb n="27"/>par écrit de sa Signature du formulaire laquelle
+<lb n="28"/>elle desiroit qu'on enterrât aussi avec elle.</s>
+<s xml:id="o.j3.a1667.m06.s029">Mais
+<fw type="catch" place="bottom">com.</fw><pb n="263v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f532.item"/><lb n="1"/>comme cet Acte avoit été secret dans le tems
+<lb n="2"/>qu'elle le fit et qu'il n'y avoit eu qu'une partie
+<lb n="3"/>de la Communauté qui en eut eu <choice><abbr>connoissce</abbr><expan>connoissance</expan></choice>
+<lb n="4"/>elle souhaita de le ratifier en presence de toute
+<lb n="5"/>la Communauté et de le signer de nouveau
+<lb n="6"/>avant de mourir et pria les Sœurs d'y signer
+<lb n="7"/>avec elle comme temoins, les ayant fait apeler
+<lb n="8"/>exprés auprés d'elle ce même jour de l'Ascension
+<lb n="9"/>selon qu'il se verra dans l'acte de retractation
+<lb n="10"/>et attestation qui est immediatement avant
+<lb n="11"/>cet acte cy.</s>
+<s xml:id="o.j3.a1667.m06.s030">Et lors qu'à sa priere on lisoit tout
+<lb n="12"/>haut cet acte devant la Communauté cette
+<lb n="13"/>bonne Mere toute mourante frapoit sa poitrine
+<lb n="14"/>et donnoit des marques aussi sensibles de sa peni<lb n="15" break="no"/>tence, que si ce n'eut été que de ce jour là
+<lb n="16"/>qu'elle eut commencé a pleurer sa faute.</s>
+<s xml:id="o.j3.a1667.m06.s031">Le
+<lb n="17"/>Samedy suivant 21 dudit mois, il lui prit
+<lb n="18"/>sur le soir une foiblesse qui fit craindre qu'elle
+<lb n="19"/>n'allât mourir.</s>
+<s xml:id="o.j3.a1667.m06.s032">La Communauté s'assembla
+<lb n="20"/>à l'heure même pour faire les prieres accoutu<lb n="21" break="no"/>mées et quoique la malade revint bientôt de
+<lb n="22"/>cet affoiblissement, elle baissa toujours
+<lb n="23"/>depuis a vû d'œil et ses forces s'eteignoient
+<lb n="24"/>peu a peu, mais sa foy et sa pieté parurent
+<lb n="25"/>toujours ardentes, n'aiant point cessé de se
+<lb n="26"/>tenir attentives aux prieres que nous fimes
+<lb n="27"/>continuellement auprés d'elle tout le jour
+<lb n="28"/>suivant où elle fut toujours dans une espece
+<fw type="catch" place="bottom">d'agonie</fw><pb n="264r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f533.item"/><fw type="folio" place="top-right">264.</fw><lb n="1"/>d'agonie depuis les 6 heures du matin jusque sur
+<lb n="2"/>les 9 <choice><abbr>h.</abbr><expan>heures</expan></choice> du soir qu'elle mourut.</s>
+<s xml:id="o.j3.a1667.m06.s033">Quelques heures
+<lb n="3"/>avant qu'elle expirât quand on lui mit en main
+<lb n="4"/>le Cierge benit avec sa profession de foi et sa
+<lb n="5"/>retractation, on lui demanda si elle ne desiroit
+<lb n="6"/>pas que cette lumiere exterieure fut une marque
+<lb n="7"/>qu'elle conservoit la lumiere de la foy dans son
+<lb n="8"/>cœur et qu'elle mouroit fille de l'Eglise, elle
+<lb n="9"/>repondit qu'oüy.</s>
+<s xml:id="o.j3.a1667.m06.s034">Et lorsqu'on ajouta que cette
+<lb n="10"/>retractation qu'elle vouloit emporter devant Dieu
+<lb n="11"/>seroit un temoignage de la douleur sincere
+<lb n="12"/>qu'elle avoit eu de cette faute au cas que son
+<lb n="13"/>ennemi entreprit de la lui reprocher. Elle frapa
+<lb n="14"/>sa poitrine avec le même sentiment qu'elle <choice><abbr>nō</abbr><expan>nous</expan></choice>
+<lb n="15"/>avoit temoigné tant de fois sur ce meme sujet, et
+<lb n="16"/>elle réïtera cette action encore un peu aprés,
+<lb n="17"/>lorsqu'en recitant le Pseaume <hi rend="underline"><foreign xml:lang="la" rend="underline">Miserere</foreign></hi> auprés
+<lb n="18"/>d'elle, nous fumes à ces paroles <hi rend="underline"><foreign xml:lang="la" rend="underline">Tibi soli peccavi</foreign></hi>.</s>
+<s xml:id="o.j3.a1667.m06.s035"><lb n="19"/>Mais cette humble reconnoissance de ses
+<lb n="20"/>fautes qui paroissoit en elle, ne diminuoit en
+<lb n="21"/>rien de la grande confiance qu'elle avoit en Dieu
+<lb n="22"/>qui lui faisoit desirer avec ardeur d'aller à lui,
+<lb n="23"/>et lui mettoit souvent dans la bouche, même
+<lb n="24"/>dans cette extremité, ces paroles <hi rend="underline"><foreign xml:lang="la" rend="underline">Veni Domine</foreign></hi>
+<lb n="25"/><hi rend="underline"><foreign xml:lang="la" rend="underline">et noli tardare</foreign></hi>, qui furent les dernieres qu'elle
+<lb n="26"/>prononça intelligiblement.</s>
+<s xml:id="o.j3.a1667.m06.s036">Et quoique sa
+<lb n="27"/>langue fut alors toute dessechée, et qu'elle ne
+<lb n="28"/>put presque plus se faire entendre, elle ne laissoit
+<fw type="catch" place="bottom">pas</fw><pb n="264v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f534.item"/><lb n="1"/>pas de remuer toujours les levres pour prier
+<lb n="2"/>et elle ne cessa point de donner des temoignages
+<lb n="3"/>des saintes dispositions dans lesquelles Dieu la
+<lb n="4"/>mettoit et d'unir son sacrifice et ses souffrances
+<lb n="5"/>a celles de <choice><abbr>J. C.</abbr><expan>Jesus Christ</expan></choice> crucifié qu'elle adora une infinité
+<lb n="6"/>de fois prenant continuellement la Croix avec
+<lb n="7"/>sa main toute tremblante pour la porter à ses
+<lb n="8"/>yeux et a sa bouche et la baiser avec une
+<lb n="9"/>affection toute pleine de respect et de pieté.</s>
+<s xml:id="o.j3.a1667.m06.s037"><lb n="10"/>Enfin elle s'assoupit tout a fait depuis midy
+<lb n="11"/>et ne parla plus jusque sur les 9 <choice><abbr>h.</abbr><expan>heures</expan></choice> qu'elle rendit
+<lb n="12"/>l'esprit au milieu de nous, nous laissant plus
+<lb n="13"/>remplies de confiance de voir en quelle sorte Dieu
+<lb n="14"/>assiste les personnes que les hommes <choice><abbr>abandōnent</abbr><expan>abandonnent</expan></choice>,
+<lb n="15"/>que de douleur de nous voir exposées à mourir
+<lb n="16"/>toutes dans le même abandonnement si sa
+<lb n="17"/>providence ne change l'état des choses avant
+<lb n="18"/>de nous apeler à lui.</s>
+<s xml:id="o.j3.a1667.m06.s038">Nous avons rendu tous
+<lb n="19"/>nos devoirs et celui de la Sepulture à notre
+<lb n="20"/>bonne ancienne en la même maniere que
+<lb n="21"/>nous avons deja representé que nous avions fait
+<lb n="22"/>a trois autres de nos Sœurs qui sont decedées
+<lb n="23"/>depuis un an et qui ont porté les premieres les
+<lb n="24"/>éffets de la rigueur qu'on exerce sur nous en nous
+<lb n="25"/>privant des Sacremens et de la Sepulture
+<lb n="26"/>Ecclesiastique a cause que nous craignons
+<lb n="27"/>Dieu et que nous aprehendons plus de lui
+<lb n="28"/>desobeir qu'aux hommes.</s>
+<s xml:id="o.j3.a1667.m06.s039">C'est en quoi consiste
+<fw type="catch" place="bottom">le crime</fw><pb n="264bisr" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f535.item"/><fw type="folio" place="top-right">264.</fw><lb n="1"/>le crime nouveau qu'on punit en nous avec tant
+<lb n="2"/>de severité.</s>
+<s xml:id="o.j3.a1667.m06.s040"><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> a lui meme reconnu
+<lb n="3"/>et nous le dit publiquement qu'il savoit que nous
+<lb n="4"/>n'étions retenues que par ce scrupule et neanmoins
+<lb n="5"/>ne se contentant pas de ce que nous avons souffert
+<lb n="6"/>jusqu'ici, et n'estimant pas qu'une si extreme
+<lb n="7"/>opression soit assez grande pour punir l'impuis<lb n="8" break="no"/>sance où lui meme nous a mises de lui obeïr,
+<lb n="9"/>en nous faisant un commandement qui est
+<lb n="10"/>impossible à notre égard, parceque nous n'y
+<lb n="11"/>saurions satisfaire sans blesser nôtre consci<lb n="12" break="no"/>ence, il est resolu (pour user de ses propres
+<lb n="13"/>termes) de poursuivre jusqu'au bout si Dieu
+<lb n="14"/>le permet, comme il a fait jusqu'ici, de quoi on
+<lb n="15"/>a assez de preuves par tout ce que nous avons
+<lb n="16"/>raporté dans nos actes precedens, auxquels
+<lb n="17"/>nous entendons celui-ci être joint aprés que nous
+<lb n="18"/>y aurons informé des dernieres violences qui
+<lb n="19"/>nous ont eté faites par un Exemt et des Archers
+<lb n="20"/>qui ont été établis ici le Vendredy <choice><abbr>13e</abbr><expan>treizième</expan></choice> du present
+<lb n="21"/>mois de May auquel jour l'Exemt des
+<lb n="22"/>Gardes du Corps de Sa Majesté qui comandoit
+<lb n="23"/>ici demanda nôtre Mere Abbesse sur les
+<lb n="24"/>6 heures du matin, laquelle s'étant aussitot
+<lb n="25"/>rendue au Parloir accompagnée de la Mere
+<lb n="26"/>Prieure, de la Souprieure et de <choice><abbr>quelq.</abbr><expan>quelques</expan></choice> autres
+<lb n="27"/>Sœurs, il lui donna à entendre que le Roy
+<lb n="28"/>allant faire la guerre et étant sur le point de
+<fw type="catch" place="bottom">partir</fw><pb n="264bisv" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f536.item"/><lb n="1"/>partir, Sa Majesté vouloit retirer ses Gardes
+<lb n="2"/>auprés de sa personne et les avoit relevez pour
+<lb n="3"/>ce sujet.</s>
+<s xml:id="o.j3.a1667.m06.s041">Cette occasion ce semble étoit bien
+<lb n="4"/>favorable pour nous faire esperer la delivrance
+<lb n="5"/>de la captivité que nous endurons depuis 2 ans.</s>
+<s xml:id="o.j3.a1667.m06.s042"><lb n="6"/>Et <choice><abbr>S. M.</abbr><expan>Sa Majesté</expan></choice> ne s'étant jamais portée par elle
+<lb n="7"/>même a l'ordonner, elle n'en auroit point
+<lb n="8"/>voulu non plus sans doute la continuation,
+<lb n="9"/>si ceux qui nous y ont reduites contre tout
+<lb n="10"/>droit et justice n'eussent employé leur credit
+<lb n="11"/>pour en faire succeder une autre encore
+<lb n="12"/>plus dure et plus odieuse de laquelle nous ne
+<lb n="13"/>pouvons douter que le susdit Seigneur <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice>
+<lb n="14"/>ne soit le principal auteur aprés ce que nous en
+<lb n="15"/>avons apris par le susdit Exemt des Gardes
+<lb n="16"/>du Roy en deux occasions, la premiere au
+<lb n="17"/>commencement qu'il fut établi ici en la place
+<lb n="18"/>du premier Exemt des Gardes qui y avoit
+<lb n="19"/>commandé, lequel aiant depuis vendu sa
+<lb n="20"/>Charge a celui ci, le Roy le fit aussi succeder
+<lb n="21"/>a sa Commission et il vint signifier son
+<lb n="22"/>ordre à Notre Mere Abbesse le 21 Mars,
+<lb n="23"/>laquelle aiant cru qu'on pourroit peut être
+<lb n="24"/>obtenir dans ce changement la liberté de
+<lb n="25"/>notre Clôture, temoigna au <choice><abbr>susd.</abbr><expan>susdit</expan></choice> nouvel
+<lb n="26"/>Exemt des Gardes, qu'elle avoit cette tres h.
+<lb n="27"/>priere à lui faire, lui faisant entendre que
+<lb n="28"/>l'Exemt qui s'étoit introduit avant lui dans
+<fw type="catch" place="bottom">ladite</fw><pb n="265r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f537.item"/><fw type="folio" place="top-right">265.</fw><lb n="1"/>ladite Clôture sous pretexte qu'il ne pouvoit
+<lb n="2"/>faire autrement la Garde, quoique cela ne fut
+<lb n="3"/>en aucune sorte compris dans l'ordre de Sa
+<lb n="4"/>Majesté, avoit eu un sujet d'alleguer cette
+<lb n="5"/>pretendue necessité qui ne subsistoit plus,
+<lb n="6"/>parce qu'il y avoit alors des reparations a
+<lb n="7"/>faire a ladite Clôture qui étoit pour le present
+<lb n="8"/>en fort bon état.</s>
+<s xml:id="o.j3.a1667.m06.s043">L'Exemt repondit qu'il ne
+<lb n="9"/>pouvoit changer les ordres qu'il trouvoit établis
+<lb n="10"/>sans en avoir communiqué avec <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'Archev.
+<lb n="11"/>de Paris auquel <choice><abbr>S. M.</abbr><expan>Sa Majesté</expan></choice> renvoioit toute cette
+<lb n="12"/>affaire et qu'il lui ecriroit au premier jour
+<lb n="13"/>ensuite de quoy s'étant passé assez de tems
+<lb n="14"/>sans que le susdit Exemt fit aucune reponse.
+<lb n="15"/><choice><abbr>N. M.</abbr><expan>Notre Mere</expan></choice> demanda a lui parler pour savoir s'il
+<lb n="16"/>avoit écrit audit <choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice> ainsi qu'il
+<lb n="17"/>l'avoit promis.</s>
+<s xml:id="o.j3.a1667.m06.s044">Il repondit qu'il avoit été a
+<lb n="18"/>Paris depuis et qu'il lui avoit parlé de la
+<lb n="19"/>proposition qu'elle lui avoit faite, mais qu'il
+<lb n="20"/>falloit que les choses demeurassent au même
+<lb n="21"/>état.</s>
+<s xml:id="o.j3.a1667.m06.s045">Notre Mere, repondit avec étonnement:</s>
+<s xml:id="o.j3.a1667.m06.s046"><lb n="22"/>Quoi <choice><abbr>Mr</abbr><expan>Monsieur</expan></choice>, <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> veut que vous et
+<lb n="23"/>ces <choice><abbr>Mrs</abbr><expan>Messieurs</expan></choice> les Gardes du Roy entriez dans
+<lb n="24"/>nôtre Clôture et couchiez dans nos Jardins,
+<lb n="25"/>lui qui seroit obligé d'employer toute l'auto<lb n="26" break="no"/>rité que lui donne son caractere pour l'em<lb n="27" break="no"/>pêcher.</s>
+<s xml:id="o.j3.a1667.m06.s047">Il repondit en propres termes: <choice><abbr>Made</abbr><expan>Madame</expan></choice>
+<lb n="28"/>s'il ne le vouloit je ne le ferois pas.</s>
+<s xml:id="o.j3.a1667.m06.s048">On ne
+<fw type="catch" place="bottom">peut</fw><pb n="265v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f538.item"/><lb n="1"/>peut pas desirer un temoignage plus exprés
+<lb n="2"/>que celui la pour être assuré de la part qu'a
+<lb n="3"/>ledit <choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice> dans ce violement scandaleux
+<lb n="4"/>de nôtre Clôture.</s>
+<s xml:id="o.j3.a1667.m06.s049">Mais voici ce que nous en
+<lb n="5"/>aprimes encore du susdit Exemt meme jour
+<lb n="6"/>13 de May dont nous avons parlé ci dessus
+<lb n="7"/>quand il nous signifia que lui et les Gardes
+<lb n="8"/>du Corps qu'il commandoit ici étoient relevez.</s>
+<s xml:id="o.j3.a1667.m06.s050"><lb n="9"/>Car il <choice><abbr>nō</abbr><expan>nous</expan></choice> dit dans l'entretien qu'ayant été
+<lb n="10"/>deux ou trois jours auparavant voir <choice><abbr>led.</abbr><expan>ledit</expan></choice> <choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice>
+<lb n="11"/><choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice> il lui avoit dit que le Roi lui avoit
+<lb n="12"/>demandé s'il avoit encore affaire de ses
+<lb n="13"/>Gardes, et que lui <choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice> disoit avoir
+<lb n="14"/>repondu: que ce n'étoit rien d'avoir <choice><abbr>cōmencé</abbr><expan>commencé</expan></choice>
+<lb n="15"/>si on n'achevoit.</s>
+<s xml:id="o.j3.a1667.m06.s051">Et sur cela il demanda
+<lb n="16"/>audit Exemt s'il pourroit bien se charger de
+<lb n="17"/>nous garder avec deux Gardes seulement.</s>
+<s xml:id="o.j3.a1667.m06.s052"><lb n="18"/>Ce qu'il avoit dit pouvoir faire avec facilité,
+<lb n="19"/>puisqu'il suffisoit d'avoir seulement un
+<lb n="20"/>Garde a la porte pour empêcher les carosses
+<lb n="21"/>et les visites, et qu'il estimoit que tout le <choice><abbr>regimt.</abbr><expan>regiment</expan></choice>
+<lb n="22"/>des Gardes n'eut pas pu faire davantage.</s>
+<s xml:id="o.j3.a1667.m06.s053">Mais
+<lb n="23"/>ledit <choice><abbr>Seigr</abbr><expan>Seigneur</expan></choice> <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice> qui a fait experience que le
+<lb n="24"/>soin qu'il a pris jusqu'à present de faire
+<lb n="25"/>entretenir ceans la Garnison lui a reussi
+<lb n="26"/>dans le dessein qu'il avoit de nous fermer
+<lb n="27"/>non seulement tous les tribunaux, mais
+<lb n="28"/>encore d'etoufer nos plus justes plaintes et
+<fw type="catch" place="bottom">nous</fw><pb n="266r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f539.item"/><fw type="folio" place="top-right">266.</fw><lb n="1"/>nous empêcher de donner aucune <choice><abbr>conoisce</abbr><expan>connoissance</expan></choice>
+<lb n="2"/>au monde ni à nos proches de nôtre opression
+<lb n="3"/>n'a pu apparemment se resoudre a voir finir
+<lb n="4"/>cette vexation, et a obtenu qu'en la place des
+<lb n="5"/>Gardes, on mit ici un Exemt et 4 Archers pour
+<lb n="6"/>y exercer la même Commission, de quoi le
+<lb n="7"/>susdit Exemt des Gardes du Roy avertit <choice><abbr>N.</abbr><expan>notre</expan></choice>
+<lb n="8"/><choice><abbr>M. Abb.</abbr><expan>Mere Abbesse</expan></choice> que l'ordre étoit expedié et qu'ils
+<lb n="9"/>devoient arriver le même jour pour prendre
+<lb n="10"/>leur place.</s>
+<s xml:id="o.j3.a1667.m06.s054">Elle en fut si surprise, avec raison,
+<lb n="11"/>qu'elle ne put s'empêcher de demander par
+<lb n="12"/>étonnement au <choice><abbr>susd.</abbr><expan>susdit</expan></choice> Exemt qui lui parloit,
+<lb n="13"/>de quelle maniere c'étoit donc qu'on nous
+<lb n="14"/>traitoit en nous envoiant des gens qu'on
+<lb n="15"/>n'emploie d'ordinaire qu'à prendre des
+<lb n="16"/>voleurs et des personnes de mauvaise vie.</s>
+<s xml:id="o.j3.a1667.m06.s055"><lb n="17"/>Surquoi ledit Exempt demeura assez court
+<lb n="18"/>paroissant en être lui même étonné.</s>
+<s xml:id="o.j3.a1667.m06.s056">Nean<lb n="19" break="no"/>moins comme il craignoit de nous donner
+<lb n="20"/>quelque avantage, il dit que nous etions
+<lb n="21"/>nous mêmes causes de ce traitement par le
+<lb n="22"/>refus que nous faisions de signer.</s>
+<s xml:id="o.j3.a1667.m06.s057">Mais notre
+<lb n="23"/>Mere lui aiant fait voir les raisons de conscience
+<lb n="24"/>qui nous en empechent et nous font preferer
+<lb n="25"/>nôtre captivité et l'état où nous sommes
+<lb n="26"/>a la liberté que nous pourrions obtenir à
+<lb n="27"/>une telle condition, il ne put repliquer autre
+<lb n="28"/>chose, sinon que le monde qui ne voit et ne
+<fw type="catch" place="bottom">juge</fw><pb n="266v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f540.item"/><lb n="1"/>juge des choses que par la superficie, ne laissoit
+<lb n="2"/>pas de nous blâmer.</s>
+<s xml:id="o.j3.a1667.m06.s058">Ensuite de cela nos Meres
+<lb n="3"/>aviserent ensemble sur ce qu'il y avoit a faire
+<lb n="4"/>et estimerent devoir profiter de l'ocasion qui
+<lb n="5"/>se presentoit et que dans l'intervale que la <choice><abbr>Cōmis=</abbr><expan>Commis=</expan></choice>
+<lb n="6"/>sion des Gardes du Corps etoit expirée et que les
+<lb n="7"/>Archers n'étoient pas encore établis dans la
+<lb n="8"/>leur, nous pourions tenter de rentrer en
+<lb n="9"/>possession de nôtre Clôture et d'en fermer
+<lb n="10"/>l'entrée avant l'arrivée de la nouvelle garnison
+<lb n="11"/>afin qu'ils n'eussent pas lieu de s'en emparer
+<lb n="12"/>comme avoient fait les Gardes du corps sous
+<lb n="13"/>pretexte qu'ils en avoient trouvé la porte ouverte
+<lb n="14"/>a cause qu'il y avoit quelque chose à raccom<lb n="15" break="no"/>moder, à quoi les ouvriers travailloient
+<lb n="16"/>actuellement.</s>
+<s xml:id="o.j3.a1667.m06.s059">Pour cet effet nous fimes mettre
+<lb n="17"/>promtement des barres a ladite porte qui
+<lb n="18"/>rend dans la Cour de dehors et qui est souvent
+<lb n="19"/>necessaire pour faire entrer le fumier et
+<lb n="20"/>semblables choses necessaires pour le Jardin
+<lb n="21"/>ne nous contentant pas d'un cadenas qui etoit
+<lb n="22"/>par dedans, et que nous avions coutume de
+<lb n="23"/>fermer lorsque les Gardes nous laissoient le
+<lb n="24"/>jardin libre pour quelques heures.</s>
+<s xml:id="o.j3.a1667.m06.s060">Et parcequ'il
+<lb n="25"/>y avoit encore dans notre Jardin deux autres
+<lb n="26"/>portes qui rendent dans un clos separé où il
+<lb n="27"/>y a un bois et lequel nous a été interdit
+<lb n="28"/>depuis deux ans par les Gardes du Roy à cause
+<fw type="catch" place="bottom">d'un</fw><pb n="267r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f541.item"/><fw type="folio" place="top-right">267.</fw><lb n="1"/>à cause d'un mur mitoyen avec le parc de Vau<lb n="2" break="no"/>murier dans lequel ils n'avoient pas la liberté
+<lb n="3"/>d'aller et dont ils se defioient, nous <choice><abbr>nō</abbr><expan>nous</expan></choice> mimes
+<lb n="4"/>dés ce même jour en devoir de murer lesdites
+<lb n="5"/>portes, ce que nous achevames le lendemain, por<lb n="6" break="no"/>tant nous memes les pierres et le mortier et
+<lb n="7"/>massonant le mieux qu'il nous fut possible
+<lb n="8"/>parceque nous ne pouvions avoir d'ouvriers
+<lb n="9"/>pour le faire.</s>
+<s xml:id="o.j3.a1667.m06.s061">Cependant <choice><abbr>lesd.</abbr><expan>lesdits</expan></choice> Archers étant
+<lb n="10"/>arrivez ledit jour Vendredy 13 de ce present mois
+<lb n="11"/>de May, ils voulurent des lors entrer en
+<lb n="12"/>nôtre Cloture et menaçoient même de rompre
+<lb n="13"/>ladite porte de la Cour quoi qu'ils n'osassent
+<lb n="14"/>encore l'entreprendre.</s>
+<s xml:id="o.j3.a1667.m06.s062">Or ledit Exemt des Gardes
+<lb n="15"/>du Roy devant partir le lendemain de grand
+<lb n="16"/>matin voulut prendre congé de nôtre <choice><abbr>M. Abb.</abbr><expan>Mere Abbesse</expan></choice>
+<lb n="17"/>l'apresdiner dudit jour <choice><abbr>13e</abbr><expan>treizième</expan></choice> et lui temoigna
+<lb n="18"/>qu'il avoit cru qu'on nous donneroit des Archers
+<lb n="19"/>de la Connétablie que l'on a accoutumé de
+<lb n="20"/>donner aux Gentilshommes qui ont <choice><abbr>quelq.</abbr><expan>quelque</expan></choice>
+<lb n="21"/>querelle, mais qui étoient venus ici étoient
+<lb n="22"/>Archers du Prevôt de l'hôtel, et parlant de
+<lb n="23"/>leur ordre il dit qu'il ne pensoit pas qu'il fut
+<lb n="24"/>plus particularisé que celuy des Gardes du
+<lb n="25"/>Roy lequel portoit seulement qu'ils eussent
+<lb n="26"/>à empêcher que personne ne vint ici et ne
+<lb n="27"/>parlât à nous, mais qu'ils avoient d'autres
+<lb n="28"/>ordres d'ailleurs.</s>
+<s xml:id="o.j3.a1667.m06.s063">Ce qui nous confirme encore
+<fw type="catch" place="bottom">l'ass.</fw><pb n="267v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f542.item"/><lb n="1"/>l'assurance que nous avons que ce n'est pas
+<lb n="2"/>seulement sans ordre du Roi que l'on nous
+<lb n="3"/>traite si durement, mais aussi que l'on veut
+<lb n="4"/>même celer a Sa Majesté la plus part des vio<lb n="5" break="no"/>lences que l'on exerce contre nous et pour les<lb n="6" break="no"/>quelles on employe quelque fois son nom, car
+<lb n="7"/>ledit <choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice> a encore depuis peu defendu
+<lb n="8"/>expressement aux Gardes de recevoir des Lettres
+<lb n="9"/>ou requêtes que nous voudrions presenter à
+<lb n="10"/>qui que ce fut sans excepter le Conseil de Sa
+<lb n="11"/>Majesté et ses Ministres d'Etat.</s>
+<s xml:id="o.j3.a1667.m06.s064">Ce fut à
+<lb n="12"/>l'occasion d'un paquet que nous avions suplié
+<lb n="13"/>l'Exemt des Gardes de faire tenir à <choice><abbr>Mr</abbr><expan>Monsieur</expan></choice>
+<lb n="14"/>Colbert Ministre d'Etat, lequel paquet contenoit
+<lb n="15"/>une Suplique que nous avions pris occasion
+<lb n="16"/>de lui faire, sur ce que nous avions sçu qu'il
+<lb n="17"/>devoit passer prés d'icy et que nous esperions
+<lb n="18"/>que pouvant jetter les yeux en passant sur
+<lb n="19"/>nos bâtimens, il lui seroit facile de reconoitre
+<lb n="20"/>avec quel scandale on permettoit a des Gardes
+<lb n="21"/>l'entrée de nos Jardins tant de jour que de
+<lb n="22"/>nuit, vû que toute nôtre Maison est percée
+<lb n="23"/>sur lesdits Jardins et qu'aiant reconnu par lui
+<lb n="24"/>meme la justice de nos plaintes sur ce sujet,
+<lb n="25"/>il auroit la bonté de les representer a <choice><abbr>S. M.</abbr><expan>Sa Majesté</expan></choice>
+<lb n="26"/>pour obtenir d'elle un ordre à ses Gardes de
+<lb n="27"/>sortir de nôtre Clôture.</s>
+<s xml:id="o.j3.a1667.m06.s065">Ce fut le <choice><abbr>6e</abbr><expan>sixième</expan></choice> May que
+<lb n="28"/><choice><abbr>N. M. Abb.</abbr><expan>notre Mere Abbesse</expan></choice> donna ce paquet cacheté à l'Exemt
+<fw type="catch" place="bottom">des Gardes</fw><pb n="268r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f543.item"/><fw type="folio" place="top-right">268.</fw><lb n="1"/>des Gardes, qui lui dit d'abord qu'il l'envoïoit
+<lb n="2"/>au Roi, mais le lendemain, aiant pris conseil la
+<lb n="3"/>dessus, il lui dit qu'il lui raportoit le paquet et
+<lb n="4"/>qu'il ne pouvoit s'en charger et que pour ne nous
+<lb n="5"/>pas tromper il aimoit mieux nous le rendre par
+<lb n="6"/>ce qu'autrement il auroit été obligé de l'envoier
+<lb n="7"/>a <choice><abbr>Mr</abbr><expan>Monsieur</expan></choice> de Paris.</s>
+<s xml:id="o.j3.a1667.m06.s066">Neanmoins il promit qu'il
+<lb n="8"/>envoiroit a la Cour demander ordre de ce qu'il
+<lb n="9"/>avoit a faire la dessus et nous diroit la reponse.</s>
+<s xml:id="o.j3.a1667.m06.s067"><lb n="10"/>Mais au bout de quelques jours la reponse fut
+<lb n="11"/>qu'il avoit parlé audit <choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice> qui lui avoit
+<lb n="12"/>dit qu'absolument il ne devoit recevoir de nous
+<lb n="13"/>aucunes Lettres ni paquets à qui que ce fut
+<lb n="14"/>sans exception et lui avoit refusé <choice><abbr>nomemt.</abbr><expan>nommement</expan></choice>
+<lb n="15"/>qu'il fit tenir ce paquet.</s>
+<s xml:id="o.j3.a1667.m06.s068">Et le nouvel Exemt
+<lb n="16"/>des Archers nous a encore confirmé la même
+<lb n="17"/>chose depuis peu, comme il sera dit cy aprés.</s>
+<s xml:id="o.j3.a1667.m06.s069"><lb n="18"/>Ce que nous avons cru ne devoir pas ômettre
+<lb n="19"/>étant une preuve convaincante non <choice><abbr>seulemt.</abbr><expan>seulement</expan></choice>
+<lb n="20"/>de la violence qu'on fait aux loix en ne permettant
+<lb n="21"/>pas a des personnes qu'on oprime de se défendre
+<lb n="22"/>mais encore de ce qu'on employe le nom et
+<lb n="23"/>l'autorité même de <choice><abbr>S. M.</abbr><expan>Sa Majesté</expan></choice> pour surprendre
+<lb n="24"/>sa justice, en faisant que ses propres Gardes
+<lb n="25"/>tiennent la main à empêcher qu'elle ne soit
+<lb n="26"/>informée de ce qu'elle devroit et voudroit savoir
+<lb n="27"/>pour imiter dans ses jugemens l'equité que
+<lb n="28"/>Dieu qu'elle represente garde inviolablement
+<fw type="catch" place="bottom">dans</fw><pb n="268v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f544.item"/><lb n="1"/>dans ceux qu'il exerce sur les hommes.</s>
+<s xml:id="o.j3.a1667.m06.s070">Mais
+<lb n="2"/>nous continuerons a present de raporter la suite
+<lb n="3"/>de ce que nous avions commencé.</s>
+<s xml:id="o.j3.a1667.m06.s071">L'Exemt des
+<lb n="4"/>Gardes du Roy, et l'Exemt et les 4 Archers
+<lb n="5"/>qui étoient arrivez la veille commencerent à faire
+<lb n="6"/>la garde et entrerent dans le clos dont nous
+<lb n="7"/>avons dit que nous avions muré les portes de
+<lb n="8"/>notre coté par une grille de fer qui est au dehors
+<lb n="9"/>dont les Exemts qui ont été ici ont toujours eu
+<lb n="10"/>la Clef et qui est necessaire à cause des ravines
+<lb n="11"/>d'eau à quoi ce lieu ci est sujet, étant dans un
+<lb n="12"/>fond fort étroit tout environné de montagnes.</s>
+<s xml:id="o.j3.a1667.m06.s072"><lb n="13"/>Ledit Exemt qui commande ici aux Archers
+<lb n="14"/>demanda a parler a notre <choice><abbr>M.</abbr><expan>Mere</expan></choice> Abbesse etant
+<lb n="15"/>accompagné de deux <choice><abbr>desd.</abbr><expan>desdits</expan></choice> Archers.</s>
+<s xml:id="o.j3.a1667.m06.s073"><choice><abbr>N. M.</abbr><expan>Notre Mere</expan></choice> se
+<lb n="16"/>rendit aussitôt au Parloir, avec la mere Prieure
+<lb n="17"/>la <choice><abbr>Soup.</abbr><expan>Souprieure</expan></choice> et quelques Sœurs, l'Exemt lut sa
+<lb n="18"/>Commission et dit qu'elle portoit qu'ils feroient
+<lb n="19"/>ici les mêmes choses qu'y avoient fait les Gardes
+<lb n="20"/>du Corps qui les avoient precedez, et qu'ainsi ils
+<lb n="21"/>devoient faire la Garde dans nos Jardins
+<lb n="22"/>comme ils savoient que les autres l'avoient
+<lb n="23"/>toujours fait depuis qu'ils étoient ici, qu'il
+<lb n="24"/>demandoit qu'on leur en laissât l'entrée libre
+<lb n="25"/>a moins de quoi il dit devoir dresser procés verbal
+<lb n="26"/>pour informer du refus qui lui en étoit fait et de
+<lb n="27"/>ce qu'il nous avoit vûes journellement occupées à
+<lb n="28"/>murer nos portes.</s>
+<s xml:id="o.j3.a1667.m06.s074">On lui aporta toutes sortes de
+<fw type="catch" place="bottom">bonnes</fw><pb n="269r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f545.item"/><fw type="folio" place="top-right">269.</fw><lb n="1"/>bonnes raisons, pour lui faire comprendre que
+<lb n="2"/>ce violement de nôtre Clôture n'avoit jamais
+<lb n="3"/>été compris dans l'ordre que Sa Majesté avoit
+<lb n="4"/>donné a ses Gardes, et que le premier Exemt qui
+<lb n="5"/>avoit été ici ne l'auroit osé entreprendre sans qu'il
+<lb n="6"/>trouva la porte ouverte a cause que les ouvriers
+<lb n="7"/>travailloient a la raccommoder et qu'il se saisit
+<lb n="8"/>des Clefs, sous ce pretexte qu'en ce tems la Clôture
+<lb n="9"/>n'etoit pas bien fermée, a cause d'un mur que les
+<lb n="10"/>grandes eaux avoient abattu et qu'on relevoit.</s>
+<s xml:id="o.j3.a1667.m06.s075"><lb n="11"/>Qu'à la verité depuis qu'ils y étoient demeurez
+<lb n="12"/>et que nous avions gemi continuellement d'une
+<lb n="13"/>violence si scandaleuse et si insuportable à des
+<lb n="14"/>personnes de nôtre condition sans y pouvoir apor<lb n="15" break="no"/>ter de remede: mais qu'ayant trouvé une occa<lb n="16" break="no"/>sion favorable dans ce petit intervale que les
+<lb n="17"/>Gardes du Corps etoient relevez, et que leur
+<lb n="18"/>Commission cessoit avant qu'eux fussent encore
+<lb n="19"/>établis, nous n'avions pas perdu un moment
+<lb n="20"/>à faire nos diligences pour nous enfermer afin
+<lb n="21"/>qu'il n'y eut plus de pretexte de violer notre
+<lb n="22"/>Clôture qui est presentement en fort bon état
+<lb n="23"/>et qu'ainsi nous etions resolues de ne consentir
+<lb n="24"/>jamais qu'ils y entrassent et de nous y oposer
+<lb n="25"/>de tout nôtre pouvoir.</s>
+<s xml:id="o.j3.a1667.m06.s076">Il menaça d'enfoncer
+<lb n="26"/>les portes, surquoi on lui dit que s'il le faisoit il
+<lb n="27"/>encoureroit l'excommunication portée par les
+<lb n="28"/>Canons contre ceux qui violent la Clôture des
+<fw type="catch" place="bottom">Vier.</fw><pb n="269v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f546.item"/><lb n="1"/>Vierges consacrées à Dieu, de quoi il ne tint
+<lb n="2"/>aucun compte, et dit plusieurs fois qu'en cela il ne
+<lb n="3"/>faisoit qu'obeïr, et que s'il y avoit du mal ce seroit
+<lb n="4"/>ceux qui lui donnoient ces ordres qui en patiroient,
+<lb n="5"/>donnant assez à entendre par cette reponse que
+<lb n="6"/>ces ordres si injustes ne viennent point de la
+<lb n="7"/>part du Roy.</s>
+<s xml:id="o.j3.a1667.m06.s077">au bout de 8 jours savoir le
+<lb n="8"/>Vendredy <choice><abbr>20e</abbr><expan>vingtième</expan></choice> dudit mois nous aprimes que
+<lb n="9"/>l'Exemt qui étoit allé à Paris pour prendre
+<lb n="10"/>ordre de ce qu'il avoit à faire, en étoit revenu le
+<lb n="11"/>jour precedent qui étoit celui de l'Ascension.</s>
+<s xml:id="o.j3.a1667.m06.s078"><lb n="12"/>Nous eumes peur qu'il ne voulut enfoncer la
+<lb n="13"/>porte de notre Jardin, a laquelle nous avons
+<lb n="14"/>deja dit que nous avions fait mettre des barres
+<lb n="15"/>et pour cela toute la Communauté se mit prom<lb n="16" break="no"/>tement en devoir de la fortifier, non pas que
+<lb n="17"/>nous crussions que tous nos efforts pussent
+<lb n="18"/>servir de quelque chose pour empecher un
+<lb n="19"/>tel attentat, car quelles sont les forces que de
+<lb n="20"/>pauvres filles comme nous pourroient opposer
+<lb n="21"/>contre des gens dont l'ordinaire employ étant
+<lb n="22"/>de prendre des voleurs et des scelerats ils ne
+<lb n="23"/>peuvent manquer d'invention non plus que de
+<lb n="24"/>force pour executer ce qu'ils entreprennent;
+<lb n="25"/>mais parceque nous croions être obligées en
+<lb n="26"/>semblables occasions de donner toute sorte
+<lb n="27"/>de marques que nous nous opposons autant
+<lb n="28"/>qu'il est en nous à l'injustice et au violement
+<fw type="catch" place="bottom">scandaleux</fw><pb n="270r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f547.item"/><fw type="folio" place="top-right">270.</fw><lb n="1"/>scandaleux des loix de l'Eglise qui a affermi
+<lb n="2"/>par tant de Canons l'immunité de ces saints
+<lb n="3"/>aziles de la pureté des Vierges consacrées à <choice><abbr>J. C.</abbr><expan>Jesus Christ</expan></choice></s>
+<s xml:id="o.j3.a1667.m06.s079"><lb n="4"/>C'est pour cela que nous ne voulumes rien
+<lb n="5"/>omettre de tout ce que nous pouvions faire pour
+<lb n="6"/>temoigner l'horreur que nous avions d'une si
+<lb n="7"/>detestable entreprise, et pour en rendre au
+<lb n="8"/>moins l'execution un peu moins facile, de
+<lb n="9"/>sorte qu'en deux heures de tems nous aportâ<lb n="10" break="no"/>mes une grande quantité de pierres dont nous
+<lb n="11"/>comblames cette porte et la fortifiames encore par
+<lb n="12"/>de grosses pieces de bois que nous y rangeâmes.</s>
+<s xml:id="o.j3.a1667.m06.s080"><lb n="13"/>Ledit Exemt s'en étant aperçu, il vint a ladite
+<lb n="14"/>porte où nous travaillions et passant sa canne
+<lb n="15"/>nous dit: que nous n'avions que faire de poursuivre
+<lb n="16"/>davantage et que tout cela ne nous serviroit
+<lb n="17"/>de rien, mais nous ne laissames pas de conti<lb n="18" break="no"/>nuer, ne nous mettant en peine que de faire
+<lb n="19"/>nôtre devoir, sans repondre de l'évenement.</s>
+<s xml:id="o.j3.a1667.m06.s081"><lb n="20"/>Ensuite de cela il demanda notre <choice><abbr>M. Abb.</abbr><expan>Mere Abbesse</expan></choice> au
+<lb n="21"/>Parloir, a laquelle il fit commandement d'ouvrir
+<lb n="22"/>ladite porte, a faute de quoi il avoit ordre,
+<lb n="23"/>dit il, de l'enfoncer.</s>
+<s xml:id="o.j3.a1667.m06.s082">Notre Mere temoigna ne
+<lb n="24"/>pouvoir pas croire que le Roy eut donné ordre
+<lb n="25"/>de rompre nos portes.</s>
+<s xml:id="o.j3.a1667.m06.s083">Ce que lui Exemt nous
+<lb n="26"/>vouloit assurer être veritable quoique neanmoins
+<lb n="27"/>il n'en put donner aucune preuve, encore que
+<lb n="28"/><choice><abbr>N. M.</abbr><expan>notre Mere</expan></choice> insista plusieurs fois pour voir cet ordre
+<fw type="catch" place="bottom">s'il</fw><pb n="270v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f548.item"/><lb n="1"/>s'il étoit vrai qu'il en eut, puisqu'autrement elle
+<lb n="2"/>n'étoit point obligée de le suposer et de le croire sur
+<lb n="3"/>la parole dudit Exemt, lequel ne lui put repondre
+<lb n="4"/>autre chose, sinon que son ordre étoit en sa main,
+<lb n="5"/>entendant parler de son bâton, et assurant que ces
+<lb n="6"/>sortes d'ordres <del rend="strikethrough">de</del> ne se donnent point par écrit,
+<lb n="7"/>mais qu'il l'avoit reçu à Liencourt où il avoit
+<lb n="8"/>été trouver Sa Majesté, ce que nous avons de
+<lb n="9"/>grandes conjectures qui n'est pas vrai, aiant apris
+<lb n="10"/>que ledit Exemt qui étoit sorti d'ici le Mardy
+<lb n="11"/>15 du même mois de May pour aller a Paris
+<lb n="12"/>disoit il, coucha neanmoins a Trapes qui est
+<lb n="13"/>un village proche d'icy, pour attendre la
+<lb n="14"/>commodité du Coche qui passe par là parce
+<lb n="15"/>qu'il n'avoit pas de cheval, et il n'en partit
+<lb n="16"/>que le Mecredi suivant de sorte qu'il ne put
+<lb n="17"/>arriver qu'assez tard a Paris, d'où il y a
+<lb n="18"/>assez peu d'aparence qu'il ait pris la poste
+<lb n="19"/>pour aller a Liencourt qui en est éloigné
+<lb n="20"/>comme il le dit de 18 lieues et qu'il soit revenu
+<lb n="21"/>ceans dès le lendemain Jeudi <choice><abbr>19e</abbr><expan>dix-neuvième</expan></choice> d'assez bonne
+<lb n="22"/>heure, vû qu'une si grande diligence étoit fort
+<lb n="23"/>peu necessaire et qu'il pouvoit differer deux ou
+<lb n="24"/>trois jours sans avoir sujet de craindre que les
+<lb n="25"/>assiegées fissent de si grandes fortifications, que
+<lb n="26"/>la place devint imprenable.</s>
+<s xml:id="o.j3.a1667.m06.s084">Notre Mere persista
+<lb n="27"/>donc à dire audit Exemt et aux Archers qui
+<lb n="28"/>étoient avec lui, que nous ne pouvions
+<fw type="catch" place="bottom">nous</fw><pb n="271r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f549.item"/><fw type="folio" place="top-right">271.</fw><lb n="1"/>nous persuader que le Roy eut donné un tel
+<lb n="2"/>ordre, et que sans doute il avoit trop de pieté
+<lb n="3"/>pour vouloir qu'on violât la Clôture des <choice><abbr>Religses</abbr><expan>Religieuses</expan></choice>
+<lb n="4"/>que nous étions assurées que si Sa Majesté
+<lb n="5"/>voyoit la situation de notre Monastere qui a
+<lb n="6"/>toutes ses vues sur ces Jardins où ils pretendent
+<lb n="7"/>entrer, et qu'elle sut de quelle sorte on la surprise
+<lb n="8"/>et prevenue contre nous, elle leur feroit plustôt
+<lb n="9"/>des defenses d'entrer jamais dans lesdits Jardins.</s>
+<s xml:id="o.j3.a1667.m06.s085"><lb n="10"/>Enfin nôtre Mere leur demanda au moins
+<lb n="11"/>du tems pour informer Sa Majesté de toutes
+<lb n="12"/>choses avant qu'ils entreprissent sous son nom
+<lb n="13"/>de violer par un si étrange attentat les regles
+<lb n="14"/>et les Canons de l'Eglise qui excommunie tous
+<lb n="15"/>ceux qui violent la Clôture des Vierges
+<lb n="16"/>consacrées à Dieu, et sur tout avec un scan<lb n="17" break="no"/>dale si extraordinaire que d'en rompre les portes.</s>
+<s xml:id="o.j3.a1667.m06.s086"><lb n="18"/>Surquoi ils repondirent qu'ils ne les romproient
+<lb n="19"/>pas si nous les voulions bien ouvrir: mais notre
+<lb n="20"/>Mere aiant reparti que nous ne le pouvions
+<lb n="21"/>faire en conscience puisque ce seroit nous
+<lb n="22"/>excommunier nous mêmes.</s>
+<s xml:id="o.j3.a1667.m06.s087">Un d'eux temoi<lb n="23" break="no"/>gna bien qu'il n'attendoit pas cela de nous,
+<lb n="24"/>disant à notre Mere qu'elle leur avoit deja
+<lb n="25"/>dit que nous aimerions mieux mourir
+<lb n="26"/>que de contribuer nous mêmes à la rupture
+<lb n="27"/>de notre Clôture.</s>
+<s xml:id="o.j3.a1667.m06.s088">Ce qu'elle leur confirma
+<lb n="28"/>encore leur representant que nous en avons
+<fw type="catch" place="bottom">fait</fw><pb n="271v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f550.item"/><lb n="1"/>fait vœu et que nous serions prêtes de
+<lb n="2"/>mourir pour la fidelité que nous devons à
+<lb n="3"/>Dieu en ce point aussi bien qu'en tous les
+<lb n="4"/>autres.</s>
+<s xml:id="o.j3.a1667.m06.s089">La <choice><abbr>M.</abbr><expan>Mere</expan></choice> Prieure demanda à l'Exempt
+<lb n="5"/>s'il voudroit livrer aux ennemis du Roy les
+<lb n="6"/>clefs d'une place dont Sa Majesté lui auroit
+<lb n="7"/>confié la Garde, lui faisant voir qu'il en est
+<lb n="8"/>de meme de notre Clôture qui apartient à
+<lb n="9"/>Dieu et dont nous pouvons encore moins livrer
+<lb n="10"/>les Clefs.</s>
+<s xml:id="o.j3.a1667.m06.s090">Et <choice><abbr>N. M.</abbr><expan>notre Mere</expan></choice> ajouta qu'elle les prioit de
+<lb n="11"/>considerer s'il leur étoit avantageux de se
+<lb n="12"/>mettre a la place des ennemis de Dieu; à
+<lb n="13"/>quoi ils ne repondirent rien.</s>
+<s xml:id="o.j3.a1667.m06.s091">Elle fit encore
+<lb n="14"/>toute sorte d'instances pour obtenir du tems
+<lb n="15"/>afin d'envoyer au Roy ou à <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'Archeveque.</s>
+<s xml:id="o.j3.a1667.m06.s092"><lb n="16"/>Mais ils persisterent à le refuser, qu'ils
+<lb n="17"/>ne differeroient pas seulement d'une demie
+<lb n="18"/>heure et que notre porte seroit enfoncée
+<lb n="19"/>dans une heure.</s>
+<s xml:id="o.j3.a1667.m06.s093"><choice><abbr>N. M.</abbr><expan>Notre Mere</expan></choice> les voiant donc
+<lb n="20"/>dans cette resolution assembla la <choice><abbr>Comunté</abbr><expan>Communauté</expan></choice>
+<lb n="21"/>pour en donner avis aux Sœurs, et aussi<lb n="22" break="no"/>tôt nous allames en Procession avec la Croix
+<lb n="23"/>et l'eau benite chantant à voix basse le
+<lb n="24"/>Pseaume <hi rend="underline"><foreign xml:lang="la" rend="underline">Ut quid Deus repulisti in finem</foreign></hi>
+<lb n="25"/>et autres semblables aprés quoi nous en
+<lb n="26"/>sortimes pour aller chanter Tierce dont il
+<lb n="27"/>étoit heure, et nous demeurames dans l'attente
+<lb n="28"/>d'une si detestable execution, qui ne fut differée
+<fw type="catch" place="bottom">que jusq.</fw><pb n="272r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f551.item"/><fw type="folio" place="top-right">272.</fw><lb n="1"/>que jusqu'a une heure apres midy que ledit
+<lb n="2"/>Exemt et trois de ses Archers ayant leur
+<lb n="3"/>hoqueton sur l'épaule vinrent a la porte ayant
+<lb n="4"/>pris des marteaux et autres outils qu'ils purent
+<lb n="5"/>trouver pour venir à bout de l'ouvrir.</s>
+<s xml:id="o.j3.a1667.m06.s094">L'Exemt <choice><abbr>dōna</abbr><expan>donna</expan></choice>
+<lb n="6"/>le premier coup et les autres continuerent à fraper
+<lb n="7"/>une demie heure durant sans rien ebranler.</s>
+<s xml:id="o.j3.a1667.m06.s095">Ce
+<lb n="8"/>que voyant ledit Exemt envoya querir une echelle
+<lb n="9"/>et monta sur le mur pour voir a quoi il tenoit
+<lb n="10"/>qu'ils n'enfonçassent ladite porte, deux des <choice><abbr>Arch.</abbr><expan>Archers</expan></choice>
+<lb n="11"/>y monterent aussi apres lui, puis ils arracherent
+<lb n="12"/>les pentures de la petite porte aussi bien que les
+<lb n="13"/>clous et les vices qui tenoient la barre que nous
+<lb n="14"/>y avions fait mettre, ensuite ils firent ôter les
+<lb n="15"/>pierres et le bois qui leur fermoient le passage
+<lb n="16"/>et les empêchoient d'entrer, ce qui dura jusqu'à
+<lb n="17"/>deux heures et demie ou environ aprés quoy
+<lb n="18"/>l'Exemt et les Archers entrerent dans nôtre Jardin
+<lb n="19"/>dont ils firent tout le tour et ayant ratachés
+<lb n="20"/>les pentures de <choice><abbr>lad.</abbr><expan>ladite</expan></choice> porte du Jardin ils la ferme<lb n="21" break="no"/>rent et en sont demeurez les maitres y entrant
+<lb n="22"/>depuis ce tems cy y entrant le jour et la nuit
+<lb n="23"/>quand il leur plait.</s>
+<s xml:id="o.j3.a1667.m06.s096">L'Exemt s'est efforcé encore
+<lb n="24"/>depuis de nous persuader que nous ne devions
+<lb n="25"/>point nous prendre à lui de ce qu'il ne fait que
+<lb n="26"/>par un commandement exprés auquel il ne
+<lb n="27"/>peut manquer d'obeïr, et qu'il seroit prêt d'aban<lb n="28" break="no"/>donner nôtre Clôture aussitôt que nous aurions
+<fw type="catch" place="bottom">pu</fw><pb n="272v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f552.item"/><lb n="1"/>pu obtenir qu'on revoquât l'ordre qui lui avoit
+<lb n="2"/>été donné.</s>
+<s xml:id="o.j3.a1667.m06.s097">Mais soit qu'il le dise par insulte, ou
+<lb n="3"/>que l'equité naturelle eut tiré insensiblement de
+<lb n="4"/>sa bouche, cette proposition qui sembloit nous
+<lb n="5"/>donner lieu de presenter quelque requête pour
+<lb n="6"/>faire nos plaintes.</s>
+<s xml:id="o.j3.a1667.m06.s098">Aussitôt neanmoins que <choice><abbr>N. M.</abbr><expan>notre Mere</expan></choice>
+<lb n="7"/>Abbesse lui eut demandé, s'il voudroit faire tenir
+<lb n="8"/>nos Lettres à ceux a qui nous pourrions nous
+<lb n="9"/>adresser, ou nous permettre de les envoyer par
+<lb n="10"/>quelqu'un de nos Domestiques, il repondit que
+<lb n="11"/>son ordre lui defendoit cela absolument.</s>
+<s xml:id="o.j3.a1667.m06.s099">Et lors
+<lb n="12"/>que <choice><abbr>N. M.</abbr><expan>notre Mere</expan></choice> insista s'il ne nous seroit pas libre
+<lb n="13"/>au moins de nous adresser a <choice><abbr>S. M.</abbr><expan>Sa Majesté</expan></choice> même pour
+<lb n="14"/>l'informer de ce qui se passe et des justes raisons
+<lb n="15"/>qui nous obligent à implorer sa justice, il
+<lb n="16"/>repondit absolument qu'il ne recevroit aucunes
+<lb n="17"/>Lettres non pas même pour <choice><abbr>S. M.</abbr><expan>Sa Majesté</expan></choice> ce qui se
+<lb n="18"/>raporte entierement à l'ordre que ledit Exemt des
+<lb n="19"/>Gardes nous avoit dit avoir reçu de la bouche
+<lb n="20"/>même de <choice><abbr>Mr</abbr><expan>Monsieur</expan></choice> de Paris.</s>
+<s xml:id="o.j3.a1667.m06.s100">Cependant nous
+<lb n="21"/>trouvant dans l'impuissance de faire nous
+<lb n="22"/>mêmes nos plaintes de tout ce que dessus,
+<lb n="23"/>nous avons cru en devoir donner avis audit
+<lb n="24"/><choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice> par le <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Hilaire, lequel notre <choice><abbr>M.</abbr><expan>Mere</expan></choice>
+<lb n="25"/>Abbesse chargea de lui en écrire.</s>
+<s xml:id="o.j3.a1667.m06.s101">Mais ledit
+<lb n="26"/><choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> contre sa coutume n'a pas seulement
+<lb n="27"/>daigné repondre audit <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Hilaire et s'est contenté
+<lb n="28"/>d'en ecrire au <choice><abbr>S.</abbr><expan>Sieur</expan></choice> du Saugey en des termes qui
+<fw type="catch" place="bottom">ne</fw><pb n="273r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f553.item"/><fw type="folio" place="top-right">273.</fw><lb n="1"/>ne temoignent que trop l'eloignement où il est de
+<lb n="2"/>remedier à un mal dont il nous donne de justes
+<lb n="3"/>raisons de croire qu'il est au moins l'aprobateur, s'il
+<lb n="4"/>n'en est pas l'unique auteur, comme il y en a de
+<lb n="5"/>fort grandes conjectures.</s>
+<s xml:id="o.j3.a1667.m06.s102">Et d'autant que c'est une
+<lb n="6"/>chose qui crie vengeance devant Dieu et devant
+<lb n="7"/>Dieu et devant les hommes nous declarons que
+<lb n="8"/>nous en apelons tant au tribunal de <choice><abbr>J. C.</abbr><expan>Jesus Christ</expan></choice> qu'à
+<lb n="9"/>ceux de la terre où nous pourons être ouïes en
+<lb n="10"/>adherant à nos premieres apellations et opposant
+<lb n="11"/>et protestant contre tout ce qui se fait à l'encontre
+<lb n="12"/>de nous et au prejudice de nos droits pour la
+<lb n="13"/>destruction de nôtre Maison.</s>
+<s xml:id="o.j3.a1667.m06.s103">Au surplus
+<lb n="14"/>afin de poursuivre notredit apel comme d'abus
+<lb n="15"/>au Parlement que par tout ailleurs où besoin
+<lb n="16"/>sera presenter nouvelles requêtes, plaider,
+<lb n="17"/>oposer, apeler, élire domicile, et substituer un ou
+<lb n="18"/>plusieurs procureurs et generalement faire
+<lb n="19"/>pour nous et en notre nom tout ce qui sera
+<lb n="20"/>necessaire; nous avons fait constitué nôtre
+<lb n="21"/>Procureur general et special M. N. auquel
+<lb n="22"/>nous avons donné et donnons pleine <choice><abbr>puissce</abbr><expan>puissance</expan></choice>
+<lb n="23"/>et pouvoir de ce faire.</s>
+<s xml:id="o.j3.a1667.m06.s104">Fait et dressé en nôtre
+<lb n="24"/>Monastere de <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice> des <choice><abbr>Ch.</abbr><expan>Champs</expan></choice> le 25 de May
+<lb n="25"/>Relu et signé de nos seings le trente Juin
+<lb n="26"/>ensuivant de la presente année 1667.</s></p>
+<p><s xml:id="o.j3.a1667.m06.s105"><lb n="27"/>Signé de toute la Communauté.</s>
+<fw type="catch" place="bottom">43.</fw></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j3.a1667.m06">
+<head><s xml:id="m.j3.a1667.m06.s001" corresp="#o.j3.a1667.m06.s001">Quarante-deuxième acte, du 30 juin 1667.</s></head>
+<p><pb n="259v"/><s xml:id="m.j3.a1667.m06.s002" corresp="#o.j3.a1667.m06.s002">Nous, soussignées, abbesse, prieures et religieuses de l'abbaye et monastère de Port-Royal du Saint-Sacrement, nous trouvons encore de nouveau obligées de réitérer les appels que nous avons déjà interjetés plusieurs fois, non seulement à tous les tribunaux de la terre auxquels il plairait à Dieu de permettre que nous eussions accès, mais encore au tribunal suprême du souverain juge, qui est aussi notre sauveur et notre père, entre les mains duquel nous avons entièrement remis la défense de notre cause, qui est la sienne même, n'attendant que de lui seul la justification de notre innocence, et étant disposées par sa grâce à nous soumettre de bon cœur à la conduite qu'il lui plaira de tenir sur nous, quand même l'oppression que nous souffrons devrait durer aussi longtemps que notre vie, et qu'il ne voudrait nous en délivrer que lorsqu'il nous aura affranchies des liens de la mort et du péché pour nous faire entrer dans la félicité et la paix de son royaume, dont l'attente nous est une si douce consolation dans nos maux que nous nous tiendrions fort heureuses de les souffrir sans nous en plaindre, si lui-même, en nous commandant de n'espérer qu'en lui seul, ne nous avait néanmoins assujetties aux lois qu'il a voulu voir établies dans le monde pour faire rendre justice aux personnes opprimées, et pour établir ou conserver les maisons qui sont consacrées à son service.</s>
+<pb n="260r"/><s xml:id="m.j3.a1667.m06.s003" corresp="#o.j3.a1667.m06.s003">C'est la raison pour laquelle nous continuons à informer de tout ce que l'on fait contre nous, sans avoir égard au fait que toutes ces formalités nous sont à présent fort inutiles, et que même nos ennemis en ont quelquefois pris occasion de nous insulter avec mépris et de nous traiter encore plus mal.</s>
+<s xml:id="m.j3.a1667.m06.s004" corresp="#o.j3.a1667.m06.s004">Et nous serons contentes, si Dieu le veut, de n'en tirer aucun avantage en ce monde, estimant que ce sera toujours pour nous un avantage assez grand qu'elles nous servent à nous acquitter de ce qu'il demande de nous.</s>
+<s xml:id="m.j3.a1667.m06.s005" corresp="#o.j3.a1667.m06.s005">Nous avons fait voir jusqu'ici toute la suite de la conduite que Monsieur l'Archevêque a tenue envers nous depuis trois ans, pendant lesquels il ne travaille sans cesse qu'à chercher les moyens de nous accabler de toute sorte d'afflictions et de peines, jusqu'à nous réduire à un abandon universel de tous les secours de l'Église, à la vie et à la mort.</s>
+<s xml:id="m.j3.a1667.m06.s006" corresp="#o.j3.a1667.m06.s006">Et nous avons montré que, pour nous ôter toute occasion d'espérer la protection, ou même la consolation, de ceux à qui nous pourrions faire connaître ce que nous souffrons, il a fait en sorte que nous fussions étroitement gardées dans notre maison comme dans une prison, jusqu'à autoriser pour ce sujet la violation de notre clôture, à laquelle on fait depuis deux ans une plaie si notable.</s>
+<pb n="260v"/><s xml:id="m.j3.a1667.m06.s007" corresp="#o.j3.a1667.m06.s007">Mais il faut faire voir à présent de quelle manière elle vient encore d'être renouvelée par une violence qui fera horreur à toutes les personnes qui ont de la piété et qui connaissent les lois et les canons que l'Église a si saintement établis pour la rendre inviolable.</s>
+<s xml:id="m.j3.a1667.m06.s008" corresp="#o.j3.a1667.m06.s008">Avant néanmoins de parler de cela, nous rapporterons d'abord ce qui s'est passé à la mort de l'une de nos sœurs, nommée sœur Catherine de Saint-Paul, ancienne de notre monastère, qui est décédée le vingt-deux du présent mois de mai, âgée de quatre-vingt-deux ans, dont plus de soixante-cinq depuis qu'elle s'était donnée à Dieu par la profession religieuse.</s>
+<s xml:id="m.j3.a1667.m06.s009" corresp="#o.j3.a1667.m06.s009">Nous avons exposé par notre acte du 29 décembre de l'année précédente 1666 que Monsieur l'Archevêque, ne voulant plus entendre parler de nous, nous avait mandé expressément, au sujet de l'une de nous qui se mourait et qui demandait un confesseur, qu'il était inutile que nous lui demandions des confesseurs tant que nous persévérerions dans la disposition où nous sommes.</s>
+<s xml:id="m.j3.a1667.m06.s010" corresp="#o.j3.a1667.m06.s010">Ce qui nous donnait sujet de croire que, ayant fait sur ce point tout ce à quoi nous étions obligées pour satisfaire à notre devoir, il nous serait inutile à l'avenir, après un tel refus fait de vive voix et par écrit, d'importuner davantage ledit seigneur Archevêque lorsque quelques-unes d'entre nous seraient en cet état.</s>
+<pb n="261r"/><s xml:id="m.j3.a1667.m06.s011" corresp="#o.j3.a1667.m06.s011">Néanmoins, lorsque cette bonne Mère tomba malade, son grand âge ayant fait craindre d'abord que la maladie ne fût périlleuse, notre Mère prit occasion de faire dire audit seigneur, par le sieur Hilaire, qui allait le trouver pour d'autres affaires, que cette bonne ancienne était dangereusement malade, et qu'elle se croirait obligée de le supplier de lui envoyer un confesseur, n'était la défense expresse qu'il nous avait faite et qui nous donnait sujet de croire que ce serait inutilement.</s>
+<s xml:id="m.j3.a1667.m06.s012" corresp="#o.j3.a1667.m06.s012">Ce qui ne parut que trop vrai, car il ne nous fit faire aucune réponse sur ce point, quoiqu'il répondît à d'autres qui étaient sans comparaison de moindre conséquence.</s>
+<s xml:id="m.j3.a1667.m06.s013" corresp="#o.j3.a1667.m06.s013">Ainsi nous fûmes confirmées dans la croyance que nous n'avions plus aucun secours à attendre, sinon de Dieu, pas même dans cette dernière extrémité où les plus misérables ne sont pas abandonnés des ministres de l'Église, quand leur nécessité peut venir à leur connaissance.</s>
+<s xml:id="m.j3.a1667.m06.s014" corresp="#o.j3.a1667.m06.s014">D'autre part, notredite ancienne ne souhaita point qu'on insistât davantage, sachant bien que, quand même on aurait pu obtenir de Monseigneur l'Archevêque, à force d'importunités, qu'il lui envoyât quelque ecclésiastique, ce ne serait jamais une personne en qui elle pût prendre la moindre confiance ; et elle nous fit savoir de plus que, se voyant proche de sa fin, elle ne voulait point exposer la paix de son esprit en s'embarrassant à écouter ces sortes de personnes, dont elle n'avait déjà que trop connu les mauvais desseins à notre égard par la triste expérience qu'elle en avait faite.</s>
+<pb n="261v"/><s xml:id="m.j3.a1667.m06.s015" corresp="#o.j3.a1667.m06.s015">Car il faut savoir que notredite ancienne, étant demeurée dans notre maison de Paris après l'enlèvement de nos Mères, qui fut fait le 26 août de l'année 1664, ceux qui travaillent avec tant de soin à nous séduire, et qui ne manquent pas de couvrir de l'apparence du bien le mal qu'ils veulent nous persuader, surprirent tellement sa simplicité par leurs fausses raisons et par les étranges menaces qu'ils lui firent, qu'elle allait être excommuniée et qu'elle serait damnée si elle n'obéissait à Monsieur l'Archevêque, que cette pauvre fille, toute bouleversée, se laissa aller à signer le formulaire le 28 janvier de l'année 1665.</s>
+<s xml:id="m.j3.a1667.m06.s016" corresp="#o.j3.a1667.m06.s016">Mais Dieu, qui enseigne les humbles et ceux qui ont le cœur droit, eut bientôt pitié d'une âme qui n'avait manqué que de lumière et qui ne cherchait que lui : il lui fit reconnaître sa faute, et elle se rétracta de sa signature dès le mois de mars suivant, comme on le verra par l'acte ci-joint.</s>
+<pb n="262r"/><s xml:id="m.j3.a1667.m06.s017" corresp="#o.j3.a1667.m06.s017">Depuis ce temps, elle s'éloigna entièrement de celles de nos sœurs qui s'étaient séparées de nous, et à qui Dieu n'avait pas fait la même miséricorde qu'à elle, et elle s'unit si étroitement à la communauté que, lorsque ledit seigneur Archevêque nous transporta toutes en cette maison des Champs, le 3 juillet 1665, elle ne put se résoudre à demeurer dans celle de Paris, où il lui promettait qu'elle serait assistée et entretenue avec tout le soin possible, au lieu qu'il craignait que, étant malade et paralysée de la moitié du corps, elle ne pût sans péril s'exposer à faire ce voyage, dont il appréhendait d'être responsable s'il lui arrivait quelque accident.</s>
+<s xml:id="m.j3.a1667.m06.s018" corresp="#o.j3.a1667.m06.s018">Mais cette bonne fille, appréhendant beaucoup moins un péril qui n'exposerait que sa vie que celui qui exposerait son âme à quelque nouvelle tentation, ne cessa de l'importuner par de si instantes prières qu'elle obtint enfin son obéissance pour venir ici le lendemain ; et, dans la crainte que ledit seigneur Archevêque ne changeât d'avis, parce qu'il n'avait pris cette résolution qu'avec peine, en redoutant l'événement, elle eut soin de se faire descendre de l'infirmerie haute où elle était, pour se trouver près de la porte quand ledit seigneur arriverait au monastère, où il devait venir pour faire partir celles qu'il envoyait encore ici.</s>
+<s xml:id="m.j3.a1667.m06.s019" corresp="#o.j3.a1667.m06.s019">Son courage lui obtint ainsi d'être de ce nombre.</s>
+<s xml:id="m.j3.a1667.m06.s020" corresp="#o.j3.a1667.m06.s020">Il fallut la porter dans le carrosse comme on l'aurait fait d'un corps mort ; mais elle ne laissa pas de faire le voyage avec beaucoup de joie, et arriva ici le quatre du susdit mois de juillet.</s>
+<pb n="262v"/><s xml:id="m.j3.a1667.m06.s021" corresp="#o.j3.a1667.m06.s021">Aussitôt elle nous témoigna à toutes, en général et en particulier, le regret sincère qu'elle avait de sa signature ; et, ne se contentant pas encore de cela, elle se fit porter au chapitre peu de jours après, où elle s'en accusa et en demanda pénitence avec tant d'humilité et de douleur qu'elle nous porta toutes à mêler nos larmes aux siennes et à nous efforcer de la consoler, en l'assurant que nous nous chargions toutes de satisfaire à Dieu pour elle.</s>
+<s xml:id="m.j3.a1667.m06.s022" corresp="#o.j3.a1667.m06.s022">Ce qui n'empêcha pas qu'elle ne conservât un sentiment si vif de cette faute qu'il n'y a presque pas eu de jour dans sa vie où elle ne l'ait pleurée avec un regret toujours nouveau ; et il ne s'offrait jamais d'occasion de s'en souvenir qu'elle ne fût la première à en parler, pour recommencer à témoigner par ses paroles et par ses larmes la douleur qu'elle en avait, aussi bien devant les dernières de la maison que devant les plus anciennes.</s>
+<s xml:id="m.j3.a1667.m06.s023" corresp="#o.j3.a1667.m06.s023">Elle avait eu toute sa vie une grande appréhension des jugements de Dieu ; et même, au commencement de sa dernière maladie, qui a duré près de trois mois, elle témoignait craindre la mort à la vue de ses péchés.</s>
+<s xml:id="m.j3.a1667.m06.s024" corresp="#o.j3.a1667.m06.s024">Mais environ six semaines avant de mourir, Dieu remplit son esprit d'une si grande consolation qu'elle espéra que Dieu lui avait pardonné ses péchés.</s>
+<s xml:id="m.j3.a1667.m06.s025" corresp="#o.j3.a1667.m06.s025">Et depuis, elle entra dans une telle confiance en sa miséricorde que celle-ci lui fit désirer ce passage avec autant d'ardeur qu'elle en avait eu de crainte.</s>
+<pb n="263r"/><s xml:id="m.j3.a1667.m06.s026" corresp="#o.j3.a1667.m06.s026">Le jeudi douze du présent mois, nous nous assemblâmes auprès d'elle pour y dire les sept psaumes, les litanies et les autres prières que l'on a coutume de réciter lorsque l'on donne l'extrême-onction, afin de n'omettre, en tout ce qui dépend de nous, aucune des assistances que nous pouvons rendre à celles d'entre nous que l'on prive si injustement des sacrements de l'Église.</s>
+<s xml:id="m.j3.a1667.m06.s027" corresp="#o.j3.a1667.m06.s027">Huit jours après, à savoir le jour de l'Ascension, dix-neuf du même mois, se trouvant fort affaiblie, elle désira que l'on fît auprès d'elle les prières de la recommandation de l'âme pendant qu'elle avait encore sa connaissance, afin de pouvoir les entendre ; elle y porta une attention continuelle, qu'elle témoignait par divers signes, et en inclinant la tête lorsqu'on nommait les saints et les saintes pour lesquels elle avait une dévotion particulière.</s>
+<s xml:id="m.j3.a1667.m06.s028" corresp="#o.j3.a1667.m06.s028">Il y avait déjà plusieurs jours qu'elle avait dit à nos Mères et à quelques sœurs qu'elle désirait que, quand elle serait à l'agonie, on lui mît dans la main, avec le cierge bénit, la profession de foi du concile de Trente qu'elle avait signée, et la rétractation qu'elle avait faite par écrit de sa signature du formulaire, qu'elle désirait aussi qu'on enterrât avec elle.</s>
+<pb n="263v"/><s xml:id="m.j3.a1667.m06.s029" corresp="#o.j3.a1667.m06.s029">Mais comme cet acte avait été secret au moment où elle le fit, et qu'une partie seulement de la communauté en avait eu connaissance, elle souhaita le ratifier en présence de toute la communauté et le signer de nouveau avant de mourir, et elle pria les sœurs de le signer avec elle comme témoins, les ayant fait appeler exprès auprès d'elle ce même jour de l'Ascension, comme on le verra dans l'acte de rétractation et d'attestation qui précède immédiatement le présent acte.</s>
+<s xml:id="m.j3.a1667.m06.s030" corresp="#o.j3.a1667.m06.s030">Et lorsqu'à sa prière on lisait cet acte tout haut devant la communauté, cette bonne Mère, toute mourante, frappait sa poitrine et donnait des marques aussi sensibles de sa pénitence que si ce n'eût été que de ce jour-là qu'elle avait commencé à pleurer sa faute.</s>
+<s xml:id="m.j3.a1667.m06.s031" corresp="#o.j3.a1667.m06.s031">Le samedi suivant, vingt et un dudit mois, il lui prit sur le soir une faiblesse qui fit craindre qu'elle n'allât mourir.</s>
+<pb n="264r"/><s xml:id="m.j3.a1667.m06.s032" corresp="#o.j3.a1667.m06.s032">La communauté s'assembla à l'heure même pour faire les prières accoutumées ; et quoique la malade revînt bientôt de cet affaiblissement, elle baissa toujours depuis à vue d'œil, et ses forces s'éteignaient peu à peu ; mais sa foi et sa piété parurent toujours ardentes, puisqu'elle ne cessa point de se tenir attentive aux prières que nous fîmes continuellement auprès d'elle tout le jour suivant, où elle fut toujours dans une espèce d'agonie, depuis six heures du matin jusque vers neuf heures du soir, où elle mourut.</s>
+<s xml:id="m.j3.a1667.m06.s033" corresp="#o.j3.a1667.m06.s033">Quelques heures avant qu'elle expirât, quand on lui mit en main le cierge bénit avec sa profession de foi et sa rétractation, on lui demanda si elle ne désirait pas que cette lumière extérieure fût une marque qu'elle conservait la lumière de la foi dans son cœur et qu'elle mourait fille de l'Église ; elle répondit que oui.</s>
+<s xml:id="m.j3.a1667.m06.s034" corresp="#o.j3.a1667.m06.s034">Et lorsqu'on ajouta que cette rétractation qu'elle voulait emporter devant Dieu serait un témoignage de la douleur sincère qu'elle avait eue de cette faute, au cas où son ennemi entreprendrait de la lui reprocher, elle frappa sa poitrine avec le même sentiment qu'elle nous avait témoigné tant de fois sur ce même sujet ; et elle réitéra ce geste encore un peu après, lorsque, en récitant auprès d'elle le psaume Miserere, nous arrivâmes à ces paroles : Tibi soli peccavi.</s>
+<s xml:id="m.j3.a1667.m06.s035" corresp="#o.j3.a1667.m06.s035">Mais cette humble reconnaissance de ses fautes, qui paraissait en elle, ne diminuait en rien la grande confiance qu'elle avait en Dieu, qui lui faisait désirer avec ardeur d'aller à lui, et lui mettait souvent dans la bouche, même dans cette extrémité, ces paroles : Veni, Domine, et noli tardare, qui furent les dernières qu'elle prononça intelligiblement.</s>
+<pb n="264v"/><s xml:id="m.j3.a1667.m06.s036" corresp="#o.j3.a1667.m06.s036">Et quoique sa langue fût alors toute desséchée et qu'elle ne pût presque plus se faire entendre, elle ne laissait pas de remuer toujours les lèvres pour prier ; et elle ne cessa point de donner des témoignages des saintes dispositions dans lesquelles Dieu la mettait, et d'unir son sacrifice et ses souffrances à celles de Jésus-Christ crucifié, qu'elle adora une infinité de fois, prenant continuellement la croix de sa main toute tremblante pour la porter à ses yeux et à sa bouche, et la baiser avec une affection toute pleine de respect et de piété.</s>
+<s xml:id="m.j3.a1667.m06.s037" corresp="#o.j3.a1667.m06.s037">Enfin elle s'assoupit tout à fait à partir de midi, et ne parla plus jusque vers neuf heures, où elle rendit l'esprit au milieu de nous, nous laissant plus remplies de confiance, à voir de quelle manière Dieu assiste les personnes que les hommes abandonnent, que de douleur de nous voir exposées à mourir toutes dans le même abandon, si sa providence ne change l'état des choses avant de nous appeler à lui.</s>
+<s xml:id="m.j3.a1667.m06.s038" corresp="#o.j3.a1667.m06.s038">Nous avons rendu tous nos devoirs, et celui de la sépulture, à notre bonne ancienne, de la même manière que nous avons déjà exposé l'avoir fait pour trois autres de nos sœurs, décédées depuis un an, qui ont porté les premières les effets de la rigueur qu'on exerce sur nous en nous privant des sacrements et de la sépulture ecclésiastique, parce que nous craignons Dieu et que nous appréhendons plus de lui désobéir qu'aux hommes.</s>
+<pb n="264bisr"/><s xml:id="m.j3.a1667.m06.s039" corresp="#o.j3.a1667.m06.s039">C'est en cela que consiste le crime nouveau qu'on punit en nous avec tant de sévérité.</s>
+<pb n="264bisv"/><s xml:id="m.j3.a1667.m06.s040" corresp="#o.j3.a1667.m06.s040">Monsieur l'Archevêque l'a lui-même reconnu, et nous a dit publiquement qu'il savait que nous n'étions retenues que par ce scrupule ; et néanmoins, ne se contentant pas de ce que nous avons souffert jusqu'ici, et n'estimant pas qu'une oppression si extrême soit assez grande pour punir l'impossibilité où il nous a mises lui-même de lui obéir, en nous faisant un commandement impossible à notre égard, parce que nous ne saurions y satisfaire sans blesser notre conscience, il est résolu (pour user de ses propres termes) à poursuivre jusqu'au bout, si Dieu le permet, comme il l'a fait jusqu'ici ; de quoi l'on a assez de preuves par tout ce que nous avons rapporté dans nos actes précédents, auxquels nous entendons que celui-ci soit joint, après que nous y aurons informé des dernières violences qui nous ont été faites par un exempt et des archers qui ont été établis ici le vendredi treize du présent mois de mai, jour où l'exempt des gardes du corps de Sa Majesté qui commandait ici demanda notre Mère Abbesse vers six heures du matin ; celle-ci s'étant aussitôt rendue au parloir, accompagnée de la Mère Prieure, de la Sous-Prieure et de quelques autres sœurs, il lui donna à entendre que le Roi, allant faire la guerre et étant sur le point de partir, voulait retirer ses gardes auprès de sa personne, et les avait relevés pour ce sujet.</s>
+<s xml:id="m.j3.a1667.m06.s041" corresp="#o.j3.a1667.m06.s041">Cette occasion, semble-t-il, était bien favorable pour nous faire espérer la délivrance de la captivité que nous endurons depuis deux ans.</s>
+<pb n="265r"/><s xml:id="m.j3.a1667.m06.s042" corresp="#o.j3.a1667.m06.s042">Et Sa Majesté ne s'étant jamais portée d'elle-même à l'ordonner, elle n'en aurait sans doute pas voulu non plus la continuation, si ceux qui nous y ont réduites contre tout droit et toute justice n'eussent employé leur crédit pour en faire succéder une autre, encore plus dure et plus odieuse, dont nous ne pouvons douter que le susdit seigneur Archevêque ne soit le principal auteur, après ce que nous en avons appris par le susdit exempt des gardes du Roi en deux occasions : la première, au commencement, lorsqu'il fut établi ici à la place du premier exempt des gardes qui y avait commandé, lequel lui ayant depuis vendu sa charge, le Roi le fit aussi succéder à sa commission ; et il vint signifier son ordre à notre Mère Abbesse le 21 mars ; celle-ci, ayant cru qu'on pourrait peut-être obtenir à la faveur de ce changement la liberté de notre clôture, fit savoir au susdit nouvel exempt des gardes qu'elle avait cette très humble prière à lui faire, en lui faisant entendre que l'exempt qui s'était introduit avant lui dans ladite clôture, sous prétexte qu'il ne pouvait faire autrement la garde, quoique cela ne fût en aucune sorte compris dans l'ordre de Sa Majesté, avait eu un motif d'alléguer cette prétendue nécessité, qui ne subsistait plus, parce qu'il y avait alors des réparations à faire à ladite clôture, qui était à présent en fort bon état.</s>
+<s xml:id="m.j3.a1667.m06.s043" corresp="#o.j3.a1667.m06.s043">L'exempt répondit qu'il ne pouvait changer les ordres qu'il trouvait établis sans en avoir conféré avec Monsieur l'Archevêque de Paris, à qui Sa Majesté renvoyait toute cette affaire, et qu'il lui écrirait au premier jour ; après quoi, un temps assez long s'étant passé sans que le susdit exempt fît aucune réponse, notre Mère demanda à lui parler pour savoir s'il avait écrit audit seigneur Archevêque comme il l'avait promis.</s>
+<s xml:id="m.j3.a1667.m06.s044" corresp="#o.j3.a1667.m06.s044">Il répondit qu'il avait été à Paris depuis et qu'il lui avait parlé de la proposition qu'elle lui avait faite, mais qu'il fallait que les choses demeurassent dans le même état.</s>
+<s xml:id="m.j3.a1667.m06.s045" corresp="#o.j3.a1667.m06.s045">Notre Mère répondit avec étonnement :</s>
+<s xml:id="m.j3.a1667.m06.s046" corresp="#o.j3.a1667.m06.s046">« Quoi, Monsieur, Monsieur l'Archevêque veut que vous et ces Messieurs les gardes du Roi entriez dans notre clôture et couchiez dans nos jardins, lui qui serait obligé d'employer toute l'autorité que lui donne son caractère pour l'empêcher ? »</s>
+<s xml:id="m.j3.a1667.m06.s047" corresp="#o.j3.a1667.m06.s047">Il répondit en propres termes : « Madame, s'il ne le voulait pas, je ne le ferais pas. »</s>
+<pb n="265v"/><s xml:id="m.j3.a1667.m06.s048" corresp="#o.j3.a1667.m06.s048">On ne peut pas désirer de témoignage plus exprès que celui-là pour être assuré de la part que ledit seigneur Archevêque a dans cette violation scandaleuse de notre clôture.</s>
+<s xml:id="m.j3.a1667.m06.s049" corresp="#o.j3.a1667.m06.s049">Mais voici ce que nous en apprîmes encore du susdit exempt, le même jour, 13 mai, dont nous avons parlé ci-dessus, quand il nous signifia que lui et les gardes du corps qu'il commandait ici étaient relevés.</s>
+<s xml:id="m.j3.a1667.m06.s050" corresp="#o.j3.a1667.m06.s050">Car il nous dit dans l'entretien que, étant allé deux ou trois jours auparavant voir ledit seigneur Archevêque, celui-ci lui avait dit que le Roi lui avait demandé s'il avait encore besoin de ses gardes, et que lui, seigneur Archevêque, disait avoir répondu que ce n'était rien d'avoir commencé si l'on n'achevait.</s>
+<s xml:id="m.j3.a1667.m06.s051" corresp="#o.j3.a1667.m06.s051">Et là-dessus il demanda audit exempt s'il pourrait bien se charger de nous garder avec deux gardes seulement.</s>
+<s xml:id="m.j3.a1667.m06.s052" corresp="#o.j3.a1667.m06.s052">Ce que celui-ci avait dit pouvoir faire facilement, puisqu'il suffisait d'avoir un seul garde à la porte pour empêcher les carrosses et les visites, et qu'il estimait que tout le régiment des gardes n'eût pas pu faire davantage.</s>
+<pb n="266r"/><s xml:id="m.j3.a1667.m06.s053" corresp="#o.j3.a1667.m06.s053">Mais ledit seigneur Archevêque, qui a fait l'expérience que le soin qu'il a pris jusqu'à présent de faire entretenir céans la garnison lui a réussi dans le dessein qu'il avait, non seulement de nous fermer tous les tribunaux, mais encore d'étouffer nos plaintes les plus justes et de nous empêcher de faire connaître notre oppression au monde et à nos proches, n'a pu apparemment se résoudre à voir finir cette vexation, et a obtenu qu'à la place des gardes on mît ici un exempt et quatre archers pour y exercer la même commission ; de quoi le susdit exempt des gardes du Roi avertit notre Mère Abbesse, lui disant que l'ordre était expédié et qu'ils devaient arriver le jour même pour prendre leur place.</s>
+<s xml:id="m.j3.a1667.m06.s054" corresp="#o.j3.a1667.m06.s054">Elle en fut si surprise, avec raison, qu'elle ne put s'empêcher de demander avec étonnement au susdit exempt qui lui parlait de quelle manière on nous traitait donc, en nous envoyant des gens qu'on n'emploie d'ordinaire qu'à arrêter des voleurs et des personnes de mauvaise vie.</s>
+<s xml:id="m.j3.a1667.m06.s055" corresp="#o.j3.a1667.m06.s055">Sur quoi ledit exempt demeura assez court, paraissant en être lui-même étonné.</s>
+<s xml:id="m.j3.a1667.m06.s056" corresp="#o.j3.a1667.m06.s056">Néanmoins, comme il craignait de nous donner quelque avantage, il dit que nous étions nous-mêmes cause de ce traitement par le refus que nous faisions de signer.</s>
+<pb n="266v"/><s xml:id="m.j3.a1667.m06.s057" corresp="#o.j3.a1667.m06.s057">Mais notre Mère lui ayant fait voir les raisons de conscience qui nous en empêchent et nous font préférer notre captivité et l'état où nous sommes à la liberté que nous pourrions obtenir à une telle condition, il ne put répliquer autre chose, sinon que le monde, qui ne voit et ne juge les choses que superficiellement, ne laissait pas de nous blâmer.</s>
+<s xml:id="m.j3.a1667.m06.s058" corresp="#o.j3.a1667.m06.s058">Après cela, nos Mères examinèrent ensemble ce qu'il y avait à faire, et estimèrent devoir profiter de l'occasion qui se présentait : dans l'intervalle où la commission des gardes du corps était expirée et où les archers n'étaient pas encore établis dans la leur, nous pourrions tenter de rentrer en possession de notre clôture et d'en fermer l'entrée avant l'arrivée de la nouvelle garnison, afin qu'ils n'eussent pas lieu de s'en emparer comme l'avaient fait les gardes du corps, sous prétexte qu'ils en avaient trouvé la porte ouverte parce qu'il y avait quelque chose à réparer, à quoi les ouvriers travaillaient alors.</s>
+<s xml:id="m.j3.a1667.m06.s059" corresp="#o.j3.a1667.m06.s059">Pour cet effet, nous fîmes mettre promptement des barres à ladite porte, qui donne sur la cour du dehors et qui est souvent nécessaire pour faire entrer le fumier et autres choses semblables nécessaires au jardin, ne nous contentant pas d'un cadenas qui était à l'intérieur, et que nous avions coutume de fermer lorsque les gardes nous laissaient le jardin libre pour quelques heures.</s>
+<pb n="267r"/><s xml:id="m.j3.a1667.m06.s060" corresp="#o.j3.a1667.m06.s060">Et parce qu'il y avait encore dans notre jardin deux autres portes qui donnent sur un clos séparé où il y a un bois, et qui nous a été interdit depuis deux ans par les gardes du Roi à cause d'un mur mitoyen avec le parc de Vaumurier, où ils n'avaient pas la liberté d'aller et dont ils se défiaient, nous entreprîmes dès ce même jour de murer lesdites portes, ce que nous achevâmes le lendemain, portant nous-mêmes les pierres et le mortier, et maçonnant le mieux qu'il nous fut possible, parce que nous ne pouvions avoir d'ouvriers pour le faire.</s>
+<s xml:id="m.j3.a1667.m06.s061" corresp="#o.j3.a1667.m06.s061">Cependant lesdits archers, étant arrivés ledit jour, vendredi 13 du présent mois de mai, voulurent dès lors entrer dans notre clôture, et menaçaient même de rompre ladite porte de la cour, quoiqu'ils n'osassent pas encore l'entreprendre.</s>
+<s xml:id="m.j3.a1667.m06.s062" corresp="#o.j3.a1667.m06.s062">Or ledit exempt des gardes du Roi, devant partir le lendemain de grand matin, voulut prendre congé de notre Mère Abbesse l'après-dînée dudit jour 13, et lui fit savoir qu'il avait cru qu'on nous donnerait des archers de la connétablie, que l'on a coutume de donner aux gentilshommes qui ont quelque querelle, mais que ceux qui étaient venus ici étaient des archers du prévôt de l'hôtel ; et, parlant de leur ordre, il dit qu'il ne pensait pas qu'il fût plus détaillé que celui des gardes du Roi, lequel portait seulement qu'ils eussent à empêcher que personne ne vînt ici et ne nous parlât, mais qu'ils avaient d'autres ordres d'ailleurs.</s>
+<pb n="267v"/><s xml:id="m.j3.a1667.m06.s063" corresp="#o.j3.a1667.m06.s063">Ce qui nous confirme encore dans l'assurance que nous avons que ce n'est pas seulement sans ordre du Roi que l'on nous traite si durement, mais aussi que l'on veut même cacher à Sa Majesté la plupart des violences que l'on exerce contre nous, et pour lesquelles on emploie quelquefois son nom ; car ledit seigneur Archevêque a encore défendu depuis peu, expressément, aux gardes de recevoir les lettres ou requêtes que nous voudrions présenter à qui que ce fût, sans excepter le Conseil de Sa Majesté et ses ministres d'État.</s>
+<s xml:id="m.j3.a1667.m06.s064" corresp="#o.j3.a1667.m06.s064">Ce fut à l'occasion d'un paquet que nous avions supplié l'exempt des gardes de faire tenir à Monsieur Colbert, ministre d'État ; ce paquet contenait une supplique que nous avions pris l'occasion de lui faire, ayant su qu'il devait passer près d'ici, et espérant que, pouvant jeter les yeux en passant sur nos bâtiments, il lui serait facile de reconnaître avec quel scandale on permettait à des gardes l'entrée de nos jardins, tant de jour que de nuit, vu que toute notre maison a ses ouvertures sur lesdits jardins ; et qu'ayant reconnu par lui-même la justice de nos plaintes sur ce sujet, il aurait la bonté de les représenter à Sa Majesté pour obtenir d'elle un ordre enjoignant à ses gardes de sortir de notre clôture.</s>
+<pb n="268r"/><s xml:id="m.j3.a1667.m06.s065" corresp="#o.j3.a1667.m06.s065">Ce fut le six mai que notre Mère Abbesse remit ce paquet cacheté à l'exempt des gardes, qui lui dit d'abord qu'il l'envoyait au Roi ; mais le lendemain, ayant pris conseil là-dessus, il lui dit qu'il lui rapportait le paquet, qu'il ne pouvait s'en charger, et que, pour ne pas nous tromper, il aimait mieux nous le rendre, parce qu'autrement il aurait été obligé de l'envoyer à Monsieur de Paris.</s>
+<s xml:id="m.j3.a1667.m06.s066" corresp="#o.j3.a1667.m06.s066">Néanmoins il promit qu'il enverrait à la Cour demander ordre sur ce qu'il avait à faire là-dessus, et qu'il nous dirait la réponse.</s>
+<s xml:id="m.j3.a1667.m06.s067" corresp="#o.j3.a1667.m06.s067">Mais au bout de quelques jours, la réponse fut qu'il avait parlé audit seigneur Archevêque, qui lui avait dit qu'absolument il ne devait recevoir de nous aucune lettre ni aucun paquet, pour qui que ce fût, sans exception, et qui lui avait nommément refusé de faire tenir ce paquet.</s>
+<s xml:id="m.j3.a1667.m06.s068" corresp="#o.j3.a1667.m06.s068">Et le nouvel exempt des archers nous a encore confirmé la même chose depuis peu, comme il sera dit ci-après.</s>
+<pb n="268v"/><s xml:id="m.j3.a1667.m06.s069" corresp="#o.j3.a1667.m06.s069">Nous avons cru ne pas devoir omettre ce fait, qui est une preuve convaincante non seulement de la violence qu'on fait aux lois en ne permettant pas à des personnes qu'on opprime de se défendre, mais encore de ce qu'on emploie le nom et l'autorité même de Sa Majesté pour surprendre sa justice, en faisant en sorte que ses propres gardes tiennent la main à empêcher qu'elle ne soit informée de ce qu'elle devrait et voudrait savoir pour imiter dans ses jugements l'équité que Dieu, qu'elle représente, garde inviolablement dans ceux qu'il exerce sur les hommes.</s>
+<s xml:id="m.j3.a1667.m06.s070" corresp="#o.j3.a1667.m06.s070">Mais nous continuerons à présent de rapporter la suite de ce que nous avions commencé.</s>
+<s xml:id="m.j3.a1667.m06.s071" corresp="#o.j3.a1667.m06.s071">L'exempt des gardes du Roi [étant parti], l'exempt et les quatre archers qui étaient arrivés la veille commencèrent à faire la garde, et entrèrent dans le clos dont nous avons dit que nous avions muré les portes de notre côté, par une grille de fer qui est au dehors, dont les exempts qui ont été ici ont toujours eu la clef, et qui est nécessaire à cause des ravines d'eau auxquelles ce lieu est sujet, étant situé dans un fond fort étroit, tout environné de montagnes.</s>
+<s xml:id="m.j3.a1667.m06.s072" corresp="#o.j3.a1667.m06.s072">Ledit exempt, qui commande ici les archers, demanda à parler à notre Mère Abbesse, accompagné de deux desdits archers.</s>
+<s xml:id="m.j3.a1667.m06.s073" corresp="#o.j3.a1667.m06.s073">Notre Mère se rendit aussitôt au parloir avec la Mère Prieure, la Sous-Prieure et quelques sœurs ; l'exempt lut sa commission, et dit qu'elle portait qu'ils feraient ici les mêmes choses qu'y avaient faites les gardes du corps qui les avaient précédés, et qu'ainsi ils devaient faire la garde dans nos jardins, comme ils savaient que les autres l'avaient toujours fait depuis qu'ils étaient ici ; qu'il demandait qu'on leur en laissât l'entrée libre, faute de quoi il dit devoir dresser procès-verbal pour informer du refus qui lui en était fait, et de ce qu'il nous avait vues journellement occupées à murer nos portes.</s>
+<pb n="269r"/><s xml:id="m.j3.a1667.m06.s074" corresp="#o.j3.a1667.m06.s074">On lui apporta toutes sortes de bonnes raisons pour lui faire comprendre que cette violation de notre clôture n'avait jamais été comprise dans l'ordre que Sa Majesté avait donné à ses gardes, et que le premier exempt qui avait été ici n'aurait pas osé l'entreprendre s'il n'avait trouvé la porte ouverte parce que les ouvriers travaillaient à la réparer, et s'il ne s'était saisi des clefs, sous prétexte qu'en ce temps-là la clôture n'était pas bien fermée, à cause d'un mur que les grandes eaux avaient abattu et qu'on relevait.</s>
+<s xml:id="m.j3.a1667.m06.s075" corresp="#o.j3.a1667.m06.s075">Qu'à la vérité, depuis qu'ils y étaient demeurés, nous avions gémi continuellement d'une violence si scandaleuse et si insupportable à des personnes de notre condition, sans pouvoir y apporter de remède ; mais qu'ayant trouvé une occasion favorable dans ce petit intervalle où les gardes du corps étaient relevés, et où leur commission cessait avant qu'eux-mêmes fussent encore établis, nous n'avions pas perdu un moment pour faire nos diligences afin de nous enfermer, pour qu'il n'y eût plus de prétexte de violer notre clôture, qui est à présent en fort bon état ; et qu'ainsi nous étions résolues à ne jamais consentir qu'ils y entrassent, et à nous y opposer de tout notre pouvoir.</s>
+<pb n="269v"/><s xml:id="m.j3.a1667.m06.s076" corresp="#o.j3.a1667.m06.s076">Il menaça d'enfoncer les portes ; sur quoi on lui dit que, s'il le faisait, il encourrait l'excommunication portée par les canons contre ceux qui violent la clôture des vierges consacrées à Dieu ; il n'en tint aucun compte, et dit plusieurs fois qu'en cela il ne faisait qu'obéir, et que, s'il y avait du mal, ce seraient ceux qui lui donnaient ces ordres qui en pâtiraient, donnant assez à entendre par cette réponse que ces ordres si injustes ne viennent point de la part du Roi.</s>
+<s xml:id="m.j3.a1667.m06.s077" corresp="#o.j3.a1667.m06.s077">Au bout de huit jours, à savoir le vendredi vingt dudit mois, nous apprîmes que l'exempt, qui était allé à Paris pour prendre ordre sur ce qu'il avait à faire, en était revenu le jour précédent, qui était celui de l'Ascension.</s>
+<pb n="270r"/><s xml:id="m.j3.a1667.m06.s078" corresp="#o.j3.a1667.m06.s078">Nous eûmes peur qu'il ne voulût enfoncer la porte de notre jardin, à laquelle nous avons déjà dit que nous avions fait mettre des barres ; et pour cela toute la communauté se mit promptement en devoir de la fortifier, non que nous crussions que tous nos efforts pussent servir de quelque chose pour empêcher un tel attentat (car quelles forces de pauvres filles comme nous pourraient-elles opposer à des gens dont l'emploi ordinaire est d'arrêter des voleurs et des scélérats, et qui ne peuvent manquer d'invention, non plus que de force, pour exécuter ce qu'ils entreprennent ?), mais parce que nous croyons être obligées, en de semblables occasions, de donner toutes sortes de marques que nous nous opposons, autant qu'il est en nous, à l'injustice et à la violation scandaleuse des lois de l'Église, qui a affermi par tant de canons l'immunité de ces saints asiles de la pureté des vierges consacrées à Jésus-Christ.</s>
+<s xml:id="m.j3.a1667.m06.s079" corresp="#o.j3.a1667.m06.s079">C'est pour cela que nous ne voulûmes rien omettre de tout ce que nous pouvions faire pour témoigner l'horreur que nous avions d'une si détestable entreprise, et pour en rendre au moins l'exécution un peu moins facile ; de sorte qu'en deux heures de temps nous apportâmes une grande quantité de pierres, dont nous comblâmes cette porte, et nous la fortifiâmes encore par de grosses pièces de bois que nous y rangeâmes.</s>
+<s xml:id="m.j3.a1667.m06.s080" corresp="#o.j3.a1667.m06.s080">Ledit exempt, s'en étant aperçu, vint à ladite porte où nous travaillions, et, passant sa canne, nous dit que nous n'avions que faire de poursuivre davantage et que tout cela ne nous servirait de rien ; mais nous ne laissâmes pas de continuer, ne nous mettant en peine que de faire notre devoir, sans répondre de l'événement.</s>
+<s xml:id="m.j3.a1667.m06.s081" corresp="#o.j3.a1667.m06.s081">Après cela, il demanda notre Mère Abbesse au parloir, et lui fit commandement d'ouvrir ladite porte, faute de quoi il avait ordre, dit-il, de l'enfoncer.</s>
+<s xml:id="m.j3.a1667.m06.s082" corresp="#o.j3.a1667.m06.s082">Notre Mère fit savoir qu'elle ne pouvait pas croire que le Roi eût donné ordre de rompre nos portes.</s>
+<pb n="270v"/><s xml:id="m.j3.a1667.m06.s083" corresp="#o.j3.a1667.m06.s083">Ce que ledit exempt voulait nous assurer être vrai, sans néanmoins pouvoir en donner aucune preuve, bien que notre Mère insistât plusieurs fois pour voir cet ordre, s'il était vrai qu'il en eût un, puisque autrement elle n'était point obligée de le supposer et de le croire sur la parole dudit exempt ; celui-ci ne put lui répondre autre chose, sinon que son ordre était en sa main, entendant parler de son bâton, et assurant que ces sortes d'ordres ne se donnent point par écrit, mais qu'il l'avait reçu à Liancourt, où il était allé trouver Sa Majesté ; ce que nous avons de fortes raisons de croire faux, ayant appris que ledit exempt, qui était sorti d'ici le mardi 15 du même mois de mai pour aller à Paris, disait-il, coucha néanmoins à Trappes, qui est un village proche d'ici, pour attendre la commodité du coche qui passe par là, parce qu'il n'avait pas de cheval, et qu'il n'en partit que le mercredi suivant, de sorte qu'il ne put arriver qu'assez tard à Paris ; d'où il y a assez peu d'apparence qu'il ait pris la poste pour aller à Liancourt, qui en est éloigné, comme il le dit, de dix-huit lieues, et qu'il soit revenu céans dès le lendemain, jeudi dix-neuf, d'assez bonne heure, vu qu'une si grande diligence était fort peu nécessaire, et qu'il pouvait différer de deux ou trois jours sans avoir sujet de craindre que les assiégées fissent de si grandes fortifications que la place devînt imprenable.</s>
+<pb n="271r"/><s xml:id="m.j3.a1667.m06.s084" corresp="#o.j3.a1667.m06.s084">Notre Mère persista donc à dire audit exempt et aux archers qui étaient avec lui que nous ne pouvions nous persuader que le Roi eût donné un tel ordre, et que sans doute il avait trop de piété pour vouloir qu'on violât la clôture des religieuses ; que nous étions assurées que, si Sa Majesté voyait la situation de notre monastère, qui a toutes ses vues sur ces jardins où ils prétendent entrer, et qu'elle sût de quelle manière on l'a surprise et prévenue contre nous, elle leur ferait plutôt défense d'entrer jamais dans lesdits jardins.</s>
+<s xml:id="m.j3.a1667.m06.s085" corresp="#o.j3.a1667.m06.s085">Enfin notre Mère leur demanda au moins du temps pour informer Sa Majesté de toutes choses avant qu'ils entreprissent, sous son nom, de violer par un si étrange attentat les règles et les canons de l'Église, qui excommunie tous ceux qui violent la clôture des vierges consacrées à Dieu, et surtout avec un scandale aussi extraordinaire que celui d'en rompre les portes.</s>
+<s xml:id="m.j3.a1667.m06.s086" corresp="#o.j3.a1667.m06.s086">Sur quoi ils répondirent qu'ils ne les rompraient pas si nous voulions bien les ouvrir ; mais notre Mère repartit que nous ne pouvions le faire en conscience, puisque ce serait nous excommunier nous-mêmes.</s>
+<s xml:id="m.j3.a1667.m06.s087" corresp="#o.j3.a1667.m06.s087">L'un d'eux fit bien savoir qu'il ne s'attendait pas à autre chose de notre part, disant à notre Mère qu'elle leur avait déjà dit que nous aimerions mieux mourir que de contribuer nous-mêmes à la rupture de notre clôture.</s>
+<pb n="271v"/><s xml:id="m.j3.a1667.m06.s088" corresp="#o.j3.a1667.m06.s088">Ce qu'elle leur confirma encore, en leur représentant que nous en avons fait vœu, et que nous serions prêtes à mourir pour la fidélité que nous devons à Dieu en ce point aussi bien qu'en tous les autres.</s>
+<s xml:id="m.j3.a1667.m06.s089" corresp="#o.j3.a1667.m06.s089">La Mère Prieure demanda à l'exempt s'il voudrait livrer aux ennemis du Roi les clefs d'une place dont Sa Majesté lui aurait confié la garde, lui faisant voir qu'il en est de même de notre clôture, qui appartient à Dieu, et dont nous pouvons encore moins livrer les clefs.</s>
+<s xml:id="m.j3.a1667.m06.s090" corresp="#o.j3.a1667.m06.s090">Et notre Mère ajouta qu'elle les priait de considérer s'il leur était avantageux de se mettre à la place des ennemis de Dieu ; à quoi ils ne répondirent rien.</s>
+<s xml:id="m.j3.a1667.m06.s091" corresp="#o.j3.a1667.m06.s091">Elle fit encore toutes sortes d'instances pour obtenir du temps, afin d'envoyer au Roi ou à Monsieur l'Archevêque.</s>
+<s xml:id="m.j3.a1667.m06.s092" corresp="#o.j3.a1667.m06.s092">Mais ils persistèrent à le refuser, disant qu'ils ne différeraient pas même d'une demi-heure, et que notre porte serait enfoncée dans une heure.</s>
+<pb n="272r"/><s xml:id="m.j3.a1667.m06.s093" corresp="#o.j3.a1667.m06.s093">Notre Mère, les voyant donc dans cette résolution, assembla la communauté pour en donner avis aux sœurs ; et aussitôt nous allâmes en procession avec la croix et l'eau bénite, chantant à voix basse le psaume Ut quid, Deus, repulisti in finem et d'autres semblables, après quoi nous en sortîmes pour aller chanter tierce, dont c'était l'heure, et nous demeurâmes dans l'attente d'une si détestable exécution, qui ne fut différée que jusqu'à une heure après midi, où ledit exempt et trois de ses archers, portant leur hoqueton sur l'épaule, vinrent à la porte, ayant pris des marteaux et d'autres outils qu'ils purent trouver pour venir à bout de l'ouvrir.</s>
+<s xml:id="m.j3.a1667.m06.s094" corresp="#o.j3.a1667.m06.s094">L'exempt donna le premier coup, et les autres continuèrent à frapper une demi-heure durant sans rien ébranler.</s>
+<s xml:id="m.j3.a1667.m06.s095" corresp="#o.j3.a1667.m06.s095">Ce que voyant, ledit exempt envoya chercher une échelle et monta sur le mur pour voir ce qui les empêchait d'enfoncer ladite porte ; deux des archers y montèrent aussi après lui, puis ils arrachèrent les pentures de la petite porte, aussi bien que les clous et les vis qui tenaient la barre que nous y avions fait mettre ; ensuite ils firent ôter les pierres et le bois qui leur fermaient le passage et les empêchaient d'entrer, ce qui dura jusqu'à deux heures et demie environ ; après quoi l'exempt et les archers entrèrent dans notre jardin, dont ils firent tout le tour ; et, ayant rattaché les pentures de ladite porte du jardin, ils la fermèrent, et en sont demeurés les maîtres, y entrant depuis ce temps le jour et la nuit quand il leur plaît.</s>
+<pb n="272v"/><s xml:id="m.j3.a1667.m06.s096" corresp="#o.j3.a1667.m06.s096">L'exempt s'est encore efforcé depuis de nous persuader que nous ne devions point nous en prendre à lui de ce qu'il ne fait que par un commandement exprès, auquel il ne peut manquer d'obéir, et qu'il serait prêt à abandonner notre clôture aussitôt que nous aurions pu obtenir qu'on révoquât l'ordre qui lui avait été donné.</s>
+<s xml:id="m.j3.a1667.m06.s097" corresp="#o.j3.a1667.m06.s097">Mais, soit qu'il le dise par insulte, soit que l'équité naturelle eût tiré insensiblement de sa bouche cette proposition, qui semblait nous donner lieu de présenter quelque requête pour faire nos plaintes.</s>
+<s xml:id="m.j3.a1667.m06.s098" corresp="#o.j3.a1667.m06.s098">Néanmoins, aussitôt que notre Mère Abbesse lui eut demandé s'il voudrait faire tenir nos lettres à ceux à qui nous pourrions nous adresser, ou nous permettre de les envoyer par quelqu'un de nos domestiques, il répondit que son ordre le lui défendait absolument.</s>
+<s xml:id="m.j3.a1667.m06.s099" corresp="#o.j3.a1667.m06.s099">Et lorsque notre Mère insista pour savoir s'il ne nous serait pas libre au moins de nous adresser à Sa Majesté même, pour l'informer de ce qui se passe et des justes raisons qui nous obligent à implorer sa justice, il répondit catégoriquement qu'il ne recevrait aucune lettre, pas même pour Sa Majesté ; ce qui s'accorde entièrement avec l'ordre que ledit exempt des gardes nous avait dit avoir reçu de la bouche même de Monsieur de Paris.</s>
+<s xml:id="m.j3.a1667.m06.s100" corresp="#o.j3.a1667.m06.s100">Cependant, nous trouvant dans l'impossibilité de faire nous-mêmes nos plaintes de tout ce que dessus, nous avons cru devoir en donner avis audit seigneur Archevêque par le sieur Hilaire, que notre Mère Abbesse chargea de lui en écrire.</s>
+<pb n="273r"/><s xml:id="m.j3.a1667.m06.s101" corresp="#o.j3.a1667.m06.s101">Mais ledit seigneur, contre sa coutume, n'a pas même daigné répondre audit sieur Hilaire, et s'est contenté d'en écrire au sieur du Sauget en des termes qui ne témoignent que trop combien il est éloigné de remédier à un mal dont il nous donne de justes raisons de croire qu'il est au moins l'approbateur, s'il n'en est pas l'unique auteur, comme il y a de fort grandes présomptions.</s>
+<s xml:id="m.j3.a1667.m06.s102" corresp="#o.j3.a1667.m06.s102">Et d'autant que c'est une chose qui crie vengeance devant Dieu et devant les hommes, nous déclarons que nous en appelons tant au tribunal de Jésus-Christ qu'à ceux de la terre où nous pourrons être entendues, en adhérant à nos premiers appels, et en nous opposant et protestant contre tout ce qui se fait à l'encontre de nous et au préjudice de nos droits pour la destruction de notre maison.</s>
+<s xml:id="m.j3.a1667.m06.s103" corresp="#o.j3.a1667.m06.s103">Au surplus, afin de poursuivre notredit appel comme d'abus, au Parlement comme partout ailleurs où besoin sera, de présenter de nouvelles requêtes, plaider, s'opposer, appeler, élire domicile, substituer un ou plusieurs procureurs, et généralement faire pour nous et en notre nom tout ce qui sera nécessaire, nous avons fait et constitué notre procureur général et spécial M. N., à qui nous avons donné et donnons pleine puissance et pouvoir de ce faire.</s>
+<s xml:id="m.j3.a1667.m06.s104" corresp="#o.j3.a1667.m06.s104">Fait et dressé en notre monastère de Port-Royal des Champs le 25 mai, relu et signé de nos seings le trente juin suivant de la présente année 1667.</s></p>
+<p><s xml:id="m.j3.a1667.m06.s105" corresp="#o.j3.a1667.m06.s105">Signé de toute la communauté.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

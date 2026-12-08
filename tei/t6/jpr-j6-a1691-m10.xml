@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1691.m10">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : octobre 1691 : mort de Jacques le tourneur ; bouts de l'an de M. de Luynes, de M. de Sainte-Marthe, de M. François et de M. Fontenelle (fol. 315r–315v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1691.m10">
+<pb n="315r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f677.item"/>
+<head><s xml:id="o.j6.a1691.m10.s001"><lb n="1"/>Octobre</s></head>
+<p><s xml:id="o.j6.a1691.m10.s002"><lb n="2"/>Le Mardy 2.d Jacques le tourneur mourut aux Granges a six heures au Matin.</s></p>
+<p><s xml:id="o.j6.a1691.m10.s003"><lb n="3"/>Le soir a 6. heures les <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> monterent aux Granges pour le Conuoy.</s>
+<s xml:id="o.j6.a1691.m10.s004">Ils arriuerent icy vers la demie &amp; le Corps étant dans l'Eglise ils psalmodierent Vespres et vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts.</s>
+<s xml:id="o.j6.a1691.m10.s005"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Gerard officia &amp; dit la 3.e lecon <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson la <choice><abbr>1.ere</abbr><expan>premiere</expan></choice> &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Noir la <choice><abbr>2.de</abbr><expan>seconde</expan></choice></s></p>
+<p><s xml:id="o.j6.a1691.m10.s006"><lb n="4"/>Le Mecredy 3.e Apres Pretiosa que l'on dit au Choeur en suite de Prime les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> psalmodierent Laudes et chanterent en suite la Messe suiuie de <choice><abbr>l'enterrem.t</abbr><expan>l'enterrement</expan></choice></s>
+<s xml:id="o.j6.a1691.m10.s007"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Gerard officia, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson fut Diacre et Chantre</s></p>
+<p><s xml:id="o.j6.a1691.m10.s008"><lb n="5"/>Le Vendredy 12.e Apres Vespres l'on psalmodia Vespres et vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts pour le bout de
+<pb n="315v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f678.item"/><fw type="head" place="top-right">Octobre 1691.</fw><lb n="1"/>l'an de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Luines.</s></p>
+<p><s xml:id="o.j6.a1691.m10.s009"><lb n="2"/>Le Samedy <add place="above">13.e</add> apres tierces l'on chanta Laudes la Messe et le Libera.</s>
+<s xml:id="o.j6.a1691.m10.s010"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Noir officia <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson fut Diacre.</s>
+<s xml:id="o.j6.a1691.m10.s011">On auoit prié <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert qui ne vint point.</s>
+<s xml:id="o.j6.a1691.m10.s012"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite auoit sa fieure quarte &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner n'étoit pas encore reuenu.</s>
+<s xml:id="o.j6.a1691.m10.s013">Ainsi il n'y eut <choice><abbr>p.t</abbr><expan>point</expan></choice> de Soudiacre</s>
+<s xml:id="o.j6.a1691.m10.s014">Il ne vint personne</s></p>
+<p><s xml:id="o.j6.a1691.m10.s015"><lb n="3"/>Le Lundy 22.e Apres Vespres l'on chanta <choice><abbr>Vesp.</abbr><expan>Vespres</expan></choice> et vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts auec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour le bout de l'an de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe.</s></p>
+<p><s xml:id="o.j6.a1691.m10.s016"><lb n="4"/>Le Mardy 23. Apres tierces l'on chanta Laudes la Messe &amp; le Libera sur la Sepulture</s>
+<s xml:id="o.j6.a1691.m10.s017">Les Ecclesiastiques entrerent.</s>
+<s xml:id="o.j6.a1691.m10.s018"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange <add place="margin">Il étoit venu la veille</add> officia <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de Frene qui se rencontra aussi ceans fut Diacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner soudiacre, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite Acolite.</s>
+<s xml:id="o.j6.a1691.m10.s019"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson étoit a Paris</s>
+<s xml:id="o.j6.a1691.m10.s020"><unclear>M.e</unclear> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe entra</s></p>
+<p><s xml:id="o.j6.a1691.m10.s021"><lb n="5"/>Le Lundy 29. l'on fit vn Seruice pour le bout de l'an de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> François, &amp; de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Fontenelle.</s>
+<s xml:id="o.j6.a1691.m10.s022">L'on dit apres Vespres Vespres des Morts et vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> sans chanter.</s></p>
+<p><s xml:id="o.j6.a1691.m10.s023"><lb n="6"/>Le Mardy 30.e On chanta apres tierces Laudes la Messe &amp; le Libera.</s>
+<s xml:id="o.j6.a1691.m10.s024">La representation étoit sur la fosse de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> François.</s>
+<s xml:id="o.j6.a1691.m10.s025">L'on n'alla point au Cimetiere</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1691.m10">
+<pb n="315r"/>
+<head><s xml:id="m.j6.a1691.m10.s001" corresp="#o.j6.a1691.m10.s001">Octobre.</s></head>
+<p><s xml:id="m.j6.a1691.m10.s002" corresp="#o.j6.a1691.m10.s002">Le mardi 2, Jacques le tourneur mourut aux Granges à six heures du matin.</s></p>
+<p><s xml:id="m.j6.a1691.m10.s003" corresp="#o.j6.a1691.m10.s003">Le soir, à six heures, ces messieurs montèrent aux Granges pour le convoi.</s>
+<s xml:id="m.j6.a1691.m10.s004" corresp="#o.j6.a1691.m10.s004">Ils arrivèrent ici vers la demie et, le corps étant dans l'église, ils psalmodièrent les vêpres et un nocturne des morts.</s>
+<s xml:id="m.j6.a1691.m10.s005" corresp="#o.j6.a1691.m10.s005">M. Gérard officia et dit la troisième leçon, M. Sanson la première et M. Le Noir la deuxième.</s></p>
+<p><s xml:id="m.j6.a1691.m10.s006" corresp="#o.j6.a1691.m10.s006">Le mercredi 3, après Pretiosa, qu'on dit au chœur à la suite de prime, les religieuses psalmodièrent les laudes et chantèrent ensuite la messe, suivie de l'enterrement.</s>
+<s xml:id="m.j6.a1691.m10.s007" corresp="#o.j6.a1691.m10.s007">M. Gérard officia ; M. Sanson fut diacre et chantre.</s></p>
+<p><pb n="315v"/><s xml:id="m.j6.a1691.m10.s008" corresp="#o.j6.a1691.m10.s008">Le vendredi 12, après vêpres, on psalmodia les vêpres et un nocturne des morts pour le bout de l'an de M. de Luynes.</s></p>
+<p><s xml:id="m.j6.a1691.m10.s009" corresp="#o.j6.a1691.m10.s009">Le samedi 13, après tierce, on chanta les laudes, la messe et le Libera.</s>
+<s xml:id="m.j6.a1691.m10.s010" corresp="#o.j6.a1691.m10.s010">M. Le Noir officia ; M. Sanson fut diacre.</s>
+<s xml:id="m.j6.a1691.m10.s011" corresp="#o.j6.a1691.m10.s011">On avait prié M. de Saint-Lambert, qui ne vint point.</s>
+<s xml:id="m.j6.a1691.m10.s012" corresp="#o.j6.a1691.m10.s012">M. L'Hermite avait sa fièvre quarte, et M. Marignier n'était pas encore revenu.</s>
+<s xml:id="m.j6.a1691.m10.s013" corresp="#o.j6.a1691.m10.s013">Ainsi il n'y eut point de sous-diacre.</s>
+<s xml:id="m.j6.a1691.m10.s014" corresp="#o.j6.a1691.m10.s014">Il ne vint personne.</s></p>
+<p><s xml:id="m.j6.a1691.m10.s015" corresp="#o.j6.a1691.m10.s015">Le lundi 22, après vêpres, on chanta les vêpres et un nocturne des morts avec les répons pour le bout de l'an de M. de Sainte-Marthe.</s></p>
+<p><s xml:id="m.j6.a1691.m10.s016" corresp="#o.j6.a1691.m10.s016">Le mardi 23, après tierce, on chanta les laudes, la messe et le Libera sur la sépulture.</s>
+<s xml:id="m.j6.a1691.m10.s017" corresp="#o.j6.a1691.m10.s017">Les ecclésiastiques entrèrent.</s>
+<s xml:id="m.j6.a1691.m10.s018" corresp="#o.j6.a1691.m10.s018">M. de La Grange, [en marge : il était venu la veille] officia ; M. le curé de Fresnes, qui se trouva aussi céans, fut diacre, M. Marignier sous-diacre, M. L'Hermite acolyte.</s>
+<s xml:id="m.j6.a1691.m10.s019" corresp="#o.j6.a1691.m10.s019">M. Sanson était à Paris.</s>
+<s xml:id="m.j6.a1691.m10.s020" corresp="#o.j6.a1691.m10.s020">Mme [?] de Sainte-Marthe entra.</s></p>
+<p><s xml:id="m.j6.a1691.m10.s021" corresp="#o.j6.a1691.m10.s021">Le lundi 29, on fit un service pour le bout de l'an de M. François et de M. Fontenelle.</s>
+<s xml:id="m.j6.a1691.m10.s022" corresp="#o.j6.a1691.m10.s022">On dit après vêpres les vêpres des morts et un nocturne sans chanter.</s></p>
+<p><s xml:id="m.j6.a1691.m10.s023" corresp="#o.j6.a1691.m10.s023">Le mardi 30, on chanta après tierce les laudes, la messe et le Libera.</s>
+<s xml:id="m.j6.a1691.m10.s024" corresp="#o.j6.a1691.m10.s024">La représentation était sur la fosse de M. François.</s>
+<s xml:id="m.j6.a1691.m10.s025" corresp="#o.j6.a1691.m10.s025">On n'alla point au cimetière.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1682.m07">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : juillet 1682 : processions pour le beau temps ; service de M. Canu (fol. 172v–173v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1682.m07">
+<pb n="172v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f384.item"/>
+<fw type="head" place="top-right">1682.</fw>
+<fw type="head" place="top-right">Juillet.</fw>
+<head><s xml:id="o.j6.a1682.m07.s001"><lb n="1"/>Juillet.</s></head>
+<p><s xml:id="o.j6.a1682.m07.s002"><lb n="2"/><note place="margin">″ Jour de la Dedicace</note></s></p>
+<p><s xml:id="o.j6.a1682.m07.s003"><lb n="3"/>Le Dimanche 5.e ″ <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnodin chanta la Messe, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Grenet qui estoit icy depuis quelques jours deuant le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement estant malade.</s>
+<s xml:id="o.j6.a1682.m07.s004">Il precha aussi l'apres disnée.</s></p>
+<p><s xml:id="o.j6.a1682.m07.s005"><lb n="4"/>Le mesme Jour a sept heures du soir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lam<supplied reason="reliure">bert</supplied> donna les Sacremens a Marie la Grande qui estoit mala<supplied reason="reliure">de</supplied> a Vaumurier depuis quelques jours d'vne grosse fieure <supplied reason="reliure">et</supplied> vn tres mechant poulx,</s>
+<s xml:id="o.j6.a1682.m07.s006">tous nos gens y assisterent.</s></p>
+<p><s xml:id="o.j6.a1682.m07.s007"><lb n="5"/>Le Samedy 11.e Jour de la translation de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist l'on fi<supplied reason="reliure">t</supplied> vne procession en l'honneur de ce saint pour demander a <supplied reason="reliure">Dieu</supplied> par son intercession le beau temps dont tous les biens de la terre auoient vn extreme besoin, la pluye n'ayant quasy p<supplied reason="reliure">oint</supplied> cessé depuis le 18.e Juin qu'il n'y auoit pas <add place="above">eu</add> vn <del rend="strikethrough">seul</del> jour qu<supplied reason="reliure">i</supplied> en eust esté exempt, et de plus il ne faisoit aucune chaleu<supplied reason="reliure">r</supplied> et point de soleil,</s>
+<s xml:id="o.j6.a1682.m07.s008">s'il faisoit vn peu beau le soir, le lendemain il pleuuoit des le matin ou au moins le temps estoit rem<supplied reason="reliure">pli</supplied> de nuages,</s>
+<s xml:id="o.j6.a1682.m07.s009">Si le soleil se leuoit le matin a son heure ordinaire qui donnoit apparence de beau temps, deux autres heures apres il se couuroit <del rend="strikethrough">&amp;</del> et il faisoit aussy froid qu'en hyuer ou au moins en Automne</s></p>
+<p><s xml:id="o.j6.a1682.m07.s010"><lb n="6"/>Le Lundy 13.e On en fit vne apres la grande Messe aux Anges pour la mesme intention.</s></p>
+<p><s xml:id="o.j6.a1682.m07.s011"><lb n="7"/><note place="margin">On commença cette semaine les foins il n'y auoit auparauant que ceux de Vaumurier de fauchez que l'on ne pouuoit acheuer a cause des pluyes continuelles</note></s></p>
+<p><s xml:id="o.j6.a1682.m07.s012"><lb n="8"/>Le Mardy 14.e On en fit vne a <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Geneuieue ayant appris que sa chasse estoit decouuerte a Paris, ou tout le monde faisoit des processions continuelles pour demand<supplied reason="reliure">er</supplied> a Dieu le beau temps par l'intercession de cette <choice><abbr>S.te</abbr><expan>Sainte</expan></choice></s>
+<s xml:id="o.j6.a1682.m07.s013">On chanta l'hymne de sa feste puis les trois premiers pseau<supplied reason="reliure">mes</supplied> de la penitence.</s>
+<s xml:id="o.j6.a1682.m07.s014">Le temps fut assez beau tout le jour jusqu'<supplied reason="reliure">a</supplied> l'apres disnée qu'il plut vn peu, Mais cela ne dura pas long temps</s>
+<pb n="173r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f385.item"/><fw type="head" place="top-right">1682.</fw><fw type="head" place="top-right">Juillet</fw><fw type="folio" place="top-right">173</fw></p>
+<p><s xml:id="o.j6.a1682.m07.s015"><lb n="1"/>Le Mecredy 15.e On fit celle de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Joseph.</s>
+<s xml:id="o.j6.a1682.m07.s016">Il fit fort beau ce jour</s>
+<s xml:id="o.j6.a1682.m07.s017"><add place="above">C'est le premier qui se soit passé sans pluye depuis l'orage du 18. Juin</add></s></p>
+<p><s xml:id="o.j6.a1682.m07.s018"><lb n="2"/>Le Jeudy 16. On en fit vne apres None, On chanta les litanies du Saint Nom de Jesus.</s>
+<s xml:id="o.j6.a1682.m07.s019">Le beau temps dura encore tout le jour auec vne extreme chaleur,</s>
+<s xml:id="o.j6.a1682.m07.s020">Mais sur les onze heures de nuit il vint vn tourbillon de vent terrible suiui de tonnerre &amp; de si grands eclairs qu'a Paris aussy bien qu'icy il sembloit que tout alloit renuerser et il y en <del rend="strikethrough">auoit</del> <add place="above">eust</add> qui craignirent que ce ne fust le dernier jour.</s>
+<s xml:id="o.j6.a1682.m07.s021">Presque toute la Communauté s'estant leuée <choice><abbr>N.re</abbr><expan>Nostre</expan></choice> Mere fit dire Matines a Minuit.</s>
+<s xml:id="o.j6.a1682.m07.s022">Cet orage cessa entierement vers vne heure</s>
+<s xml:id="o.j6.a1682.m07.s023">La pluye ne fut pas grande.</s></p>
+<p><s xml:id="o.j6.a1682.m07.s024"><lb n="3"/>Le Vendredy 17.e Apres None la procession fut <add place="above">en l'honneur</add> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Geneuieue</s>
+<s xml:id="o.j6.a1682.m07.s025">l'on y chanta l'hymne de sa feste et le 4. &amp; 5.e pseaume de la penitence.</s></p>
+<p><s xml:id="o.j6.a1682.m07.s026"><lb n="4"/>Le Samedy 18.e Apres tierces l'on chanta vne grande Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Canu</s>
+<s xml:id="o.j6.a1682.m07.s027">C'est vn bon Ecclesiastique qui disoit souuent la Messe a Paris deuant la persecution, de l'Année 1661 et depuis que les <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> en furent chassez demeura le Chappellain ordinaire jusqu'en 1664. qu'il le vint estre en cette Maison des Champs ou il l'a encore esté <del rend="strikethrough">quelques années</del> <add place="above">jusques a ce que nous soyons venues icy</add> &amp; depuis cela viuoit a Paris de ses Messes faisant souuent des pelerinages qui estoient sa deuotion,</s>
+<s xml:id="o.j6.a1682.m07.s028">Sur la fin de ses jours il estoit deuenu si infirme que ne pouuant plus aller on l'assistoit par charité.</s>
+<s xml:id="o.j6.a1682.m07.s029">Il aimoit fort la Maison,</s>
+<s xml:id="o.j6.a1682.m07.s030">On choisit ce jour pour luy dire vne Messe parce que l'on auoit dit l'office des Morts pour le Mois &amp; l'on eust intention de <add place="above">l'y</add> joindre a ce seruice et de prier particulierement pour luy.</s></p>
+<p><s xml:id="o.j6.a1682.m07.s031"><lb n="5"/><note place="margin"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> des touches donnoit 400.<choice><abbr>tt</abbr><expan>liures</expan></choice> pour luy</note></s></p>
+<p><s xml:id="o.j6.a1682.m07.s032"><lb n="6"/><note place="margin">On ajouta a Vespres et a Laudes vne Oraison pour luy</note></s></p>
+<p><s xml:id="o.j6.a1682.m07.s033"><lb n="7"/>Le soir apres Vespres l'on fit vne Procession a la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Vierge chantant ses litanies, et a la fin <foreign xml:lang="la" rend="underline">Aue Regina coelorum</foreign>, l'oraison, celle de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Geneuieue et du beau temps.</s>
+<pb n="173v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f386.item"/><fw type="head" place="top-right">1682</fw><fw type="head" place="top-right">Juillet</fw></p>
+<p><s xml:id="o.j6.a1682.m07.s034"><lb n="1"/>Le Jeudy 23. Vendredy 24. &amp; le Samedy 25. l'on fit a 5. heures et demie vne procession au Jard<supplied reason="reliure">in</supplied> pour demander <del rend="strikethrough">de la plus</del> <add place="above">encore le</add> beau temps</s>
+<s xml:id="o.j6.a1682.m07.s035">l'on y chan<supplied reason="reliure">ta</supplied> les grandes litanies des saints,</s>
+<s xml:id="o.j6.a1682.m07.s036">Il fit fort beau tous <supplied reason="reliure">ces</supplied> trois jours et vne grande chaleur.</s>
+<s xml:id="o.j6.a1682.m07.s037">Il auoit plu le M<supplied reason="reliure">ardy</supplied> et le Mecredy presque tout le jour.</s></p>
+<p><s xml:id="o.j6.a1682.m07.s038"><lb n="2"/>Le Lundy 27.e L'on <del rend="strikethrough">chant</del> fit encore vne procession le s<supplied reason="reliure">oir</supplied> aussitost apres Vespres</s>
+<s xml:id="o.j6.a1682.m07.s039">l'on chanta l'hymne des <choice><abbr>S.ts</abbr><expan>Saints</expan></choice> Ange<supplied reason="reliure">s</supplied>, celle de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Madeleine <add place="above">et pour</add> <del rend="strikethrough">M.</del> <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Geneuieue <add place="above">celle du commun</add> <del rend="strikethrough">des</del> des Vierges, pour demander la continuation du beau temps <supplied reason="reliure">qui</supplied> auoit esté bien brouillé la veille <del rend="strikethrough">qu</del> <add place="above">et</add> il auoit deja plu,</s>
+<s xml:id="o.j6.a1682.m07.s040">C'esto<supplied reason="reliure">it</supplied> aussy principalement pour les besoins pressans.</s></p>
+<p><s xml:id="o.j6.a1682.m07.s041"><lb n="3"/>Le Mardy 27. &amp; le Mecredy 28. l'on en fit encore vne cha<supplied reason="reliure">que</supplied> jour aux mesmes Saints pour la mesme intention</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1682.m07">
+<pb n="172v"/>
+<head><s xml:id="m.j6.a1682.m07.s001" corresp="#o.j6.a1682.m07.s001">Juillet.</s></head>
+<p><s xml:id="m.j6.a1682.m07.s002" corresp="#o.j6.a1682.m07.s002">[En marge : ″ Jour de la Dédicace.]</s></p>
+<p><s xml:id="m.j6.a1682.m07.s003" corresp="#o.j6.a1682.m07.s003">Le dimanche 5, ″ M. Arnodin chanta la messe, M. Grenet, qui était ici depuis quelques jours [devant le Saint-Sacrement ?], étant malade.</s>
+<s xml:id="m.j6.a1682.m07.s004" corresp="#o.j6.a1682.m07.s004">Il prêcha aussi l'après-dînée.</s></p>
+<p><s xml:id="m.j6.a1682.m07.s005" corresp="#o.j6.a1682.m07.s005">Le même jour, à sept heures du soir, M. le curé de Saint-Lambert donna les sacrements à Marie la Grande, malade à Vaumurier depuis quelques jours d'une forte fièvre, avec un très mauvais pouls.</s>
+<s xml:id="m.j6.a1682.m07.s006" corresp="#o.j6.a1682.m07.s006">Tous nos gens y assistèrent.</s></p>
+<p><s xml:id="m.j6.a1682.m07.s007" corresp="#o.j6.a1682.m07.s007">Le samedi 11, jour de la Translation de saint Benoît, on fit une procession en l'honneur de ce saint pour demander à Dieu, par son intercession, le beau temps, dont tous les biens de la terre avaient un extrême besoin, la pluie n'ayant presque pas cessé depuis le 18 juin, sans qu'il y eût un jour qui en fût exempt ; et de plus il ne faisait aucune chaleur, et point de soleil.</s>
+<s xml:id="m.j6.a1682.m07.s008" corresp="#o.j6.a1682.m07.s008">S'il faisait un peu beau le soir, le lendemain il pleuvait dès le matin, ou du moins le temps était plein de nuages.</s>
+<s xml:id="m.j6.a1682.m07.s009" corresp="#o.j6.a1682.m07.s009">Si le soleil se levait le matin à son heure ordinaire, ce qui donnait apparence de beau temps, deux heures après il se couvrait, et il faisait aussi froid qu'en hiver, ou du moins qu'en automne.</s></p>
+<p><s xml:id="m.j6.a1682.m07.s010" corresp="#o.j6.a1682.m07.s010">Le lundi 13, on en fit une après la grand-messe, aux anges, à la même intention.</s></p>
+<p><s xml:id="m.j6.a1682.m07.s011" corresp="#o.j6.a1682.m07.s011">[En marge : On commença cette semaine les foins ; auparavant il n'y avait de fauchés que ceux de Vaumurier, qu'on ne pouvait achever à cause des pluies continuelles.]</s></p>
+<p><s xml:id="m.j6.a1682.m07.s012" corresp="#o.j6.a1682.m07.s012">Le mardi 14, on en fit une à sainte Geneviève, ayant appris que sa châsse était découverte à Paris, où tout le monde faisait des processions continuelles pour demander à Dieu le beau temps par l'intercession de cette sainte.</s>
+<s xml:id="m.j6.a1682.m07.s013" corresp="#o.j6.a1682.m07.s013">On chanta l'hymne de sa fête, puis les trois premiers psaumes de la pénitence.</s>
+<s xml:id="m.j6.a1682.m07.s014" corresp="#o.j6.a1682.m07.s014">Le temps fut assez beau toute la journée, jusqu'à l'après-dînée, où il plut un peu ; mais cela ne dura pas longtemps.</s>
+<pb n="173r"/></p>
+<p><s xml:id="m.j6.a1682.m07.s015" corresp="#o.j6.a1682.m07.s015">Le mercredi 15, on fit celle de saint Joseph.</s>
+<s xml:id="m.j6.a1682.m07.s016" corresp="#o.j6.a1682.m07.s016">Il fit fort beau ce jour-là.</s>
+<s xml:id="m.j6.a1682.m07.s017" corresp="#o.j6.a1682.m07.s017">[Ajout : C'est le premier qui se soit passé sans pluie depuis l'orage du 18 juin.]</s></p>
+<p><s xml:id="m.j6.a1682.m07.s018" corresp="#o.j6.a1682.m07.s018">Le jeudi 16, on en fit une après none ; on chanta les litanies du saint nom de Jésus.</s>
+<s xml:id="m.j6.a1682.m07.s019" corresp="#o.j6.a1682.m07.s019">Le beau temps dura encore toute la journée, avec une extrême chaleur.</s>
+<s xml:id="m.j6.a1682.m07.s020" corresp="#o.j6.a1682.m07.s020">Mais vers onze heures du soir, il vint un tourbillon de vent terrible, suivi de tonnerre et de si grands éclairs qu'à Paris comme ici il semblait que tout allait être renversé ; et il y en eut qui craignirent que ce ne fût le dernier jour.</s>
+<s xml:id="m.j6.a1682.m07.s021" corresp="#o.j6.a1682.m07.s021">Presque toute la communauté s'étant levée, Notre Mère fit dire matines à minuit.</s>
+<s xml:id="m.j6.a1682.m07.s022" corresp="#o.j6.a1682.m07.s022">Cet orage cessa entièrement vers une heure.</s>
+<s xml:id="m.j6.a1682.m07.s023" corresp="#o.j6.a1682.m07.s023">La pluie ne fut pas forte.</s></p>
+<p><s xml:id="m.j6.a1682.m07.s024" corresp="#o.j6.a1682.m07.s024">Le vendredi 17, après none, la procession fut en l'honneur de sainte Geneviève.</s>
+<s xml:id="m.j6.a1682.m07.s025" corresp="#o.j6.a1682.m07.s025">On y chanta l'hymne de sa fête et les quatrième et cinquième psaumes de la pénitence.</s></p>
+<p><s xml:id="m.j6.a1682.m07.s026" corresp="#o.j6.a1682.m07.s026">Le samedi 18, après tierce, on chanta une grand-messe de Requiem pour M. Canu.</s>
+<s xml:id="m.j6.a1682.m07.s027" corresp="#o.j6.a1682.m07.s027">C'était un bon ecclésiastique, qui disait souvent la messe à Paris avant la persécution de l'année 1661 ; et depuis que ces messieurs en furent chassés, il demeura chapelain ordinaire jusqu'en 1664, où il vint l'être en cette maison des Champs, où il le fut encore jusqu'à ce que nous soyons venues ici ; et depuis lors il vivait à Paris de ses messes, faisant souvent des pèlerinages, qui étaient sa dévotion.</s>
+<s xml:id="m.j6.a1682.m07.s028" corresp="#o.j6.a1682.m07.s028">Sur la fin de ses jours, il était devenu si infirme que, ne pouvant plus marcher, on l'assistait par charité.</s>
+<s xml:id="m.j6.a1682.m07.s029" corresp="#o.j6.a1682.m07.s029">Il aimait fort la maison.</s>
+<s xml:id="m.j6.a1682.m07.s030" corresp="#o.j6.a1682.m07.s030">On choisit ce jour pour lui dire une messe parce qu'on avait dit l'office des morts du mois, et l'on eut l'intention de l'y joindre à ce service et de prier particulièrement pour lui.</s></p>
+<p><s xml:id="m.j6.a1682.m07.s031" corresp="#o.j6.a1682.m07.s031">[En marge : M. des Touches donnait 400 livres pour lui.]</s></p>
+<p><s xml:id="m.j6.a1682.m07.s032" corresp="#o.j6.a1682.m07.s032">[En marge : On ajouta à vêpres et à laudes une oraison pour lui.]</s></p>
+<p><s xml:id="m.j6.a1682.m07.s033" corresp="#o.j6.a1682.m07.s033">Le soir, après vêpres, on fit une procession à la Sainte Vierge en chantant ses litanies, et à la fin Ave Regina coelorum, l'oraison, celle de sainte Geneviève et celle pour le beau temps.</s>
+<pb n="173v"/></p>
+<p><s xml:id="m.j6.a1682.m07.s034" corresp="#o.j6.a1682.m07.s034">Le jeudi 23, le vendredi 24 et le samedi 25, on fit à cinq heures et demie une procession au jardin pour demander encore le beau temps.</s>
+<s xml:id="m.j6.a1682.m07.s035" corresp="#o.j6.a1682.m07.s035">On y chanta les grandes litanies des saints.</s>
+<s xml:id="m.j6.a1682.m07.s036" corresp="#o.j6.a1682.m07.s036">Il fit fort beau ces trois jours, avec une grande chaleur.</s>
+<s xml:id="m.j6.a1682.m07.s037" corresp="#o.j6.a1682.m07.s037">Il avait plu le mardi et le mercredi presque toute la journée.</s></p>
+<p><s xml:id="m.j6.a1682.m07.s038" corresp="#o.j6.a1682.m07.s038">Le lundi 27, on fit encore une procession le soir, aussitôt après vêpres.</s>
+<s xml:id="m.j6.a1682.m07.s039" corresp="#o.j6.a1682.m07.s039">On chanta l'hymne des saints anges, celle de sainte Madeleine, et pour sainte Geneviève celle du commun des vierges, pour demander la continuation du beau temps, qui avait été bien troublé la veille, où il avait déjà plu.</s>
+<s xml:id="m.j6.a1682.m07.s040" corresp="#o.j6.a1682.m07.s040">C'était aussi principalement pour les besoins pressants.</s></p>
+<p><s xml:id="m.j6.a1682.m07.s041" corresp="#o.j6.a1682.m07.s041">Le mardi 27 [28] et le mercredi 28 [29], on en fit encore une chaque jour aux mêmes saints, à la même intention.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

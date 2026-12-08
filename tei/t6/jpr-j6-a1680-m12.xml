@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1680.m12">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : décembre 1680 (fol. 112r–112v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1680.m12">
+<pb n="112r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f257.item"/>
+<head><s xml:id="o.j6.a1680.m12.s001"><lb n="1"/>Decembre</s></head>
+<p><s xml:id="o.j6.a1680.m12.s002"><lb n="2"/>Le Mecredy 11.e L'on fit vn seruice pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Langlade, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Cour, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Blanc-menil &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Haslé qui sont toutes personnes decedées depuis peu &amp; a qui la Maison auoit obligation.</s>
+<s xml:id="o.j6.a1680.m12.s003">L'on chanta les 3. Nocturnes sans <del rend="strikethrough">chanter</del> les Repons.</s></p>
+<p><s xml:id="o.j6.a1680.m12.s004"><lb n="3"/><note place="margin"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Cour a laissé 2000.<choice><abbr>tt</abbr><expan>liures</expan></choice> a la Maison il estoit president.</note></s></p>
+<p><s xml:id="o.j6.a1680.m12.s005"><lb n="4"/><note place="margin"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de l'Anglade a aussi donné <choice><abbr>q.q</abbr><expan>quelque</expan></choice> chose je ne scay quoy, on connoist les autres</note></s></p>
+<p><s xml:id="o.j6.a1680.m12.s006"><lb n="5"/>Le Jeudy 12.e Apres tierces Laudes la Messe le <foreign xml:lang="la" rend="underline">Libera</foreign></s></p>
+<p><s xml:id="o.j6.a1680.m12.s007"><lb n="6"/>Le Vendredy 27. Le coeur de <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> Bignon arriua ceans sur les trois heures apres Midy.</s>
+<s xml:id="o.j6.a1680.m12.s008">Elle estoit morte a Paris chez <choice><abbr>M.e</abbr><expan>Madame</expan></choice> sa mere le Dimanche precedent 22.e du Mois.</s></p>
+<p><s xml:id="o.j6.a1680.m12.s009"><lb n="7"/>Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Moine qui le receut et qui l'apporta a la porte des Sacremens ou toutes les <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> l'attendoient auec leurs <choice><abbr>g.ds</abbr><expan>grands</expan></choice> voiles et des cierges allumez.</s>
+<s xml:id="o.j6.a1680.m12.s010">Apres que le Conuoy fut acheué, on chanta Vespres de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jean &amp; l'Adoration en suite.</s>
+<s xml:id="o.j6.a1680.m12.s011">Puis on commença Vespres des Morts qui furent suiuies du premier Nocturne, &amp; l'vn &amp; l'autre chanté</s></p>
+<p><s xml:id="o.j6.a1680.m12.s012"><lb n="8"/>Le Samedy 28.e Jour des Innocens Apres tierces On chanta Laudes &amp; la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> &amp; puis l'enterrement</s>
+<s xml:id="o.j6.a1680.m12.s013"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Le Moine officia, deux Ecclesiastiques de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Nicolas du Chardonnet furent Diacre &amp; Sousdiacre.</s>
+<s xml:id="o.j6.a1680.m12.s014"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thiboust <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Abbé Bignon <add place="above">frere de la defunte</add> &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Sacristin y assisterent en surplis.</s></p>
+<p><s xml:id="o.j6.a1680.m12.s015"><lb n="9"/>La Messe des <choice><abbr>S.ts</abbr><expan>Saints</expan></choice> Innocens ne fut point chantée</s></p>
+<p><s xml:id="o.j6.a1680.m12.s016"><lb n="10"/>On ne dit qu'vn Nocturne pour la defunte qui fut le premi<supplied reason="reliure">er</supplied></s>
+<pb n="112v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f258.item"/></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1680.m12">
+<pb n="112r"/>
+<head><s xml:id="m.j6.a1680.m12.s001" corresp="#o.j6.a1680.m12.s001">Décembre.</s></head>
+<p><s xml:id="m.j6.a1680.m12.s002" corresp="#o.j6.a1680.m12.s002">Le mercredi 11, on fit un service pour M. de Langlade, M. de La Cour, M. du Blanc-Mesnil et M. Haslé, qui sont toutes personnes décédées depuis peu et envers qui la maison avait des obligations.</s>
+<s xml:id="m.j6.a1680.m12.s003" corresp="#o.j6.a1680.m12.s003">On chanta les trois nocturnes sans les répons.</s></p>
+<p><s xml:id="m.j6.a1680.m12.s004" corresp="#o.j6.a1680.m12.s004">[En marge : M. de La Cour a laissé 2 000 livres à la maison ; il était président.]</s></p>
+<p><s xml:id="m.j6.a1680.m12.s005" corresp="#o.j6.a1680.m12.s005">[En marge : M. de Langlade a aussi donné quelque chose, je ne sais quoi ; on connaît les autres.]</s></p>
+<p><s xml:id="m.j6.a1680.m12.s006" corresp="#o.j6.a1680.m12.s006">Le jeudi 12, après tierce, laudes, la messe et le Libera.</s></p>
+<p><s xml:id="m.j6.a1680.m12.s007" corresp="#o.j6.a1680.m12.s007">Le vendredi 27, le cœur de Mlle Bignon arriva céans vers trois heures de l'après-midi.</s>
+<s xml:id="m.j6.a1680.m12.s008" corresp="#o.j6.a1680.m12.s008">Elle était morte à Paris chez Mme sa mère le dimanche précédent, 22 du mois.</s></p>
+<p><s xml:id="m.j6.a1680.m12.s009" corresp="#o.j6.a1680.m12.s009">Ce fut M. Le Moine qui le reçut et qui l'apporta à la porte des sacrements, où toutes les sœurs l'attendaient avec leurs grands voiles et des cierges allumés.</s>
+<s xml:id="m.j6.a1680.m12.s010" corresp="#o.j6.a1680.m12.s010">Après le convoi, on chanta les vêpres de saint Jean, et l'adoration ensuite.</s>
+<s xml:id="m.j6.a1680.m12.s011" corresp="#o.j6.a1680.m12.s011">Puis on commença les vêpres des morts, qui furent suivies du premier nocturne, l'un et l'autre chantés.</s></p>
+<p><s xml:id="m.j6.a1680.m12.s012" corresp="#o.j6.a1680.m12.s012">Le samedi 28, jour des Innocents, après tierce, on chanta laudes et la messe de Requiem, puis on fit l'enterrement.</s>
+<s xml:id="m.j6.a1680.m12.s013" corresp="#o.j6.a1680.m12.s013">M. Le Moine officia ; deux ecclésiastiques de Saint-Nicolas-du-Chardonnet furent diacre et sous-diacre.</s>
+<s xml:id="m.j6.a1680.m12.s014" corresp="#o.j6.a1680.m12.s014">M. Thiboust, M. L'Hermite, M. l'abbé Bignon, frère de la défunte, et M. le sacristain y assistèrent en surplis.</s></p>
+<p><s xml:id="m.j6.a1680.m12.s015" corresp="#o.j6.a1680.m12.s015">La messe des Saints-Innocents ne fut point chantée.</s></p>
+<p><s xml:id="m.j6.a1680.m12.s016" corresp="#o.j6.a1680.m12.s016">On ne dit qu'un nocturne pour la défunte, qui fut le premier.</s>
+<pb n="112v"/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

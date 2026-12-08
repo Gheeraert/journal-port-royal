@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1684.m07">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : juillet 1684 : séjour de M. Taconnet ; mort de sœur Françoise de la Croix ; bout de l'an de la levée des reliques (fol. 227v–229r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1684.m07">
+<pb n="227v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f498.item"/>
+<p><s xml:id="o.j6.a1684.m07.s001"><lb n="1"/><note place="margin">Juillet</note></s></p>
+<p><s xml:id="o.j6.a1684.m07.s002"><lb n="2"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Taconnet demeura ceans jusqu'au Jeudy d'apres la Dedicace qu'il partit a 4. heures &amp; demye du matin</s>
+<s xml:id="o.j6.a1684.m07.s003">Il precha le jour de cette feste.</s>
+<s xml:id="o.j6.a1684.m07.s004">Il fit les prieres pour <choice><abbr>Ma S.r</abbr><expan>ma Soeur</expan></choice> <choice><abbr>Fr.</abbr><expan>Françoise</expan></choice> la veille du jour
+<pb n="228r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f499.item"/><fw type="head" place="top-right">1684 Juillet</fw><fw type="folio" place="top-right">228</fw><lb n="1"/>qu'il partit &amp; le Samedy veille de la Dedicace parce que l'on craignoit qu'elle n'arriuast quelque surprise la nuit.</s></p>
+<p><s xml:id="o.j6.a1684.m07.s005"><lb n="2"/>Le Vendredy 7.e A onze heures elle entra a l'agonie</s>
+<s xml:id="o.j6.a1684.m07.s006"><choice><abbr>N.M.</abbr><expan>Nostre Mere</expan></choice> y fut pour dire les prieres</s>
+<s xml:id="o.j6.a1684.m07.s007">On n'appella neantmoins la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> qu'a quatre heures &amp; demie <add place="above">du matin</add> que l'on vint requerir de nouueau <choice><abbr>N.M.</abbr><expan>Nostre Mere</expan></choice>, parce qu'elle tournoit tout a fait a la mort ne parloit &amp; n'entendoit plus.</s>
+<s xml:id="o.j6.a1684.m07.s008">On ne fit point entrer d'<choice><abbr>Ecclesiast.</abbr><expan>Ecclesiastique</expan></choice>,</s>
+<s xml:id="o.j6.a1684.m07.s009"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace n'y étoit point</s>
+<s xml:id="o.j6.a1684.m07.s010">Il auoit été obligé de partir promptement la veille pour l'affaire de sa Cure qui n'étoit pas encore terminée a cause de <choice><abbr>q.q.</abbr><expan>quelque</expan></choice> nouuelle difficulté de la part de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Prince.</s>
+<s xml:id="o.j6.a1684.m07.s011">La <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> demeura toujours aupres de la mourante jusqu'a six heures vn quart qu'elle expira.</s></p>
+<p><s xml:id="o.j6.a1684.m07.s012"><lb n="3"/><note place="margin">Samedy 8.e</note></s></p>
+<p><s xml:id="o.j6.a1684.m07.s013"><lb n="4"/>A deux heures on sonna None</s>
+<s xml:id="o.j6.a1684.m07.s014">Le Conuoy en suite qui fut fait par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Ariste qui étoit ceans depuis quelques jours &amp; que <choice><abbr>N.M.</abbr><expan>Nostre Mere</expan></choice> en pria <add place="above"><unclear>&amp; voy &amp;</unclear></add>.</s>
+<s xml:id="o.j6.a1684.m07.s015">Apres le Conuoy on chanta deux <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans les <choice><abbr>R.</abbr><expan>Repons</expan></choice>.</s>
+<s xml:id="o.j6.a1684.m07.s016">Et ensuite d'vne petite espace on dit Vespres de la Dedicace sans chanter</s></p>
+<p><s xml:id="o.j6.a1684.m07.s017"><lb n="5"/>A six heures &amp; demie Complies le 3.e <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> auec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> chantez puis l'enterrement dont on sortit a huit heures &amp; demie.</s>
+<s xml:id="o.j6.a1684.m07.s018">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Ariste qui officia</s>
+<s xml:id="o.j6.a1684.m07.s019"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Noir y assisterent,</s>
+<s xml:id="o.j6.a1684.m07.s020"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson seruit d'acolite</s></p>
+<p><s xml:id="o.j6.a1684.m07.s021"><lb n="6"/><note place="margin">Le Lundy 10.e apres tierces l'on chanta Laudes &amp; la Messe de Requiem pour acheuer le seru<supplied reason="reliure">ice</supplied> de <choice><abbr>Ma S.r</abbr><expan>ma Soeur</expan></choice> <choice><abbr>Fr.</abbr><expan>Françoise</expan></choice> de la Croix| Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert qui officia, (<choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace n'étoit pas reuenu) <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite Diacre, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson Acolite</note></s></p>
+<p><s xml:id="o.j6.a1684.m07.s022"><lb n="7"/>Le Dimanche 16. <add place="above">bout de l'an du jour que les Reliques furent leuées de terre</add> <del rend="strikethrough">Apres None</del> l'on fit <add place="above">apres None</add> vne Procession au Cloître <add place="above">a l'ordinaire</add> en chantant le <choice><abbr>Ps.</abbr><expan>Pseaume</expan></choice> <foreign xml:lang="la" rend="underline">Exurgat</foreign> &amp;c</s>
+<s xml:id="o.j6.a1684.m07.s023">&amp; l'on s'arresta dans <del rend="strikethrough">Cimetiere</del> l'ancien <choice><abbr>Chap.</abbr><expan>Chapitre</expan></choice> ou les dites Reliques sont dans leur chasse</s>
+<s xml:id="o.j6.a1684.m07.s024">&amp; l'on leur fit vne station chantant l'hymne <hi rend="underline">des Vierges</hi>,</s>
+<s xml:id="o.j6.a1684.m07.s025">puis l'on retourna au <choice><abbr>Ch.r</abbr><expan>Choeur</expan></choice> selon la coutume</s>
+<pb n="228v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f500.item"/><fw type="head" place="top-right">1684.</fw></p>
+<p><s xml:id="o.j6.a1684.m07.s026"><lb n="1"/>Le Mardy 18.e Apres Vespres <del rend="strikethrough">l'on dit Vespres &amp; les trois <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans chanter pour</del> <add place="margin">l'on fit le Conuoy du coeur de <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice></add> <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> Brenodeau qui étoit morte le Vendredy precedent <add place="above">14.e du Mois</add> a trois heures du Matin.</s>
+<s xml:id="o.j6.a1684.m07.s027">Elle n'auoit été malade que 16. heures</s>
+<s xml:id="o.j6.a1684.m07.s028"><add place="above">Elle étoit</add> <del rend="strikethrough">étant</del> tombée <add place="above">la nuit du Jeudy &amp; s'étoit</add> <del rend="strikethrough">malade <gap reason="illisible"/></del> si fort blessée que l'on la trouua toute en sang</s>
+<s xml:id="o.j6.a1684.m07.s029">&amp; <add place="above">du même jour</add> a onze heures <del rend="strikethrough">aussi</del> du matin <del rend="strikethrough">sans <gap reason="illisible"/></del> le frisson luy prit &amp; les conuulsions depuis quoy elle n'eust plus eu aucune connoissance <del rend="strikethrough"><gap reason="illisible"/></del></s>
+<s xml:id="o.j6.a1684.m07.s030">Et mourut de cette sorte le lendemain a trois heures du matin <del rend="strikethrough"><gap reason="illisible"/></del> comme je viens de dire.</s>
+<s xml:id="o.j6.a1684.m07.s031">Aussi tost <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Fonpertuis enuoya <del rend="strikethrough"><gap reason="illisible"/></del> icy sçauoir les intentions de <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertu pour l'enterrement de la defunte qui auoit demandé par son <del rend="strikethrough"><gap reason="illisible"/></del></s>
+<s xml:id="o.j6.a1684.m07.s032"><del rend="strikethrough"><gap reason="illisible"/></del> <add place="above">son</add> affection pour <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertu au seruice de laquelle elle auoit esté <choice><abbr>plus.rs</abbr><expan>plusieurs</expan></choice> années la porta a demander par son testament que son coeur fut apporté ceans &amp; enterré aupres de <del rend="strikethrough"><choice><abbr>Mad.lle</abbr><expan>Mademoiselle</expan></choice> de Vertu</del> sa bonne maistresse, <add place="above">(ce sont ses termes)</add> <del rend="strikethrough"><gap reason="illisible"/></del></s>
+<s xml:id="o.j6.a1684.m07.s033"><choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> <del rend="strikethrough"><gap reason="illisible"/></del> <del rend="strikethrough">de</del> Mademoiselle de Vertu <del rend="strikethrough">qui</del> accepta la disposition de la defunte</s>
+<s xml:id="o.j6.a1684.m07.s034">De sorte que <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Fonpertuis en venant icy le lendemain apporta le coeur qui fut mis en depost jusqu'a ce jour cy Mardy 18.e destiné a son seruice que l'on fit ensuite du Conuoy.</s>
+<s xml:id="o.j6.a1684.m07.s035">On dit tout de suite Vespres &amp; les 3. <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans chanter.</s>
+<s xml:id="o.j6.a1684.m07.s036">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace qui fit le Conuoy assisté de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson qui porta le coeur jusqu'a l'Eglise ou il fut mis deuant la grille sur vne credence &amp; on y fit la veille</s></p>
+<p><s xml:id="o.j6.a1684.m07.s037"><lb n="2"/>Le Mecredy 19.e Apres tierces on chanta Laudes <supplied reason="reliure">&amp;</supplied> la Messe puis l'enterrement</s>
+<s xml:id="o.j6.a1684.m07.s038">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson seul y assistant</s>
+<s xml:id="o.j6.a1684.m07.s039"><del rend="strikethrough">Il mit</del> <add place="above">Il descendit</add> le coeur dans la fosse
+<pb n="229r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f501.item"/><fw type="head" place="top-right">1684 Juillet</fw><fw type="folio" place="top-right">229</fw><lb n="1"/><del rend="strikethrough">qui est</del> <add place="above">que l'on a faite</add> au bas du degré de la Croix ou il demeurera en depost jusqu'a ce qu'on puisse satisfaire a l'intention de la defunte</s></p>
+<p><s xml:id="o.j6.a1684.m07.s040"><lb n="2"/>On auoit eu dessein de faire le seruice &amp; l'enterrement apres Prime</s>
+<s xml:id="o.j6.a1684.m07.s041">Mais parce qu'il plut la nuit &amp; vn peu le matin on differa jusqu'apres tierces croyant qu'il pourroit faire plus beau</s>
+<s xml:id="o.j6.a1684.m07.s042">ce qui arriua au contraire</s>
+<s xml:id="o.j6.a1684.m07.s043">Car la petite pluye qu'il auoit fait le matin étant cessée bientôt, elle reprit si forte lors que nous fûmes dans le Cimetiere que les Soeurs furent toutes trempées</s>
+<s xml:id="o.j6.a1684.m07.s044">&amp; l'on fut obligé d'en sortir aussitôt apres que le coeur fut couuert &amp; les oraisons dittes</s>
+<s xml:id="o.j6.a1684.m07.s045">&amp; l'on s'en retourna au Choeur chantant <foreign xml:lang="la" rend="underline">Clementissime</foreign></s>
+<s xml:id="o.j6.a1684.m07.s046">Apres laquelle on y dit l'oraison</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1684.m07">
+<pb n="227v"/>
+<p><s xml:id="m.j6.a1684.m07.s001" corresp="#o.j6.a1684.m07.s001">[En marge : Juillet.]</s></p>
+<p><s xml:id="m.j6.a1684.m07.s002" corresp="#o.j6.a1684.m07.s002">M. Taconnet demeura céans jusqu'au jeudi d'après la Dédicace, où il partit à quatre heures et demie du matin.</s>
+<s xml:id="m.j6.a1684.m07.s003" corresp="#o.j6.a1684.m07.s003">Il prêcha le jour de cette fête.</s>
+<pb n="228r"/><s xml:id="m.j6.a1684.m07.s004" corresp="#o.j6.a1684.m07.s004">Il fit les prières pour ma sœur Françoise la veille de son départ, et aussi le samedi, veille de la Dédicace, parce qu'on craignait qu'il n'arrivât quelque surprise la nuit.</s></p>
+<p><s xml:id="m.j6.a1684.m07.s005" corresp="#o.j6.a1684.m07.s005">Le vendredi 7, à onze heures [du soir], elle entra en agonie.</s>
+<s xml:id="m.j6.a1684.m07.s006" corresp="#o.j6.a1684.m07.s006">Notre Mère y alla pour dire les prières.</s>
+<s xml:id="m.j6.a1684.m07.s007" corresp="#o.j6.a1684.m07.s007">On n'appela néanmoins la communauté qu'à quatre heures et demie du matin, quand on vint de nouveau chercher notre Mère, parce que la malade tournait tout à fait à la mort, ne parlait et n'entendait plus.</s>
+<s xml:id="m.j6.a1684.m07.s008" corresp="#o.j6.a1684.m07.s008">On ne fit point entrer d'ecclésiastique.</s>
+<s xml:id="m.j6.a1684.m07.s009" corresp="#o.j6.a1684.m07.s009">M. Eustace n'était point là.</s>
+<s xml:id="m.j6.a1684.m07.s010" corresp="#o.j6.a1684.m07.s010">Il avait été obligé de partir promptement la veille pour l'affaire de sa cure, qui n'était pas encore terminée à cause de quelque nouvelle difficulté de la part de M. le Prince.</s>
+<s xml:id="m.j6.a1684.m07.s011" corresp="#o.j6.a1684.m07.s011">La communauté demeura toujours auprès de la mourante, jusqu'à six heures et quart, où elle expira.</s></p>
+<p><s xml:id="m.j6.a1684.m07.s012" corresp="#o.j6.a1684.m07.s012">[En marge : Samedi 8.]</s></p>
+<p><s xml:id="m.j6.a1684.m07.s013" corresp="#o.j6.a1684.m07.s013">À deux heures, on sonna none.</s>
+<s xml:id="m.j6.a1684.m07.s014" corresp="#o.j6.a1684.m07.s014">Le convoi ensuite, qui fut fait par M. Ariste, qui était céans depuis quelques jours, et que notre Mère en pria.</s>
+<s xml:id="m.j6.a1684.m07.s015" corresp="#o.j6.a1684.m07.s015">Après le convoi, on chanta deux nocturnes des morts sans les répons.</s>
+<s xml:id="m.j6.a1684.m07.s016" corresp="#o.j6.a1684.m07.s016">Et après un petit intervalle, on dit les vêpres de la Dédicace sans chanter.</s></p>
+<p><s xml:id="m.j6.a1684.m07.s017" corresp="#o.j6.a1684.m07.s017">À six heures et demie, complies, le troisième nocturne avec les répons chantés, puis l'enterrement, dont on sortit à huit heures et demie.</s>
+<s xml:id="m.j6.a1684.m07.s018" corresp="#o.j6.a1684.m07.s018">Ce fut M. Ariste qui officia.</s>
+<s xml:id="m.j6.a1684.m07.s019" corresp="#o.j6.a1684.m07.s019">M. le curé de Saint-Lambert et M. Le Noir y assistèrent.</s>
+<s xml:id="m.j6.a1684.m07.s020" corresp="#o.j6.a1684.m07.s020">M. Sanson servit d'acolyte.</s></p>
+<p><s xml:id="m.j6.a1684.m07.s021" corresp="#o.j6.a1684.m07.s021">[En marge : Le lundi 10, après tierce, on chanta laudes et la messe de Requiem pour achever le service de ma sœur Françoise de la Croix. Ce fut M. de Saint-Lambert qui officia (M. Eustace n'était pas revenu), M. L'Hermite diacre, M. Sanson acolyte.]</s></p>
+<p><s xml:id="m.j6.a1684.m07.s022" corresp="#o.j6.a1684.m07.s022">Le dimanche 16, anniversaire du jour où les reliques furent levées de terre, on fit après none une procession au cloître, à l'ordinaire, en chantant le psaume Exurgat, etc.</s>
+<s xml:id="m.j6.a1684.m07.s023" corresp="#o.j6.a1684.m07.s023">Et l'on s'arrêta dans l'ancien chapitre, où sont lesdites reliques, dans leur châsse.</s>
+<s xml:id="m.j6.a1684.m07.s024" corresp="#o.j6.a1684.m07.s024">Et l'on fit devant elles une station en chantant l'hymne des Vierges.</s>
+<s xml:id="m.j6.a1684.m07.s025" corresp="#o.j6.a1684.m07.s025">Puis l'on retourna au chœur selon la coutume.</s>
+<pb n="228v"/></p>
+<p><s xml:id="m.j6.a1684.m07.s026" corresp="#o.j6.a1684.m07.s026">Le mardi 18, après vêpres, on fit le convoi du cœur de Mlle Brenodeau, qui était morte le vendredi précédent, 14 du mois, à trois heures du matin.</s>
+<s xml:id="m.j6.a1684.m07.s027" corresp="#o.j6.a1684.m07.s027">Elle n'avait été malade que seize heures.</s>
+<s xml:id="m.j6.a1684.m07.s028" corresp="#o.j6.a1684.m07.s028">Elle était tombée la nuit du jeudi et s'était si fort blessée qu'on la trouva toute en sang.</s>
+<s xml:id="m.j6.a1684.m07.s029" corresp="#o.j6.a1684.m07.s029">Et le même jour, à onze heures du matin, le frisson la prit, et les convulsions, après quoi elle n'eut plus aucune connaissance.</s>
+<s xml:id="m.j6.a1684.m07.s030" corresp="#o.j6.a1684.m07.s030">Et elle mourut de cette sorte le lendemain à trois heures du matin, comme je viens de le dire.</s>
+<s xml:id="m.j6.a1684.m07.s031" corresp="#o.j6.a1684.m07.s031">Aussitôt, Mme de Fontpertuis envoya ici savoir les intentions de Mlle de Vertus pour l'enterrement de la défunte, qui avait demandé par son […]</s>
+<s xml:id="m.j6.a1684.m07.s032" corresp="#o.j6.a1684.m07.s032">Son affection pour Mlle de Vertus, au service de laquelle elle avait été plusieurs années, la porta à demander par son testament que son cœur fût apporté céans et enterré auprès de sa bonne maîtresse (ce sont ses termes).</s>
+<s xml:id="m.j6.a1684.m07.s033" corresp="#o.j6.a1684.m07.s033">Mlle de Vertus accepta la disposition de la défunte.</s>
+<s xml:id="m.j6.a1684.m07.s034" corresp="#o.j6.a1684.m07.s034">De sorte que Mme de Fontpertuis, en venant ici le lendemain, apporta le cœur, qui fut mis en dépôt jusqu'à ce jour, mardi 18, destiné à son service, que l'on fit après le convoi.</s>
+<s xml:id="m.j6.a1684.m07.s035" corresp="#o.j6.a1684.m07.s035">On dit tout de suite les vêpres et les trois nocturnes des morts sans chanter.</s>
+<s xml:id="m.j6.a1684.m07.s036" corresp="#o.j6.a1684.m07.s036">Ce fut M. Eustace qui fit le convoi, assisté de M. Sanson, qui porta le cœur jusqu'à l'église, où il fut mis devant la grille sur une crédence, et on y fit la veille.</s></p>
+<p><s xml:id="m.j6.a1684.m07.s037" corresp="#o.j6.a1684.m07.s037">Le mercredi 19, après tierce, on chanta laudes et la messe, puis l'enterrement.</s>
+<s xml:id="m.j6.a1684.m07.s038" corresp="#o.j6.a1684.m07.s038">Ce fut M. Eustace, M. Sanson seul y assistant.</s>
+<pb n="229r"/><s xml:id="m.j6.a1684.m07.s039" corresp="#o.j6.a1684.m07.s039">Il descendit le cœur dans la fosse que l'on a faite au bas du degré de la Croix, où il demeurera en dépôt jusqu'à ce qu'on puisse satisfaire à l'intention de la défunte.</s></p>
+<p><s xml:id="m.j6.a1684.m07.s040" corresp="#o.j6.a1684.m07.s040">On avait eu dessein de faire le service et l'enterrement après prime.</s>
+<s xml:id="m.j6.a1684.m07.s041" corresp="#o.j6.a1684.m07.s041">Mais parce qu'il plut la nuit et un peu le matin, on différa jusqu'après tierce, croyant qu'il pourrait faire plus beau.</s>
+<s xml:id="m.j6.a1684.m07.s042" corresp="#o.j6.a1684.m07.s042">Ce fut le contraire qui arriva.</s>
+<s xml:id="m.j6.a1684.m07.s043" corresp="#o.j6.a1684.m07.s043">Car la petite pluie du matin, ayant bientôt cessé, reprit si fort lorsque nous fûmes dans le cimetière que les sœurs furent toutes trempées.</s>
+<s xml:id="m.j6.a1684.m07.s044" corresp="#o.j6.a1684.m07.s044">Et l'on fut obligé d'en sortir aussitôt après que le cœur fut couvert et les oraisons dites.</s>
+<s xml:id="m.j6.a1684.m07.s045" corresp="#o.j6.a1684.m07.s045">Et l'on s'en retourna au chœur en chantant Clementissime.</s>
+<s xml:id="m.j6.a1684.m07.s046" corresp="#o.j6.a1684.m07.s046">Après quoi on y dit l'oraison.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1673.m08">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : août 1673 (fol. 152v–152v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1673.m08">
+<pb n="152v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f306.item"/>
+<fw type="head" place="top-right">1673. Aoust</fw>
+<head><s xml:id="o.j5.a1673.m08.s001"><lb n="1"/>Aoust</s></head>
+<p><s xml:id="o.j5.a1673.m08.s002"><lb n="2"/>Le Mardy 1.er Apres Vespres on dit Vespres et les trois Noctu<supplied reason="reliure">rnes</supplied> des Morts sans chanter pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Magloire.</s>
+<s xml:id="o.j5.a1673.m08.s003">C'est un bon Eccl<supplied reason="reliure">esias</supplied>tique qui a demeuré ceans autrefois &amp; qui a souhaitté que l'o<supplied reason="reliure">n</supplied> pria pour luy apres sa mort.</s></p>
+<p><s xml:id="o.j5.a1673.m08.s004"><lb n="3"/><note place="margin">Service pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Magloire</note>Le Mecredy 2.d Apres Tierces on chanta Laudes &amp; la Messe</s></p>
+<p><s xml:id="o.j5.a1673.m08.s005"><lb n="4"/>Le Mecredy 9.e A l'heure de Tierce <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy donna les Sac<supplied reason="reliure">remens</supplied> a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Madeleine Victoire qui estoit tombée en deslire deu<supplied reason="reliure">x</supplied> jours auparavant, de quoy elle estoit revenue a cette heure la,</s>
+<s xml:id="o.j5.a1673.m08.s006"><supplied reason="reliure">et</supplied> l'on prit promptement de peur qu'elle ne retombast dans ce<supplied reason="reliure">t</supplied> accident.</s>
+<s xml:id="o.j5.a1673.m08.s007"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Canu &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Tillement entrerent avec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <supplied reason="reliure">de</supplied> Sacy.</s></p>
+<p><s xml:id="o.j5.a1673.m08.s008"><lb n="5"/>Le Vendredy 11.e Apres l'Adoration on chanta Vespres &amp; un N<supplied reason="reliure">octurne</supplied> des Morts avec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Isabelle des Anges <supplied reason="reliure">morte</supplied> a Port Royal de Paris le Mecredy precedent 9.e du Mois.</s></p>
+<p><s xml:id="o.j5.a1673.m08.s009"><lb n="6"/><note place="margin">Service pour Ma Soeur Isabelle des Anges.</note>Le Samedy 12.e Apres Tierces Laudes &amp; la Messe.</s>
+<s xml:id="o.j5.a1673.m08.s010">Et apr<supplied reason="reliure">es</supplied> None les Sept pseaumes que l'on dit prosternées pour elle</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1673.m08">
+<pb n="152v"/>
+<head><s xml:id="m.j5.a1673.m08.s001" corresp="#o.j5.a1673.m08.s001">Août</s></head>
+<p><s xml:id="m.j5.a1673.m08.s002" corresp="#o.j5.a1673.m08.s002">Le mardi 1er, après Vêpres, on dit sans chant les Vêpres et les trois nocturnes des morts pour M. Magloire.</s>
+<s xml:id="m.j5.a1673.m08.s003" corresp="#o.j5.a1673.m08.s003">C'est un bon ecclésiastique qui a demeuré ici autrefois et qui a souhaité qu'on priât pour lui après sa mort.</s></p>
+<p><s xml:id="m.j5.a1673.m08.s004" corresp="#o.j5.a1673.m08.s004">[Note marginale : Service pour M. Magloire.] Le mercredi 2, après Tierce, on chanta Laudes et la messe.</s></p>
+<p><s xml:id="m.j5.a1673.m08.s005" corresp="#o.j5.a1673.m08.s005">Le mercredi 9, à l'heure de Tierce, M. de Sacy donna les sacrements à ma sœur Madeleine-Victoire, tombée en délire deux jours auparavant, dont elle était revenue à ce moment-là.</s>
+<s xml:id="m.j5.a1673.m08.s006" corresp="#o.j5.a1673.m08.s006">Et l'on se hâta, de peur qu'elle ne retombât dans cet accident.</s>
+<s xml:id="m.j5.a1673.m08.s007" corresp="#o.j5.a1673.m08.s007">M. Canu et M. de Tillemont entrèrent avec M. de Sacy.</s></p>
+<p><s xml:id="m.j5.a1673.m08.s008" corresp="#o.j5.a1673.m08.s008">Le vendredi 11, après l'Adoration, on chanta les Vêpres et un nocturne des morts avec les répons pour ma sœur Isabelle des Anges, morte à Port-Royal de Paris le mercredi précédent, 9 du mois.</s></p>
+<p><s xml:id="m.j5.a1673.m08.s009" corresp="#o.j5.a1673.m08.s009">[Note marginale : Service pour ma sœur Isabelle des Anges.] Le samedi 12, après Tierce, Laudes et la messe.</s>
+<s xml:id="m.j5.a1673.m08.s010" corresp="#o.j5.a1673.m08.s010">Et après None, les sept psaumes, que l'on dit prosternées, pour elle.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1689.m05">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mai 1689 : processions des Rogations ; Ascension ; procession de Poissy (fol. 280v–282r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1689.m05">
+<pb n="280v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f606.item"/>
+<fw type="head" place="top-right">May 1689</fw>
+<head><s xml:id="o.j6.a1689.m05.s001"><lb n="1"/>May</s></head>
+<p><s xml:id="o.j6.a1689.m05.s002"><lb n="2"/>Le Lundy des Rogations 16.e du Mois l'on sonna Prime a six heures comme a l'ordinaire &amp; l'on ne fit la Procession qu'apres, parce qu'il ne faisoit pas chaud.</s>
+<s xml:id="o.j6.a1689.m05.s003">L'on alla a la Croix d'abord &amp; l'on rentra a l'ordinaire <add place="above">dans le Jardin</add> par la porte a barreaux pour aller par l'allée de la petite Maison de chaume a S. Anthoine et de la dans la basse Cour.</s>
+<s xml:id="o.j6.a1689.m05.s004">Mais la pluye nous ayant pris dés la solitude il fallut abreger &amp; s'en reuenir promptement par <choice><abbr>n.re</abbr><expan>nostre</expan></choice> Cour.</s></p>
+<p><s xml:id="o.j6.a1689.m05.s005"><lb n="3"/><note place="margin">De la maniere dont les Processions sont reglées icy l'on ne fait <choice><abbr>p.t</abbr><expan>point</expan></choice> l'allée de l'espalier de la solitude C'est pourquoy il faudroit aller dans celle la le jour de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Marc &amp; reuenir par celle des groseillers ainsy on les feroit toutes et celles du jardin aussi</note></s></p>
+<p><s xml:id="o.j6.a1689.m05.s006"><lb n="4"/>Le Mardy des Rogations 17. La Procession se fit a la même heure &amp; chez <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertu c'est a dire par en haut chez <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Longueville d'ou l'on decendit par le degré nouueau dans l'allée des groseillers pour gagner S. Paulin &amp; rentrer par ce Jardin dans le Cloître</s></p>
+<p><s xml:id="o.j6.a1689.m05.s007"><lb n="5"/>Le Mecredy des Rogations 18. La Procession de Montigny arriua vn quart deuant six heures.</s>
+<s xml:id="o.j6.a1689.m05.s008">Apres Prime Nous fimes <choice><abbr>n.re</abbr><expan>nostre</expan></choice> Procession.</s>
+<s xml:id="o.j6.a1689.m05.s009">On sortit du Choeur par la porte d'enhaut pour decendre au Cloître et du Cloître dans la Cour et dans le Jardin d'ou l'on entra dans la solitude par la porte rouge.</s>
+<s xml:id="o.j6.a1689.m05.s010">L'on tourna a droit vers les fraisiers &amp; l'on passa le pont proche du glacis pour <del rend="strikethrough">faire en suitte</del> continuer son chemin tout du long de l'ormoie jusqu'a la porte a barreaux par ou l'on entra dans l'allée aux crapeaux <add place="above">qu'elon fit</add> <del rend="strikethrough">tout</del> jusqu'au bout, puis l'on tourna
+<pb n="282r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f609.item"/><fw type="head" place="top-right">May 1689</fw><fw type="folio" place="top-right">282</fw><lb n="1"/><del rend="strikethrough">pour</del> gagner la porte de S. Anthoine ou l'on fit le tour qui est a droit pour prendre le chemin ordinaire <del rend="strikethrough">et vent</del> reuenir par nôtre basse Cour.</s></p>
+<p><s xml:id="o.j6.a1689.m05.s011"><lb n="2"/>Si la pluye ne nous auoit point obligées d'abreger la procession de Lundy et que nous eussions pû aller a S. Anthoine, Nous aurions fait celle de ce jour <add place="margin">cy Mecredy</add> en la maniere que voicy.</s>
+<s xml:id="o.j6.a1689.m05.s012">En arriuant dans le Jardin nous aurions tourné dans la petite allée du pignon du Dortoir de celle là dans l'autre pour gagner la porte rouge de la solitude par ou nous serions entrées pour faire en suitte le tour que je viens de marquer c'est a dire passer le pont du glassis continuer l'allée de l'ormois &amp; rentrant dans le Jardin faire l'allée des crappeaux jusqu'a la porte rouge que l'on <del rend="strikethrough">prend</del> auroit pris l'allée de trauerse qui conduit droit a la porte du Jardin par ou l'on seroit reuenu dans la Cour</s></p>
+<p><s xml:id="o.j6.a1689.m05.s013"><lb n="3"/>Le Jeudy 19. Jour de l'Ascension l'on prit le Graduel nouueau</s></p>
+<p><s xml:id="o.j6.a1689.m05.s014"><lb n="4"/>Le Mardy 31.e La Procession les Confreres du S.t de Poissy vinrent entre Midy &amp; vne heure chantant vn <choice><abbr>R.</abbr><expan>Repons</expan></choice> &amp; s'en retournerent apres auoir chanté Regina chantant les Litanies des <choice><abbr>SS.</abbr><expan>Saints</expan></choice></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1689.m05">
+<pb n="280v"/>
+<head><s xml:id="m.j6.a1689.m05.s001" corresp="#o.j6.a1689.m05.s001">Mai.</s></head>
+<p><s xml:id="m.j6.a1689.m05.s002" corresp="#o.j6.a1689.m05.s002">Le lundi des Rogations, 16 du mois, on sonna prime à six heures comme à l'ordinaire, et on ne fit la procession qu'après, parce qu'il ne faisait pas chaud.</s>
+<s xml:id="m.j6.a1689.m05.s003" corresp="#o.j6.a1689.m05.s003">On alla d'abord à la Croix, et on rentra dans le jardin à l'ordinaire par la porte à barreaux, pour aller par l'allée de la petite maison de chaume à Saint-Antoine, et de là dans la basse-cour.</s>
+<s xml:id="m.j6.a1689.m05.s004" corresp="#o.j6.a1689.m05.s004">Mais la pluie nous ayant prises dès la solitude, il fallut abréger et s'en revenir promptement par notre cour.</s></p>
+<p><s xml:id="m.j6.a1689.m05.s005" corresp="#o.j6.a1689.m05.s005">[En marge : De la manière dont les processions sont réglées ici, on ne fait point l'allée de l'espalier de la solitude ; c'est pourquoi il faudrait y aller le jour de saint Marc et revenir par celle des groseilliers : ainsi on les ferait toutes, et celles du jardin aussi.]</s></p>
+<p><s xml:id="m.j6.a1689.m05.s006" corresp="#o.j6.a1689.m05.s006">Le mardi des Rogations, 17, la procession se fit à la même heure et chez Mlle de Vertus, c'est-à-dire par en haut, chez Mme de Longueville, d'où l'on descendit par le degré neuf dans l'allée des groseilliers pour gagner Saint-Paulin et rentrer par ce jardin dans le cloître.</s></p>
+<p><s xml:id="m.j6.a1689.m05.s007" corresp="#o.j6.a1689.m05.s007">Le mercredi des Rogations, 18, la procession de Montigny arriva un quart d'heure avant six heures.</s>
+<s xml:id="m.j6.a1689.m05.s008" corresp="#o.j6.a1689.m05.s008">Après prime, nous fîmes notre procession.</s>
+<s xml:id="m.j6.a1689.m05.s009" corresp="#o.j6.a1689.m05.s009">On sortit du chœur par la porte d'en haut pour descendre au cloître, et du cloître dans la cour et dans le jardin, d'où l'on entra dans la solitude par la porte rouge.</s>
+<pb n="282r"/><s xml:id="m.j6.a1689.m05.s010" corresp="#o.j6.a1689.m05.s010">On tourna à droite vers les fraisiers, et on passa le pont près du glacis pour continuer son chemin tout le long de l'ormaie jusqu'à la porte à barreaux, par où l'on entra dans l'allée aux Crapauds, qu'on fit jusqu'au bout ; puis l'on tourna pour gagner la porte de Saint-Antoine, où l'on fit le tour qui est à droite pour prendre le chemin ordinaire et revenir par notre basse-cour.</s></p>
+<p><s xml:id="m.j6.a1689.m05.s011" corresp="#o.j6.a1689.m05.s011">Si la pluie ne nous avait point obligées d'abréger la procession du lundi, et que nous eussions pu aller à Saint-Antoine, nous aurions fait celle de ce jour, mercredi, de la manière que voici.</s>
+<s xml:id="m.j6.a1689.m05.s012" corresp="#o.j6.a1689.m05.s012">En arrivant dans le jardin, nous aurions tourné dans la petite allée du pignon du dortoir, et de celle-là dans l'autre, pour gagner la porte rouge de la solitude, par où nous serions entrées pour faire ensuite le tour que je viens de marquer, c'est-à-dire passer le pont du glacis, continuer l'allée de l'ormaie et, rentrant dans le jardin, faire l'allée aux Crapauds jusqu'à la porte rouge, où l'on aurait pris l'allée de traverse qui conduit droit à la porte du jardin, par où l'on serait revenu dans la cour.</s></p>
+<p><s xml:id="m.j6.a1689.m05.s013" corresp="#o.j6.a1689.m05.s013">Le jeudi 19, jour de l'Ascension, on prit le graduel nouveau.</s></p>
+<p><s xml:id="m.j6.a1689.m05.s014" corresp="#o.j6.a1689.m05.s014">Le mardi 31, la procession des confrères du Saint-[…] de Poissy vint entre midi et une heure en chantant un répons, et s'en retourna après avoir chanté le Regina, en chantant les litanies des saints.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

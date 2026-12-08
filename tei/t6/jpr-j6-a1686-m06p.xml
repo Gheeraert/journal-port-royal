@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1686.m06p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : s.d. [1686] : ordre du convoi et de l'enterrement des cœurs (fol. 248r–248v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1686.m06p">
+<pb n="248r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f539.item"/>
+<fw type="folio" place="top-right">248</fw>
+<head><s xml:id="o.j6.a1686.m06p.s001"><lb n="1"/>Conuoy &amp; Enterrement des coeurs</s></head>
+<p><s xml:id="o.j6.a1686.m06p.s002"><lb n="2"/>A la fin de Tierces toutes les Soeurs decendront des chaises pour se ranger en deux Choeurs proche de la grille qui sera ouuerte &amp; par laquelle on <del rend="strikethrough">reseruera</del> receura les coeurs que l'on mettra <supplied reason="reliure">s</supplied>ur vne credence.</s>
+<s xml:id="o.j6.a1686.m06p.s003">Apres le Conuoy on chantera <supplied reason="reliure">l</supplied>a Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign>.</s>
+<s xml:id="o.j6.a1686.m06p.s004">En suite de laquelle les <supplied reason="reliure">p</supplied>restres entreront pour l'enterrement.</s>
+<s xml:id="o.j6.a1686.m06p.s005">Aussi tost <supplied reason="reliure">q</supplied>ue les Chantres auront commencé le <foreign xml:lang="la" rend="underline">Libera</foreign> <supplied reason="reliure">l</supplied>es plus jeunes decendront des chaises pour <supplied reason="reliure">s</supplied>ortir par la porte d'en bas comme aux au<supplied reason="reliure">t</supplied>res enterremens, et elles iront se ranger dans le <supplied reason="reliure">b</supplied>as côté de la Vierge deuers la porte afin <supplied reason="reliure">q</supplied>ue les anciennes se trouuent proche de la fosse.</s>
+<s xml:id="o.j6.a1686.m06p.s006"><supplied reason="reliure">Le</supplied> premier Choeur doit estre <del rend="strikethrough">du côté</del> <add place="above">a la</add> droite <supplied reason="reliure">q</supplied>ui est le côté des fenestres &amp; le second du <supplied reason="reliure">cô</supplied>té des Chaises.</s>
+<s xml:id="o.j6.a1686.m06p.s007">C'est pourquoy il faut <supplied reason="reliure">ch</supplied>anger de Choeur en sortant de l'Eglise <choice><abbr>co(m)me</abbr><expan>comme</expan></choice> <supplied reason="reliure">a</supplied>ux processions.</s>
+<s xml:id="o.j6.a1686.m06p.s008">On <del rend="strikethrough">reuie</del> ne rentre point <supplied reason="reliure">d</supplied>ans le Choeur apres l'enterrement.</s>
+<pb n="248v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f540.item"/></p>
+<p><s xml:id="o.j6.a1686.m06p.s009"><lb n="1"/><add place="above">Si le temps qu'il fait dure il n'y a pas d'apparence Monsieur que vous</add></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1686.m06p">
+<pb n="248r"/>
+<head><s xml:id="m.j6.a1686.m06p.s001" corresp="#o.j6.a1686.m06p.s001">Convoi et enterrement des cœurs.</s></head>
+<p><s xml:id="m.j6.a1686.m06p.s002" corresp="#o.j6.a1686.m06p.s002">À la fin de tierce, toutes les sœurs descendront des chaises pour se ranger en deux chœurs près de la grille, qui sera ouverte, et par laquelle on recevra les cœurs, que l'on mettra sur une crédence.</s>
+<s xml:id="m.j6.a1686.m06p.s003" corresp="#o.j6.a1686.m06p.s003">Après le convoi, on chantera la messe de Requiem.</s>
+<s xml:id="m.j6.a1686.m06p.s004" corresp="#o.j6.a1686.m06p.s004">Ensuite les prêtres entreront pour l'enterrement.</s>
+<s xml:id="m.j6.a1686.m06p.s005" corresp="#o.j6.a1686.m06p.s005">Aussitôt que les chantres auront commencé le Libera, les plus jeunes descendront des chaises pour sortir par la porte d'en bas, comme aux autres enterrements, et elles iront se ranger dans le bas-côté de la Vierge, vers la porte, afin que les anciennes se trouvent près de la fosse.</s>
+<s xml:id="m.j6.a1686.m06p.s006" corresp="#o.j6.a1686.m06p.s006">Le premier chœur doit être à droite, qui est le côté des fenêtres, et le second du côté des chaises.</s>
+<s xml:id="m.j6.a1686.m06p.s007" corresp="#o.j6.a1686.m06p.s007">C'est pourquoi il faut changer de chœur en sortant de l'église, comme aux processions.</s>
+<s xml:id="m.j6.a1686.m06p.s008" corresp="#o.j6.a1686.m06p.s008">On ne rentre point dans le chœur après l'enterrement.</s>
+<pb n="248v"/></p>
+<p><s xml:id="m.j6.a1686.m06p.s009" corresp="#o.j6.a1686.m06p.s009">[Au verso, en travers, d'une autre main : « Si le temps qu'il fait dure, il n'y a pas d'apparence, Monsieur, que vous… »]</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1689.m01">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : janvier 1689 : agonie de la sœur Marie-Eugénie (fol. 279r–279r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1689.m01">
+<pb n="279r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f603.item"/>
+<fw type="head" place="top-right">1689. Janvier</fw>
+<fw type="folio" place="top-right">279</fw>
+<p><s xml:id="o.j6.a1689.m01.s001"><lb n="1"/><note place="margin">Le Mardy 25 Jour de la Conuersion de S. Paul <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite chanta la grande Messe</note></s></p>
+<p><s xml:id="o.j6.a1689.m01.s002"><lb n="2"/>Le Jeudy 27. Apres Laudes <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace donna les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Marie Eugenie qui n'estoit allictée que depuis le Mardy matin et que l'on ne croyoit <add place="above">d'abord</add> pas si mal Mais qui étoit <del rend="strikethrough">si</del> fort empirée depuis le soir &amp; auoit vne oppression et vn rasle qui faisoient craindre quelque surprise.</s>
+<s xml:id="o.j6.a1689.m01.s003"><lb n="3"/>Depuis ce jour son rasle continua toujours &amp; les saignées dont on luy fit deux vne le matin &amp; l'autre le soir au lieu de la soulager l'empiroient.</s>
+<s xml:id="o.j6.a1689.m01.s004">De sorte que le Medecin n'osoit luy faire aucun remede &amp; en effet ne luy en fit aucun jusqu'au Dimanche qu'a sa priere il luy donna vn peu de casse qui ne fit pas mal,</s>
+<s xml:id="o.j6.a1689.m01.s005">Mais n'eut nulle effet pour diminuer son oppression &amp; son rasle qui augmenta le soir aussi bien que ses inquietudes, qui deuinrent terribles &amp; luy faisoient souhaitter de se leuer pour diminuer <del rend="strikethrough">son</del> <add place="above"><unclear>l'incommodité du</unclear></add> rasle <add place="above"><unclear>qui montoit fort</unclear></add>.</s></p>
+<p><s xml:id="o.j6.a1689.m01.s006"><lb n="4"/>Sur les dix heures elle entra comme a l'agonie n'échauffant plus &amp; ayant la sueur sur le visage, <del rend="strikethrough">Vers Minuit</del> l'on appella <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marignier pour prier pour elle <del rend="strikethrough">&amp; vn quart</del> Vers Minuit la Communauté tournant tout a fait a la Mort quoy qu'elle eut encore vne liberté &amp; presence d'esprit toute entiere parlant et repondant a ce qu'on luy disoit <del rend="strikethrough">quoy</del> mais qu'auec plus de peine qu'auparauant.</s>
+<s xml:id="o.j6.a1689.m01.s007"><lb n="5"/>L'on fit les <choice><abbr>R.ons</abbr><expan>Recommandations</expan></choice> de l'ame pendant lesquelles et ne pouuant quasy</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1689.m01">
+<pb n="279r"/>
+<p><s xml:id="m.j6.a1689.m01.s001" corresp="#o.j6.a1689.m01.s001">[En marge : Le mardi 25, jour de la Conversion de saint Paul, M. L'Hermite chanta la grand-messe.]</s></p>
+<p><s xml:id="m.j6.a1689.m01.s002" corresp="#o.j6.a1689.m01.s002">Le jeudi 27, après laudes, M. Eustace donna les sacrements à ma sœur Marie-Eugénie, qui n'était alitée que depuis le mardi matin et qu'on ne croyait pas d'abord si mal, mais qui avait fort empiré depuis le soir, et avait une oppression et un râle qui faisaient craindre quelque surprise.</s>
+<s xml:id="m.j6.a1689.m01.s003" corresp="#o.j6.a1689.m01.s003">Depuis ce jour son râle continua toujours, et les saignées, dont on lui fit deux, l'une le matin et l'autre le soir, au lieu de la soulager l'empiraient.</s>
+<s xml:id="m.j6.a1689.m01.s004" corresp="#o.j6.a1689.m01.s004">De sorte que le médecin n'osait lui faire aucun remède, et en effet ne lui en fit aucun jusqu'au dimanche, où, à sa prière, il lui donna un peu de casse, qui ne fit pas de mal,</s>
+<s xml:id="m.j6.a1689.m01.s005" corresp="#o.j6.a1689.m01.s005">mais n'eut nul effet pour diminuer son oppression et son râle, qui augmenta le soir, aussi bien que ses inquiétudes, qui devinrent terribles et lui faisaient souhaiter de se lever pour diminuer l'incommodité [?] du râle, qui montait fort [?].</s></p>
+<p><s xml:id="m.j6.a1689.m01.s006" corresp="#o.j6.a1689.m01.s006">Sur les dix heures, elle entra comme en agonie, ne se réchauffant plus et ayant la sueur au visage ; on appela M. Marignier pour prier pour elle ; vers minuit, [elle se trouva] tournant tout à fait à la mort [sic : « la Communauté tournant »], quoiqu'elle eût encore une liberté et une présence d'esprit tout entières, parlant et répondant à ce qu'on lui disait, mais avec plus de peine qu'auparavant.</s>
+<s xml:id="m.j6.a1689.m01.s007" corresp="#o.j6.a1689.m01.s007">On fit les recommandations de l'âme, pendant lesquelles, et ne pouvant quasi […] [la suite manque].</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

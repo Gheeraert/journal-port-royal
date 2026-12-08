@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1681.m07">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : juillet 1681 (fol. 124v–125v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1681.m07">
+<pb n="124v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f288.item"/>
+<fw type="head" place="top-right">1681</fw>
+<head><s xml:id="o.j6.a1681.m07.s001"><lb n="1"/>Juillet</s></head>
+<p><s xml:id="o.j6.a1681.m07.s002"><lb n="2"/>Le Jeudy 3.e Nostre Mere fit assembler la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> tant pour parler sur nostre reunion dont on faisoit la Memoire ce jour <supplied reason="reliure">la</supplied> que pour apprendre aux Soeurs le don que nous a fait <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> l'Euesque de Castorie de plusieurs <choice><abbr>S.tes</abbr><expan>Saintes</expan></choice> Reliques de son Dioce<supplied reason="reliure">se</supplied> tres auerées qu'il a luy mesme tirées de leurs chasses</s>
+<s xml:id="o.j6.a1681.m07.s003">Entre le<supplied reason="reliure">s</supplied>quelles il y en a de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Boniface dont la feste se celebre en ce pays la le <unclear>5.</unclear> de ce Mois.</s>
+<s xml:id="o.j6.a1681.m07.s004">Apres cette Assemblée on fut au Choeur reuerer les vn<supplied reason="reliure">es</supplied> apres les autres ces <choice><abbr>S.tes</abbr><expan>Saintes</expan></choice> Reliques durant que l'on chantoit les hymnes des Martyrs</s></p>
+<p><s xml:id="o.j6.a1681.m07.s005"><lb n="3"/>Le Dimanche 6.e du Mois jour de la Dedicace vn prestre de la parroisse de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jacques nommé <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <gap reason="illisible"/> lequel on au<supplied reason="reliure">oit</supplied> esté querir exprés la veille chanta la Messe, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite Dia<supplied reason="reliure">cre</supplied> et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Januier Sousdiacre</s></p>
+<p><s xml:id="o.j6.a1681.m07.s006"><lb n="4"/>Le Mardy 15.e l'on chanta vne Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> pour vn Ecclesiastique nommé <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Enfant qui nous a laissé par testament la somme de 70.<choice><abbr>tt</abbr><expan>liures</expan></choice></s></p>
+<p><s xml:id="o.j6.a1681.m07.s007"><lb n="5"/>Le Vendredy <unclear>25</unclear>.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist entra pour faire la visite de la Maison.</s>
+<s xml:id="o.j6.a1681.m07.s008">Il auoit acheué la veille le scrutin qu'il auoit esté obligé d'interrompre depuis plus de deux Mois q<supplied reason="reliure">u'il</supplied>
+<pb n="125r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f289.item"/><fw type="head" place="top-right">1681. Juillet</fw><fw type="folio" place="top-right">125</fw><lb n="1"/>estoit malade.</s>
+<s xml:id="o.j6.a1681.m07.s009">Ce fut apres None qu'il entra et on le receut selon la coutume.</s>
+<s xml:id="o.j6.a1681.m07.s010">Il alla en suite visiter la closture et quelques <del rend="strikethrough">lieux</del> de la Maison ne pouuant aller par tout a cause de sa foiblesse</s></p>
+<p><s xml:id="o.j6.a1681.m07.s011"><lb n="2"/><note place="margin"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite l'accompagna par tout.</note></s></p>
+<p><s xml:id="o.j6.a1681.m07.s012"><lb n="3"/>Le Samedy 26.e Il tint le Chapitre pour terminer sa visite</s>
+<s xml:id="o.j6.a1681.m07.s013">Il parla vne grande heure, et temoigna beaucoup de satisfaction de la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> et n'auoir pas besoin d'ajouter de nouueaux reglemens aux precedens ny mesme de faire selon la coutume vne carte de visite tout estant compris dans sa derniere de l'année 1677.</s>
+<s xml:id="o.j6.a1681.m07.s014">En effet il n'en lut point et il n'en auoit point fait.</s>
+<s xml:id="o.j6.a1681.m07.s015"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite ne se trouua point a ce <choice><abbr>Chap.</abbr><expan>Chapitre</expan></choice></s></p>
+<p><s xml:id="o.j6.a1681.m07.s016"><lb n="4"/>Le Mecredy 30. Nostre Mere ecriuit a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Morange la lettre qui suit pour le prier de prendre jour pour venir assister a nostre Election dont le temps expiroit le Dimanche suiuant.</s>
+<s xml:id="o.j6.a1681.m07.s017">Elle l'adressa a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Montguibert nostre Sacristin qui estoit a Paris depuis deux jours et qui deuoit la porter luy mesme a l'Archeuesché</s></p>
+<p><s xml:id="o.j6.a1681.m07.s018"><lb n="5"/>Monsieur.</s></p>
+<p><s xml:id="o.j6.a1681.m07.s019"><lb n="6"/>Nous voicy au temps de faire nostre Election d'vne Abbesse, ce triennal finit Dimanche prochain.</s>
+<s xml:id="o.j6.a1681.m07.s020">C'est pourquoy nous vous supplions de vous menager aupres de <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> le temps de vous transporter icy pour assister a cette action.</s>
+<s xml:id="o.j6.a1681.m07.s021"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Grenet y est encore et n'en a bougé depuis Pasques ayant donné vne partie de ce temps aux fonctions de sa visite, et y ayant esté arresté de plus par vne maladie dont il n'est pas encore bien retably.</s>
+<s xml:id="o.j6.a1681.m07.s022">Il pense neantmoins a s'en retourner a Paris quand l'Election sera faite.</s>
+<s xml:id="o.j6.a1681.m07.s023">Nous n'en scaurions fixer le jour que vous ne nous fassiez la grace de nous mander celuy que vous pourrez venir ou enuoyer quelqu'vn en vostre place.</s>
+<s xml:id="o.j6.a1681.m07.s024">Nous vous supplions seulement que ce soit le plustost qu'il se pourra et des Dimanche mesme si vous le pouuiez ou au plus tard Mecredy.</s>
+<s xml:id="o.j6.a1681.m07.s025">Nous donnons ordre que vous ayez vn Carosse pour partir au jour et a l'heure que vous marquerez a la personne
+<pb n="125v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f290.item"/><fw type="head" place="top-right">1681. Aoust</fw><lb n="1"/>qui vous doit rendre cette lettre, et qui en attendra <add place="above">ou ira</add> receuoir la reponce selon que vous luy direz.</s>
+<s xml:id="o.j6.a1681.m07.s026">Je croy que vous scauez bien Monsieur que cette action se doit faire le mati<supplied reason="reliure">n</supplied> apres la Messe.</s>
+<s xml:id="o.j6.a1681.m07.s027">C'est pourquoy vous pourriez ne partir que le soir pour venir coucher icy, et vous seriez encore de bon<supplied reason="reliure">ne</supplied> heure a Paris le lendemain.</s>
+<s xml:id="o.j6.a1681.m07.s028">Nous vous seront fort obligées Monsieur si vous voulez bien faire en sorte qu'il n'y ait poin<supplied reason="reliure">t</supplied> de retardement, et si vous nous obtenez la benediction de <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> que nous luy demandons auec beaucoup de respect par vostre entremise.</s>
+<s xml:id="o.j6.a1681.m07.s029"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Grenet deuant bientost luy aller rendre conte de l'estat de cette Maison je me contente de vous supplier Monsieur de l'assurer de nostre parfaitte obeissance</s>
+<s xml:id="o.j6.a1681.m07.s030">Je vous assureray aussy que je suis tres sincerement</s></p>
+<p><s xml:id="o.j6.a1681.m07.s031"><lb n="2"/>Monsieur</s></p>
+<p><s xml:id="o.j6.a1681.m07.s032"><lb n="3"/>Vostre tres humble et obeissante Seruante Soeur Angelique de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jean Abbesse</s></p>
+<p><s xml:id="o.j6.a1681.m07.s033"><lb n="4"/>le 30. Juillet 1681.</s></p>
+<p><s xml:id="o.j6.a1681.m07.s034"><lb n="5"/>Nostre Mere ecriuit a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Sacristin en luy enuoyant cette lettre.</s>
+<s xml:id="o.j6.a1681.m07.s035">Il luy fit reponce le lendemain Jeudy 31.e qu'il ne manqueroit pas de faire ce qu'elle luy ordonnoit des cinq heures au matin du jour suiuant qui estoit le Vendredy 1.er d'A<supplied reason="reliure">oust</supplied></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1681.m07">
+<pb n="124v"/>
+<head><s xml:id="m.j6.a1681.m07.s001" corresp="#o.j6.a1681.m07.s001">Juillet.</s></head>
+<p><s xml:id="m.j6.a1681.m07.s002" corresp="#o.j6.a1681.m07.s002">Le jeudi 3, notre Mère fit assembler la communauté, tant pour parler de notre réunion, dont on faisait mémoire ce jour-là, que pour apprendre aux sœurs le don que nous a fait Mgr l'évêque de Castorie de plusieurs saintes reliques de son diocèse, très avérées, qu'il a lui-même tirées de leurs châsses.</s>
+<s xml:id="m.j6.a1681.m07.s003" corresp="#o.j6.a1681.m07.s003">Parmi elles, il y en a de saint Boniface, dont la fête se célèbre en ce pays-là le 5 [?] de ce mois.</s>
+<s xml:id="m.j6.a1681.m07.s004" corresp="#o.j6.a1681.m07.s004">Après cette assemblée, on alla au chœur vénérer l'une après l'autre ces saintes reliques, pendant qu'on chantait les hymnes des martyrs.</s></p>
+<p><s xml:id="m.j6.a1681.m07.s005" corresp="#o.j6.a1681.m07.s005">Le dimanche 6 du mois, jour de la Dédicace, un prêtre de la paroisse Saint-Jacques nommé M. […], qu'on avait été chercher exprès la veille, chanta la messe ; M. L'Hermite fut diacre et M. Janvier sous-diacre.</s></p>
+<p><s xml:id="m.j6.a1681.m07.s006" corresp="#o.j6.a1681.m07.s006">Le mardi 15, on chanta une messe de Requiem pour un ecclésiastique nommé M. L'Enfant, qui nous a laissé par testament la somme de 70 livres.</s></p>
+<p><s xml:id="m.j6.a1681.m07.s007" corresp="#o.j6.a1681.m07.s007">Le vendredi 25, M. de Saint-Benoist entra pour faire la visite de la maison.</s>
+<pb n="125r"/><s xml:id="m.j6.a1681.m07.s008" corresp="#o.j6.a1681.m07.s008">Il avait achevé la veille le scrutin, qu'il avait été obligé d'interrompre depuis plus de deux mois qu'il était malade.</s>
+<s xml:id="m.j6.a1681.m07.s009" corresp="#o.j6.a1681.m07.s009">Ce fut après none qu'il entra, et on le reçut selon la coutume.</s>
+<s xml:id="m.j6.a1681.m07.s010" corresp="#o.j6.a1681.m07.s010">Il alla ensuite visiter la clôture et quelques endroits de la maison, ne pouvant aller partout à cause de sa faiblesse.</s></p>
+<p><s xml:id="m.j6.a1681.m07.s011" corresp="#o.j6.a1681.m07.s011">[En marge : M. L'Hermite l'accompagna partout.]</s></p>
+<p><s xml:id="m.j6.a1681.m07.s012" corresp="#o.j6.a1681.m07.s012">Le samedi 26, il tint le chapitre pour terminer sa visite.</s>
+<s xml:id="m.j6.a1681.m07.s013" corresp="#o.j6.a1681.m07.s013">Il parla une grande heure, témoigna beaucoup de satisfaction de la communauté, et dit n'avoir pas besoin d'ajouter de nouveaux règlements aux précédents, ni même de faire selon la coutume une carte de visite, tout étant compris dans sa dernière, de l'année 1677.</s>
+<s xml:id="m.j6.a1681.m07.s014" corresp="#o.j6.a1681.m07.s014">En effet, il n'en lut point et n'en avait point fait.</s>
+<s xml:id="m.j6.a1681.m07.s015" corresp="#o.j6.a1681.m07.s015">M. L'Hermite ne se trouva point à ce chapitre.</s></p>
+<p><s xml:id="m.j6.a1681.m07.s016" corresp="#o.j6.a1681.m07.s016">Le mercredi 30, notre Mère écrivit à M. Morange la lettre qui suit, pour le prier de prendre jour pour venir assister à notre élection, dont le terme expirait le dimanche suivant.</s>
+<s xml:id="m.j6.a1681.m07.s017" corresp="#o.j6.a1681.m07.s017">Elle l'adressa à M. Montguibert, notre sacristain, qui était à Paris depuis deux jours et qui devait la porter lui-même à l'archevêché.</s></p>
+<p><s xml:id="m.j6.a1681.m07.s018" corresp="#o.j6.a1681.m07.s018">« Monsieur,</s></p>
+<p><s xml:id="m.j6.a1681.m07.s019" corresp="#o.j6.a1681.m07.s019">Nous voici au temps de faire notre élection d'une abbesse : ce triennat finit dimanche prochain.</s>
+<s xml:id="m.j6.a1681.m07.s020" corresp="#o.j6.a1681.m07.s020">C'est pourquoi nous vous supplions de vous ménager auprès de Mgr l'Archevêque le temps de vous transporter ici pour assister à cette action.</s>
+<s xml:id="m.j6.a1681.m07.s021" corresp="#o.j6.a1681.m07.s021">M. Grenet y est encore et n'en a pas bougé depuis Pâques, ayant donné une partie de ce temps aux fonctions de sa visite, et y ayant de plus été retenu par une maladie dont il n'est pas encore bien rétabli.</s>
+<s xml:id="m.j6.a1681.m07.s022" corresp="#o.j6.a1681.m07.s022">Il pense néanmoins à s'en retourner à Paris quand l'élection sera faite.</s>
+<s xml:id="m.j6.a1681.m07.s023" corresp="#o.j6.a1681.m07.s023">Nous ne saurions en fixer le jour sans que vous nous fassiez la grâce de nous faire savoir celui où vous pourrez venir, ou envoyer quelqu'un à votre place.</s>
+<s xml:id="m.j6.a1681.m07.s024" corresp="#o.j6.a1681.m07.s024">Nous vous supplions seulement que ce soit le plus tôt possible, dès dimanche même si vous le pouviez, ou au plus tard mercredi.</s>
+<pb n="125v"/><s xml:id="m.j6.a1681.m07.s025" corresp="#o.j6.a1681.m07.s025">Nous donnons ordre que vous ayez un carrosse pour partir au jour et à l'heure que vous marquerez à la personne qui doit vous remettre cette lettre, et qui attendra la réponse, ou ira la chercher, selon ce que vous lui direz.</s>
+<s xml:id="m.j6.a1681.m07.s026" corresp="#o.j6.a1681.m07.s026">Je crois que vous savez bien, Monsieur, que cette action doit se faire le matin, après la messe.</s>
+<s xml:id="m.j6.a1681.m07.s027" corresp="#o.j6.a1681.m07.s027">C'est pourquoi vous pourriez ne partir que le soir pour venir coucher ici, et vous seriez encore de bonne heure à Paris le lendemain.</s>
+<s xml:id="m.j6.a1681.m07.s028" corresp="#o.j6.a1681.m07.s028">Nous vous serons fort obligées, Monsieur, si vous voulez bien faire en sorte qu'il n'y ait point de retard, et si vous nous obtenez la bénédiction de Monseigneur, que nous lui demandons avec beaucoup de respect par votre entremise.</s>
+<s xml:id="m.j6.a1681.m07.s029" corresp="#o.j6.a1681.m07.s029">M. Grenet devant bientôt aller lui rendre compte de l'état de cette maison, je me contente de vous supplier, Monsieur, de l'assurer de notre parfaite obéissance.</s>
+<s xml:id="m.j6.a1681.m07.s030" corresp="#o.j6.a1681.m07.s030">Je vous assurerai aussi que je suis très sincèrement,</s></p>
+<p><s xml:id="m.j6.a1681.m07.s031" corresp="#o.j6.a1681.m07.s031">Monsieur,</s></p>
+<p><s xml:id="m.j6.a1681.m07.s032" corresp="#o.j6.a1681.m07.s032">votre très humble et obéissante servante, sœur Angélique de Saint-Jean, abbesse.</s></p>
+<p><s xml:id="m.j6.a1681.m07.s033" corresp="#o.j6.a1681.m07.s033">Le 30 juillet 1681. »</s></p>
+<p><s xml:id="m.j6.a1681.m07.s034" corresp="#o.j6.a1681.m07.s034">Notre Mère écrivit à M. le sacristain en lui envoyant cette lettre.</s>
+<s xml:id="m.j6.a1681.m07.s035" corresp="#o.j6.a1681.m07.s035">Il lui répondit le lendemain, jeudi 31, qu'il ne manquerait pas de faire ce qu'elle lui ordonnait dès cinq heures du matin le jour suivant, qui était le vendredi 1er août.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

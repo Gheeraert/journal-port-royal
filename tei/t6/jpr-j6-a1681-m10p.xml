@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1681.m10p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : octobre 1681 : brouillon de lettre de l'abbesse à l'archevêque ; lettres de M. Le Tourneux (11 oct.) et du duc de Roannez (18 oct.) (fol. 140r–144v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1681.m10p">
+<pb n="140r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f319.item"/>
+<fw type="head" place="top-right">Oct. 81.</fw>
+<fw type="folio" place="top-right">140</fw>
+<p><s xml:id="o.j6.a1681.m10p.s001"><lb n="1"/><choice><abbr>M.</abbr><expan>Monseigneur</expan></choice></s></p>
+<p><s xml:id="o.j6.a1681.m10p.s002"><lb n="2"/>Ce n'est qu'auec peine que j'ose prendre la liberté de vous importuner dans la foule de vos grandes occupations, Mais des enfans qui manquent de pain n'en scauroient demander qu'a leur Pere, le retardement mesme nous paroist bien long &amp; c'est de peur de le prolonger que j'ay creu <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> estre obligée de me donner l'honneur de vous mander <del rend="strikethrough">que je croy pense</del> qu'il seroit <add place="above">peut estre</add> inutile <add place="above">presentement</add> que vous prissiez la peine de vous informer dauantage touchant les <del rend="strikethrough">per</del> trois personnes que je m'estois donné l'honneur de vous proposer, Car ayant appris par Monsieur le Duc de Roüannez que vous <del rend="strikethrough">nous</del> ne nous accorderez pas <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Beaupuis, &amp; estant arriué que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Burlugay est venu voir sa soeur ces jours cy qui n'est point du tout entré dans la proposition que nous auions faitte de luy sans sa participation ces deux estant excluds, nous trouuons vne autre raison d'exclusion pour <add place="above"><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Eust. qui est</add> le troisieme <del rend="strikethrough">qui est <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace</del> n'ayant sceu que depuis fort peu qu'il est <del rend="strikethrough">trop</del> <add place="above">beaucoup plus</add> jeune <del rend="strikethrough">pour cet employ</del> que nous ne pensions</s>
+<s xml:id="o.j6.a1681.m10p.s003">Ainsy Monseigneur nous esprouuons <del rend="strikethrough">tout</del>
+<pb n="140v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f320.item"/><lb n="1"/>de nouueau la difficulté qu'il y a de reparer nos pertes.</s>
+<s xml:id="o.j6.a1681.m10p.s004">Vous le pourriez facil<supplied reason="reliure">ement</supplied> <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> &amp; <del rend="strikethrough">quand</del> <add place="above">si</add> vous <del rend="strikethrough">ne</del> nous rendiez <add place="above">seulement</add> <del rend="strikethrough">que</del> la quatriesme partie de ce que nous auons eu dans nostre abondance nous nous estimerions <del rend="strikethrough">presentement</del> fort riches,</s>
+<s xml:id="o.j6.a1681.m10p.s005">Dieu a ses moyens <del rend="strikethrough">&amp; il peut vous le mettre</del> &amp; nous attendons sa misericorde &amp; celle qu'il luy plaira de vous inspirer pour nous.</s>
+<s xml:id="o.j6.a1681.m10p.s006">Cependant <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> n'oseray je point vous proposer vne personne qui a l'honneur d'estre connu de vous &amp; qui a receu des marques de vostre approbation ayant trauaillé sous vos ordres au nouueau Breuiaire</s>
+<s xml:id="o.j6.a1681.m10p.s007">Je parle de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> le Tourneux.</s>
+<s xml:id="o.j6.a1681.m10p.s008">Je scay Monseigneur que vous auez fait quelque petite plainte de luy Mais je me tiens si asseurée de vostre bonté que s'il <del rend="strikethrough">vous</del> <add place="above">auoit eu l'honneur de vous</add> <del rend="strikethrough">auoit</del> eclaircy de la verité &amp; des circonstances, vous pardonneriez asseurement &amp; a luy &amp; a nous vne faute <add place="above">si excusable</add> d'ignorance &amp; qui est plustost vn effet de respect pour vos ordres qu'vne marque que nous
+<pb n="141r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f321.item"/><fw type="folio" place="top-right">141</fw><lb n="1"/>ne voulions pas nous y soumettre.</s>
+<s xml:id="o.j6.a1681.m10p.s009">Je ne connois personne qui fut plus disposé que luy a vous rendre Monseigneur tout ce qu'il vous deuroit de dependance &amp; de soumission s'il estoit dans cet employ &amp; a entretenir parmy nous cette disposition qui y est toute entiere.</s>
+<s xml:id="o.j6.a1681.m10p.s010">Et d'ailleurs a ce que nous <del rend="strikethrough">a scau</del> <add place="above">auons reconnu</add> de sa conduitte <del rend="strikethrough">dans</del> <add place="above">par ses entretiens</add> nous paroist <del rend="strikethrough">fort</del> <add place="above">tres</add> propre a affermir la charité &amp; la pieté dans vne Communauté Religieuse.</s>
+<s xml:id="o.j6.a1681.m10p.s011">Il y a <del rend="strikethrough">encore</del> vn autre Ecclesiastique dont nous auons ouy dire beaucoup de bien qui a esté employé dans les missions du Diocese de Chaalons &amp; qui <del rend="strikethrough">en</del> a presentement vne <add place="above">petite</add> chanoinie en Bourgogne je ne scay pas precisement en quelle Eglise.</s>
+<s xml:id="o.j6.a1681.m10p.s012">Il s'appelle <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Treuué.</s>
+<s xml:id="o.j6.a1681.m10p.s013">Nous ne le connoissons point par nous mesme Mais le temoignage vnanime de plusieurs personnes qui <del rend="strikethrough">conn</del> l'ont veu agir &amp; qui assurent qu'il a beaucoup de sagesse &amp; de pieté nous fait croire qu'il rempliroit vtilement cette place</s>
+<s xml:id="o.j6.a1681.m10p.s014">S'il vous <add place="above">plaisoit</add> <del rend="strikethrough"><unclear>voulez</unclear></del> bien <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> nous accorder la grace de l'y establir &amp; de luy donner vostre benediction</s>
+<s xml:id="o.j6.a1681.m10p.s015"><add place="above">Je vous la demande aussy tres humblement &amp; la permis. de me dire</add></s>
+<pb n="141v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f322.item"/><pb n="142r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f323.item"/><fw type="folio" place="top-right">142</fw></p>
+<p><s xml:id="o.j6.a1681.m10p.s016"><lb n="1"/>Ma Reuerende Mere</s></p>
+<p><s xml:id="o.j6.a1681.m10p.s017"><lb n="2"/>J'ay veu ce matin Monseigneur l'Archeuesque qui m'a permis de vous aller voir a la prochaine feste, et si quelques vnes de vos soeurs ont besoin de mon secours, de le leur rendre.</s>
+<s xml:id="o.j6.a1681.m10p.s018">C'est a vous a voir si je vous puis estre vtile.</s>
+<s xml:id="o.j6.a1681.m10p.s019">Selon <choice><abbr>q.</abbr><expan>que</expan></choice> vous me le manderez, je partiray, si vne maladie a la veille de laquelle il me semble <choice><abbr>q.</abbr><expan>que</expan></choice> je me sens, ne m'en empesche.</s>
+<s xml:id="o.j6.a1681.m10p.s020">Je me recommande cependant a vos prieres, et a celles de vostre maison, et en vous assurant <choice><abbr>q.</abbr><expan>que</expan></choice> <choice><abbr>Monsg.r</abbr><expan>Monseigneur</expan></choice> l'<choice><abbr>Arche.</abbr><expan>Archeuesque</expan></choice> m'a parlé auec bien de la bonté de vostre monastere, je vous asseureray aussi que je suis auec respect</s></p>
+<p><s xml:id="o.j6.a1681.m10p.s021"><lb n="3"/>Ma tres Reuerende Mere</s></p>
+<p><s xml:id="o.j6.a1681.m10p.s022"><lb n="4"/>Vostre tres humble et tres obeissant <choice><abbr>seru.r</abbr><expan>seruiteur</expan></choice> Le Tourneux</s></p>
+<p><s xml:id="o.j6.a1681.m10p.s023"><lb n="5"/>11 octobre 81.</s>
+<pb n="142v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f324.item"/><pb n="143r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f325.item"/><fw type="folio" place="top-right">143</fw><pb n="143v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f326.item"/></p>
+<p><s xml:id="o.j6.a1681.m10p.s024"><lb n="1"/>A la tres Reuerende mere</s></p>
+<p><s xml:id="o.j6.a1681.m10p.s025"><lb n="2"/>La tres Reuerende mere Abbesse A Port royal des Champs</s>
+<pb n="144r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f327.item"/><fw type="head" place="top-right">M. le Duc de Roannais a la Mere abbesse sur le sujet de M. le Tourneux.</fw><lb n="1"/><fw type="head" place="top-right"><unclear>18</unclear> Octobre 81.</fw>
+<fw type="folio" place="top-right">144</fw></p>
+<p><s xml:id="o.j6.a1681.m10p.s026"><lb n="2"/>J'ay veu ce matin <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>arch.</abbr><expan>archeuesque</expan></choice> que j'ay remercié de vostre part <choice><abbr>ma R. M.</abbr><expan>ma Reuerende Mere</expan></choice> &amp; qui m'a dit qu'il falloit voir comment vous vous accommoderiez de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> le Tourneux.</s>
+<s xml:id="o.j6.a1681.m10p.s027">ainsy il y a grande aparance qu'il vous le laissera.</s>
+<s xml:id="o.j6.a1681.m10p.s028">Je l'ay entretenu de plusieurs choses qui regardent vostre maison sur quoy il m'a paru dans de fort bonnes dispositions.</s>
+<s xml:id="o.j6.a1681.m10p.s029">Je ne say si vous luy auez ecrit, mais je croy qu'il seroit trop tard presentement &amp; qu'il sera mieux de le faire quand <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> le Tourneux reuiendra.</s>
+<s xml:id="o.j6.a1681.m10p.s030">Je tacheray de me donner bien tost l'honneur de vous voir &amp; vous en diray dauantage.</s>
+<s xml:id="o.j6.a1681.m10p.s031">En attendant trouuez bon que je me pleigne de la maniere dont vous m'ecriuez &amp; que je vous supplie de la changer.</s>
+<s xml:id="o.j6.a1681.m10p.s032">Elle ne me conuient en aucune facon &amp; encore moins estant au point que je le suis <choice><abbr>M. R. M.</abbr><expan>ma Reuerende Mere</expan></choice> vostre tres humble &amp; tres obeissant seruiteur</s>
+<gap reason="illisible"/>
+<pb n="144v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f328.item"/></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1681.m10p">
+<pb n="140r"/>
+<p><s xml:id="m.j6.a1681.m10p.s001" corresp="#o.j6.a1681.m10p.s001">Monseigneur,</s></p>
+<p><s xml:id="m.j6.a1681.m10p.s002" corresp="#o.j6.a1681.m10p.s002">Ce n'est qu'avec peine que j'ose prendre la liberté de vous importuner au milieu de vos grandes occupations ; mais des enfants qui manquent de pain ne sauraient en demander qu'à leur père, et le retard même nous paraît bien long ; c'est de peur de le prolonger que j'ai cru, Monseigneur, être obligée de me donner l'honneur de vous faire savoir qu'il serait peut-être inutile à présent que vous preniez la peine de vous informer davantage au sujet des trois personnes que je m'étais donné l'honneur de vous proposer : car ayant appris par M. le duc de Roannez que vous ne nous accorderiez pas M. de Beaupuis, et M. Burlugay, venu voir sa sœur ces jours-ci, n'étant nullement entré dans la proposition que nous avions faite de lui sans l'en avertir, ces deux-là se trouvant exclus, nous trouvons une autre raison d'exclusion pour M. Eustace, qui est le troisième, puisque nous n'avons appris que depuis très peu de temps qu'il est beaucoup plus jeune que nous ne pensions.</s>
+<pb n="140v"/><s xml:id="m.j6.a1681.m10p.s003" corresp="#o.j6.a1681.m10p.s003">Ainsi, Monseigneur, nous éprouvons de nouveau la difficulté qu'il y a à réparer nos pertes.</s>
+<s xml:id="m.j6.a1681.m10p.s004" corresp="#o.j6.a1681.m10p.s004">Vous le pourriez facilement, Monseigneur, et si vous nous rendiez seulement la quatrième partie de ce que nous avons eu dans notre abondance, nous nous estimerions fort riches.</s>
+<s xml:id="m.j6.a1681.m10p.s005" corresp="#o.j6.a1681.m10p.s005">Dieu a ses moyens, et nous attendons sa miséricorde, et celle qu'il lui plaira de vous inspirer pour nous.</s>
+<s xml:id="m.j6.a1681.m10p.s006" corresp="#o.j6.a1681.m10p.s006">Cependant, Monseigneur, n'oserai-je point vous proposer une personne qui a l'honneur d'être connue de vous, et qui a reçu des marques de votre approbation, ayant travaillé sous vos ordres au nouveau bréviaire ?</s>
+<s xml:id="m.j6.a1681.m10p.s007" corresp="#o.j6.a1681.m10p.s007">Je parle de M. Le Tourneux.</s>
+<pb n="141r"/><s xml:id="m.j6.a1681.m10p.s008" corresp="#o.j6.a1681.m10p.s008">Je sais, Monseigneur, que vous vous êtes quelque peu plaint de lui ; mais je suis si assurée de votre bonté que, s'il avait eu l'honneur de vous éclairer sur la vérité et sur les circonstances, vous pardonneriez assurément, à lui comme à nous, une faute si excusable, d'ignorance, et qui est plutôt un effet de respect pour vos ordres qu'une marque que nous ne voulions pas nous y soumettre.</s>
+<s xml:id="m.j6.a1681.m10p.s009" corresp="#o.j6.a1681.m10p.s009">Je ne connais personne qui soit plus disposé que lui à vous rendre, Monseigneur, tout ce qu'il vous devrait de dépendance et de soumission s'il était dans cet emploi, et à entretenir parmi nous cette disposition, qui y est tout entière.</s>
+<s xml:id="m.j6.a1681.m10p.s010" corresp="#o.j6.a1681.m10p.s010">Et d'ailleurs, d'après ce que nous avons reconnu de sa conduite par ses entretiens, il nous paraît très propre à affermir la charité et la piété dans une communauté religieuse.</s>
+<s xml:id="m.j6.a1681.m10p.s011" corresp="#o.j6.a1681.m10p.s011">Il y a un autre ecclésiastique dont nous avons entendu dire beaucoup de bien, qui a été employé dans les missions du diocèse de Châlons et qui a présentement un petit canonicat en Bourgogne, je ne sais pas précisément dans quelle église.</s>
+<s xml:id="m.j6.a1681.m10p.s012" corresp="#o.j6.a1681.m10p.s012">Il s'appelle M. Tréuvé.</s>
+<s xml:id="m.j6.a1681.m10p.s013" corresp="#o.j6.a1681.m10p.s013">Nous ne le connaissons pas par nous-mêmes, mais le témoignage unanime de plusieurs personnes qui l'ont vu agir, et qui assurent qu'il a beaucoup de sagesse et de piété, nous fait croire qu'il remplirait utilement cette place.</s>
+<s xml:id="m.j6.a1681.m10p.s014" corresp="#o.j6.a1681.m10p.s014">S'il vous plaisait, Monseigneur, de nous accorder la grâce de l'y établir et de lui donner votre bénédiction…</s>
+<s xml:id="m.j6.a1681.m10p.s015" corresp="#o.j6.a1681.m10p.s015">[Ajout :] Je vous la demande aussi très humblement, ainsi que la permission de me dire…</s>
+<pb n="141v"/>
+<pb n="142r"/></p>
+<p><s xml:id="m.j6.a1681.m10p.s016" corresp="#o.j6.a1681.m10p.s016">Ma Révérende Mère,</s></p>
+<p><s xml:id="m.j6.a1681.m10p.s017" corresp="#o.j6.a1681.m10p.s017">J'ai vu ce matin Monseigneur l'Archevêque, qui m'a permis d'aller vous voir à la prochaine fête, et, si quelques-unes de vos sœurs ont besoin de mon secours, de le leur rendre.</s>
+<s xml:id="m.j6.a1681.m10p.s018" corresp="#o.j6.a1681.m10p.s018">C'est à vous de voir si je puis vous être utile.</s>
+<s xml:id="m.j6.a1681.m10p.s019" corresp="#o.j6.a1681.m10p.s019">Selon ce que vous me ferez savoir, je partirai, si une maladie dont il me semble que je suis à la veille ne m'en empêche.</s>
+<s xml:id="m.j6.a1681.m10p.s020" corresp="#o.j6.a1681.m10p.s020">Je me recommande cependant à vos prières et à celles de votre maison ; et en vous assurant que Monseigneur l'Archevêque m'a parlé de votre monastère avec beaucoup de bonté, je vous assurerai aussi que je suis avec respect,</s></p>
+<p><s xml:id="m.j6.a1681.m10p.s021" corresp="#o.j6.a1681.m10p.s021">Ma très Révérende Mère,</s></p>
+<p><s xml:id="m.j6.a1681.m10p.s022" corresp="#o.j6.a1681.m10p.s022">votre très humble et très obéissant serviteur, Le Tourneux.</s></p>
+<p><s xml:id="m.j6.a1681.m10p.s023" corresp="#o.j6.a1681.m10p.s023">11 octobre 1681.</s>
+<pb n="142v"/>
+<pb n="143r"/>
+<pb n="143v"/></p>
+<p><s xml:id="m.j6.a1681.m10p.s024" corresp="#o.j6.a1681.m10p.s024">À la très Révérende Mère,</s></p>
+<p><s xml:id="m.j6.a1681.m10p.s025" corresp="#o.j6.a1681.m10p.s025">la très Révérende Mère abbesse, à Port-Royal-des-Champs.</s>
+<pb n="144r"/></p>
+<p><s xml:id="m.j6.a1681.m10p.s026" corresp="#o.j6.a1681.m10p.s026">J'ai vu ce matin M. l'Archevêque, que j'ai remercié de votre part, ma Révérende Mère, et qui m'a dit qu'il fallait voir comment vous vous accommoderiez de M. Le Tourneux.</s>
+<s xml:id="m.j6.a1681.m10p.s027" corresp="#o.j6.a1681.m10p.s027">Ainsi il y a grande apparence qu'il vous le laissera.</s>
+<s xml:id="m.j6.a1681.m10p.s028" corresp="#o.j6.a1681.m10p.s028">Je l'ai entretenu de plusieurs choses qui regardent votre maison, sur quoi il m'a paru dans de fort bonnes dispositions.</s>
+<s xml:id="m.j6.a1681.m10p.s029" corresp="#o.j6.a1681.m10p.s029">Je ne sais si vous lui avez écrit, mais je crois qu'il serait trop tard à présent, et qu'il vaudra mieux le faire quand M. Le Tourneux reviendra.</s>
+<s xml:id="m.j6.a1681.m10p.s030" corresp="#o.j6.a1681.m10p.s030">Je tâcherai de me donner bientôt l'honneur de vous voir, et vous en dirai davantage.</s>
+<s xml:id="m.j6.a1681.m10p.s031" corresp="#o.j6.a1681.m10p.s031">En attendant, trouvez bon que je me plaigne de la manière dont vous m'écrivez, et que je vous supplie de la changer.</s>
+<s xml:id="m.j6.a1681.m10p.s032" corresp="#o.j6.a1681.m10p.s032">Elle ne me convient en aucune façon, et encore moins étant au point où je le suis, ma Révérende Mère, votre très humble et très obéissant serviteur […].</s>
+<pb n="144v"/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

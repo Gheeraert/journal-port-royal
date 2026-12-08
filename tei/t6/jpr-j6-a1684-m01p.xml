@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1684.m01p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : janvier 1684 : discours du curé de Pomponne en présentant le corps de M. de Sacy, à Saint-Jacques-du-Haut-Pas puis à Port-Royal (fol. 215r–215v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1684.m01p">
+<pb n="215r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f473.item"/>
+<fw type="folio" place="top-right">215</fw>
+<head><s xml:id="o.j6.a1684.m01p.s001"><lb n="1"/>Ce que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de Pomponne dit a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jacques du haut pas quand il <del rend="strikethrough">receut</del> <add place="above">luy presenta</add> le corps de feu <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy.</s></head>
+<p><s xml:id="o.j6.a1684.m01p.s002"><lb n="2"/>Nous vous presentons Monsieur le Corps de feu <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy,</s>
+<s xml:id="o.j6.a1684.m01p.s003">Vous scauez aussi bien que nous qu'il a vecu d'vne maniere sainte &amp; pleine d'edification pour toute l'Eglise.</s>
+<s xml:id="o.j6.a1684.m01p.s004">Nous vous rendons seulement temoignage qu'etant a l'extremité son corps étant affoibli par la violence de la maladie, son ame se decouurant dauantage dans ce moment, &amp; faisant paroistre ce qui luy auoit fait plus d'impression pendant sa vie, il a poussé des sentimens si vifs de confiance en Dieu &amp; d'amour pour Dieu, qu'il ne nous est pas permis de douter que sa pieté n'ait esté veritable &amp; sans deguisement.</s>
+<s xml:id="o.j6.a1684.m01p.s005">Nous vous suplions donc Monsieur de vouloir bien receuoir en depost dans vôtre Eglise les restes lugubres, Mais pretieux d'vn si grand homme,</s>
+<s xml:id="o.j6.a1684.m01p.s006">&amp; que nous soyons temoins de la reconnoissance que vôtre pieté rendra a vn homme qui a tant merité &amp; qui a trauaillé si vtilement pour toute l'Eglise.</s>
+<pb n="215v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f474.item"/></p>
+<head><s xml:id="o.j6.a1684.m01p.s007"><lb n="1"/>Ce que le même Curé dit a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace en luy presentant le corps.</s></head>
+<p><s xml:id="o.j6.a1684.m01p.s008"><lb n="2"/><foreign xml:lang="la" rend="underline">Tandem omnis carnis viam ingressus est magnus ille vir &amp; eximiae sanctitatis dominus de Sacy,</foreign></s>
+<s xml:id="o.j6.a1684.m01p.s009"><foreign xml:lang="la" rend="underline">Animam Deo reddidit virtutibus omnibus plenam</foreign></s>
+<s xml:id="o.j6.a1684.m01p.s010"><foreign xml:lang="la" rend="underline">Corpus ejus huc deferimus, quod non immeritò Spiritus Sancti templum dici potest, tanta adeo tum charitatis tum scientiae prorsus diuinae edita sunt in eo miracula;</foreign></s>
+<s xml:id="o.j6.a1684.m01p.s011"><foreign xml:lang="la" rend="underline">Is nimirum honor sanctis hujusce viri reliquiis debetur vt in loco Sancto &amp; apud Sanctos recondantur.</foreign></s>
+<s xml:id="o.j6.a1684.m01p.s012"><foreign xml:lang="la" rend="underline">Seipsum vt optimè nosti dum viueret praebuit omnibus exemplum bonorum operum, In doctrine puritate, In vita integritate, In morum grauitate;</foreign></s>
+<s xml:id="o.j6.a1684.m01p.s013"><foreign xml:lang="la" rend="underline">hinc ei qui ex aduerso est non parùm timendum, si quidquam mali de tanto viro, non dicere modò, sed vel suspicari audeat,</foreign></s>
+<s xml:id="o.j6.a1684.m01p.s014"><foreign xml:lang="la" rend="underline">nihil illi potius fuit quam vt justitiam dei annuntiaret in Ecclesia Sanctorum</foreign></s>
+<s xml:id="o.j6.a1684.m01p.s015"><foreign xml:lang="la" rend="underline">ac proindè laudes ejus annuntiabit omnis Ecclesia Sanctorum</foreign></s>
+<s xml:id="o.j6.a1684.m01p.s016"><foreign xml:lang="la" rend="underline">ea demùm quâ coeperat pietate cursum consummauit fidem seruauit,</foreign></s>
+<s xml:id="o.j6.a1684.m01p.s017"><foreign xml:lang="la" rend="underline">reliquum est vt reddat illi Dominus coronam justitiae quam repromisit diligentibus se.</foreign></s>
+<s xml:id="o.j6.a1684.m01p.s018"><foreign xml:lang="la" rend="underline">Hanc vt obtineat vestris sanctissimis precibus apud Deum habeatis velim commendatum.</foreign></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1684.m01p">
+<pb n="215r"/>
+<head><s xml:id="m.j6.a1684.m01p.s001" corresp="#o.j6.a1684.m01p.s001">Ce que M. le curé de Pomponne dit à M. le curé de Saint-Jacques-du-Haut-Pas quand il lui présenta le corps de feu M. de Sacy.</s></head>
+<p><s xml:id="m.j6.a1684.m01p.s002" corresp="#o.j6.a1684.m01p.s002">« Nous vous présentons, Monsieur, le corps de feu M. de Sacy.</s>
+<s xml:id="m.j6.a1684.m01p.s003" corresp="#o.j6.a1684.m01p.s003">Vous savez aussi bien que nous qu'il a vécu d'une manière sainte et pleine d'édification pour toute l'Église.</s>
+<s xml:id="m.j6.a1684.m01p.s004" corresp="#o.j6.a1684.m01p.s004">Nous vous rendons seulement ce témoignage qu'étant à l'extrémité, son corps étant affaibli par la violence de la maladie, son âme se découvrant davantage en ce moment et faisant paraître ce qui l'avait le plus marqué pendant sa vie, il a exprimé des sentiments si vifs de confiance en Dieu et d'amour pour Dieu qu'il ne nous est pas permis de douter que sa piété n'ait été véritable et sans déguisement.</s>
+<s xml:id="m.j6.a1684.m01p.s005" corresp="#o.j6.a1684.m01p.s005">Nous vous supplions donc, Monsieur, de bien vouloir recevoir en dépôt dans votre église les restes lugubres, mais précieux, d'un si grand homme.</s>
+<s xml:id="m.j6.a1684.m01p.s006" corresp="#o.j6.a1684.m01p.s006">Et que nous soyons témoins de la reconnaissance que votre piété rendra à un homme qui a tant mérité et qui a travaillé si utilement pour toute l'Église. »</s>
+<pb n="215v"/></p>
+<head><s xml:id="m.j6.a1684.m01p.s007" corresp="#o.j6.a1684.m01p.s007">Ce que le même curé dit à M. Eustace en lui présentant le corps.</s></head>
+<p><s xml:id="m.j6.a1684.m01p.s008" corresp="#o.j6.a1684.m01p.s008">« Tandem omnis carnis viam ingressus est magnus ille vir et eximiae sanctitatis dominus de Sacy. [Enfin ce grand homme, d'une sainteté éminente, M. de Sacy, est entré dans la voie de toute chair.]</s>
+<s xml:id="m.j6.a1684.m01p.s009" corresp="#o.j6.a1684.m01p.s009">Animam Deo reddidit virtutibus omnibus plenam. [Il a rendu à Dieu une âme pleine de toutes les vertus.]</s>
+<s xml:id="m.j6.a1684.m01p.s010" corresp="#o.j6.a1684.m01p.s010">Corpus ejus huc deferimus, quod non immerito Spiritus Sancti templum dici potest, tanta adeo tum charitatis tum scientiae prorsus divinae edita sunt in eo miracula. [Nous apportons ici son corps, qu'on peut à bon droit appeler le temple du Saint-Esprit, tant il s'est fait en lui de merveilles d'une charité et d'une science vraiment divines.]</s>
+<s xml:id="m.j6.a1684.m01p.s011" corresp="#o.j6.a1684.m01p.s011">Is nimirum honor sanctis hujusce viri reliquiis debetur, ut in loco sancto et apud sanctos recondantur. [Cet honneur est bien dû aux saints restes de cet homme, d'être déposés dans un lieu saint et auprès des saints.]</s>
+<s xml:id="m.j6.a1684.m01p.s012" corresp="#o.j6.a1684.m01p.s012">Seipsum, ut optime nosti, dum viveret praebuit omnibus exemplum bonorum operum, in doctrina puritate, in vita integritate, in morum gravitate. [Comme vous le savez très bien, il s'est montré à tous, tant qu'il a vécu, un modèle de bonnes œuvres, par la pureté de la doctrine, l'intégrité de la vie, la gravité des mœurs.]</s>
+<s xml:id="m.j6.a1684.m01p.s013" corresp="#o.j6.a1684.m01p.s013">Hinc ei qui ex adverso est non parum timendum, si quidquam mali de tanto viro, non dicere modo, sed vel suspicari audeat. [Aussi l'adversaire aurait-il beaucoup à craindre s'il osait non seulement dire, mais même soupçonner le moindre mal d'un si grand homme.]</s>
+<s xml:id="m.j6.a1684.m01p.s014" corresp="#o.j6.a1684.m01p.s014">Nihil illi potius fuit quam ut justitiam Dei annuntiaret in Ecclesia sanctorum. [Il n'eut rien plus à cœur que d'annoncer la justice de Dieu dans l'Église des saints.]</s>
+<s xml:id="m.j6.a1684.m01p.s015" corresp="#o.j6.a1684.m01p.s015">Ac proinde laudes ejus annuntiabit omnis Ecclesia sanctorum. [Et c'est pourquoi toute l'Église des saints publiera ses louanges.]</s>
+<s xml:id="m.j6.a1684.m01p.s016" corresp="#o.j6.a1684.m01p.s016">Ea demum qua coeperat pietate cursum consummavit, fidem servavit. [Il a achevé sa course avec la piété dans laquelle il l'avait commencée, il a gardé la foi.]</s>
+<s xml:id="m.j6.a1684.m01p.s017" corresp="#o.j6.a1684.m01p.s017">Reliquum est ut reddat illi Dominus coronam justitiae quam repromisit diligentibus se. [Il reste que le Seigneur lui rende la couronne de justice qu'il a promise à ceux qui l'aiment.]</s>
+<s xml:id="m.j6.a1684.m01p.s018" corresp="#o.j6.a1684.m01p.s018">Hanc ut obtineat, vestris sanctissimis precibus apud Deum habeatis velim commendatum. » [Pour qu'il l'obtienne, je vous prie de le recommander à Dieu dans vos très saintes prières.]</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

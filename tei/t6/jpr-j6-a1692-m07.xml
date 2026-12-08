@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1692.m07">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : juillet 1692 : processions pour le beau temps ; service pour M. d'Angers en présence de M. de Pomponne ; service pour ma sœur Nicole-Albine (fol. 325v–326v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1692.m07">
+<pb n="325v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f698.item"/>
+<head><s xml:id="o.j6.a1692.m07.s001"><lb n="1"/>Juillet</s></head>
+<p><s xml:id="o.j6.a1692.m07.s002"><lb n="2"/>Le Jeudy dans l'octaue de la Dedicace 10.e du Mois &amp; le Vendredy &amp; Samedy suiuant l'on fit trois Processions dans les bas côtez pour demander a Dieu le beau temps les pluyes étant continuelles,</s>
+<s xml:id="o.j6.a1692.m07.s003">L'on dit le premier jour le <choice><abbr>R.</abbr><expan>Repons</expan></choice> <gap reason="illisible"/> de la Dedicace &amp; l'hymne <foreign xml:lang="la" rend="underline">Jesu corona</foreign> pour <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Geneuieue.</s>
+<s xml:id="o.j6.a1692.m07.s004">Le Samedy les Litanies de la Vierge auec cette hymne</s></p>
+<p><s xml:id="o.j6.a1692.m07.s005"><lb n="3"/>Le Vendredy 18.e Apres Vespres l'on chanta Vespres &amp; <del rend="strikethrough">les 3.</del> <add place="above">2.</add> <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts auec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> d'Angers mort le 8. Juin.</s>
+<s xml:id="o.j6.a1692.m07.s006">L'on n'auoit pû le faire plustost parce que l'on auoit attendu <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Pomponne qui étoit
+<pb n="326r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f699.item"/><fw type="head" place="top-right">Juillet 1692</fw><fw type="folio" place="top-right">326</fw><lb n="1"/>au <del rend="strikethrough">Camp</del> <add place="above">siege</add>.</s>
+<s xml:id="o.j6.a1692.m07.s007">Il en étoit reuenu le Mecredy de cette semaine auec le Roy.</s>
+<s xml:id="o.j6.a1692.m07.s008">A l'heure de la lecture on chanta le 3.e <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice></s>
+<s xml:id="o.j6.a1692.m07.s009">Les Ecclesiastiques officierent a tout ce Seruice</s>
+<s xml:id="o.j6.a1692.m07.s010">L'on mit les herses sur les bans couuert de drap noir &amp; les 6. Chandeliers.</s></p>
+<p><s xml:id="o.j6.a1692.m07.s011"><lb n="2"/>Le Samedy 19. Apres tierces l'on fit vne espace <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Pomponne n'étant pas arriué.</s>
+<s xml:id="o.j6.a1692.m07.s012">Lors qu'il le fut &amp; <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Pomponne <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> leur fille, <choice><abbr>Mons.r</abbr><expan>Monsieur</expan></choice> l'Abbé de Pomponne <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> Martin qui est aupres de <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Pomponne l'on commenca Laudes des Morts suiuies de la Messe.</s>
+<s xml:id="o.j6.a1692.m07.s013">En suite de laquelle l'on chanta sur la representation quatre <choice><abbr>R.</abbr><expan>Repons</expan></choice> comme l'on fait aux Enterremens des Ecclesiastiques apres auoir dit l'Oraison <foreign xml:lang="la" rend="underline">Non intres</foreign> &amp;c</s>
+<s xml:id="o.j6.a1692.m07.s014">L'on sonna les Cloches pendant tout ce chant &amp; les Ecclesiastiques furent en deux choeurs assis aux costez de la representation.</s>
+<s xml:id="o.j6.a1692.m07.s015"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner officia a tout <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace étant alors a <del rend="strikethrough">Paris</del> la Campagne pour sa santé</s>
+<s xml:id="o.j6.a1692.m07.s016"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de Milon fut Diacre &amp; le Curé de Cheureuse Soudiacre.</s>
+<s xml:id="o.j6.a1692.m07.s017">Il y auoit outre cela d'Ecclesiastiques que l'on auoit priez le Curé &amp; le Vicaire de Montigny, le Curé de Trappe le Vicaire de Magny, Le Pere Godinot <unclear>R.r</unclear> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Geneuieue a Nanterre qui s'y trouua par hazart &amp; <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Sanson &amp; l'hermite</s>
+<pb n="326v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f700.item"/><fw type="head" place="top-right">Juillet 1692</fw></p>
+<p><s xml:id="o.j6.a1692.m07.s018"><lb n="1"/>Le Lundy 21. &amp; le Mardy 22.d l'on recommenca les Processions pour le beau temps les pluyes ayant recommencé.</s>
+<s xml:id="o.j6.a1692.m07.s019">Ces deux se firent au Cloitre.</s>
+<s xml:id="o.j6.a1692.m07.s020">L'on y chanta <foreign xml:lang="la" rend="underline">Aue Maris stella</foreign> &amp; les hymnes de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Geneuieue.</s></p>
+<p><s xml:id="o.j6.a1692.m07.s021"><lb n="2"/>Le Vendredy 25. l'on fit la 3.e au Jardin a l'heure de la lecture y faisant fort bon le beau temps étant venu des la premiere.</s>
+<s xml:id="o.j6.a1692.m07.s022">L'on y psalmodia des Pseaumes.</s></p>
+<p><s xml:id="o.j6.a1692.m07.s023"><lb n="3"/>Le <del rend="strikethrough">Lundy</del> <add place="above">Mardy</add> 29.e l'on dit apres Vespres Vespres et vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts pour <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Nicole Albine que l'on a appris estre decedée a <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> de Paris</s></p>
+<p><s xml:id="o.j6.a1692.m07.s024"><lb n="4"/>Le <del rend="strikethrough">Mardy</del> Mecredy 30. L'on dit apres tierces Laudes &amp; la Messe</s>
+<s xml:id="o.j6.a1692.m07.s025">L'on ne chanta rien &amp; l'on ne sonna que la grosse cloche</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1692.m07">
+<pb n="325v"/>
+<head><s xml:id="m.j6.a1692.m07.s001" corresp="#o.j6.a1692.m07.s001">Juillet.</s></head>
+<p><s xml:id="m.j6.a1692.m07.s002" corresp="#o.j6.a1692.m07.s002">Le jeudi dans l'octave de la Dédicace, 10 du mois, et le vendredi et le samedi suivants, on fit trois processions dans les bas-côtés pour demander à Dieu le beau temps, les pluies étant continuelles.</s>
+<s xml:id="m.j6.a1692.m07.s003" corresp="#o.j6.a1692.m07.s003">On dit le premier jour le répons […] de la Dédicace, et l'hymne Jesu corona pour sainte Geneviève.</s>
+<s xml:id="m.j6.a1692.m07.s004" corresp="#o.j6.a1692.m07.s004">Le samedi, les litanies de la Vierge avec cette hymne.</s></p>
+<p><s xml:id="m.j6.a1692.m07.s005" corresp="#o.j6.a1692.m07.s005">Le vendredi 18, après vêpres, on chanta les vêpres et deux nocturnes des morts avec les répons pour M. d'Angers, mort le 8 juin.</s>
+<pb n="326r"/><s xml:id="m.j6.a1692.m07.s006" corresp="#o.j6.a1692.m07.s006">On n'avait pu le faire plus tôt parce qu'on avait attendu M. de Pomponne, qui était au siège.</s>
+<s xml:id="m.j6.a1692.m07.s007" corresp="#o.j6.a1692.m07.s007">Il en était revenu le mercredi de cette semaine, avec le roi.</s>
+<s xml:id="m.j6.a1692.m07.s008" corresp="#o.j6.a1692.m07.s008">À l'heure de la lecture, on chanta le troisième nocturne.</s>
+<s xml:id="m.j6.a1692.m07.s009" corresp="#o.j6.a1692.m07.s009">Les ecclésiastiques officièrent à tout ce service.</s>
+<s xml:id="m.j6.a1692.m07.s010" corresp="#o.j6.a1692.m07.s010">On mit les herses sur les bancs couverts de drap noir, et les six chandeliers.</s></p>
+<p><s xml:id="m.j6.a1692.m07.s011" corresp="#o.j6.a1692.m07.s011">Le samedi 19, après tierce, on fit une pause, M. de Pomponne n'étant pas arrivé.</s>
+<s xml:id="m.j6.a1692.m07.s012" corresp="#o.j6.a1692.m07.s012">Lorsqu'il le fut, avec Madame de Pomponne, Mademoiselle leur fille, M. l'abbé de Pomponne et Mlle Martin, qui est auprès de Mademoiselle de Pomponne, on commença les laudes des morts, suivies de la messe.</s>
+<s xml:id="m.j6.a1692.m07.s013" corresp="#o.j6.a1692.m07.s013">Ensuite de quoi on chanta sur la représentation quatre répons, comme on fait aux enterrements des ecclésiastiques, après avoir dit l'oraison Non intres, etc.</s>
+<s xml:id="m.j6.a1692.m07.s014" corresp="#o.j6.a1692.m07.s014">On sonna les cloches pendant tout ce chant, et les ecclésiastiques furent en deux chœurs, assis aux côtés de la représentation.</s>
+<s xml:id="m.j6.a1692.m07.s015" corresp="#o.j6.a1692.m07.s015">M. Marignier officia à tout, M. Eustace étant alors à la campagne pour sa santé.</s>
+<s xml:id="m.j6.a1692.m07.s016" corresp="#o.j6.a1692.m07.s016">M. le curé de Milon fut diacre, et le curé de Chevreuse sous-diacre.</s>
+<s xml:id="m.j6.a1692.m07.s017" corresp="#o.j6.a1692.m07.s017">Il y avait outre cela, comme ecclésiastiques qu'on avait priés, le curé et le vicaire de Montigny, le curé de Trappes, le vicaire de Magny, le Père Godinot, R. [?] de Sainte-Geneviève à Nanterre, qui s'y trouva par hasard, et MM. Sanson et L'Hermite.</s>
+<pb n="326v"/></p>
+<p><s xml:id="m.j6.a1692.m07.s018" corresp="#o.j6.a1692.m07.s018">Le lundi 21 et le mardi 22, on recommença les processions pour le beau temps, les pluies ayant recommencé.</s>
+<s xml:id="m.j6.a1692.m07.s019" corresp="#o.j6.a1692.m07.s019">Ces deux se firent au cloître.</s>
+<s xml:id="m.j6.a1692.m07.s020" corresp="#o.j6.a1692.m07.s020">On y chanta Ave maris stella et les hymnes de sainte Geneviève.</s></p>
+<p><s xml:id="m.j6.a1692.m07.s021" corresp="#o.j6.a1692.m07.s021">Le vendredi 25, on fit la troisième au jardin, à l'heure de la lecture, y faisant fort bon, le beau temps étant venu dès la première.</s>
+<s xml:id="m.j6.a1692.m07.s022" corresp="#o.j6.a1692.m07.s022">On y psalmodia des psaumes.</s></p>
+<p><s xml:id="m.j6.a1692.m07.s023" corresp="#o.j6.a1692.m07.s023">Le mardi 29, on dit après vêpres les vêpres et un nocturne des morts pour ma sœur Nicole-Albine, qu'on a appris être décédée à Port-Royal de Paris.</s></p>
+<p><s xml:id="m.j6.a1692.m07.s024" corresp="#o.j6.a1692.m07.s024">Le mercredi 30, on dit après tierce les laudes et la messe.</s>
+<s xml:id="m.j6.a1692.m07.s025" corresp="#o.j6.a1692.m07.s025">On ne chanta rien, et on ne sonna que la grosse cloche.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

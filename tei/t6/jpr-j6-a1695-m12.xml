@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1695.m12">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : décembre 1695 : services pour M. Chertemps et pour M. Nicole (fol. 377v–377v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1695.m12">
+<pb n="377v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f806.item"/>
+<fw type="head" place="top-right">Decembre 1695.</fw>
+<head><s xml:id="o.j6.a1695.m12.s001"><lb n="1"/>Decembre</s></head>
+<p><s xml:id="o.j6.a1695.m12.s002"><lb n="2"/>Le Vendredy 2.e Apres Vespres l'on dit Vespres &amp; les 3. <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans chanter pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Chertemps decedé le 26.e de Nouembre</s></p>
+<p><s xml:id="o.j6.a1695.m12.s003"><lb n="3"/>Le Samedy 3.e Apres Tierces Laudes &amp; la Messe chant<supplied reason="reliure">ée</supplied></s></p>
+<p><s xml:id="o.j6.a1695.m12.s004"><lb n="4"/>Le Vendredy 9.e Apres <del rend="strikethrough">Vespres</del> None on dit Vespres et les 3.e <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts <add place="above">sans chanter</add> pour le seruice de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Nicole.</s>
+<s xml:id="o.j6.a1695.m12.s005">On remit le 3.e a l'heure de la lecture parce que l'on attendoit <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Beaubrun executeur du testament qui deuoit venir ce jour la.</s>
+<s xml:id="o.j6.a1695.m12.s006">Il arriua a la fin des Nocturnes,</s>
+<s xml:id="o.j6.a1695.m12.s007">De sorte que l'on auanca Celuy que l'on auoit dessein de ne dire qu'a l'heure de la lecture, et on le dit apres Vespres.</s>
+<s xml:id="o.j6.a1695.m12.s008">Il fut chanté &amp; les <choice><abbr>R.</abbr><expan>Respons</expan></choice> aussi.</s></p>
+<p><s xml:id="o.j6.a1695.m12.s009"><lb n="5"/>Le Samedy 10.e Apres Tierces l'on chanta Laudes &amp; la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> auec le <foreign xml:lang="la" rend="underline">Libera</foreign>.</s>
+<s xml:id="o.j6.a1695.m12.s010">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Noir Diacre, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner Soudiacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> des Essarts <add place="above">prestre</add> assistant,</s>
+<s xml:id="o.j6.a1695.m12.s011">Outre cela il y auoit plusieurs Ecclesiastiques des paroisses d'icy au tour qui y assisterent en surplis, rangez et assis sur des bancs proche de la representation.</s>
+<s xml:id="o.j6.a1695.m12.s012">Je ne scay pas leurs noms.</s>
+<s xml:id="o.j6.a1695.m12.s013"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> des Prez vint pour ce seruice</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1695.m12">
+<pb n="377v"/>
+<head><s xml:id="m.j6.a1695.m12.s001" corresp="#o.j6.a1695.m12.s001">Décembre.</s></head>
+<p><s xml:id="m.j6.a1695.m12.s002" corresp="#o.j6.a1695.m12.s002">Le vendredi 2, après vêpres, l'on dit vêpres et les trois nocturnes des morts sans chanter pour M. Chertemps, décédé le 26 novembre.</s></p>
+<p><s xml:id="m.j6.a1695.m12.s003" corresp="#o.j6.a1695.m12.s003">Le samedi 3, après tierce, laudes et la messe chantée.</s></p>
+<p><s xml:id="m.j6.a1695.m12.s004" corresp="#o.j6.a1695.m12.s004">Le vendredi 9, après none, on dit vêpres et les trois nocturnes des morts, sans chanter, pour le service de M. Nicole.</s>
+<s xml:id="m.j6.a1695.m12.s005" corresp="#o.j6.a1695.m12.s005">On remit le troisième à l'heure de la lecture, parce que l'on attendait M. Beaubrun, exécuteur du testament, qui devait venir ce jour-là.</s>
+<s xml:id="m.j6.a1695.m12.s006" corresp="#o.j6.a1695.m12.s006">Il arriva à la fin des nocturnes.</s>
+<s xml:id="m.j6.a1695.m12.s007" corresp="#o.j6.a1695.m12.s007">De sorte que l'on avança celui que l'on avait dessein de ne dire qu'à l'heure de la lecture, et on le dit après vêpres.</s>
+<s xml:id="m.j6.a1695.m12.s008" corresp="#o.j6.a1695.m12.s008">Il fut chanté, et les répons aussi.</s></p>
+<p><s xml:id="m.j6.a1695.m12.s009" corresp="#o.j6.a1695.m12.s009">Le samedi 10, après tierce, l'on chanta laudes et la messe de Requiem avec le Libera.</s>
+<s xml:id="m.j6.a1695.m12.s010" corresp="#o.j6.a1695.m12.s010">Ce fut M. Eustace ; M. Le Noir diacre, M. Marigner sous-diacre, M. des Essarts prêtre assistant.</s>
+<s xml:id="m.j6.a1695.m12.s011" corresp="#o.j6.a1695.m12.s011">Outre cela, il y avait plusieurs ecclésiastiques des paroisses d'alentour qui y assistèrent en surplis, rangés et assis sur des bancs près de la représentation.</s>
+<s xml:id="m.j6.a1695.m12.s012" corresp="#o.j6.a1695.m12.s012">Je ne sais pas leurs noms.</s>
+<s xml:id="m.j6.a1695.m12.s013" corresp="#o.j6.a1695.m12.s013">M. des Prez vint pour ce service.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

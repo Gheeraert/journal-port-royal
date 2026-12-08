@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1687.m07">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : juillet 1687 : la foudre tombe sur un chêne de la chaussée ; procession d'action de grâces ; le dessein du Roi d'enfermer l'abbaye dans son parc et les processions de supplication (fol. 269v–270v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1687.m07">
+<pb n="269v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f582.item"/>
+<fw type="head" place="top-right">1687 Juillet</fw>
+<head><s xml:id="o.j6.a1687.m07.s001"><lb n="1"/>Juillet</s></head>
+<p><s xml:id="o.j6.a1687.m07.s002"><lb n="2"/><del rend="strikethrough">Le Jeudy 10.e Il tonna depuis sept heures jusqu'a huit heures et demie sans presque pleuuoir Les nuées étoient du côté du couchant fort noires longtemps auparauant qu'il commença &amp; il n'a en effet ce fut de ce côté la qu'il tomba <del rend="strikethrough">on ne</del> le coup fut espouuantable &amp; tout le monde crut l'auoir sur soy en quelque endroit qu'il fut On ne douta point qu'il fut tombé &amp; dés le lendemain l'on dit qu'l le berger l'auoit veu tomber sur vn arbre Mais soit que l'on ne se <del rend="strikethrough">voulu</del> donna pas la peine d'y aller voir ou qu'</del> Le Jeudy <del rend="strikethrough">10.e</del> 3.e Le tonnerre tomba sur vn <del rend="strikethrough">arbre</del> chesne de la chaussée de l'estang du côté du parc <add place="margin">tout dans le coin du côté de la porte ou il y a deux arbres, Mais c'est celuy qui est en dedans du parc</add></s>
+<s xml:id="o.j6.a1687.m07.s003">Le berger le vit tomber reuenant alors de la Campa<supplied reason="reliure">gne</supplied> auec ses Moutons,</s>
+<s xml:id="o.j6.a1687.m07.s004">L'on ne douta point dés ce jour qu'il ne fut tombé le coup ayant esté si extraordinaire que tout le monde en quelque endroit qu'il fut crut l'auoir sur soy</s>
+<s xml:id="o.j6.a1687.m07.s005">On ne sceut point neantmoins icy qu'il étoit tombé <del rend="strikethrough">jusqu'au</del> si proche jusqu'au Vendredy, que l'on le dit indeterminement quelques vns ne le croyant pas.</s>
+<s xml:id="o.j6.a1687.m07.s006">Mais le jour de la Dedicace qui étoit le <supplied reason="reliure">…</supplied> suiuant le dehors ayant esté ce promener on nous apporta des esclats de cet arbre dont le tonnerre a<supplied reason="reliure">uoit</supplied> emporté plusieurs en diuers endroits, &amp; qui étoient comme fueilletez et tous secs</s>
+<s xml:id="o.j6.a1687.m07.s007"><del rend="strikethrough">Il étoit tombé</del> Il étoit tombé d'abord sur vne petite branche du haut &amp; auoit coulé tout du long du gros de l'arbre jusqu'a la racine sans toucher aux autres branches,</s>
+<s xml:id="o.j6.a1687.m07.s008">Il auoit fait ensu<supplied reason="reliure">ite</supplied> comme vne petite trainée <del rend="strikethrough">comme</del> remontant vers le côté de Changarnier.</s>
+<s xml:id="o.j6.a1687.m07.s009">C'étoit apres l'<foreign xml:lang="la" rend="underline">Angelus</foreign> qu'il tomba</s>
+<s xml:id="o.j6.a1687.m07.s010">Il auoit commencé enuiron a sept heures sans presque pleuuoir, &amp; depuis ce coup il n'en fit plus que 2. ou
+<pb n="270r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f583.item"/><fw type="head" place="top-right">1687 Juillet</fw><fw type="folio" place="top-right">270</fw><lb n="1"/>trois qui <add place="above">ne</add> furent pas grands.</s>
+<s xml:id="o.j6.a1687.m07.s011">La chaleur auoit esté excessiue tous les jours precedens &amp; les eclairs furent aussi terribles &amp; comme du feu dés le commencement du tonnerre qui vint du côté du couchant ou les nuées estoient extraordinairement noires.</s>
+<s xml:id="o.j6.a1687.m07.s012">Apres ce grand coup l'on sonna la grosse cloche au dehors &amp; au dedans la petite.</s></p>
+<p><s xml:id="o.j6.a1687.m07.s013"><lb n="2"/>Le Mecredy 9.e Notre Mere ordonna vne Procession pour rendre graces a Dieu de nous auoir preseruées du tonnerre.</s>
+<s xml:id="o.j6.a1687.m07.s014">Elle se fit au Cloitre a sept heures du soir au lieu de la lecture.</s>
+<s xml:id="o.j6.a1687.m07.s015">L'on y chanta d'abord <foreign xml:lang="la" rend="underline">Te Deum</foreign> <foreign xml:lang="la" rend="underline">Patrem</foreign> a genoux Puis les Pseaumes <foreign xml:lang="la" rend="underline">Dominus regit me</foreign> &amp; <foreign xml:lang="la" rend="underline">Benedic</foreign> le premier, <foreign xml:lang="la" rend="underline">Laudate nomen Domini</foreign> de <choice><abbr>Vesp.</abbr><expan>Vespres</expan></choice> du Jeudy &amp; <foreign xml:lang="la" rend="underline">Credidi</foreign>, Apres lesquels l'on chanta <foreign xml:lang="la" rend="underline">Benedictio</foreign>, le verset &amp; l'oraison d'action de graces 2.de <foreign xml:lang="la" rend="underline">Deus qui diligentibus</foreign> &amp;c au 3.e <choice><abbr>Dim.</abbr><expan>Dimanche</expan></choice> apres la <choice><abbr>Pent.</abbr><expan>Pentecoste</expan></choice> &amp; <foreign xml:lang="la" rend="underline">Familiam</foreign> au 21.e</s></p>
+<p><s xml:id="o.j6.a1687.m07.s016"><lb n="3"/>Le Jeudy 24.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Beaurepaire fut a Changarnier donner auis a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Dessaux du dessein que le Roy a d'enfermer dans son parc tous les bois de Cheureuse toutes les terres de la Maison &amp; l'Abbaye même.</s>
+<s xml:id="o.j6.a1687.m07.s017">Cette nouuelle affligeante obligea a se mettre en prieres</s>
+<s xml:id="o.j6.a1687.m07.s018">L'on fit pour ce sujet apres None vne Procession ou l'on chanta d'abord le <choice><abbr>R.</abbr><expan>Repons</expan></choice> de la Dedicace <foreign xml:lang="la" rend="underline">Tu Domine vniuersorum</foreign> &amp;c. le <choice><abbr>Ps.</abbr><expan>Pseaume</expan></choice> <foreign xml:lang="la" rend="underline">Qui habitat</foreign> <add place="above">l'hymne <foreign xml:lang="la" rend="underline">Omnis</foreign></add> <foreign xml:lang="la" rend="underline">Domine exaudi</foreign> le premier.</s>
+<s xml:id="o.j6.a1687.m07.s019">Puis l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> <foreign xml:lang="la" rend="underline">Qui coelorum contines</foreign> &amp;c &amp; l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> de <choice><abbr>Mag.</abbr><expan>Magnificat</expan></choice> des <choice><abbr>1.res</abbr><expan>premieres</expan></choice> Vespres de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Geneuieue</s></p>
+<p><s xml:id="o.j6.a1687.m07.s020"><lb n="4"/>Le Vendredy 25.e On en fit vne <choice><abbr>2.de</abbr><expan>seconde</expan></choice> a la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Espine que l'on porta dans le Cloistre en chantant les hymnes de cette feste sur le chant de <foreign xml:lang="la" rend="underline">Vexilla</foreign>, &amp; ensuite <foreign xml:lang="la" rend="underline">Omnis dum resonat</foreign>, &amp; les deux <choice><abbr>Ant.</abbr><expan>Antiennes</expan></choice> cy dessus</s></p>
+<p><s xml:id="o.j6.a1687.m07.s021"><lb n="5"/>Le Samedy on en fit vne 3.e a la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Vierge <add place="above">et aux Anges</add></s>
+<s xml:id="o.j6.a1687.m07.s022">On chanta
+<pb n="270v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f584.item"/><fw type="head" place="top-right">1687. Juillet</fw><lb n="1"/><foreign xml:lang="la" rend="underline">Aue Maris stella</foreign>.</s>
+<s xml:id="o.j6.a1687.m07.s023">Les hymnes de Laudes du jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Michel &amp; de l'Ange Gardien, &amp; <foreign xml:lang="la" rend="underline">Omnis dum resonat</foreign> les deux antiennes cy dessus.</s></p>
+<p><s xml:id="o.j6.a1687.m07.s024"><lb n="2"/>Les processions se firent au Cloistre,</s>
+<s xml:id="o.j6.a1687.m07.s025">Mais le premier jour au retour du Cloistre l'on tourna dans le bas côté de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Laurens &amp; puis l'on trauersa le Choeur pour aller dans celuy de la Vierge comme l'on fait aux petites processions.</s>
+<s xml:id="o.j6.a1687.m07.s026"><choice><abbr>N.M.</abbr><expan>Nostre Mere</expan></choice> ayant eu pensée d'implorer le secours &amp; les prieres de toutes les personnes qui sont enterrées dans ces bas côtez &amp; qui selon ce que nous pouuons esperer prennent interest aux besoins de nôtre Maison</s></p>
+<p><s xml:id="o.j6.a1687.m07.s027"><lb n="3"/>Le Lundy 28.e Il vint vn Arpenteur du Roy pour arpenter les terres proches &amp; en faire le plan pour l'ajouter a la Carte que le Roy a de ce pays &amp; luy representer la difficulté de <del rend="strikethrough">ce</del> <add place="above">son</add> dessein</s></p>
+<p><s xml:id="o.j6.a1687.m07.s028"><lb n="4"/>Le Mecredy 30. <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Beaurepaire vint luy même icy qui dit qu'il n'y auoit point encore de resolution pri<supplied reason="reliure">se</supplied> &amp; que le Roy arriuoit le soir a qui on porteroit la Carte</s></p>
+<p><s xml:id="o.j6.a1687.m07.s029"><lb n="5"/>Le Jeudy 31. On fit pour ce sujet vne procession ou on chanta des pseaumes que l'on interrompit lors que l'on fut a l'Ancien Chapitre pour entrer dans le Cimetiere de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Bernard ou l'on chanta <foreign xml:lang="la" rend="underline">Sub tuum</foreign>, le verset &amp; l'oraison <foreign xml:lang="la" rend="underline">Protege</foreign>.</s>
+<s xml:id="o.j6.a1687.m07.s030">Puis l'on reprit le <choice><abbr>Ps.</abbr><expan>Pseaume</expan></choice> commencé, &amp; ensuite l'on chanta <foreign xml:lang="la" rend="underline">Omnis dum resonat</foreign> &amp; les deux Antiennes que l'on a continué depuis <del rend="strikethrough">Le Lundy</del></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1687.m07">
+<pb n="269v"/>
+<head><s xml:id="m.j6.a1687.m07.s001" corresp="#o.j6.a1687.m07.s001">Juillet.</s></head>
+<p><s xml:id="m.j6.a1687.m07.s002" corresp="#o.j6.a1687.m07.s002">Le jeudi 3, la foudre tomba sur un chêne de la chaussée de l'étang, du côté du parc, tout dans le coin, du côté de la porte où il y a deux arbres, mais c'est celui qui est en dedans du parc.</s>
+<s xml:id="m.j6.a1687.m07.s003" corresp="#o.j6.a1687.m07.s003">Le berger la vit tomber, revenant alors de la campagne avec ses moutons.</s>
+<s xml:id="m.j6.a1687.m07.s004" corresp="#o.j6.a1687.m07.s004">On ne douta point dès ce jour qu'elle ne fût tombée, le coup ayant été si extraordinaire que tout le monde, en quelque endroit qu'il fût, crut l'avoir sur soi.</s>
+<s xml:id="m.j6.a1687.m07.s005" corresp="#o.j6.a1687.m07.s005">On ne sut pourtant ici qu'elle était tombée si près que le vendredi, où on le dit vaguement, quelques-uns ne le croyant pas.</s>
+<s xml:id="m.j6.a1687.m07.s006" corresp="#o.j6.a1687.m07.s006">Mais le jour de la Dédicace, qui était le […] suivant, ceux du dehors étant allés se promener, on nous apporta des éclats de cet arbre, dont la foudre avait emporté plusieurs en divers endroits, et qui étaient comme feuilletés et tout secs.</s>
+<s xml:id="m.j6.a1687.m07.s007" corresp="#o.j6.a1687.m07.s007">Elle était tombée d'abord sur une petite branche du haut, et avait coulé tout le long du tronc de l'arbre jusqu'à la racine, sans toucher aux autres branches.</s>
+<s xml:id="m.j6.a1687.m07.s008" corresp="#o.j6.a1687.m07.s008">Elle avait fait ensuite comme une petite traînée, remontant vers le côté de Changarnier.</s>
+<s xml:id="m.j6.a1687.m07.s009" corresp="#o.j6.a1687.m07.s009">C'était après l'Angélus qu'elle tomba.</s>
+<pb n="270r"/><s xml:id="m.j6.a1687.m07.s010" corresp="#o.j6.a1687.m07.s010">L'orage avait commencé vers sept heures sans presque pleuvoir, et depuis ce coup il n'y en eut plus que deux ou trois, qui ne furent pas grands.</s>
+<s xml:id="m.j6.a1687.m07.s011" corresp="#o.j6.a1687.m07.s011">La chaleur avait été excessive tous les jours précédents, et les éclairs furent aussi terribles et comme du feu dès le commencement du tonnerre, qui vint du côté du couchant, où les nuées étaient extraordinairement noires.</s>
+<s xml:id="m.j6.a1687.m07.s012" corresp="#o.j6.a1687.m07.s012">Après ce grand coup, on sonna la grosse cloche au dehors, et au dedans la petite.</s></p>
+<p><s xml:id="m.j6.a1687.m07.s013" corresp="#o.j6.a1687.m07.s013">Le mercredi 9, notre Mère ordonna une procession pour rendre grâces à Dieu de nous avoir préservées de la foudre.</s>
+<s xml:id="m.j6.a1687.m07.s014" corresp="#o.j6.a1687.m07.s014">Elle se fit au cloître, à sept heures du soir, au lieu de la lecture.</s>
+<s xml:id="m.j6.a1687.m07.s015" corresp="#o.j6.a1687.m07.s015">On y chanta d'abord le Te Deum, le Patrem à genoux, puis les psaumes Dominus regit me et Benedic (le premier), Laudate nomen Domini des vêpres du jeudi et Credidi, après lesquels on chanta Benedictio, le verset et l'oraison d'action de grâces, la deuxième, Deus qui diligentibus, etc., du troisième dimanche après la Pentecôte, et Familiam, du vingt et unième.</s></p>
+<p><s xml:id="m.j6.a1687.m07.s016" corresp="#o.j6.a1687.m07.s016">Le jeudi 24, M. de Beaurepaire alla à Changarnier avertir M. Dessaux du dessein qu'a le Roi d'enfermer dans son parc tous les bois de Chevreuse, toutes les terres de la maison et l'abbaye même.</s>
+<s xml:id="m.j6.a1687.m07.s017" corresp="#o.j6.a1687.m07.s017">Cette nouvelle affligeante obligea à se mettre en prières.</s>
+<s xml:id="m.j6.a1687.m07.s018" corresp="#o.j6.a1687.m07.s018">On fit pour cela, après none, une procession où l'on chanta d'abord le répons de la Dédicace Tu Domine universorum, etc., le psaume Qui habitat, l'hymne Omnis, Domine exaudi (le premier).</s>
+<s xml:id="m.j6.a1687.m07.s019" corresp="#o.j6.a1687.m07.s019">Puis l'antienne Qui caelorum contines, etc., et l'antienne du Magnificat des premières vêpres de sainte Geneviève.</s></p>
+<p><s xml:id="m.j6.a1687.m07.s020" corresp="#o.j6.a1687.m07.s020">Le vendredi 25, on en fit une deuxième à la Sainte-Épine, qu'on porta dans le cloître en chantant les hymnes de cette fête sur le chant du Vexilla, puis Omnis dum resonat et les deux antiennes ci-dessus.</s></p>
+<p><s xml:id="m.j6.a1687.m07.s021" corresp="#o.j6.a1687.m07.s021">Le samedi, on en fit une troisième à la Sainte Vierge et aux anges.</s>
+<pb n="270v"/><s xml:id="m.j6.a1687.m07.s022" corresp="#o.j6.a1687.m07.s022">On chanta Ave maris stella.</s>
+<s xml:id="m.j6.a1687.m07.s023" corresp="#o.j6.a1687.m07.s023">Les hymnes de laudes du jour de saint Michel et de l'ange gardien, et Omnis dum resonat, les deux antiennes ci-dessus.</s></p>
+<p><s xml:id="m.j6.a1687.m07.s024" corresp="#o.j6.a1687.m07.s024">Les processions se firent au cloître.</s>
+<s xml:id="m.j6.a1687.m07.s025" corresp="#o.j6.a1687.m07.s025">Mais le premier jour, au retour du cloître, on tourna dans le bas-côté de Saint-Laurent, puis on traversa le chœur pour aller dans celui de la Vierge, comme on fait aux petites processions.</s>
+<s xml:id="m.j6.a1687.m07.s026" corresp="#o.j6.a1687.m07.s026">Notre Mère avait eu la pensée d'implorer le secours et les prières de toutes les personnes qui sont enterrées dans ces bas-côtés et qui, selon ce que nous pouvons espérer, prennent intérêt aux besoins de notre maison.</s></p>
+<p><s xml:id="m.j6.a1687.m07.s027" corresp="#o.j6.a1687.m07.s027">Le lundi 28, il vint un arpenteur du Roi pour arpenter les terres proches et en faire le plan, pour l'ajouter à la carte que le Roi a de ce pays et lui représenter la difficulté de son dessein.</s></p>
+<p><s xml:id="m.j6.a1687.m07.s028" corresp="#o.j6.a1687.m07.s028">Le mercredi 30, M. de Beaurepaire vint lui-même ici, et dit qu'il n'y avait point encore de résolution prise et que le Roi arrivait le soir, et qu'on lui porterait la carte.</s></p>
+<p><s xml:id="m.j6.a1687.m07.s029" corresp="#o.j6.a1687.m07.s029">Le jeudi 31, on fit pour cela une procession, où l'on chanta des psaumes qu'on interrompit lorsqu'on fut à l'ancien chapitre pour entrer dans le cimetière de Saint-Bernard, où l'on chanta Sub tuum, le verset et l'oraison Protege.</s>
+<s xml:id="m.j6.a1687.m07.s030" corresp="#o.j6.a1687.m07.s030">Puis on reprit le psaume commencé, et ensuite on chanta Omnis dum resonat et les deux antiennes, qu'on a continuées depuis.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

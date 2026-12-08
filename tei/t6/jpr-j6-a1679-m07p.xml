@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1679.m07p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : juillet 1679, pièce insérée (fol. 52) (fol. 52v–52r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1679.m07p">
+<pb n="52v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f112.item"/>
+<p><s xml:id="o.j6.a1679.m07p.s001"><lb n="1"/>Juillet.</s></p>
+<p><s xml:id="o.j6.a1679.m07p.s002"><lb n="2"/>On a eu vn auis certain que le Pere de la barre Jesuite est allé a tous les Curez d'aletour de Pomponne leur ordo<supplied reason="reliure">nner</supplied> de la part du Pere de la Chaize de prendre garde a ce q<supplied reason="reliure">ue</supplied> fera <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy et s'il <del rend="strikethrough">n'y</del> n'ira point dans les Communautez circonuoisines leur promettant des recompanses ou des benefices que le pere de la Chaize ou <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Par<supplied reason="reliure">is</supplied> leur fera donner.</s></p>
+<p><s xml:id="o.j6.a1679.m07p.s003"><lb n="3"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Billi a ouy <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Duc dire a <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> son pere que le Roy luy auoit dit que la consideration de feu <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de <choice><abbr>Long.</abbr><expan>Longueuille</expan></choice> auoit retardé de 2 ans l'execution de ce qui s'est fait a <choice><abbr>P.R.</abbr><expan>Port-Royal</expan></choice> et au faux bourg <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jaques.</s>
+<s xml:id="o.j6.a1679.m07p.s004"><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> le Duc a respondu au R<supplied reason="reliure">oy</supplied> que ce que sa Majesté faisoit estoit tousjours bien, mais q<supplied reason="reliure">u'il</supplied> ne pouuoit faire qu'en ce rencontre sa majesté n'eut pas esté informée des choses comme elle le deuoit estre.</s>
+<s xml:id="o.j6.a1679.m07p.s005">Et le Roy n<supplied reason="reliure">e</supplied> respondit rien.</s></p>
+<p><s xml:id="o.j6.a1679.m07p.s006"><lb n="4"/>J'ay veu vn amy de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>archeuesq.</abbr><expan>archeuesque</expan></choice> qui m'a dit qu'il pretend<supplied reason="reliure">oit</supplied> <supplied reason="reliure">estre</supplied> fort bien auec le Pape parce qu'il desire quelque chose d<gap reason="illisible"/> qu'il luy accordera, et ainsi aisement il se contenteront reciproquement l'vn l'autre.</s>
+<s xml:id="o.j6.a1679.m07p.s007">Cette personne m'a dit aussi vne chose qui est vraye sçauoir que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>arch.</abbr><expan>archeuesque</expan></choice> et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Colb<supplied reason="reliure">ert</supplied> sont parfaitement bien ensembles, et qu'il s'est passé depu<supplied reason="reliure">is</supplied> peu vne chose <del rend="strikethrough">qui</del> ou il a fait plaisir a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Chancelier <supplied reason="reliure">et</supplied> qui n'est pas trop bon a ses affaires.</s></p>
+<p><s xml:id="o.j6.a1679.m07p.s008"><lb n="5"/>Il faut croire que la memoire de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Paris l'aura tromp<supplied reason="reliure">é</supplied> ou qu'on aura mal pris ce qu'il aura dit, Car on ne peut p<supplied reason="reliure">as</supplied> douter de la droiture de ses intentions il est vray ce q<supplied reason="reliure">u'il</supplied> disoit Jeudy dernier a vne personne qui me le red<supplied reason="reliure">it</supplied>
+<pb n="52r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f111.item"/><fw type="folio" place="top-right">52</fw><lb n="1"/><supplied reason="reliure">l</supplied>e mesme jour qu'en tout ce qu'il fait dans Paris <supplied reason="reliure">i</supplied>l ne le fait que dans la veue de Dieu et comme s'il <supplied reason="reliure">es</supplied>toit prest de mourir et d'en rendre conte a Dieu</s></p>
+<p><s xml:id="o.j6.a1679.m07p.s009"><lb n="2"/>Je croy qu'il est bon de remarquer qu'il n'y a que deux ans que le Roy est resolu de faire ce qu'il vient de faire a <choice><abbr>P.R.</abbr><expan>Port-Royal</expan></choice> et que c'est precisement depuis que les escrits qu'ils ont fait faire a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <del rend="strikethrough">arnauld</del> Nicole cette lettre <unclear>Latine</unclear> contre la meschante moralle</s>
+<s xml:id="o.j6.a1679.m07p.s010">personne ne doute de cela <del rend="strikethrough"><gap reason="illisible"/></del> on a dit que c'est <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Longueuille qui a fourny aux docteurs de Louuain leur subsistance <del rend="strikethrough">pour</del> pendant qu'ils ont esté a Rome pour la condemnation des propositions</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1679.m07p">
+<pb n="52v"/>
+<p><s xml:id="m.j6.a1679.m07p.s001" corresp="#o.j6.a1679.m07p.s001">Juillet.</s></p>
+<p><s xml:id="m.j6.a1679.m07p.s002" corresp="#o.j6.a1679.m07p.s002">On a eu un avis certain que le P. de La Barre, jésuite, est allé chez tous les curés des alentours de Pomponne leur ordonner, de la part du P. de La Chaise, de prendre garde à ce que fera M. de Sacy, et s'il n'ira point dans les communautés circonvoisines, leur promettant des récompenses ou des bénéfices que le P. de La Chaise ou M. de Paris leur fera donner.</s></p>
+<p><s xml:id="m.j6.a1679.m07p.s003" corresp="#o.j6.a1679.m07p.s003">M. de Billy a ouï M. le Duc dire à Monseigneur son père que le roi lui avait dit que la considération de feu Mme de Longueville avait retardé de deux ans l'exécution de ce qui s'est fait à Port-Royal et au faubourg Saint-Jacques.</s>
+<s xml:id="m.j6.a1679.m07p.s004" corresp="#o.j6.a1679.m07p.s004">M. le Duc a répondu au roi que ce que Sa Majesté faisait était toujours bien, mais qu'il ne pouvait faire qu'en cette rencontre Sa Majesté n'eût pas été informée des choses comme elle devait l'être.</s>
+<s xml:id="m.j6.a1679.m07p.s005" corresp="#o.j6.a1679.m07p.s005">Et le roi ne répondit rien.</s></p>
+<p><s xml:id="m.j6.a1679.m07p.s006" corresp="#o.j6.a1679.m07p.s006">J'ai vu un ami de M. l'archevêque, qui m'a dit qu'il prétendait être fort bien avec le pape, parce qu'il désire quelque chose […] que celui-ci lui accordera, et qu'ainsi ils se contenteront aisément l'un l'autre.</s>
+<s xml:id="m.j6.a1679.m07p.s007" corresp="#o.j6.a1679.m07p.s007">Cette personne m'a dit aussi une chose qui est vraie, à savoir que M. l'archevêque et M. Colbert sont parfaitement bien ensemble, et qu'il s'est passé depuis peu une chose où il a fait plaisir à M. le chancelier, et qui n'est pas trop bonne pour ses affaires.</s></p>
+<p><pb n="52r"/><s xml:id="m.j6.a1679.m07p.s008" corresp="#o.j6.a1679.m07p.s008">Il faut croire que la mémoire de M. de Paris l'aura trompé, ou qu'on aura mal pris ce qu'il aura dit, car on ne peut douter de la droiture de ses intentions ; il est vrai, ce qu'il disait jeudi dernier à une personne qui me l'a redit le même jour, qu'en tout ce qu'il fait dans Paris il ne le fait que dans la vue de Dieu, et comme s'il était prêt de mourir et d'en rendre compte à Dieu.</s></p>
+<p><s xml:id="m.j6.a1679.m07p.s009" corresp="#o.j6.a1679.m07p.s009">Je crois qu'il est bon de remarquer qu'il n'y a que deux ans que le roi est résolu à faire ce qu'il vient de faire à Port-Royal, et que c'est précisément depuis les écrits qu'ils ont fait faire à M. Nicole, cette lettre latine [?] contre la méchante morale.</s>
+<s xml:id="m.j6.a1679.m07p.s010" corresp="#o.j6.a1679.m07p.s010">Personne ne doute de cela ; on a dit que c'est Mme de Longueville qui a fourni aux docteurs de Louvain leur subsistance pendant qu'ils ont été à Rome pour la condamnation des propositions.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,585 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j1.liste">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. I : Liste des religieuses (avril 1661) (fol. 1r–5r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17774</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b9063803w</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j1.liste">
+<pb n="1r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f7.item"/>
+<fw type="folio" place="top-right">1.</fw>
+<head><s xml:id="o.j1.liste.s001"><lb n="1"/>Relation
+<lb n="2"/>De ce qui s'est passé à Port Royal
+<lb n="3"/>depuis le commencement d'Avril 1661.
+<lb n="4"/>jusqu'au 29 du meme mois de l'année suivante
+<lb n="5"/>1662</s></head>
+<p><s xml:id="o.j1.liste.s002"><lb n="6"/>Dans le tems que la persecution commença à
+<lb n="7"/>se declarer contre ce monastere qui fut au mois
+<lb n="8"/>d'Avril 1661. lorsque le Lieutenant Civil y vint de
+<lb n="9"/>la part du Roy faire deffenses de recevoir à l'avenir
+<lb n="10"/>aucunne fille à la vesture et à la profession et
+<lb n="11"/>ordonner de renvoyer toutes celles qui y estoient en
+<lb n="12"/>qualité de postulantes ou de pensionnaires, il y a<lb n="13" break="no"/>voit alors dans les deux maisons plus de deux
+<lb n="14"/>cens personnes dont voici les noms.</s></p>
+<head><s xml:id="o.j1.liste.s003"><lb n="15"/>A Port Royal de Paris</s></head>
+<list>
+<item><s xml:id="o.j1.liste.s004"><lb n="16"/>1. La Mere Catherine Agnes de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Paul Arnaud
+<lb n="17"/>Abbesse.</s></item>
+<item><s xml:id="o.j1.liste.s005"><lb n="18"/>2. La Mere Marie Angelique de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Madelei<lb n="19" break="no"/>ne Arnauld.</s></item>
+<item><s xml:id="o.j1.liste.s006"><lb n="20"/>3. La Mere Madeleine de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Agnes de Ligny
+<lb n="21"/>Prieure.</s></item>
+<item><s xml:id="o.j1.liste.s007"><lb n="22"/>4. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie Dorothée de l'Incarnation le Conte
+<lb n="23"/>Souprieure.</s></item>
+<item><s xml:id="o.j1.liste.s008"><lb n="24"/>5. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Angelique de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Jean Souprieure et
+<lb n="25"/>Maitresse des Novices.</s></item>
+<item><s xml:id="o.j1.liste.s009"><lb n="26"/>6. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Catherine de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Paul Goulas.</s></item>
+<item><s xml:id="o.j1.liste.s010"><lb n="27"/>7. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Françoise de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Agnes <unclear>Rouver</unclear>.</s></item>
+<item><s xml:id="o.j1.liste.s011"><lb n="28"/>8. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Isabelle des Anges de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Paul.</s></item>
+<item><s xml:id="o.j1.liste.s012"><lb n="29"/>9. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marguerite Angelique du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Esprit <unclear>Tiroun</unclear>
+<lb n="30"/>des Tournelles.</s></item>
+<item><s xml:id="o.j1.liste.s013"><lb n="31"/>10. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Agnes de la Mere de Dieu de Chouy de
+<lb n="32"/>Pansieres.</s></item>
+<item><s xml:id="o.j1.liste.s014"><lb n="33"/>11. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Madeleine des Anges de Bruy.</s>
+<pb n="1v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f8.item"/></item>
+<item><s xml:id="o.j1.liste.s015"><lb n="1"/>12. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Catherine de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Flavie Passart maitresse
+<lb n="2"/>des enfans.</s></item>
+<item><s xml:id="o.j1.liste.s016"><lb n="3"/>13. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Madeleine de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Candide le Cerf.</s></item>
+<item><s xml:id="o.j1.liste.s017"><lb n="4"/>14. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Françoise de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Claire Soulain celle<lb n="5" break="no"/>riere.</s></item>
+<item><s xml:id="o.j1.liste.s018"><lb n="6"/>15. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Agnes de Rubentel.</s></item>
+<item><s xml:id="o.j1.liste.s019"><lb n="7"/>16. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Elisabeth Madeleine de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Luc Midorge.</s></item>
+<item><s xml:id="o.j1.liste.s020"><lb n="8"/>17. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Angelique de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Alexis d'Hecancourt de
+<lb n="9"/>Charmont.</s></item>
+<item><s xml:id="o.j1.liste.s021"><lb n="10"/>18. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Euphrasie Robert.</s></item>
+<item><s xml:id="o.j1.liste.s022"><lb n="11"/>19. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Louise de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Julienne Robert.</s></item>
+<item><s xml:id="o.j1.liste.s023"><lb n="12"/>20. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie Charlotte de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Claire Arnauld
+<lb n="13"/>d'Andilly.</s></item>
+<item><s xml:id="o.j1.liste.s024"><lb n="14"/>21. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Agnes de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Thecle Racine.</s></item>
+<item><s xml:id="o.j1.liste.s025"><lb n="15"/>22. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Anne de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Gertrude Robert.</s></item>
+<item><s xml:id="o.j1.liste.s026"><lb n="16"/>23. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Françoise de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Ludgarde Robert.</s></item>
+<item><s xml:id="o.j1.liste.s027"><lb n="17"/>24. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Madeleine de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Melthilde Thomas.</s></item>
+<item><s xml:id="o.j1.liste.s028"><lb n="18"/>25. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Susanne de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Cecile Robert.</s></item>
+<item><s xml:id="o.j1.liste.s029"><lb n="19"/>26. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Helene de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Agnes de Savonniere.</s></item>
+<item><s xml:id="o.j1.liste.s030"><lb n="20"/>27. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Françoise de la Croix de Villume de
+<lb n="21"/>Barmonté.</s></item>
+<item><s xml:id="o.j1.liste.s031"><lb n="22"/>28. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Madeleine de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Scholastique Grailler.</s></item>
+<item><s xml:id="o.j1.liste.s032"><lb n="23"/>29. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie Gabrielle de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Catherine Hoüel.</s></item>
+<item><s xml:id="o.j1.liste.s033"><lb n="24"/>30. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Elisabeth de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Anne Boulard.</s></item>
+<item><s xml:id="o.j1.liste.s034"><lb n="25"/>31. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Anne de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Eugenie de Boulogne de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice>
+<lb n="26"/>Ange.</s></item>
+<item><s xml:id="o.j1.liste.s035"><lb n="27"/>32. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie Angelique de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Therese Arnauld
+<lb n="28"/>d'Andilly.</s></item>
+<item><s xml:id="o.j1.liste.s036"><lb n="29"/>33. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Elisabeth de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Agnes Le Feron.</s></item>
+<item><s xml:id="o.j1.liste.s037"><lb n="30"/>34. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Philberte de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Madeleine Morelle.</s></item>
+<item><s xml:id="o.j1.liste.s038"><lb n="31"/>35. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Madeleine de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Agathe de Buzanval.</s></item>
+<item><s xml:id="o.j1.liste.s039"><lb n="32"/>36. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie Gabrielle de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Justine de Conseil.</s></item>
+<item><s xml:id="o.j1.liste.s040"><lb n="33"/>37. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Liée Madeleine de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Elisabeth <unclear>Bouchar</unclear>
+<lb n="34"/>chazé.</s></item>
+<item><s xml:id="o.j1.liste.s041"><lb n="35"/>38. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Anne de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Cecile Boicervoise.</s></item>
+<item><s xml:id="o.j1.liste.s042"><lb n="36"/>39. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Catherine de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Suzanne Champagne.</s>
+<pb n="2r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f8.item"/><fw type="folio" place="top-right">2.</fw></item>
+<item><s xml:id="o.j1.liste.s043"><lb n="1"/>40. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Anne Marie de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Eustoquie de Flecel<lb n="2" break="no"/>les de Bregy.</s></item>
+<item><s xml:id="o.j1.liste.s044"><lb n="3"/>41. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marguerite Agnes de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Julie Hamelin.</s></item>
+<item><s xml:id="o.j1.liste.s045"><lb n="4"/>42. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Benedicte Foucher.</s></item>
+<item><s xml:id="o.j1.liste.s046"><lb n="5"/>43. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Catherine de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Pelagie Hamelin.</s></item>
+<item><s xml:id="o.j1.liste.s047"><lb n="6"/>44. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie aimée de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Pelagie de Buzanval.</s></item>
+<item><s xml:id="o.j1.liste.s048"><lb n="7"/>45. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Françoise de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Therese de Bernieres.</s></item>
+<item><s xml:id="o.j1.liste.s049"><lb n="8"/>46. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Anne de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Thecle Thomas.</s></item>
+<item><s xml:id="o.j1.liste.s050"><lb n="9"/>47. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Jeanne Radegonde de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Fare Lombart.</s></item>
+<item><s xml:id="o.j1.liste.s051"><lb n="10"/>48. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Louise de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Eugenie Girard.</s></item>
+<item><s xml:id="o.j1.liste.s052"><lb n="11"/>49. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Françoise Madeleine de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Julie
+<lb n="12"/>Baudrand.</s></item>
+<item><s xml:id="o.j1.liste.s053"><lb n="13"/>50. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Jeanne de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Aldegonde Deslandres.</s></item>
+<item><s xml:id="o.j1.liste.s054"><lb n="14"/>51. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marguerite de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Thecle Josse.</s></item>
+<item><s xml:id="o.j1.liste.s055"><lb n="15"/>52. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Agathe Dessaux.</s></item>
+<item><s xml:id="o.j1.liste.s056"><lb n="16"/>53. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Jeanne de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Apoline Le Beque.</s></item>
+<item><s xml:id="o.j1.liste.s057"><lb n="17"/>54. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Catherine de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Hildegarde Fontaine.</s></item>
+<item><s xml:id="o.j1.liste.s058"><lb n="18"/>55. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Madeleine de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Christine Briquet.</s></item>
+<item><s xml:id="o.j1.liste.s059"><lb n="19"/>56. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Françoise de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Beatrice Foy.</s></item>
+<item><s xml:id="o.j1.liste.s060"><lb n="20"/>57. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Anthoinette Catherine de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Joseph de
+<lb n="21"/>Beauclerc de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Cyr.</s></item>
+<item><s xml:id="o.j1.liste.s061"><lb n="22"/>58. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Genevieve de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Dorothée Lambert.</s></item>
+<item><s xml:id="o.j1.liste.s062"><lb n="23"/>59. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Louise de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Fare de la Bonnerie.</s></item>
+<item><s xml:id="o.j1.liste.s063"><lb n="24"/>60. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marguerite de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Luce Garnier.</s></item>
+<item><s xml:id="o.j1.liste.s064"><lb n="25"/>61. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Anne de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Agathe le Bon.</s></item>
+<item><s xml:id="o.j1.liste.s065"><lb n="26"/>62. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Anne Julie de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Sincletique de Remicourt.</s></item>
+<item><s xml:id="o.j1.liste.s066"><lb n="27"/>63. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Isabelle de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Joseph.</s></item>
+</list>
+<head><s xml:id="o.j1.liste.s067"><lb n="28"/>Novices du Chœur.</s></head>
+<list>
+<item><s xml:id="o.j1.liste.s068"><lb n="29"/>1. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Madeleine de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Therese Sevin.</s></item>
+<item><s xml:id="o.j1.liste.s069"><lb n="30"/>2. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Helene de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Demetriade Benoise.</s></item>
+<item><s xml:id="o.j1.liste.s070"><lb n="31"/>3. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Anastasie Ratier.</s></item>
+<item><s xml:id="o.j1.liste.s071"><lb n="32"/>4. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Elisabeth de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Felicité Akakia Constant.</s></item>
+<item><s xml:id="o.j1.liste.s072"><lb n="33"/>5. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Genevieve de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Raingarde le Doux.</s>
+<pb n="2v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f9.item"/></item>
+</list>
+<head><s xml:id="o.j1.liste.s073"><lb n="1"/>Professes Converses.</s></head>
+<list>
+<item><s xml:id="o.j1.liste.s074"><lb n="2"/>1. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Ignace Pougin.</s></item>
+<item><s xml:id="o.j1.liste.s075"><lb n="3"/>2. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie de la Croix Hervé.</s></item>
+<item><s xml:id="o.j1.liste.s076"><lb n="4"/>3. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Scholastique de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Barbe Genin.</s></item>
+<item><s xml:id="o.j1.liste.s077"><lb n="5"/>4. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Blandine Charpentier.</s></item>
+<item><s xml:id="o.j1.liste.s078"><lb n="6"/>5. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Jeanne de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Julienne Guerin.</s></item>
+<item><s xml:id="o.j1.liste.s079"><lb n="7"/>6. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Catherine de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Eugenie <unclear>Guellart</unclear>.</s></item>
+<item><s xml:id="o.j1.liste.s080"><lb n="8"/>7. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Joseph Lorsone.</s></item>
+<item><s xml:id="o.j1.liste.s081"><lb n="9"/>8. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Jeanne de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Pelagie Vieillard.</s></item>
+<item><s xml:id="o.j1.liste.s082"><lb n="10"/>9. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Elisabeth <unclear>Marnelle</unclear>.</s></item>
+<item><s xml:id="o.j1.liste.s083"><lb n="11"/>10. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Michelle de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Melanie.</s></item>
+<item><s xml:id="o.j1.liste.s084"><lb n="12"/>11. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Nicolle de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Albine.</s></item>
+<item><s xml:id="o.j1.liste.s085"><lb n="13"/>12. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Catherine de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Theodore Corbillon.</s></item>
+<item><s xml:id="o.j1.liste.s086"><lb n="14"/>13. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie Madeleine de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Marthe
+<lb n="15"/>Charron.</s></item>
+<item><s xml:id="o.j1.liste.s087"><lb n="16"/>14. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Françoise de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Marthe <unclear>Bouterouwe</unclear>.</s></item>
+</list>
+<head><s xml:id="o.j1.liste.s088"><lb n="17"/>Port Royal des champs.</s></head>
+<list>
+<item><s xml:id="o.j1.liste.s089"><lb n="18"/>1. La Mere Marie de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Madeleine de
+<lb n="19"/>Fargis Prieure.</s></item>
+<item><s xml:id="o.j1.liste.s090"><lb n="20"/>2. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Jaqueline de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Euphemie Souprieure
+<lb n="21"/>et Maitresse des Novices.</s></item>
+<item><s xml:id="o.j1.liste.s091"><lb n="22"/>3. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Anne de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Augustin Garnier.</s></item>
+<item><s xml:id="o.j1.liste.s092"><lb n="23"/>4. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Anthoinette de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Augustin Le Gros.</s></item>
+<item><s xml:id="o.j1.liste.s093"><lb n="24"/>5. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marguerite de la passion Guimar.</s></item>
+<item><s xml:id="o.j1.liste.s094"><lb n="25"/>6. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Genevieve de l'incarnation Pineau.</s></item>
+<item><s xml:id="o.j1.liste.s095"><lb n="26"/>7. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Françoise de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Agathe de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Marthe.</s></item>
+<item><s xml:id="o.j1.liste.s096"><lb n="27"/>8. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Jeanne de la Croix Morin.</s></item>
+<item><s xml:id="o.j1.liste.s097"><lb n="28"/>9. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marguerite de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Gertrude Du Pré.</s></item>
+<item><s xml:id="o.j1.liste.s098"><lb n="29"/>10. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Charlotte de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Bernard de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Simon.</s></item>
+<item><s xml:id="o.j1.liste.s099"><lb n="30"/>11. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Anne de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Catherine Buisson.</s></item>
+<item><s xml:id="o.j1.liste.s100"><lb n="31"/>12. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Genevieve de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Therese Du Val.</s></item>
+<item><s xml:id="o.j1.liste.s101"><lb n="32"/>13. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Anne de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Christine Grailler.</s></item>
+<item><s xml:id="o.j1.liste.s102"><lb n="33"/>14. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Genevieve de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Thecle Midorge.</s></item>
+<item><s xml:id="o.j1.liste.s103"><lb n="34"/>15. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie Augustine de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Genevieve
+<lb n="35"/>Girard de Hélin.</s>
+<pb n="3r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f9.item"/><fw type="folio" place="top-right">3.</fw></item>
+<item><s xml:id="o.j1.liste.s104"><lb n="1"/>16. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Jeanne de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Colombe Leullier.</s></item>
+<item><s xml:id="o.j1.liste.s105"><lb n="2"/>17. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Therese Collard.</s></item>
+<item><s xml:id="o.j1.liste.s106"><lb n="3"/>18. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Denise de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Anne de Cossard de Flan.</s></item>
+<item><s xml:id="o.j1.liste.s107"><lb n="4"/>19. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Françoise Louise de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Claire Le Camus de
+<lb n="5"/>Rommainville.</s></item>
+<item><s xml:id="o.j1.liste.s108"><lb n="6"/>20. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Dorothée Perdreau.</s></item>
+<item><s xml:id="o.j1.liste.s109"><lb n="7"/>21. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marguerite de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Euphrosine De Creil.</s></item>
+<item><s xml:id="o.j1.liste.s110"><lb n="8"/>22. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Jeanne de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Domitille Personne.</s></item>
+<item><s xml:id="o.j1.liste.s111"><lb n="9"/>23. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Genevieve de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Madeleine De la Haye.</s></item>
+<item><s xml:id="o.j1.liste.s112"><lb n="10"/>24. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Susanne de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Julienne Olier.</s></item>
+<item><s xml:id="o.j1.liste.s113"><lb n="11"/>25. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marguerite de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Irene <unclear>Auqueville</unclear>.</s></item>
+<item><s xml:id="o.j1.liste.s114"><lb n="12"/>26. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Jacqueline de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Catherine <unclear>d'Oxine</unclear>.</s></item>
+<item><s xml:id="o.j1.liste.s115"><lb n="13"/>27. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Catherine de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> <gap reason="illisible"/> Vullart.</s></item>
+</list>
+<head><s xml:id="o.j1.liste.s116"><lb n="14"/>Professes Converses</s></head>
+<list>
+<item><s xml:id="o.j1.liste.s117"><lb n="15"/>1. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Louise de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Barthelemy Sortier.</s></item>
+<item><s xml:id="o.j1.liste.s118"><lb n="16"/>2. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Anne de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Paul Renard.</s></item>
+<item><s xml:id="o.j1.liste.s119"><lb n="17"/>3. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Genevieve Richer.</s></item>
+<item><s xml:id="o.j1.liste.s120"><lb n="18"/>4. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Madeleine de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Eulalie de Limoges.</s></item>
+<item><s xml:id="o.j1.liste.s121"><lb n="19"/>5. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marguerite de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Romaine Levi.</s></item>
+<item><s xml:id="o.j1.liste.s122"><lb n="20"/>6. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Catherine de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Febronie le Breton des Lasseaux.</s></item>
+<item><s xml:id="o.j1.liste.s123"><lb n="21"/>7. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Leocade de Neüilly.</s></item>
+</list>
+<p><s xml:id="o.j1.liste.s124"><lb n="22"/>Cela fait en toutes les deux maisons Cent onze Reli<lb n="23" break="no"/>gieuses professes, quatrevint dix du Choeur et vint et une
+<lb n="24"/>converses, et cinq novices du Choeur.</s>
+<s xml:id="o.j1.liste.s125">Mais ce nombre
+<lb n="25"/>diminua bientost par la mort de sept professes que
+<lb n="26"/>Dieu retira à lui dans les trois ans et quatre mois
+<lb n="27"/>qu'il y eut d'intervalle depuis cette visitte du <choice><abbr>Lieuten<hi rend="sup">t</hi></abbr><expan>Lieutenant</expan></choice>
+<lb n="28"/>Civil jusqu'à l'enlevement des Meres.</s>
+<s xml:id="o.j1.liste.s126">Il en mourut 4.
+<lb n="29"/>à Paris dont la <choice><abbr>1<hi rend="sup">re</hi></abbr><expan>premiere</expan></choice> fut ma Sœur Anne de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Thecle
+<lb n="30"/><choice><abbr>2<hi rend="sup">e</hi></abbr><expan>seconde</expan></choice> La Mere Angelique 3. Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Françoise de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice>
+<lb n="31"/>Agnes. 4. Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie Augustine.</s>
+<s xml:id="o.j1.liste.s127">Et à Port <choice><abbr>R.</abbr><expan>Royal</expan></choice>
+<lb n="32"/>des Chams 1. ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Jacqueline de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Euphemie.
+<lb n="33"/>2. Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie Gabrielle Justine 3 et ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice>
+<pb n="3v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f10.item"/><lb n="1"/>Marie Genevieve Religieuse converse.</s></p>
+<p><s xml:id="o.j1.liste.s128"><lb n="2"/>Dans cet entretems de trois années et ensuite de
+<lb n="3"/>la mort de la Mere Angelique il se fit quelque
+<lb n="4"/>changement dans les deux maisons.</s>
+<s xml:id="o.j1.liste.s129">Il retourn<supplied reason="reliure">a</supplied>
+<lb n="5"/>à celle de Paris 13. professes du Chœur, sçavoir
+<lb n="6"/>1. Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Genevieve de l'Incarnation. 2. Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Fran<lb n="7" break="no"/>çoise Agathe. 3. Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Jeanne de la Croix. 4.
+<lb n="8"/>Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marguerite Gertrude. 5. Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Genevieve
+<lb n="9"/>Therese, 6. Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Genevieve Thecle. 7. Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice>
+<lb n="10"/>Marie Augustine. <del rend="strikethrough"><gap reason="illisible"/></del> 8. Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Jeanne Colombe
+<lb n="11"/>9. Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Françoise Louise Claire. 10. Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Mar<supplied reason="reliure">ie</supplied>
+<lb n="12"/>Dorothée. 11. Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marguerite Euphrosine. 12
+<lb n="13"/>Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Jacqueline Catherine. 13. Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Catherine
+<lb n="14"/>Eulalie.</s>
+<s xml:id="o.j1.liste.s130">Et il en revint seulement quatre en leur
+<lb n="15"/>place qui sont 1. Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Euphrasie. 2.
+<lb n="16"/>Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Gabrielle Justine. 3. Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Jeanne Apoli<supplied reason="reliure">ne</supplied>
+<lb n="17"/>4. et Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Catherine Hildegarde.</s>
+<s xml:id="o.j1.liste.s131">De sorte que de
+<lb n="18"/>27. professes de Chœur elles furent reduites à 18.
+<lb n="19"/>dont il mourut les deux cy dessus nommées.</s>
+<s xml:id="o.j1.liste.s132">Ainsi
+<lb n="20"/>elles ne resterent plus que seize qui est le nombre q<supplied reason="reliure">ue</supplied>
+<lb n="21"/><choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> L'Archevesque y trouva en faisant la visitte :</s>
+<s xml:id="o.j1.liste.s133">E<supplied reason="reliure">t</supplied>
+<lb n="22"/>à Port Royal de Paris 68. professes du Chœur
+<lb n="23"/>et 14. Converses.</s></p>
+<head><s xml:id="o.j1.liste.s134"><lb n="24"/>Liste des noms des Postulantes et Pension<lb n="25" break="no"/>naires qui estoient dans les deux maisons de
+<lb n="26"/>Paris et des Champs lorsque le Lieutenant
+<lb n="27"/>Civil vint signifier l'ordre du Roy pour les
+<lb n="28"/>renvoyer toutes chez leurs parens.</s></head>
+<head><s xml:id="o.j1.liste.s135"><lb n="29"/>A Port Royal de Paris.</s></head>
+<head><s xml:id="o.j1.liste.s136"><lb n="30"/>Postulantes</s></head>
+<list>
+<item><s xml:id="o.j1.liste.s137"><lb n="31"/>1. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marguerite Richer.</s></item>
+<item><s xml:id="o.j1.liste.s138"><lb n="32"/>2. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Madeleine Lombert.</s>
+<pb n="4r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f10.item"/><fw type="folio" place="top-right">4.</fw></item>
+<item><s xml:id="o.j1.liste.s139"><lb n="1"/>3. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Madeleine Courtin.</s></item>
+<item><s xml:id="o.j1.liste.s140"><lb n="2"/>4. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Madeleine Baudran.</s></item>
+<item><s xml:id="o.j1.liste.s141"><lb n="3"/>5. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Anne Victoire de Clermont.</s></item>
+<item><s xml:id="o.j1.liste.s142"><lb n="4"/>6. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Jeanne Hurlot Bazin.</s></item>
+<item><s xml:id="o.j1.liste.s143"><lb n="5"/>7. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Anne Boisard.</s></item>
+<item><s xml:id="o.j1.liste.s144"><lb n="6"/>8. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie Nicole Cuvillier.</s></item>
+<item><s xml:id="o.j1.liste.s145"><lb n="7"/>9. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Madeleine Robert.</s></item>
+<item><s xml:id="o.j1.liste.s146"><lb n="8"/>10. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Genevieve Garnier.</s></item>
+<item><s xml:id="o.j1.liste.s147"><lb n="9"/>11. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie Macrine <unclear>Piran</unclear>.</s></item>
+<item><s xml:id="o.j1.liste.s148"><lb n="10"/>12. <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie Azelle.</s></item>
+<item><s xml:id="o.j1.liste.s149"><lb n="11"/><choice><abbr>M<hi rend="sup">lle</hi></abbr><expan>Mademoiselle</expan></choice> Louise d'Albert de Luynes.</s></item>
+<item><s xml:id="o.j1.liste.s150"><lb n="12"/><choice><abbr>M<hi rend="sup">lle</hi></abbr><expan>Mademoiselle</expan></choice> Gabrielle du Gué de Bagnols.</s></item>
+<item><s xml:id="o.j1.liste.s151"><lb n="13"/>Louise Marie de Moncy.</s></item>
+<item><s xml:id="o.j1.liste.s152"><lb n="14"/>Madeleine Picard de Perigny.</s></item>
+<item><s xml:id="o.j1.liste.s153"><lb n="15"/>Jacqueline Perrier.</s></item>
+<item><s xml:id="o.j1.liste.s154"><lb n="16"/>Marguerite Perrier.</s></item>
+<item><s xml:id="o.j1.liste.s155"><lb n="17"/>Gabrielle Feideau.</s></item>
+<item><s xml:id="o.j1.liste.s156"><lb n="18"/>Genevieve Robert.</s></item>
+</list>
+<head><s xml:id="o.j1.liste.s157"><lb n="19"/>Pensionnaires.</s></head>
+<list>
+<item><s xml:id="o.j1.liste.s158"><lb n="20"/>1. <choice><abbr>M<hi rend="sup">lle</hi></abbr><expan>Mademoiselle</expan></choice> d'Albert</s></item>
+<item><s xml:id="o.j1.liste.s159"><lb n="21"/>2. <choice><abbr>M<hi rend="sup">lle</hi></abbr><expan>Mademoiselle</expan></choice> de Chars.</s></item>
+<item><s xml:id="o.j1.liste.s160"><lb n="22"/>3. <choice><abbr>M<hi rend="sup">lle</hi></abbr><expan>Mademoiselle</expan></choice> Claire Benedicte du Plessis Guenegauld.</s></item>
+<item><s xml:id="o.j1.liste.s161"><lb n="23"/>4. <choice><abbr>M<hi rend="sup">lle</hi></abbr><expan>Mademoiselle</expan></choice> Angelique du Plessis Guenegauld.</s></item>
+<item><s xml:id="o.j1.liste.s162"><lb n="24"/>5. <choice><abbr>M<hi rend="sup">lle</hi></abbr><expan>Mademoiselle</expan></choice> Angelique de Canouville de Rafferot.</s></item>
+<item><s xml:id="o.j1.liste.s163"><lb n="25"/>6. <choice><abbr>M<hi rend="sup">lle</hi></abbr><expan>Mademoiselle</expan></choice> Catherine de Canouville de Rafferot.</s></item>
+<item><s xml:id="o.j1.liste.s164"><lb n="26"/>7. <choice><abbr>M<hi rend="sup">lle</hi></abbr><expan>Mademoiselle</expan></choice> Cecile Claire Eugenie de Clermont.</s></item>
+<item><s xml:id="o.j1.liste.s165"><lb n="27"/>8. Charlotte Magnart de Bernieres.</s></item>
+<item><s xml:id="o.j1.liste.s166"><lb n="28"/>9. Gabrielle Choart de Buzanval.</s></item>
+<item><s xml:id="o.j1.liste.s167"><lb n="29"/>10. Anne de Bois Guilbert.</s></item>
+<item><s xml:id="o.j1.liste.s168"><lb n="30"/>11. Agathe de Boisguilbert.</s></item>
+<item><s xml:id="o.j1.liste.s169"><lb n="31"/>12. Marguerite Lombert.</s></item>
+<item><s xml:id="o.j1.liste.s170"><lb n="32"/>13. Madeleine de la Rogue.</s></item>
+<item><s xml:id="o.j1.liste.s171"><lb n="33"/>14. Angelique Angran.</s></item>
+<item><s xml:id="o.j1.liste.s172"><lb n="34"/>15. Madeleine Feideau.</s></item>
+<item><s xml:id="o.j1.liste.s173"><lb n="35"/>16. Marie Catelan.</s>
+<pb n="4v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f11.item"/></item>
+<item><s xml:id="o.j1.liste.s174"><lb n="1"/>17. Anne Catelan.</s></item>
+<item><s xml:id="o.j1.liste.s175"><lb n="2"/>18. Anne d'Escarlian.</s></item>
+<item><s xml:id="o.j1.liste.s176"><lb n="3"/>19. Genevieve <del rend="strikethrough">le Tonnelier</del> D'Escarlian.</s></item>
+<item><s xml:id="o.j1.liste.s177"><lb n="4"/>20. Genevieve le Tonnelier.</s></item>
+<item><s xml:id="o.j1.liste.s178"><lb n="5"/>21. Marie Marsolier.</s></item>
+<item><s xml:id="o.j1.liste.s179"><lb n="6"/>22. Marguerite le Caron.</s></item>
+<item><s xml:id="o.j1.liste.s180"><lb n="7"/>23. Marie le Gaigneur.</s></item>
+</list>
+<head><s xml:id="o.j1.liste.s181"><lb n="8"/>A Port Royal des Champs.</s></head>
+<head><s xml:id="o.j1.liste.s182"><lb n="9"/>Postulantes.</s></head>
+<list>
+<item><s xml:id="o.j1.liste.s183"><lb n="10"/>1. Angelique Portelot.</s></item>
+<item><s xml:id="o.j1.liste.s184"><lb n="11"/>2. Henriette de la <unclear>Prouterie</unclear>.</s></item>
+<item><s xml:id="o.j1.liste.s185"><lb n="12"/>3. Marie Angelique <unclear>Sirglin</unclear>.</s></item>
+<item><s xml:id="o.j1.liste.s186"><lb n="13"/>4. Susanne de la Pailleterie.</s></item>
+<item><s xml:id="o.j1.liste.s187"><lb n="14"/>5. Françoise Piquenot.</s></item>
+<item><s xml:id="o.j1.liste.s188"><lb n="15"/>6. Marguerite Chantate.</s></item>
+</list>
+<head><s xml:id="o.j1.liste.s189"><lb n="16"/>Pensionnaires.</s></head>
+<list>
+<item><s xml:id="o.j1.liste.s190"><lb n="17"/>1. Helene de Muskery.</s></item>
+<item><s xml:id="o.j1.liste.s191"><lb n="18"/>2. Charlote du Fay.</s></item>
+<item><s xml:id="o.j1.liste.s192"><lb n="19"/>3. Marie Catherine le Maistre.</s></item>
+<item><s xml:id="o.j1.liste.s193"><lb n="20"/>4. Catherine Agnes le Maistre.</s></item>
+<item><s xml:id="o.j1.liste.s194"><lb n="21"/>5. Marie Françoise de la Pailleterie</s></item>
+<item><s xml:id="o.j1.liste.s195"><lb n="22"/>6. Louise Fleury.</s></item>
+<item><s xml:id="o.j1.liste.s196"><lb n="23"/>7. Catherine de Guiry</s></item>
+<item><s xml:id="o.j1.liste.s197"><lb n="24"/>8. Michelle de Guiry.</s></item>
+<item><s xml:id="o.j1.liste.s198"><lb n="25"/>9. Marguerite de Guiry.</s></item>
+<item><s xml:id="o.j1.liste.s199"><lb n="26"/>10. Marie de Villegain.</s></item>
+<item><s xml:id="o.j1.liste.s200"><lb n="27"/>11. Catherine de Villegain.</s></item>
+<item><s xml:id="o.j1.liste.s201"><lb n="28"/>12. Françoise de Villegain</s></item>
+<item><s xml:id="o.j1.liste.s202"><lb n="29"/>13. Cecile Chantate.</s></item>
+<item><s xml:id="o.j1.liste.s203"><lb n="30"/>14. Nicole Gallois.</s></item>
+<item><s xml:id="o.j1.liste.s204"><lb n="31"/>15. Therese Gallois.</s></item>
+<item><s xml:id="o.j1.liste.s205"><lb n="32"/>16. Renée Rerard.</s></item>
+<item><s xml:id="o.j1.liste.s206"><lb n="33"/>17. Marie Catherine Rerard.</s></item>
+<item><s xml:id="o.j1.liste.s207"><lb n="34"/>18. Anne Thevin.</s></item>
+<item><s xml:id="o.j1.liste.s208"><lb n="35"/>19. Marguerite Vuallon.</s>
+<pb n="5r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f11.item"/><fw type="folio" place="top-right">5.</fw></item>
+<item><s xml:id="o.j1.liste.s209"><lb n="1"/>20. Angelique Vaultrin.</s></item>
+<item><s xml:id="o.j1.liste.s210"><lb n="2"/>21. Marguerite le Fevre.</s></item>
+<item><s xml:id="o.j1.liste.s211"><lb n="3"/>22. Isabelle Vullart.</s></item>
+</list>
+<p><s xml:id="o.j1.liste.s212"><lb n="4"/>Outre ces filles qui sortirent du Monastere en suitte
+<lb n="5"/>de l'ordre du Roy, il y avoit encore dans les deux maisons
+<lb n="6"/>lorsque le Lieutenant Civil y vint plusieurs postulantes
+<lb n="7"/>Converses et quelques Seculieres dont on n'a retenu
+<lb n="8"/>ny les noms ny le nombre, lesquelles demeurerent
+<lb n="9"/>n'estant pas comprises dans cet ordre, et qui estant
+<lb n="10"/>jointes à toutes celles que nous venons de nommer
+<lb n="11"/>tant Religieuses que Novices, postulantes et pension<lb n="12" break="no"/>naires font assurement plus de deux cens person<lb n="13" break="no"/>nes dont le Monastere estoit chargé sans com<lb n="14" break="no"/>pter le dehors.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j1.liste">
+<pb n="1r"/>
+<head><s xml:id="m.j1.liste.s001" corresp="#o.j1.liste.s001">Relation de ce qui s'est passé à Port-Royal depuis le commencement d'avril 1661 jusqu'au 29 du même mois de l'année suivante 1662.</s></head>
+<p><s xml:id="m.j1.liste.s002" corresp="#o.j1.liste.s002">Dans le temps que la persécution commença à se déclarer contre ce monastère, qui fut au mois d'avril 1661, lorsque le lieutenant civil y vint de la part du roi faire défense de recevoir à l'avenir aucune fille à la vêture et à la profession, et ordonner de renvoyer toutes celles qui y étaient en qualité de postulantes ou de pensionnaires, il y avait alors dans les deux maisons plus de deux cents personnes, dont voici les noms.</s></p>
+<head><s xml:id="m.j1.liste.s003" corresp="#o.j1.liste.s003">À Port-Royal de Paris.</s></head>
+<list>
+<item><s xml:id="m.j1.liste.s004" corresp="#o.j1.liste.s004">1. La Mère Catherine-Agnès de Saint-Paul Arnaud abbesse.</s></item>
+<item><s xml:id="m.j1.liste.s005" corresp="#o.j1.liste.s005">2. La Mère Marie Angélique de Sainte-Madeleine Arnauld.</s></item>
+<item><s xml:id="m.j1.liste.s006" corresp="#o.j1.liste.s006">3. La Mère Madeleine de Sainte-Agnès de Ligny prieure.</s></item>
+<item><s xml:id="m.j1.liste.s007" corresp="#o.j1.liste.s007">4. Sœur Marie Dorothée de l'Incarnation le Conte sous-prieure.</s></item>
+<item><s xml:id="m.j1.liste.s008" corresp="#o.j1.liste.s008">5. Sœur Angélique de Saint-Jean sous-prieure et maîtresse des novices.</s></item>
+<item><s xml:id="m.j1.liste.s009" corresp="#o.j1.liste.s009">6. Sœur Catherine de Saint-Paul Goulas.</s></item>
+<item><s xml:id="m.j1.liste.s010" corresp="#o.j1.liste.s010">7. Sœur Françoise de Sainte-Agnès Rouver.</s></item>
+<item><s xml:id="m.j1.liste.s011" corresp="#o.j1.liste.s011">8. Sœur Isabelle des Anges de Saint-Paul.</s></item>
+<item><s xml:id="m.j1.liste.s012" corresp="#o.j1.liste.s012">9. Sœur Marguerite Angélique du Saint-Esprit Tiroun des Tournelles.</s></item>
+<item><s xml:id="m.j1.liste.s013" corresp="#o.j1.liste.s013">10. Sœur Agnès de la Mère de Dieu de Chouy de Pansieres.</s></item>
+<item><s xml:id="m.j1.liste.s014" corresp="#o.j1.liste.s014">11. Sœur Madeleine des Anges de Bruy.</s>
+<pb n="1v"/></item>
+<item><s xml:id="m.j1.liste.s015" corresp="#o.j1.liste.s015">12. Sœur Catherine de Sainte-Flavie Passart maîtresse des enfants.</s></item>
+<item><s xml:id="m.j1.liste.s016" corresp="#o.j1.liste.s016">13. Sœur Madeleine de Sainte-Candide le Cerf.</s></item>
+<item><s xml:id="m.j1.liste.s017" corresp="#o.j1.liste.s017">14. Sœur Françoise de Sainte-Claire Soulain cellérière.</s></item>
+<item><s xml:id="m.j1.liste.s018" corresp="#o.j1.liste.s018">15. Sœur Marie de Sainte-Agnès de Rubentel.</s></item>
+<item><s xml:id="m.j1.liste.s019" corresp="#o.j1.liste.s019">16. Sœur Élisabeth Madeleine de Saint-Luc Midorge.</s></item>
+<item><s xml:id="m.j1.liste.s020" corresp="#o.j1.liste.s020">17. Sœur Angélique de Saint-Alexis d'Hecancourt de Charmont.</s></item>
+<item><s xml:id="m.j1.liste.s021" corresp="#o.j1.liste.s021">18. Sœur Marie de Sainte-Euphrasie Robert.</s></item>
+<item><s xml:id="m.j1.liste.s022" corresp="#o.j1.liste.s022">19. Sœur Louise de Sainte-Julienne Robert.</s></item>
+<item><s xml:id="m.j1.liste.s023" corresp="#o.j1.liste.s023">20. Sœur Marie Charlotte de Sainte-Claire Arnauld d'Andilly.</s></item>
+<item><s xml:id="m.j1.liste.s024" corresp="#o.j1.liste.s024">21. Sœur Agnès de Sainte-Thècle Racine.</s></item>
+<item><s xml:id="m.j1.liste.s025" corresp="#o.j1.liste.s025">22. Sœur Anne de Sainte-Gertrude Robert.</s></item>
+<item><s xml:id="m.j1.liste.s026" corresp="#o.j1.liste.s026">23. Sœur Françoise de Sainte-Ludgarde Robert.</s></item>
+<item><s xml:id="m.j1.liste.s027" corresp="#o.j1.liste.s027">24. Sœur Madeleine de Sainte-Melthilde Thomas.</s></item>
+<item><s xml:id="m.j1.liste.s028" corresp="#o.j1.liste.s028">25. Sœur Susanne de Sainte-Cécile Robert.</s></item>
+<item><s xml:id="m.j1.liste.s029" corresp="#o.j1.liste.s029">26. Sœur Hélène de Sainte-Agnès de Savonniere.</s></item>
+<item><s xml:id="m.j1.liste.s030" corresp="#o.j1.liste.s030">27. Sœur Françoise de la Croix de Villume de Barmonté.</s></item>
+<item><s xml:id="m.j1.liste.s031" corresp="#o.j1.liste.s031">28. Sœur Madeleine de Sainte-Scholastique Grailler.</s></item>
+<item><s xml:id="m.j1.liste.s032" corresp="#o.j1.liste.s032">29. Sœur Marie Gabrielle de Sainte-Catherine Hoüel.</s></item>
+<item><s xml:id="m.j1.liste.s033" corresp="#o.j1.liste.s033">30. Sœur Élisabeth de Sainte-Anne Boulard.</s></item>
+<item><s xml:id="m.j1.liste.s034" corresp="#o.j1.liste.s034">31. Sœur Anne de Sainte-Eugénie de Boulogne de Saint-Ange.</s></item>
+<item><s xml:id="m.j1.liste.s035" corresp="#o.j1.liste.s035">32. Sœur Marie Angélique de Sainte-Thérèse Arnauld d'Andilly.</s></item>
+<item><s xml:id="m.j1.liste.s036" corresp="#o.j1.liste.s036">33. Sœur Élisabeth de Sainte-Agnès Le Feron.</s></item>
+<item><s xml:id="m.j1.liste.s037" corresp="#o.j1.liste.s037">34. Sœur Philberte de Sainte-Madeleine Morelle.</s></item>
+<item><s xml:id="m.j1.liste.s038" corresp="#o.j1.liste.s038">35. Sœur Madeleine de Sainte-Agathe de Buzanval.</s></item>
+<item><s xml:id="m.j1.liste.s039" corresp="#o.j1.liste.s039">36. Sœur Marie Gabrielle de Sainte-Justine de Conseil.</s></item>
+<item><s xml:id="m.j1.liste.s040" corresp="#o.j1.liste.s040">37. Sœur Liée Madeleine de Sainte-Élisabeth Bouchar chazé.</s></item>
+<item><s xml:id="m.j1.liste.s041" corresp="#o.j1.liste.s041">38. Sœur Anne de Sainte-Cécile Boicervoise.</s></item>
+<item><s xml:id="m.j1.liste.s042" corresp="#o.j1.liste.s042">39. Sœur Catherine de Sainte-Suzanne Champagne.</s>
+<pb n="2r"/></item>
+<item><s xml:id="m.j1.liste.s043" corresp="#o.j1.liste.s043">40. Sœur Anne Marie de Sainte-Eustoquie de Flecelles de Bregy.</s></item>
+<item><s xml:id="m.j1.liste.s044" corresp="#o.j1.liste.s044">41. Sœur Marguerite Agnès de Sainte-Julie Hamelin.</s></item>
+<item><s xml:id="m.j1.liste.s045" corresp="#o.j1.liste.s045">42. Sœur Marie de Sainte-Bénédicte Foucher.</s></item>
+<item><s xml:id="m.j1.liste.s046" corresp="#o.j1.liste.s046">43. Sœur Catherine de Sainte-Pélagie Hamelin.</s></item>
+<item><s xml:id="m.j1.liste.s047" corresp="#o.j1.liste.s047">44. Sœur Marie aimée de Sainte-Pélagie de Buzanval.</s></item>
+<item><s xml:id="m.j1.liste.s048" corresp="#o.j1.liste.s048">45. Sœur Françoise de Sainte-Thérèse de Bernieres.</s></item>
+<item><s xml:id="m.j1.liste.s049" corresp="#o.j1.liste.s049">46. Sœur Anne de Sainte-Thècle Thomas.</s></item>
+<item><s xml:id="m.j1.liste.s050" corresp="#o.j1.liste.s050">47. Sœur Jeanne Radegonde de Sainte-Fare Lombart.</s></item>
+<item><s xml:id="m.j1.liste.s051" corresp="#o.j1.liste.s051">48. Sœur Louise de Sainte-Eugénie Girard.</s></item>
+<item><s xml:id="m.j1.liste.s052" corresp="#o.j1.liste.s052">49. Sœur Françoise Madeleine de Sainte-Julie Baudrand.</s></item>
+<item><s xml:id="m.j1.liste.s053" corresp="#o.j1.liste.s053">50. Sœur Jeanne de Sainte-Aldegonde Deslandres.</s></item>
+<item><s xml:id="m.j1.liste.s054" corresp="#o.j1.liste.s054">51. Sœur Marguerite de Sainte-Thècle Josse.</s></item>
+<item><s xml:id="m.j1.liste.s055" corresp="#o.j1.liste.s055">52. Sœur Marie de Sainte-Agathe Dessaux.</s></item>
+<item><s xml:id="m.j1.liste.s056" corresp="#o.j1.liste.s056">53. Sœur Jeanne de Sainte-Apolline Le Beque.</s></item>
+<item><s xml:id="m.j1.liste.s057" corresp="#o.j1.liste.s057">54. Sœur Catherine de Sainte-Hildegarde Fontaine.</s></item>
+<item><s xml:id="m.j1.liste.s058" corresp="#o.j1.liste.s058">55. Sœur Madeleine de Sainte-Christine Briquet.</s></item>
+<item><s xml:id="m.j1.liste.s059" corresp="#o.j1.liste.s059">56. Sœur Françoise de Sainte-Béatrice Foy.</s></item>
+<item><s xml:id="m.j1.liste.s060" corresp="#o.j1.liste.s060">57. Sœur Anthoinette Catherine de Saint-Joseph de Beauclerc de Saint-Cyr.</s></item>
+<item><s xml:id="m.j1.liste.s061" corresp="#o.j1.liste.s061">58. Sœur Geneviève de Sainte-Dorothée Lambert.</s></item>
+<item><s xml:id="m.j1.liste.s062" corresp="#o.j1.liste.s062">59. Sœur Louise de Sainte-Fare de la Bonnerie.</s></item>
+<item><s xml:id="m.j1.liste.s063" corresp="#o.j1.liste.s063">60. Sœur Marguerite de Sainte-Luce Garnier.</s></item>
+<item><s xml:id="m.j1.liste.s064" corresp="#o.j1.liste.s064">61. Sœur Anne de Sainte-Agathe le Bon.</s></item>
+<item><s xml:id="m.j1.liste.s065" corresp="#o.j1.liste.s065">62. Sœur Anne Julie de Sainte-Synclétique de Remicourt.</s></item>
+<item><s xml:id="m.j1.liste.s066" corresp="#o.j1.liste.s066">63. Sœur Isabelle de Saint-Joseph.</s></item>
+</list>
+<head><s xml:id="m.j1.liste.s067" corresp="#o.j1.liste.s067">novices du chœur.</s></head>
+<list>
+<item><s xml:id="m.j1.liste.s068" corresp="#o.j1.liste.s068">1. Sœur Madeleine de Sainte-Thérèse Sevin.</s></item>
+<item><s xml:id="m.j1.liste.s069" corresp="#o.j1.liste.s069">2. Sœur Hélène de Sainte-Démétriade Benoise.</s></item>
+<item><s xml:id="m.j1.liste.s070" corresp="#o.j1.liste.s070">3. Sœur Marie de Sainte-Anastasie Ratier.</s></item>
+<item><s xml:id="m.j1.liste.s071" corresp="#o.j1.liste.s071">4. Sœur Élisabeth de Sainte-Félicité Akakia Constant.</s></item>
+<item><s xml:id="m.j1.liste.s072" corresp="#o.j1.liste.s072">5. Sœur Geneviève de Sainte-Raingarde le Doux.</s>
+<pb n="2v"/></item>
+</list>
+<head><s xml:id="m.j1.liste.s073" corresp="#o.j1.liste.s073">Professes converses.</s></head>
+<list>
+<item><s xml:id="m.j1.liste.s074" corresp="#o.j1.liste.s074">1. Sœur Marie de Saint-Ignace Pougin.</s></item>
+<item><s xml:id="m.j1.liste.s075" corresp="#o.j1.liste.s075">2. Sœur Marie de la Croix Hervé.</s></item>
+<item><s xml:id="m.j1.liste.s076" corresp="#o.j1.liste.s076">3. Sœur Scholastique de Sainte-Barbe Genin.</s></item>
+<item><s xml:id="m.j1.liste.s077" corresp="#o.j1.liste.s077">4. Sœur Marie de Sainte-Blandine Charpentier.</s></item>
+<item><s xml:id="m.j1.liste.s078" corresp="#o.j1.liste.s078">5. Sœur Jeanne de Sainte-Julienne Guerin.</s></item>
+<item><s xml:id="m.j1.liste.s079" corresp="#o.j1.liste.s079">6. Sœur Catherine de Sainte-Eugénie Guellart [?].</s></item>
+<item><s xml:id="m.j1.liste.s080" corresp="#o.j1.liste.s080">7. Sœur Marie de Saint-Joseph Lorsone.</s></item>
+<item><s xml:id="m.j1.liste.s081" corresp="#o.j1.liste.s081">8. Sœur Jeanne de Sainte-Pélagie Vieillard.</s></item>
+<item><s xml:id="m.j1.liste.s082" corresp="#o.j1.liste.s082">9. Sœur Marie de Sainte-Élisabeth Marnelle [?].</s></item>
+<item><s xml:id="m.j1.liste.s083" corresp="#o.j1.liste.s083">10. Sœur Michelle de Sainte-Mélanie.</s></item>
+<item><s xml:id="m.j1.liste.s084" corresp="#o.j1.liste.s084">11. Sœur Nicolle de Sainte-Albine.</s></item>
+<item><s xml:id="m.j1.liste.s085" corresp="#o.j1.liste.s085">12. Sœur Catherine de Sainte-Théodore Corbillon.</s></item>
+<item><s xml:id="m.j1.liste.s086" corresp="#o.j1.liste.s086">13. Sœur Marie Madeleine de Sainte-Marthe Charron.</s></item>
+<item><s xml:id="m.j1.liste.s087" corresp="#o.j1.liste.s087">14. Sœur Françoise de Sainte-Marthe Bouterouwe [?].</s></item>
+</list>
+<head><s xml:id="m.j1.liste.s088" corresp="#o.j1.liste.s088">Port-Royal des Champs.</s></head>
+<list>
+<item><s xml:id="m.j1.liste.s089" corresp="#o.j1.liste.s089">1. La Mère Marie de Sainte-Madeleine de Fargis prieure.</s></item>
+<item><s xml:id="m.j1.liste.s090" corresp="#o.j1.liste.s090">2. Sœur Jaqueline de Sainte-Euphémie sous-prieure et maîtresse des novices.</s></item>
+<item><s xml:id="m.j1.liste.s091" corresp="#o.j1.liste.s091">3. Sœur Anne de Saint-Augustin Garnier.</s></item>
+<item><s xml:id="m.j1.liste.s092" corresp="#o.j1.liste.s092">4. Sœur Anthoinette de Saint-Augustin Le Gros.</s></item>
+<item><s xml:id="m.j1.liste.s093" corresp="#o.j1.liste.s093">5. Sœur Marguerite de la Passion Guimar.</s></item>
+<item><s xml:id="m.j1.liste.s094" corresp="#o.j1.liste.s094">6. Sœur Geneviève de l'Incarnation Pineau.</s></item>
+<item><s xml:id="m.j1.liste.s095" corresp="#o.j1.liste.s095">7. Sœur Françoise de Sainte-Agathe de Sainte-Marthe.</s></item>
+<item><s xml:id="m.j1.liste.s096" corresp="#o.j1.liste.s096">8. Sœur Jeanne de la Croix Morin.</s></item>
+<item><s xml:id="m.j1.liste.s097" corresp="#o.j1.liste.s097">9. Sœur Marguerite de Sainte-Gertrude Du Pré.</s></item>
+<item><s xml:id="m.j1.liste.s098" corresp="#o.j1.liste.s098">10. Sœur Charlotte de Saint-Bernard de Saint-Simon.</s></item>
+<item><s xml:id="m.j1.liste.s099" corresp="#o.j1.liste.s099">11. Sœur Anne de Sainte-Catherine Buisson.</s></item>
+<item><s xml:id="m.j1.liste.s100" corresp="#o.j1.liste.s100">12. Sœur Geneviève de Sainte-Thérèse Du Val.</s></item>
+<item><s xml:id="m.j1.liste.s101" corresp="#o.j1.liste.s101">13. Sœur Anne de Sainte-Christine Grailler.</s></item>
+<item><s xml:id="m.j1.liste.s102" corresp="#o.j1.liste.s102">14. Sœur Geneviève de Sainte-Thècle Midorge.</s></item>
+<item><s xml:id="m.j1.liste.s103" corresp="#o.j1.liste.s103">15. Sœur Marie Augustine de Sainte-Geneviève Girard de Hélin.</s>
+<pb n="3r"/></item>
+<item><s xml:id="m.j1.liste.s104" corresp="#o.j1.liste.s104">16. Sœur Jeanne de Sainte-Colombe Leullier.</s></item>
+<item><s xml:id="m.j1.liste.s105" corresp="#o.j1.liste.s105">17. Sœur Marie de Sainte-Thérèse Collard.</s></item>
+<item><s xml:id="m.j1.liste.s106" corresp="#o.j1.liste.s106">18. Sœur Denise de Sainte-Anne de Cossard de Flan.</s></item>
+<item><s xml:id="m.j1.liste.s107" corresp="#o.j1.liste.s107">19. Sœur Françoise Louise de Sainte-Claire Le Camus de Rommainville.</s></item>
+<item><s xml:id="m.j1.liste.s108" corresp="#o.j1.liste.s108">20. Sœur Marie de Sainte-Dorothée Perdreau.</s></item>
+<item><s xml:id="m.j1.liste.s109" corresp="#o.j1.liste.s109">21. Sœur Marguerite de Sainte-Euphrosine De Creil.</s></item>
+<item><s xml:id="m.j1.liste.s110" corresp="#o.j1.liste.s110">22. Sœur Jeanne de Sainte-Domitille Personne.</s></item>
+<item><s xml:id="m.j1.liste.s111" corresp="#o.j1.liste.s111">23. Sœur Geneviève de Sainte-Madeleine De la Haye.</s></item>
+<item><s xml:id="m.j1.liste.s112" corresp="#o.j1.liste.s112">24. Sœur Susanne de Sainte-Julienne Olier.</s></item>
+<item><s xml:id="m.j1.liste.s113" corresp="#o.j1.liste.s113">25. Sœur Marguerite de Sainte-Irène Auqueville [?].</s></item>
+<item><s xml:id="m.j1.liste.s114" corresp="#o.j1.liste.s114">26. Sœur Jacqueline de Sainte-Catherine d'Oxine [?].</s></item>
+<item><s xml:id="m.j1.liste.s115" corresp="#o.j1.liste.s115">27. Sœur Catherine de Sainte-[…] Vullart.</s></item>
+</list>
+<head><s xml:id="m.j1.liste.s116" corresp="#o.j1.liste.s116">Professes converses</s></head>
+<list>
+<item><s xml:id="m.j1.liste.s117" corresp="#o.j1.liste.s117">1. Sœur Louise de Saint-Barthélemy Sortier.</s></item>
+<item><s xml:id="m.j1.liste.s118" corresp="#o.j1.liste.s118">2. Sœur Anne de Saint-Paul Renard.</s></item>
+<item><s xml:id="m.j1.liste.s119" corresp="#o.j1.liste.s119">3. Sœur Marie de Sainte-Geneviève Richer.</s></item>
+<item><s xml:id="m.j1.liste.s120" corresp="#o.j1.liste.s120">4. Sœur Madeleine de Sainte-Eulalie de Limoges.</s></item>
+<item><s xml:id="m.j1.liste.s121" corresp="#o.j1.liste.s121">5. Sœur Marguerite de Sainte-Romaine Levi.</s></item>
+<item><s xml:id="m.j1.liste.s122" corresp="#o.j1.liste.s122">6. Sœur Catherine de Sainte-Fébronie le Breton des Lasseaux.</s></item>
+<item><s xml:id="m.j1.liste.s123" corresp="#o.j1.liste.s123">7. Sœur Marie de Sainte-Léocadie de Neüilly.</s></item>
+</list>
+<p><s xml:id="m.j1.liste.s124" corresp="#o.j1.liste.s124">Cela fait, en tout dans les deux maisons, cent onze religieuses professes, quatre-vingt-dix du chœur et vingt et une converses, et cinq novices du chœur.</s>
+<s xml:id="m.j1.liste.s125" corresp="#o.j1.liste.s125">Mais ce nombre diminua bientôt par la mort de sept professes que Dieu retira à lui dans les trois ans et quatre mois qu'il y eut d'intervalle depuis cette visite du lieutenant civil jusqu'à l'enlèvement des Mères.</s>
+<s xml:id="m.j1.liste.s126" corresp="#o.j1.liste.s126">Il en mourut quatre à Paris, dont la première fut ma sœur Anne de Sainte-Thècle, la seconde la Mère Angélique, la troisième ma sœur Françoise de Sainte-Agnès, la quatrième ma sœur Marie-Augustine.</s>
+<pb n="3v"/><s xml:id="m.j1.liste.s127" corresp="#o.j1.liste.s127">Et à Port-Royal des Champs : 1. ma sœur Jacqueline de Sainte-Euphémie ; 2. ma sœur Marie-Gabrielle-Justine ; 3. et ma sœur Marie-Geneviève, religieuse converse.</s></p>
+<p><s xml:id="m.j1.liste.s128" corresp="#o.j1.liste.s128">Dans cet entre-temps de trois années, et ensuite de la mort de la Mère Angélique, il se fit quelque changement dans les deux maisons.</s>
+<s xml:id="m.j1.liste.s129" corresp="#o.j1.liste.s129">Il retourna à celle de Paris treize professes du chœur, savoir : 1. ma sœur Geneviève de l'Incarnation ; 2. ma sœur Françoise-Agathe ; 3. ma sœur Jeanne de la Croix ; 4. ma sœur Marguerite-Gertrude ; 5. ma sœur Geneviève-Thérèse ; 6. ma sœur Geneviève-Thècle ; 7. ma sœur Marie-Augustine ; 8. ma sœur Jeanne-Colombe ; 9. ma sœur Françoise-Louise-Claire ; 10. ma sœur Marie-Dorothée ; 11. ma sœur Marguerite-Euphrosine ; 12. ma sœur Jacqueline-Catherine ; 13. ma sœur Catherine-Eulalie.</s>
+<s xml:id="m.j1.liste.s130" corresp="#o.j1.liste.s130">Et il en revint seulement quatre en leur place, qui sont : 1. ma sœur Marie de Sainte-Euphrasie ; 2. ma sœur Gabrielle-Justine ; 3. ma sœur Jeanne-Apolline ; 4. et ma sœur Catherine-Hildegarde.</s>
+<s xml:id="m.j1.liste.s131" corresp="#o.j1.liste.s131">De sorte que de vingt-sept professes de chœur elles furent réduites à dix-huit, dont il mourut les deux ci-dessus nommées.</s>
+<s xml:id="m.j1.liste.s132" corresp="#o.j1.liste.s132">Ainsi elles ne restèrent plus que seize, qui est le nombre que M. l'archevêque y trouva en faisant la visite ;</s>
+<s xml:id="m.j1.liste.s133" corresp="#o.j1.liste.s133">et à Port-Royal de Paris, soixante-huit professes du chœur et quatorze converses.</s></p>
+<head><s xml:id="m.j1.liste.s134" corresp="#o.j1.liste.s134">Liste des noms des postulantes et pensionnaires qui étaient dans les deux maisons de Paris et des Champs lorsque le lieutenant civil vint signifier l'ordre du roi pour les renvoyer toutes chez leurs parents.</s></head>
+<head><s xml:id="m.j1.liste.s135" corresp="#o.j1.liste.s135">À Port-Royal de Paris.</s></head>
+<head><s xml:id="m.j1.liste.s136" corresp="#o.j1.liste.s136">Postulantes.</s></head>
+<list>
+<item><s xml:id="m.j1.liste.s137" corresp="#o.j1.liste.s137">1. Sœur Marguerite Richer.</s></item>
+<item><s xml:id="m.j1.liste.s138" corresp="#o.j1.liste.s138">2. Sœur Madeleine Lombert.</s>
+<pb n="4r"/></item>
+<item><s xml:id="m.j1.liste.s139" corresp="#o.j1.liste.s139">3. Sœur Madeleine Courtin.</s></item>
+<item><s xml:id="m.j1.liste.s140" corresp="#o.j1.liste.s140">4. Sœur Madeleine Baudran.</s></item>
+<item><s xml:id="m.j1.liste.s141" corresp="#o.j1.liste.s141">5. Sœur Anne-Victoire de Clermont.</s></item>
+<item><s xml:id="m.j1.liste.s142" corresp="#o.j1.liste.s142">6. Sœur Jeanne Hurlot Bazin.</s></item>
+<item><s xml:id="m.j1.liste.s143" corresp="#o.j1.liste.s143">7. Sœur Anne Boisard.</s></item>
+<item><s xml:id="m.j1.liste.s144" corresp="#o.j1.liste.s144">8. Sœur Marie-Nicole Cuvillier.</s></item>
+<item><s xml:id="m.j1.liste.s145" corresp="#o.j1.liste.s145">9. Sœur Madeleine Robert.</s></item>
+<item><s xml:id="m.j1.liste.s146" corresp="#o.j1.liste.s146">10. Sœur Geneviève Garnier.</s></item>
+<item><s xml:id="m.j1.liste.s147" corresp="#o.j1.liste.s147">11. Sœur Marie-Macrine Piran [?].</s></item>
+<item><s xml:id="m.j1.liste.s148" corresp="#o.j1.liste.s148">12. Sœur Marie Azelle.</s></item>
+<item><s xml:id="m.j1.liste.s149" corresp="#o.j1.liste.s149">Mlle Louise d'Albert de Luynes.</s></item>
+<item><s xml:id="m.j1.liste.s150" corresp="#o.j1.liste.s150">Mlle Gabrielle du Gué de Bagnols.</s></item>
+<item><s xml:id="m.j1.liste.s151" corresp="#o.j1.liste.s151">Louise-Marie de Moncy.</s></item>
+<item><s xml:id="m.j1.liste.s152" corresp="#o.j1.liste.s152">Madeleine Picard de Périgny.</s></item>
+<item><s xml:id="m.j1.liste.s153" corresp="#o.j1.liste.s153">Jacqueline Perrier.</s></item>
+<item><s xml:id="m.j1.liste.s154" corresp="#o.j1.liste.s154">Marguerite Perrier.</s></item>
+<item><s xml:id="m.j1.liste.s155" corresp="#o.j1.liste.s155">Gabrielle Feydeau.</s></item>
+<item><s xml:id="m.j1.liste.s156" corresp="#o.j1.liste.s156">Geneviève Robert.</s></item>
+</list>
+<head><s xml:id="m.j1.liste.s157" corresp="#o.j1.liste.s157">Pensionnaires.</s></head>
+<list>
+<item><s xml:id="m.j1.liste.s158" corresp="#o.j1.liste.s158">1. Mlle d'Albert.</s></item>
+<item><s xml:id="m.j1.liste.s159" corresp="#o.j1.liste.s159">2. Mlle de Chars.</s></item>
+<item><s xml:id="m.j1.liste.s160" corresp="#o.j1.liste.s160">3. Mlle Claire-Bénédicte du Plessis-Guénégaud.</s></item>
+<item><s xml:id="m.j1.liste.s161" corresp="#o.j1.liste.s161">4. Mlle Angélique du Plessis-Guénégaud.</s></item>
+<item><s xml:id="m.j1.liste.s162" corresp="#o.j1.liste.s162">5. Mlle Angélique de Canouville de Raffetot.</s></item>
+<item><s xml:id="m.j1.liste.s163" corresp="#o.j1.liste.s163">6. Mlle Catherine de Canouville de Raffetot.</s></item>
+<item><s xml:id="m.j1.liste.s164" corresp="#o.j1.liste.s164">7. Mlle Cécile-Claire-Eugénie de Clermont.</s></item>
+<item><s xml:id="m.j1.liste.s165" corresp="#o.j1.liste.s165">8. Charlotte Magnart de Bernières.</s></item>
+<item><s xml:id="m.j1.liste.s166" corresp="#o.j1.liste.s166">9. Gabrielle Choart de Buzanval.</s></item>
+<item><s xml:id="m.j1.liste.s167" corresp="#o.j1.liste.s167">10. Anne de Boisguilbert.</s></item>
+<item><s xml:id="m.j1.liste.s168" corresp="#o.j1.liste.s168">11. Agathe de Boisguilbert.</s></item>
+<item><s xml:id="m.j1.liste.s169" corresp="#o.j1.liste.s169">12. Marguerite Lombert.</s></item>
+<item><s xml:id="m.j1.liste.s170" corresp="#o.j1.liste.s170">13. Madeleine de la Rogue.</s></item>
+<item><s xml:id="m.j1.liste.s171" corresp="#o.j1.liste.s171">14. Angélique Angran.</s></item>
+<item><s xml:id="m.j1.liste.s172" corresp="#o.j1.liste.s172">15. Madeleine Feydeau.</s></item>
+<item><s xml:id="m.j1.liste.s173" corresp="#o.j1.liste.s173">16. Marie Catelan.</s>
+<pb n="4v"/></item>
+<item><s xml:id="m.j1.liste.s174" corresp="#o.j1.liste.s174">17. Anne Catelan.</s></item>
+<item><s xml:id="m.j1.liste.s175" corresp="#o.j1.liste.s175">18. Anne d'Escarlian.</s></item>
+<item><s xml:id="m.j1.liste.s176" corresp="#o.j1.liste.s176">19. Geneviève d'Escarlian.</s></item>
+<item><s xml:id="m.j1.liste.s177" corresp="#o.j1.liste.s177">20. Geneviève Le Tonnelier.</s></item>
+<item><s xml:id="m.j1.liste.s178" corresp="#o.j1.liste.s178">21. Marie Marsolier.</s></item>
+<item><s xml:id="m.j1.liste.s179" corresp="#o.j1.liste.s179">22. Marguerite Le Caron.</s></item>
+<item><s xml:id="m.j1.liste.s180" corresp="#o.j1.liste.s180">23. Marie Le Gaigneur.</s></item>
+</list>
+<head><s xml:id="m.j1.liste.s181" corresp="#o.j1.liste.s181">À Port-Royal des Champs.</s></head>
+<head><s xml:id="m.j1.liste.s182" corresp="#o.j1.liste.s182">Postulantes.</s></head>
+<list>
+<item><s xml:id="m.j1.liste.s183" corresp="#o.j1.liste.s183">1. Angélique Portelot.</s></item>
+<item><s xml:id="m.j1.liste.s184" corresp="#o.j1.liste.s184">2. Henriette de la Prouterie [?].</s></item>
+<item><s xml:id="m.j1.liste.s185" corresp="#o.j1.liste.s185">3. Marie-Angélique Sirglin [?].</s></item>
+<item><s xml:id="m.j1.liste.s186" corresp="#o.j1.liste.s186">4. Suzanne de la Pailleterie.</s></item>
+<item><s xml:id="m.j1.liste.s187" corresp="#o.j1.liste.s187">5. Françoise Piquenot.</s></item>
+<item><s xml:id="m.j1.liste.s188" corresp="#o.j1.liste.s188">6. Marguerite Chantate.</s></item>
+</list>
+<head><s xml:id="m.j1.liste.s189" corresp="#o.j1.liste.s189">Pensionnaires.</s></head>
+<list>
+<item><s xml:id="m.j1.liste.s190" corresp="#o.j1.liste.s190">1. Hélène de Muskery.</s></item>
+<item><s xml:id="m.j1.liste.s191" corresp="#o.j1.liste.s191">2. Charlotte du Fay.</s></item>
+<item><s xml:id="m.j1.liste.s192" corresp="#o.j1.liste.s192">3. Marie-Catherine Le Maistre.</s></item>
+<item><s xml:id="m.j1.liste.s193" corresp="#o.j1.liste.s193">4. Catherine-Agnès Le Maistre.</s></item>
+<item><s xml:id="m.j1.liste.s194" corresp="#o.j1.liste.s194">5. Marie-Françoise de la Pailleterie.</s></item>
+<item><s xml:id="m.j1.liste.s195" corresp="#o.j1.liste.s195">6. Louise Fleury.</s></item>
+<item><s xml:id="m.j1.liste.s196" corresp="#o.j1.liste.s196">7. Catherine de Guiry.</s></item>
+<item><s xml:id="m.j1.liste.s197" corresp="#o.j1.liste.s197">8. Michelle de Guiry.</s></item>
+<item><s xml:id="m.j1.liste.s198" corresp="#o.j1.liste.s198">9. Marguerite de Guiry.</s></item>
+<item><s xml:id="m.j1.liste.s199" corresp="#o.j1.liste.s199">10. Marie de Villegain.</s></item>
+<item><s xml:id="m.j1.liste.s200" corresp="#o.j1.liste.s200">11. Catherine de Villegain.</s></item>
+<item><s xml:id="m.j1.liste.s201" corresp="#o.j1.liste.s201">12. Françoise de Villegain.</s></item>
+<item><s xml:id="m.j1.liste.s202" corresp="#o.j1.liste.s202">13. Cécile Chantate.</s></item>
+<item><s xml:id="m.j1.liste.s203" corresp="#o.j1.liste.s203">14. Nicole Gallois.</s></item>
+<item><s xml:id="m.j1.liste.s204" corresp="#o.j1.liste.s204">15. Thérèse Gallois.</s></item>
+<item><s xml:id="m.j1.liste.s205" corresp="#o.j1.liste.s205">16. Renée Rerard.</s></item>
+<item><s xml:id="m.j1.liste.s206" corresp="#o.j1.liste.s206">17. Marie-Catherine Rerard.</s></item>
+<item><s xml:id="m.j1.liste.s207" corresp="#o.j1.liste.s207">18. Anne Thevin.</s></item>
+<item><s xml:id="m.j1.liste.s208" corresp="#o.j1.liste.s208">19. Marguerite Vuallon.</s>
+<pb n="5r"/></item>
+<item><s xml:id="m.j1.liste.s209" corresp="#o.j1.liste.s209">20. Angélique Vaultrin.</s></item>
+<item><s xml:id="m.j1.liste.s210" corresp="#o.j1.liste.s210">21. Marguerite Le Fèvre.</s></item>
+<item><s xml:id="m.j1.liste.s211" corresp="#o.j1.liste.s211">22. Isabelle Vullart.</s></item>
+</list>
+<p><s xml:id="m.j1.liste.s212" corresp="#o.j1.liste.s212">Outre ces filles, qui sortirent du monastère en suite de l'ordre du roi, il y avait encore dans les deux maisons, lorsque le lieutenant civil y vint, plusieurs postulantes converses et quelques séculières dont on n'a retenu ni les noms ni le nombre, lesquelles demeurèrent, n'étant pas comprises dans cet ordre ; et qui, étant jointes à toutes celles que nous venons de nommer, tant religieuses que novices, postulantes et pensionnaires, font assurément plus de deux cents personnes dont le monastère était chargé, sans compter le dehors.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

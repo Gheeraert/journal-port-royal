@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1677.m07">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : juillet 1677 (fol. 228v–228v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1677.m07">
+<pb n="228v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f458.item"/>
+<fw type="head" place="top-right">1677. Juillet</fw>
+<head><s xml:id="o.j5.a1677.m07.s001"><lb n="1"/>Juillet</s></head>
+<p><s xml:id="o.j5.a1677.m07.s002"><lb n="2"/>Le Lundy 26.e Apres Vespres on chanta Vespres et un Nocturne des Morts avec les Repons pour le bout de l'an de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Varet.</s></p>
+<p><s xml:id="o.j5.a1677.m07.s003"><lb n="3"/>Le Mardy 27.e Apres tierces on chanta Laudes &amp; la Messe qui fut ditte par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld qui venoit d'arriu<supplied reason="reliure">er</supplied> de Paris expres pour ce sujet, Pendant le <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi> les Ecclesiastiques entrerent pour venir a la representation qui estoit sur la fosse avec le poisle &amp; les herses.</s></p>
+<p><s xml:id="o.j5.a1677.m07.s004"><lb n="4"/>Il estoient 13. le Celebrant, <del rend="strikethrough"><gap reason="illisible"/></del> le Diacre &amp; le Sousdiacre qui estoient <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe.</s>
+<s xml:id="o.j5.a1677.m07.s005">Et en surpl<supplied reason="reliure">is</supplied> <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Thiboust, Bourgeois, de Tillemont, de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert le Maistre, Borel, le Clerc, L'Abbé de Flecelles, L'aumosnie<supplied reason="reliure">r</supplied> de Madame et le Sacristin.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1677.m07">
+<pb n="228v"/>
+<head><s xml:id="m.j5.a1677.m07.s001" corresp="#o.j5.a1677.m07.s001">JUILLET</s></head>
+<p><s xml:id="m.j5.a1677.m07.s002" corresp="#o.j5.a1677.m07.s002">Le lundi 26, après vêpres, on chanta les vêpres et un nocturne des morts avec les répons pour le bout de l'an de M. Varet.</s></p>
+<p><s xml:id="m.j5.a1677.m07.s003" corresp="#o.j5.a1677.m07.s003">Le mardi 27, après tierce, on chanta laudes et la messe, qui fut dite par M. Arnauld, qui venait d'arriver de Paris exprès pour cela ; pendant le Libera, les ecclésiastiques entrèrent pour venir à la représentation, qui était sur la fosse avec le poêle et les herses.</s></p>
+<p><s xml:id="m.j5.a1677.m07.s004" corresp="#o.j5.a1677.m07.s004">Ils étaient treize : le célébrant, le diacre et le sous-diacre, qui étaient M. de Sacy et M. de Sainte-Marthe.</s>
+<s xml:id="m.j5.a1677.m07.s005" corresp="#o.j5.a1677.m07.s005">Et en surplis, MM. Thiboust, Bourgeois, de Tillemont, de Saint-Lambert, Le Maistre, Borel, Le Clerc, l'abbé de Flesselles, l'aumônier de Madame et le sacristain.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

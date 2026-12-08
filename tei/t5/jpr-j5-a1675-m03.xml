@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1675.m03">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : mars 1675 (fol. 186r–187v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1675.m03">
+<pb n="186r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f373.item"/>
+<fw type="head" place="top-right">1675. Mars</fw>
+<fw type="folio" place="top-right">186</fw>
+<head><s xml:id="o.j5.a1675.m03.s001"><lb n="1"/>Mars</s></head>
+<p><s xml:id="o.j5.a1675.m03.s002"><lb n="2"/><note place="margin">Guais novice a <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Cyran.</note>Le Mardy 5.e apres None on dit Vespres &amp; les trois Nocturnes des Morts sans chanter pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Guays qui estoit mort Novice a <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Cyran le Jeudy 21.e fevrier</s></p>
+<p><s xml:id="o.j5.a1675.m03.s003"><lb n="3"/>Le Mecredy 6.e Apres tierces on chanta Laudes &amp; la Messe sans le <foreign xml:lang="la" rend="underline">Libera</foreign>.</s>
+<s xml:id="o.j5.a1675.m03.s004">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Burlugay qui se trouva alors ceans.</s></p>
+<p><s xml:id="o.j5.a1675.m03.s005"><lb n="4"/>Le Mecredy 13.e pour memoire de l'accident arrivé a pareil jour il y avoit un an, l'on fit apres Vespres une Procession d'action de graces pour remercier Dieu premierement, de nous avoir preservées d'une incendie entiere que nous n'aurions pû echapper sans le prompt secours qu'il permit que nous receussions de tout le voisinage,</s>
+<s xml:id="o.j5.a1675.m03.s006">Et en 2.d lieu pour luy rendre grace <del rend="strikethrough">aussy</del> de ce qu'il nous avoit donné le moyen d'en reparer si promptement les ruines sans en estre incommodées, par l'assistance de tant de personnes qui avoient voulu contribuer de leur part a ce retablissement plus heureux que l'on ne l'auroit ozé esperer ny entreprendre sans cela.</s></p>
+<p><s xml:id="o.j5.a1675.m03.s007"><lb n="5"/>Le Jeudy 14 Nostre Mere proposa aux Soeurs du Chapitre de renouveller le voeu de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Joseph qui avoit esté interrompu l'année precedente.</s>
+<s xml:id="o.j5.a1675.m03.s008">Elle dit que ce qui avoit porté a l'interrompre estoit que l'on ne croyoit plus necessaire de le continuer, les raisons pour lesquelles on l'avoit fait ne subsistant plus depuis la paix de l'Eglise et le retablissem<supplied reason="reliure">en</supplied>t de cette Maison.</s>
+<s xml:id="o.j5.a1675.m03.s009">Que l'on avoit cru aussy a propos de le retrancher a cause du dessein que l'on avoit de prendre le pseautier, la <choice><abbr>Com.té</abbr><expan>Communauté</expan></choice> estant deja bien surchargée de suffrages et de prieres extraordinaires,</s>
+<s xml:id="o.j5.a1675.m03.s010">Mais que comme l'on ne pouvoit entreprendre le pseautier qu'avec le nouveau breviaire qu'on ne croyoit pas pouvoir estre achevé d'un an elle avoit eu pensée de faire de nouveau ce voeu a <choice><abbr>S.</abbr><expan>Saint</expan></choice> Joseph si la <choice><abbr>Com.té</abbr><expan>Communauté</expan></choice>
+<pb n="186v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f374.item"/><fw type="head" place="top-right">1675. Mars</fw><lb n="1"/>l'agreoit pour trois intentions principalement sur lesquelles ell<supplied reason="reliure">e</supplied><gap reason="illisible"/> et parla aux <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> et que je ne mets point icy parce que cela se <supplied reason="reliure">trouve</supplied> ailleurs dans le papier ecrit et signé d'elle et de la Prieure &amp; So<supplied reason="reliure">usprieure</supplied> que l'on a accoutumé d'exposer dans l'avant Choeur pour ces so<supplied reason="reliure">rtes</supplied> de voeux.</s></p>
+<p><s xml:id="o.j5.a1675.m03.s011"><lb n="2"/>Le Mecredy 20.e <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'Evesque de Chalons arriva cea<supplied reason="reliure">ns</supplied> pour voir la Mere Madeleine dont il avoit appris le per<supplied reason="reliure">il</supplied>.</s></p>
+<p><s xml:id="o.j5.a1675.m03.s012"><lb n="3"/>Le Jeudy 21. Jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist Elle eut une nouvelle atta<supplied reason="reliure">que</supplied> sur les 5. heures du matin.</s>
+<s xml:id="o.j5.a1675.m03.s013">Elle luy prit en un moment qu<supplied reason="reliure">'elle</supplied> demeura tout d'un coup sans pouvoir repondre a ce qu'on luy <supplied reason="reliure">disoit</supplied>.</s>
+<s xml:id="o.j5.a1675.m03.s014">On fit entrer <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois pour la confesser et a six heure<supplied reason="reliure">s il</supplied> luy donna le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Viatique qu'elle receut avec connoissance m<supplied reason="reliure">ais</supplied> sans pouvoir dire que quelques paroles.</s>
+<s xml:id="o.j5.a1675.m03.s015">Elle revint de cet a<supplied reason="reliure">ccident</supplied></s>
+<s xml:id="o.j5.a1675.m03.s016">Mais le mal se rejetta de nouveau sur le costé gauche &amp; plu<supplied reason="reliure">s</supplied> que l'autrefois en sorte qu'elle ne voyoit plus du tout de ce co<supplied reason="reliure">sté</supplied> &amp; sa bouche n'avoit point de mouvement et estoit toute tourn<supplied reason="reliure">ée la</supplied> paralisie estant sur son visage comme sur le reste du corps.</s>
+<s xml:id="o.j5.a1675.m03.s017"><supplied reason="reliure">Ce qui</supplied> luy donnoit bien de la peine a parler.</s>
+<s xml:id="o.j5.a1675.m03.s018">Sa teste s'estant ain<supplied reason="reliure">sy</supplied> dechargée elle avoit l'esprit tout a elle et edifioit toute la Com<supplied reason="reliure">munauté</supplied> parlant a toutes celles qui l'alloient voir pour luy dire quel<supplied reason="reliure">que</supplied> petit mot et se recommander a ses prieres avec tant de cha<supplied reason="reliure">rité</supplied> de lumiere et d'application au besoin de chacune qu'elles ad<supplied reason="reliure">miroient</supplied> combien son humilité avoit caché le fond de grace et de v<supplied reason="reliure">ertu</supplied> qui estoit en elle</s></p>
+<p><s xml:id="o.j5.a1675.m03.s019"><lb n="4"/>Apres tierces <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Chaalons confirma Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Olimpe le Maistre et <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de la Court au bois que <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Longueville nomma &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy sa Niece</s></p>
+<p><s xml:id="o.j5.a1675.m03.s020"><lb n="5"/>Il arriva une meprise a cette confirmation que plusieurs prirent a mauvais augure et qui fut tres mortifiante.</s>
+<pb n="187r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f375.item"/><fw type="head" place="top-right">1675. Mars</fw><fw type="folio" place="top-right">187</fw></p>
+<p><s xml:id="o.j5.a1675.m03.s021"><lb n="1"/><hi rend="underline"><foreign xml:lang="la" rend="underline">Veni Creator</foreign></hi> ayant esté chanté apres tierces selon la coutume <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Chaalons decendit de l'Autel pour venir a la grille ou tout le monde l'attendoit <del rend="strikethrough">tant</del> au dedans, <del rend="strikethrough">qu'</del> <add place="above">et</add> au dehors <del rend="strikethrough">ou</del> plusieurs personnes <add place="above">qui</add> devoient estre confirmez <del rend="strikethrough">qui</del> s'estoient <add place="above">deja</add> rangez proches</s>
+<s xml:id="o.j5.a1675.m03.s022">Comme il alloit commencer les prieres on s'apperceut qu'il n'y avoit point de <add place="above">saint</add> Cresme.</s>
+<s xml:id="o.j5.a1675.m03.s023">On courut promptement a <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert ou <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé ne se trouva point parce qu'il estoit allé a la Brosse,</s>
+<s xml:id="o.j5.a1675.m03.s024">De sorte qu'il fallut aller de la a Magny pendant quoy il se passa bien du temps.</s>
+<s xml:id="o.j5.a1675.m03.s025">Et ce qui estoit plus fascheux <del rend="strikethrough"><gap reason="illisible"/></del> <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Chaalons estoit encore si foible de sa maladie que l'on avoit eu peine a le prier de cette Ceremonie qu'il devoit faire seule sans dire la Messe parce qu'il n'estoit pas encore en estat <add place="above">de la dire</add> <del rend="strikethrough">dans</del> <add place="above">sur</add> <gap reason="illisible"/>, et il avoit seulement dessein de l'entendre comme il fit dans cette espace, <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Sacy estant incontinent monté a l'Autel pour la dire,</s>
+<s xml:id="o.j5.a1675.m03.s026">Mais elle n'occupa pas tout le temps de cette grande attente</s></p>
+<p><s xml:id="o.j5.a1675.m03.s027"><lb n="2"/>Apres la Confirmation on decendit la Suspension &amp; <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'Evesque vint luy mesme a la grille communier la <choice><abbr>D.lle</abbr><expan>Demoiselle</expan></choice> qu'il avoit confirmé</s>
+<s xml:id="o.j5.a1675.m03.s028">Au sortir de l'Eglise il entra pour voir la Mere Madeleine qui luy parla tres bien,</s>
+<s xml:id="o.j5.a1675.m03.s029">Il en fut fort content et tres edifié</s></p>
+<p><s xml:id="o.j5.a1675.m03.s030"><lb n="3"/>Le Vendredy 22.e La Communauté receut sa benediction a la grande grille du Choeur et il rentra en suitte pour dire Adieu a la Mere Madeleine.</s></p>
+<p><s xml:id="o.j5.a1675.m03.s031"><lb n="4"/>Lors qu'il fut party on fit au dehors l'enterrement d'un pauvre garcon Innocent qui estoit mort aux Granges ou on l'avoit retiré par charité depuis quelque temps.</s>
+<s xml:id="o.j5.a1675.m03.s032">On dit une Messe basse auparavant sur son corps dans la petite Chappelle de la Vierge ou il avoit esté posé, n'estant point entré dans l'Eglise a cause de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Chaalons et de la ceremonie</s>
+<pb n="187v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f376.item"/><fw type="head" place="top-right">1675. Mars.</fw></p>
+<p><s xml:id="o.j5.a1675.m03.s033"><lb n="1"/>Le Dimanche 24.e A huit heures du soir Mesdames <supplied reason="reliure">de</supplied> Buniere <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> de Jouarre arriverent ceans.</s>
+<s xml:id="o.j5.a1675.m03.s034">Elles av<supplied reason="reliure">oient</supplied> souhaitté d'y passer quelques jours auparavant que <supplied reason="reliure">de</supplied> s'en aller a leur Maison de Mouchy.</s></p>
+<p><s xml:id="o.j5.a1675.m03.s035"><lb n="2"/>Le Dimanche de la Passion 31. du Mois Il mourut a V<supplied reason="reliure">aumu</supplied>rier un pauvre garcon fils de Jeanne Lesguieres une <gap reason="illisible"/> Servantes.</s>
+<s xml:id="o.j5.a1675.m03.s036">Il n'estoit malade que de la veille au soir d<supplied reason="reliure">'une</supplied> esquilancie qui luy avoit pris apres avoir travaillé to<supplied reason="reliure">ut le</supplied> jour a son ordinaire.</s>
+<s xml:id="o.j5.a1675.m03.s037">Il ne se plaignoit d'aucun autre ma<supplied reason="reliure">l que</supplied> de mal de gorge.</s>
+<s xml:id="o.j5.a1675.m03.s038">On le saigna pour cela le matin, et n'estan<supplied reason="reliure">t pas</supplied> plus mal l'apres disnée comme elle le dit a tous ceux qu'elle <supplied reason="reliure">vit</supplied> en venant icy a Vespres, comme on retourna apres qu'elles <supplied reason="reliure">furent</supplied> dittes pour le saigner <del rend="strikethrough">sel</del> une seconde fois selon que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> H<supplied reason="reliure">amon</supplied> l'avoit ordonné, le Chirurgien qui estoit <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Paco s'estant en devoir de le faire on s'apperceut qu'il agonisoit, et a l'in<supplied reason="reliure">stant il</supplied> rendit l'esprit entre leurs mains.</s>
+<s xml:id="o.j5.a1675.m03.s039">On courut a <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert, <supplied reason="reliure">mais</supplied> il estoit mort quand <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> le Curé arriva.</s>
+<s xml:id="o.j5.a1675.m03.s040">Il luy fit le len<supplied reason="reliure">de</supplied>main un Enterrement <del rend="strikethrough"><gap reason="illisible"/></del> honnorable ou se trouveren<supplied reason="reliure">t</supplied> nos Messieurs et nos gens.</s></p>
+<p><s xml:id="o.j5.a1675.m03.s041"><lb n="3"/>Il avoit esté confirmé par <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Meaux le dernier voyage qu'il avoit fait ceans.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1675.m03">
+<pb n="186r"/>
+<head><s xml:id="m.j5.a1675.m03.s001" corresp="#o.j5.a1675.m03.s001">Mars.</s></head>
+<p><s xml:id="m.j5.a1675.m03.s002" corresp="#o.j5.a1675.m03.s002">[Note marginale : Guais, novice à Saint-Cyran.] Le mardi 5, après None, on dit sans chanter les Vêpres et les trois nocturnes des morts pour M. Guays, mort novice à Saint-Cyran le jeudi 21 février.</s></p>
+<p><s xml:id="m.j5.a1675.m03.s003" corresp="#o.j5.a1675.m03.s003">Le mercredi 6, après Tierce, on chanta Laudes et la messe, sans le Libera.</s>
+<s xml:id="m.j5.a1675.m03.s004" corresp="#o.j5.a1675.m03.s004">Ce fut M. Burlugay, qui se trouvait alors céans.</s></p>
+<p><s xml:id="m.j5.a1675.m03.s005" corresp="#o.j5.a1675.m03.s005">Le mercredi 13, en mémoire de l'accident arrivé le même jour un an plus tôt, on fit après Vêpres une procession d'action de grâces, pour remercier Dieu, premièrement, de nous avoir préservées d'un incendie complet, auquel nous n'aurions pu échapper sans le prompt secours qu'il permit que nous recevions de tout le voisinage.</s>
+<s xml:id="m.j5.a1675.m03.s006" corresp="#o.j5.a1675.m03.s006">Et en second lieu, pour lui rendre grâces de nous avoir donné le moyen d'en réparer si promptement les ruines sans en être incommodées, grâce à l'assistance de tant de personnes qui avaient voulu contribuer pour leur part à ce rétablissement, plus heureux que l'on n'aurait osé l'espérer ni l'entreprendre sans cela.</s></p>
+<p><s xml:id="m.j5.a1675.m03.s007" corresp="#o.j5.a1675.m03.s007">Le jeudi 14, notre Mère proposa aux sœurs du chapitre de renouveler le vœu à saint Joseph, qui avait été interrompu l'année précédente.</s>
+<s xml:id="m.j5.a1675.m03.s008" corresp="#o.j5.a1675.m03.s008">Elle dit que ce qui avait porté à l'interrompre était qu'on ne croyait plus nécessaire de le continuer, les raisons pour lesquelles on l'avait fait ne subsistant plus depuis la paix de l'Église et le rétablissement de cette maison.</s>
+<s xml:id="m.j5.a1675.m03.s009" corresp="#o.j5.a1675.m03.s009">Qu'on avait cru aussi à propos de le retrancher à cause du dessein que l'on avait de prendre le psautier, la communauté étant déjà bien chargée de suffrages et de prières extraordinaires.</s>
+<pb n="186v"/><s xml:id="m.j5.a1675.m03.s010" corresp="#o.j5.a1675.m03.s010">Mais que, comme on ne pouvait entreprendre le psautier qu'avec le nouveau bréviaire, qu'on ne croyait pas pouvoir être achevé avant un an, elle avait pensé faire de nouveau ce vœu à saint Joseph, si la communauté l'agréait, pour trois intentions principales, sur lesquelles elle [...] et parla aux sœurs, et que je ne rapporte pas ici parce qu'elles se trouvent ailleurs, dans le papier écrit et signé d'elle, de la prieure et de la sous-prieure, que l'on a coutume d'exposer dans l'avant-chœur pour ces sortes de vœux.</s></p>
+<p><s xml:id="m.j5.a1675.m03.s011" corresp="#o.j5.a1675.m03.s011">Le mercredi 20, M. l'évêque de Châlons arriva céans pour voir la Mère Madeleine, dont il avait appris le péril.</s></p>
+<p><s xml:id="m.j5.a1675.m03.s012" corresp="#o.j5.a1675.m03.s012">Le jeudi 21, jour de saint Benoît, elle eut une nouvelle attaque vers cinq heures du matin.</s>
+<s xml:id="m.j5.a1675.m03.s013" corresp="#o.j5.a1675.m03.s013">Elle la prit en un instant, en sorte qu'elle demeura tout d'un coup sans pouvoir répondre à ce qu'on lui disait.</s>
+<s xml:id="m.j5.a1675.m03.s014" corresp="#o.j5.a1675.m03.s014">On fit entrer M. Bourgeois pour la confesser, et à six heures il lui donna le saint viatique, qu'elle reçut avec connaissance, mais sans pouvoir dire que quelques paroles.</s>
+<s xml:id="m.j5.a1675.m03.s015" corresp="#o.j5.a1675.m03.s015">Elle revint de cet accident.</s>
+<s xml:id="m.j5.a1675.m03.s016" corresp="#o.j5.a1675.m03.s016">Mais le mal se rejeta de nouveau sur le côté gauche, et plus que l'autre fois, en sorte qu'elle ne voyait plus du tout de ce côté, et que sa bouche n'avait plus de mouvement et était toute tordue, la paralysie atteignant son visage comme le reste du corps.</s>
+<s xml:id="m.j5.a1675.m03.s017" corresp="#o.j5.a1675.m03.s017">Ce qui lui donnait bien de la peine à parler.</s>
+<s xml:id="m.j5.a1675.m03.s018" corresp="#o.j5.a1675.m03.s018">Sa tête s'étant ainsi dégagée, elle avait l'esprit tout à elle et édifiait toute la communauté, parlant à toutes celles qui allaient la voir pour lui dire un petit mot et se recommander à ses prières, avec tant de charité, de lumière et d'attention aux besoins de chacune, qu'elles admiraient combien son humilité avait caché le fond de grâce et de vertu qui était en elle.</s></p>
+<p><s xml:id="m.j5.a1675.m03.s019" corresp="#o.j5.a1675.m03.s019">Après Tierce, M. de Châlons confirma ma sœur Olympe Le Maistre et Mlle de La Courtaubois, que Mme de Longueville nomma ; M. de Sacy nomma sa nièce.</s></p>
+<p><s xml:id="m.j5.a1675.m03.s020" corresp="#o.j5.a1675.m03.s020">Il se produisit à cette confirmation une méprise que plusieurs prirent pour un mauvais augure et qui fut très mortifiante.</s>
+<pb n="187r"/></p>
+<p><s xml:id="m.j5.a1675.m03.s021" corresp="#o.j5.a1675.m03.s021">Le Veni Creator ayant été chanté après Tierce selon la coutume, M. de Châlons descendit de l'autel pour venir à la grille, où tout le monde l'attendait, au-dedans comme au-dehors, où plusieurs personnes qui devaient être confirmées s'étaient déjà rangées tout près.</s>
+<s xml:id="m.j5.a1675.m03.s022" corresp="#o.j5.a1675.m03.s022">Comme il allait commencer les prières, on s'aperçut qu'il n'y avait point de saint chrême.</s>
+<s xml:id="m.j5.a1675.m03.s023" corresp="#o.j5.a1675.m03.s023">On courut promptement à Saint-Lambert, où M. le curé ne se trouva pas, parce qu'il était allé à la Brosse.</s>
+<s xml:id="m.j5.a1675.m03.s024" corresp="#o.j5.a1675.m03.s024">Si bien qu'il fallut aller de là à Magny, ce qui prit beaucoup de temps.</s>
+<s xml:id="m.j5.a1675.m03.s025" corresp="#o.j5.a1675.m03.s025">Et ce qui était plus fâcheux, M. de Châlons était encore si faible de sa maladie qu'on avait eu de la peine à le prier de cette cérémonie, qu'il devait faire seule, sans dire la messe, n'étant pas encore en état de la dire [...] ; il avait seulement l'intention de l'entendre, comme il le fit pendant ce temps, M. de Sacy étant aussitôt monté à l'autel pour la dire.</s>
+<s xml:id="m.j5.a1675.m03.s026" corresp="#o.j5.a1675.m03.s026">Mais elle n'occupa pas tout le temps de cette longue attente.</s></p>
+<p><s xml:id="m.j5.a1675.m03.s027" corresp="#o.j5.a1675.m03.s027">Après la confirmation, on descendit la suspense, et M. l'évêque vint lui-même à la grille donner la communion à la demoiselle qu'il avait confirmée.</s>
+<s xml:id="m.j5.a1675.m03.s028" corresp="#o.j5.a1675.m03.s028">Au sortir de l'église, il entra pour voir la Mère Madeleine, qui lui parla très bien.</s>
+<s xml:id="m.j5.a1675.m03.s029" corresp="#o.j5.a1675.m03.s029">Il en fut fort content et très édifié.</s></p>
+<p><s xml:id="m.j5.a1675.m03.s030" corresp="#o.j5.a1675.m03.s030">Le vendredi 22, la communauté reçut sa bénédiction à la grande grille du chœur, et il rentra ensuite pour dire adieu à la Mère Madeleine.</s></p>
+<p><s xml:id="m.j5.a1675.m03.s031" corresp="#o.j5.a1675.m03.s031">Après son départ, on fit au-dehors l'enterrement d'un pauvre garçon innocent, mort aux Granges, où on l'avait recueilli par charité depuis quelque temps.</s>
+<s xml:id="m.j5.a1675.m03.s032" corresp="#o.j5.a1675.m03.s032">On dit auparavant une messe basse sur son corps dans la petite chapelle de la Vierge, où il avait été déposé, sans être entré dans l'église à cause de M. de Châlons et de la cérémonie.</s>
+<pb n="187v"/></p>
+<p><s xml:id="m.j5.a1675.m03.s033" corresp="#o.j5.a1675.m03.s033">Le dimanche 24, à huit heures du soir, Mesdames de Buniere, religieuses de Jouarre, arrivèrent céans.</s>
+<s xml:id="m.j5.a1675.m03.s034" corresp="#o.j5.a1675.m03.s034">Elles avaient souhaité y passer quelques jours avant de se rendre à leur maison de Mouchy.</s></p>
+<p><s xml:id="m.j5.a1675.m03.s035" corresp="#o.j5.a1675.m03.s035">Le dimanche de la Passion, 31 du mois, mourut à Vaumurier un pauvre garçon, fils de Jeanne Lesguières, une [...] servantes.</s>
+<s xml:id="m.j5.a1675.m03.s036" corresp="#o.j5.a1675.m03.s036">Il n'était malade que depuis la veille au soir, d'une esquinancie qui l'avait pris après avoir travaillé toute la journée comme d'ordinaire.</s>
+<s xml:id="m.j5.a1675.m03.s037" corresp="#o.j5.a1675.m03.s037">Il ne se plaignait d'aucun autre mal que d'un mal de gorge.</s>
+<s xml:id="m.j5.a1675.m03.s038" corresp="#o.j5.a1675.m03.s038">On le saigna pour cela le matin ; et comme il n'allait pas plus mal l'après-dînée, ainsi que sa mère le dit à tous ceux qu'elle vit en venant ici à Vêpres, on retourna, après qu'elles furent dites, pour le saigner une seconde fois comme M. Hamon l'avait ordonné ; mais au moment où le chirurgien, qui était M. Paco, se mettait en devoir de le faire, on s'aperçut qu'il agonisait, et à l'instant il rendit l'esprit entre leurs mains.</s>
+<s xml:id="m.j5.a1675.m03.s039" corresp="#o.j5.a1675.m03.s039">On courut à Saint-Lambert, mais il était mort quand M. le curé arriva.</s>
+<s xml:id="m.j5.a1675.m03.s040" corresp="#o.j5.a1675.m03.s040">Celui-ci lui fit le lendemain un enterrement honorable, où se trouvèrent nos Messieurs et nos gens.</s></p>
+<p><s xml:id="m.j5.a1675.m03.s041" corresp="#o.j5.a1675.m03.s041">Il avait été confirmé par M. de Meaux lors du dernier séjour que celui-ci avait fait céans.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

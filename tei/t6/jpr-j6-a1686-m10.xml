@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1686.m10">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : octobre 1686 : fin de l'obit de M. d'Andilly ; la sœur Bénédicte ; fête de sainte Ursule (fol. 254r–254v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1686.m10">
+<pb n="254r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f551.item"/>
+<head><s xml:id="o.j6.a1686.m10.s001"><lb n="1"/>Octobre</s></head>
+<p><s xml:id="o.j6.a1686.m10.s002"><lb n="2"/>Le Mardy 1.er Apres tierces on psalmodia Laudes des Morts &amp; en suite l'on chanta la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> pour acheuer l'obit de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> D'Andilly qui auoit été interrompu par la mort de nos deux <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice></s>
+<s xml:id="o.j6.a1686.m10.s003">Apres la Messe l'on chanta <foreign xml:lang="la" rend="underline">Libera</foreign> selon la coutume sur la sepulture</s>
+<s xml:id="o.j6.a1686.m10.s004">les Ecclesiastiques n'y entrerent point.</s></p>
+<p><s xml:id="o.j6.a1686.m10.s005"><lb n="3"/>Le Jeudy 3.e Apres la grande Messe <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace donna les Sacremens a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Benedicte qui étoit malade depuis le Jeudy precedent durant la grande Messe d'vne fieure tierce qui luy faisoit perdre la connoiss<supplied reason="reliure">ance</supplied>
+<pb n="254v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f552.item"/><fw type="head" place="top-right">1686. Octobre Nouemb.</fw><lb n="1"/>dans ses accés</s>
+<s xml:id="o.j6.a1686.m10.s006">Depuis le Dimanche sa fieure s'étoit doublée, et l'on remarquoit deux redoublem<supplied reason="reliure">ens</supplied> par jour.</s></p>
+<p><s xml:id="o.j6.a1686.m10.s007"><lb n="2"/>Le Lundy 21.e L'on fit feste chaumée de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Vrsule comme l'on auoit fait les années precedentes depuis 168<supplied reason="reliure">3</supplied> que les reliques auoient été leuées.</s>
+<s xml:id="o.j6.a1686.m10.s008">Mais l'on ne fit pas la procession étant a present transportées dans le bas côté</s>
+<s xml:id="o.j6.a1686.m10.s009">ou au lieu de cela l'on fit vn Salut apres la grande Messe.</s>
+<s xml:id="o.j6.a1686.m10.s010">Le Chandelier de <foreign xml:lang="la" rend="underline">Salue</foreign> étoit allumé deuant la Chasse, &amp; l'on auoit mis dans la petite Chappelle au dessous sur la credence ordinaire la petite chasse &amp; les autres Reliquaires dans lesquels il y a des Reliques de ces <choice><abbr>S.tes</abbr><expan>Saintes</expan></choice> Vierges.</s>
+<s xml:id="o.j6.a1686.m10.s011">Tout cecy se doit obseruer a l'auenir de la même maniere &amp; l'on doit se souuenir de mettre le Chandelier &amp; de l'allumer <supplied reason="reliure">a</supplied> les premieres Vespres &amp; le lendemain pendant la grande Messe &amp; les secondes Vespres</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1686.m10">
+<pb n="254r"/>
+<head><s xml:id="m.j6.a1686.m10.s001" corresp="#o.j6.a1686.m10.s001">Octobre.</s></head>
+<p><s xml:id="m.j6.a1686.m10.s002" corresp="#o.j6.a1686.m10.s002">Le mardi 1er, après tierce, on psalmodia les laudes des morts, et ensuite on chanta la messe de Requiem, pour achever l'obit de M. d'Andilly, qui avait été interrompu par la mort de nos deux sœurs.</s>
+<s xml:id="m.j6.a1686.m10.s003" corresp="#o.j6.a1686.m10.s003">Après la messe, on chanta le Libera sur la sépulture, selon la coutume.</s>
+<s xml:id="m.j6.a1686.m10.s004" corresp="#o.j6.a1686.m10.s004">Les ecclésiastiques n'y entrèrent point.</s></p>
+<p><pb n="254v"/><s xml:id="m.j6.a1686.m10.s005" corresp="#o.j6.a1686.m10.s005">Le jeudi 3, après la grand-messe, M. Eustace donna les sacrements à ma sœur Bénédicte, qui était malade depuis le jeudi précédent, pendant la grand-messe, d'une fièvre tierce qui lui faisait perdre la connaissance dans ses accès.</s>
+<s xml:id="m.j6.a1686.m10.s006" corresp="#o.j6.a1686.m10.s006">Depuis le dimanche, sa fièvre était devenue double, et l'on remarquait deux redoublements par jour.</s></p>
+<p><s xml:id="m.j6.a1686.m10.s007" corresp="#o.j6.a1686.m10.s007">Le lundi 21, on fit fête chômée de sainte Ursule, comme on l'avait fait les années précédentes depuis 1683, où les reliques avaient été levées.</s>
+<s xml:id="m.j6.a1686.m10.s008" corresp="#o.j6.a1686.m10.s008">Mais on ne fit pas la procession, car elles sont à présent transportées dans le bas-côté.</s>
+<s xml:id="m.j6.a1686.m10.s009" corresp="#o.j6.a1686.m10.s009">Au lieu de cela, on fit un salut après la grand-messe.</s>
+<s xml:id="m.j6.a1686.m10.s010" corresp="#o.j6.a1686.m10.s010">Le chandelier du Salve était allumé devant la châsse, et l'on avait mis, dans la petite chapelle au-dessous, sur la crédence ordinaire, la petite châsse et les autres reliquaires dans lesquels il y a des reliques de ces saintes vierges.</s>
+<s xml:id="m.j6.a1686.m10.s011" corresp="#o.j6.a1686.m10.s011">Tout ceci doit s'observer à l'avenir de la même manière, et l'on doit se souvenir de mettre le chandelier et de l'allumer aux premières vêpres, et le lendemain pendant la grand-messe et les secondes vêpres.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

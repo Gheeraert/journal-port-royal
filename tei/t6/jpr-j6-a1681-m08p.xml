@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1681.m08p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : août 1681 : lettre du duc de Roannez à Mlle de Vertus sur les confesseurs (31 août) (fol. 133r–134v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1681.m08p">
+<pb n="133r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f305.item"/>
+<fw type="head" place="top-right">M. de Roannais touchant les Confesseurs Dernier Aoust 81</fw>
+<fw type="folio" place="top-right">133</fw>
+<p><s xml:id="o.j6.a1681.m08p.s001"><lb n="1"/>Je suis confus mademoiselle de ce que vous me faites l'honneur de me dire par vostre lettre.</s>
+<s xml:id="o.j6.a1681.m08p.s002">Je ne merite seullement pas que vous &amp; la mere Angelique m'employiez dans vne affaire de la nature de celle dont vous auez bien voullu que j'entretinse <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'archeuesque.</s>
+<s xml:id="o.j6.a1681.m08p.s003">J'ay veu aujourdhuy M. de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Benoist que j'ay trouué dans les dispositions que vous me marquez, &amp; je luy ay fait plaisir de luy dire la confiance que la mere abesse &amp; vous auez en luy.</s>
+<s xml:id="o.j6.a1681.m08p.s004">Il juge a propos que la mere abesse luy enuoye la lettre qu'elle doit escrire a M. l'arch<choice><abbr>.</abbr><expan>euesque</expan></choice> &amp; puis que vous souhaitez que je vous en dise mon auis ce l'est aussy.</s>
+<s xml:id="o.j6.a1681.m08p.s005">Je luy ay donné ceux que j'ay proposez pour confesseurs, &amp; je croy vous deuoir dire mademoiselle comment cela s'est passé.</s>
+<s xml:id="o.j6.a1681.m08p.s006">Je nommay d'abord M. de Beaupuy &amp; je trouuay dans M. l'arch<choice><abbr>.</abbr><expan>euesque</expan></choice> tant de disposition a vous faire plaisir a vous a la mere abesse &amp; a toute la communauté que je creus luy deuoir nommer <add place="above">aussy</add> M. Burlugay &amp; M. Eustache.</s>
+<s xml:id="o.j6.a1681.m08p.s007">Et ce qui m'engagea encore dauantage a cela c'est qu'il me dit qu'il luy en falloit nommer plusieurs.</s>
+<s xml:id="o.j6.a1681.m08p.s008">Je luy parlay de M. le Tourneux sans luy dire ce que la mere abesse m'auoit confié.</s>
+<s xml:id="o.j6.a1681.m08p.s009">Mais il me temoigna n'estre pas content de luy parce qu'il auoit eté a <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> en cachete, c'est le mot dont il se seruit.</s>
+<s xml:id="o.j6.a1681.m08p.s010">Je luy dis qu'estant tombé malade pres de <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> il y estoit venu pour auoir plus de secours.</s>
+<s xml:id="o.j6.a1681.m08p.s011">M. l'arch<choice><abbr>.</abbr><expan>euesque</expan></choice> me dit qu'il le scauoit, &amp; nous changeames de discours car je ne jugeay pas a propos de m'estendre dauantage sur celluy la.</s>
+<s xml:id="o.j6.a1681.m08p.s012">Vous jugez bien mademoiselle qu'apres auoir nommé M. de Beaupuy M. Burlugay &amp; M. Eustache la mere abesse les doit proposer touts trois dans sa lettre.</s>
+<s xml:id="o.j6.a1681.m08p.s013">M. de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist croit qu'il faut marquer dans la lettre que M. de Beaupuy a
+<pb n="133v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f306.item"/><lb n="1"/>eté superieur des Vrsulines de Beauuais, &amp; ses autres employs s'il en a eu.</s>
+<s xml:id="o.j6.a1681.m08p.s014">Ne jugeriez <del rend="strikethrough">pas</del> vous pas aussy <add place="above">a propos</add> de marquer que M. Burlugay est Theologal a Sens,</s>
+<s xml:id="o.j6.a1681.m08p.s015">&amp; que M. de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Benoist dit a M. l'arch<choice><abbr>.</abbr><expan>euesque</expan></choice> que comme on luy propose M. Burlugay <del rend="strikethrough"><gap reason="illisible"/></del> sans luy en auoir fait parler &amp; meme M. de Beaupuy &amp; M. Eustache on le prie que ceux qu'il n'acceptera pas ne sachent point qu'ils ayent esté proposez.</s>
+<s xml:id="o.j6.a1681.m08p.s016">Il ne faut pas oublier non plus que M. Eustache a eté du seminaire de Valogne.</s></p>
+<p><s xml:id="o.j6.a1681.m08p.s017"><lb n="2"/>M. de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist &amp; moy auons aussy parlé de l'affaire de M. le curé de Magny sur laquelle il a preuenu M. l'arch<choice><abbr>.</abbr><expan>euesque</expan></choice> &amp; je croy qu'il vous aura mandé quelle est sa disposition sur cela.</s>
+<s xml:id="o.j6.a1681.m08p.s018"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Charles vous aura pu raporter <del rend="strikethrough"><gap reason="illisible"/></del> ce que je luy ay dit en mon particulier sur ce point a quoy je n'ay rien a ajouster.</s>
+<s xml:id="o.j6.a1681.m08p.s019">J'oubliois que M. l'arch<choice><abbr>.</abbr><expan>euesque</expan></choice> me dit qu'il rendroit reponse huit jours apres qu'on luy auroit nommé ceux qu'on souhaitteroit pour confesseurs.</s>
+<s xml:id="o.j6.a1681.m08p.s020">Je vous supplie tres humblement mademoiselle d'agreer que la mere abesse trouue icy des marques du respect que j'ay pour elle, &amp; que vous vouliez bien me faire la grace de me croire autant qu'il est possible de l'estre vostre tres humble &amp; tres obeissant seruiteur</s></p>
+<p><s xml:id="o.j6.a1681.m08p.s021"><lb n="3"/>Rouanes</s></p>
+<p><s xml:id="o.j6.a1681.m08p.s022"><lb n="4"/>Vous ne scauriez comprendre mademoiselle quelle peine c'est que de vous ecrire deux grandes pages ayant sur le coeur vne accusation de vostre part d'auoir manqué a ce qu'on vous a promis sans pouuoir en dire vn mot.</s>
+<s xml:id="o.j6.a1681.m08p.s023">si je n'auois point fait la fonction de secretaire j'aurois assurement commencé par la cette lettre qui m'a semblé d'vne longueur infinie tant j'estois pressé de vous dire que des le lendemain que je fus icy je donnay ce que je vous auois promis pour qu'on vous l'enuoyast &amp; <unclear>c'en verité</unclear> <del rend="strikethrough"><gap reason="illisible"/></del> qu'on vous <unclear>n'en soyez pas seruie si tost</unclear>
+<pb n="134r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f307.item"/><fw type="folio" place="top-right">134</fw><lb n="1"/>que vous n'aurez eté deux jours a l'attendre.</s>
+<s xml:id="o.j6.a1681.m08p.s024">Je vous demande donc vne reparation Mademoiselle &amp; en attendant la grace d'estre bien persuadée qu'on ne scauroit estre auec plus de respect &amp; de passion vostre tres humble &amp; tres obeissant seruiteur que l'est le secretaire de cette lettre</s>
+<pb n="134v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f308.item"/></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1681.m08p">
+<pb n="133r"/>
+<p><s xml:id="m.j6.a1681.m08p.s001" corresp="#o.j6.a1681.m08p.s001">Je suis confus, Mademoiselle, de ce que vous me faites l'honneur de me dire par votre lettre.</s>
+<s xml:id="m.j6.a1681.m08p.s002" corresp="#o.j6.a1681.m08p.s002">Je ne mérite même pas que vous et la Mère Angélique m'employiez dans une affaire de la nature de celle dont vous avez bien voulu que j'entretinsse M. l'Archevêque.</s>
+<s xml:id="m.j6.a1681.m08p.s003" corresp="#o.j6.a1681.m08p.s003">J'ai vu aujourd'hui M. de Saint-Benoist, que j'ai trouvé dans les dispositions que vous me marquez, et je lui ai fait plaisir en lui disant la confiance que la Mère abbesse et vous avez en lui.</s>
+<s xml:id="m.j6.a1681.m08p.s004" corresp="#o.j6.a1681.m08p.s004">Il juge à propos que la Mère abbesse lui envoie la lettre qu'elle doit écrire à M. l'Archevêque ; et puisque vous souhaitez que je vous en dise mon avis, c'est aussi le mien.</s>
+<s xml:id="m.j6.a1681.m08p.s005" corresp="#o.j6.a1681.m08p.s005">Je lui ai donné les noms de ceux que j'ai proposés pour confesseurs, et je crois vous devoir dire, Mademoiselle, comment cela s'est passé.</s>
+<s xml:id="m.j6.a1681.m08p.s006" corresp="#o.j6.a1681.m08p.s006">Je nommai d'abord M. de Beaupuis, et je trouvai chez M. l'Archevêque tant de disposition à vous faire plaisir, à vous, à la Mère abbesse et à toute la communauté, que je crus devoir lui nommer aussi M. Burlugay et M. Eustache.</s>
+<s xml:id="m.j6.a1681.m08p.s007" corresp="#o.j6.a1681.m08p.s007">Et ce qui m'y engagea encore davantage, c'est qu'il me dit qu'il fallait lui en nommer plusieurs.</s>
+<s xml:id="m.j6.a1681.m08p.s008" corresp="#o.j6.a1681.m08p.s008">Je lui parlai de M. Le Tourneux, sans lui dire ce que la Mère abbesse m'avait confié.</s>
+<s xml:id="m.j6.a1681.m08p.s009" corresp="#o.j6.a1681.m08p.s009">Mais il me témoigna n'être pas content de lui, parce qu'il avait été à Port-Royal « en cachette » : c'est le mot dont il se servit.</s>
+<s xml:id="m.j6.a1681.m08p.s010" corresp="#o.j6.a1681.m08p.s010">Je lui dis qu'étant tombé malade près de Port-Royal, il y était venu pour avoir plus de secours.</s>
+<s xml:id="m.j6.a1681.m08p.s011" corresp="#o.j6.a1681.m08p.s011">M. l'Archevêque me dit qu'il le savait, et nous changeâmes de sujet, car je ne jugeai pas à propos de m'étendre davantage sur celui-là.</s>
+<s xml:id="m.j6.a1681.m08p.s012" corresp="#o.j6.a1681.m08p.s012">Vous jugez bien, Mademoiselle, qu'après que j'ai nommé M. de Beaupuis, M. Burlugay et M. Eustache, la Mère abbesse doit les proposer tous trois dans sa lettre.</s>
+<pb n="133v"/><s xml:id="m.j6.a1681.m08p.s013" corresp="#o.j6.a1681.m08p.s013">M. de Saint-Benoist croit qu'il faut marquer dans la lettre que M. de Beaupuis a été supérieur des Ursulines de Beauvais, et indiquer ses autres emplois, s'il en a eu.</s>
+<s xml:id="m.j6.a1681.m08p.s014" corresp="#o.j6.a1681.m08p.s014">Ne jugeriez-vous pas aussi à propos de marquer que M. Burlugay est théologal à Sens,</s>
+<s xml:id="m.j6.a1681.m08p.s015" corresp="#o.j6.a1681.m08p.s015">et que M. de Saint-Benoist a dit à M. l'Archevêque que, comme on lui propose M. Burlugay sans lui en avoir fait parler, non plus qu'à M. de Beaupuis et à M. Eustache, on le prie de faire en sorte que ceux qu'il n'acceptera pas ne sachent point qu'ils ont été proposés ?</s>
+<s xml:id="m.j6.a1681.m08p.s016" corresp="#o.j6.a1681.m08p.s016">Il ne faut pas oublier non plus que M. Eustache a été du séminaire de Valognes.</s></p>
+<p><s xml:id="m.j6.a1681.m08p.s017" corresp="#o.j6.a1681.m08p.s017">M. de Saint-Benoist et moi avons aussi parlé de l'affaire de M. le curé de Magny, sur laquelle il a prévenu M. l'Archevêque, et je crois qu'il vous aura fait savoir quelle est sa disposition à ce sujet.</s>
+<s xml:id="m.j6.a1681.m08p.s018" corresp="#o.j6.a1681.m08p.s018">M. Charles aura pu vous rapporter ce que je lui ai dit en particulier sur ce point, à quoi je n'ai rien à ajouter.</s>
+<s xml:id="m.j6.a1681.m08p.s019" corresp="#o.j6.a1681.m08p.s019">J'oubliais : M. l'Archevêque m'a dit qu'il rendrait réponse huit jours après qu'on lui aurait nommé ceux qu'on souhaiterait pour confesseurs.</s>
+<s xml:id="m.j6.a1681.m08p.s020" corresp="#o.j6.a1681.m08p.s020">Je vous supplie très humblement, Mademoiselle, d'agréer que la Mère abbesse trouve ici des marques du respect que j'ai pour elle, et de bien vouloir me faire la grâce de me croire, autant qu'il est possible de l'être, votre très humble et très obéissant serviteur,</s></p>
+<p><s xml:id="m.j6.a1681.m08p.s021" corresp="#o.j6.a1681.m08p.s021">Roannez.</s></p>
+<p><s xml:id="m.j6.a1681.m08p.s022" corresp="#o.j6.a1681.m08p.s022">Vous ne sauriez comprendre, Mademoiselle, quelle peine c'est de vous écrire deux grandes pages en ayant sur le cœur une accusation de votre part d'avoir manqué à ce qu'on vous avait promis, sans pouvoir en dire un mot.</s>
+<pb n="134r"/><s xml:id="m.j6.a1681.m08p.s023" corresp="#o.j6.a1681.m08p.s023">Si je n'avais pas fait la fonction de secrétaire, j'aurais assurément commencé cette lettre par là, et elle m'a semblé d'une longueur infinie, tant j'étais pressé de vous dire que dès le lendemain de mon arrivée ici je donnai ce que je vous avais promis pour qu'on vous l'envoyât, et [passage de lecture incertaine] que vous n'aurez été que deux jours à l'attendre [?].</s>
+<s xml:id="m.j6.a1681.m08p.s024" corresp="#o.j6.a1681.m08p.s024">Je vous en demande donc réparation, Mademoiselle, et en attendant la grâce d'être bien persuadée qu'on ne saurait être, avec plus de respect et d'attachement, votre très humble et très obéissant serviteur que l'est le secrétaire de cette lettre.</s>
+<pb n="134v"/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

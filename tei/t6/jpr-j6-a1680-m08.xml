@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1680.m08">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : août 1680 (fol. 104r–107r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1680.m08">
+<pb n="104r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f241.item"/>
+<fw type="head" place="top-right">1680.</fw>
+<fw type="folio" place="top-right">104</fw>
+<head><s xml:id="o.j6.a1680.m08.s001"><lb n="1"/>Aoust</s></head>
+<p><s xml:id="o.j6.a1680.m08.s002"><lb n="2"/>Le Jeudy 22.e <choice><abbr>M.e</abbr><expan>Madame</expan></choice> du <unclear>Boc</unclear> mourut a Paris a quatre heures du Matin chez <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thaumas dans le faux bourg <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jacques</s></p>
+<p><s xml:id="o.j6.a1680.m08.s003"><lb n="3"/>Le Vendredy 23. l'on nous apporta son corps comme elle l'auoit souhaitté.</s>
+<s xml:id="o.j6.a1680.m08.s004">Il arriua a dix heures <add place="above">et vn quart</add>.</s>
+<s xml:id="o.j6.a1680.m08.s005"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jacques qui l'amena et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite le receut selon la coutume</s>
+<s xml:id="o.j6.a1680.m08.s006">Apres leurs harangues l'on commença au Choeur Laudes des Morts qui <del rend="strikethrough">furent</del> furent suiuies de la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> et de l'enterrement <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé officia a l'vn et a l'autre et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Noel et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite furent diacre &amp; sousdiacre.</s>
+<s xml:id="o.j6.a1680.m08.s007">L'on fit seulement vn encensement pendant que l'on chanta le <choice><abbr>℟</abbr><expan>Repons</expan></choice> <foreign xml:lang="la" rend="underline">Subuenite</foreign> &amp;c &amp; ensuitte l'on commença <foreign xml:lang="la" rend="underline">In exitu</foreign> sous l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> <foreign xml:lang="la" rend="underline">Chorus</foreign> pendant que l'on leua le corps qui estoit demeuré au dehors dans l'Eglise et que l'on le porta au Cimetiere.</s>
+<s xml:id="o.j6.a1680.m08.s008"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Taumas, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Fontenelle &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Bracquille le porterent &amp; l'enterrerent, On fut obligé de faire venir deux de nos gens pour leur aider a remplir la fosse, <del rend="strikethrough">et</del> Il faut <add place="above">se</add> souuenir qu'ils doiuent estre au moins six tant pour couurir que pour porter parce qu'ils eurent beaucoup de peine a le faire.</s>
+<s xml:id="o.j6.a1680.m08.s009">Apres auoir repetté l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> <foreign xml:lang="la" rend="underline">Chorus</foreign>, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé dit toutes les oraisons ordinaires &amp; puis l'on chanta <foreign xml:lang="la" rend="underline">Clementissime</foreign>, L'on ne dit point le <choice><abbr>℟</abbr><expan>Repons</expan></choice> <foreign xml:lang="la" rend="underline">Qui Lazarum</foreign> &amp; l'on reuint en silence.</s>
+<s xml:id="o.j6.a1680.m08.s010">Il estoit pres d'vne heure apres Midy quand l'on commença Sexte <del rend="strikethrough"><gap reason="illisible"/></del></s>
+<s xml:id="o.j6.a1680.m08.s011">Outre les trois Ecclesiastiques qui auoient officié a la Messe il assista en Surplis a l'enterrement <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thiboust, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Sacristin &amp; 3. autres que Nous ne connoissons point.</s>
+<s xml:id="o.j6.a1680.m08.s012">L'apres disnée apres None que l'on sonna a deux heures l'on chanta Vespres &amp; les 3 <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans les Repons
+<pb n="104v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f242.item"/><fw type="head" place="top-right">1680. Aoust</fw><lb n="1"/>L'on n'a point dit les sept pseaumes pour elle Mais on a donné le trentin</s></p>
+<p><s xml:id="o.j6.a1680.m08.s013"><lb n="2"/><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> ses enfans assisterent a l'enterrement.</s></p>
+<p><s xml:id="o.j6.a1680.m08.s014"><lb n="3"/>Le Lundy 26.e Nostre Mere fit lire a l'Assemblée vne Requeste pour demander permission de dire le Pseautier toutes les semaines a l'office selon <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> est porté dans la Regle</s></p>
+<p><s xml:id="o.j6.a1680.m08.s015"><lb n="4"/>Le <del rend="strikethrough">Mecred.</del> Mardy 27.e A six heures du soir apres le Refectoire <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite porta les sacremens a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Brandon qui estoit demeuré paralitique de la moitié du corps des le <gap reason="illisible"/> de Juillet sans pouuoir parler ny s'aider en quoy que ce soit de ce costé la, Cela s'estoit jetté d'abord sur sa langue &amp; il auoit de la peine a parler &amp; ne faisoit que begayer &amp; en suite cela paralisie auoit toujours augmenté jusqu'a ne pouuoir plus se faire entendre</s></p>
+<p><s xml:id="o.j6.a1680.m08.s016"><lb n="5"/>Toute la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> se trouua au Choeur a l'heure des <choice><abbr>S.S.</abbr><expan>Sacremens</expan></choice> pour prier pour luy.</s></p>
+<p><s xml:id="o.j6.a1680.m08.s017"><lb n="6"/>Le Mecredy 28.e Pendant l'Adoration que l'on faisoit ce jour la a cause de la feste de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Augustin il mourut dans vn moment que l'on <del rend="strikethrough">le</del> venoit de <add place="above">le</add> quitter sans s'estre apperceu de changement ayant seulement le rasle quand on le remuoit comme il l'auoit <add place="above">depuis</add> le jour precedent qui estoit ce qui auoit obligé a luy donner les sacrement<supplied reason="reliure">s</supplied></s></p>
+<p><s xml:id="o.j6.a1680.m08.s018"><lb n="7"/>Le Jeudy 29.e <del rend="strikethrough">Apres tierces que</del> l'on retarda <add place="above">tierces</add> jusqu'a Neuf heures croyant que les parens <choice><abbr>q.l</abbr><expan>qu'on</expan></choice> auoit enuoyé auertir des le soir pourroient estre arriuez <add place="above">pour la messe. apres tierces</add> l'on fit le conuoi <del rend="strikethrough">apres</del> <add place="above">ensuitte</add> lequel les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> chanterent Laudes &amp; la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign>.</s></p>
+<p><s xml:id="o.j6.a1680.m08.s019"><lb n="8"/>Apres None que l'on sonna a deux heures on dit
+<pb n="107r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f247.item"/><fw type="head" place="top-right">1680. Aoust</fw><fw type="folio" place="top-right">107</fw><lb n="1"/>Vespres et deux <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans chanter, &amp; puis on fit vne espace pour attendre des nouuelles de paris d'ou personne n'estoit reuenu depuis le soir que l'on auoit enuoyé.</s>
+<s xml:id="o.j6.a1680.m08.s020">A trois heures &amp; demie enuiron <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Brandon fils du deffunt arriua &amp; aux trois quarts de deuant quatre heures l'on chanta le 3.e <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> sans les <choice><abbr>℟</abbr><expan>Repons</expan></choice> excepté le dernier qui le fut.</s></p>
+<p><s xml:id="o.j6.a1680.m08.s021"><lb n="2"/>L'Enterrement se fit en suite Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite qui officia, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Charles, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bessaux, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Francois, &amp; <gap reason="illisible"/> le porterent au Cimetiere.</s></p>
+<p><s xml:id="o.j6.a1680.m08.s022"><lb n="3"/>Il auoit esté porté au Conuoy par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Charles, Simonin Abel &amp; Pagnon.</s></p>
+<p><s xml:id="o.j6.a1680.m08.s023"><lb n="4"/>Ils chanterent a l'enterrement le <choice><abbr>℟</abbr><expan>Repons</expan></choice> <foreign xml:lang="la" rend="underline">Qui Lazarum</foreign>, parce que le <foreign xml:lang="la" rend="underline">Libera</foreign> venoit d'estre dit.</s>
+<s xml:id="o.j6.a1680.m08.s024">On chanta <choice><abbr>Vesp.</abbr><expan>Vespres</expan></choice> au sortir de l'<choice><abbr>enterrem.</abbr><expan>enterrement</expan></choice> <add place="above">sans faire d'adoration</add>.</s></p>
+<p><s xml:id="o.j6.a1680.m08.s025"><lb n="5"/>Le Vendredy 30. Nostre Mere dit a l'Assemblée que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist n'auoit pas esté d'auis de presenter la Requeste a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Paris sans estre signée de la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> et <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> falloit <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> y en eut au moins vn nombre.</s>
+<s xml:id="o.j6.a1680.m08.s026">Ce qui fut faitte ce jour la.</s></p>
+<p><s xml:id="o.j6.a1680.m08.s027"><lb n="6"/>Ce mesme Jour Vendredy les Charpentiers commencerent a poser la charpente de la Sacristie &amp; acheuerent au comble pres le Vendredy 6. Septembre</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1680.m08">
+<pb n="104r"/>
+<head><s xml:id="m.j6.a1680.m08.s001" corresp="#o.j6.a1680.m08.s001">Août.</s></head>
+<p><s xml:id="m.j6.a1680.m08.s002" corresp="#o.j6.a1680.m08.s002">Le jeudi 22, Mme du Boc [?] mourut à Paris, à quatre heures du matin, chez M. Thaumas, au faubourg Saint-Jacques.</s></p>
+<p><s xml:id="m.j6.a1680.m08.s003" corresp="#o.j6.a1680.m08.s003">Le vendredi 23, on nous apporta son corps, comme elle l'avait souhaité.</s>
+<s xml:id="m.j6.a1680.m08.s004" corresp="#o.j6.a1680.m08.s004">Il arriva à dix heures et quart.</s>
+<s xml:id="m.j6.a1680.m08.s005" corresp="#o.j6.a1680.m08.s005">M. le curé de Saint-Jacques, qui l'amena, et M. L'Hermite le reçurent selon la coutume.</s>
+<s xml:id="m.j6.a1680.m08.s006" corresp="#o.j6.a1680.m08.s006">Après leurs harangues, on commença au chœur les laudes des morts, qui furent suivies de la messe de Requiem et de l'enterrement ; M. le curé officia à l'une et à l'autre, et M. Noël et M. L'Hermite furent diacre et sous-diacre.</s>
+<s xml:id="m.j6.a1680.m08.s007" corresp="#o.j6.a1680.m08.s007">On fit seulement un encensement pendant qu'on chantait le répons Subvenite, etc., puis on commença l'In exitu, sous l'antienne Chorus, pendant qu'on levait le corps, qui était demeuré au dehors dans l'église, et qu'on le portait au cimetière.</s>
+<s xml:id="m.j6.a1680.m08.s008" corresp="#o.j6.a1680.m08.s008">M. Hamon, M. Thaumas, M. Fontenelle et M. de Bracqueville le portèrent et l'enterrèrent ; on fut obligé de faire venir deux de nos gens pour les aider à remplir la fosse ; il faut se souvenir qu'ils doivent être au moins six, tant pour couvrir que pour porter, car ils eurent beaucoup de peine à le faire.</s>
+<s xml:id="m.j6.a1680.m08.s009" corresp="#o.j6.a1680.m08.s009">Après avoir répété l'antienne Chorus, M. le curé dit toutes les oraisons ordinaires, puis on chanta le Clementissime ; on ne dit point le répons Qui Lazarum, et l'on revint en silence.</s>
+<s xml:id="m.j6.a1680.m08.s010" corresp="#o.j6.a1680.m08.s010">Il était près d'une heure après midi quand on commença sexte.</s>
+<s xml:id="m.j6.a1680.m08.s011" corresp="#o.j6.a1680.m08.s011">Outre les trois ecclésiastiques qui avaient officié à la messe, assistèrent en surplis à l'enterrement M. Thiboust, M. le sacristain et trois autres que nous ne connaissons point.</s>
+<pb n="104v"/><s xml:id="m.j6.a1680.m08.s012" corresp="#o.j6.a1680.m08.s012">L'après-dînée, après none, qu'on sonna à deux heures, on chanta les vêpres et les trois nocturnes des morts, sans les répons ; on n'a point dit les sept psaumes pour elle, mais on a donné le trentain.</s></p>
+<p><s xml:id="m.j6.a1680.m08.s013" corresp="#o.j6.a1680.m08.s013">MM. ses enfants assistèrent à l'enterrement.</s></p>
+<p><s xml:id="m.j6.a1680.m08.s014" corresp="#o.j6.a1680.m08.s014">Le lundi 26, notre Mère fit lire à l'assemblée une requête pour demander la permission de dire le psautier toutes les semaines à l'office, comme il est porté dans la règle.</s></p>
+<p><s xml:id="m.j6.a1680.m08.s015" corresp="#o.j6.a1680.m08.s015">Le mardi 27, à six heures du soir, après le réfectoire, M. L'Hermite porta les sacrements à M. Brandon, qui était demeuré paralysé de la moitié du corps depuis le […] juillet, sans pouvoir parler ni s'aider en quoi que ce soit de ce côté-là ; le mal s'était d'abord jeté sur sa langue, il avait de la peine à parler et ne faisait que bégayer, puis cette paralysie avait toujours augmenté, jusqu'à ce qu'il ne pût plus se faire entendre.</s></p>
+<p><s xml:id="m.j6.a1680.m08.s016" corresp="#o.j6.a1680.m08.s016">Toute la communauté se trouva au chœur à l'heure des sacrements pour prier pour lui.</s></p>
+<p><s xml:id="m.j6.a1680.m08.s017" corresp="#o.j6.a1680.m08.s017">Le mercredi 28, pendant l'adoration que l'on faisait ce jour-là à cause de la fête de saint Augustin, il mourut, dans un moment où l'on venait de le quitter, sans qu'on se fût aperçu de changement, ayant seulement le râle quand on le remuait, comme il l'avait depuis le jour précédent, ce qui avait obligé à lui donner les sacrements.</s></p>
+<p><s xml:id="m.j6.a1680.m08.s018" corresp="#o.j6.a1680.m08.s018">Le jeudi 29, on retarda tierce jusqu'à neuf heures, croyant que les parents, qu'on avait envoyé avertir dès le soir, pourraient être arrivés pour la messe ; après tierce on fit le convoi, ensuite de quoi les religieuses chantèrent laudes et la messe de Requiem.</s></p>
+<p><pb n="107r"/><s xml:id="m.j6.a1680.m08.s019" corresp="#o.j6.a1680.m08.s019">Après none, qu'on sonna à deux heures, on dit vêpres et deux nocturnes des morts sans chanter, puis on fit une pause pour attendre des nouvelles de Paris, d'où personne n'était revenu depuis le soir où l'on y avait envoyé.</s>
+<s xml:id="m.j6.a1680.m08.s020" corresp="#o.j6.a1680.m08.s020">Vers trois heures et demie, M. Brandon, fils du défunt, arriva, et à quatre heures moins le quart on chanta le troisième nocturne, sans les répons, excepté le dernier, qui fut chanté.</s></p>
+<p><s xml:id="m.j6.a1680.m08.s021" corresp="#o.j6.a1680.m08.s021">L'enterrement se fit ensuite ; ce fut M. L'Hermite qui officia ; M. Charles, M. Bessaux, M. François et […] le portèrent au cimetière.</s></p>
+<p><s xml:id="m.j6.a1680.m08.s022" corresp="#o.j6.a1680.m08.s022">Il avait été porté au convoi par MM. Charles, Simonin, Abel et Pagnon.</s></p>
+<p><s xml:id="m.j6.a1680.m08.s023" corresp="#o.j6.a1680.m08.s023">On chanta à l'enterrement le répons Qui Lazarum, parce que le Libera venait d'être dit.</s>
+<s xml:id="m.j6.a1680.m08.s024" corresp="#o.j6.a1680.m08.s024">On chanta vêpres au sortir de l'enterrement, sans faire d'adoration.</s></p>
+<p><s xml:id="m.j6.a1680.m08.s025" corresp="#o.j6.a1680.m08.s025">Le vendredi 30, notre Mère dit à l'assemblée que M. de Saint-Benoist n'avait pas été d'avis de présenter la requête à M. de Paris sans qu'elle fût signée par la communauté, et qu'il fallait qu'il y eût au moins un certain nombre de signatures.</s>
+<s xml:id="m.j6.a1680.m08.s026" corresp="#o.j6.a1680.m08.s026">Ce qui fut fait ce jour-là.</s></p>
+<p><s xml:id="m.j6.a1680.m08.s027" corresp="#o.j6.a1680.m08.s027">Ce même jour, vendredi, les charpentiers commencèrent à poser la charpente de la sacristie, et l'achevèrent jusqu'au comble vers le vendredi 6 septembre.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1695.m06">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : juin 1695 : Fête-Dieu ; mort de ma sœur Irène ; processions pour le beau temps ; service pour M. Lancelot (fol. 365v–366v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1695.m06">
+<pb n="365v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f780.item"/>
+<head><s xml:id="o.j6.a1695.m06.s001"><lb n="1"/>Juin</s></head>
+<p><s xml:id="o.j6.a1695.m06.s002"><lb n="2"/>Le Jour du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement 2.e du Mois <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Beaupuits officia a la Messe et a la Procession</s>
+<s xml:id="o.j6.a1695.m06.s003"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Tronchay Diacre et Soudiacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Mabile et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Roque <add place="above">le Predicateur</add> prestres assistans.</s>
+<s xml:id="o.j6.a1695.m06.s004"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Eustace Inesse, Januier, et vn Prieur d'Angers porterent le daix,</s>
+<s xml:id="o.j6.a1695.m06.s005"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> L'hermite et de la Croix des flambeaux,</s>
+<s xml:id="o.j6.a1695.m06.s006"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Brun acolite.</s>
+<s xml:id="o.j6.a1695.m06.s007">Ce qui fait en tout 12. Ecclesiastiques</s></p>
+<p><s xml:id="o.j6.a1695.m06.s008"><lb n="3"/>Le même jour a vne heure et demie apres Midy <choice><abbr>Mons.r</abbr><expan>Monsieur</expan></choice> Eustace donna les <choice><abbr>S.S.</abbr><expan>Saints Sacremens</expan></choice> a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Irene qui etoit fort mal depuis le Lundy que la fieure luy
+<pb n="366r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f781.item"/><fw type="head" place="top-right">Juin 1695.</fw><fw type="folio" place="top-right">366</fw><lb n="1"/>auoit pris auec oppression.</s>
+<s xml:id="o.j6.a1695.m06.s009">Vne partie <del rend="strikethrough">de <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice></del> des Ecclesiastiques qui auoient été a la Procession y assisterent outre ceux de la Maison scauoir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Mabile, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Beaupuis <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Brun, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Januier <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Inesse, <del rend="strikethrough"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Januier</del></s></p>
+<p><s xml:id="o.j6.a1695.m06.s010"><lb n="2"/>Le Jour de l'Oct. du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement 9.e du Mois Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace qui officia &amp; porta le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement</s>
+<s xml:id="o.j6.a1695.m06.s011"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Mabile &amp; Santueil Diacre et Soudiacre</s>
+<s xml:id="o.j6.a1695.m06.s012"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> de Beaupuits et de la Roque prestres assistans</s>
+<s xml:id="o.j6.a1695.m06.s013"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> <unclear>Gondran</unclear>, le Prieur de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Paul, le Curé de Montigny &amp; le precepteur des enfans de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <del rend="strikethrough">&amp;</del> de <unclear>Vaugien</unclear> porterent le daix.</s>
+<s xml:id="o.j6.a1695.m06.s014"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Marigner Januier, Matthieu &amp; le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert <del rend="strikethrough">les</del> flambeaux,</s>
+<s xml:id="o.j6.a1695.m06.s015"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> L'hermite Acolite</s>
+<s xml:id="o.j6.a1695.m06.s016">Ce qui fait 14. Ecclesiastiques</s></p>
+<p><s xml:id="o.j6.a1695.m06.s017"><lb n="3"/>Le même jour pendant le Sermon <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Irene mourut.</s>
+<s xml:id="o.j6.a1695.m06.s018">Il n'y auoit proche d'elle que <choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice> et trois ou quatre Soeurs,</s>
+<s xml:id="o.j6.a1695.m06.s019">La Communauté <del rend="strikethrough">etoit</del> au Choeur.</s></p>
+<p><s xml:id="o.j6.a1695.m06.s020"><lb n="4"/><note place="margin"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace etoit entré deuant l'office</note></s></p>
+<p><s xml:id="o.j6.a1695.m06.s021"><lb n="5"/>L'on auoit dit les prieres la veille au soir,</s></p>
+<p><s xml:id="o.j6.a1695.m06.s022"><lb n="6"/>Le Vendredy 10.e du Mois L'on fit le Conuoy apres tierces</s>
+<s xml:id="o.j6.a1695.m06.s023">Puis l'on chanta Laudes des Morts la Messe &amp; l'Enterrement</s>
+<s xml:id="o.j6.a1695.m06.s024">La plus part des Ecclesiastiques demeurerent pour y assister scauoir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Beaupuits, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Mabile, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Januier <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Santueil, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Roque <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Matthieu.</s>
+<s xml:id="o.j6.a1695.m06.s025">On <del rend="strikethrough">le fit</del> <add place="above">l'auanca</add> le Matin pour les obliger</s>
+<s xml:id="o.j6.a1695.m06.s026">Apres None on dit <choice><abbr>Vesp.</abbr><expan>Vespres</expan></choice> &amp; les 3. <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans chanter</s>
+<pb n="366v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f782.item"/><fw type="head" place="top-right">Juillet 1695</fw></p>
+<p><s xml:id="o.j6.a1695.m06.s027"><lb n="1"/>Le Mardy 14. et Mecredy 15. L'on fit vne Procession chaque jour dans le <del rend="strikethrough">choeur</del> <add place="above">cloître</add> en disant les <foreign xml:lang="la" rend="underline">Miserere</foreign> pour demander a Dieu le beau temps et de la chaleur les fruits &amp; les biens de la terre n'auancant point a cause du froid, et du mauuais temps.</s>
+<s xml:id="o.j6.a1695.m06.s028">Le temps ayant changé le Jeudy, Le Samedy l'on en fit vne de pseaumes d'actions de graces pour en remercier Dieu.</s>
+<s xml:id="o.j6.a1695.m06.s029">Elle se termina par les Litanies de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Vierge.</s>
+<s xml:id="o.j6.a1695.m06.s030">On la fit au Jardin deuant Complies</s></p>
+<p><s xml:id="o.j6.a1695.m06.s031"><lb n="2"/>Le Mardy 21.e Apres None l'on dit <choice><abbr>Vesp.</abbr><expan>Vespres</expan></choice> et 3 <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans chanter pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <del rend="strikethrough">Laudet</del> Lancelot decedé le <gap reason="illisible"/></s></p>
+<p><s xml:id="o.j6.a1695.m06.s032"><lb n="3"/>Le Mecredy 22. Apres tierces l'on dit Laudes et la Messe.</s>
+<s xml:id="o.j6.a1695.m06.s033">L'on ne chanta que la grande <del rend="strikethrough">Messe</del> et le <foreign xml:lang="la" rend="underline">Libera</foreign> en suite, et <del rend="strikethrough">l'on dit</del> l'on ne chanta point Laudes</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1695.m06">
+<pb n="365v"/>
+<head><s xml:id="m.j6.a1695.m06.s001" corresp="#o.j6.a1695.m06.s001">Juin.</s></head>
+<p><s xml:id="m.j6.a1695.m06.s002" corresp="#o.j6.a1695.m06.s002">Le jour du Saint-Sacrement, 2 du mois, M. de Beaupuis officia à la messe et à la procession.</s>
+<s xml:id="m.j6.a1695.m06.s003" corresp="#o.j6.a1695.m06.s003">M. Marigner et M. Tronchay, diacre et sous-diacre ; M. Mabile et M. de la Roque, le prédicateur, prêtres assistants.</s>
+<s xml:id="m.j6.a1695.m06.s004" corresp="#o.j6.a1695.m06.s004">MM. Eustace, Innes, Janvier et un prieur d'Angers portèrent le dais.</s>
+<s xml:id="m.j6.a1695.m06.s005" corresp="#o.j6.a1695.m06.s005">MM. L'Hermite et de la Croix, des flambeaux.</s>
+<s xml:id="m.j6.a1695.m06.s006" corresp="#o.j6.a1695.m06.s006">M. le Brun, acolyte.</s>
+<s xml:id="m.j6.a1695.m06.s007" corresp="#o.j6.a1695.m06.s007">Ce qui fait en tout douze ecclésiastiques.</s></p>
+<p><pb n="366r"/><s xml:id="m.j6.a1695.m06.s008" corresp="#o.j6.a1695.m06.s008">Le même jour, à une heure et demie après midi, M. Eustace donna les sacrements à ma sœur Irène, qui était fort mal depuis le lundi, que la fièvre l'avait prise avec oppression.</s>
+<s xml:id="m.j6.a1695.m06.s009" corresp="#o.j6.a1695.m06.s009">Une partie des ecclésiastiques qui avaient été à la procession y assistèrent, outre ceux de la maison, à savoir M. Mabile, M. de Beaupuis, M. le Brun, M. Janvier, M. Innes.</s></p>
+<p><s xml:id="m.j6.a1695.m06.s010" corresp="#o.j6.a1695.m06.s010">Le jour de l'octave du Saint-Sacrement, 9 du mois, ce fut M. Eustace qui officia et porta le Saint-Sacrement.</s>
+<s xml:id="m.j6.a1695.m06.s011" corresp="#o.j6.a1695.m06.s011">MM. Mabile et Santeul, diacre et sous-diacre.</s>
+<s xml:id="m.j6.a1695.m06.s012" corresp="#o.j6.a1695.m06.s012">MM. de Beaupuis et de la Roque, prêtres assistants.</s>
+<s xml:id="m.j6.a1695.m06.s013" corresp="#o.j6.a1695.m06.s013">MM. Gondran [?], le prieur de Saint-Paul, le curé de Montigny et le précepteur des enfants de M. de Vaugien [?] portèrent le dais.</s>
+<s xml:id="m.j6.a1695.m06.s014" corresp="#o.j6.a1695.m06.s014">MM. Marigner, Janvier, Matthieu et le curé de Saint-Lambert, des flambeaux.</s>
+<s xml:id="m.j6.a1695.m06.s015" corresp="#o.j6.a1695.m06.s015">M. L'Hermite, acolyte.</s>
+<s xml:id="m.j6.a1695.m06.s016" corresp="#o.j6.a1695.m06.s016">Ce qui fait quatorze ecclésiastiques.</s></p>
+<p><s xml:id="m.j6.a1695.m06.s017" corresp="#o.j6.a1695.m06.s017">Le même jour, pendant le sermon, ma sœur Irène mourut.</s>
+<s xml:id="m.j6.a1695.m06.s018" corresp="#o.j6.a1695.m06.s018">Il n'y avait auprès d'elle que notre mère et trois ou quatre sœurs.</s>
+<s xml:id="m.j6.a1695.m06.s019" corresp="#o.j6.a1695.m06.s019">La communauté était au chœur.</s></p>
+<p><s xml:id="m.j6.a1695.m06.s020" corresp="#o.j6.a1695.m06.s020">[En marge : M. Eustace était entré avant l'office.]</s></p>
+<p><s xml:id="m.j6.a1695.m06.s021" corresp="#o.j6.a1695.m06.s021">L'on avait dit les prières la veille au soir.</s></p>
+<p><s xml:id="m.j6.a1695.m06.s022" corresp="#o.j6.a1695.m06.s022">Le vendredi 10 du mois, l'on fit le convoi après tierce.</s>
+<s xml:id="m.j6.a1695.m06.s023" corresp="#o.j6.a1695.m06.s023">Puis l'on chanta laudes des morts, la messe et l'enterrement.</s>
+<s xml:id="m.j6.a1695.m06.s024" corresp="#o.j6.a1695.m06.s024">La plupart des ecclésiastiques demeurèrent pour y assister, à savoir M. de Beaupuis, M. Mabile, M. Janvier, M. de Santeul, M. de la Roque, M. Matthieu.</s>
+<s xml:id="m.j6.a1695.m06.s025" corresp="#o.j6.a1695.m06.s025">On l'avança le matin pour les obliger.</s>
+<s xml:id="m.j6.a1695.m06.s026" corresp="#o.j6.a1695.m06.s026">Après none, on dit vêpres et les trois nocturnes des morts sans chanter.</s>
+<pb n="366v"/></p>
+<p><s xml:id="m.j6.a1695.m06.s027" corresp="#o.j6.a1695.m06.s027">Le mardi 14 et le mercredi 15, l'on fit une procession chaque jour dans le cloître en disant les Miserere, pour demander à Dieu le beau temps et de la chaleur, les fruits et les biens de la terre n'avançant point à cause du froid et du mauvais temps.</s>
+<s xml:id="m.j6.a1695.m06.s028" corresp="#o.j6.a1695.m06.s028">Le temps ayant changé le jeudi, le samedi l'on en fit une de psaumes d'action de grâces pour en remercier Dieu.</s>
+<s xml:id="m.j6.a1695.m06.s029" corresp="#o.j6.a1695.m06.s029">Elle se termina par les litanies de la sainte Vierge.</s>
+<s xml:id="m.j6.a1695.m06.s030" corresp="#o.j6.a1695.m06.s030">On la fit au jardin avant complies.</s></p>
+<p><s xml:id="m.j6.a1695.m06.s031" corresp="#o.j6.a1695.m06.s031">Le mardi 21, après none, l'on dit vêpres et trois nocturnes des morts sans chanter pour M. Lancelot, décédé le [date en blanc].</s></p>
+<p><s xml:id="m.j6.a1695.m06.s032" corresp="#o.j6.a1695.m06.s032">Le mercredi 22, après tierce, l'on dit laudes et la messe.</s>
+<s xml:id="m.j6.a1695.m06.s033" corresp="#o.j6.a1695.m06.s033">L'on ne chanta que la grand-messe et le Libera ensuite, et l'on ne chanta point laudes.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1679.m08">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : août 1679 (fol. 53r–53r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1679.m08">
+<pb n="53r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f113.item"/>
+<fw type="folio" place="top-right">53</fw>
+<head><s xml:id="o.j6.a1679.m08.s001"><lb n="1"/>Aoust</s></head>
+<p><s xml:id="o.j6.a1679.m08.s002"><lb n="2"/>Le Jeudy 3.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Poligné donna les Sacremens a Ma Soeur francoise Julie</s></p>
+<p><s xml:id="o.j6.a1679.m08.s003"><lb n="3"/>Le Lundy 14.e Il les donna a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marceline apres la grande Messe que l'on ne laissa pas de chanter quoy que l'on eust aussy fait le Chapitre deuant tierces</s></p>
+<p><s xml:id="o.j6.a1679.m08.s004"><lb n="4"/>Le Jeudy 17.e Il mourut ceans vn petit Lorrain nommé Pierre Bourbon qui s'estoit fait amener le Dimanche sur vn asne aussy tost qu'il s'estoit senti mal, et auoit renuoyé l'asne par celuy qui l'auoit conduit sans en rien dire a personne, s'imaginant que l'on le gueriroit de cette maladie comme on auoit fait d'vne autre pendant laquelle on l'auoit traitté a Vaumurier auec beaucoup de charité.</s>
+<s xml:id="o.j6.a1679.m08.s005">On luy fist encore ce que l'on pust dans celle cy, Mais on ne reussit pas de mesme le mal estant mortel.</s>
+<s xml:id="o.j6.a1679.m08.s006">Comme il ne gardoit aucune nourriture on ne luy donna que l'extreme onction deux jours deuant sa mort qui arriua a dix heures du matin de ce jour cy.</s>
+<s xml:id="o.j6.a1679.m08.s007">Il fut enterré le mesme jour.</s>
+<s xml:id="o.j6.a1679.m08.s008">On sonna Complies a six heures &amp; demie, On ne fit point de lecture Et apres le <foreign xml:lang="la" rend="underline">salue</foreign> on fit le Conuoy dehors.</s>
+<s xml:id="o.j6.a1679.m08.s009">Ils y chanterent <foreign xml:lang="la" rend="underline">Libera</foreign> et en suitte Vespres des Morts a voix basse, &amp; puis l'enterrement dans le Cimetiere ou ils repetterent encore <foreign xml:lang="la" rend="underline">Libera</foreign> non pas entier.</s>
+<s xml:id="o.j6.a1679.m08.s010">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite qui officia a tout <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Poligné estant a Paris.</s></p>
+<p><s xml:id="o.j6.a1679.m08.s011"><lb n="5"/>Le Vendredy 18.e Apres Prime la Messe fut Conuentuelle &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite la dit de <foreign xml:lang="la" rend="underline">Requiem</foreign> pour luy, Mais sans chanter.</s></p>
+<p><s xml:id="o.j6.a1679.m08.s012"><lb n="6"/>Le Mecredy 23.e Apres la Conference <choice><abbr>N.M.</abbr><expan>Nostre Mere</expan></choice> fit lire a la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> la lettre <choice><abbr>q.lle</abbr><expan>qu'elle</expan></choice> auoit escrite a <gap reason="illisible"/> le <gap reason="illisible"/></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1679.m08">
+<pb n="53r"/>
+<head><s xml:id="m.j6.a1679.m08.s001" corresp="#o.j6.a1679.m08.s001">Août.</s></head>
+<p><s xml:id="m.j6.a1679.m08.s002" corresp="#o.j6.a1679.m08.s002">Le jeudi 3, M. de Polignac donna les sacrements à ma sœur Françoise-Julie.</s></p>
+<p><s xml:id="m.j6.a1679.m08.s003" corresp="#o.j6.a1679.m08.s003">Le lundi 14, il les donna à ma sœur Marceline après la grand-messe, que l'on ne laissa pas de chanter, quoique l'on eût aussi tenu le chapitre avant tierce.</s></p>
+<p><s xml:id="m.j6.a1679.m08.s004" corresp="#o.j6.a1679.m08.s004">Le jeudi 17 mourut céans un petit Lorrain nommé Pierre Bourbon, qui s'était fait amener le dimanche sur un âne aussitôt qu'il s'était senti mal, et avait renvoyé l'âne par celui qui l'avait conduit, sans en rien dire à personne, s'imaginant qu'on le guérirait de cette maladie comme on l'avait fait d'une autre, pendant laquelle on l'avait traité à Vaumurier avec beaucoup de charité.</s>
+<s xml:id="m.j6.a1679.m08.s005" corresp="#o.j6.a1679.m08.s005">On lui fit encore ce que l'on put dans celle-ci, mais on ne réussit pas de même, le mal étant mortel.</s>
+<s xml:id="m.j6.a1679.m08.s006" corresp="#o.j6.a1679.m08.s006">Comme il ne gardait aucune nourriture, on ne lui donna que l'extrême-onction, deux jours avant sa mort, qui arriva à dix heures du matin ce jour-ci.</s>
+<s xml:id="m.j6.a1679.m08.s007" corresp="#o.j6.a1679.m08.s007">Il fut enterré le même jour.</s>
+<s xml:id="m.j6.a1679.m08.s008" corresp="#o.j6.a1679.m08.s008">On sonna complies à six heures et demie ; on ne fit point de lecture, et après le Salve on fit le convoi au-dehors.</s>
+<s xml:id="m.j6.a1679.m08.s009" corresp="#o.j6.a1679.m08.s009">Ils y chantèrent le Libera, et ensuite les vêpres des morts à voix basse, puis l'enterrement dans le cimetière, où ils répétèrent encore le Libera, mais non pas entier.</s>
+<s xml:id="m.j6.a1679.m08.s010" corresp="#o.j6.a1679.m08.s010">Ce fut M. L'Hermite qui officia à tout, M. de Polignac étant à Paris.</s></p>
+<p><s xml:id="m.j6.a1679.m08.s011" corresp="#o.j6.a1679.m08.s011">Le vendredi 18, après prime, la messe fut conventuelle, et M. L'Hermite la dit de Requiem pour lui, mais sans chanter.</s></p>
+<p><s xml:id="m.j6.a1679.m08.s012" corresp="#o.j6.a1679.m08.s012">Le mercredi 23, après la conférence, notre Mère fit lire à la communauté la lettre qu'elle avait écrite à […] le […].</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

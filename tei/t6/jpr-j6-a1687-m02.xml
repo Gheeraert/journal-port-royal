@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1687.m02">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : février 1687 : prières des quarante heures ; élection de la Mère Marie de Sainte-Madeleine ; visite de M. de La Grange ; mort de M. Hamon (fol. 261r–263r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1687.m02">
+<pb n="261r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f565.item"/>
+<head><s xml:id="o.j6.a1687.m02.s001"><lb n="1"/>Feurier</s></head>
+<p><s xml:id="o.j6.a1687.m02.s002"><lb n="2"/>Le Samedy 1.er On commença les prieres de 40. heures pour l'election.</s>
+<s xml:id="o.j6.a1687.m02.s003">On les deuoit commencer dés la veille Mais le seruice de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Borel en auoit empesché
+<pb n="261v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f566.item"/><fw type="head" place="top-right">1687 feurier</fw><lb n="1"/>Apres la premiere Messe on chanta l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> <foreign xml:lang="la" rend="underline">Veni sancte</foreign> auec le verset &amp; l'oraison &amp; puis l'on fut deuant les <choice><abbr>S.tes</abbr><expan>Saintes</expan></choice> Reliques chanter <del rend="strikethrough">selon la coutume</del> <del rend="strikethrough">Saluator mundi</del> <add place="above"><foreign xml:lang="la" rend="underline">Omnis dum resonat</foreign></add> &amp;c.</s>
+<s xml:id="o.j6.a1687.m02.s004">En suite de quoy l'on dit Prime</s></p>
+<p><s xml:id="o.j6.a1687.m02.s005"><lb n="2"/>Le Soir sur les 6. heures <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange arriua auec le secretaire de l'Archeuesché nommé Jacques <unclear>Thilbaut</unclear>.</s>
+<s xml:id="o.j6.a1687.m02.s006">L'essieu du Carosse s'étoit rompu a deux lieues d'icy, de sorte qu'ils furent obligez de venir a pied &amp; ayant auerti de cet accident l'on alla auec les flambeaux au deuant pour y trauailler &amp; le ramener.</s></p>
+<p><s xml:id="o.j6.a1687.m02.s007"><lb n="3"/><note place="margin">C'étoit le carosse de la Maison qui auoit esté enuoyé la veille</note></s></p>
+<p><s xml:id="o.j6.a1687.m02.s008"><lb n="4"/>Aussi tost que <choice><abbr>N.M.</abbr><expan>Nostre Mere</expan></choice> eut appris l'arriuée de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange elle fit assembler la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> pour l'en auertir et que l'Election se feroit le lendemain le secretaire ne pouuant demeurer d'auantage.</s>
+<s xml:id="o.j6.a1687.m02.s009">Et Apres cette assemblée l'on fit deuant les <choice><abbr>S.tes</abbr><expan>Saintes</expan></choice> Reliques faire le salut auant que de les resserrer</s>
+<s xml:id="o.j6.a1687.m02.s010">L'on y chanta les derniers versets de l'hymne de Matines des <choice><abbr>S.tes</abbr><expan>Saintes</expan></choice> Reliques</s></p>
+<p><s xml:id="o.j6.a1687.m02.s011"><lb n="5"/>Le Dimanche 2.d Jour de la Purification <del rend="strikethrough">Matines</del> l'on joignit Laudes a Matines.</s>
+<s xml:id="o.j6.a1687.m02.s012">A 6. heures l'on sonna Prime suiuie de <foreign xml:lang="la" rend="underline">Pretiosa</foreign> &amp; de la premiere Messe qu'<choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange dit du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Esprit sans chanter</s>
+<s xml:id="o.j6.a1687.m02.s013">toutes les <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> vocales y communierent Et en suite procederent a l'Election en la maniere accoutumée</s>
+<s xml:id="o.j6.a1687.m02.s014">La Mere Marie de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> <choice><abbr>Mad.</abbr><expan>Madeleine</expan></choice> fut continuée.</s>
+<s xml:id="o.j6.a1687.m02.s015">Il y auoit <del rend="strikethrough">45.</del> <add place="above">56.</add> vocales</s></p>
+<p><s xml:id="o.j6.a1687.m02.s016"><lb n="6"/>Apres tierces l'on fit l'Eau benite la Ceremonie des Cierges &amp; l'on chanta la Messe comme a l'ordinaire.</s>
+<s xml:id="o.j6.a1687.m02.s017">Le secretaire s'en retourna <unclear>deuant</unclear> auec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Akakia qui étoit venu la veille dans le Carosse</s>
+<pb n="262r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f567.item"/><fw type="head" place="top-right">1687.</fw><fw type="folio" place="top-right">262</fw></p>
+<p><s xml:id="o.j6.a1687.m02.s018"><lb n="1"/>L'on continua les prieres &amp; les Reliques furent exposées tout ce jour <add place="above">Dimanche</add> &amp; le Lundy &amp; Mardy suiuant que l'on les resserra deuant Complies.</s></p>
+<p><s xml:id="o.j6.a1687.m02.s019"><lb n="2"/><note place="margin">Elles ne l'ont point esté la nuit</note></s></p>
+<p><s xml:id="o.j6.a1687.m02.s020"><lb n="3"/>Le Mardy 4.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange <del rend="strikethrough">commença</del> fit l'ouuerture de la visite en suite de la premiere Messe qu'il auoit dite du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Esprit.</s>
+<s xml:id="o.j6.a1687.m02.s021">Elle se fit en la maniere accoutumée en commençant par le <foreign xml:lang="la" rend="underline">Veni Creator</foreign> &amp; la visite du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement.</s>
+<s xml:id="o.j6.a1687.m02.s022">Puis il commença le scrutin par <choice><abbr>Nod</abbr><expan>Nostre</expan></choice> Mere &amp; les anciennes &amp; le continua jusqu'au lendemain qu'il s'en retourna a Midy a Paris dans le dessein de venir l'acheuer le Lundy de la 4.e semaine de Caresme</s></p>
+<p><s xml:id="o.j6.a1687.m02.s023"><lb n="4"/>Le Vendredy 14.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace donna les Sacremens a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon <del rend="strikethrough">apr</del> a l'heure de None <del rend="strikethrough">Ensuite</del> que l'on dit pendant</s>
+<s xml:id="o.j6.a1687.m02.s024">Et <del rend="strikethrough">apres</del> la priere de la passion apres En suite de laquelle on dit les Litanies &amp; <foreign xml:lang="la" rend="underline">Pange lingua</foreign> pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon</s></p>
+<p><s xml:id="o.j6.a1687.m02.s025"><lb n="5"/><del rend="strikethrough">Il éto</del> Il se trouuoit mal dés le Jeudy &amp; Vendredy precedent Mais il ne s'étoit alicté que du Dimanche &amp; n'auoit <del rend="strikethrough">cont</del> point pris de bouillon a la viande que depuis deux jours quoy que son mal fut <del rend="strikethrough">d'abord</del> vn <choice><abbr>deuoyem.t</abbr><expan>deuoyement</expan></choice> suiui d'vn vomissement qui l'empechoit de rien garder</s>
+<s xml:id="o.j6.a1687.m02.s026"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Dodart ne l'auoit point veu depuis le <choice><abbr>Dim.</abbr><expan>Dimanche</expan></choice> qu'il l'auoit fort pressé de changer de nouriture sans en pouuoir rien obtenir.</s>
+<s xml:id="o.j6.a1687.m02.s027"><del rend="strikethrough">La nuit</del> Le Jeudy veille de ce jour cy il s'étoit senti tres mal et auoit demandé <unclear>ses S.ts S.</unclear> s'apperceuant bien qu'il rasloit &amp; auoit vn hocquet qu'il dit a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace estre mortel joint au rasle</s>
+<s xml:id="o.j6.a1687.m02.s028">Comme on ne le croyoit pas en cet estat on enuoya seulement l'apresdinée a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Dodart qui deuoit arriuer a Versailles le soir afin de le presser de venir au plustost.</s>
+<s xml:id="o.j6.a1687.m02.s029">Il vint donc ce Vendredy &amp; l'ayant trouué <del rend="strikethrough">tres</del> mal &amp; tres foible il
+<pb n="262v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f568.item"/><fw type="head" place="top-right">1687 feurier</fw><lb n="1"/>conclut de luy faire donner les Sacremens comme il a esté dit, et en même temps d'enuoyer a Paris expres pour auoir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Leger &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bracqueuille n'osant luy rien faire sans conseil.</s>
+<s xml:id="o.j6.a1687.m02.s030">La nuit suiuante <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon empira fort les crachats <add place="above">parurent mesme</add> &amp; le rasle deuint plus continuel.</s>
+<s xml:id="o.j6.a1687.m02.s031"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Dodard ne laissa pas de luy donner de la casse et de la manne en deux prises &amp; elle passa bien.</s></p>
+<p><s xml:id="o.j6.a1687.m02.s032"><lb n="2"/>Vers 10. heures <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Leger arriua qui trouua qu'il n'y auoit plus rien a faire la poitrine s'emplissant toujours</s>
+<s xml:id="o.j6.a1687.m02.s033"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bracqueuille qui vint deux heures apres trouua la même chose.</s>
+<s xml:id="o.j6.a1687.m02.s034">En effet il empira &amp; abbaissa toujours jusques vers l'heure de Complies qu'il tourna tout a fait a la Mort.</s>
+<s xml:id="o.j6.a1687.m02.s035">On s'assembla au Choeur pour faire les prieres En suite desquelles on dit Complies</s>
+<s xml:id="o.j6.a1687.m02.s036">Apres Complies on apprit qu'il étoit encore plus mal De sorte que l'on les fit encore vne fois &amp; puis l'on se retira.</s>
+<s xml:id="o.j6.a1687.m02.s037">Presque aussi tost &amp; enuiron a huit heures il passa &amp; alla a Dieu, les <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> étant presens &amp; faisant les prieres pour luy.</s></p>
+<p><s xml:id="o.j6.a1687.m02.s038"><lb n="3"/>Le Dimanche 23. A trois heures l'on sonna Vespres</s>
+<s xml:id="o.j6.a1687.m02.s039">Apres Vespres l'on fit le Conuoy &amp; puis l'on chanta Vespres des Morts ou les <choice><abbr>Eccl.</abbr><expan>Ecclesiastiques</expan></choice> officierent &amp; en suite l'on fit l'Enterrement en la même maniere que les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice></s>
+<s xml:id="o.j6.a1687.m02.s040">Elles chanterent les 3. <choice><abbr>R.</abbr><expan>Repons</expan></choice> &amp; puis les <choice><abbr>Eccl.</abbr><expan>Ecclesiastiques</expan></choice> commencerent <foreign xml:lang="la" rend="underline">Chorus</foreign> &amp; <foreign xml:lang="la" rend="underline">In exitu</foreign> en allant a la sepulture au Cimetiere de dehors</s>
+<s xml:id="o.j6.a1687.m02.s041">tout le reste des prieres fut les mêmes que l'on <del rend="strikethrough">fit</del> <add place="above">fait</add> a nos enterremens &amp; a la fin reuinrent en procession a l'Eglise chantant le <choice><abbr>R.</abbr><expan>Repons</expan></choice> <foreign xml:lang="la" rend="underline">Qui Lazarum</foreign>.</s></p>
+<p><s xml:id="o.j6.a1687.m02.s042"><lb n="4"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace officia a tout &amp; en surplis <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thib<supplied reason="reliure">oust</supplied> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bocquillot <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Cu<supplied reason="reliure">ré</supplied>
+<pb n="263r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f569.item"/><fw type="head" place="top-right">1687 Mars</fw><fw type="folio" place="top-right">263</fw><lb n="1"/>de Montigny &amp; celuy de Voisin,</s>
+<s xml:id="o.j6.a1687.m02.s043"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert étoit prié, Mais comme il venoit il fut obligé de retourner pour vne femme qui se mouroit,</s>
+<s xml:id="o.j6.a1687.m02.s044"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Magny l'auoit esté aussi Mais ses Vespres &amp; des <choice><abbr>Confes.</abbr><expan>Confessions</expan></choice> pressées a ce qu'il dit l'empecherent de s'y trouuer.</s>
+<s xml:id="o.j6.a1687.m02.s045">On ne dit ce jour que <choice><abbr>Vesp.</abbr><expan>Vespres</expan></choice> des Morts</s>
+<s xml:id="o.j6.a1687.m02.s046"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> les Curez en ayant prié de peur qu'il ne fut trop tard quand ils retourneroient</s></p>
+<p><s xml:id="o.j6.a1687.m02.s047"><lb n="2"/>Le Lundy 24.e Apres Vespres <del rend="strikethrough">&amp; l'Adoration</del> <add place="above">que l'on auoit sonnée vn quart deuant trois heures</add> ensuite l'on <del rend="strikethrough">dit</del> <add place="above">chanta</add> les 3 <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> tout de suite excepté les <choice><abbr>R.</abbr><expan>Repons</expan></choice></s></p>
+<p><s xml:id="o.j6.a1687.m02.s048"><lb n="3"/><note place="margin">les <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> officierent a ces Nocturnes</note></s></p>
+<p><s xml:id="o.j6.a1687.m02.s049"><lb n="4"/>Le Mardy 25. Apres tierces Laudes &amp; la Messe &amp; le <foreign xml:lang="la" rend="underline">Libera</foreign> en allant a la sepulture</s>
+<s xml:id="o.j6.a1687.m02.s050">Les Curez qui auoient assisté a l'enterrement se trouuerent au seruice.</s>
+<s xml:id="o.j6.a1687.m02.s051">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace qui officia.</s>
+<s xml:id="o.j6.a1687.m02.s052"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de Montigny Diacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bocquillot soudiacre.</s>
+<s xml:id="o.j6.a1687.m02.s053">On donna <del rend="strikethrough">l'aumône</del> <add place="above">de l'argent</add> a <del rend="strikethrough">plus</del> 60. pauures &amp; la veille a 120. a l'enterrement</s>
+<s xml:id="o.j6.a1687.m02.s054">A l'heure de la lecture l'on dit les sept pseaumes <del rend="strikethrough">Le</del></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1687.m02">
+<pb n="261r"/>
+<head><s xml:id="m.j6.a1687.m02.s001" corresp="#o.j6.a1687.m02.s001">Février.</s></head>
+<p><s xml:id="m.j6.a1687.m02.s002" corresp="#o.j6.a1687.m02.s002">Le samedi 1er, on commença les prières des quarante heures pour l'élection.</s>
+<pb n="261v"/><s xml:id="m.j6.a1687.m02.s003" corresp="#o.j6.a1687.m02.s003">On devait les commencer dès la veille, mais le service de M. Borel l'avait empêché après la première messe ; on chanta l'antienne Veni sancte avec le verset et l'oraison, puis on alla devant les saintes reliques chanter Omnis dum resonat, etc.</s>
+<s xml:id="m.j6.a1687.m02.s004" corresp="#o.j6.a1687.m02.s004">Après quoi on dit prime.</s></p>
+<p><s xml:id="m.j6.a1687.m02.s005" corresp="#o.j6.a1687.m02.s005">Le soir, vers six heures, M. de La Grange arriva avec le secrétaire de l'archevêché, nommé Jacques Thilbaut [?].</s>
+<s xml:id="m.j6.a1687.m02.s006" corresp="#o.j6.a1687.m02.s006">L'essieu du carrosse s'était rompu à deux lieues d'ici, de sorte qu'ils furent obligés de venir à pied, et ayant averti de cet accident, on alla au-devant avec des flambeaux pour y travailler et le ramener.</s></p>
+<p><s xml:id="m.j6.a1687.m02.s007" corresp="#o.j6.a1687.m02.s007">[En marge : C'était le carrosse de la maison, qui avait été envoyé la veille.]</s></p>
+<p><s xml:id="m.j6.a1687.m02.s008" corresp="#o.j6.a1687.m02.s008">Aussitôt que notre Mère eut appris l'arrivée de M. de La Grange, elle fit assembler la communauté pour l'en avertir et lui dire que l'élection se ferait le lendemain, le secrétaire ne pouvant demeurer davantage.</s>
+<s xml:id="m.j6.a1687.m02.s009" corresp="#o.j6.a1687.m02.s009">Et après cette assemblée, on fit faire le salut devant les saintes reliques avant de les serrer.</s>
+<s xml:id="m.j6.a1687.m02.s010" corresp="#o.j6.a1687.m02.s010">On y chanta les derniers versets de l'hymne de matines des saintes reliques.</s></p>
+<p><s xml:id="m.j6.a1687.m02.s011" corresp="#o.j6.a1687.m02.s011">Le dimanche 2, jour de la Purification, on joignit laudes à matines.</s>
+<s xml:id="m.j6.a1687.m02.s012" corresp="#o.j6.a1687.m02.s012">À six heures, on sonna prime, suivie de Pretiosa et de la première messe, que M. de La Grange dit du Saint-Esprit, sans chanter.</s>
+<s xml:id="m.j6.a1687.m02.s013" corresp="#o.j6.a1687.m02.s013">Toutes les sœurs vocales y communièrent, et ensuite procédèrent à l'élection en la manière accoutumée.</s>
+<s xml:id="m.j6.a1687.m02.s014" corresp="#o.j6.a1687.m02.s014">La Mère Marie de Sainte-Madeleine fut continuée.</s>
+<s xml:id="m.j6.a1687.m02.s015" corresp="#o.j6.a1687.m02.s015">Il y avait cinquante-six vocales.</s></p>
+<p><s xml:id="m.j6.a1687.m02.s016" corresp="#o.j6.a1687.m02.s016">Après tierce, on fit l'eau bénite, la cérémonie des cierges, et l'on chanta la messe comme à l'ordinaire.</s>
+<s xml:id="m.j6.a1687.m02.s017" corresp="#o.j6.a1687.m02.s017">Le secrétaire s'en retourna d'abord [?] avec M. Akakia, qui était venu la veille dans le carrosse.</s>
+<pb n="262r"/></p>
+<p><s xml:id="m.j6.a1687.m02.s018" corresp="#o.j6.a1687.m02.s018">On continua les prières, et les reliques furent exposées tout ce jour, dimanche, et le lundi et le mardi suivants, jusqu'à ce qu'on les serrât avant complies.</s></p>
+<p><s xml:id="m.j6.a1687.m02.s019" corresp="#o.j6.a1687.m02.s019">[En marge : Elles ne l'ont point été la nuit.]</s></p>
+<p><s xml:id="m.j6.a1687.m02.s020" corresp="#o.j6.a1687.m02.s020">Le mardi 4, M. de La Grange fit l'ouverture de la visite à la suite de la première messe, qu'il avait dite du Saint-Esprit.</s>
+<s xml:id="m.j6.a1687.m02.s021" corresp="#o.j6.a1687.m02.s021">Elle se fit en la manière accoutumée, en commençant par le Veni Creator et la visite du Saint-Sacrement.</s>
+<s xml:id="m.j6.a1687.m02.s022" corresp="#o.j6.a1687.m02.s022">Puis il commença le scrutin par notre Mère et les anciennes, et le continua jusqu'au lendemain, où il s'en retourna à midi à Paris, dans le dessein de revenir l'achever le lundi de la quatrième semaine de carême.</s></p>
+<p><s xml:id="m.j6.a1687.m02.s023" corresp="#o.j6.a1687.m02.s023">Le vendredi 14 [sic, pour 21], M. Eustace donna les sacrements à M. Hamon à l'heure de none, qu'on dit pendant ce temps.</s>
+<s xml:id="m.j6.a1687.m02.s024" corresp="#o.j6.a1687.m02.s024">Et après, la prière de la Passion, à la suite de laquelle on dit les litanies et le Pange lingua pour M. Hamon.</s></p>
+<p><s xml:id="m.j6.a1687.m02.s025" corresp="#o.j6.a1687.m02.s025">Il se trouvait mal dès le jeudi et le vendredi précédents, mais il ne s'était alité que du dimanche, et n'avait pris de bouillon à la viande que depuis deux jours, quoique son mal fût un dévoiement suivi d'un vomissement qui l'empêchait de rien garder.</s>
+<s xml:id="m.j6.a1687.m02.s026" corresp="#o.j6.a1687.m02.s026">M. Dodart ne l'avait point vu depuis le dimanche, où il l'avait fort pressé de changer de nourriture, sans pouvoir rien en obtenir.</s>
+<s xml:id="m.j6.a1687.m02.s027" corresp="#o.j6.a1687.m02.s027">Le jeudi, veille de ce jour, il s'était senti très mal et avait demandé les saints sacrements [?], s'apercevant bien qu'il râlait et avait un hoquet qu'il dit à M. Eustace être mortel, joint au râle.</s>
+<s xml:id="m.j6.a1687.m02.s028" corresp="#o.j6.a1687.m02.s028">Comme on ne le croyait pas en cet état, on envoya seulement l'après-dînée à M. Dodart, qui devait arriver à Versailles le soir, afin de le presser de venir au plus tôt.</s>
+<pb n="262v"/><s xml:id="m.j6.a1687.m02.s029" corresp="#o.j6.a1687.m02.s029">Il vint donc ce vendredi, et l'ayant trouvé mal et très faible, il conclut qu'il fallait lui faire donner les sacrements, comme on l'a dit, et en même temps envoyer exprès à Paris pour avoir M. Léger et M. Bracqueville, n'osant rien lui faire sans conseil.</s>
+<s xml:id="m.j6.a1687.m02.s030" corresp="#o.j6.a1687.m02.s030">La nuit suivante, M. Hamon empira fort ; les crachats parurent même, et le râle devint plus continuel.</s>
+<s xml:id="m.j6.a1687.m02.s031" corresp="#o.j6.a1687.m02.s031">M. Dodart ne laissa pas de lui donner de la casse et de la manne en deux prises, et elle passa bien.</s></p>
+<p><s xml:id="m.j6.a1687.m02.s032" corresp="#o.j6.a1687.m02.s032">Vers dix heures, M. Léger arriva, et trouva qu'il n'y avait plus rien à faire, la poitrine s'emplissant toujours.</s>
+<s xml:id="m.j6.a1687.m02.s033" corresp="#o.j6.a1687.m02.s033">M. Bracqueville, qui vint deux heures après, trouva la même chose.</s>
+<s xml:id="m.j6.a1687.m02.s034" corresp="#o.j6.a1687.m02.s034">En effet, il empira et baissa toujours jusque vers l'heure de complies, où il tourna tout à fait à la mort.</s>
+<s xml:id="m.j6.a1687.m02.s035" corresp="#o.j6.a1687.m02.s035">On s'assembla au chœur pour faire les prières, après lesquelles on dit complies.</s>
+<s xml:id="m.j6.a1687.m02.s036" corresp="#o.j6.a1687.m02.s036">Après complies, on apprit qu'il était encore plus mal, de sorte qu'on les fit encore une fois, puis on se retira.</s>
+<s xml:id="m.j6.a1687.m02.s037" corresp="#o.j6.a1687.m02.s037">Presque aussitôt, vers huit heures, il passa et alla à Dieu, ces messieurs étant présents et faisant les prières pour lui.</s></p>
+<p><s xml:id="m.j6.a1687.m02.s038" corresp="#o.j6.a1687.m02.s038">Le dimanche 23, on sonna vêpres à trois heures.</s>
+<s xml:id="m.j6.a1687.m02.s039" corresp="#o.j6.a1687.m02.s039">Après vêpres, on fit le convoi, puis on chanta les vêpres des morts, où les ecclésiastiques officièrent, et ensuite on fit l'enterrement de la même manière que celui des religieuses.</s>
+<s xml:id="m.j6.a1687.m02.s040" corresp="#o.j6.a1687.m02.s040">Elles chantèrent les trois répons, puis les ecclésiastiques commencèrent Chorus et In exitu en allant à la sépulture, au cimetière du dehors.</s>
+<s xml:id="m.j6.a1687.m02.s041" corresp="#o.j6.a1687.m02.s041">Tout le reste des prières fut le même que celles qu'on fait à nos enterrements, et à la fin ils revinrent en procession à l'église en chantant le répons Qui Lazarum.</s></p>
+<p><pb n="263r"/><s xml:id="m.j6.a1687.m02.s042" corresp="#o.j6.a1687.m02.s042">M. Eustace officia à tout, et il y eut en surplis M. Thiboust, M. Bocquillot, M. Sanson, M. L'Hermite, M. le curé de Montigny et celui de Voisins.</s>
+<s xml:id="m.j6.a1687.m02.s043" corresp="#o.j6.a1687.m02.s043">M. de Saint-Lambert était prié, mais comme il venait, il fut obligé de retourner pour une femme qui se mourait.</s>
+<s xml:id="m.j6.a1687.m02.s044" corresp="#o.j6.a1687.m02.s044">M. de Magny l'avait été aussi, mais ses vêpres et des confessions pressées, à ce qu'il dit, l'empêchèrent de s'y trouver.</s>
+<s xml:id="m.j6.a1687.m02.s045" corresp="#o.j6.a1687.m02.s045">On ne dit ce jour-là que les vêpres des morts.</s>
+<s xml:id="m.j6.a1687.m02.s046" corresp="#o.j6.a1687.m02.s046">Messieurs les curés en avaient prié, de peur qu'il ne fût trop tard quand ils s'en retourneraient.</s></p>
+<p><s xml:id="m.j6.a1687.m02.s047" corresp="#o.j6.a1687.m02.s047">Le lundi 24, après vêpres, qu'on avait sonnées un quart d'heure avant trois heures, on chanta ensuite les trois nocturnes tout de suite, sauf les répons.</s></p>
+<p><s xml:id="m.j6.a1687.m02.s048" corresp="#o.j6.a1687.m02.s048">[En marge : Ces messieurs officièrent à ces nocturnes.]</s></p>
+<p><s xml:id="m.j6.a1687.m02.s049" corresp="#o.j6.a1687.m02.s049">Le mardi 25, après tierce, laudes et la messe, et le Libera en allant à la sépulture.</s>
+<s xml:id="m.j6.a1687.m02.s050" corresp="#o.j6.a1687.m02.s050">Les curés qui avaient assisté à l'enterrement se trouvèrent au service.</s>
+<s xml:id="m.j6.a1687.m02.s051" corresp="#o.j6.a1687.m02.s051">Ce fut M. Eustace qui officia.</s>
+<s xml:id="m.j6.a1687.m02.s052" corresp="#o.j6.a1687.m02.s052">M. le curé de Montigny diacre, et M. Bocquillot sous-diacre.</s>
+<s xml:id="m.j6.a1687.m02.s053" corresp="#o.j6.a1687.m02.s053">On donna de l'argent à soixante pauvres, et la veille à cent vingt, à l'enterrement.</s>
+<s xml:id="m.j6.a1687.m02.s054" corresp="#o.j6.a1687.m02.s054">À l'heure de la lecture, on dit les sept psaumes.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

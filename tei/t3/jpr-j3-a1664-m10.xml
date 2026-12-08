@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j3.a1664.m10">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. III : octobre 1664 (fol. 31r–33v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17776</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b525094090</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j3.a1664.m10">
+<head><s xml:id="o.j3.a1664.m10.s001"><lb n="1"/>10. Acte Du 31. <choice><abbr>Octob.</abbr><expan>Octobre</expan></choice> 1664.</s></head>
+<p><s xml:id="o.j3.a1664.m10.s002"><lb n="2"/>Aujourd'hui trente et un octobre
+<lb n="3"/>1664.</s>
+<s xml:id="o.j3.a1664.m10.s003">Nous Soussignées Religieuses de l'Abbaïe <del rend="strikethrough">et</del>
+<lb n="4"/>Monastere de Port Royal du Saint Sacrement nous
+<lb n="5"/>trouvant reduites par les ordres rigoureux de <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice>
+<pb n="31r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f67.item"/><fw type="folio" place="top-right">31.</fw><lb n="1"/>l'Archevêque de Paris dans une extreme captivité
+<lb n="2"/>et n'ayant aucune liberté de communiquer avec
+<lb n="3"/>qui que ce soit qu'avec <choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice> Chamillard que nous
+<lb n="4"/>nous sommes crues obligées de prendre à partie, et
+<lb n="5"/>en qui nous avons sujet de n'avoir nulle confiance
+<lb n="6"/>ou avec des personnes choisies de sa main, et qu'il
+<lb n="7"/>ne nous permet de voir qu'après avoir tiré assurance
+<lb n="8"/>d'eux qu'ils nous traiteront avec la même dureté
+<lb n="9"/>que lui, et qu'ils essayeront comme lui de troubler
+<lb n="10"/>nos consciences et de semer la division parmi nous.
+<lb n="11"/>Après avoir exposé à Dieu cet état si penible où sa
+<lb n="12"/>providence permet que nous soïons, et desirant
+<lb n="13"/>plus que jamais de lui être fideles et de le suivre
+<lb n="14"/>par quelque chemin qu'il lui plaise de nous con<lb n="15" break="no"/>duire.  Nous avons consideré que cet état même
+<lb n="16"/>où <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> nous reduit dans la seule inten<lb n="17" break="no"/>tion de nous porter à la creance humaine d'un
+<lb n="18"/>fait sur lequel on nous inquiete et à rendre un
+<lb n="19"/>temoignage public de cette creance par la signa<lb n="20" break="no"/>ture du Formulaire, nous mettoit au contraire
+<lb n="21"/>dans une nouvelle obligation de ne point rendre
+<lb n="22"/>ce temoignage et de ne former point dans nôtre
+<lb n="23"/>cœur cet espece de jugement que <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice>
+<lb n="24"/>exige de nous et qu'il apele creance humaine.</s>
+<s xml:id="o.j3.a1664.m10.s004"><lb n="25"/>Car etant fortement persuadées que ce jugement
+<lb n="26"/>que nous <choice><abbr>formeriõs</abbr><expan>formerions</expan></choice> seroit temeraire puisque
+<lb n="27"/>nous doutons de ce fait et que nous avons raison
+<lb n="28"/>d'en douter etant si fort contesté et n'aiant aucune
+<fw type="catch" place="bottom">oblig.</fw><pb n="31v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f68.item"/><lb n="1"/>obligation de nous mêler de cette affaire, ce traite<lb n="2" break="no"/>ment extraordinaire augmente et fortifie tous nos
+<lb n="3"/>troubles aulieu de les diminuer, puisque nous voions
+<lb n="4"/>et par les discours que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Chamillard fait devant
+<lb n="5"/>nous contre nos Meres et les personnes qui nous
+<lb n="6"/>ont conduites, qu'il ne craint pas d'accuser de l'heresie
+<lb n="7"/>des Cinq Propositions quoiqu'ils les ayent si
+<lb n="8"/>souvent <choice><abbr>condãnées</abbr><expan>condamnées</expan></choice>, et par tant d'autres injustices
+<lb n="9"/>que l'on nous fait, que les Ministres de l'Eglise
+<lb n="10"/>sont capables d'opprimer des innocens et de se
+<lb n="11"/>laisser aller à croire des calomnies: et deplus cet
+<lb n="12"/>etat de captivité nous met dans une <choice><abbr>impuiss<hi rend="sup">ce</hi></abbr><expan>impuissance</expan></choice>
+<lb n="13"/>entiere de sortir de ces doutes.</s>
+<s xml:id="o.j3.a1664.m10.s005">Car il est visible
+<lb n="14"/>que la voie que l'on prend pour nous persuader
+<lb n="15"/>est telle qu'il n'y a point d'erreurs que l'on ne
+<lb n="16"/>puisse faire entrer dans l'esprit de pauvres
+<lb n="17"/>filles enfermées et prisonnieres par le même
+<lb n="18"/>moyen par lequel on y veut faire entrer la
+<lb n="19"/>creance du fait de Jansenius.</s>
+<s xml:id="o.j3.a1664.m10.s006"><choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice> Chamillard
+<lb n="20"/>nous dit tout ce qu'il lui plaît, il fait des
+<lb n="21"/>pechez mortels de tout ce qu'il veut, il separe
+<lb n="22"/>de la Communion qui il lui plait, et il ne
+<lb n="23"/>nous est permis de conferer avec personne
+<lb n="24"/>de ce qu'il nous dit.</s>
+<s xml:id="o.j3.a1664.m10.s007"><choice><abbr>Mg<hi rend="sup">r.</hi></abbr><expan>Monseigneur</expan></choice> l'Archevêque le
+<lb n="25"/>soutient en tout quoiqu'il nous enseigne une
+<lb n="26"/>doctrine contraire à son ordonnance et qu'il
+<lb n="27"/>exige de nous une creance divine du fait, aulieu
+<lb n="28"/>que l'Ordonnance ne parle que d'une creance
+<fw type="catch" place="bottom">hum.</fw><pb n="32r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f69.item"/><fw type="folio" place="top-right">32.</fw><lb n="1"/>humaine.</s>
+<s xml:id="o.j3.a1664.m10.s008">Ces raisons, Dieu merci, n'ont fait jus<lb n="2" break="no"/>qu'ici aucune impression sur nôtre esprit.</s>
+<s xml:id="o.j3.a1664.m10.s009">Mais
+<lb n="3"/>quand elles y en feroient à l'avenir, nous voions
+<lb n="4"/>clairement que nous serions temeraires de suivre
+<lb n="5"/>cette impression, n'y aiant rien de si facile à des
+<lb n="6"/>personnes savantes, que de tromper et d'embrouiller
+<lb n="7"/>des filles ignorantes comme nous, ce qui nous oblige
+<lb n="8"/>de nous défier de tout ce qu'il nous dit.</s>
+<s xml:id="o.j3.a1664.m10.s010">Nous <choice><abbr>voulõs</abbr><expan>voulons</expan></choice>
+<lb n="9"/>suivre les sentimens de l'Eglise Catholique
+<lb n="10"/>et non ceux de <choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice> Chamillard, n'etant pas
+<lb n="11"/>obligées de prendre pour vrai et pour catholique
+<lb n="12"/>tout ce qu'il lui plaira de nous dire dans un
+<lb n="13"/>secret qui lui donne moyen d'avancer des choses,
+<lb n="14"/>qu'il n'oseroit peut être avoir dites devant des
+<lb n="15"/>personnes plus intelligentes, et ainsi tant
+<lb n="16"/>qu'il n'y aura que lui qui nous parlera et que
+<lb n="17"/>nous n'aurons pas la liberté de consulter qui
+<lb n="18"/>nous voudrons pour nous informer de la
+<lb n="19"/>verité ou de la fausseté de ce qu'il nous dit,
+<lb n="20"/>nous serions tres imprudentes d'y avoir aucun
+<lb n="21"/>égard et de juger sur le temoignage d'une
+<lb n="22"/>partie, et d'une partie qui nous est suspecte
+<lb n="23"/>par tant de raisons.</s>
+<s xml:id="o.j3.a1664.m10.s011">Nous nous croïons donc
+<lb n="24"/>obligées plus que jamais de ne point admettre
+<lb n="25"/>dans nôtre cœur la creance de ce fait, puis <choice><abbr>q</abbr><expan>que</expan></choice>
+<lb n="26"/>quand bien même ce que nous croïons tres
+<lb n="27"/>faux, nous y pourrions être obligées en un
+<lb n="28"/>autre tems, il est visible que Dieu ne nous
+<fw type="catch" place="bottom">y</fw><pb n="32v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f70.item"/><lb n="1"/>y oblige pas dans l'état où nous sommes,
+<lb n="2"/>etant dans l'impuissance de nous informer
+<lb n="3"/>d'une maniere raisonnable, si l'on peut im<lb n="4" break="no"/>poser à des filles cette obligation de croire des
+<lb n="5"/>faits qui ne les regardent point et qui sont
+<lb n="6"/>contestez dans l'Eglise.</s>
+<s xml:id="o.j3.a1664.m10.s012">C'est pourquoi conside<lb n="7" break="no"/>rant d'une part tant de raisons que nous avons
+<lb n="8"/>de ne point changer de sentimens sur la signature
+<lb n="9"/>qui nous paroissent solides et veritables, et etant
+<lb n="10"/>resolues avec la grace de Dieu d'y demeurer fer<lb n="11" break="no"/>mes jusqu'à la mort.  Mais considerant aussi de
+<lb n="12"/>l'autre les affoiblissemens où nous pourrions
+<lb n="13"/>être portées, et par tant de duretés que l'on
+<lb n="14"/>exerce sur nous, et par nôtre propre infirmi<lb n="15" break="no"/>té dont nous ne voïons que trop d'exemples
+<lb n="16"/>dans quelques unes de nos Sœurs qui aiant
+<lb n="17"/>toujours cru qu'elles ne devoient point signer
+<lb n="18"/>pendant qu'elles n'étoient point maltraitées,
+<lb n="19"/>ont commencé de croire qu'elles devoient signer
+<lb n="20"/>quand on les a maltraitées, comme si ces
+<lb n="21"/>mauvais traitemens etoient une preuve qui
+<lb n="22"/>nous rendit le fait de Jansenius plus croiable.
+<lb n="23"/>Nous nous sommes resolues pendant que
+<lb n="24"/>nous ne ressentons point encore ces affoiblis<lb n="25" break="no"/>semens et que nous considerons toute cette
+<lb n="26"/>affaire d'une vûe tranquille, de prevenir les
+<lb n="27"/>mauvais effets de l'infirmité humaine et de la
+<lb n="28"/>rigueur dont ceux qui nous oppriment usent
+<fw type="catch" place="bottom">contre no.</fw><pb n="33r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f71.item"/><fw type="folio" place="top-right">33.</fw><lb n="1"/>contre nous.</s>
+<s xml:id="o.j3.a1664.m10.s013">C'est pourquoi nous protestons à la
+<lb n="2"/>face de toute l'Eglise qu'encore qu'il arrivât (ce que
+<lb n="3"/>nous esperons que Dieu ne permettra pas) que
+<lb n="4"/>quelques unes d'entre nous se reduisit à signer le
+<lb n="5"/>formulaire pendant qu'elle est en cet etat de
+<lb n="6"/>captivité, et sans avoir moien de s'éclaircir à
+<lb n="7"/>fond de toute cette matiere avec une entiere
+<lb n="8"/>liberté, on n'y doit avoir aucun égard, mais
+<lb n="9"/>regarder seulement cette signature comme
+<lb n="10"/>un éfet funeste de la misere humaine, et de
+<lb n="11"/>l'horrible violence qu'on exerce contre nous.</s>
+<s xml:id="o.j3.a1664.m10.s014"><lb n="12"/>Nous n'avons, Dieu merci, aucune pente à tra<lb n="13" break="no"/>hir nôtre conscience par une telle lâcheté.</s>
+<s xml:id="o.j3.a1664.m10.s015"><lb n="14"/>Mais quand nous serions si malheureuses que
+<lb n="15"/>de le faire, toutes les personnes equitables auront
+<lb n="16"/>sans doute beaucoup plus d'egard aux <choice><abbr>sentimẽs</abbr><expan>sentimens</expan></choice>
+<lb n="17"/>libres que nous exposons dans cette déclaration,
+<lb n="18"/>qu'à une signature extorquée, ou par la force
+<lb n="19"/>ouverte dont on essaie de nous effrayer, ou par
+<lb n="20"/>des caresses trompeuses par lesquelles on tâche de
+<lb n="21"/>nous amolir et non de nous instruire.</s>
+<s xml:id="o.j3.a1664.m10.s016">C'est
+<lb n="22"/>dans cette vue que nous avons dressé le pre<lb n="23" break="no"/>sent Acte, et que nous l'avons signé de nos
+<lb n="24"/>seings, la captivité où l'on nous retient nous
+<lb n="25"/>empêchant de pouvoir avoir aucun Notaire
+<lb n="26"/>pour le passer comme nous l'aurions desiré.</s>
+<s xml:id="o.j3.a1664.m10.s017"><lb n="27"/>Declarant en outre que nous entendons
+<lb n="28"/>que cet Acte, s'il se peut, soit rendu public,
+<fw type="catch" place="bottom">afin</fw><pb n="33v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f72.item"/><lb n="1"/>afin que tout le monde y puisse voir nos veritables
+<lb n="2"/>sentimens et prier Dieu pour nous qu'il nous
+<lb n="3"/>empeche par sa grace d'agir jamais contre les
+<lb n="4"/>mouvemens de nôtre conscience pour nous tirer
+<lb n="5"/>d'une si dure persecution.</s>
+<s xml:id="o.j3.a1664.m10.s018">fait lesdits jour
+<lb n="6"/>et an que dessus.</s>
+<s xml:id="o.j3.a1664.m10.s019">Signé <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Marguerite
+<lb n="7"/>Angelique du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Esprit &amp;c <choice><abbr>comẽ</abbr><expan>comme</expan></choice> l'acte 8.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j3.a1664.m10">
+<head><s xml:id="m.j3.a1664.m10.s001" corresp="#o.j3.a1664.m10.s001">Dixième acte, du 31 octobre 1664.</s></head>
+<p><s xml:id="m.j3.a1664.m10.s002" corresp="#o.j3.a1664.m10.s002">Aujourd'hui, trente et un octobre 1664.</s>
+<pb n="31r"/><s xml:id="m.j3.a1664.m10.s003" corresp="#o.j3.a1664.m10.s003">Nous, soussignées, religieuses de l'abbaye et monastère de Port-Royal du Saint-Sacrement, nous trouvant réduites par les ordres rigoureux de Monseigneur l'archevêque de Paris à une extrême captivité, et n'ayant aucune liberté de communiquer avec qui que ce soit, sinon avec M. Chamillard, que nous nous sommes crues obligées de prendre à partie et en qui nous avons sujet de n'avoir nulle confiance, ou avec des personnes choisies de sa main, qu'il ne nous permet de voir qu'après s'être assuré qu'elles nous traiteront avec la même dureté que lui et qu'elles essaieront comme lui de troubler nos consciences et de semer la division parmi nous ; après avoir exposé à Dieu cet état si pénible où sa providence permet que nous soyons, et désirant plus que jamais lui être fidèles et le suivre par quelque chemin qu'il lui plaise de nous conduire, nous avons considéré que cet état même, où Monseigneur l'archevêque nous réduit dans la seule intention de nous porter à la croyance humaine d'un fait sur lequel on nous inquiète, et à rendre un témoignage public de cette croyance par la signature du Formulaire, nous mettait au contraire dans une nouvelle obligation de ne point rendre ce témoignage et de ne point former dans notre cœur cette espèce de jugement que Monseigneur l'archevêque exige de nous et qu'il appelle croyance humaine.</s>
+<pb n="31v"/><s xml:id="m.j3.a1664.m10.s004" corresp="#o.j3.a1664.m10.s004">Car, étant fortement persuadées que ce jugement que nous formerions serait téméraire, puisque nous doutons de ce fait et que nous avons raison d'en douter, étant si fort contesté, et n'ayant aucune obligation de nous mêler de cette affaire, ce traitement extraordinaire augmente et fortifie tous nos troubles au lieu de les diminuer, puisque nous voyons, et par les discours que M. Chamillard tient devant nous contre nos mères et contre les personnes qui nous ont conduites, qu'il ne craint pas d'accuser de l'hérésie des cinq propositions quoiqu'elles les aient si souvent condamnées, et par tant d'autres injustices que l'on nous fait, que les ministres de l'Église sont capables d'opprimer des innocents et de se laisser aller à croire des calomnies ; et de plus, cet état de captivité nous met dans une entière impuissance de sortir de ces doutes.</s>
+<s xml:id="m.j3.a1664.m10.s005" corresp="#o.j3.a1664.m10.s005">Car il est visible que la voie que l'on prend pour nous persuader est telle qu'il n'y a point d'erreur que l'on ne puisse faire entrer dans l'esprit de pauvres filles enfermées et prisonnières, par le même moyen par lequel on veut y faire entrer la croyance du fait de Jansénius.</s>
+<s xml:id="m.j3.a1664.m10.s006" corresp="#o.j3.a1664.m10.s006">M. Chamillard nous dit tout ce qu'il lui plaît, il fait des péchés mortels de tout ce qu'il veut, il sépare de la communion qui il lui plaît, et il ne nous est permis de conférer avec personne de ce qu'il nous dit.</s>
+<pb n="32r"/><s xml:id="m.j3.a1664.m10.s007" corresp="#o.j3.a1664.m10.s007">Monseigneur l'archevêque le soutient en tout, quoiqu'il nous enseigne une doctrine contraire à son ordonnance et qu'il exige de nous une croyance divine du fait, alors que l'ordonnance ne parle que d'une croyance humaine.</s>
+<s xml:id="m.j3.a1664.m10.s008" corresp="#o.j3.a1664.m10.s008">Ces raisons, Dieu merci, n'ont fait jusqu'ici aucune impression sur notre esprit.</s>
+<s xml:id="m.j3.a1664.m10.s009" corresp="#o.j3.a1664.m10.s009">Mais quand bien même elles en feraient à l'avenir, nous voyons clairement que nous serions téméraires de suivre cette impression, rien n'étant si facile à des personnes savantes que de tromper et d'embrouiller des filles ignorantes comme nous, ce qui nous oblige à nous défier de tout ce qu'il nous dit.</s>
+<s xml:id="m.j3.a1664.m10.s010" corresp="#o.j3.a1664.m10.s010">Nous voulons suivre les sentiments de l'Église catholique et non ceux de M. Chamillard, n'étant pas obligées de prendre pour vrai et pour catholique tout ce qu'il lui plaira de nous dire dans un secret qui lui donne le moyen d'avancer des choses qu'il n'aurait peut-être pas osé dire devant des personnes plus intelligentes ; et ainsi, tant qu'il n'y aura que lui pour nous parler et que nous n'aurons pas la liberté de consulter qui nous voudrons pour nous informer de la vérité ou de la fausseté de ce qu'il nous dit, nous serions très imprudentes d'y avoir aucun égard et de juger sur le témoignage d'une partie, et d'une partie qui nous est suspecte pour tant de raisons.</s>
+<pb n="32v"/><s xml:id="m.j3.a1664.m10.s011" corresp="#o.j3.a1664.m10.s011">Nous nous croyons donc plus que jamais obligées de ne point admettre dans notre cœur la croyance de ce fait, puisque, quand bien même nous pourrions y être obligées en un autre temps, ce que nous croyons très faux, il est visible que Dieu ne nous y oblige pas dans l'état où nous sommes, étant dans l'impuissance de nous informer d'une manière raisonnable, si tant est que l'on puisse imposer à des filles cette obligation de croire des faits qui ne les regardent point et qui sont contestés dans l'Église.</s>
+<pb n="33r"/><s xml:id="m.j3.a1664.m10.s012" corresp="#o.j3.a1664.m10.s012">C'est pourquoi, considérant d'une part tant de raisons que nous avons de ne point changer de sentiment sur la signature, raisons qui nous paraissent solides et véritables, et étant résolues, avec la grâce de Dieu, à y demeurer fermes jusqu'à la mort, mais considérant aussi, de l'autre, les affaiblissements auxquels nous pourrions être portées, tant par les nombreuses duretés que l'on exerce sur nous que par notre propre infirmité, dont nous ne voyons que trop d'exemples dans quelques-unes de nos sœurs qui, ayant toujours cru qu'elles ne devaient point signer tant qu'elles n'étaient point maltraitées, ont commencé à croire qu'elles devaient signer quand on les a maltraitées, comme si ces mauvais traitements étaient une preuve qui nous rendît le fait de Jansénius plus croyable, nous avons résolu, pendant que nous ne ressentons pas encore ces affaiblissements et que nous considérons toute cette affaire d'un regard tranquille, de prévenir les mauvais effets de l'infirmité humaine et de la rigueur dont ceux qui nous oppriment usent contre nous.</s>
+<s xml:id="m.j3.a1664.m10.s013" corresp="#o.j3.a1664.m10.s013">C'est pourquoi nous protestons à la face de toute l'Église que, s'il arrivait (ce que nous espérons que Dieu ne permettra pas) que quelqu'une d'entre nous se réduisît à signer le Formulaire pendant qu'elle est dans cet état de captivité, et sans avoir le moyen de s'éclairer à fond sur toute cette matière avec une entière liberté, on ne doit y avoir aucun égard, mais regarder seulement cette signature comme un effet funeste de la misère humaine et de l'horrible violence qu'on exerce contre nous.</s>
+<s xml:id="m.j3.a1664.m10.s014" corresp="#o.j3.a1664.m10.s014">Nous n'avons, Dieu merci, aucune pente à trahir notre conscience par une telle lâcheté.</s>
+<s xml:id="m.j3.a1664.m10.s015" corresp="#o.j3.a1664.m10.s015">Mais si nous étions assez malheureuses pour le faire, toutes les personnes équitables auront sans doute beaucoup plus d'égard aux sentiments libres que nous exposons dans cette déclaration qu'à une signature extorquée, soit par la force ouverte dont on essaie de nous effrayer, soit par les caresses trompeuses par lesquelles on tâche de nous amollir et non de nous instruire.</s>
+<s xml:id="m.j3.a1664.m10.s016" corresp="#o.j3.a1664.m10.s016">C'est dans cette vue que nous avons dressé le présent acte et que nous l'avons signé de nos seings, la captivité où l'on nous retient nous empêchant d'avoir aucun notaire pour le passer, comme nous l'aurions désiré.</s>
+<pb n="33v"/><s xml:id="m.j3.a1664.m10.s017" corresp="#o.j3.a1664.m10.s017">Déclarant en outre que nous entendons que cet acte, s'il se peut, soit rendu public, afin que tout le monde puisse y voir nos véritables sentiments et prier Dieu pour nous, afin qu'il nous empêche par sa grâce d'agir jamais contre les mouvements de notre conscience pour nous tirer d'une si dure persécution.</s>
+<s xml:id="m.j3.a1664.m10.s018" corresp="#o.j3.a1664.m10.s018">Fait les jour et an que dessus.</s>
+<s xml:id="m.j3.a1664.m10.s019" corresp="#o.j3.a1664.m10.s019">Signé sœur Marguerite-Angélique du Saint-Esprit, etc., comme l'acte 8.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

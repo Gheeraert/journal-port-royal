@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1682.m09">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : septembre 1682 : mort de Mme Hamelin (fol. 184r–186r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1682.m09">
+<pb n="184r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f409.item"/>
+<fw type="head" place="top-right">1682</fw>
+<fw type="head" place="top-right">Septembre</fw>
+<fw type="folio" place="top-right">184</fw>
+<head><s xml:id="o.j6.a1682.m09.s001"><lb n="1"/>Septembre</s></head>
+<p><s xml:id="o.j6.a1682.m09.s002"><lb n="2"/>Le Mardy 1.er des le Matin la pluye recommença et dura tout le jour</s></p>
+<p><s xml:id="o.j6.a1682.m09.s003"><lb n="3"/>On fit apres la Messe la Procession du voeu de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Bernard ayant appris que ce jour la vn bon Curé disoit la Messe pour nous sur le tombeau de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Bernard a Clairuaux, ou Nostre Mere auoit enuoyé en pelerinage de la part de la Maison.</s></p>
+<p><s xml:id="o.j6.a1682.m09.s004"><lb n="4"/>Le Mecredy 3.e On fit apres Vespres la 3.e procession pour le beau temps,</s>
+<s xml:id="o.j6.a1682.m09.s005">Elle se deuoit faire au Jardin et il faisoit assez beau pour cela</s>
+<s xml:id="o.j6.a1682.m09.s006">Mais on ne le pût a cause que la Chasse de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le <choice><abbr>G.d</abbr><expan>Grand</expan></choice> Maistre estoit sur nostre chaussée et aux enuirons</s>
+<s xml:id="o.j6.a1682.m09.s007">le cerf qu'ils couroient s'estant sauué dans l'estang ou il estoit mort et d'où on le retira auec le batteau.</s></p>
+<p><s xml:id="o.j6.a1682.m09.s008"><lb n="5"/>La nuit suiuante il fit beau &amp; la Comete parut encore</s>
+<s xml:id="o.j6.a1682.m09.s009">La precedente auoit esté fort sombre et il auoit plu.</s></p>
+<p><s xml:id="o.j6.a1682.m09.s010"><lb n="6"/>Le Dimanche 6.e A six heures du soir Nous apprismes que Madame Hamelin estoit morte la veille Samedy a deux heures apres Midy Cinq heures apres estre tombée dans vne Apoplexie qui luy commença tout d'vn coup a neuf heures du Matin se portant aussy bien qu'a son ordinaire, et qui fut si <del rend="strikethrough">violente</del> <add place="above">forte</add> que les remedes les plus violens dont on luy fit de toutes les sortes ne furent pas capables de luy donner vn moment de connoissance estant tousjours demeurée sans parole et sans sentiment.</s>
+<s xml:id="o.j6.a1682.m09.s011"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamelin son fils qui enuoya icy expres mandoit a Nostre Mere <choice><abbr>q.</abbr><expan>que</expan></choice> la defunte ayant choisi sa sepulture ceans il auoit esté ou enuoyé a l'Archeuesché pour cela, et que l'on en faisoit difficulté, Mais qu'il y retourneroit, et esperoit de l'obtenir &amp; qu'en ce cas il ameneroit le Corps le lendemain matin.</s></p>
+<p><s xml:id="o.j6.a1682.m09.s012"><lb n="7"/>Cette incertitude empescha
+<pb n="184v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f410.item"/><fw type="head" place="top-right">1682.</fw><fw type="head" place="top-right">Septembre</fw><lb n="1"/>de faire aucune auance pour la sepulture.</s>
+<s xml:id="o.j6.a1682.m09.s013">On enuoya seulem<supplied reason="reliure">ent</supplied> pri<supplied reason="reliure">er</supplied> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert de venir dire la Messe de tierces (qui fut differée pour ce sujet) afin que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Lhermite se reserua pour chan<supplied reason="reliure">ter</supplied> celle de <foreign xml:lang="la" rend="underline">Requiem</foreign> au cas que le corps arriua d'assez bonne heure pour faire faire le seruice.</s>
+<s xml:id="o.j6.a1682.m09.s014">Onze heures estant sonnées l'on se persuada qu'il ne viendroit pas,</s>
+<s xml:id="o.j6.a1682.m09.s015">la Communauté fut au Reffect<supplied reason="reliure">oir</supplied> pendant lequel proche des trois quarts <del rend="strikethrough">pendant lequel</del> il arriu<supplied reason="reliure">a</supplied> dans vn Carosse de loüage accompagné seulement du Bedeau d<supplied reason="reliure">e</supplied> la paroisse,</s>
+<s xml:id="o.j6.a1682.m09.s016">Et dans vn autre Carosse il y auoit le Vicaire de <supplied reason="reliure">S.</supplied> Louys auec vn Clerc de la paroisse &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamelin le fils,</s>
+<s xml:id="o.j6.a1682.m09.s017">On son<supplied reason="reliure">na</supplied> les Cloches,</s>
+<s xml:id="o.j6.a1682.m09.s018">&amp; <choice><abbr>N.M.</abbr><expan>Nostre Mere</expan></choice> ayant fait prier <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Vicaire qu'elle luy p<supplied reason="reliure">ust</supplied> parler pour sçauoir quel dessein ils auoient pour la Messe estant deja Midy, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Vicaire temoigna qu'il pensoit dire vne Messe basse si cela n'incommodoit point,</s>
+<s xml:id="o.j6.a1682.m09.s019">Mais comme le corps n'estoit pas encore receu ny le Conuoy fait ce qui deuoit encore durer d<supplied reason="reliure">u</supplied> temps on conclud qu'il seroit trop tard <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Sacristin ayant dit qu'on ne deuoit point dire de messe passé Midy &amp; d<supplied reason="reliure">emi</supplied></s></p>
+<p><s xml:id="o.j6.a1682.m09.s020"><lb n="2"/>Apres donc que le Corps fut receu selon la coutume par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Lhermi<supplied reason="reliure">te</supplied> on fit le Conuoy chantant <foreign xml:lang="la" rend="underline">De profundis</foreign>, &amp; puis <foreign xml:lang="la" rend="underline">Libera</foreign> le pre<supplied reason="reliure">mier</supplied> verset <add place="above">de Libera</add> &amp; le dernier <foreign xml:lang="la" rend="underline">Creator</foreign> &amp;c,</s>
+<s xml:id="o.j6.a1682.m09.s021">toutes les Soeurs furent a la porte des Sacremens auec des cierges &amp; les grands voiles comme a l'ordi<supplied reason="reliure">naire</supplied> &amp; l'on conduisit la defunte en procession tout du long du bas co<supplied reason="reliure">sté</supplied> de la Vierge jusqu'au Choeur ou l'on entra par la porte d'embas</s></p>
+<p><s xml:id="o.j6.a1682.m09.s022"><lb n="3"/>Il y auoit sept seculiers qui portoient le cercueil, sçauoir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Charles <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> François, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Fontenelle Simonin, des Noyers, Michel, le bedeau de la paroisse qui estoit a la teste.</s></p>
+<p><s xml:id="o.j6.a1682.m09.s023"><lb n="4"/>A deux heures on dit None puis Vespres des Morts chantées,</s>
+<s xml:id="o.j6.a1682.m09.s024">on ne vouloit dire que cela, Ceux qui estoient venus pressans de partir parce que les chemins estoient mauuais et qu'ils auoient esté six
+<pb n="185r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f411.item"/><fw type="head" place="top-right">1682.</fw><fw type="head" place="top-right">Septembre</fw><fw type="folio" place="top-right">185</fw><lb n="1"/>heures le matin a venir,</s>
+<s xml:id="o.j6.a1682.m09.s025">Mais la fosse n'ayant pû estre faitte on fut obligé d'ajouter le premier <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Vigiles sans chanter les Repons</s></p>
+<p><s xml:id="o.j6.a1682.m09.s026"><lb n="2"/>Apres qu'il fut <del rend="strikethrough">chanté</del> <add place="above">acheué</add> on fit l'enterrement que l'on commença a l'ordinaire par le <choice><abbr>℟</abbr><expan>Repons</expan></choice> <foreign xml:lang="la" rend="underline">Subuenite</foreign> auec vn encensement durant,</s>
+<s xml:id="o.j6.a1682.m09.s027">Ensuitte duquel on chanta <foreign xml:lang="la" rend="underline">In Conuertendo</foreign> sous l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> <foreign xml:lang="la" rend="underline">Chorus</foreign>, &amp; puis le pseaume <foreign xml:lang="la" rend="underline">Domine probasti me</foreign>,</s>
+<s xml:id="o.j6.a1682.m09.s028">On sortit du choeur par la porte d'embas comme aux autres enterremens aussitost que le premier pseaume fut commencé &amp; toutes les Soeurs se rangerent chacun de leur costé derriere le choeur</s>
+<s xml:id="o.j6.a1682.m09.s029">les Ecclesiastiques se mirent dehors a la porte du vestibule.</s>
+<s xml:id="o.j6.a1682.m09.s030">Il y auoit <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Lhermite qui officioit reuestu de la Chappe, &amp; en surplis, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thiboust le Vicaire de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Louys le Clerc qui estoit venu auec le corps &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Brun.</s>
+<s xml:id="o.j6.a1682.m09.s031">Le Cercueil estoit porté par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Charles, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> François <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Fontenelle, Simonin Pierre le Marechal des Noyers,</s>
+<s xml:id="o.j6.a1682.m09.s032">Ce furent eux qui enterrerent et couurirent la defunte.</s>
+<s xml:id="o.j6.a1682.m09.s033">Le bedeau n'y estoit pas.</s></p>
+<p><s xml:id="o.j6.a1682.m09.s034"><lb n="3"/>Apres les Oraisons ordinaires on chanta <foreign xml:lang="la" rend="underline">Clementissime</foreign></s>
+<s xml:id="o.j6.a1682.m09.s035">&amp; tout estant fini, les Ecclesiastiques reuinrent sans Ceremonie par l'aisle de la Vierge a la porte des Sacremens.</s>
+<s xml:id="o.j6.a1682.m09.s036">Il n'estoit pas tout a fait les trois quarts de trois heures <add place="above">on auoit commencé vn quart deuant trois heures</add>;</s>
+<s xml:id="o.j6.a1682.m09.s037">Les Carosses s'en retournerent incontinent apres</s>
+<s xml:id="o.j6.a1682.m09.s038">On retarda Vespres jusqu'a quatre heures et vn quart.</s></p>
+<p><s xml:id="o.j6.a1682.m09.s039"><lb n="4"/>On ne chanta point Matines la nuit suiuante y ayant plusieurs enrhumées</s></p>
+<p><s xml:id="o.j6.a1682.m09.s040"><lb n="5"/>Le Mardy 8.e Jour de la Natiuité de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Vierge <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Prieur de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Paul officia a la Messe</s>
+<s xml:id="o.j6.a1682.m09.s041"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Lhermite fut Diacre</s></p>
+<p><s xml:id="o.j6.a1682.m09.s042"><lb n="6"/><note place="margin">L'on a fait son trentin a <foreign xml:lang="la" rend="underline">Pretiosa</foreign> et au Reffectoir Mais l'on n'a point chanté <foreign xml:lang="la" rend="underline">Libera</foreign></note></s></p>
+<p><s xml:id="o.j6.a1682.m09.s043"><lb n="7"/>Le Mecredy 9.e Apres tierces on chanta Laudes &amp; la Messe pour le seruice de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> Hamelin &amp; <foreign xml:lang="la" rend="underline">Libera</foreign> en suite sur la representation qui estoit au dehors auec quatre Cierges seulement.</s>
+<s xml:id="o.j6.a1682.m09.s044">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Lhermite <del rend="strikethrough">Apres</del> qui officia seul n'y ayant personne pour seruir de Diacre.</s></p>
+<p><s xml:id="o.j6.a1682.m09.s045"><lb n="8"/>Apres None que l'on dit comme a l'ordinaire a deux heures et demie l'on chanta les trois Nocturnes sans les Reponds.</s>
+<s xml:id="o.j6.a1682.m09.s046">L'on ne repetta point Vespres qui auoient esté dittes deuant l'enterrement le Lundy</s>
+<pb n="185v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f412.item"/><fw type="head" place="top-right">1682</fw><fw type="head" place="top-right">Septembre</fw></p>
+<p><s xml:id="o.j6.a1682.m09.s047"><lb n="1"/>Il commença a faire beau le Mardy jour de la Natiuité de la <supplied reason="reliure">Vierge</supplied></s>
+<s xml:id="o.j6.a1682.m09.s048">et comme le temps n'estoit point assuré, et que depuis le jour d<supplied reason="reliure">e</supplied> <choice><abbr>S.</abbr><expan>Saint</expan></choice> Louys il auoit esté impossible de lier ny de serrer le blé &amp; l'a<supplied reason="reliure">uoine</supplied> qui estoit l'vne &amp; l'autre sur terre tout estant sié, l'on fut o<supplied reason="reliure">bligé</supplied> de trauailler tout ce jour la sans aller qu'a vne Messe basse tous les gens generalement et ceux mesme des boutiques <add place="above">&amp; plu<supplied reason="reliure">sieurs</supplied></add> <add place="margin">aux champs</add></s>
+<s xml:id="o.j6.a1682.m09.s049">Ce qui ne s'est jamais fait parce qu'il n'y a jamais eu vne telle necessité, la plus grande partie de l'auoine estant toute germée &amp; beaucoup de ce qui restoit de blé a cause des pluyes que l'on peut dire quasi continuelles</s>
+<s xml:id="o.j6.a1682.m09.s050">Car encore qu'il y eust quelques fois quelque journée ou demie journée de beau temps qui faisoit esper<supplied reason="reliure">er</supplied> de pouuoir lier s'il continuoit, on estoit assuré que la nuit d'apres il pleuuoit sur ce que l'on auoit retourné dans cette esperance,</s>
+<s xml:id="o.j6.a1682.m09.s051">Ou bien ce qui est arriué encore plus souuent, la nuit ayant esté belle le temps se couuroit le matin &amp; il recomm<supplied reason="reliure">ençoit</supplied> a pleuuoir.</s>
+<s xml:id="o.j6.a1682.m09.s052">Ce qui dura tous ces quinze jours, c'est a dire jusqu'au Samedy 4.e qu'il ne plut point</s>
+<s xml:id="o.j6.a1682.m09.s053">Le Dimanche il le fit peu &amp; le Lundy <del rend="strikethrough">ass</del> aussy,</s>
+<s xml:id="o.j6.a1682.m09.s054">Mais depuis le jour de la Vierge il fit fort be<supplied reason="reliure">au</supplied> jusqu'au Samedy suiuant que tout fut presque acheué tous nos gens n'ayant trauaillé qu'a cela toute la semaine,</s>
+<s xml:id="o.j6.a1682.m09.s055">Le temps paroissoit encore fort beau le soir &amp; faisoit esperer la continue,</s>
+<s xml:id="o.j6.a1682.m09.s056">Mais la nuit mesme il plut,</s>
+<s xml:id="o.j6.a1682.m09.s057">Ce qui empescha d'acheuer jusqu'au lundy <del rend="strikethrough">et a</del> apres disnée que <del rend="strikethrough">ce qui</del> l'on acheua le blé qui estoit seché par le soleil du Matin,</s>
+<s xml:id="o.j6.a1682.m09.s058">Et l'on serra aussy la vesse,</s>
+<s xml:id="o.j6.a1682.m09.s059">il ne resta plus qu'vn peu d'auoine pour le lendemain Mardy.</s>
+<s xml:id="o.j6.a1682.m09.s060">Les Outeurs s'en allerent le Samedy precedent 4. du Mois.</s></p>
+<p><s xml:id="o.j6.a1682.m09.s061"><lb n="2"/>Le Vendredy 25.e l'on commença vne Neuuaine de Processions aux <choice><abbr>S.ts</abbr><expan>Saints</expan></choice> Anges qui acheua le Samedy 3.e d'Octobre.</s>
+<s xml:id="o.j6.a1682.m09.s062">C'estoit pour les besoins de l'Eglise <supplied reason="reliure">et</supplied> la conseruation des personnes qui la defendent</s>
+<pb n="186r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f413.item"/><fw type="head" place="top-right">1682</fw><fw type="head" place="top-right">Septembre</fw></p>
+<p><s xml:id="o.j6.a1682.m09.s063"><lb n="1"/>Le mesme Jour Vendredy <unclear>25.e</unclear> l'on dit apres Vespres <choice><abbr>Vesp.</abbr><expan>Vespres</expan></choice> et vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts pour l'obit de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> d'Andilly,</s>
+<s xml:id="o.j6.a1682.m09.s064">On ne chanta point.</s></p>
+<p><s xml:id="o.j6.a1682.m09.s065"><lb n="2"/>Le Samedy 26.e Apres tierces l'on dit Laudes aussy sans chanter &amp; puis la Messe chantée</s>
+<s xml:id="o.j6.a1682.m09.s066">Ensuitte de laquelle on chanta le <foreign xml:lang="la" rend="underline">Libera</foreign> sur la Sepulture,</s>
+<s xml:id="o.j6.a1682.m09.s067">il n'entra personne</s>
+<fw type="folio" place="top-right">186</fw></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1682.m09">
+<pb n="184r"/>
+<head><s xml:id="m.j6.a1682.m09.s001" corresp="#o.j6.a1682.m09.s001">Septembre.</s></head>
+<p><s xml:id="m.j6.a1682.m09.s002" corresp="#o.j6.a1682.m09.s002">Le mardi 1er, dès le matin, la pluie recommença et dura toute la journée.</s></p>
+<p><s xml:id="m.j6.a1682.m09.s003" corresp="#o.j6.a1682.m09.s003">Après la messe, on fit la procession du vœu de saint Bernard, ayant appris que ce jour-là un bon curé disait la messe pour nous sur le tombeau de saint Bernard à Clairvaux, où notre Mère l'avait envoyé en pèlerinage de la part de la maison.</s></p>
+<p><s xml:id="m.j6.a1682.m09.s004" corresp="#o.j6.a1682.m09.s004">Le mercredi 3 [jeudi 3 ?], on fit après vêpres la troisième procession pour le beau temps.</s>
+<s xml:id="m.j6.a1682.m09.s005" corresp="#o.j6.a1682.m09.s005">Elle devait se faire au jardin, et il faisait assez beau pour cela.</s>
+<s xml:id="m.j6.a1682.m09.s006" corresp="#o.j6.a1682.m09.s006">Mais on ne le put, parce que la chasse de M. le Grand Maître était sur notre chaussée et aux environs.</s>
+<s xml:id="m.j6.a1682.m09.s007" corresp="#o.j6.a1682.m09.s007">Le cerf qu'ils couraient s'était sauvé dans l'étang, où il était mort, et d'où on le retira avec le bateau.</s></p>
+<p><s xml:id="m.j6.a1682.m09.s008" corresp="#o.j6.a1682.m09.s008">La nuit suivante, il fit beau, et la comète parut encore.</s>
+<s xml:id="m.j6.a1682.m09.s009" corresp="#o.j6.a1682.m09.s009">La précédente avait été fort sombre, et il avait plu.</s></p>
+<p><s xml:id="m.j6.a1682.m09.s010" corresp="#o.j6.a1682.m09.s010">Le dimanche 6, à six heures du soir, nous apprîmes que Mme Hamelin était morte la veille, samedi, à deux heures après midi, cinq heures après être tombée en apoplexie : l'attaque l'avait prise tout d'un coup à neuf heures du matin, alors qu'elle se portait aussi bien qu'à l'ordinaire, et fut si forte que les remèdes les plus violents, qu'on lui fit de toutes sortes, ne purent lui rendre un moment de connaissance ; elle demeura toujours sans parole et sans sentiment.</s>
+<s xml:id="m.j6.a1682.m09.s011" corresp="#o.j6.a1682.m09.s011">M. Hamelin, son fils, qui envoya ici exprès, mandait à notre Mère que, la défunte ayant choisi sa sépulture céans, il était allé ou avait envoyé à l'archevêché pour cela, qu'on y faisait difficulté, mais qu'il y retournerait et espérait l'obtenir, et qu'en ce cas il amènerait le corps le lendemain matin.</s></p>
+<p><pb n="184v"/><s xml:id="m.j6.a1682.m09.s012" corresp="#o.j6.a1682.m09.s012">Cette incertitude empêcha de rien préparer pour la sépulture.</s>
+<s xml:id="m.j6.a1682.m09.s013" corresp="#o.j6.a1682.m09.s013">On envoya seulement prier M. le curé de Saint-Lambert de venir dire la messe de tierce (qui fut différée pour cette raison), afin que M. Lhermite se réservât pour chanter celle de Requiem au cas où le corps arriverait d'assez bonne heure pour faire faire le service.</s>
+<s xml:id="m.j6.a1682.m09.s014" corresp="#o.j6.a1682.m09.s014">Onze heures sonnées, on se persuada qu'il ne viendrait pas.</s>
+<s xml:id="m.j6.a1682.m09.s015" corresp="#o.j6.a1682.m09.s015">La communauté alla au réfectoire, pendant lequel, vers onze heures trois quarts, il arriva dans un carrosse de louage, accompagné seulement du bedeau de la paroisse.</s>
+<s xml:id="m.j6.a1682.m09.s016" corresp="#o.j6.a1682.m09.s016">Et dans un autre carrosse il y avait le vicaire de Saint-Louis avec un clerc de la paroisse et M. Hamelin le fils.</s>
+<s xml:id="m.j6.a1682.m09.s017" corresp="#o.j6.a1682.m09.s017">On sonna les cloches.</s>
+<s xml:id="m.j6.a1682.m09.s018" corresp="#o.j6.a1682.m09.s018">Et notre Mère ayant fait demander à M. le vicaire de pouvoir lui parler pour savoir quel dessein ils avaient pour la messe, puisqu'il était déjà midi, M. le vicaire témoigna qu'il pensait dire une messe basse si cela ne dérangeait point.</s>
+<s xml:id="m.j6.a1682.m09.s019" corresp="#o.j6.a1682.m09.s019">Mais comme le corps n'était pas encore reçu ni le convoi fait, ce qui devait encore prendre du temps, on conclut qu'il serait trop tard, M. le sacristain ayant dit qu'on ne devait point dire de messe passé midi et demi.</s></p>
+<p><s xml:id="m.j6.a1682.m09.s020" corresp="#o.j6.a1682.m09.s020">Après donc que le corps eut été reçu selon la coutume par M. Lhermite, on fit le convoi en chantant De profundis, puis Libera, le premier verset du Libera et le dernier, Creator, etc.</s>
+<s xml:id="m.j6.a1682.m09.s021" corresp="#o.j6.a1682.m09.s021">Toutes les sœurs allèrent à la porte des sacrements avec des cierges et les grands voiles, comme à l'ordinaire, et l'on conduisit la défunte en procession tout le long du bas-côté de la Vierge jusqu'au chœur, où l'on entra par la porte d'en bas.</s></p>
+<p><s xml:id="m.j6.a1682.m09.s022" corresp="#o.j6.a1682.m09.s022">Il y avait sept séculiers qui portaient le cercueil, à savoir M. Charles, M. François, M. Fontenelle, Simonin, des Noyers, Michel, et le bedeau de la paroisse, qui était en tête.</s></p>
+<p><s xml:id="m.j6.a1682.m09.s023" corresp="#o.j6.a1682.m09.s023">À deux heures, on dit none, puis les vêpres des morts chantées.</s>
+<pb n="185r"/><s xml:id="m.j6.a1682.m09.s024" corresp="#o.j6.a1682.m09.s024">On ne voulait dire que cela, ceux qui étaient venus étant pressés de partir, parce que les chemins étaient mauvais et qu'ils avaient mis six heures le matin pour venir.</s>
+<s xml:id="m.j6.a1682.m09.s025" corresp="#o.j6.a1682.m09.s025">Mais la fosse n'ayant pu être faite, on fut obligé d'ajouter le premier nocturne des vigiles, sans chanter les répons.</s></p>
+<p><s xml:id="m.j6.a1682.m09.s026" corresp="#o.j6.a1682.m09.s026">Quand il fut achevé, on fit l'enterrement, qu'on commença comme à l'ordinaire par le répons Subvenite, avec un encensement pendant ce temps.</s>
+<s xml:id="m.j6.a1682.m09.s027" corresp="#o.j6.a1682.m09.s027">Après quoi on chanta In convertendo sous l'antienne Chorus, puis le psaume Domine probasti me.</s>
+<s xml:id="m.j6.a1682.m09.s028" corresp="#o.j6.a1682.m09.s028">On sortit du chœur par la porte d'en bas, comme aux autres enterrements, aussitôt que le premier psaume fut commencé, et toutes les sœurs se rangèrent chacune de leur côté derrière le chœur.</s>
+<s xml:id="m.j6.a1682.m09.s029" corresp="#o.j6.a1682.m09.s029">Les ecclésiastiques se placèrent dehors, à la porte du vestibule.</s>
+<s xml:id="m.j6.a1682.m09.s030" corresp="#o.j6.a1682.m09.s030">Il y avait M. Lhermite, qui officiait, revêtu de la chape, et en surplis M. Thiboust, le vicaire de Saint-Louis, le clerc venu avec le corps, et M. Le Brun.</s>
+<s xml:id="m.j6.a1682.m09.s031" corresp="#o.j6.a1682.m09.s031">Le cercueil était porté par M. Charles, M. François, M. Fontenelle, Simonin, Pierre le maréchal et des Noyers.</s>
+<s xml:id="m.j6.a1682.m09.s032" corresp="#o.j6.a1682.m09.s032">Ce furent eux qui enterrèrent et couvrirent la défunte.</s>
+<s xml:id="m.j6.a1682.m09.s033" corresp="#o.j6.a1682.m09.s033">Le bedeau n'y était pas.</s></p>
+<p><s xml:id="m.j6.a1682.m09.s034" corresp="#o.j6.a1682.m09.s034">Après les oraisons ordinaires, on chanta Clementissime.</s>
+<s xml:id="m.j6.a1682.m09.s035" corresp="#o.j6.a1682.m09.s035">Et tout étant fini, les ecclésiastiques revinrent sans cérémonie par l'aile de la Vierge à la porte des sacrements.</s>
+<s xml:id="m.j6.a1682.m09.s036" corresp="#o.j6.a1682.m09.s036">Il n'était pas tout à fait les trois quarts de trois heures (on avait commencé un quart d'heure avant trois heures).</s>
+<s xml:id="m.j6.a1682.m09.s037" corresp="#o.j6.a1682.m09.s037">Les carrosses s'en retournèrent aussitôt après.</s>
+<s xml:id="m.j6.a1682.m09.s038" corresp="#o.j6.a1682.m09.s038">On retarda les vêpres jusqu'à quatre heures et quart.</s></p>
+<p><s xml:id="m.j6.a1682.m09.s039" corresp="#o.j6.a1682.m09.s039">On ne chanta point matines la nuit suivante, plusieurs sœurs étant enrhumées.</s></p>
+<p><s xml:id="m.j6.a1682.m09.s040" corresp="#o.j6.a1682.m09.s040">Le mardi 8, jour de la Nativité de la Sainte Vierge, M. le prieur de Saint-Paul officia à la messe.</s>
+<s xml:id="m.j6.a1682.m09.s041" corresp="#o.j6.a1682.m09.s041">M. Lhermite fut diacre.</s></p>
+<p><s xml:id="m.j6.a1682.m09.s042" corresp="#o.j6.a1682.m09.s042">[En marge : On a fait son trentain à Pretiosa et au réfectoire, mais on n'a point chanté Libera.]</s></p>
+<p><s xml:id="m.j6.a1682.m09.s043" corresp="#o.j6.a1682.m09.s043">Le mercredi 9, après tierce, on chanta laudes et la messe pour le service de Mme Hamelin, et ensuite Libera sur la représentation, qui était au dehors, avec quatre cierges seulement.</s>
+<s xml:id="m.j6.a1682.m09.s044" corresp="#o.j6.a1682.m09.s044">Ce fut M. Lhermite qui officia seul, personne n'étant là pour servir de diacre.</s></p>
+<p><s xml:id="m.j6.a1682.m09.s045" corresp="#o.j6.a1682.m09.s045">Après none, qu'on dit comme à l'ordinaire à deux heures et demie, on chanta les trois nocturnes sans les répons.</s>
+<s xml:id="m.j6.a1682.m09.s046" corresp="#o.j6.a1682.m09.s046">On ne répéta point les vêpres, qui avaient été dites avant l'enterrement, le lundi.</s>
+<pb n="185v"/></p>
+<p><s xml:id="m.j6.a1682.m09.s047" corresp="#o.j6.a1682.m09.s047">Il commença à faire beau le mardi, jour de la Nativité de la Vierge.</s>
+<s xml:id="m.j6.a1682.m09.s048" corresp="#o.j6.a1682.m09.s048">Et comme le temps n'était point assuré, et que depuis le jour de saint Louis il avait été impossible de lier et de rentrer le blé et l'avoine, qui étaient l'un et l'autre à terre, tout étant scié, on fut obligé de travailler toute cette journée-là, sans aller qu'à une messe basse, tous les gens généralement, et même ceux des boutiques, et plusieurs aux champs.</s>
+<s xml:id="m.j6.a1682.m09.s049" corresp="#o.j6.a1682.m09.s049">Ce qui ne s'est jamais fait, parce qu'il n'y a jamais eu une telle nécessité, la plus grande partie de l'avoine étant toute germée, et beaucoup de ce qui restait de blé, à cause des pluies, qu'on peut dire presque continuelles.</s>
+<s xml:id="m.j6.a1682.m09.s050" corresp="#o.j6.a1682.m09.s050">Car, quoiqu'il y eût quelquefois une journée ou une demi-journée de beau temps qui faisait espérer de pouvoir lier s'il continuait, on était assuré que la nuit d'après il pleuvait sur ce qu'on avait retourné dans cette espérance.</s>
+<s xml:id="m.j6.a1682.m09.s051" corresp="#o.j6.a1682.m09.s051">Ou bien, ce qui est arrivé plus souvent encore, la nuit ayant été belle, le temps se couvrait le matin et il recommençait à pleuvoir.</s>
+<s xml:id="m.j6.a1682.m09.s052" corresp="#o.j6.a1682.m09.s052">Cela dura tous ces quinze jours, c'est-à-dire jusqu'au samedi 4 [5], où il ne plut point.</s>
+<s xml:id="m.j6.a1682.m09.s053" corresp="#o.j6.a1682.m09.s053">Le dimanche il plut peu, et le lundi aussi.</s>
+<s xml:id="m.j6.a1682.m09.s054" corresp="#o.j6.a1682.m09.s054">Mais depuis le jour de la Vierge il fit fort beau jusqu'au samedi suivant, où tout fut presque achevé, tous nos gens n'ayant travaillé qu'à cela toute la semaine.</s>
+<s xml:id="m.j6.a1682.m09.s055" corresp="#o.j6.a1682.m09.s055">Le temps paraissait encore fort beau le soir et faisait espérer qu'il continuerait.</s>
+<s xml:id="m.j6.a1682.m09.s056" corresp="#o.j6.a1682.m09.s056">Mais la nuit même il plut.</s>
+<s xml:id="m.j6.a1682.m09.s057" corresp="#o.j6.a1682.m09.s057">Ce qui empêcha d'achever jusqu'au lundi après-dînée, où l'on acheva le blé, qui avait été séché par le soleil du matin.</s>
+<s xml:id="m.j6.a1682.m09.s058" corresp="#o.j6.a1682.m09.s058">Et l'on rentra aussi la vesce.</s>
+<s xml:id="m.j6.a1682.m09.s059" corresp="#o.j6.a1682.m09.s059">Il ne resta plus qu'un peu d'avoine pour le lendemain mardi.</s>
+<s xml:id="m.j6.a1682.m09.s060" corresp="#o.j6.a1682.m09.s060">Les aoûterons s'en allèrent le samedi précédent, 4 [5] du mois.</s></p>
+<p><s xml:id="m.j6.a1682.m09.s061" corresp="#o.j6.a1682.m09.s061">Le vendredi 25, on commença une neuvaine de processions aux saints anges, qui s'acheva le samedi 3 octobre.</s>
+<s xml:id="m.j6.a1682.m09.s062" corresp="#o.j6.a1682.m09.s062">C'était pour les besoins de l'Église et pour la conservation des personnes qui la défendent.</s>
+<pb n="186r"/></p>
+<p><s xml:id="m.j6.a1682.m09.s063" corresp="#o.j6.a1682.m09.s063">Le même jour, vendredi 25, on dit après vêpres les vêpres et un nocturne des morts pour l'obit de M. d'Andilly.</s>
+<s xml:id="m.j6.a1682.m09.s064" corresp="#o.j6.a1682.m09.s064">On ne chanta point.</s></p>
+<p><s xml:id="m.j6.a1682.m09.s065" corresp="#o.j6.a1682.m09.s065">Le samedi 26, après tierce, on dit laudes, aussi sans chanter, puis la messe chantée.</s>
+<s xml:id="m.j6.a1682.m09.s066" corresp="#o.j6.a1682.m09.s066">Après quoi on chanta le Libera sur la sépulture.</s>
+<s xml:id="m.j6.a1682.m09.s067" corresp="#o.j6.a1682.m09.s067">Il n'entra personne.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

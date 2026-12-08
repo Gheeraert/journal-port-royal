@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1680.m03p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mars 1680, pièce insérée (fol. 87–88) (fol. 87r–88r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1680.m03p">
+<pb n="87r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f201.item"/>
+<fw type="folio" place="top-right">87</fw>
+<p><s xml:id="o.j6.a1680.m03p.s001"><lb n="1"/>Le 11 Mars 1680.</s></p>
+<p><s xml:id="o.j6.a1680.m03p.s002"><lb n="2"/>Vn de mes amis m'ayant fait auertir qu'on alloit aujourd'huy aux Catacombes de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Laurent d'ou l'on deuoit tirer des Reliques je prefferay ce voyage de pieté a tout le reste, &amp; j'ay bien de la consolation de l'auoir fait.</s>
+<s xml:id="o.j6.a1680.m03p.s003">Des personnes plus deuotes que je ne suis trouueroient dans ces lieux Saints de quoy entretenir leur pieté.</s>
+<s xml:id="o.j6.a1680.m03p.s004">Car quelque peu de sentiment que l'on ait on ne peut pas n'estre point touché quand on se trouue dans ces cemetieres sacrez tous pleins de corps de martyrs &amp; dont la terre est comme paistrie de leur sang.</s>
+<s xml:id="o.j6.a1680.m03p.s005">Nous estions quatre de nostre compagnie, Deux Religieux Augustins, l'Ecclesiastique deputé par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Cardinal Vicaire &amp; les gens qui trauaillent pour decouurir les tombeaux, car on ne s'y fait chemin que peu a peu, &amp; il faut debarasser les rües que les anciens fidelles auoient faittes pour y enterrer les morts &amp; qu'ils fermoient ensuitte.</s>
+<s xml:id="o.j6.a1680.m03p.s006">Il y a trois estages les vns sur les autres, &amp; on y va par des detours qu'il n'y a que ceux qui sont accoustumez qui les puissent trouuer.</s>
+<s xml:id="o.j6.a1680.m03p.s007">Quand on est d'vne taille vn peu au dessus de la commune il faut se baisser souuent presque en double &amp; en d'autres lieux encore plus bas.</s>
+<s xml:id="o.j6.a1680.m03p.s008">Les petites rües sont larges enuiron de
+<pb n="87v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f202.item"/><lb n="1"/>deux pieds ou deux pieds &amp; demi ou trois au plus.</s>
+<s xml:id="o.j6.a1680.m03p.s009">Dans les plus hautes il y a jusqu'a sept rangs de sepulchres qui sont des niches creusées dans le tuf selon la longueur du corps qu'on y vouloit mettre dont l'entrée est fermée par des tuiles enuironnées de chaux &amp; d'vn mastic tres dur mais qui paroist comme s'il venoit d'estre employé.</s>
+<s xml:id="o.j6.a1680.m03p.s010">Nous en auons trouué vn ou il y auoit vne inscription sur du marbre blanc transparent mais nous n'auons pas eu le temps de la lire.</s>
+<s xml:id="o.j6.a1680.m03p.s011">Il y en auoit vne autre sur de la tuile on les a leuées &amp; emportées auec les reliques.</s>
+<s xml:id="o.j6.a1680.m03p.s012">Au reste on fait cela fort exactement pour ce qui est de la verité des reliques, &amp; on n'en leue aucune qu'on n'y voye quelques vnes des marques qui distinguent les Saints d'auec les autres, comme est vne palme ou vne phiole ou vn verre auec du sang.</s>
+<s xml:id="o.j6.a1680.m03p.s013">Nous auons trouué des vns &amp; des autres.</s>
+<s xml:id="o.j6.a1680.m03p.s014">Je vous dis cela afin que nous ayons tous plus de respect pour les reliques qu'on donne icy &amp; qu'on enuoye en nos païs.</s>
+<s xml:id="o.j6.a1680.m03p.s015">Car je suis seur que si on auoit veu cela comme moy on y auroit plus de deuotion.</s>
+<s xml:id="o.j6.a1680.m03p.s016">Les Prestres tiroient ces Reliques &amp; les mettoient dans des boestes.</s>
+<s xml:id="o.j6.a1680.m03p.s017">Il y a excommunication pour ne rien prendre en <del rend="strikethrough"><unclear>les</unclear></del> <add place="above">ces</add> lieux la, &amp; ces Ecclesiastiques n'y donnent rien non plus.</s>
+<s xml:id="o.j6.a1680.m03p.s018">J'espere neanmoins que je pourray auoir quelque morceau de ces verres
+<pb n="88r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f203.item"/><fw type="folio" place="top-right">88</fw><lb n="1"/>teints du sang des martyrs, &amp; quelque lampe de terre comme on en trouue presque a tous les tombeaux.</s>
+<s xml:id="o.j6.a1680.m03p.s019">Il y auoit entr'autres vn petit verre grand enuiron comme ces petites lampes de verre dont on fait les cornets, mais qui n'est point fermé par en haut.</s>
+<s xml:id="o.j6.a1680.m03p.s020">Il est a moitié plein de sang.</s>
+<s xml:id="o.j6.a1680.m03p.s021">Nous auons esté trois heures dans ce lieu sacré.</s>
+<s xml:id="o.j6.a1680.m03p.s022">Il n'y sent point du tout mauuais ni le renfermé, &amp; on a vne joye de se trouuer dans ce qui est vrayment Rome la Sainte.</s>
+<s xml:id="o.j6.a1680.m03p.s023">Mais je laisse a la pieté des amis qui verront cette lettre de faire leurs reflexions.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1680.m03p">
+<pb n="87r"/>
+<p><s xml:id="m.j6.a1680.m03p.s001" corresp="#o.j6.a1680.m03p.s001">Le 11 mars 1680.</s></p>
+<p><s xml:id="m.j6.a1680.m03p.s002" corresp="#o.j6.a1680.m03p.s002">Un de mes amis m'ayant fait avertir qu'on allait aujourd'hui aux catacombes de Saint-Laurent, d'où l'on devait tirer des reliques, j'ai préféré ce voyage de piété à tout le reste, et j'ai bien de la consolation de l'avoir fait.</s>
+<s xml:id="m.j6.a1680.m03p.s003" corresp="#o.j6.a1680.m03p.s003">Des personnes plus dévotes que je ne le suis trouveraient dans ces lieux saints de quoi entretenir leur piété.</s>
+<s xml:id="m.j6.a1680.m03p.s004" corresp="#o.j6.a1680.m03p.s004">Car, si peu de sentiment que l'on ait, on ne peut pas ne pas être touché quand on se trouve dans ces cimetières sacrés, tout pleins de corps de martyrs et dont la terre est comme pétrie de leur sang.</s>
+<s xml:id="m.j6.a1680.m03p.s005" corresp="#o.j6.a1680.m03p.s005">Nous étions quatre dans notre compagnie : deux religieux augustins, l'ecclésiastique député par M. le cardinal vicaire, et les gens qui travaillent à découvrir les tombeaux, car on ne s'y fait un chemin que peu à peu, et il faut débarrasser les rues que les anciens fidèles avaient faites pour y enterrer les morts et qu'ils fermaient ensuite.</s>
+<s xml:id="m.j6.a1680.m03p.s006" corresp="#o.j6.a1680.m03p.s006">Il y a trois étages les uns sur les autres, et on y va par des détours que seuls ceux qui y sont accoutumés peuvent trouver.</s>
+<s xml:id="m.j6.a1680.m03p.s007" corresp="#o.j6.a1680.m03p.s007">Quand on est d'une taille un peu au-dessus de la commune, il faut se baisser souvent presque en deux, et en d'autres endroits encore plus bas.</s>
+<pb n="87v"/><s xml:id="m.j6.a1680.m03p.s008" corresp="#o.j6.a1680.m03p.s008">Les petites rues sont larges d'environ deux pieds, ou deux pieds et demi, ou trois au plus.</s>
+<s xml:id="m.j6.a1680.m03p.s009" corresp="#o.j6.a1680.m03p.s009">Dans les plus hautes, il y a jusqu'à sept rangs de sépulcres, qui sont des niches creusées dans le tuf selon la longueur du corps qu'on voulait y mettre, dont l'entrée est fermée par des tuiles entourées de chaux et d'un mastic très dur, mais qui paraît comme s'il venait d'être employé.</s>
+<s xml:id="m.j6.a1680.m03p.s010" corresp="#o.j6.a1680.m03p.s010">Nous en avons trouvé un où il y avait une inscription sur du marbre blanc transparent, mais nous n'avons pas eu le temps de la lire.</s>
+<s xml:id="m.j6.a1680.m03p.s011" corresp="#o.j6.a1680.m03p.s011">Il y en avait une autre sur de la tuile ; on les a levées et emportées avec les reliques.</s>
+<s xml:id="m.j6.a1680.m03p.s012" corresp="#o.j6.a1680.m03p.s012">Au reste, on fait cela fort exactement pour ce qui est de la vérité des reliques, et on n'en lève aucune sans y voir quelqu'une des marques qui distinguent les saints des autres, comme une palme, une fiole ou un verre avec du sang.</s>
+<s xml:id="m.j6.a1680.m03p.s013" corresp="#o.j6.a1680.m03p.s013">Nous avons trouvé des uns et des autres.</s>
+<s xml:id="m.j6.a1680.m03p.s014" corresp="#o.j6.a1680.m03p.s014">Je vous dis cela afin que nous ayons tous plus de respect pour les reliques qu'on donne ici et qu'on envoie dans nos pays.</s>
+<s xml:id="m.j6.a1680.m03p.s015" corresp="#o.j6.a1680.m03p.s015">Car je suis sûr que si on avait vu cela comme moi, on y aurait plus de dévotion.</s>
+<s xml:id="m.j6.a1680.m03p.s016" corresp="#o.j6.a1680.m03p.s016">Les prêtres tiraient ces reliques et les mettaient dans des boîtes.</s>
+<s xml:id="m.j6.a1680.m03p.s017" corresp="#o.j6.a1680.m03p.s017">Il y a excommunication pour qui prend quoi que ce soit en ces lieux-là, et ces ecclésiastiques n'y donnent rien non plus.</s>
+<pb n="88r"/><s xml:id="m.j6.a1680.m03p.s018" corresp="#o.j6.a1680.m03p.s018">J'espère néanmoins pouvoir avoir quelque morceau de ces verres teints du sang des martyrs, et quelque lampe de terre comme on en trouve à presque tous les tombeaux.</s>
+<s xml:id="m.j6.a1680.m03p.s019" corresp="#o.j6.a1680.m03p.s019">Il y avait entre autres un petit verre, à peu près de la grandeur de ces petites lampes de verre dont on fait les cornets, mais qui n'est point fermé par le haut.</s>
+<s xml:id="m.j6.a1680.m03p.s020" corresp="#o.j6.a1680.m03p.s020">Il est à moitié plein de sang.</s>
+<s xml:id="m.j6.a1680.m03p.s021" corresp="#o.j6.a1680.m03p.s021">Nous avons été trois heures dans ce lieu sacré.</s>
+<s xml:id="m.j6.a1680.m03p.s022" corresp="#o.j6.a1680.m03p.s022">On n'y sent point du tout le mauvais ni le renfermé, et on a de la joie à se trouver dans ce qui est vraiment Rome la sainte.</s>
+<s xml:id="m.j6.a1680.m03p.s023" corresp="#o.j6.a1680.m03p.s023">Mais je laisse à la piété des amis qui verront cette lettre le soin de faire leurs réflexions.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

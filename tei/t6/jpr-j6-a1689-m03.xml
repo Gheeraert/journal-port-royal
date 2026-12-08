@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1689.m03">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mars 1689 : sacrements à Mlle du Boulay ; bout de l'an de M. Thiboust ; service de Mlle du Ménil (fol. 279v–279v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1689.m03">
+<pb n="279v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f604.item"/>
+<fw type="head" place="top-right">1689. Mars</fw>
+<head><s xml:id="o.j6.a1689.m03.s001"><lb n="1"/>Mars</s></head>
+<p><s xml:id="o.j6.a1689.m03.s002"><lb n="2"/>Le Mardy 1.er du Mois l'on joignit Laudes a Matines.</s>
+<s xml:id="o.j6.a1689.m03.s003">A six heures l'on dit l'office de <del rend="strikethrough">des Mo</del> <add place="above">la Vierge</add> &amp; Prime, Puis <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace donna les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> a <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> du Boulay qui étoit malade depuis longtemps Mais empirée depuis le Jeudy qu'elle étoit si oppressée qu'elle ne pouuoit durer couchée, et elle receut les <choice><abbr>S.</abbr><expan>Sacremens</expan></choice> dans vne chaire.</s>
+<s xml:id="o.j6.a1689.m03.s004">Apres que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace les luy eut donnez l'on fut au Choeur et il dit la Messe</s></p>
+<p><s xml:id="o.j6.a1689.m03.s005"><lb n="3"/>Le Mecredy 2.d Apres Vespres l'on dit Vespres &amp; vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> pour le bout de l'an de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thibo<supplied reason="reliure">ust</supplied> decedé le 3.e du Mois</s></p>
+<p><s xml:id="o.j6.a1689.m03.s006"><lb n="4"/>Le Jeudy 3.e Apres tierces l'on dit Laudes &amp; l'on chanta la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> auec le Libera</s></p>
+<p><s xml:id="o.j6.a1689.m03.s007"><lb n="5"/>Le Mecredy 9. Apres None l'on dit Vespres &amp; les 3. <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts pour <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> du Menil qui a laissé au <choice><abbr>M.re</abbr><expan>Monastere</expan></choice> <gap reason="illisible"/></s></p>
+<p><s xml:id="o.j6.a1689.m03.s008"><lb n="6"/>Le Jeudy 10.e Apres tierces l'on chanta Laudes &amp; la Messe auec le Libera</s></p>
+<p><s xml:id="o.j6.a1689.m03.s009"><lb n="7"/>Le Samedy 12.e Vne demie heure deuant Vespres <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace donna le S. Viatique a <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> du Boulay que l'on croyoit expirer</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1689.m03">
+<pb n="279v"/>
+<head><s xml:id="m.j6.a1689.m03.s001" corresp="#o.j6.a1689.m03.s001">Mars.</s></head>
+<p><s xml:id="m.j6.a1689.m03.s002" corresp="#o.j6.a1689.m03.s002">Le mardi 1er du mois, on joignit laudes à matines.</s>
+<s xml:id="m.j6.a1689.m03.s003" corresp="#o.j6.a1689.m03.s003">À six heures, on dit l'office de la Vierge et prime ; puis M. Eustace donna les sacrements à Mlle du Boulay, qui était malade depuis longtemps, mais avait empiré depuis le jeudi, où elle était si oppressée qu'elle ne pouvait demeurer couchée ; et elle reçut les sacrements dans une chaise.</s>
+<s xml:id="m.j6.a1689.m03.s004" corresp="#o.j6.a1689.m03.s004">Après que M. Eustace les lui eut donnés, on alla au chœur, et il dit la messe.</s></p>
+<p><s xml:id="m.j6.a1689.m03.s005" corresp="#o.j6.a1689.m03.s005">Le mercredi 2, après vêpres, on dit les vêpres et un nocturne des morts pour le bout de l'an de M. Thiboust, décédé le 3 du mois.</s></p>
+<p><s xml:id="m.j6.a1689.m03.s006" corresp="#o.j6.a1689.m03.s006">Le jeudi 3, après tierce, on dit laudes et on chanta la messe de requiem avec le Libera.</s></p>
+<p><s xml:id="m.j6.a1689.m03.s007" corresp="#o.j6.a1689.m03.s007">Le mercredi 9, après none, on dit les vêpres et les trois nocturnes des morts pour Mlle du Ménil, qui a laissé au monastère […].</s></p>
+<p><s xml:id="m.j6.a1689.m03.s008" corresp="#o.j6.a1689.m03.s008">Le jeudi 10, après tierce, on chanta laudes et la messe avec le Libera.</s></p>
+<p><s xml:id="m.j6.a1689.m03.s009" corresp="#o.j6.a1689.m03.s009">Le samedi 12, une demi-heure avant vêpres, M. Eustace donna le saint viatique à Mlle du Boulay, qu'on croyait près d'expirer.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

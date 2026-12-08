@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1681.m09p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : septembre 1681 : nouvelle lettre à Mlle de Vertus sur les confesseurs (27 septembre) (fol. 135r–136v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1681.m09p">
+<pb n="135r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f309.item"/>
+<fw type="head" place="top-right">Touchant les Confesseurs. 27 Septemb. 81.</fw>
+<fw type="folio" place="top-right">135</fw>
+<p><s xml:id="o.j6.a1681.m09p.s001"><lb n="1"/>Il y a eu trois ou quatre assemblées chez M. l'arch<choice><abbr>.</abbr><expan>euesque</expan></choice> qui ont empesché qu'on ne l'ayt pu voir qu'aujourdhuy.</s>
+<s xml:id="o.j6.a1681.m09p.s002">Il m'a dit qu'il n'auoit pas eu le temps de s'enquerir des confesseurs que <choice><abbr>Mad.e</abbr><expan>Madame</expan></choice> l'abbesse de <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> luy auoit proposez qu'il n'auoit receu sa lettre que le jour auant qu'il partit pour Fontainebleau.</s>
+<s xml:id="o.j6.a1681.m09p.s003">Il m'a paru dans la conuersation qu'a l'egard de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Beaupuy il ne le nommera pas.</s>
+<s xml:id="o.j6.a1681.m09p.s004">Pour ce qui est de M. Eustache comme je luy ay dit qu'il etoit curé de Fresne il m'a dit que cet Ecclesiastique auoit eu autres fois vne affaire deuant luy <unclear>&amp; qu'on</unclear> l'auoit accusé de socinianisme.</s>
+<s xml:id="o.j6.a1681.m09p.s005">Je luy ay repondu qu'il falloit donc que ce fut le predecesseur curé de Fresne &amp; que celluy cy n'auoit <unclear>seurement</unclear> que 29 ou 30 ans sur quoy il est conuenu que ce
+<pb n="135v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f310.item"/><lb n="1"/>ne pouuoit pas estre luy puisqu'il y auoit bien 13 ans de cette affaire.</s>
+<s xml:id="o.j6.a1681.m09p.s006">Je croy mademoiselle qu'il seroit bon de scauoir si <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustache a eu quelque affaire deuant M. l'arch<choice><abbr>.</abbr><expan>euesque</expan></choice> &amp; que la mere <add place="above">abbesse</add> luy en escriuit si cela est.</s>
+<s xml:id="o.j6.a1681.m09p.s007">Il n'a rien dit sur <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Burlugay.</s></p>
+<p><s xml:id="o.j6.a1681.m09p.s008"><lb n="2"/>J'ay veu ce matin M. de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist &amp; luy ay dit tout cela</s>
+<s xml:id="o.j6.a1681.m09p.s009">il n'est point en etat d'escrire a la mere abbesse.</s>
+<s xml:id="o.j6.a1681.m09p.s010">Son dernier accés a marqué en double quarte</s>
+<s xml:id="o.j6.a1681.m09p.s011">J'ay bien de la peine de le voir <unclear>ainsi</unclear> car ce seroit vne grande perte pour la maison s'il venoit a mourir dans ces conjonctures presentes.</s>
+<s xml:id="o.j6.a1681.m09p.s012">Vous m'auez interdit les complimens mademoiselle c'est pourquoy je finis tout court aussy bien faudroit il vne lettre
+<pb n="136r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f311.item"/><fw type="folio" place="top-right">136</fw><lb n="1"/>entiere pour remercier la mere abbesse des pesches qu'elle m'a fait la grace de m'enuoyer.</s>
+<s xml:id="o.j6.a1681.m09p.s013">J'oubliois que M. de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Benoist juge a propos qu'on ne <unclear>reuoye</unclear> point M. l'arch<choice><abbr>.</abbr><expan>euesque</expan></choice> de huit ou dix jours</s>
+<pb n="136v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f312.item"/></p>
+<p><s xml:id="o.j6.a1681.m09p.s014"><lb n="1"/>A Mademoiselle Mademoiselle de Vertus a <choice><abbr>P.</abbr><expan>Port</expan></choice> Royal des Champs</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1681.m09p">
+<pb n="135r"/>
+<p><s xml:id="m.j6.a1681.m09p.s001" corresp="#o.j6.a1681.m09p.s001">Il y a eu trois ou quatre assemblées chez M. l'Archevêque, qui ont empêché qu'on ait pu le voir avant aujourd'hui.</s>
+<s xml:id="m.j6.a1681.m09p.s002" corresp="#o.j6.a1681.m09p.s002">Il m'a dit qu'il n'avait pas eu le temps de s'informer des confesseurs que Madame l'abbesse de Port-Royal lui avait proposés, n'ayant reçu sa lettre que la veille de son départ pour Fontainebleau.</s>
+<s xml:id="m.j6.a1681.m09p.s003" corresp="#o.j6.a1681.m09p.s003">Il m'a paru, dans la conversation, qu'à l'égard de M. de Beaupuis, il ne le nommera pas.</s>
+<s xml:id="m.j6.a1681.m09p.s004" corresp="#o.j6.a1681.m09p.s004">Quant à M. Eustache, comme je lui ai dit qu'il était curé de Fresnes, il m'a dit que cet ecclésiastique avait eu autrefois une affaire devant lui, et qu'on l'avait accusé de socinianisme.</s>
+<pb n="135v"/><s xml:id="m.j6.a1681.m09p.s005" corresp="#o.j6.a1681.m09p.s005">Je lui ai répondu qu'il fallait donc que ce fût son prédécesseur à la cure de Fresnes, et que celui-ci n'avait sûrement [?] que vingt-neuf ou trente ans ; sur quoi il est convenu que ce ne pouvait pas être lui, puisqu'il y avait bien treize ans de cette affaire.</s>
+<s xml:id="m.j6.a1681.m09p.s006" corresp="#o.j6.a1681.m09p.s006">Je crois, Mademoiselle, qu'il serait bon de savoir si M. Eustache a eu quelque affaire devant M. l'Archevêque, et que la Mère abbesse lui en écrive si cela est.</s>
+<s xml:id="m.j6.a1681.m09p.s007" corresp="#o.j6.a1681.m09p.s007">Il n'a rien dit sur M. Burlugay.</s></p>
+<p><s xml:id="m.j6.a1681.m09p.s008" corresp="#o.j6.a1681.m09p.s008">J'ai vu ce matin M. de Saint-Benoist et lui ai dit tout cela.</s>
+<s xml:id="m.j6.a1681.m09p.s009" corresp="#o.j6.a1681.m09p.s009">Il n'est pas en état d'écrire à la Mère abbesse.</s>
+<s xml:id="m.j6.a1681.m09p.s010" corresp="#o.j6.a1681.m09p.s010">Son dernier accès a marqué en double quarte.</s>
+<s xml:id="m.j6.a1681.m09p.s011" corresp="#o.j6.a1681.m09p.s011">J'ai bien de la peine à le voir ainsi [?], car ce serait une grande perte pour la maison s'il venait à mourir dans les conjonctures présentes.</s>
+<pb n="136r"/><s xml:id="m.j6.a1681.m09p.s012" corresp="#o.j6.a1681.m09p.s012">Vous m'avez interdit les compliments, Mademoiselle : c'est pourquoi je finis tout court ; aussi bien faudrait-il une lettre entière pour remercier la Mère abbesse des pêches qu'elle m'a fait la grâce de m'envoyer.</s>
+<s xml:id="m.j6.a1681.m09p.s013" corresp="#o.j6.a1681.m09p.s013">J'oubliais : M. de Saint-Benoist juge à propos qu'on ne revoie [?] pas M. l'Archevêque avant huit ou dix jours.</s>
+<pb n="136v"/></p>
+<p><s xml:id="m.j6.a1681.m09p.s014" corresp="#o.j6.a1681.m09p.s014">À Mademoiselle, Mademoiselle de Vertus, à Port-Royal-des-Champs.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

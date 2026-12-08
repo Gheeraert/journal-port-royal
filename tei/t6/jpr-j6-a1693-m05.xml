@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1693.m05">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mai 1693 : service pour un ami ; Fête-Dieu ; prières de quarante heures pour le roi et le beau temps (fol. 339r–339v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1693.m05">
+<pb n="339r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f725.item"/>
+<head><s xml:id="o.j6.a1693.m05.s001"><lb n="1"/>May.</s></head>
+<p><s xml:id="o.j6.a1693.m05.s002"><lb n="2"/>Le Lundy 18. L'on dit Vespres <unclear>&amp; les</unclear> 3. Nocturnes des Morts sans chanter pour vne personne intime amy de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <unclear>D.</unclear> qui luy a bien de l'obligation et a demandé que la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> fit ce seruice.</s></p>
+<p><s xml:id="o.j6.a1693.m05.s003"><lb n="3"/>Le Mardy 19. L'on chanta <add place="above">apres</add> Tierces Laudes des Morts, &amp; l'on dit en suite la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> basse n'y ayant point d'Ecclesiastique qui la put chanter.</s>
+<s xml:id="o.j6.a1693.m05.s004">On ne laissa pas de chanter <foreign xml:lang="la" rend="underline">Libera</foreign> apres sur la representation</s></p>
+<p><s xml:id="o.j6.a1693.m05.s005"><lb n="4"/>Le Jeudy 21.e Jour du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange officia et porta le <choice><abbr>S.S.</abbr><expan>Saint Sacrement</expan></choice> a la procession.</s>
+<s xml:id="o.j6.a1693.m05.s006"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Pontot &amp; Marsolier furent Diacre &amp; Soudiacre &amp; porterent le liure d'Euangiles &amp; l'Epistolier.</s>
+<s xml:id="o.j6.a1693.m05.s007"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Beaupuis &amp; le predicateur nommé <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bloin furent Prestres
+<pb n="339v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f726.item"/><fw type="head" place="top-right">May Juin 1693.</fw><lb n="1"/>assistans.</s>
+<s xml:id="o.j6.a1693.m05.s008"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Eustace, Marigner Sanson &amp; Januier porterent le Dais.</s>
+<s xml:id="o.j6.a1693.m05.s009">Et <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> le Feue du Tronchet, Baudouin &amp; le Pere qui a esté a <choice><abbr>S.</abbr><expan>Saint</expan></choice> Ciran des flambeaux, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> L'hermite Turiferaire</s></p>
+<p><s xml:id="o.j6.a1693.m05.s010"><lb n="2"/>Le Mardy 26. Apres la Messe chantée du <choice><abbr>S.S.</abbr><expan>Saint Sacrement</expan></choice> l'on fit l'ouuerture des prieres de 40. heures ordonnées par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> pour le Roy et son armée, &amp; pour demander le beau temps.</s>
+<s xml:id="o.j6.a1693.m05.s011">L'on chanta le petit <foreign xml:lang="la" rend="underline">Veni Sancte</foreign> a l'ordinaire, et en suite l'Adoration.</s>
+<s xml:id="o.j6.a1693.m05.s012">Elles ont continué les 3. jours suiuans &amp; les Adorations se sont faites a l'heure ordinaire.</s></p>
+<p><s xml:id="o.j6.a1693.m05.s013"><lb n="3"/>Le Jeudy 28. Jour de l'Octaue, Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Beaupuits qui officia &amp; porta le <choice><abbr>S.S.</abbr><expan>Saint Sacrement</expan></choice> a la procession.</s>
+<s xml:id="o.j6.a1693.m05.s014"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Saussé et de Santueil Diacre &amp; Soudiacre</s>
+<s xml:id="o.j6.a1693.m05.s015"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Herson &amp; Eustace Prestre assistans</s>
+<s xml:id="o.j6.a1693.m05.s016"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Marigner, Sanson, Januier &amp; l'Abbé de Seue portoient le daix.</s>
+<s xml:id="o.j6.a1693.m05.s017"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Rollain, <unclear>Loaille Coché</unclear> &amp; le Prieur de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Paul des flambeaux</s>
+<s xml:id="o.j6.a1693.m05.s018"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> L'hermite l'encensoir</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1693.m05">
+<pb n="339r"/>
+<head><s xml:id="m.j6.a1693.m05.s001" corresp="#o.j6.a1693.m05.s001">Mai.</s></head>
+<p><s xml:id="m.j6.a1693.m05.s002" corresp="#o.j6.a1693.m05.s002">Le lundi 18, on dit les vêpres et [?] les trois nocturnes des morts sans chanter pour une personne, amie intime de M. D. [?], qui lui a bien de l'obligation et a demandé que la communauté fît ce service.</s></p>
+<p><s xml:id="m.j6.a1693.m05.s003" corresp="#o.j6.a1693.m05.s003">Le mardi 19, on chanta après tierce les laudes des morts, et l'on dit ensuite la messe de Requiem basse, n'y ayant point d'ecclésiastique qui la pût chanter.</s>
+<s xml:id="m.j6.a1693.m05.s004" corresp="#o.j6.a1693.m05.s004">On ne laissa pas de chanter le Libera après, sur la représentation.</s></p>
+<p><s xml:id="m.j6.a1693.m05.s005" corresp="#o.j6.a1693.m05.s005">Le jeudi 21, jour du Saint-Sacrement, M. de La Grange officia et porta le saint sacrement à la procession.</s>
+<s xml:id="m.j6.a1693.m05.s006" corresp="#o.j6.a1693.m05.s006">MM. Pontot et Marsollier furent diacre et sous-diacre, et portèrent le livre des Évangiles et l'épistolier.</s>
+<pb n="339v"/><s xml:id="m.j6.a1693.m05.s007" corresp="#o.j6.a1693.m05.s007">M. de Beaupuis et le prédicateur, nommé M. Bloin, furent prêtres assistants.</s>
+<s xml:id="m.j6.a1693.m05.s008" corresp="#o.j6.a1693.m05.s008">MM. Eustace, Marignier, Sanson et Janvier portèrent le dais.</s>
+<s xml:id="m.j6.a1693.m05.s009" corresp="#o.j6.a1693.m05.s009">Et MM. Le Fèvre, du Tronchet, Baudouin et le père qui a été à Saint-Cyran [portèrent] des flambeaux ; M. L'Hermite [fut] thuriféraire.</s></p>
+<p><s xml:id="m.j6.a1693.m05.s010" corresp="#o.j6.a1693.m05.s010">Le mardi 26, après la messe chantée du Saint-Sacrement, on fit l'ouverture des prières de quarante heures ordonnées par Monseigneur l'archevêque pour le roi et son armée, et pour demander le beau temps.</s>
+<s xml:id="m.j6.a1693.m05.s011" corresp="#o.j6.a1693.m05.s011">On chanta le petit Veni Sancte à l'ordinaire, et ensuite l'adoration.</s>
+<s xml:id="m.j6.a1693.m05.s012" corresp="#o.j6.a1693.m05.s012">Elles ont continué les trois jours suivants, et les adorations se sont faites à l'heure ordinaire.</s></p>
+<p><s xml:id="m.j6.a1693.m05.s013" corresp="#o.j6.a1693.m05.s013">Le jeudi 28, jour de l'octave, ce fut M. de Beaupuis qui officia et porta le saint sacrement à la procession.</s>
+<s xml:id="m.j6.a1693.m05.s014" corresp="#o.j6.a1693.m05.s014">MM. Saussé et de Santeul [furent] diacre et sous-diacre.</s>
+<s xml:id="m.j6.a1693.m05.s015" corresp="#o.j6.a1693.m05.s015">MM. Herson et Eustace, prêtres assistants.</s>
+<s xml:id="m.j6.a1693.m05.s016" corresp="#o.j6.a1693.m05.s016">MM. Marignier, Sanson, Janvier et l'abbé de Sève portaient le dais.</s>
+<s xml:id="m.j6.a1693.m05.s017" corresp="#o.j6.a1693.m05.s017">MM. Rollin, Loaille [?], Coché [?] et le prieur de Saint-Paul, des flambeaux.</s>
+<s xml:id="m.j6.a1693.m05.s018" corresp="#o.j6.a1693.m05.s018">M. L'Hermite, l'encensoir.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

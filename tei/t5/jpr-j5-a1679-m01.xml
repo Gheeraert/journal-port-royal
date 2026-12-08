@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1679.m01">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : janvier 1679 (fol. 250r–250v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1679.m01">
+<pb n="250r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f501.item"/>
+<fw type="head" place="top-right">1679. Januier</fw>
+<fw type="folio" place="top-right">250</fw>
+<head><s xml:id="o.j5.a1679.m01.s001"><lb n="1"/>Année 1679.</s></head>
+<head><s xml:id="o.j5.a1679.m01.s002"><lb n="2"/>Januier</s></head>
+<p><s xml:id="o.j5.a1679.m01.s003"><lb n="3"/>Le Dimanche 1.er Jour de l'année Au sortir de la grande Messe <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy porta les Sacremens a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thiboust que l'on croyoit a l'extremité luy ayant pris sur la fin de la Messe comme une attaque d'apoplexie dont il ne reuint que le lendemain &amp; fut presque toujours jusques la sans <del rend="strikethrough">raison</del> <add place="above">parole</add> &amp; sans connoissance.</s></p>
+<p><s xml:id="o.j5.a1679.m01.s004"><lb n="4"/>Le Lundy 16.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois les donna a <choice><abbr>M.re</abbr><expan>Maistre</expan></choice> Brandon.</s></p>
+<p><s xml:id="o.j5.a1679.m01.s005"><lb n="5"/>Le Mardy 17.e Apres None on dit Vespres &amp; trois Nocturnes des Morts pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Petitiere mort a Paris la veille des Rois.</s></p>
+<p><s xml:id="o.j5.a1679.m01.s006"><lb n="6"/>Le mesme Jour apres Vespres <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe donna les Sacremens a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Anne Agathe.</s>
+<s xml:id="o.j5.a1679.m01.s007">Il estoit arriué de Paris l'apresdinée <del rend="strikethrough">pour</del> expres pour ce sujet, Cette Soeur estant beaucoup empirée en suitte d'une langueur qui luy auoit commencé des Pasques.</s></p>
+<p><s xml:id="o.j5.a1679.m01.s008"><lb n="7"/>Le Mecredy 18.e On acheua le Seruice de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Petitiere.</s>
+<s xml:id="o.j5.a1679.m01.s009">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy qui chanta la Messe.</s></p>
+<p><s xml:id="o.j5.a1679.m01.s010"><lb n="8"/><note place="margin"><supplied reason="reliure">Son n</supplied>om est Martin <supplied reason="reliure">{gap}</supplied>ine.| Je l'ay nommé <supplied reason="reliure">Ma</supplied>rtin parce qu'on <supplied reason="reliure">l'appe</supplied>lloit toujours ainsy.</note>Le Lundy 23.e <choice><abbr>S.t</abbr><expan>Sieur</expan></choice> Martin qui n'estoit malade que de la veille que la fieure luy auoit pris auec un grand frisson, empira si fort des le matin de ce jour cy que l'on crut deuoir prendre heure pour luy donner ses Sacremens au plustost, ayant le poux tres mauuais, bien de l'oppression &amp; un commencement de rasle On pensoit le faire deuant tierces &amp; <del rend="strikethrough">bien</del> <add place="above">puis</add> on differa apres la grande Messe que les mesures furent prises pour cela, Mais plusieurs ne le pouuant croire si pressé parce qu'ils le voyoient debout &amp; marcher encore dans sa Chambre voulurent encore retarder a l'apresdinée, craignant d'effrayer le malade qui ne se croyoit pas si mal
+<pb n="250v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f502.item"/><fw type="head" place="top-right">1679. Januier.</fw><lb n="1"/>ny en estat de cela.</s>
+<s xml:id="o.j5.a1679.m01.s011">Mais ce retardement fut cause qu'il ne l<supplied reason="reliure">es</supplied> receut point du tout, Car un quart deuant Midy comme on delib<supplied reason="reliure">e</supplied>roit encore de le saigner on s'apperceut tout en un moment qu'il agonisoit et tout ce qu'on pust faire fut d'appeller du monde n'y ayant personne aupres de luy pour commencer les prier<supplied reason="reliure">es</supplied> durant qu'il acheuoit d'expirer.</s>
+<s xml:id="o.j5.a1679.m01.s012">On fut surpris de cette mort tout ce qu'on le peut estre, &amp; les Soeurs en ayant esté auer<supplied reason="reliure">ties</supplied> aussy tost comme elles sortoient de table, elles dirent pour lu<supplied reason="reliure">y</supplied> a l'instant &amp; dans le Reffectoir mesme un <hi rend="underline"><foreign xml:lang="la" rend="underline">De profundis</foreign></hi> en com<supplied reason="reliure">mun</supplied> auec les versets &amp; l'oraison.</s></p>
+<p><s xml:id="o.j5.a1679.m01.s013"><lb n="2"/>Le mesme Jour apres Vespres les <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> chanterent Vespres &amp; un No<supplied reason="reliure">cturne</supplied> qui fut le second auec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> &amp; <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi> pour le troisieme.</s></p>
+<p><s xml:id="o.j5.a1679.m01.s014"><lb n="3"/>Le Mardy 24.e Apres tierces ils firent le Conuoy et en suitte chan<supplied reason="reliure">terent</supplied> le 3.e Nocturne a la fin duquel ils dirent pour 3.e <choice><abbr>R.</abbr><expan>Repons</expan></choice> <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera me Do<supplied reason="reliure">mine</supplied></foreign></hi>
+<lb n="4"/><hi rend="underline"><foreign xml:lang="la" rend="underline">de viis inferni</foreign></hi> <del rend="strikethrough">&amp;c</del> Le grand <hi rend="underline"><foreign xml:lang="la" rend="underline">libera</foreign></hi> ayant esté dit la veille <del rend="strikethrough">l'Enterrement</del>.</s>
+<s xml:id="o.j5.a1679.m01.s015">Apres ce Nocturne ils chanterent encore Laudes des Morts, la Messe, puis l'enterrement qui se fit au Cimetiere.</s>
+<s xml:id="o.j5.a1679.m01.s016">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Luzancy, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Charles, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Mercier &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Lu<gap reason="illisible"/> qui porterent le deffunt &amp; le mirent en terre.</s></p>
+<p><s xml:id="o.j5.a1679.m01.s017"><lb n="5"/>Le Mardy 31.e Nostre Mere proposa Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Louyse Madeleine pour la Profession, Et Mes Soeurs Benoise &amp; le Juge pour la Vesture.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1679.m01">
+<pb n="250r"/>
+<head><s xml:id="m.j5.a1679.m01.s001" corresp="#o.j5.a1679.m01.s001">ANNÉE 1679</s></head>
+<head><s xml:id="m.j5.a1679.m01.s002" corresp="#o.j5.a1679.m01.s002">JANVIER</s></head>
+<p><s xml:id="m.j5.a1679.m01.s003" corresp="#o.j5.a1679.m01.s003">Le dimanche 1er, jour de l'an, au sortir de la grand-messe, M. de Sacy porta les sacrements à M. Thiboust, que l'on croyait à l'extrémité, ayant été pris vers la fin de la messe d'une sorte d'attaque d'apoplexie dont il ne revint que le lendemain, étant resté presque tout ce temps sans parole et sans connaissance.</s></p>
+<p><s xml:id="m.j5.a1679.m01.s004" corresp="#o.j5.a1679.m01.s004">Le lundi 16, M. Bourgeois les donna à maître Brandon.</s></p>
+<p><s xml:id="m.j5.a1679.m01.s005" corresp="#o.j5.a1679.m01.s005">Le mardi 17, après none, on dit les vêpres et trois nocturnes des morts pour M. de La Petitière, mort à Paris la veille des Rois.</s></p>
+<p><s xml:id="m.j5.a1679.m01.s006" corresp="#o.j5.a1679.m01.s006">Le même jour, après vêpres, M. de Sainte-Marthe donna les sacrements à ma sœur Anne-Agathe.</s>
+<s xml:id="m.j5.a1679.m01.s007" corresp="#o.j5.a1679.m01.s007">Il était arrivé de Paris l'après-dînée exprès pour cela, cette sœur ayant beaucoup empiré à la suite d'une langueur qui l'avait prise dès Pâques.</s></p>
+<p><s xml:id="m.j5.a1679.m01.s008" corresp="#o.j5.a1679.m01.s008">Le mercredi 18, on acheva le service de M. de La Petitière.</s>
+<s xml:id="m.j5.a1679.m01.s009" corresp="#o.j5.a1679.m01.s009">Ce fut M. de Sacy qui chanta la messe.</s></p>
+<p><pb n="250v"/><s xml:id="m.j5.a1679.m01.s010" corresp="#o.j5.a1679.m01.s010">[Note marginale : « Son nom est Martin […]ine. Je l'ai nommé Martin parce qu'on l'appelait toujours ainsi. »] Le lundi 23, le sieur [lecture incertaine] Martin, qui n'était malade que depuis la veille, où la fièvre l'avait pris avec un grand frisson, empira si fort dès le matin que l'on crut devoir prendre heure pour lui donner ses sacrements au plus tôt, car il avait le pouls très mauvais, beaucoup d'oppression et un commencement de râle ; on pensait le faire avant tierce, puis on différa jusqu'après la grand-messe, et les mesures furent prises pour cela ; mais plusieurs, ne le pouvant croire si pressé parce qu'ils le voyaient debout et marchant encore dans sa chambre, voulurent retarder jusqu'à l'après-dînée, craignant d'effrayer le malade, qui ne se croyait pas si mal ni en état de cela.</s>
+<s xml:id="m.j5.a1679.m01.s011" corresp="#o.j5.a1679.m01.s011">Mais ce retard fut cause qu'il ne les reçut point du tout ; car un quart d'heure avant midi, comme on délibérait encore de le saigner, on s'aperçut tout d'un coup qu'il agonisait, et tout ce qu'on put faire fut d'appeler du monde, n'y ayant personne auprès de lui pour commencer les prières, pendant qu'il achevait d'expirer.</s>
+<s xml:id="m.j5.a1679.m01.s012" corresp="#o.j5.a1679.m01.s012">On fut surpris de cette mort autant qu'on peut l'être, et les sœurs, en ayant été averties aussitôt, comme elles sortaient de table, dirent pour lui à l'instant, dans le réfectoire même, un De profundis en commun, avec les versets et l'oraison.</s></p>
+<p><s xml:id="m.j5.a1679.m01.s013" corresp="#o.j5.a1679.m01.s013">Le même jour, après vêpres, les Messieurs chantèrent les vêpres et un nocturne, qui fut le second, avec les répons, et le Libera pour le troisième.</s></p>
+<p><s xml:id="m.j5.a1679.m01.s014" corresp="#o.j5.a1679.m01.s014">Le mardi 24, après tierce, ils firent le convoi et chantèrent ensuite le troisième nocturne, à la fin duquel ils dirent pour troisième répons Libera me, Domine, de viis inferni, le grand Libera ayant été dit la veille.</s>
+<s xml:id="m.j5.a1679.m01.s015" corresp="#o.j5.a1679.m01.s015">Après ce nocturne, ils chantèrent encore les laudes des morts, la messe, puis l'enterrement, qui se fit au cimetière.</s>
+<s xml:id="m.j5.a1679.m01.s016" corresp="#o.j5.a1679.m01.s016">Ce furent M. de Luzancy, M. Charles, M. Mercier et M. du Lu[…] qui portèrent le défunt et le mirent en terre.</s></p>
+<p><s xml:id="m.j5.a1679.m01.s017" corresp="#o.j5.a1679.m01.s017">Le mardi 31, notre Mère proposa ma sœur Louise-Madeleine pour la profession, et mes sœurs Benoise et Le Juge pour la vêture.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

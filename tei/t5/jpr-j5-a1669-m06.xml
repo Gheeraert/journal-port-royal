@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1669.m06">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : juin 1669 (fol. 40v–43v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1669.m06">
+<pb n="40v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f84.item"/>
+<fw type="head" place="top-right">1669 Juin</fw>
+<head><s xml:id="o.j5.a1669.m06.s001"><lb n="1"/>Juin</s></head>
+<p><s xml:id="o.j5.a1669.m06.s002"><lb n="2"/>Le Samedy 1.er du Mois <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Grand Vicaire arriva icy a
+<lb n="3"/>cheval entre neuf et dix heures du matin par un si mechant
+<lb n="4"/>temps et une si grande pluye que l'on fut obligé d'allumer du
+<lb n="5"/>feu pour le secher.</s>
+<s xml:id="o.j5.a1669.m06.s003">Apres la Messe il demanda a parler a nos
+<lb n="6"/>Meres a qui il leut la lettre du Roy a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archevesque</expan></choice> et leur donna du
+<lb n="7"/>temps pour faire une reponce qui pust estre monstrée <del rend="strikethrough">au Roy</del> a sa
+<lb n="8"/>Majesté et inserée dans son proces verbal.</s>
+<s xml:id="o.j5.a1669.m06.s004">Il dit en suitte la
+<lb n="9"/>Messe et apres le disner les redemanda au Parloir</s>
+<s xml:id="o.j5.a1669.m06.s005">Il leur leut
+<lb n="10"/>le commencement de son proces verbal qui portoit le sujet qui
+<lb n="11"/>l'avoit obligé a se transporter en ce Monastere Et puis il deman<lb n="12" break="no"/>da a Nostre Mere sa reponce qu'elle luy dicta mot a mot durant
+<lb n="13"/>qu'il ecrivoit.</s>
+<s xml:id="o.j5.a1669.m06.s006">En suite de quoy il releut tout entier son proces
+<lb n="14"/>verbal qu'il leur donna a signer &amp; a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire comme
+<lb n="15"/>temoin.</s>
+<s xml:id="o.j5.a1669.m06.s007">Et puis il partit sur les trois heures pour s'en
+<lb n="16"/>retourner a Paris.</s></p>
+<p><s xml:id="o.j5.a1669.m06.s008"><lb n="17"/>Voicy la copie dudit proces verbal qui fera mieux voir que je ne
+<lb n="18"/>le pourrois faire le sujet de cette visite et ce qui s'y passa.</s></p>
+<p><s xml:id="o.j5.a1669.m06.s009"><lb n="19"/><hi rend="underline">L'An de grace Mil six cent soixante neuf le 1.er Jour de Juin</hi>
+<lb n="20"/><hi rend="underline">Nous soussigné Vicaire General de <choice><abbr>Monseig.</abbr><expan>Monseigneur</expan></choice> l'<choice><abbr>Ill.me</abbr><expan>Illustrissime</expan></choice> &amp; <choice><abbr>Rev.me</abbr><expan>Reverendissime</expan></choice></hi>
+<lb n="21"/><hi rend="underline">Messire Hardouin de Perefixe par la grace de Dieu et du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Siege</hi>
+<lb n="22"/><hi rend="underline"><choice><abbr>Apostol.</abbr><expan>Apostolique</expan></choice> <choice><abbr>Arch.</abbr><expan>Archevesque</expan></choice> de Paris; nous sommes transportez par l'ordre de</hi>
+<lb n="23"/><hi rend="underline"><choice><abbr>Mond.t Seig.r</abbr><expan>Mondit Seigneur</expan></choice> au Monastere de Port Royal des Champs pour nous</hi>
+<lb n="24"/><hi rend="underline">informer et sçavoir si les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> <choice><abbr>dud.</abbr><expan>dudit</expan></choice> <choice><abbr>M.re</abbr><expan>Monastere</expan></choice> depuis que par leur</hi>
+<lb n="25"/><hi rend="underline">soumission elles ont satisfait aux Constitutions des Papes auroient</hi>
+<lb n="26"/><hi rend="underline">en effet comme l'on en auroit <del rend="strikethrough">receu</del> avis receu dans leur Maison</hi>
+<lb n="27"/><hi rend="underline">plusieurs Novices et en recevoient encore tous les jours pretendant</hi>
+<lb n="28"/><hi rend="underline">mesme les admettre a la profession dans peu de temps: A quoy</hi>
+<pb n="41r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f85.item"/><fw type="folio" place="top-right">41</fw><fw type="head" place="top-right">1669 Juin</fw><lb n="1"/><hi rend="underline"><choice><abbr>Mond.</abbr><expan>Mondit</expan></choice> <choice><abbr>Seig.r</abbr><expan>Seigneur</expan></choice> se sentant obligé de prendre garde soigneusement</hi>
+<lb n="2"/><hi rend="underline">comme a une contravention manifeste a la Declaration du Roy nous</hi>
+<lb n="3"/><hi rend="underline">auroit expressement enjoint de faire une recherche exacte de ce qui</hi>
+<lb n="4"/><hi rend="underline">se seroit passé dans <choice><abbr>led.</abbr><expan>ledit</expan></choice> <choice><abbr>M.re</abbr><expan>Monastere</expan></choice> pour la reception des filles depuis le</hi>
+<lb n="5"/><hi rend="underline">restablissement <choice><abbr>desd.</abbr><expan>desdites</expan></choice> <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> et d'en faire nostre proces verbal pour</hi>
+<lb n="6"/><hi rend="underline">luy estre le tout fidellement rapporté et en consequence ordonné ce que</hi>
+<lb n="7"/><hi rend="underline">de raison,</hi></s>
+<s xml:id="o.j5.a1669.m06.s010"><hi rend="underline">A quoy desirant satisfaire nous aurions fait prier les Meres</hi>
+<lb n="8"/><hi rend="underline">Superieures de <choice><abbr>lad.</abbr><expan>ladite</expan></choice> Maison de se trouver au Parloir ou estant nous</hi>
+<lb n="9"/><hi rend="underline">leur aurions exposé que sa Majesté ayant eu avis que l'on recevoit</hi>
+<lb n="10"/><hi rend="underline">des Novices a Port Royal des Champs au prejudice de la derniere</hi>
+<lb n="11"/><hi rend="underline">declaration auroit donné ordre a l'un de <choice><abbr>Mes.rs</abbr><expan>Messieurs</expan></choice> les Secretaires d'Estat</hi>
+<lb n="12"/><hi rend="underline">de le faire sçavoir a <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archevesque</expan></choice> afin qu'il ne permit pas que <choice><abbr>lesd.</abbr><expan>lesdites</expan></choice></hi>
+<lb n="13"/><hi rend="underline">Religieuses contrevinssent ainsy a l'ordre general qui a esté donné</hi>
+<lb n="14"/><hi rend="underline">pour le sujet <choice><abbr>desd.</abbr><expan>desdites</expan></choice> receptions et professions de filles, Ce que <add place="above"><choice><abbr>mond.t</abbr><expan>mondit</expan></choice></add> <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice></hi>
+<lb n="15"/><hi rend="underline">l'<choice><abbr>Arch.</abbr><expan>Archevesque</expan></choice> nous auroit ordonné de leur faire sçavoir et de leur faire</hi>
+<lb n="16"/><hi rend="underline">en mesme temps deffences d'en recevoir aucunes a l'avenir tant a</hi>
+<lb n="17"/><hi rend="underline">l'habit qu'a la profession, sans une permission expresse, mesme de</hi>
+<lb n="18"/><hi rend="underline">leur donner avis qu'elles ne doivent sans la permission de <choice><abbr>Mond.</abbr><expan>Mondit</expan></choice></hi>
+<lb n="19"/><hi rend="underline">Seigneur recevoir aucunes pensionnaires au dedans de leur closture,</hi>
+<lb n="20"/><hi rend="underline">A quoy lesdittes Meres Superieures dudit Monastere auroient fait</hi>
+<lb n="21"/><hi rend="underline">reponce que quoy qu'elles n'ayent entendu parler de la declaration</hi>
+<lb n="22"/><hi rend="underline">de sa Majesté que depuis peu et confusement parce qu'elle ne leur</hi>
+<lb n="23"/><hi rend="underline">auroit pas esté notifiée elles n'auroient neantmoins rien fait qui</hi>
+<lb n="24"/><hi rend="underline">y contrevienne n'ayant donné l'habit a aucune fille ny peu avoir</hi>
+<lb n="25"/><hi rend="underline">le dessein d'en recevoir aucune a la profession n'ayant pas une</hi>
+<lb n="26"/><hi rend="underline">seule Novice dans leur Monastere, en quoy il paroist assez par</hi>
+<lb n="27"/><hi rend="underline">le faux rapport qu'on en a fait qu'elles ont tousjours le malheur</hi>
+<lb n="28"/><hi rend="underline">quoy que dans la paix que des personnes mal affectionnées</hi>
+<lb n="29"/><hi rend="underline">cherchent a redire <add place="above">a</add> leur conduite, et indisposer contre elles l'esprit</hi>
+<pb n="41v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f86.item"/><fw type="head" place="top-right">1669 Juin</fw><lb n="1"/><hi rend="underline">de sa Majesté, qu'elles se promettent neantmoins de la justice</hi>
+<lb n="2"/><hi rend="underline">et de la clemence du Roy qu'il conservera a une Communauté</hi>
+<lb n="3"/><hi rend="underline">deja assez affligée la tranquilité dont elles souhaittent pouvoir</hi>
+<lb n="4"/><hi rend="underline">jouir dans leur solitude et qu'elles tascheront tousjours de meri<supplied reason="reliure">ter</supplied></hi>
+<lb n="5"/><hi rend="underline">en demeurant inviolablement attachées a l'obeissance &amp; au</hi>
+<lb n="6"/><hi rend="underline">respect qu'elles doivent a sa Majesté &amp; a leurs Superieurs Eccle=</hi>
+<lb n="7"/><hi rend="underline">siastiques;</hi></s>
+<s xml:id="o.j5.a1669.m06.s011"><hi rend="underline">Qu'elles se promettent aussy de la bonté de <choice><abbr>Monseig.r</abbr><expan>Monseigneur</expan></choice></hi>
+<lb n="8"/><hi rend="underline">l'<choice><abbr>Arch.</abbr><expan>Archevesque</expan></choice> qu'il voudra bien informer le Roy de leur conduite et se</hi>
+<lb n="9"/><hi rend="underline">rendre aupres de sa Majesté le protecteur d'une Maison <choice><abbr>R.se</abbr><expan>Religieuse</expan></choice></hi>
+<lb n="10"/><hi rend="underline">qui a trop d'ennemis pour jouir longtemps de la paix qu'il luy</hi>
+<lb n="11"/><hi rend="underline">a accordée s'il ne luy fait la grace de travailler luy mesme a la</hi>
+<lb n="12"/><hi rend="underline">luy conserver,</hi></s>
+<s xml:id="o.j5.a1669.m06.s012"><hi rend="underline">Declarant mesme que bien loin de recevoir</hi>
+<lb n="13"/><hi rend="underline">de nouveau quelque fille a l'habit elles n'ont pas voulu le</hi>
+<lb n="14"/><hi rend="underline">rendre a celles qui l'avoient autrefois porté l'ayant receu solem=</hi>
+<lb n="15"/><hi rend="underline">nellement, mais qu'elles sont en toutes choses comme les autres</hi>
+<lb n="16"/><hi rend="underline">pensionnaires qui sont huit en tout.</hi></s>
+<s xml:id="o.j5.a1669.m06.s013"><hi rend="underline">Que pour les <add place="above">dittes</add> pensionna<supplied reason="reliure">i</supplied>=</hi>
+<lb n="17"/><hi rend="underline">res elles en ont receu croyant que depuis que <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> les a restablies</hi>
+<lb n="18"/><hi rend="underline">dans tous leurs droits elles pouvoient agir comme elles fai=</hi>
+<lb n="19"/><hi rend="underline">soient auparavant suivant leurs Constitutions qui leur</hi>
+<lb n="20"/><hi rend="underline">permettent de recevoir des pensionnaires encore que pour</hi>
+<lb n="21"/><hi rend="underline">temoigner leur respect a <choice><abbr>Mond.</abbr><expan>Mondit</expan></choice> Seigneur elles ayent voulu differ<supplied reason="reliure">er</supplied></hi>
+<lb n="22"/><hi rend="underline">a en prendre jusques a ce qu'il leur ait donné une permission</hi>
+<lb n="23"/><hi rend="underline">expresse en leur ordonnant d'en recevoir deux qui se presen=</hi>
+<lb n="24"/><hi rend="underline">terent les premieres,</hi> <note place="margin"><choice><abbr>M.lles</abbr><expan>Mesdemoiselles</expan></choice> de Pomponne</note> <hi rend="underline">depuis quoy elles auroient esté pressées</hi>
+<lb n="25"/><hi rend="underline">d'en recevoir d'autres qui desirent seulement la retraitte de leur</hi>
+<lb n="26"/><hi rend="underline">Maison sans aucun engagement ny empressement d'estre</hi>
+<lb n="27"/><hi rend="underline">Religieuse.</hi></s>
+<s xml:id="o.j5.a1669.m06.s014"><hi rend="underline">Ce que lesdittes Meres Abbesse Prieure &amp; Soup<supplied reason="reliure">rieure</supplied></hi>
+<lb n="28"/><hi rend="underline">nous ont affirmé en leur conscience estre veritable &amp;</hi>
+<lb n="29"/><hi rend="underline">attesté par leur sein<supplied reason="reliure">g</supplied></hi></s>
+<s xml:id="o.j5.a1669.m06.s015"><hi rend="underline">Fait audit Monastere de Port</hi>
+<pb n="42r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f87.item"/><fw type="folio" place="top-right">42</fw><fw type="head" place="top-right">1669 Juin</fw><lb n="1"/><hi rend="underline">Royal des Champs les an et jour que dessus en presen<supplied reason="reliure">ce</supplied></hi>
+<lb n="2"/><hi rend="underline">de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire Piet</hi></s></p>
+<p><s xml:id="o.j5.a1669.m06.s016"><lb n="3"/><hi rend="underline">Soeur Madeleine de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Agnes Abbesse</hi>
+<lb n="4"/><hi rend="underline">Soeur Catherine Agnes de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Paul</hi>
+<lb n="5"/><hi rend="underline">Soeur Marie de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Madeleine Prieure</hi>
+<lb n="6"/><hi rend="underline">Soeur Marie Dorothée de l'Incarnation Prieure</hi>
+<lb n="7"/><hi rend="underline">Soeur Angelique de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jean Souprieure</hi>
+<lb n="8"/><hi rend="underline">Piet</hi></s></p>
+<p><s xml:id="o.j5.a1669.m06.s017"><lb n="9"/><hi rend="underline">Je vous envoye Ma Reverende Mere cette Copie du proces</hi>
+<lb n="10"/><hi rend="underline">verbal que je fis en vostre Maison.</hi></s>
+<s xml:id="o.j5.a1669.m06.s018"><hi rend="underline">Je n'ay pû l'écrire de ma main</hi>
+<lb n="11"/><hi rend="underline">parce que Monseigneur l'Archevesque a voulu que je luy aye</hi>
+<lb n="12"/><hi rend="underline">remis l'original entre les mains tout aussy tost, Mais cette</hi>
+<lb n="13"/><hi rend="underline">copie est fidelle.</hi></s>
+<s xml:id="o.j5.a1669.m06.s019"><hi rend="underline">Je suis vostre tres humble &amp; tres obeissant</hi>
+<lb n="14"/><hi rend="underline">Serviteur Guillaume de la Brunetiere</hi></s></p>
+<p><s xml:id="o.j5.a1669.m06.s020"><lb n="15"/>Le Mardy 4.e de grand matin <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire partit pour aller a
+<lb n="16"/>Paris prendre une derniere resolution sçavoir si l'on leveroit l'Arrest
+<lb n="17"/>ou non, les avis estant partagez la dessus, et c'est de quoy il estoit
+<lb n="18"/>question depuis je ne sçay quel jour</s></p>
+<p><s xml:id="o.j5.a1669.m06.s021"><lb n="19"/>Le Jeudy 6. Il revint de Paris</s></p>
+<p><s xml:id="o.j5.a1669.m06.s022"><lb n="20"/>Le Vendredy 7.e L'Arrest nous fut signifié par un huissier du
+<lb n="21"/>Conseil qui arriva apres la grande Messe accompagné de sept
+<lb n="22"/>autres personnes qui demeurerent tous a la porte a l'exception
+<lb n="23"/>d'un qui entra &amp; monta au Parloir avec ledit huissier, Nos
+<lb n="24"/>Meres ayant esté averties qu'il les demandoit elles s'y rendirent in<lb n="25" break="no"/>continent.</s>
+<s xml:id="o.j5.a1669.m06.s023">Il leur dit qu'il venoit leur signifier un ordre du
+<lb n="26"/>Roy, (Je ne sçay pas le reste) et prit en suitte leurs noms et leurs
+<lb n="27"/>qualitez pour faire son exploit qu'il dressa sur le champ &amp;
+<pb n="42v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f88.item"/><fw type="head" place="top-right">1669 Juin</fw><lb n="1"/>puis demanda a Nostre Mere Abbesse s'il luy passeroit
+<lb n="2"/>l'Arrest ou s'il le donneroit a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire, Nostre Mere luy di<supplied reason="reliure">t</supplied>
+<lb n="3"/>qu'il le pouvoit laisser a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire, Ce qu'il fit et se retir<supplied reason="reliure">a</supplied>
+<lb n="4"/>sans qu'il se dit autre chose de part ou d'autre</s></p>
+<p><s xml:id="o.j5.a1669.m06.s024"><lb n="5"/>Le Samedy 8.e L'on assembla la Communauté pour lire
+<lb n="6"/>cet Arrest du Conseil.</s></p>
+<p><s xml:id="o.j5.a1669.m06.s025"><lb n="7"/>Le Dimanche 9.e Jour de la Pentecoste <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy chanta
+<lb n="8"/>la grande Messe pour la premiere fois depuis nostre restabliss<supplied reason="reliure">ement</supplied></s></p>
+<p><s xml:id="o.j5.a1669.m06.s026"><lb n="9"/>Le Lundy de la Pentecoste 10.e du Mois <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Burlugay Curé
+<lb n="10"/>de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jean des Troux amena sa Paroisse en procession a
+<lb n="11"/>nostre Eglise.</s>
+<s xml:id="o.j5.a1669.m06.s027">Ils arriverent a six heures et demie.</s>
+<s xml:id="o.j5.a1669.m06.s028"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le
+<lb n="12"/>Curé chanta la Messe et nous prescha a l'Evangile.</s></p>
+<p><s xml:id="o.j5.a1669.m06.s029"><lb n="13"/>Le Mardy de la Pentecoste 11.e La Paroisse de Poissy vint
+<lb n="14"/>aussy en Procession entre Midy et une heure.</s></p>
+<p><s xml:id="o.j5.a1669.m06.s030"><lb n="15"/>Le Jeudy 20.e Jour du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld officia a la
+<lb n="16"/>grande Messe &amp; porta le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement a la Procession.</s>
+<s xml:id="o.j5.a1669.m06.s031"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<lb n="17"/>le Fevre et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson firent l'office de Diacre &amp; de Sous<lb n="18" break="no"/>diacre et porterent le daix avec <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Lancelot &amp; Danlup</s>
+<s xml:id="o.j5.a1669.m06.s032"><lb n="19"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <unclear>Eart</unclear> encensa</s></p>
+<p><s xml:id="o.j5.a1669.m06.s033"><lb n="20"/>Apres None <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld fit une exhortation a l'Eglise</s></p>
+<p><s xml:id="o.j5.a1669.m06.s034"><lb n="21"/>Le Jeudy 27.e Jour de l'Octave Ce fut encore <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld
+<lb n="22"/>qui officia <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson servit de Diacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<lb n="23"/>Eard de Sousdiacre</s>
+<s xml:id="o.j5.a1669.m06.s035">Ils porterent aussy le daix avec <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice>
+<lb n="24"/>Danlup &amp; Lancelot.</s>
+<s xml:id="o.j5.a1669.m06.s036"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy encensa &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du
+<lb n="25"/>Trouillards porta la Navette.</s></p>
+<p><s xml:id="o.j5.a1669.m06.s037"><lb n="26"/>Ce mesme Jour a une heure et demie apres Midy <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld &amp;
+<lb n="27"/>M. de Sacy firent assembler la Communauté au Parloir pour parl<supplied reason="reliure">er</supplied>
+<lb n="28"/>aux Soeurs sur une nouvelle affaire qu'ils craignoient qui fit peine</s>
+<s xml:id="o.j5.a1669.m06.s038"><lb n="29"/>C'estoit que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Lionne ayant appris que nous avions donné
+<pb n="43r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f89.item"/><fw type="folio" place="top-right">43</fw><fw type="head" place="top-right">1669 Juin</fw><lb n="1"/>procuration des le 4.e d'Avril pour s'opposer a Rome en nostre nom a
+<lb n="2"/>tout ce qui pourroit estre demandé &amp; poursuivi conforme a l'Arrest du
+<lb n="3"/>Conseil qui ne nous estoit pas encore signifié, mais que l'on prevoyoit deja
+<lb n="4"/>assez des ce temps la, ledit Sieur de Lionne avoit temoigné desa<lb n="5" break="no"/>prouver entierement l'opposition qui estoit deja faitte a Rome en
+<lb n="6"/>consequence de laditte procuration &amp; la dessus avoit dit que le Roy
+<lb n="7"/>voulant faire executer l'Arrest du Conseil a quoy ledit Acte se trouvoi<supplied reason="reliure">t</supplied>
+<lb n="8"/>directement contraire il falloit absolument le revoquer et desister
+<lb n="9"/>de nostre opposition qu'autrement ce seroit s'attirer la colere du
+<lb n="10"/>Roy, animer toutes les puissances contre nous &amp; causer la ruine de
+<lb n="11"/>nostre Monastere qui seroit inevitable faisant cela.</s>
+<s xml:id="o.j5.a1669.m06.s039">Ces discours
+<lb n="12"/>de rigueur et de menaces avoient fait peur a ceux qui estoient bien
+<lb n="13"/>éloignez de vouloir nostre ruine Et ce conseil estant donné par un
+<lb n="14"/>Ministre d'Estat que l'on croyoit amy ils crurent qu'on le devoit suivre
+<lb n="15"/>et qu'on le pouvoit pourveu qu'en mesme temps qu'on feroit ce
+<lb n="16"/>desistement on declara par une protestation secrete ne s'y rendre que
+<lb n="17"/>par pure necessité et contrainte pour eviter de donner occasion a de
+<lb n="18"/>plus grands maux sans quoy on n'auroit point consenti a cette
+<lb n="19"/>revocation contre laquelle mesme on devoit aussy protester dans ledit
+<lb n="20"/>Acte, Et nonobstant laquelle on pretendoit qu'en adherant a nos
+<lb n="21"/>anciennes protestations dans le susdit Acte et sur tout au dernier
+<lb n="22"/>fait dont nous avons parlé laditte revocation &amp; desistement ne
+<lb n="23"/>pourroit nuire ny prejudicier a l'avenir comme estant involontair<supplied reason="reliure">e</supplied>
+<lb n="24"/>et faitte par violence.</s>
+<s xml:id="o.j5.a1669.m06.s040">Ce fut donc pour cela que ces Messieurs
+<lb n="25"/>desirerent de parler a la Communauté et n'ayant pas eu beaucoup
+<lb n="26"/>de peine a persuader ce qu'ils appuyerent de fortes raisons presque
+<lb n="27"/>toutes se rendirent a ce qu'ils assuroient se pouvoir faire en conscien<supplied reason="reliure">ce</supplied></s>
+<s xml:id="o.j5.a1669.m06.s041"><lb n="28"/>De sorte qu'apres None on rassembla les Soeurs pour lire l'Acte</s></p>
+<p><s xml:id="o.j5.a1669.m06.s042"><lb n="29"/>Le Vendredy 28.e On les assembla encore des le Matin pour
+<pb n="43v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f90.item"/><fw type="head" place="top-right">1669 Juillet</fw><lb n="1"/>la protestation secrette qui devoit estre signée en mesme temps q<supplied reason="reliure">ue</supplied>
+<lb n="2"/>l'Acte de desistement, Et l'une et l'autre l'ayant esté ensemb<supplied reason="reliure">le</supplied>
+<lb n="3"/>ces deux pieces furent portées ce mesme jour a Paris</s></p>
+<p><s xml:id="o.j5.a1669.m06.s043"><lb n="4"/>Le Samedy 29.e L'on signa une 2.de protestation qui devoit <supplied reason="reliure">estre</supplied>
+<lb n="5"/>faitte apres l'acte de desistement et qui estoit dressée a peu p<supplied reason="reliure">res</supplied>
+<lb n="6"/>dans les mesmes termes que celle qui avoit esté signée auparav<supplied reason="reliure">ant</supplied></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1669.m06">
+<pb n="40v"/>
+<head><s xml:id="m.j5.a1669.m06.s001" corresp="#o.j5.a1669.m06.s001">Juin.</s></head>
+<p><s xml:id="m.j5.a1669.m06.s002" corresp="#o.j5.a1669.m06.s002">Le samedi premier du mois, Monsieur le grand vicaire arriva ici à cheval entre neuf et dix heures du matin, par un si mauvais temps et une si forte pluie que l'on fut obligé d'allumer du feu pour le sécher.</s>
+<s xml:id="m.j5.a1669.m06.s003" corresp="#o.j5.a1669.m06.s003">Après la messe, il demanda à parler à nos mères, à qui il lut la lettre du roi à Monsieur l'archevêque, et leur donna du temps pour faire une réponse qui pût être montrée à Sa Majesté et insérée dans son procès-verbal.</s>
+<s xml:id="m.j5.a1669.m06.s004" corresp="#o.j5.a1669.m06.s004">Il dit ensuite la messe et, après le dîner, les redemanda au parloir.</s>
+<s xml:id="m.j5.a1669.m06.s005" corresp="#o.j5.a1669.m06.s005">Il leur lut le début de son procès-verbal, qui exposait le sujet qui l'avait obligé à se transporter en ce monastère, puis il demanda à notre mère sa réponse, qu'elle lui dicta mot à mot pendant qu'il écrivait.</s>
+<s xml:id="m.j5.a1669.m06.s006" corresp="#o.j5.a1669.m06.s006">Après quoi, il relut en entier son procès-verbal, qu'il leur donna à signer, ainsi qu'à Monsieur Hilaire comme témoin.</s>
+<s xml:id="m.j5.a1669.m06.s007" corresp="#o.j5.a1669.m06.s007">Puis il partit vers trois heures pour s'en retourner à Paris.</s></p>
+<p><s xml:id="m.j5.a1669.m06.s008" corresp="#o.j5.a1669.m06.s008">Voici la copie dudit procès-verbal, qui fera mieux voir que je ne pourrais le faire le sujet de cette visite et ce qui s'y passa.</s></p>
+<p><pb n="41r"/><s xml:id="m.j5.a1669.m06.s009" corresp="#o.j5.a1669.m06.s009">L'an de grâce mil six cent soixante-neuf, le premier jour de juin, nous, soussigné, vicaire général de Monseigneur l'illustrissime et révérendissime messire Hardouin de Péréfixe, par la grâce de Dieu et du Saint-Siège apostolique archevêque de Paris, nous sommes transporté par l'ordre de mondit seigneur au monastère de Port-Royal des Champs pour nous informer et savoir si les religieuses dudit monastère, depuis que par leur soumission elles ont satisfait aux constitutions des papes, auraient en effet, comme on en aurait eu avis, reçu dans leur maison plusieurs novices, et en recevaient encore tous les jours, prétendant même les admettre à la profession dans peu de temps ; à quoi mondit seigneur, se sentant obligé de prendre garde soigneusement, comme à une contravention manifeste à la déclaration du roi, nous aurait expressément enjoint de faire une recherche exacte de ce qui se serait passé dans ledit monastère pour la réception des filles depuis le rétablissement desdites religieuses, et d'en dresser notre procès-verbal, pour que le tout lui fût fidèlement rapporté et qu'en conséquence il ordonnât ce que de raison.</s>
+<pb n="41v"/><s xml:id="m.j5.a1669.m06.s010" corresp="#o.j5.a1669.m06.s010">À quoi, désirant satisfaire, nous aurions fait prier les mères supérieures de ladite maison de se trouver au parloir, où, étant arrivé, nous leur aurions exposé que Sa Majesté, ayant appris que l'on recevait des novices à Port-Royal des Champs au préjudice de la dernière déclaration, aurait donné ordre à l'un de Messieurs les secrétaires d'État de le faire savoir à Monseigneur l'archevêque, afin qu'il ne permît pas que lesdites religieuses contrevinssent ainsi à l'ordre général qui a été donné au sujet desdites réceptions et professions de filles ; ce que mondit seigneur l'archevêque nous aurait ordonné de leur faire savoir, et de leur faire en même temps défense d'en recevoir aucune à l'avenir, tant à l'habit qu'à la profession, sans une permission expresse, et même de les avertir qu'elles ne doivent recevoir, sans la permission de mondit seigneur, aucune pensionnaire au-dedans de leur clôture ; à quoi lesdites mères supérieures dudit monastère auraient répondu que, bien qu'elles n'aient entendu parler de la déclaration de Sa Majesté que depuis peu et confusément, parce qu'elle ne leur aurait pas été notifiée, elles n'auraient néanmoins rien fait qui y contrevînt, n'ayant donné l'habit à aucune fille ni pu avoir le dessein d'en recevoir aucune à la profession, n'ayant pas une seule novice dans leur monastère ; en quoi il paraît assez, par le faux rapport qu'on en a fait, qu'elles ont toujours le malheur, quoique dans la paix, que des personnes mal intentionnées cherchent à redire à leur conduite et à indisposer contre elles l'esprit de Sa Majesté ; qu'elles se promettent néanmoins de la justice et de la clémence du roi qu'il conservera à une communauté déjà assez affligée la tranquillité dont elles souhaitent pouvoir jouir dans leur solitude, et qu'elles tâcheront toujours de mériter en demeurant inviolablement attachées à l'obéissance et au respect qu'elles doivent à Sa Majesté et à leurs supérieurs ecclésiastiques.</s>
+<s xml:id="m.j5.a1669.m06.s011" corresp="#o.j5.a1669.m06.s011">Qu'elles se promettent aussi de la bonté de Monseigneur l'archevêque qu'il voudra bien informer le roi de leur conduite et se rendre auprès de Sa Majesté le protecteur d'une maison religieuse qui a trop d'ennemis pour jouir longtemps de la paix qu'il lui a accordée, s'il ne lui fait la grâce de travailler lui-même à la lui conserver.</s>
+<s xml:id="m.j5.a1669.m06.s012" corresp="#o.j5.a1669.m06.s012">Déclarant même que, bien loin de donner de nouveau l'habit à quelque fille, elles n'ont pas voulu le rendre à celles qui l'avaient autrefois porté pour l'avoir reçu solennellement, mais que celles-ci sont en toutes choses comme les autres pensionnaires, qui sont huit en tout.</s>
+<s xml:id="m.j5.a1669.m06.s013" corresp="#o.j5.a1669.m06.s013">Que, pour lesdites pensionnaires, elles en ont reçu, croyant que, depuis que Monseigneur les a rétablies dans tous leurs droits, elles pouvaient agir comme elles faisaient auparavant suivant leurs constitutions, qui leur permettent de recevoir des pensionnaires, bien que, pour témoigner leur respect à mondit seigneur, elles aient voulu différer d'en prendre jusqu'à ce qu'il leur en eût donné une permission expresse, en leur ordonnant d'en recevoir deux, qui se présentèrent les premières [en marge : Mesdemoiselles de Pomponne] ; après quoi elles auraient été pressées d'en recevoir d'autres, qui désirent seulement la retraite de leur maison sans aucun engagement ni désir d'être religieuses.</s>
+<s xml:id="m.j5.a1669.m06.s014" corresp="#o.j5.a1669.m06.s014">Ce que lesdites mères abbesse, prieure et sous-prieure nous ont affirmé en leur conscience être véritable, et attesté par leur seing.</s>
+<pb n="42r"/><s xml:id="m.j5.a1669.m06.s015" corresp="#o.j5.a1669.m06.s015">Fait audit monastère de Port-Royal des Champs les an et jour que dessus, en présence de Monsieur Hilaire Piet.</s></p>
+<p><s xml:id="m.j5.a1669.m06.s016" corresp="#o.j5.a1669.m06.s016">Sœur Madeleine de Sainte-Agnès, abbesse ; sœur Catherine-Agnès de Saint-Paul ; sœur Marie de Sainte-Madeleine, prieure ; sœur Marie-Dorothée de l'Incarnation, prieure ; sœur Angélique de Saint-Jean, sous-prieure ; Piet.</s></p>
+<p><s xml:id="m.j5.a1669.m06.s017" corresp="#o.j5.a1669.m06.s017">Je vous envoie, ma révérende mère, cette copie du procès-verbal que je fis en votre maison.</s>
+<s xml:id="m.j5.a1669.m06.s018" corresp="#o.j5.a1669.m06.s018">Je n'ai pu l'écrire de ma main parce que Monseigneur l'archevêque a voulu que je lui remette l'original sur-le-champ, mais cette copie est fidèle.</s>
+<s xml:id="m.j5.a1669.m06.s019" corresp="#o.j5.a1669.m06.s019">Je suis votre très humble et très obéissant serviteur, Guillaume de La Brunetière.</s></p>
+<p><s xml:id="m.j5.a1669.m06.s020" corresp="#o.j5.a1669.m06.s020">Le mardi quatre, de grand matin, Monsieur Hilaire partit pour aller à Paris prendre une dernière résolution, à savoir si l'on lèverait l'arrêt ou non, les avis étant partagés là-dessus ; et c'est ce dont il était question depuis je ne sais quel jour.</s></p>
+<p><s xml:id="m.j5.a1669.m06.s021" corresp="#o.j5.a1669.m06.s021">Le jeudi six, il revint de Paris.</s></p>
+<p><s xml:id="m.j5.a1669.m06.s022" corresp="#o.j5.a1669.m06.s022">Le vendredi sept, l'arrêt nous fut signifié par un huissier du Conseil, qui arriva après la grand-messe accompagné de sept autres personnes, qui demeurèrent toutes à la porte, à l'exception d'une, qui entra et monta au parloir avec ledit huissier ; nos mères, ayant été averties qu'il les demandait, s'y rendirent aussitôt.</s>
+<pb n="42v"/><s xml:id="m.j5.a1669.m06.s023" corresp="#o.j5.a1669.m06.s023">Il leur dit qu'il venait leur signifier un ordre du roi (je ne sais pas le reste), et prit ensuite leurs noms et leurs qualités pour faire son exploit, qu'il dressa sur-le-champ ; puis il demanda à notre mère abbesse s'il lui remettrait l'arrêt ou s'il le donnerait à Monsieur Hilaire ; notre mère lui dit qu'il pouvait le laisser à Monsieur Hilaire, ce qu'il fit, et il se retira sans qu'il se dît autre chose de part ni d'autre.</s></p>
+<p><s xml:id="m.j5.a1669.m06.s024" corresp="#o.j5.a1669.m06.s024">Le samedi huit, l'on assembla la communauté pour lire cet arrêt du Conseil.</s></p>
+<p><s xml:id="m.j5.a1669.m06.s025" corresp="#o.j5.a1669.m06.s025">Le dimanche neuf, jour de la Pentecôte, Monsieur de Sacy chanta la grand-messe pour la première fois depuis notre rétablissement.</s></p>
+<p><s xml:id="m.j5.a1669.m06.s026" corresp="#o.j5.a1669.m06.s026">Le lundi de la Pentecôte, dix du mois, Monsieur Burlugay, curé de Saint-Jean-des-Trous, amena sa paroisse en procession à notre église.</s>
+<s xml:id="m.j5.a1669.m06.s027" corresp="#o.j5.a1669.m06.s027">Ils arrivèrent à six heures et demie.</s>
+<s xml:id="m.j5.a1669.m06.s028" corresp="#o.j5.a1669.m06.s028">Monsieur le curé chanta la messe et nous prêcha à l'évangile.</s></p>
+<p><s xml:id="m.j5.a1669.m06.s029" corresp="#o.j5.a1669.m06.s029">Le mardi de la Pentecôte, onze, la paroisse de Poissy vint aussi en procession entre midi et une heure.</s></p>
+<p><s xml:id="m.j5.a1669.m06.s030" corresp="#o.j5.a1669.m06.s030">Le jeudi vingt, jour du Saint-Sacrement, Monsieur Arnauld officia à la grand-messe et porta le Saint-Sacrement à la procession.</s>
+<s xml:id="m.j5.a1669.m06.s031" corresp="#o.j5.a1669.m06.s031">Monsieur Le Fèvre et Monsieur de Boisbuisson firent l'office de diacre et de sous-diacre, et portèrent le dais avec Messieurs Lancelot et Danlup.</s>
+<s xml:id="m.j5.a1669.m06.s032" corresp="#o.j5.a1669.m06.s032">Monsieur Eard encensa.</s></p>
+<p><s xml:id="m.j5.a1669.m06.s033" corresp="#o.j5.a1669.m06.s033">Après none, Monsieur Arnauld fit une exhortation à l'église.</s></p>
+<p><s xml:id="m.j5.a1669.m06.s034" corresp="#o.j5.a1669.m06.s034">Le jeudi vingt-sept, jour de l'octave, ce fut encore Monsieur Arnauld qui officia ; Monsieur de Boisbuisson servit de diacre et Monsieur Eard de sous-diacre.</s>
+<s xml:id="m.j5.a1669.m06.s035" corresp="#o.j5.a1669.m06.s035">Ils portèrent aussi le dais avec Messieurs Danlup et Lancelot.</s>
+<s xml:id="m.j5.a1669.m06.s036" corresp="#o.j5.a1669.m06.s036">Monsieur de Sacy encensa et Monsieur du Trouillards porta la navette.</s></p>
+<p><s xml:id="m.j5.a1669.m06.s037" corresp="#o.j5.a1669.m06.s037">Ce même jour, à une heure et demie de l'après-midi, Monsieur Arnauld et Monsieur de Sacy firent assembler la communauté au parloir pour parler aux sœurs d'une nouvelle affaire qui, craignaient-ils, leur ferait de la peine.</s>
+<pb n="43r"/><s xml:id="m.j5.a1669.m06.s038" corresp="#o.j5.a1669.m06.s038">C'était que Monsieur de Lionne, ayant appris que nous avions donné procuration dès le quatre avril pour faire opposition à Rome en notre nom à tout ce qui pourrait être demandé et poursuivi conformément à l'arrêt du Conseil, qui ne nous était pas encore signifié mais que l'on prévoyait déjà assez dès ce temps-là, ledit sieur de Lionne avait témoigné désapprouver entièrement l'opposition qui était déjà faite à Rome en conséquence de ladite procuration, et là-dessus avait dit que, le roi voulant faire exécuter l'arrêt du Conseil, auquel ledit acte se trouvait directement contraire, il fallait absolument le révoquer et nous désister de notre opposition ; qu'autrement ce serait s'attirer la colère du roi, animer toutes les puissances contre nous et causer la ruine de notre monastère, qui serait inévitable si l'on agissait ainsi.</s>
+<s xml:id="m.j5.a1669.m06.s039" corresp="#o.j5.a1669.m06.s039">Ces discours de rigueur et de menaces avaient fait peur à ceux qui étaient bien éloignés de vouloir notre ruine ; et ce conseil étant donné par un ministre d'État que l'on croyait ami, ils crurent qu'on devait le suivre, et qu'on le pouvait, pourvu qu'en même temps qu'on ferait ce désistement on déclarât par une protestation secrète ne s'y rendre que par pure nécessité et contrainte, pour éviter de donner occasion à de plus grands maux, faute de quoi on n'aurait point consenti à cette révocation ; contre laquelle même on devait aussi protester dans ledit acte, et nonobstant laquelle on prétendait qu'en adhérant à nos anciennes protestations dans le susdit acte, et surtout au dernier fait dont nous avons parlé, ladite révocation et ledit désistement ne pourraient nuire ni préjudicier à l'avenir, comme étant involontaires et faits par violence.</s>
+<s xml:id="m.j5.a1669.m06.s040" corresp="#o.j5.a1669.m06.s040">Ce fut donc pour cela que ces messieurs désirèrent parler à la communauté ; et ils n'eurent pas beaucoup de peine à persuader ce qu'ils appuyèrent de fortes raisons : presque toutes se rendirent à ce qu'ils assuraient pouvoir se faire en conscience.</s>
+<s xml:id="m.j5.a1669.m06.s041" corresp="#o.j5.a1669.m06.s041">De sorte qu'après none on rassembla les sœurs pour lire l'acte.</s></p>
+<p><pb n="43v"/><s xml:id="m.j5.a1669.m06.s042" corresp="#o.j5.a1669.m06.s042">Le vendredi vingt-huit, on les assembla encore dès le matin pour la protestation secrète, qui devait être signée en même temps que l'acte de désistement ; et l'une et l'autre ayant été signées ensemble, ces deux pièces furent portées ce même jour à Paris.</s></p>
+<p><s xml:id="m.j5.a1669.m06.s043" corresp="#o.j5.a1669.m06.s043">Le samedi vingt-neuf, l'on signa une seconde protestation, qui devait être faite après l'acte de désistement et qui était rédigée à peu près dans les mêmes termes que celle qui avait été signée auparavant.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

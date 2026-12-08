@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1692.m12">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : décembre 1692 : Noël ; trentain de Mlle de Vertus (fol. 337v–338r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1692.m12">
+<pb n="337v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f722.item"/>
+<head><s xml:id="o.j6.a1692.m12.s001"><lb n="1"/>Decembre</s></head>
+<p><s xml:id="o.j6.a1692.m12.s002"><lb n="2"/>Le Jeudy 25.e Jour de Noel, l'on ne chanta point la Messe de l'Aube du jour,</s>
+<s xml:id="o.j6.a1692.m12.s003">Le Choeur auoit esté assez fort neantmoins a Matines que l'on chanta entieres auec les <choice><abbr>R.</abbr><expan>Respons</expan></choice></s>
+<s xml:id="o.j6.a1692.m12.s004">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace qui officia &amp; chanta la Messe de Minuit, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson Diacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner Soudiacre, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Noir prestre assistant</s>
+<s xml:id="o.j6.a1692.m12.s005">Ce fut luy <add place="above"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Noir</add> qui dit la Messe du point du jour.</s>
+<s xml:id="o.j6.a1692.m12.s006"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Abbé Nolet la grande, il prescha l'apres dinée.</s>
+<s xml:id="o.j6.a1692.m12.s007"><choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> <choice><abbr>Mad.</abbr><expan>Madelene</expan></choice> Cecile communia la nuit dans son lit</s></p>
+<p><s xml:id="o.j6.a1692.m12.s008"><lb n="3"/>Le Lundy 29.e apres Vespres l'on chanta Vespres et vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts auec les <choice><abbr>R.</abbr><expan>Respons</expan></choice> pour le trentin de <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertu.</s>
+<s xml:id="o.j6.a1692.m12.s009"><del rend="strikethrough"><choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice></del> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> d'Auaugour arriua pendant, et auec luy <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> son fils <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> sa fille, <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Luynes &amp; vne fille a <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Luynes.</s>
+<s xml:id="o.j6.a1692.m12.s010">C'est tout ce qui est venu.</s>
+<s xml:id="o.j6.a1692.m12.s011"><choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Luines &amp; <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Bournonuille s'en étant excusée sur ce qu'elles se trouuoient mal.</s></p>
+<p><s xml:id="o.j6.a1692.m12.s012"><lb n="4"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hecquet &amp; <choice><abbr>M.e</abbr><expan>Madame</expan></choice> Housseron etoient arriuez vn peu auparauant dans la chaise de
+<pb n="338r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f723.item"/><fw type="head" place="top-right">Janvier 1693.</fw><fw type="folio" place="top-right">338</fw><lb n="1"/>la Maison.</s>
+<s xml:id="o.j6.a1692.m12.s013">La representation étoit dans l'Eglise au dehors auec 6. chandeliers.</s>
+<s xml:id="o.j6.a1692.m12.s014">Les Ecclesiastiques officierent <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite dit la 1.ere lecon, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson la 2.de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace la 3.me</s></p>
+<p><s xml:id="o.j6.a1692.m12.s015"><lb n="2"/>Le Lundy 30.e L'on chanta <del rend="strikethrough">tierc</del> apres tierces Laudes &amp; la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> &amp; le Libera en suite sur la representation.</s>
+<s xml:id="o.j6.a1692.m12.s016">On n'alla point au Cimetiere.</s>
+<s xml:id="o.j6.a1692.m12.s017">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace qui officia <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson Diacre, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert Soudiacre.</s>
+<s xml:id="o.j6.a1692.m12.s018">Il n'y auoit que luy d'extraordinaire &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de Magny, les autres n'ayant pû venir a cause du mauuais temps.</s>
+<s xml:id="o.j6.a1692.m12.s019">On donna aux pauures a ce Seruice <del rend="strikethrough">16</del> cent soixante <del rend="strikethrough">et douze</del> <add place="above">miches</add> <del rend="strikethrough">pains</del> aux pauures.</s>
+<s xml:id="o.j6.a1692.m12.s020">Elles auoient esté cuites aux Granges <del rend="strikethrough">&amp; <choice><abbr>M.e</abbr><expan>Madame</expan></choice> ou</del></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1692.m12">
+<pb n="337v"/>
+<head><s xml:id="m.j6.a1692.m12.s001" corresp="#o.j6.a1692.m12.s001">Décembre.</s></head>
+<p><s xml:id="m.j6.a1692.m12.s002" corresp="#o.j6.a1692.m12.s002">Le jeudi 25, jour de Noël, on ne chanta point la messe de l'aube du jour.</s>
+<s xml:id="m.j6.a1692.m12.s003" corresp="#o.j6.a1692.m12.s003">Le chœur avait été assez fort néanmoins à matines, qu'on chanta entières avec les répons.</s>
+<s xml:id="m.j6.a1692.m12.s004" corresp="#o.j6.a1692.m12.s004">Ce fut M. Eustace qui officia et chanta la messe de minuit, M. Sanson diacre, M. Marignier sous-diacre, M. Le Noir prêtre assistant.</s>
+<s xml:id="m.j6.a1692.m12.s005" corresp="#o.j6.a1692.m12.s005">Ce fut lui, M. Le Noir, qui dit la messe du point du jour.</s>
+<s xml:id="m.j6.a1692.m12.s006" corresp="#o.j6.a1692.m12.s006">M. l'abbé Nolet [dit] la grande ; il prêcha l'après-dînée.</s>
+<s xml:id="m.j6.a1692.m12.s007" corresp="#o.j6.a1692.m12.s007">Ma sœur Madeleine-Cécile communia la nuit dans son lit.</s></p>
+<p><s xml:id="m.j6.a1692.m12.s008" corresp="#o.j6.a1692.m12.s008">Le lundi 29, après vêpres, on chanta les vêpres et un nocturne des morts avec les répons pour le trentain de Mlle de Vertus.</s>
+<s xml:id="m.j6.a1692.m12.s009" corresp="#o.j6.a1692.m12.s009">M. d'Avaugour arriva pendant, et avec lui Monsieur son fils, Mademoiselle sa fille, Mlle de Luynes et une fille à Mlle de Luynes.</s>
+<s xml:id="m.j6.a1692.m12.s010" corresp="#o.j6.a1692.m12.s010">C'est tout ce qui est venu.</s>
+<s xml:id="m.j6.a1692.m12.s011" corresp="#o.j6.a1692.m12.s011">Mme de Luynes et Mme de Bournonville s'en étaient excusées, sur ce qu'elles se trouvaient mal.</s></p>
+<p><pb n="338r"/><s xml:id="m.j6.a1692.m12.s012" corresp="#o.j6.a1692.m12.s012">M. Hecquet et Mme Housseron étaient arrivés un peu auparavant dans la chaise de la maison.</s>
+<s xml:id="m.j6.a1692.m12.s013" corresp="#o.j6.a1692.m12.s013">La représentation était dans l'église du dehors, avec six chandeliers.</s>
+<s xml:id="m.j6.a1692.m12.s014" corresp="#o.j6.a1692.m12.s014">Les ecclésiastiques officièrent : M. L'Hermite dit la première leçon, M. Sanson la deuxième, M. Eustace la troisième.</s></p>
+<p><s xml:id="m.j6.a1692.m12.s015" corresp="#o.j6.a1692.m12.s015">Le lundi [sic : mardi] 30, on chanta après tierce les laudes et la messe de Requiem, et le Libera ensuite sur la représentation.</s>
+<s xml:id="m.j6.a1692.m12.s016" corresp="#o.j6.a1692.m12.s016">On n'alla point au cimetière.</s>
+<s xml:id="m.j6.a1692.m12.s017" corresp="#o.j6.a1692.m12.s017">Ce fut M. Eustace qui officia, M. Sanson diacre, M. le curé de Saint-Lambert sous-diacre.</s>
+<s xml:id="m.j6.a1692.m12.s018" corresp="#o.j6.a1692.m12.s018">Il n'y avait que lui d'extraordinaire, et M. le curé de Magny, les autres n'ayant pu venir à cause du mauvais temps.</s>
+<s xml:id="m.j6.a1692.m12.s019" corresp="#o.j6.a1692.m12.s019">On donna aux pauvres, à ce service, cent soixante miches.</s>
+<s xml:id="m.j6.a1692.m12.s020" corresp="#o.j6.a1692.m12.s020">Elles avaient été cuites aux Granges.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

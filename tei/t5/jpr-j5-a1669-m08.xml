@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1669.m08">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : août 1669 (fol. 48v–49r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1669.m08">
+<pb n="48v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f100.item"/>
+<fw type="head" place="top-right">1669 Aoust</fw>
+<head><s xml:id="o.j5.a1669.m08.s001"><lb n="1"/>Aoust.</s></head>
+<p><s xml:id="o.j5.a1669.m08.s002"><lb n="2"/>Le Samedy 3.e Nostre Mere tint son premier chapitre
+<lb n="3"/>ou elle parla aux Soeurs sur son Election, Et en suitte establi<supplied reason="reliure">t</supplied>
+<lb n="4"/>pour Prieure Ma Soeur Angelique de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jean, pour Souprieu<supplied reason="reliure">re</supplied>
+<lb n="5"/>Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marie Dorothée de l'Incarnation &amp; Ma Soeur
+<lb n="6"/>Francoise Agathe Seconde Souprieure.</s></p>
+<p><s xml:id="o.j5.a1669.m08.s003"><lb n="7"/>Ma Soeur Angelique parut dans cette rencontre aussy sensi<lb n="8" break="no"/>blement touchée de douleur &amp; d'affliction que la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> l'estoit
+<lb n="9"/>de joye et de satisfaction du choix que Nostre Mere avoit fai<supplied reason="reliure">t</supplied>
+<lb n="10"/>d'elle pour cette charge.</s></p>
+<p><s xml:id="o.j5.a1669.m08.s004"><lb n="11"/>Le mesme Jour M. l'Archevesque fit reponce a la lettre que
+<lb n="12"/>Nostreditte Mere Abbesse luy avoit écrite le 24. Juillet.</s>
+<s xml:id="o.j5.a1669.m08.s005">En
+<lb n="13"/>voicy la Copie</s></p>
+<p><s xml:id="o.j5.a1669.m08.s006"><lb n="14"/>A Paris le 3. Aoust 1669.</s></p>
+<p><s xml:id="o.j5.a1669.m08.s007"><lb n="15"/>Ma chere Soeur</s></p>
+<p><s xml:id="o.j5.a1669.m08.s008"><lb n="16"/><hi rend="underline">J'ay eu beaucoup de joye d'aprendre par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoi<supplied reason="reliure">st</supplied></hi>
+<lb n="17"/><hi rend="underline">et par la lettre que vous m'avez écrite que la Communauté de</hi>
+<lb n="18"/><hi rend="underline">Port Royal des Champs a jetté les yeux sur vous pour vous</hi>
+<lb n="19"/><hi rend="underline">estire son Abbesse.</hi></s>
+<s xml:id="o.j5.a1669.m08.s009"><hi rend="underline">Comme je n'ignore pas les talens que Dieu vou<supplied reason="reliure">s</supplied></hi>
+<lb n="20"/><hi rend="underline">a donnez, je ne puis douter, que moyennant la grace que je me</hi>
+<lb n="21"/><hi rend="underline">promets qu'il vous fera de vous les continuer, toutes choses n'aill<supplied reason="reliure">ent</supplied></hi>
+<lb n="22"/><hi rend="underline">tres bien dans ce lieu la sous vostre conduite;</hi></s>
+<s xml:id="o.j5.a1669.m08.s010"><hi rend="underline">Et puis que vous</hi>
+<lb n="23"/><hi rend="underline">croyez que mes prieres ne vous seront pas inutiles pour l'obtenir</hi>
+<lb n="24"/><hi rend="underline">et que vous souhaittez de moy que je luy demande tous les secours</hi>
+<lb n="25"/><hi rend="underline">dont vous avez besoin, je vous promets de le faire le plus ardem=</hi>
+<lb n="26"/><hi rend="underline">ment et avec le plus d'instances qu'il me sera possible, me pro=</hi>
+<lb n="27"/><hi rend="underline">mettant aussy que de vostre costé vous ne m'oublierez pas lors</hi>
+<lb n="28"/><hi rend="underline">que vous serez en sa presence et que vous me regarderez tousj<supplied reason="reliure">ours</supplied></hi>
+<pb n="49r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f101.item"/><fw type="folio" place="top-right">49</fw><fw type="head" place="top-right">1669 Aoust</fw><lb n="1"/><hi rend="underline">comme une personne qui est parfaitement.</hi></s></p>
+<p><s xml:id="o.j5.a1669.m08.s011"><lb n="2"/><hi rend="underline">Ma chere Soeur</hi></s></p>
+<p><s xml:id="o.j5.a1669.m08.s012"><lb n="3"/><hi rend="underline">Vostre bien humble et tres affectionné</hi>
+<lb n="4"/><hi rend="underline">Serviteur Hardouin <choice><abbr>Arch.</abbr><expan>Archevesque</expan></choice> de Paris.</hi></s></p>
+<p><s xml:id="o.j5.a1669.m08.s013"><lb n="5"/>Le Mardy 6.e A huit ou neuf heures du matin <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice>
+<lb n="6"/>Marthe donna les Sacremens a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Anthoinette de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Joseph
+<lb n="7"/>qui estoit tombée malade le 23.e Juillet le propre jour de l'Election</s></p>
+<p><s xml:id="o.j5.a1669.m08.s014"><lb n="8"/>Le Mecredy 7.e Elle mourut a onze heures &amp; demie du soir sans
+<lb n="9"/>que la Communauté y pust estre estant passée dans un mouvement
+<lb n="10"/>qu'elle fit pour se retourner afin de dormir, et l'on y fut trompé
+<lb n="11"/>parce qu'y ayant plusieurs jours qu'elle rasloit sur tout dans son
+<lb n="12"/>redoublement l'on ne crût pas assez a l'augmentation qu'il y avoit
+<lb n="13"/>ce soir la.</s></p>
+<p><s xml:id="o.j5.a1669.m08.s015"><lb n="14"/>Le Jeudy 8.e Apres None ou apres Vespres Car je ne suis pas assur<supplied reason="reliure">ée</supplied>
+<lb n="15"/>lequel c'est, l'on fit son Convoy</s>
+<s xml:id="o.j5.a1669.m08.s016">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy ne s'estant
+<lb n="16"/>point trouvé d'autre Ecclesiastique ceans a cette heure la</s>
+<s xml:id="o.j5.a1669.m08.s017">L'on
+<lb n="17"/>chanta en suitte Vespres &amp; les Nocturnes</s></p>
+<p><s xml:id="o.j5.a1669.m08.s018"><lb n="18"/><note place="margin"><supplied reason="reliure">Off</supplied>ice pour Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> <choice><abbr>Anth.</abbr><expan>Anthoinette</expan></choice> <supplied reason="reliure">de S.</supplied> Joseph</note></s></p>
+<p><s xml:id="o.j5.a1669.m08.s019"><lb n="19"/>Le Vendredy 9.e Apres <del rend="strikethrough">Tierces</del><add place="above">Primes</add> l'on chanta Laudes des Morts
+<lb n="20"/>&amp; puis la Messe et l'Enterrement qui fut fait encore par
+<lb n="21"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy.</s></p>
+<p><s xml:id="o.j5.a1669.m08.s020"><lb n="22"/>Le Mecredy 14. Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Jeanne Julienne receut les Sacremens</s>
+<s xml:id="o.j5.a1669.m08.s021"><lb n="23"/>Elle estoit tombée malade le jour que Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Anthoinette
+<lb n="24"/>les avoit receus c'est a dire le 6. du Mois.</s></p>
+<p><s xml:id="o.j5.a1669.m08.s022"><lb n="25"/>Le Vendredy 16.e Elle mourut a huit heures du soir.</s></p>
+<p><s xml:id="o.j5.a1669.m08.s023"><lb n="26"/><note place="margin"><supplied reason="reliure">Off</supplied>ice pour Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Jeanne <supplied reason="reliure">Juli</supplied>enne</note></s></p>
+<p><s xml:id="o.j5.a1669.m08.s024"><lb n="27"/>Le Samedy 17.e Apres Tierces l'on dit Laudes &amp; la Messe
+<lb n="28"/>de <foreign xml:lang="la" rend="underline">Requiem</foreign> sur le corps</s></p>
+<p><s xml:id="o.j5.a1669.m08.s025"><lb n="29"/>Apres Vespres None Vespres <del rend="strikethrough">&amp;c</del> des Morts &amp;c &amp; puis
+<lb n="30"/>l'enterrement.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1669.m08">
+<pb n="48v"/>
+<head><s xml:id="m.j5.a1669.m08.s001" corresp="#o.j5.a1669.m08.s001">Août.</s></head>
+<p><s xml:id="m.j5.a1669.m08.s002" corresp="#o.j5.a1669.m08.s002">Le samedi trois, notre mère tint son premier chapitre, où elle parla aux sœurs de son élection, et ensuite établit ma sœur Angélique de Saint-Jean comme prieure, ma sœur Marie-Dorothée de l'Incarnation comme sous-prieure, et ma sœur Françoise-Agathe comme seconde sous-prieure.</s></p>
+<p><s xml:id="m.j5.a1669.m08.s003" corresp="#o.j5.a1669.m08.s003">Ma sœur Angélique parut en cette rencontre aussi sensiblement touchée de douleur et d'affliction que la communauté l'était de joie et de satisfaction du choix que notre mère avait fait d'elle pour cette charge.</s></p>
+<p><s xml:id="m.j5.a1669.m08.s004" corresp="#o.j5.a1669.m08.s004">Le même jour, Monsieur l'archevêque répondit à la lettre que notredite mère abbesse lui avait écrite le 24 juillet.</s>
+<s xml:id="m.j5.a1669.m08.s005" corresp="#o.j5.a1669.m08.s005">En voici la copie.</s></p>
+<p><s xml:id="m.j5.a1669.m08.s006" corresp="#o.j5.a1669.m08.s006">À Paris, le 3 août 1669.</s></p>
+<p><s xml:id="m.j5.a1669.m08.s007" corresp="#o.j5.a1669.m08.s007">Ma chère sœur,</s></p>
+<p><s xml:id="m.j5.a1669.m08.s008" corresp="#o.j5.a1669.m08.s008">J'ai eu beaucoup de joie d'apprendre par Monsieur le curé de Saint-Benoît, et par la lettre que vous m'avez écrite, que la communauté de Port-Royal des Champs a jeté les yeux sur vous pour vous élire son abbesse.</s>
+<s xml:id="m.j5.a1669.m08.s009" corresp="#o.j5.a1669.m08.s009">Comme je n'ignore pas les talents que Dieu vous a donnés, je ne puis douter que, moyennant la grâce que je me promets qu'il vous fera de vous les conserver, toutes choses n'aillent très bien en ce lieu sous votre conduite.</s>
+<pb n="49r"/><s xml:id="m.j5.a1669.m08.s010" corresp="#o.j5.a1669.m08.s010">Et puisque vous croyez que mes prières ne vous seront pas inutiles pour l'obtenir, et que vous souhaitez que je lui demande pour vous tous les secours dont vous avez besoin, je vous promets de le faire le plus ardemment et avec le plus d'instance qu'il me sera possible, me promettant aussi que de votre côté vous ne m'oublierez pas lorsque vous serez en sa présence, et que vous me regarderez toujours comme une personne qui est parfaitement,</s></p>
+<p><s xml:id="m.j5.a1669.m08.s011" corresp="#o.j5.a1669.m08.s011">Ma chère sœur,</s></p>
+<p><s xml:id="m.j5.a1669.m08.s012" corresp="#o.j5.a1669.m08.s012">votre bien humble et très affectionné serviteur, Hardouin, archevêque de Paris.</s></p>
+<p><s xml:id="m.j5.a1669.m08.s013" corresp="#o.j5.a1669.m08.s013">Le mardi six, à huit ou neuf heures du matin, Monsieur de Sainte-Marthe donna les sacrements à ma sœur Antoinette de Saint-Joseph, qui était tombée malade le vingt-trois juillet, le jour même de l'élection.</s></p>
+<p><s xml:id="m.j5.a1669.m08.s014" corresp="#o.j5.a1669.m08.s014">Le mercredi sept, elle mourut à onze heures et demie du soir sans que la communauté pût y être, étant passée dans un mouvement qu'elle fit pour se retourner afin de dormir ; et l'on s'y trompa, parce que, comme elle râlait depuis plusieurs jours, surtout dans ses redoublements, on ne prit pas assez garde à l'aggravation qu'il y avait ce soir-là.</s></p>
+<p><s xml:id="m.j5.a1669.m08.s015" corresp="#o.j5.a1669.m08.s015">Le jeudi huit, après none ou après vêpres, car je ne suis pas assurée duquel il s'agit, l'on fit son convoi.</s>
+<s xml:id="m.j5.a1669.m08.s016" corresp="#o.j5.a1669.m08.s016">Ce fut Monsieur de Sacy, ne s'étant point trouvé d'autre ecclésiastique céans à cette heure-là.</s>
+<s xml:id="m.j5.a1669.m08.s017" corresp="#o.j5.a1669.m08.s017">L'on chanta ensuite vêpres et les nocturnes.</s></p>
+<p><s xml:id="m.j5.a1669.m08.s018" corresp="#o.j5.a1669.m08.s018">[Note marginale :] Office pour ma sœur Antoinette de Saint-Joseph.</s></p>
+<p><s xml:id="m.j5.a1669.m08.s019" corresp="#o.j5.a1669.m08.s019">Le vendredi neuf, après prime, l'on chanta laudes des morts, puis la messe et l'enterrement, qui fut fait encore par Monsieur de Sacy.</s></p>
+<p><s xml:id="m.j5.a1669.m08.s020" corresp="#o.j5.a1669.m08.s020">Le mercredi quatorze, ma sœur Jeanne-Julienne reçut les sacrements.</s>
+<s xml:id="m.j5.a1669.m08.s021" corresp="#o.j5.a1669.m08.s021">Elle était tombée malade le jour où ma sœur Antoinette les avait reçus, c'est-à-dire le six du mois.</s></p>
+<p><s xml:id="m.j5.a1669.m08.s022" corresp="#o.j5.a1669.m08.s022">Le vendredi seize, elle mourut à huit heures du soir.</s></p>
+<p><s xml:id="m.j5.a1669.m08.s023" corresp="#o.j5.a1669.m08.s023">[Note marginale :] Office pour ma sœur Jeanne-Julienne.</s></p>
+<p><s xml:id="m.j5.a1669.m08.s024" corresp="#o.j5.a1669.m08.s024">Le samedi dix-sept, après tierce, l'on dit laudes et la messe de requiem sur le corps.</s></p>
+<p><s xml:id="m.j5.a1669.m08.s025" corresp="#o.j5.a1669.m08.s025">Après vêpres, none, vêpres des morts, etc., puis l'enterrement.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1675.m05">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : mai 1675 (fol. 189r–191v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1675.m05">
+<pb n="189r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f379.item"/>
+<fw type="head" place="top-right">1675. May</fw>
+<fw type="folio" place="top-right">189</fw>
+<head><s xml:id="o.j5.a1675.m05.s001"><lb n="1"/>May.</s></head>
+<p><s xml:id="o.j5.a1675.m05.s002"><lb n="2"/>Le Samedy 4.e <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Meaux arriva ceans ayant appris que la Mere Madeleine estoit plus mal.</s>
+<s xml:id="o.j5.a1675.m05.s003">Il entra des le soir pour la voir,</s>
+<s xml:id="o.j5.a1675.m05.s004">Elle le reconnut et luy vit donner sa benediction y ayant des intervales ou elle commencoit a voir un peu.</s></p>
+<p><s xml:id="o.j5.a1675.m05.s005"><lb n="3"/>Le lendemain Dimanche il s'en retourna apres l'avoir veu la Mere deux fois ce jour la.</s></p>
+<p><s xml:id="o.j5.a1675.m05.s006"><lb n="4"/>Le Mardy 7.e Apres Vespres on dit Vespres et les trois Nocturnes des Morts sans chanter pour <choice><abbr>M.e</abbr><expan>Madame</expan></choice> la Duchesse d'Eguillon, <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Sevigné ayant prié que l'on luy fit un service</s></p>
+<p><s xml:id="o.j5.a1675.m05.s007"><lb n="5"/>Le Mecredy 8.e Apres tierces on chanta Laudes la Messe &amp; le <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi></s></p>
+<p><s xml:id="o.j5.a1675.m05.s008"><lb n="6"/>Pendant Laudes un peu devant neuf heures la Mere Madeleine tomba tout a fait en apoplexie.</s>
+<s xml:id="o.j5.a1675.m05.s009">Elle demeura tout d'un coup comme une personne qui etouffoit,</s>
+<s xml:id="o.j5.a1675.m05.s010">Elle fit quelques signes de la main d'abord ne pouvant parler,</s>
+<s xml:id="o.j5.a1675.m05.s011">Mais cela ne dura pas, et il ne luy resta plus de mouvement que quelques convulsions qui parurent dans la main droite qui avoit esté libre jusques la,</s>
+<s xml:id="o.j5.a1675.m05.s012">Apres quoy la paralisie se jetta sur ce costé la comme sur l'autre.</s>
+<s xml:id="o.j5.a1675.m05.s013">Elle estoit dans l'operation d'une medecine,</s>
+<s xml:id="o.j5.a1675.m05.s014">C'est pourquoy <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon ne jugea pas devoir hazarder aucun remede n'y ayant non plus aucune esperance apres une si grande suitte de toutes sortes d'accidens.</s></p>
+<p><s xml:id="o.j5.a1675.m05.s015"><lb n="7"/>Elle passa tout le jour dans cet estat sans qu'il fut possible de luy faire prendre quoy que ce soit.</s>
+<s xml:id="o.j5.a1675.m05.s016">Le Soir apres Complies la <choice><abbr>Com.té</abbr><expan>Communauté</expan></choice> fit les prieres aupres d'elle ne scachant ce qui arriveroit la nuit,</s>
+<s xml:id="o.j5.a1675.m05.s017">En effet il luy prit un redoublement qui la changea tellement que l'on crut d'abord qu'elle alloit passer.</s>
+<s xml:id="o.j5.a1675.m05.s018">On appella les <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> a dix heures,</s>
+<s xml:id="o.j5.a1675.m05.s019">Mais ayant bien tost <add place="above">veu</add> qu'elle dureroit encore la <choice><abbr>Com.té</abbr><expan>Communauté</expan></choice> se retira &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois aussy qui y estoit depuis le
+<pb n="189v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f380.item"/><fw type="head" place="top-right">1675. May.</fw><lb n="1"/>Soir.</s></p>
+<p><s xml:id="o.j5.a1675.m05.s020"><lb n="2"/>Le Jeudy 9.e se passa de mesme sans qu'elle prit aucune n<supplied reason="reliure">ourriture</supplied> et avec de continuelles allarmes croyant souvent qu'elle en<supplied reason="reliure">troit</supplied> en l'agonie.</s>
+<s xml:id="o.j5.a1675.m05.s021"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois y fut encore jusqu'a dix heu<supplied reason="reliure">res</supplied>.</s></p>
+<p><s xml:id="o.j5.a1675.m05.s022"><lb n="3"/>Le Vendredy 10.e on commenca a luy faire prendre quelques <supplied reason="reliure">goutes</supplied> d'eau et de bouillon mais avec tant de peine qu'en tout le <supplied reason="reliure">jour</supplied> elle n'en avalla pas plus de deux petites cueillerées.</s></p>
+<p><s xml:id="o.j5.a1675.m05.s023"><lb n="4"/>Le Soir <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Arnauld, de Sacy et de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe <del rend="strikethrough"><gap reason="illisible"/></del> <add place="above">qui venoie<supplied reason="reliure">nt</supplied></add> d<supplied reason="reliure">e</supplied> tous trois de Paris entrerent pour la voir, Mais elle ne donn<supplied reason="reliure">a au</supplied>cune marque de connoissance.</s>
+<s xml:id="o.j5.a1675.m05.s024"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe qui estoit <supplied reason="reliure">en sur</supplied>plis dit les prieres a quoy assisterent ces deux Messieurs <supplied reason="reliure">et</supplied> la Communauté &amp; puis l'on se retira.</s></p>
+<p><s xml:id="o.j5.a1675.m05.s025"><lb n="5"/>Le Samedy 11.e Elle parut fort affoiblie,</s>
+<s xml:id="o.j5.a1675.m05.s026">Son poulx qui avoit t<supplied reason="reliure">ousjours</supplied> esté bon commenca a diminuer, et son visage qui avoit tou<supplied reason="reliure">jours</supplied> esté assez naturel changea tout a fait.</s>
+<s xml:id="o.j5.a1675.m05.s027">Entre neuf et di<supplied reason="reliure">x heures</supplied> l'oppression qu'elle avoit eue le matin a trois heures recommen<supplied reason="reliure">ca</supplied> fort grande et fit juger que c'estoit la fin.</s>
+<s xml:id="o.j5.a1675.m05.s028">On appella <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> B<supplied reason="reliure">ourgeois</supplied> et la <choice><abbr>Com.té</abbr><expan>Communauté</expan></choice> aussy tost que la Messe fut achevée,</s>
+<s xml:id="o.j5.a1675.m05.s029"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <supplied reason="reliure">Bois</supplied>buisson qui avoit temoigné desirer de la voir y vint aussy.</s>
+<s xml:id="o.j5.a1675.m05.s030">On dit d'abord les Litanies &amp; puis la Passion.</s>
+<s xml:id="o.j5.a1675.m05.s031">Vers onze <supplied reason="reliure">heures</supplied> la <choice><abbr>Com.té</abbr><expan>Communauté</expan></choice> se retira pour aller dire Sexte croyant en avoir le te<supplied reason="reliure">mps</supplied></s>
+<s xml:id="o.j5.a1675.m05.s032">Mais tres peu apres le rasle qu'elle avoit deja eu revint et a<supplied reason="reliure">ug</supplied>menta toujours</s>
+<s xml:id="o.j5.a1675.m05.s033">Ce qui obligea de faire revenir la <choice><abbr>Com.té</abbr><expan>Communauté</expan></choice> au<supplied reason="reliure">ssy tost apres</supplied> Sexte,</s>
+<s xml:id="o.j5.a1675.m05.s034">L'on n'en sortit plus jusqu'a Midy et un quart qu<supplied reason="reliure">'elle</supplied> expira.</s>
+<s xml:id="o.j5.a1675.m05.s035">Elle fut fort longtemps a rendre l'esprit,</s>
+<s xml:id="o.j5.a1675.m05.s036">De sorte q<supplied reason="reliure">u'a</supplied>pres avoir chanté le <choice><abbr>R.</abbr><expan>Repons</expan></choice> <hi rend="underline"><foreign xml:lang="la" rend="underline">Subvenite</foreign></hi>, on le repetta encore une fois auparavant que de dire <hi rend="underline"><foreign xml:lang="la" rend="underline">Requiem</foreign></hi>, parce qu'elle n'estoi<supplied reason="reliure">t</supplied> pas passée comme on l'avoit cru.</s></p>
+<p><s xml:id="o.j5.a1675.m05.s037"><lb n="6"/>Elle demeura le reste du jour et la nuit suivante dans
+<pb n="190r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f381.item"/><fw type="head" place="top-right">1675. May.</fw><fw type="folio" place="top-right">190</fw><lb n="1"/>Chambre a cause du Dimanche et on ne dit rien pour elle ce jour la.</s></p>
+<p><s xml:id="o.j5.a1675.m05.s038"><lb n="2"/>Le Dimanche 12.e On sonna None un quart devant deux heures et Vespres un quart devant trois heures.</s>
+<s xml:id="o.j5.a1675.m05.s039">Apres Vespres et l'Adoration on fit le Convoy ou <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld officia et il y assista dix Ecclesiastiques en surplis, scavoir <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> de Sacy, Bourgeois, de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe Borel, Bureau, Hermant, Constant, de Boisbuisson, le Curé de Magny et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Tillemont qui tenoit le Cierge Paschal.</s></p>
+<p><s xml:id="o.j5.a1675.m05.s040"><lb n="3"/>Apres le Convoy on chanta Vespres et les trois Nocturnes des Morts tout de suite avec tous les <choice><abbr>R.</abbr><expan>Repons</expan></choice></s>
+<s xml:id="o.j5.a1675.m05.s041"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois y officia &amp; dit la derniere lecon, &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe les deux autres du dernier Nocturne</s></p>
+<p><s xml:id="o.j5.a1675.m05.s042"><lb n="4"/>Le Lundy 13.e Apres tierces que l'on sonna a huit heures l'on chanta Laudes des Morts &amp; la Messe et puis l'enterrement.</s>
+<s xml:id="o.j5.a1675.m05.s043">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld qui officia a tout, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois diacre et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Tillemont Sousdiacre.</s>
+<s xml:id="o.j5.a1675.m05.s044">Il y assista le mesme nombre d'Ecclesiastiques qu'au Convoy.</s>
+<s xml:id="o.j5.a1675.m05.s045">Il y eut seulement de plus <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert qui faisoit le douzieme.</s>
+<s xml:id="o.j5.a1675.m05.s046"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bureau porta le Cierge Paschal.</s></p>
+<p><s xml:id="o.j5.a1675.m05.s047"><lb n="5"/>La Mere defunte fut portée au Convoy et a l'enterrement par huit Soeurs du Choeur et enterrée dans le bas costé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Laurent dont on ouvrit la grille pendant la Ceremonie.</s></p>
+<p><s xml:id="o.j5.a1675.m05.s048"><lb n="6"/>Le mesme Jour 13.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy ecrivit une lettre a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Meaux sur cette mort qui m'est tombée entre les mains et dont je mettray icy la copie.</s></p>
+<p><s xml:id="o.j5.a1675.m05.s049"><lb n="7"/>Monseigneur</s></p>
+<p><s xml:id="o.j5.a1675.m05.s050"><lb n="8"/>La perte que vous avez faite en la personne de feue <choice><abbr>Mad.</abbr><expan>Madame</expan></choice> vostre Soeur vous est trop sensible, et elle nous l'est aussy trop a nous mesmes pour nous permettre de ne vous pas temoigner la part
+<pb n="190v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f382.item"/><fw type="head" place="top-right">1675. May.</fw><lb n="1"/>que nous y prenons.</s>
+<s xml:id="o.j5.a1675.m05.s051">Nous devons cette justice Monseigneur, a<supplied reason="reliure">ux</supplied> extremes obligations que nous vous avons, et a celles que nous <supplied reason="reliure">avons</supplied> aussy a elle mesme.</s>
+<s xml:id="o.j5.a1675.m05.s052">Ce n'est pas que je croye <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> que je puiss<supplied reason="reliure">e con</supplied>tribuer quelque chose au soulagement de vostre douleur.</s>
+<s xml:id="o.j5.a1675.m05.s053">Je ne d<supplied reason="reliure">oute</supplied> point <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> que vous ne trouviez vous mesme dans vostre sagess<supplied reason="reliure">e et</supplied> dans vostre pieté un remede a la plaie que la tendresse de vostr<supplied reason="reliure">e coeur</supplied> vous aura faite, et que vostre foy n'essuie bientost les larmes q<supplied reason="reliure">ue la</supplied> nature vous a fait repandre.</s>
+<s xml:id="o.j5.a1675.m05.s054">Vous connoissez trop <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> quel<supplied reason="reliure">le a</supplied> esté la sainteté de la vie et de la mort de celle que vous regrette<supplied reason="reliure">z pour</supplied> n'estre pas plus touché de ce que Dieu a fait de grand en elle q<supplied reason="reliure">ue de</supplied> la peine que cette separation vous a pû causer.</s>
+<s xml:id="o.j5.a1675.m05.s055">On peut dire d<supplied reason="reliure">'elle</supplied> <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> qu'elle est un grand exemple de ces miracles invisibles, <supplied reason="reliure">que</supplied> Dieu fait dans le secret des ames qui sont sans comparaison <supplied reason="reliure">plus</supplied> grands que tous les visibles.</s>
+<s xml:id="o.j5.a1675.m05.s056">Il l'a exposée au milieu de <supplied reason="reliure">la</supplied> tempeste, et il a conservé toujours sa paix au fond de so<supplied reason="reliure">n coeur</supplied>.</s>
+<s xml:id="o.j5.a1675.m05.s057">Il l'a livrée en des mains peu favorables, et il l'a retenue tou<supplied reason="reliure">jours</supplied> dans les siennes.</s>
+<s xml:id="o.j5.a1675.m05.s058">Il a fait voir en elle que la foiblesse app<supplied reason="reliure">arente</supplied> qui est soutenue par l'esprit de Dieu est plus forte que tou<supplied reason="reliure">s les</supplied> hommes <del rend="strikethrough">mesme</del> ensemble; et qu'il n'y a rien de si invincibl<supplied reason="reliure">e</supplied> qu'une ame humble qui ne cherche que Dieu et qui n'espere <supplied reason="reliure">qu'en</supplied> luy seul.</s>
+<s xml:id="o.j5.a1675.m05.s059">Pardonnez moy <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> si j'ose vous representer icy, <supplied reason="reliure">ce que</supplied> je scay que vous voyez beaucoup mieux que <del rend="strikethrough">moy</del> nous.</s>
+<s xml:id="o.j5.a1675.m05.s060">M<supplied reason="reliure">ais je</supplied> ne doute point que vostre bonté n'approuve que ce qui fait vostr<supplied reason="reliure">e</supplied> consolation soit aussi celle des autres; et que nous admirion<supplied reason="reliure">s</supplied> comme vous la conduitte secrete de Dieu sur ceux qu'il a<supplied reason="reliure">ime</supplied> qui fait que plus les ames semblent s'anneantir devant les hom<supplied reason="reliure">mes</supplied> et en elles mesmes plus elles deviennent grandes devant ses y<supplied reason="reliure">eux</supplied>.</s>
+<s xml:id="o.j5.a1675.m05.s061">Je vous suplie de croire <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> qu'encore que cette Maison ne <supplied reason="reliure">voye</supplied> plus exterieurement celle qui vous estoit si unie par
+<pb n="191r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f383.item"/><fw type="head" place="top-right">1675. May.</fw><fw type="folio" place="top-right">191</fw><lb n="1"/>les liens de la nature et de la grace, vous ne luy serez pas neantmoins a l'avenir moins present que vous l'avez toujours esté: parce qu'il faudroit qu'elle s'oubliast elle mesme pour ne pas se souvenir sans cesse que vous luy avez tenu lieu de pere d'amy, de protecteur et de toute chose dans les temps les plus difficiles et qu'elle doit principalement a vos soins et a vostre affection la paix et la tranquilité dont elle jouit.</s>
+<s xml:id="o.j5.a1675.m05.s062">C'est la <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> la mesme disposition en laquelle je me trouve a vostre egard, vous devant pour moy mesme ce que cette Maison vous doit pour elle.</s>
+<s xml:id="o.j5.a1675.m05.s063">Et c'est ce qui me rend non seulement par une obligation de devoir, mais par une inclination toute volontaire, et avec autant de reconnoissance que de respect.</s></p>
+<p><s xml:id="o.j5.a1675.m05.s064"><lb n="2"/>Monseigneur</s></p>
+<p><s xml:id="o.j5.a1675.m05.s065"><lb n="3"/>Ce 13 May 1675. Vostre humble &amp; tres obeissant Serviteur. Sacy</s></p>
+<p><s xml:id="o.j5.a1675.m05.s066"><lb n="4"/>Le Jeudy 16.e Nostre Mere fit professe Mes Soeurs Marie Oportune Marie Albine, et Francoise Catherine.</s>
+<s xml:id="o.j5.a1675.m05.s067">La Ceremonie commenca a huit heures, et apres qu'elle fut achevée on chanta tierces et la Messe du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement a l'ordinaire.</s></p>
+<p><s xml:id="o.j5.a1675.m05.s068"><lb n="5"/>Le Mecredy des Rogations 22.e du Mois L'on avanca Primes d'une demie heure, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de Magny ayant mandé que sa procession seroit icy a six heures parce que l'on devoit sur les neuf heures fondre sa cloche.</s>
+<s xml:id="o.j5.a1675.m05.s069">Comme on les achevoit celle de Montigny arriva <add place="above">ce</add> qui obligea d'aller dire <foreign xml:lang="la" rend="underline">Pretiosa</foreign> au Chapitre.</s>
+<s xml:id="o.j5.a1675.m05.s070">Presque en mesme temps la Paroisse de Magny vint aussi.</s>
+<s xml:id="o.j5.a1675.m05.s071">Apres qu'elle eut achevé de chanter <hi rend="underline"><foreign xml:lang="la" rend="underline">Regina</foreign></hi>, le Curé de Montigny dit sa Messe et s'en retourna en suitte chantant les litanies des Saints.</s>
+<s xml:id="o.j5.a1675.m05.s072"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de Magny fut obligé de differer sa Messe, Ce qui fut cause qu'elle ne fut
+<pb n="191v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f384.item"/><fw type="head" place="top-right">1675. May.</fw><lb n="1"/>point chantée selon la coutume parce qu'il auroit esté trop <supplied reason="reliure">tard</supplied>.</s>
+<s xml:id="o.j5.a1675.m05.s073">Aussy tost qu'elle fut achevée on commenca <hi rend="underline"><foreign xml:lang="la" rend="underline">Exaudi</foreign></hi> pour <supplied reason="reliure">la</supplied> procession pendant laquelle celle de Magny s'en retourna.</s></p>
+<p><s xml:id="o.j5.a1675.m05.s074"><lb n="2"/>Le Lundy 27.e Apres None La paroisse de Poissy que l'on ap<supplied reason="reliure">pelle</supplied> a ce que l'on dit les freres de la Confrairie du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement a<supplied reason="reliure">rrive</supplied>rent dans nostre Eglise par une tres grande pluye.</s>
+<s xml:id="o.j5.a1675.m05.s075">Apres a<supplied reason="reliure">voir</supplied> achevé leur chant ils chanterent <hi rend="underline"><foreign xml:lang="la" rend="underline">Regina</foreign></hi> &amp; puis les Lita<supplied reason="reliure">nies</supplied> en s'en retournant.</s>
+<s xml:id="o.j5.a1675.m05.s076">Ils estoient tous a cheval et n'arrestere<supplied reason="reliure">nt</supplied> point quelque grande que fut la pluye.</s></p>
+<p><s xml:id="o.j5.a1675.m05.s077"><lb n="3"/>Le Mardy 28. Jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Germain patron de l'Eglise de <supplied reason="reliure">Magny</supplied> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé baptisa sa cloche avec grande ceremonie.</s>
+<s xml:id="o.j5.a1675.m05.s078"><supplied reason="reliure">Il estoit</supplied> venu luy mesme quelques jours auparavant prier Nostre M<supplied reason="reliure">ere</supplied> de la vouloir faire tenir en son nom avec tant d'instances q<supplied reason="reliure">u'elle</supplied> ne luy pust refuser apres luy avoir dit toutes les raison<supplied reason="reliure">s qu'elle</supplied> croyoit devoir l'en detourner.</s>
+<s xml:id="o.j5.a1675.m05.s079">Elle envoya donc de sa p<supplied reason="reliure">art</supplied> Madame Hyppolite pour la tenir pour elle et <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> le <gap reason="illisible"/> de Chevreuse qui estoit le parrain y envoya aussy de la s<supplied reason="reliure">ienne</supplied>.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1675.m05">
+<pb n="189r"/>
+<head><s xml:id="m.j5.a1675.m05.s001" corresp="#o.j5.a1675.m05.s001">Mai.</s></head>
+<p><s xml:id="m.j5.a1675.m05.s002" corresp="#o.j5.a1675.m05.s002">Le samedi 4, M. de Meaux arriva céans, ayant appris que la Mère Madeleine allait plus mal.</s>
+<s xml:id="m.j5.a1675.m05.s003" corresp="#o.j5.a1675.m05.s003">Il entra dès le soir pour la voir.</s>
+<s xml:id="m.j5.a1675.m05.s004" corresp="#o.j5.a1675.m05.s004">Elle le reconnut et le vit lui donner sa bénédiction, car elle avait des moments où elle commençait à voir un peu.</s></p>
+<p><s xml:id="m.j5.a1675.m05.s005" corresp="#o.j5.a1675.m05.s005">Le lendemain dimanche, il s'en retourna après avoir vu la Mère deux fois ce jour-là.</s></p>
+<p><s xml:id="m.j5.a1675.m05.s006" corresp="#o.j5.a1675.m05.s006">Le mardi 7, après Vêpres, on dit sans chanter les Vêpres et les trois nocturnes des morts pour Mme la duchesse d'Aiguillon, Mme de Sévigné ayant demandé qu'on lui fît un service.</s></p>
+<p><s xml:id="m.j5.a1675.m05.s007" corresp="#o.j5.a1675.m05.s007">Le mercredi 8, après Tierce, on chanta Laudes, la messe et le Libera.</s></p>
+<p><s xml:id="m.j5.a1675.m05.s008" corresp="#o.j5.a1675.m05.s008">Pendant Laudes, un peu avant neuf heures, la Mère Madeleine tomba tout à fait en apoplexie.</s>
+<s xml:id="m.j5.a1675.m05.s009" corresp="#o.j5.a1675.m05.s009">Elle devint tout d'un coup comme une personne qui étouffe.</s>
+<s xml:id="m.j5.a1675.m05.s010" corresp="#o.j5.a1675.m05.s010">Elle fit d'abord quelques signes de la main, ne pouvant parler.</s>
+<s xml:id="m.j5.a1675.m05.s011" corresp="#o.j5.a1675.m05.s011">Mais cela ne dura pas, et il ne lui resta plus d'autre mouvement que quelques convulsions dans la main droite, qui était restée libre jusque-là.</s>
+<s xml:id="m.j5.a1675.m05.s012" corresp="#o.j5.a1675.m05.s012">Après quoi la paralysie se porta sur ce côté comme sur l'autre.</s>
+<s xml:id="m.j5.a1675.m05.s013" corresp="#o.j5.a1675.m05.s013">Elle était sous l'effet d'une médecine.</s>
+<s xml:id="m.j5.a1675.m05.s014" corresp="#o.j5.a1675.m05.s014">C'est pourquoi M. Hamon ne jugea pas devoir hasarder aucun remède, n'y ayant d'ailleurs plus aucune espérance après une si longue suite d'accidents de toutes sortes.</s></p>
+<p><s xml:id="m.j5.a1675.m05.s015" corresp="#o.j5.a1675.m05.s015">Elle passa toute la journée dans cet état sans qu'il fût possible de lui faire prendre quoi que ce soit.</s>
+<s xml:id="m.j5.a1675.m05.s016" corresp="#o.j5.a1675.m05.s016">Le soir, après Complies, la communauté fit les prières auprès d'elle, ne sachant ce qui arriverait la nuit.</s>
+<s xml:id="m.j5.a1675.m05.s017" corresp="#o.j5.a1675.m05.s017">En effet, il lui vint un redoublement qui la changea tellement qu'on crut d'abord qu'elle allait passer.</s>
+<s xml:id="m.j5.a1675.m05.s018" corresp="#o.j5.a1675.m05.s018">On appela les sœurs à dix heures.</s>
+<pb n="189v"/><s xml:id="m.j5.a1675.m05.s019" corresp="#o.j5.a1675.m05.s019">Mais, voyant bientôt qu'elle durerait encore, la communauté se retira, et M. Bourgeois aussi, qui y était depuis le soir.</s></p>
+<p><s xml:id="m.j5.a1675.m05.s020" corresp="#o.j5.a1675.m05.s020">Le jeudi 9 se passa de même, sans qu'elle prît aucune nourriture, et dans de continuelles alarmes, car on croyait souvent qu'elle entrait en agonie.</s>
+<s xml:id="m.j5.a1675.m05.s021" corresp="#o.j5.a1675.m05.s021">M. Bourgeois y resta encore jusqu'à dix heures.</s></p>
+<p><s xml:id="m.j5.a1675.m05.s022" corresp="#o.j5.a1675.m05.s022">Le vendredi 10, on commença à lui faire prendre quelques gouttes d'eau et de bouillon, mais avec tant de peine que, de toute la journée, elle n'en avala pas plus de deux petites cuillerées.</s></p>
+<p><s xml:id="m.j5.a1675.m05.s023" corresp="#o.j5.a1675.m05.s023">Le soir, MM. Arnauld, de Sacy et de Sainte-Marthe, qui revenaient tous trois de Paris, entrèrent pour la voir ; mais elle ne donna aucune marque de connaissance.</s>
+<s xml:id="m.j5.a1675.m05.s024" corresp="#o.j5.a1675.m05.s024">M. de Sainte-Marthe, en surplis, dit les prières, auxquelles assistèrent ces deux Messieurs et la communauté, puis on se retira.</s></p>
+<p><s xml:id="m.j5.a1675.m05.s025" corresp="#o.j5.a1675.m05.s025">Le samedi 11, elle parut fort affaiblie.</s>
+<s xml:id="m.j5.a1675.m05.s026" corresp="#o.j5.a1675.m05.s026">Son pouls, qui avait toujours été bon, commença à diminuer, et son visage, qui était toujours resté assez naturel, changea tout à fait.</s>
+<s xml:id="m.j5.a1675.m05.s027" corresp="#o.j5.a1675.m05.s027">Entre neuf et dix heures, l'oppression qu'elle avait eue le matin à trois heures reprit très fort et fit juger que c'était la fin.</s>
+<s xml:id="m.j5.a1675.m05.s028" corresp="#o.j5.a1675.m05.s028">On appela M. Bourgeois et la communauté aussitôt la messe achevée.</s>
+<s xml:id="m.j5.a1675.m05.s029" corresp="#o.j5.a1675.m05.s029">M. de Boisbuisson, qui avait témoigné le désir de la voir, vint aussi.</s>
+<s xml:id="m.j5.a1675.m05.s030" corresp="#o.j5.a1675.m05.s030">On dit d'abord les litanies, puis la Passion.</s>
+<s xml:id="m.j5.a1675.m05.s031" corresp="#o.j5.a1675.m05.s031">Vers onze heures, la communauté se retira pour aller dire Sexte, croyant en avoir le temps.</s>
+<s xml:id="m.j5.a1675.m05.s032" corresp="#o.j5.a1675.m05.s032">Mais très peu après, le râle qu'elle avait déjà eu revint et augmenta toujours.</s>
+<s xml:id="m.j5.a1675.m05.s033" corresp="#o.j5.a1675.m05.s033">Ce qui obligea à faire revenir la communauté aussitôt après Sexte.</s>
+<s xml:id="m.j5.a1675.m05.s034" corresp="#o.j5.a1675.m05.s034">On n'en sortit plus jusqu'à midi et quart, où elle expira.</s>
+<s xml:id="m.j5.a1675.m05.s035" corresp="#o.j5.a1675.m05.s035">Elle fut fort longtemps à rendre l'esprit.</s>
+<s xml:id="m.j5.a1675.m05.s036" corresp="#o.j5.a1675.m05.s036">Si bien qu'après avoir chanté le répons Subvenite, on le répéta encore une fois avant de dire Requiem, parce qu'elle n'était pas passée comme on l'avait cru.</s></p>
+<p><pb n="190r"/><s xml:id="m.j5.a1675.m05.s037" corresp="#o.j5.a1675.m05.s037">Elle demeura le reste du jour et la nuit suivante dans sa chambre à cause du dimanche, et l'on ne dit rien pour elle ce jour-là.</s></p>
+<p><s xml:id="m.j5.a1675.m05.s038" corresp="#o.j5.a1675.m05.s038">Le dimanche 12, on sonna None un quart d'heure avant deux heures, et Vêpres un quart d'heure avant trois heures.</s>
+<s xml:id="m.j5.a1675.m05.s039" corresp="#o.j5.a1675.m05.s039">Après Vêpres et l'adoration, on fit le convoi, où M. Arnauld officia et auquel assistèrent dix ecclésiastiques en surplis, à savoir MM. de Sacy, Bourgeois, de Sainte-Marthe, Borel, Bureau, Hermant, Constant, de Boisbuisson, le curé de Magny et M. de Tillemont, qui tenait le cierge pascal.</s></p>
+<p><s xml:id="m.j5.a1675.m05.s040" corresp="#o.j5.a1675.m05.s040">Après le convoi, on chanta tout de suite les Vêpres et les trois nocturnes des morts, avec tous les répons.</s>
+<s xml:id="m.j5.a1675.m05.s041" corresp="#o.j5.a1675.m05.s041">M. Bourgeois y officia et dit la dernière leçon, et M. de Sacy et M. de Sainte-Marthe les deux autres du dernier nocturne.</s></p>
+<p><s xml:id="m.j5.a1675.m05.s042" corresp="#o.j5.a1675.m05.s042">Le lundi 13, après Tierce, que l'on sonna à huit heures, on chanta les Laudes des morts et la messe, puis l'enterrement.</s>
+<s xml:id="m.j5.a1675.m05.s043" corresp="#o.j5.a1675.m05.s043">Ce fut M. Arnauld qui officia en tout, M. Bourgeois étant diacre et M. de Tillemont sous-diacre.</s>
+<s xml:id="m.j5.a1675.m05.s044" corresp="#o.j5.a1675.m05.s044">Le même nombre d'ecclésiastiques qu'au convoi y assista.</s>
+<s xml:id="m.j5.a1675.m05.s045" corresp="#o.j5.a1675.m05.s045">Il y eut seulement en plus M. le curé de Saint-Lambert, qui faisait le douzième.</s>
+<s xml:id="m.j5.a1675.m05.s046" corresp="#o.j5.a1675.m05.s046">M. Bureau porta le cierge pascal.</s></p>
+<p><s xml:id="m.j5.a1675.m05.s047" corresp="#o.j5.a1675.m05.s047">La Mère défunte fut portée au convoi et à l'enterrement par huit sœurs du chœur, et enterrée dans le bas-côté de Saint-Laurent, dont on ouvrit la grille pendant la cérémonie.</s></p>
+<p><s xml:id="m.j5.a1675.m05.s048" corresp="#o.j5.a1675.m05.s048">Le même jour, 13, M. de Sacy écrivit à M. de Meaux sur cette mort une lettre qui m'est tombée entre les mains et dont je mettrai ici la copie.</s></p>
+<p><s xml:id="m.j5.a1675.m05.s049" corresp="#o.j5.a1675.m05.s049">« Monseigneur,</s></p>
+<p><pb n="190v"/><s xml:id="m.j5.a1675.m05.s050" corresp="#o.j5.a1675.m05.s050">La perte que vous avez faite en la personne de feue Madame votre sœur vous est trop sensible, et elle nous l'est aussi trop à nous-mêmes, pour nous permettre de ne pas vous témoigner la part que nous y prenons.</s>
+<s xml:id="m.j5.a1675.m05.s051" corresp="#o.j5.a1675.m05.s051">Nous devons cette justice, Monseigneur, aux extrêmes obligations que nous vous avons, et à celles que nous lui avons aussi à elle-même.</s>
+<s xml:id="m.j5.a1675.m05.s052" corresp="#o.j5.a1675.m05.s052">Ce n'est pas que je croie, Monseigneur, pouvoir contribuer en quelque chose au soulagement de votre douleur.</s>
+<s xml:id="m.j5.a1675.m05.s053" corresp="#o.j5.a1675.m05.s053">Je ne doute point, Monseigneur, que vous ne trouviez vous-même dans votre sagesse et dans votre piété un remède à la plaie que la tendresse de votre cœur vous aura faite, et que votre foi n'essuie bientôt les larmes que la nature vous a fait répandre.</s>
+<s xml:id="m.j5.a1675.m05.s054" corresp="#o.j5.a1675.m05.s054">Vous connaissez trop, Monseigneur, quelle a été la sainteté de la vie et de la mort de celle que vous regrettez pour n'être pas plus touché de ce que Dieu a fait de grand en elle que de la peine que cette séparation a pu vous causer.</s>
+<s xml:id="m.j5.a1675.m05.s055" corresp="#o.j5.a1675.m05.s055">On peut dire d'elle, Monseigneur, qu'elle est un grand exemple de ces miracles invisibles que Dieu fait dans le secret des âmes, et qui sont sans comparaison plus grands que tous les miracles visibles.</s>
+<s xml:id="m.j5.a1675.m05.s056" corresp="#o.j5.a1675.m05.s056">Il l'a exposée au milieu de la tempête, et il a toujours conservé sa paix au fond de son cœur.</s>
+<s xml:id="m.j5.a1675.m05.s057" corresp="#o.j5.a1675.m05.s057">Il l'a livrée en des mains peu favorables, et il l'a toujours retenue dans les siennes.</s>
+<s xml:id="m.j5.a1675.m05.s058" corresp="#o.j5.a1675.m05.s058">Il a fait voir en elle que la faiblesse apparente, quand elle est soutenue par l'esprit de Dieu, est plus forte que tous les hommes ensemble, et qu'il n'y a rien de si invincible qu'une âme humble qui ne cherche que Dieu et n'espère qu'en lui seul.</s>
+<s xml:id="m.j5.a1675.m05.s059" corresp="#o.j5.a1675.m05.s059">Pardonnez-moi, Monseigneur, si j'ose vous représenter ici ce que je sais que vous voyez beaucoup mieux que nous.</s>
+<s xml:id="m.j5.a1675.m05.s060" corresp="#o.j5.a1675.m05.s060">Mais je ne doute point que votre bonté n'approuve que ce qui fait votre consolation soit aussi celle des autres, et que nous admirions comme vous la conduite secrète de Dieu sur ceux qu'il aime, qui fait que plus les âmes semblent s'anéantir devant les hommes et en elles-mêmes, plus elles deviennent grandes devant ses yeux.</s>
+<pb n="191r"/><s xml:id="m.j5.a1675.m05.s061" corresp="#o.j5.a1675.m05.s061">Je vous supplie de croire, Monseigneur, qu'encore que cette maison ne voie plus extérieurement celle qui vous était si unie par les liens de la nature et de la grâce, vous ne lui serez pourtant pas à l'avenir moins présent que vous l'avez toujours été, parce qu'il faudrait qu'elle s'oubliât elle-même pour ne pas se souvenir sans cesse que vous lui avez tenu lieu de père, d'ami, de protecteur et de toutes choses dans les temps les plus difficiles, et qu'elle doit principalement à vos soins et à votre affection la paix et la tranquillité dont elle jouit.</s>
+<s xml:id="m.j5.a1675.m05.s062" corresp="#o.j5.a1675.m05.s062">C'est là, Monseigneur, la disposition même où je me trouve à votre égard, vous devant pour moi-même ce que cette maison vous doit pour elle.</s>
+<s xml:id="m.j5.a1675.m05.s063" corresp="#o.j5.a1675.m05.s063">Et c'est ce qui me rend, non seulement par obligation de devoir, mais par une inclination toute volontaire, et avec autant de reconnaissance que de respect,</s></p>
+<p><s xml:id="m.j5.a1675.m05.s064" corresp="#o.j5.a1675.m05.s064">Monseigneur,</s></p>
+<p><s xml:id="m.j5.a1675.m05.s065" corresp="#o.j5.a1675.m05.s065">ce 13 mai 1675, votre humble et très obéissant serviteur. Sacy. »</s></p>
+<p><s xml:id="m.j5.a1675.m05.s066" corresp="#o.j5.a1675.m05.s066">Le jeudi 16, notre Mère fit professes mes sœurs Marie-Opportune, Marie-Albine et Françoise-Catherine.</s>
+<s xml:id="m.j5.a1675.m05.s067" corresp="#o.j5.a1675.m05.s067">La cérémonie commença à huit heures, et quand elle fut achevée, on chanta Tierce et la messe du saint sacrement comme d'ordinaire.</s></p>
+<p><s xml:id="m.j5.a1675.m05.s068" corresp="#o.j5.a1675.m05.s068">Le mercredi des Rogations, 22 du mois, on avança Prime d'une demi-heure, M. le curé de Magny ayant mandé que sa procession serait ici à six heures, parce qu'on devait vers neuf heures fondre sa cloche.</s>
+<s xml:id="m.j5.a1675.m05.s069" corresp="#o.j5.a1675.m05.s069">Comme on l'achevait, celle de Montigny arriva, ce qui obligea à aller dire le Pretiosa au chapitre.</s>
+<s xml:id="m.j5.a1675.m05.s070" corresp="#o.j5.a1675.m05.s070">Presque en même temps, la paroisse de Magny vint aussi.</s>
+<s xml:id="m.j5.a1675.m05.s071" corresp="#o.j5.a1675.m05.s071">Après qu'elle eut fini de chanter le Regina, le curé de Montigny dit sa messe et s'en retourna ensuite en chantant les litanies des saints.</s>
+<pb n="191v"/><s xml:id="m.j5.a1675.m05.s072" corresp="#o.j5.a1675.m05.s072">M. le curé de Magny fut obligé de différer sa messe, ce qui fit qu'elle ne fut pas chantée selon la coutume, parce qu'il aurait été trop tard.</s>
+<s xml:id="m.j5.a1675.m05.s073" corresp="#o.j5.a1675.m05.s073">Aussitôt qu'elle fut achevée, on commença l'Exaudi pour la procession, pendant laquelle celle de Magny s'en retourna.</s></p>
+<p><s xml:id="m.j5.a1675.m05.s074" corresp="#o.j5.a1675.m05.s074">Le lundi 27, après None, la paroisse de Poissy, que l'on appelle, dit-on, les frères de la confrérie du Saint-Sacrement, arriva dans notre église par une très grosse pluie.</s>
+<s xml:id="m.j5.a1675.m05.s075" corresp="#o.j5.a1675.m05.s075">Après avoir achevé leur chant, ils chantèrent le Regina, puis les litanies en s'en retournant.</s>
+<s xml:id="m.j5.a1675.m05.s076" corresp="#o.j5.a1675.m05.s076">Ils étaient tous à cheval et ne s'arrêtèrent point, quelque forte que fût la pluie.</s></p>
+<p><s xml:id="m.j5.a1675.m05.s077" corresp="#o.j5.a1675.m05.s077">Le mardi 28, jour de saint Germain, patron de l'église de Magny, M. le curé baptisa sa cloche avec grande cérémonie.</s>
+<s xml:id="m.j5.a1675.m05.s078" corresp="#o.j5.a1675.m05.s078">Il était venu lui-même quelques jours auparavant prier notre Mère de bien vouloir la faire tenir en son nom, avec tant d'instances qu'elle ne put le lui refuser, après lui avoir dit toutes les raisons qu'elle croyait devoir l'en détourner.</s>
+<s xml:id="m.j5.a1675.m05.s079" corresp="#o.j5.a1675.m05.s079">Elle envoya donc de sa part Madame Hippolyte pour la tenir en son nom, et M. le [...] de Chevreuse, qui était le parrain, y envoya aussi quelqu'un de la sienne.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

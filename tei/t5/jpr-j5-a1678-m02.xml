@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1678.m02">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : février 1678 (fol. 235r–235r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1678.m02">
+<pb n="235r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f471.item"/>
+<fw type="head" place="top-right">1678. Feurier. Mars.</fw>
+<fw type="folio" place="top-right">235</fw>
+<head><s xml:id="o.j5.a1678.m02.s001"><lb n="1"/>Feurier.</s></head>
+<p><s xml:id="o.j5.a1678.m02.s002"><lb n="2"/>Le Lundy 14.e Nostre Mere parla a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Bertrand au <choice><abbr>Chap.</abbr><expan>Chapitre</expan></choice> selon la coutume d'y faire venir les Nouices pendant leur Nouiciat.</s></p>
+<p><s xml:id="o.j5.a1678.m02.s003"><lb n="3"/>Le Mecredy 16.e Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Darie fut aussy au Chapitre pour le mesme sujet.</s></p>
+<p><s xml:id="o.j5.a1678.m02.s004"><lb n="4"/>Le Lundy 28.e Ce fut Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marie Geneuieue.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1678.m02">
+<pb n="235r"/>
+<head><s xml:id="m.j5.a1678.m02.s001" corresp="#o.j5.a1678.m02.s001">FÉVRIER</s></head>
+<p><s xml:id="m.j5.a1678.m02.s002" corresp="#o.j5.a1678.m02.s002">Le lundi 14, notre Mère parla au chapitre à ma sœur Bertrand, selon la coutume d'y faire venir les novices pendant leur noviciat.</s></p>
+<p><s xml:id="m.j5.a1678.m02.s003" corresp="#o.j5.a1678.m02.s003">Le mercredi 16, ma sœur Darie vint aussi au chapitre pour le même sujet.</s></p>
+<p><s xml:id="m.j5.a1678.m02.s004" corresp="#o.j5.a1678.m02.s004">Le lundi 28, ce fut ma sœur Marie-Geneviève.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1688.m04">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : avril 1688 : trentain de M. Thiboust ; bout de l'an de M. Charles ; semaine sainte et Pâques ; procession de Saint-Lambert (fol. 275v–276r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1688.m04">
+<pb n="275v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f594.item"/>
+<fw type="head" place="top-right">1688. Auril</fw>
+<head><s xml:id="o.j6.a1688.m04.s001"><lb n="1"/><del rend="strikethrough">Le</del> Auril</s></head>
+<p><s xml:id="o.j6.a1688.m04.s002"><lb n="2"/>Le Vendredy 2.d Apres Vespres l'on dit Vespres et vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts <add place="above">sans chanter</add> pour le trentin de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thiboust decedé le 3.e de Mars</s></p>
+<p><s xml:id="o.j6.a1688.m04.s003"><lb n="3"/>Le <del rend="strikethrough">Mardy</del> <add place="above">Samedy</add> 3.e Apres tierces l'on chanta Laudes &amp; la Messe &amp; le <foreign xml:lang="la" rend="underline">Libera</foreign> en suite.</s>
+<s xml:id="o.j6.a1688.m04.s004">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marignier qui la chanta <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson Diacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace étant a Paris.</s>
+<s xml:id="o.j6.a1688.m04.s005">Il n'y eut point d'autres Ecclesiastiques</s></p>
+<p><s xml:id="o.j6.a1688.m04.s006"><lb n="4"/>Le Mardy <add place="above">de la Passion</add> 6. Apres Vespres l'on dit Vespres et vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts pour le bout de l'an de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Charles decedé le même jour l'année passée</s></p>
+<p><s xml:id="o.j6.a1688.m04.s007"><lb n="5"/>Le Mecredy 7.e apres tierces l'on chanta Laudes &amp; la Messe &amp; le <foreign xml:lang="la" rend="underline">Libera</foreign> en suite sur la sepulture</s>
+<s xml:id="o.j6.a1688.m04.s008">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace qui la dit le Curé de Montig<supplied reason="reliure">ny</supplied> Diacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson soudiacre.</s>
+<s xml:id="o.j6.a1688.m04.s009"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de Magny &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Girard y assisterent.</s></p>
+<p><s xml:id="o.j6.a1688.m04.s010"><lb n="6"/>Le Dimanche 11.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marignier officia <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace se trouuant mal <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson chanta la Passion.</s>
+<s xml:id="o.j6.a1688.m04.s011">Nous n'allasmes point au Cimetiere la pluye ayant commencé aussi tost que l'on decendit au Cloitre</s></p>
+<p><s xml:id="o.j6.a1688.m04.s012"><lb n="7"/>Le Jeudy Saint 15. Ce fut encore <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marignier qui officia le matin &amp; l'apresdinée</s></p>
+<p><s xml:id="o.j6.a1688.m04.s013"><lb n="8"/>Le Vendredy <choice><abbr>S.t</abbr><expan>Saint</expan></choice> 16.e Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace</s>
+<s xml:id="o.j6.a1688.m04.s014"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson chanta la Passion</s>
+<s xml:id="o.j6.a1688.m04.s015">Les <choice><abbr>Ecclesiastiq.</abbr><expan>Ecclesiastiques</expan></choice> chanterent les reproches &amp; les Agios.</s>
+<s xml:id="o.j6.a1688.m04.s016">Il y auoit <add place="margin">tous ceux de la Maison et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Noir seulement de plus</add>.</s></p>
+<p><s xml:id="o.j6.a1688.m04.s017"><lb n="9"/>Le Samedy <choice><abbr>S.t</abbr><expan>Saint</expan></choice> 17. <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marignier officia.</s>
+<s xml:id="o.j6.a1688.m04.s018"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson Diacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Noir Soudiacre</s></p>
+<p><s xml:id="o.j6.a1688.m04.s019"><lb n="10"/>Le Jour de Pasques 18.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace officia</s></p>
+<p><s xml:id="o.j6.a1688.m04.s020"><lb n="11"/><note place="margin">Le jour de Pasques pendant Vespres et a l'heure du Graduel l'on sonna quatre coups a la cloche des exercices sans que l'on trouua personne dessous</note></s></p>
+<p><s xml:id="o.j6.a1688.m04.s021"><lb n="12"/>Le Lundy de Pasques 19.e La Procession de <choice><abbr>S.</abbr><expan>Saint</expan></choice>
+<pb n="276r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f595.item"/><fw type="head" place="top-right">1688. Auril May</fw><fw type="folio" place="top-right">276</fw><lb n="1"/>Lambert arriua vers deux heures et <del rend="strikethrough">demie</del> trois quart Chantant le <choice><abbr>R.</abbr><expan>Repons</expan></choice> <foreign xml:lang="la" rend="underline">Felix namque</foreign> auec le verset et l'oraison ensuite,</s>
+<s xml:id="o.j6.a1688.m04.s022">Puis le <choice><abbr>R.</abbr><expan>Repons</expan></choice> du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement <foreign xml:lang="la" rend="underline">Vnus panis</foreign>, auec le verset &amp; l'oraison.</s>
+<s xml:id="o.j6.a1688.m04.s023">Apres quoy <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé entra dans le Sanctuaire &amp; commença Vespres que la Paroisse continua tout du long, &amp; puis il commença les litanies de la Vierge pour s'en retourner</s>
+<s xml:id="o.j6.a1688.m04.s024">Il étoit pres des 3. quarts de trois heures</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1688.m04">
+<pb n="275v"/>
+<head><s xml:id="m.j6.a1688.m04.s001" corresp="#o.j6.a1688.m04.s001">Avril.</s></head>
+<p><s xml:id="m.j6.a1688.m04.s002" corresp="#o.j6.a1688.m04.s002">Le vendredi 2, après vêpres, on dit les vêpres et un nocturne des morts sans chanter pour le trentain de M. Thiboust, décédé le 3 mars.</s></p>
+<p><s xml:id="m.j6.a1688.m04.s003" corresp="#o.j6.a1688.m04.s003">Le samedi 3, après tierce, on chanta laudes et la messe, et le Libera ensuite.</s>
+<s xml:id="m.j6.a1688.m04.s004" corresp="#o.j6.a1688.m04.s004">Ce fut M. Marignier qui la chanta, M. Sanson diacre, M. Eustace étant à Paris.</s>
+<s xml:id="m.j6.a1688.m04.s005" corresp="#o.j6.a1688.m04.s005">Il n'y eut point d'autres ecclésiastiques.</s></p>
+<p><s xml:id="m.j6.a1688.m04.s006" corresp="#o.j6.a1688.m04.s006">Le mardi de la Passion, 6, après vêpres, on dit les vêpres et un nocturne des morts pour le bout de l'an de M. Charles, décédé le même jour l'année passée.</s></p>
+<p><s xml:id="m.j6.a1688.m04.s007" corresp="#o.j6.a1688.m04.s007">Le mercredi 7, après tierce, on chanta laudes et la messe, et le Libera ensuite sur la sépulture.</s>
+<s xml:id="m.j6.a1688.m04.s008" corresp="#o.j6.a1688.m04.s008">Ce fut M. Eustace qui la dit, le curé de Montigny diacre et M. Sanson sous-diacre.</s>
+<s xml:id="m.j6.a1688.m04.s009" corresp="#o.j6.a1688.m04.s009">M. le curé de Magny et M. Girard y assistèrent.</s></p>
+<p><s xml:id="m.j6.a1688.m04.s010" corresp="#o.j6.a1688.m04.s010">Le dimanche 11, M. Marignier officia, M. Eustace se trouvant mal ; M. Sanson chanta la Passion.</s>
+<s xml:id="m.j6.a1688.m04.s011" corresp="#o.j6.a1688.m04.s011">Nous n'allâmes point au cimetière, la pluie ayant commencé aussitôt qu'on descendit au cloître.</s></p>
+<p><s xml:id="m.j6.a1688.m04.s012" corresp="#o.j6.a1688.m04.s012">Le jeudi saint 15, ce fut encore M. Marignier qui officia le matin et l'après-dînée.</s></p>
+<p><s xml:id="m.j6.a1688.m04.s013" corresp="#o.j6.a1688.m04.s013">Le vendredi saint 16, ce fut M. Eustace.</s>
+<s xml:id="m.j6.a1688.m04.s014" corresp="#o.j6.a1688.m04.s014">M. Sanson chanta la Passion.</s>
+<s xml:id="m.j6.a1688.m04.s015" corresp="#o.j6.a1688.m04.s015">Les ecclésiastiques chantèrent les reproches et les Agios.</s>
+<s xml:id="m.j6.a1688.m04.s016" corresp="#o.j6.a1688.m04.s016">Il y avait tous ceux de la maison, et M. Le Noir seulement en plus.</s></p>
+<p><s xml:id="m.j6.a1688.m04.s017" corresp="#o.j6.a1688.m04.s017">Le samedi saint 17, M. Marignier officia.</s>
+<s xml:id="m.j6.a1688.m04.s018" corresp="#o.j6.a1688.m04.s018">M. Sanson diacre et M. Le Noir sous-diacre.</s></p>
+<p><s xml:id="m.j6.a1688.m04.s019" corresp="#o.j6.a1688.m04.s019">Le jour de Pâques, 18, M. Eustace officia.</s></p>
+<p><s xml:id="m.j6.a1688.m04.s020" corresp="#o.j6.a1688.m04.s020">[En note : Le jour de Pâques, pendant vêpres, à l'heure du graduel, on sonna quatre coups à la cloche des exercices sans qu'on trouvât personne dessous.]</s></p>
+<p><pb n="276r"/><s xml:id="m.j6.a1688.m04.s021" corresp="#o.j6.a1688.m04.s021">Le lundi de Pâques, 19, la procession de Saint-Lambert arriva vers trois heures moins le quart, chantant le répons Felix namque, avec le verset et l'oraison ensuite.</s>
+<s xml:id="m.j6.a1688.m04.s022" corresp="#o.j6.a1688.m04.s022">Puis le répons du Saint-Sacrement Unus panis, avec le verset et l'oraison.</s>
+<s xml:id="m.j6.a1688.m04.s023" corresp="#o.j6.a1688.m04.s023">Après quoi M. le curé entra dans le sanctuaire et commença vêpres, que la paroisse continua tout du long, puis il commença les litanies de la Vierge pour s'en retourner.</s>
+<s xml:id="m.j6.a1688.m04.s024" corresp="#o.j6.a1688.m04.s024">Il était près de trois heures moins le quart.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

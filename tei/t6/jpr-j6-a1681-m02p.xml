@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1681.m02p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : février 1681 : deux lettres de M. Le Moine (fol. 115bisr–115quaterv)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1681.m02p">
+<pb n="115bisr" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f265.item"/>
+<p><s xml:id="o.j6.a1681.m02p.s001"><lb n="1"/>Je vous escris de <choice><abbr>S.</abbr><expan>Saint</expan></choice> germain, Monsieur ou j'ay esté mandé par M. de Chasteauneuf, et interrogé sur la somme que vous scauez tres fortement.</s>
+<s xml:id="o.j6.a1681.m02p.s002">Je luy ay declaré qu'estant a Paris il y a vn an et demy j'escriuis a vn de mes amis eloigné qu'on m'auoit dit que les pauures de Pamiers souffroient beaucoup et que le seminaire estoit sur le point de cesser:</s>
+<s xml:id="o.j6.a1681.m02p.s003">que je luy escriuis cela par forme de nouuelle sans aucun dessein:</s>
+<s xml:id="o.j6.a1681.m02p.s004">que cet amy me pria ensuitte, si j'auois habitude auec M. de Pamiers, de m'informer de ses necessités et de scauoir ce qui seroit necessaire pour y remedier,</s>
+<s xml:id="o.j6.a1681.m02p.s005">que sur la reponse de M. de <choice><abbr>P.</abbr><expan>Pamiers</expan></choice> cet amy m'auoit fait toucher a paris 6000.<choice><abbr>tt</abbr><expan>liures</expan></choice> pour luy enuoyer, et que je les luy auois enuoyés sous l'addresse du <choice><abbr>S.r</abbr><expan>Sieur</expan></choice> <unclear>Peignier</unclear>:</s>
+<s xml:id="o.j6.a1681.m02p.s006">que cet amy n'auoit aucun commerce auec M. de <choice><abbr>P.</abbr><expan>Pamiers</expan></choice></s>
+<s xml:id="o.j6.a1681.m02p.s007">Il n'a pas esté content de tout cela et m'a pressé durant vne demie heure de luy dire le nom de cet amy, jusqu'a faire expedier vn ordre de m'enuoyer a la Bastille sur mon refus.</s>
+<s xml:id="o.j6.a1681.m02p.s008">enfin il m'a dit que j'agissois mal pour moy et pour cet amy de ne point vouloir le nommer, qu'il le scauoit d'ailleurs, et qu'il vouloit le scauoir par moy, qu'il me donnoit sa parole qu'il ne luy en arriueroit aucun mal non plus qu'a moy, si je le declarois.</s>
+<s xml:id="o.j6.a1681.m02p.s009">Sur cela je luy ay dit que ce <add place="above">qui</add> m'obligeoit au secret estoit la crainte de nuire a celuy qui a fait vne bonne oeuure et que puis qu'il m'assuroit qu'il ne luy en arriueroit aucun mal, j'obeissois a l'ordre du Roy qu'il me signifioit, de luy declarer cette personne, et je la luy ay nommé.</s>
+<s xml:id="o.j6.a1681.m02p.s010">il a trouué cela tres bon et a continué de m'assurer qu'il ne luy en arriueroit point de mal.</s>
+<s xml:id="o.j6.a1681.m02p.s011">vn de ses gens m'a dit ensuitte qu'il auoit esté
+<pb n="115bisv" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f266.item"/><lb n="1"/>satisfait de moy, et qu'il feroit entendre au Roy, qu'il n'y auoit point en <unclear>tout</unclear> cela de caballe:</s>
+<s xml:id="o.j6.a1681.m02p.s012">mais qu'on manderoit cette personne exprés pour l'interroger sur le fait.</s>
+<s xml:id="o.j6.a1681.m02p.s013">il faudra qu'il reponde conformement a ce que j'ay dit. et j'espere qu'il n'en arriuera autre chose.</s>
+<s xml:id="o.j6.a1681.m02p.s014">Je n'ay rien dit dauantage que ce que j'escris, sinon que cet amy m'auoit connu dans vn voyage que je fis a <choice><abbr>S.</abbr><expan>Saint</expan></choice> Cyran ou je demeuray 5. ou 6. jours en venant de Languedoc.</s>
+<s xml:id="o.j6.a1681.m02p.s015">il ne faut point qu'il dise que <unclear>cela</unclear> est venu a sa connoissance, mais plustost que je ne luy en ay rien escrit.</s>
+<s xml:id="o.j6.a1681.m02p.s016">et c'est pourquoy je vous l'escris a vous, Monsieur.</s>
+<s xml:id="o.j6.a1681.m02p.s017">mais ne differez pas vn moment de le luy faire scauoir.</s>
+<s xml:id="o.j6.a1681.m02p.s018">vous entendez bien que c'est vostre hoste.</s></p>
+<p><s xml:id="o.j6.a1681.m02p.s019"><lb n="2"/>M. de Chasteauneuf m'a ordonné de demeurer icy jusqu'a demain, afin de le retourner voir sur les neuf heures et de receuoir aussi les ordres de M. l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> qui doit venir icy.</s>
+<s xml:id="o.j6.a1681.m02p.s020">Je m'assure de retourner ensuitte au Logis.</s>
+<s xml:id="o.j6.a1681.m02p.s021">Car apparemment M. l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> ne trouuera rien a redire a ma conduitte dans cette affaire, et reconnoistra que tout y a esté bien sincere et eloigné de l'esprit de cabale.</s>
+<s xml:id="o.j6.a1681.m02p.s022">au moins M. de Chasteauneuf m'a desja paru en estre persuadé.</s>
+<s xml:id="o.j6.a1681.m02p.s023">Je souhaitterois qu'on pust demain des le matin enuoyer cette lettre a <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> pour leur apprendre de mes nouuelles, en cas que je fusse arresté icy plus long temps que je ne pense.</s>
+<s xml:id="o.j6.a1681.m02p.s024">Je vous prie d'y enuoyer vn exprés, et que cette affaire demeure de vostre part dans le plus grand silence qu'il sera possible.</s>
+<pb n="115terr" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f267.item"/><fw type="head" place="top-right">Ce 17. feurier</fw></p>
+<p><s xml:id="o.j6.a1681.m02p.s025"><lb n="1"/>Ma Reuerende Mere</s></p>
+<p><s xml:id="o.j6.a1681.m02p.s026"><lb n="2"/><supplied reason="reliure">C</supplied>ette Lettre est pour vous dire adieu et a toute la Communauté de nos cheres Soeurs.</s>
+<s xml:id="o.j6.a1681.m02p.s027">Je le dis aussi a Mademoiselle de Vertus et a tous nos amis.</s>
+<s xml:id="o.j6.a1681.m02p.s028">Car M. l'Arch<supplied reason="reliure">eu</supplied>esque m'a ordonné de me retirer dans mon diocese et ne <supplied reason="reliure">m'</supplied>a pas mesme permis de retourner a <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice> pour ramasser <supplied reason="reliure">m</supplied>es hardes.</s>
+<s xml:id="o.j6.a1681.m02p.s029">il ne m'a donné que huit iours pour demeu<supplied reason="reliure">re</supplied>r a Paris.</s>
+<s xml:id="o.j6.a1681.m02p.s030">Je luy ay representé que j'estois sorty de <supplied reason="reliure">m</supplied>on diocese pour euiter les engagemens aux emplois eccle<supplied reason="reliure">si</supplied>astiques et que je le suppliois de trouuer bon que je me <supplied reason="reliure">re</supplied>tirasse en quelque lieu de retraitte la ou je le pourrois <unclear><supplied reason="reliure">ad</supplied>onner</unclear>,</s>
+<s xml:id="o.j6.a1681.m02p.s031">il n'a pas tout a fait reietté cela, mais il a exclus <supplied reason="reliure">l</supplied>e diocese de Paris, parceque le Roy ne l'agreoit pas.</s>
+<s xml:id="o.j6.a1681.m02p.s032">il <supplied reason="reliure">m'a</supplied> confirmé de nouueau qu'on ne poursuiuroit pas plus <supplied reason="reliure">l</supplied>oin l'affaire de la somme enuoyée a Pamiers.</s>
+<s xml:id="o.j6.a1681.m02p.s033">Je vous <unclear><supplied reason="reliure">d</supplied>is</unclear> le coeur serré et les larmes aux yeux d'estre separé <supplied reason="reliure">d'</supplied>vn lieu qui estoit mon paradis terrestre.</s>
+<s xml:id="o.j6.a1681.m02p.s034">Je m'en regarde <supplied reason="reliure">ex</supplied>clus pour mes pechés, comme Adam le fut de celuy ou <supplied reason="reliure">il</supplied> estoit.</s>
+<s xml:id="o.j6.a1681.m02p.s035">et je compare aussi mes regrets aux siens, qui ont <supplied reason="reliure">es</supplied>té les plus grands qui ayent jamais esté, parce que ja<supplied reason="reliure">m</supplied>ais homme n'a fait de plus grande perte dans ce monde.</s>
+<s xml:id="o.j6.a1681.m02p.s036"><supplied reason="reliure">J</supplied>e ne prens encore aucune resolution pour ma retraitte.</s>
+<s xml:id="o.j6.a1681.m02p.s037">Car je <supplied reason="reliure">n</supplied>e scay quelle prendre, et je ne suis pas mesme en estat de <supplied reason="reliure">m</supplied>e determiner a rien dans l'excés de la douleur que je sens.</s>
+<s xml:id="o.j6.a1681.m02p.s038"><supplied reason="reliure">J</supplied>e ne puis rien adiouter dauantage, sinon que je suis <supplied reason="reliure">a</supplied>uec autant de respect que douleur, Ma Reuerende Mere, Tout a vous en <choice><abbr>N.S.</abbr><expan>Nostre Seigneur</expan></choice></s>
+<pb n="115terv" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f268.item"/><pb n="115quaterr" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f269.item"/><pb n="115quaterv" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f270.item"/></p>
+<p><s xml:id="o.j6.a1681.m02p.s039"><lb n="1"/>A la Reuerende Mere La Reuerende Mere Abbesse</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1681.m02p">
+<pb n="115bisr"/>
+<p><s xml:id="m.j6.a1681.m02p.s001" corresp="#o.j6.a1681.m02p.s001">Je vous écris de Saint-Germain, Monsieur, où j'ai été mandé par M. de Châteauneuf et interrogé très fortement sur la somme que vous savez.</s>
+<s xml:id="m.j6.a1681.m02p.s002" corresp="#o.j6.a1681.m02p.s002">Je lui ai déclaré qu'étant à Paris, il y a un an et demi, j'écrivis à un de mes amis, éloigné, qu'on m'avait dit que les pauvres de Pamiers souffraient beaucoup et que le séminaire était sur le point de cesser ;</s>
+<s xml:id="m.j6.a1681.m02p.s003" corresp="#o.j6.a1681.m02p.s003">que je lui écrivis cela par manière de nouvelle, sans aucun dessein ;</s>
+<s xml:id="m.j6.a1681.m02p.s004" corresp="#o.j6.a1681.m02p.s004">que cet ami me pria ensuite, si j'avais des relations avec M. de Pamiers, de m'informer de ses besoins et de savoir ce qui serait nécessaire pour y remédier ;</s>
+<s xml:id="m.j6.a1681.m02p.s005" corresp="#o.j6.a1681.m02p.s005">que, sur la réponse de M. de Pamiers, cet ami m'avait fait toucher à Paris 6 000 livres pour les lui envoyer, et que je les lui avais envoyées à l'adresse du sieur Peignier [?] ;</s>
+<s xml:id="m.j6.a1681.m02p.s006" corresp="#o.j6.a1681.m02p.s006">que cet ami n'avait aucun commerce avec M. de Pamiers.</s>
+<s xml:id="m.j6.a1681.m02p.s007" corresp="#o.j6.a1681.m02p.s007">Il n'a pas été content de tout cela, et m'a pressé durant une demi-heure de lui dire le nom de cet ami, jusqu'à faire expédier un ordre de m'envoyer à la Bastille sur mon refus.</s>
+<s xml:id="m.j6.a1681.m02p.s008" corresp="#o.j6.a1681.m02p.s008">Enfin il m'a dit que j'agissais mal, pour moi et pour cet ami, en ne voulant pas le nommer ; qu'il le savait d'ailleurs, et qu'il voulait le savoir par moi ; qu'il me donnait sa parole qu'il ne lui en arriverait aucun mal, non plus qu'à moi, si je le déclarais.</s>
+<s xml:id="m.j6.a1681.m02p.s009" corresp="#o.j6.a1681.m02p.s009">Là-dessus je lui ai dit que ce qui m'obligeait au secret était la crainte de nuire à celui qui a fait une bonne œuvre, et que, puisqu'il m'assurait qu'il ne lui en arriverait aucun mal, j'obéissais à l'ordre du roi qu'il me signifiait, de lui déclarer cette personne ; et je la lui ai nommée.</s>
+<s xml:id="m.j6.a1681.m02p.s010" corresp="#o.j6.a1681.m02p.s010">Il a trouvé cela très bon et a continué de m'assurer qu'il ne lui en arriverait point de mal.</s>
+<pb n="115bisv"/><s xml:id="m.j6.a1681.m02p.s011" corresp="#o.j6.a1681.m02p.s011">Un de ses gens m'a dit ensuite qu'il avait été satisfait de moi, et qu'il ferait entendre au roi qu'il n'y avait point de cabale en tout cela ;</s>
+<s xml:id="m.j6.a1681.m02p.s012" corresp="#o.j6.a1681.m02p.s012">mais qu'on manderait cette personne exprès pour l'interroger sur le fait.</s>
+<s xml:id="m.j6.a1681.m02p.s013" corresp="#o.j6.a1681.m02p.s013">Il faudra qu'il réponde conformément à ce que j'ai dit, et j'espère qu'il n'en arrivera rien d'autre.</s>
+<s xml:id="m.j6.a1681.m02p.s014" corresp="#o.j6.a1681.m02p.s014">Je n'ai rien dit de plus que ce que j'écris, sinon que cet ami m'avait connu lors d'un voyage que je fis à Saint-Cyran, où je demeurai cinq ou six jours en revenant du Languedoc.</s>
+<s xml:id="m.j6.a1681.m02p.s015" corresp="#o.j6.a1681.m02p.s015">Il ne faut point qu'il dise que la chose est venue à sa connaissance [?], mais plutôt que je ne lui en ai rien écrit.</s>
+<s xml:id="m.j6.a1681.m02p.s016" corresp="#o.j6.a1681.m02p.s016">C'est pourquoi je vous l'écris à vous, Monsieur.</s>
+<s xml:id="m.j6.a1681.m02p.s017" corresp="#o.j6.a1681.m02p.s017">Mais ne différez pas un moment de le lui faire savoir.</s>
+<s xml:id="m.j6.a1681.m02p.s018" corresp="#o.j6.a1681.m02p.s018">Vous entendez bien que c'est votre hôte.</s></p>
+<p><s xml:id="m.j6.a1681.m02p.s019" corresp="#o.j6.a1681.m02p.s019">M. de Châteauneuf m'a ordonné de demeurer ici jusqu'à demain, afin de retourner le voir vers neuf heures et de recevoir aussi les ordres de M. l'Archevêque, qui doit venir ici.</s>
+<s xml:id="m.j6.a1681.m02p.s020" corresp="#o.j6.a1681.m02p.s020">Je compte retourner ensuite au logis.</s>
+<s xml:id="m.j6.a1681.m02p.s021" corresp="#o.j6.a1681.m02p.s021">Car apparemment M. l'Archevêque ne trouvera rien à redire à ma conduite dans cette affaire, et reconnaîtra que tout y a été bien sincère et éloigné de l'esprit de cabale.</s>
+<s xml:id="m.j6.a1681.m02p.s022" corresp="#o.j6.a1681.m02p.s022">Du moins M. de Châteauneuf m'a déjà paru en être persuadé.</s>
+<s xml:id="m.j6.a1681.m02p.s023" corresp="#o.j6.a1681.m02p.s023">Je souhaiterais qu'on pût demain, dès le matin, envoyer cette lettre à Port-Royal pour leur donner de mes nouvelles, au cas où je serais retenu ici plus longtemps que je ne pense.</s>
+<s xml:id="m.j6.a1681.m02p.s024" corresp="#o.j6.a1681.m02p.s024">Je vous prie d'y envoyer un exprès, et que cette affaire demeure de votre côté dans le plus grand silence possible.</s>
+<pb n="115terr"/></p>
+<p><s xml:id="m.j6.a1681.m02p.s025" corresp="#o.j6.a1681.m02p.s025">Ma révérende Mère,</s></p>
+<p><s xml:id="m.j6.a1681.m02p.s026" corresp="#o.j6.a1681.m02p.s026">Cette lettre est pour vous dire adieu, à vous et à toute la communauté de nos chères sœurs.</s>
+<s xml:id="m.j6.a1681.m02p.s027" corresp="#o.j6.a1681.m02p.s027">Je le dis aussi à Mademoiselle de Vertus et à tous nos amis.</s>
+<s xml:id="m.j6.a1681.m02p.s028" corresp="#o.j6.a1681.m02p.s028">Car M. l'Archevêque m'a ordonné de me retirer dans mon diocèse, et ne m'a pas même permis de retourner à Port-Royal pour ramasser mes hardes.</s>
+<s xml:id="m.j6.a1681.m02p.s029" corresp="#o.j6.a1681.m02p.s029">Il ne m'a donné que huit jours pour demeurer à Paris.</s>
+<s xml:id="m.j6.a1681.m02p.s030" corresp="#o.j6.a1681.m02p.s030">Je lui ai représenté que j'étais sorti de mon diocèse pour éviter les engagements dans les emplois ecclésiastiques, et que je le suppliais de trouver bon que je me retirasse en quelque lieu de retraite où je pourrais m'y adonner [?] ;</s>
+<s xml:id="m.j6.a1681.m02p.s031" corresp="#o.j6.a1681.m02p.s031">il n'a pas tout à fait rejeté cela, mais il a exclu le diocèse de Paris, parce que le roi ne l'agréait pas.</s>
+<s xml:id="m.j6.a1681.m02p.s032" corresp="#o.j6.a1681.m02p.s032">Il m'a confirmé de nouveau qu'on ne poursuivrait pas plus loin l'affaire de la somme envoyée à Pamiers.</s>
+<s xml:id="m.j6.a1681.m02p.s033" corresp="#o.j6.a1681.m02p.s033">Je vous dis [?], le cœur serré et les larmes aux yeux, ma douleur d'être séparé d'un lieu qui était mon paradis terrestre.</s>
+<s xml:id="m.j6.a1681.m02p.s034" corresp="#o.j6.a1681.m02p.s034">Je m'en regarde exclu pour mes péchés, comme Adam le fut de celui où il était.</s>
+<s xml:id="m.j6.a1681.m02p.s035" corresp="#o.j6.a1681.m02p.s035">Et je compare aussi mes regrets aux siens, qui ont été les plus grands qui aient jamais été, parce que jamais homme n'a fait de plus grande perte en ce monde.</s>
+<s xml:id="m.j6.a1681.m02p.s036" corresp="#o.j6.a1681.m02p.s036">Je ne prends encore aucune résolution pour ma retraite.</s>
+<s xml:id="m.j6.a1681.m02p.s037" corresp="#o.j6.a1681.m02p.s037">Car je ne sais laquelle prendre, et je ne suis pas même en état de me déterminer à rien, dans l'excès de la douleur que je ressens.</s>
+<s xml:id="m.j6.a1681.m02p.s038" corresp="#o.j6.a1681.m02p.s038">Je ne puis rien ajouter de plus, sinon que je suis, avec autant de respect que de douleur, ma révérende Mère, tout à vous en Notre-Seigneur.</s>
+<pb n="115terv"/>
+<pb n="115quaterr"/>
+<pb n="115quaterv"/></p>
+<p><s xml:id="m.j6.a1681.m02p.s039" corresp="#o.j6.a1681.m02p.s039">À la révérende Mère, la révérende Mère abbesse.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

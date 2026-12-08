@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1678.m06">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : juin 1678 (fol. 240v–240v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1678.m06">
+<pb n="240v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f482.item"/>
+<fw type="head" place="top-right">1678. Juin.</fw>
+<head><s xml:id="o.j5.a1678.m06.s001"><lb n="1"/>Juin</s></head>
+<p><s xml:id="o.j5.a1678.m06.s002"><lb n="2"/>Le Mardy 7.e Apres Vespres on chanta Vespres et un Noc<supplied reason="reliure">turne</supplied> des Morts auec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour l'obijt de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Longueville.</s></p>
+<p><s xml:id="o.j5.a1678.m06.s003"><lb n="3"/>Le Mecredy 8.e Apres tierces Laudes la Messe &amp; le <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi>.</s></p>
+<p><s xml:id="o.j5.a1678.m06.s004"><lb n="4"/>Le Jeudy 9.e Jour de la feste du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <del rend="strikethrough">de</del> Arnau<supplied reason="reliure">ld</supplied> officia &amp; porta le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement a la procession, Il entra au<supplied reason="reliure">ec</supplied> luy les Sept Ecclesiastiques de la Maison, les deux Acolites, et d'extraordinaire le <choice><abbr>P.</abbr><expan>Pere</expan></choice> Vincent qui encensa.</s>
+<s xml:id="o.j5.a1678.m06.s005">Il deuoit pres<supplied reason="reliure">cher</supplied> a cette feste.</s></p>
+<p><s xml:id="o.j5.a1678.m06.s006"><lb n="5"/>Le Dimanche 12.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld fit professe Mes Soeurs Madeleine Cecile &amp; Anne Geneuieue <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist luy en ayant donné le pouuoir parce qu'il se trouuoit mal &amp; ne pouuoit venir.</s>
+<s xml:id="o.j5.a1678.m06.s007">Le <choice><abbr>P.</abbr><expan>Pere</expan></choice> Vincent les prescha <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> de Sacy &amp; de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe furent Diacre &amp; Sousdiacre.</s></p>
+<p><s xml:id="o.j5.a1678.m06.s008"><lb n="6"/>Le Jeudy 16.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld porta encore le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement a la Procession accompagné du mesme nombre d'Ecclesiastiques que le jour de la feste excepté que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Floriot s'y trouua de plus, lequel portoit un Cierge auec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thiboust.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1678.m06">
+<pb n="240v"/>
+<head><s xml:id="m.j5.a1678.m06.s001" corresp="#o.j5.a1678.m06.s001">JUIN</s></head>
+<p><s xml:id="m.j5.a1678.m06.s002" corresp="#o.j5.a1678.m06.s002">Le mardi 7, après vêpres, on chanta les vêpres et un nocturne des morts avec les répons pour l'obit de M. de Longueville.</s></p>
+<p><s xml:id="m.j5.a1678.m06.s003" corresp="#o.j5.a1678.m06.s003">Le mercredi 8, après tierce, laudes, la messe et le Libera.</s></p>
+<p><s xml:id="m.j5.a1678.m06.s004" corresp="#o.j5.a1678.m06.s004">Le jeudi 9, jour de la fête du Saint-Sacrement, M. Arnauld officia et porta le Saint-Sacrement à la procession ; entrèrent avec lui les sept ecclésiastiques de la maison, les deux acolytes et, de façon extraordinaire, le père Vincent, qui encensa.</s>
+<s xml:id="m.j5.a1678.m06.s005" corresp="#o.j5.a1678.m06.s005">Il devait prêcher pour cette fête.</s></p>
+<p><s xml:id="m.j5.a1678.m06.s006" corresp="#o.j5.a1678.m06.s006">Le dimanche 12, M. Arnauld fit professes mes sœurs Madeleine-Cécile et Anne-Geneviève, M. de Saint-Benoît lui en ayant donné le pouvoir parce qu'il se trouvait mal et ne pouvait venir.</s>
+<s xml:id="m.j5.a1678.m06.s007" corresp="#o.j5.a1678.m06.s007">Le père Vincent prêcha ; MM. de Sacy et de Sainte-Marthe furent diacre et sous-diacre.</s></p>
+<p><s xml:id="m.j5.a1678.m06.s008" corresp="#o.j5.a1678.m06.s008">Le jeudi 16, M. Arnauld porta encore le Saint-Sacrement à la procession, accompagné du même nombre d'ecclésiastiques que le jour de la fête, excepté que M. Floriot s'y trouva en plus ; il portait un cierge avec M. Thiboust.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1672.m11">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : novembre 1672 (fol. 143v–143v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1672.m11">
+<pb n="143v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f288.item"/>
+<fw type="head" place="top-right">1672 Novembre</fw>
+<head><s xml:id="o.j5.a1672.m11.s001"><lb n="1"/>Novembre</s></head>
+<p><s xml:id="o.j5.a1672.m11.s002"><lb n="2"/>Le Jeudy 3.e Jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Marceau <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy fit la <supplied reason="reliure">bene</supplied>diction du bastiment de <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertu scavoir de ses deux <supplied reason="reliure">cham</supplied>bres d'en haut et d'en bas des cabinets, des chambres de ses g<supplied reason="reliure">ens</supplied>, des Greniers, de la Galerie &amp; des terrasses du Jardin,</s>
+<s xml:id="o.j5.a1672.m11.s003">La <supplied reason="reliure">Com</supplied>munauté assista a cette Ceremonie</s></p>
+<p><s xml:id="o.j5.a1672.m11.s004"><lb n="3"/>Le mesme Jour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Giroust tomba malade tout a coup <supplied reason="reliure">en</supplied> disant son office du Matin</s></p>
+<p><s xml:id="o.j5.a1672.m11.s005"><lb n="4"/>Le Dimanche 6.e Il empira si fort que l'on ne crut pas <supplied reason="reliure">devoir</supplied> differer a luy donner l'extreme onction</s>
+<s xml:id="o.j5.a1672.m11.s006">Car pour le Viatiq<supplied reason="reliure">ue il ne</supplied> le pouvoit recevoir a cause de la difficulté qu'il avoit a av<supplied reason="reliure">aler</supplied> l'esquilancie estant formée,</s>
+<s xml:id="o.j5.a1672.m11.s007">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson n<gap reason="illisible"/> que a l'heure que luy ceans.</s></p>
+<p><s xml:id="o.j5.a1672.m11.s008"><lb n="5"/>Le Lundy 7.e A la mesme heure d'apres Vespres Il luy a<supplied reason="reliure">pporta</supplied> le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Viatique se trouvant un peu mieux de ce mal qui l<supplied reason="reliure">uy</supplied> laissoit assez de liberté d'avaler pour cela</s></p>
+<p><s xml:id="o.j5.a1672.m11.s009"><lb n="6"/>Le mesme Jour a 7 ou 8 du soir <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> de Sacy &amp; de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> <supplied reason="reliure">Marthe</supplied> arriverent de Paris ayant esté mandez expres pour le ma<supplied reason="reliure">lade</supplied> qui les souhaittoit.</s></p>
+<p><s xml:id="o.j5.a1672.m11.s010"><lb n="7"/><note place="margin">Je n'ay point remarqué quand on les a fait venir toutes deux au <choice><abbr>Chap.</abbr><expan>Chapitre</expan></choice> pour estre interrogées selon la coutume</note>Le Mardy 15.e Nostre Mere proposa pour la profession <supplied reason="reliure">Ma</supplied> <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Madeleine Victoire &amp; <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Françoise Madeleine</s></p>
+<p><s xml:id="o.j5.a1672.m11.s011"><lb n="8"/>Le Mardy 22.e Elles furent receues aux voix et en mesme temps on leur dit leur reception.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1672.m11">
+<pb n="143v"/>
+<head><s xml:id="m.j5.a1672.m11.s001" corresp="#o.j5.a1672.m11.s001">Novembre</s></head>
+<p><s xml:id="m.j5.a1672.m11.s002" corresp="#o.j5.a1672.m11.s002">Le jeudi 3, jour de la Saint-Marceau, M. de Sacy fit la bénédiction du bâtiment de Mlle de Vertus, à savoir de ses deux chambres d'en haut et d'en bas, des cabinets, des chambres de ses gens, des greniers, de la galerie et des terrasses du jardin.</s>
+<s xml:id="m.j5.a1672.m11.s003" corresp="#o.j5.a1672.m11.s003">La communauté assista à cette cérémonie.</s></p>
+<p><s xml:id="m.j5.a1672.m11.s004" corresp="#o.j5.a1672.m11.s004">Le même jour, M. Giroust tomba malade tout à coup en disant son office du matin.</s></p>
+<p><s xml:id="m.j5.a1672.m11.s005" corresp="#o.j5.a1672.m11.s005">Le dimanche 6, il empira si fort que l'on ne crut pas devoir différer de lui donner l'extrême-onction.</s>
+<s xml:id="m.j5.a1672.m11.s006" corresp="#o.j5.a1672.m11.s006">Car, quant au viatique, il ne pouvait le recevoir à cause de la difficulté qu'il avait à avaler, l'esquinancie étant formée.</s>
+<s xml:id="m.j5.a1672.m11.s007" corresp="#o.j5.a1672.m11.s007">Ce fut M. de Boisbuisson, [qui était seul prêtre] ici à cette heure-là.</s></p>
+<p><s xml:id="m.j5.a1672.m11.s008" corresp="#o.j5.a1672.m11.s008">Le lundi 7, à la même heure, après Vêpres, il lui apporta le saint viatique, le malade se trouvant un peu mieux de ce mal, qui lui laissait assez de liberté pour avaler.</s></p>
+<p><s xml:id="m.j5.a1672.m11.s009" corresp="#o.j5.a1672.m11.s009">Le même jour, à 7 ou 8 heures du soir, MM. de Sacy et de Sainte-Marthe arrivèrent de Paris, ayant été mandés exprès pour le malade, qui les souhaitait.</s></p>
+<p><s xml:id="m.j5.a1672.m11.s010" corresp="#o.j5.a1672.m11.s010">[Note marginale : Je n'ai point remarqué quand on les a fait venir toutes deux au chapitre pour être interrogées selon la coutume.] Le mardi 15, notre Mère proposa pour la profession ma sœur Madeleine-Victoire et ma sœur Françoise-Madeleine.</s></p>
+<p><s xml:id="m.j5.a1672.m11.s011" corresp="#o.j5.a1672.m11.s011">Le mardi 22, elles furent reçues aux voix, et on leur annonça en même temps leur réception.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

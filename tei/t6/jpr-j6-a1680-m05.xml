@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1680.m05">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mai 1680 (fol. 99v–100v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1680.m05">
+<pb n="99v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f232.item"/>
+<fw type="head" place="top-right">1680 May</fw>
+<head><s xml:id="o.j6.a1680.m05.s001"><lb n="1"/>May</s></head>
+<p><s xml:id="o.j6.a1680.m05.s002"><lb n="2"/>Le Lundy 6. May <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Poligné arriua icy entre huit &amp; neuf heures du Matin.</s>
+<s xml:id="o.j6.a1680.m05.s003">Il ne demanda pas vne des Meres, Mais seule<supplied reason="reliure">ment</supplied> <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertu et la Celleriere <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Agnes de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Thecle.</s>
+<s xml:id="o.j6.a1680.m05.s004">Il vi<supplied reason="reliure">t</supplied> d'abord <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertu a son parloir a qui il parla auec assez de moderation, soutenant toujours neantmoins <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> auoit eu raison de parler comme il auoit fait dans les <add place="above">deux</add> sermons, et que ce <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> auoit dit ne regardoit pas l'estat ou nous estions <choice><abbr>presentem.</abbr><expan>presentement</expan></choice> Mais celuy ou nous auions esté autrefois.</s>
+<s xml:id="o.j6.a1680.m05.s005">Il parla en suite a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Agnes au tour &amp; parut a son ton de voix touché et interdit.</s>
+<s xml:id="o.j6.a1680.m05.s006">Il n'entra dans aucun discours, Mais luy temoigna seulement <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> venoit pour requerir ses hardes, &amp; sçauoir si on luy pourroit donner vne voye pour cela.</s>
+<s xml:id="o.j6.a1680.m05.s007"><choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Agnes luy promit de faire ce qu'elle pourroit pour luy en faire trouuer vne.</s>
+<s xml:id="o.j6.a1680.m05.s008">Il luy dit <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> n'osoit demander Nostre Mere craignant de l'incommoder, <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Agnes luy <del rend="strikethrough">temoigna</del> <add place="above">dit</add> qu'elle ne croyoit pas en effet <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> la pust voir se trouuant mal depu<supplied reason="reliure">is</supplied> quelques jours, Mais qu'elle alloit neantmoins la trouuer de sa par<supplied reason="reliure">t</supplied>.</s>
+<s xml:id="o.j6.a1680.m05.s009">Ce qu'elle fit &amp; <choice><abbr>N.M.</abbr><expan>Nostre Mere</expan></choice> luy enuoya dire par elle que n'estant pas en estat d'aller au parloir elle prenoit congé de luy &amp; se recommand<supplied reason="reliure">oit</supplied> <gap reason="illisible"/> a ses prieres &amp; toute la Communauté s'il nous en croyoit dign<supplied reason="reliure">es</supplied>.</s>
+<s xml:id="o.j6.a1680.m05.s010">Il receut ce compliment assez tristement, disant <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> estoit fasché d'auoir esté obligé de nous annoncer la parole de Dieu d'vne maniere qui ne nous auoit pas esté agreable, Mais sans se retracte<supplied reason="reliure">r</supplied> neantmoins paroissant croire toujours auoir eu raison de parler comme il auoit fait.</s>
+<s xml:id="o.j6.a1680.m05.s011"><choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Agnes luy dit qu'elle n'entroit p<supplied reason="reliure">as</supplied> la dedans, et qu'elle croyoit que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist luy auoi<supplied reason="reliure">t</supplied> parlé sur ce sujet A quoy il repondit ho vous n'en deuez p<supplied reason="reliure">as</supplied> douter Ma soeur.</s>
+<s xml:id="o.j6.a1680.m05.s012">Elle conta auec luy &amp; le paya de ce <choice><abbr>q.l</abbr><expan>qu'il</expan></choice>
+<pb n="100r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f233.item"/><fw type="head" place="top-right">1680 May</fw><fw type="folio" place="top-right">100</fw><lb n="1"/>luy deuoit de reste de quoy il luy donna quittance sur l'heure pendant le message qu'elle fit a Nostre Mere</s></p>
+<p><s xml:id="o.j6.a1680.m05.s013"><lb n="2"/>Il mit en suite toutes ses hardes en ordre <del rend="strikethrough">auec</del> <add place="above">et laissa ceans</add> vn de ses Neueux qui arriua bientost apres luy a pied et qui <add place="above">y</add> demeura le reste du jour et y coucha <del rend="strikethrough">ceans</del> pour faire les ballots <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> laissa enfermez dans le Cabinet de la Chambre <add place="above">ou auoit logé <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Poligné</add> en attendant vne commodité pour les enuoyer, Ce que l'on ne pust trouuer si tost, vne a quoy on s'estoit attendu ayant manqué, de sorte que peu de jours <add place="above">apres</add> il enuoya luy mesme vn Cheual de paris pour les emporter.</s></p>
+<p><s xml:id="o.j6.a1680.m05.s014"><lb n="3"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist auoit fait ce <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> auoit pû pour detourner <add place="above">ce voyage de</add> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Poligné jusqu'a luy offrir de faire mener luy mesme ses hardes a Paris, A quoy il auoit <add place="above">paru</add> consentir a condition neantmoins <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> seroit auerty du jour afin d'enuoyer quelqu'vn de sa part pour conduire la voiture, Mais depuis lors que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist enuoya chez luy pour auoir la clef &amp; l'enuoyer icy il refusa <choice><abbr>absolum.t</abbr><expan>absolument</expan></choice> de la donner disant <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> vouloit venir luy mesme ou au moins y enuoyer <del rend="strikethrough">vn de ses</del> <add place="above">son</add> Neueux quoy que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist luy pust dire pour luy persuader le contraire, &amp; luy faire entendre <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> ne verroit qui que ce soit du dedans, Comme on l'obserua, &amp; il ne demanda aussy personne de sa part et ne voulut pas mesme disner deuant que de s'en retourner.</s></p>
+<p><s xml:id="o.j6.a1680.m05.s015"><lb n="4"/>Le Dimanche des Rogations 26.e <choice><abbr>Mes S.rs</abbr><expan>Mes Soeurs</expan></choice> Benoise &amp; le Juge firent profession, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist estoit arriué deux ou trois jours auparauant.</s>
+<s xml:id="o.j6.a1680.m05.s016">Ce fut luy qui fit la Ceremonie &amp; qui chanta la grande Messe Mais non pas l'eau benite que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite fit auparauant de peur de le trop fatiguer.</s>
+<s xml:id="o.j6.a1680.m05.s017"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de Magny prescha, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Noel seruit de Sousdiacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hallé oncle de <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> le Juge de Diacre</s>
+<pb n="100v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f234.item"/><fw type="head" place="top-right">1680 May</fw></p>
+<p><s xml:id="o.j6.a1680.m05.s018"><lb n="1"/>Le Mardy des Rogations 28.e La procession de Montigny arriua a <unclear>3.</unclear> heures et demie dans nostre Eglise comme l'on acheuoit <foreign xml:lang="la" rend="underline">Exaudi</foreign> pour commencer la nostre.</s>
+<s xml:id="o.j6.a1680.m05.s019">Ils chantoient <foreign xml:lang="la" rend="underline">Regina</foreign>, apres lequel le Curé dit la Messe pendant que nous allasmes faire la procession au Jardin Au retour de laquelle comme nous estions dans le vestibule ils commencoient les litanies pour s'en retourner, On attendit qu'ils fussent partis pour rentrer dans le Choeur &amp; acheuer ce qui auoit esté commencé dans le vestibule.</s></p>
+<p><s xml:id="o.j6.a1680.m05.s020"><lb n="2"/>Les trois processions de ces jours des Rogations se firent au Jardin en la maniere ordinaire et qui est marquée dans le Journal de l'année 167<del rend="strikethrough">6</del><add place="above">8</add>.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1680.m05">
+<pb n="99v"/>
+<head><s xml:id="m.j6.a1680.m05.s001" corresp="#o.j6.a1680.m05.s001">Mai.</s></head>
+<p><s xml:id="m.j6.a1680.m05.s002" corresp="#o.j6.a1680.m05.s002">Le lundi 6 mai, M. Poligné arriva ici entre huit et neuf heures du matin.</s>
+<s xml:id="m.j6.a1680.m05.s003" corresp="#o.j6.a1680.m05.s003">Il ne demanda aucune des Mères, mais seulement Mlle de Vertu et la cellérière, ma sœur Agnès de Sainte-Thècle.</s>
+<s xml:id="m.j6.a1680.m05.s004" corresp="#o.j6.a1680.m05.s004">Il vit d'abord Mlle de Vertu à son parloir, à qui il parla avec assez de modération, soutenant toujours néanmoins qu'il avait eu raison de parler comme il l'avait fait dans les deux sermons, et que ce qu'il avait dit ne regardait pas l'état où nous étions à présent, mais celui où nous avions été autrefois.</s>
+<s xml:id="m.j6.a1680.m05.s005" corresp="#o.j6.a1680.m05.s005">Il parla ensuite à ma sœur Agnès au tour, et parut, à son ton de voix, touché et interdit.</s>
+<s xml:id="m.j6.a1680.m05.s006" corresp="#o.j6.a1680.m05.s006">Il n'entra dans aucun discours, mais lui témoigna seulement qu'il venait chercher ses hardes, et savoir si on pourrait lui donner un moyen de transport pour cela.</s>
+<s xml:id="m.j6.a1680.m05.s007" corresp="#o.j6.a1680.m05.s007">Ma sœur Agnès lui promit de faire ce qu'elle pourrait pour lui en faire trouver un.</s>
+<s xml:id="m.j6.a1680.m05.s008" corresp="#o.j6.a1680.m05.s008">Il lui dit qu'il n'osait demander notre Mère, craignant de l'incommoder ; ma sœur Agnès lui dit qu'elle ne croyait pas en effet qu'il pût la voir, car elle se trouvait mal depuis quelques jours, mais qu'elle allait néanmoins la trouver de sa part.</s>
+<s xml:id="m.j6.a1680.m05.s009" corresp="#o.j6.a1680.m05.s009">Ce qu'elle fit, et notre Mère lui envoya dire par elle que, n'étant pas en état d'aller au parloir, elle prenait congé de lui et se recommandait […] à ses prières, avec toute la communauté, s'il nous en croyait dignes.</s>
+<s xml:id="m.j6.a1680.m05.s010" corresp="#o.j6.a1680.m05.s010">Il reçut ce compliment assez tristement, disant qu'il était fâché d'avoir été obligé de nous annoncer la parole de Dieu d'une manière qui ne nous avait pas été agréable, mais sans se rétracter néanmoins, paraissant croire toujours avoir eu raison de parler comme il l'avait fait.</s>
+<s xml:id="m.j6.a1680.m05.s011" corresp="#o.j6.a1680.m05.s011">Ma sœur Agnès lui dit qu'elle n'entrait pas là-dedans, et qu'elle croyait que M. de Saint-Benoist lui avait parlé sur ce sujet ; à quoi il répondit : « Oh ! vous n'en devez pas douter, ma sœur. »</s>
+<pb n="100r"/><s xml:id="m.j6.a1680.m05.s012" corresp="#o.j6.a1680.m05.s012">Elle fit le compte avec lui et lui paya ce qu'il lui restait dû, de quoi il lui donna quittance sur-le-champ, pendant qu'elle portait le message à notre Mère.</s></p>
+<p><s xml:id="m.j6.a1680.m05.s013" corresp="#o.j6.a1680.m05.s013">Il mit ensuite toutes ses hardes en ordre et laissa céans un de ses neveux, qui arriva bientôt après lui à pied, qui y demeura le reste du jour et y coucha pour faire les ballots, qu'il laissa enfermés dans le cabinet de la chambre où avait logé M. Poligné, en attendant une occasion pour les envoyer ; ce que l'on ne put trouver si tôt, celle sur laquelle on comptait ayant manqué, de sorte que, peu de jours après, il envoya lui-même un cheval de Paris pour les emporter.</s></p>
+<p><s xml:id="m.j6.a1680.m05.s014" corresp="#o.j6.a1680.m05.s014">M. de Saint-Benoist avait fait ce qu'il avait pu pour détourner M. Poligné de ce voyage, jusqu'à lui offrir de faire porter lui-même ses hardes à Paris ; à quoi il avait paru consentir, à condition néanmoins d'être averti du jour, afin d'envoyer quelqu'un de sa part pour accompagner la voiture ; mais lorsque M. de Saint-Benoist envoya ensuite chez lui pour avoir la clef et l'envoyer ici, il refusa absolument de la donner, disant qu'il voulait venir lui-même ou au moins y envoyer son neveu, quoi que M. de Saint-Benoist pût lui dire pour le persuader du contraire et lui faire entendre qu'il ne verrait personne du dedans ; comme on l'observa, et il ne demanda personne non plus de sa part, et ne voulut même pas dîner avant de s'en retourner.</s></p>
+<p><s xml:id="m.j6.a1680.m05.s015" corresp="#o.j6.a1680.m05.s015">Le dimanche des Rogations, 26, mes sœurs Benoise et Le Juge firent profession ; M. de Saint-Benoist était arrivé deux ou trois jours auparavant.</s>
+<s xml:id="m.j6.a1680.m05.s016" corresp="#o.j6.a1680.m05.s016">Ce fut lui qui fit la cérémonie et chanta la grand-messe, mais non l'eau bénite, que M. L'Hermite fit auparavant, de peur de trop le fatiguer.</s>
+<s xml:id="m.j6.a1680.m05.s017" corresp="#o.j6.a1680.m05.s017">M. le curé de Magny prêcha ; M. Noël servit de sous-diacre et M. Hallé, oncle de ma sœur Le Juge, de diacre.</s>
+<pb n="100v"/></p>
+<p><s xml:id="m.j6.a1680.m05.s018" corresp="#o.j6.a1680.m05.s018">Le mardi des Rogations, 28, la procession de Montigny arriva dans notre église à trois heures et demie [?], comme on achevait l'Exaudi pour commencer la nôtre.</s>
+<s xml:id="m.j6.a1680.m05.s019" corresp="#o.j6.a1680.m05.s019">Ils chantaient le Regina, après quoi le curé dit la messe pendant que nous allions faire la procession au jardin ; au retour de celle-ci, comme nous étions dans le vestibule, ils commençaient les litanies pour s'en retourner ; on attendit qu'ils fussent partis pour rentrer au chœur et achever ce qui avait été commencé dans le vestibule.</s></p>
+<p><s xml:id="m.j6.a1680.m05.s020" corresp="#o.j6.a1680.m05.s020">Les trois processions de ces jours des Rogations se firent au jardin, de la manière ordinaire, qui est marquée dans le Journal de l'année 1678.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

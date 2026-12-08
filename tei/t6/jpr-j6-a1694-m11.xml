@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1694.m11">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : novembre 1694 : le cœur de M. Arnauld apporté et inhumé à Port-Royal (fol. 359v–362r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1694.m11">
+<pb n="359v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f766.item"/>
+<fw type="head" place="top-right">Nouembre 1694</fw>
+<head><s xml:id="o.j6.a1694.m11.s001"><lb n="1"/>Nouembre</s></head>
+<p><s xml:id="o.j6.a1694.m11.s002"><lb n="2"/>Le Mardy 9.me A Midy <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Fontpertuis auec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> des Essarts &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> N. arriuerent <del rend="strikethrough">a Midy</del> apportant le coeur de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld selon qu'il l'a ordonné par son testament.</s>
+<s xml:id="o.j6.a1694.m11.s003">A vne heure <choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice> assembla la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> pour l'en auertir.</s>
+<s xml:id="o.j6.a1694.m11.s004">Ensuite l'on <del rend="strikethrough">differa</del> <add place="above">delibera</add> longtemps si l'on l'enterreroit presentement ou si l'on differeroit apres le retour des personnes qui l'auoient apporté.</s>
+<s xml:id="o.j6.a1694.m11.s005">Desirant beaucoup d'y pouuoir trouuer il fut conclu que l'on ne differeroit <choice><abbr>p.t</abbr><expan>point</expan></choice></s>
+<s xml:id="o.j6.a1694.m11.s006">L'on houssoit l'Eglise ce jour la.</s>
+<s xml:id="o.j6.a1694.m11.s007">Ainsi l'on <del rend="strikethrough">de</del> retarda Vespres jusqu'a quatre heures et demie et l'on commenca a disposer pour l'enterrement en leuant le parquet et les lambourdes de l'endroit ou le coeur deuoit estre posé.</s>
+<s xml:id="o.j6.a1694.m11.s008">Apres Vespres l'on fit le Conuoy la grille ouuerte &amp; les <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> rangées en deux choeurs auec des cierges allumez</s>
+<s xml:id="o.j6.a1694.m11.s009"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> N. le presenta a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace et fit le discours que voicy.</s>
+<s xml:id="o.j6.a1694.m11.s010"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace luy repondit ce qui suit.</s></p>
+<p><s xml:id="o.j6.a1694.m11.s011"><lb n="3"/>Ayant acheué de parler il passa le coeur a <choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice> par le guichet de la grille.</s>
+<s xml:id="o.j6.a1694.m11.s012">En même temps l'on commenca le <choice><abbr>R.</abbr><expan>Respons</expan></choice></s>
+<s xml:id="o.j6.a1694.m11.s013">Et ensuite Vespres des Morts &amp; vn Nocturne chanté auec les <choice><abbr>R.</abbr><expan>Respons</expan></choice></s>
+<s xml:id="o.j6.a1694.m11.s014"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace y officia &amp; dit la derniere lecon les deux autres furent dittes par les <unclear>Assist.|Assistans</unclear>.</s>
+<s xml:id="o.j6.a1694.m11.s015">Il y auoit huit cierges autour de la Credence ou etoit le coeur 4 grands en bas &amp; quatre petits sur la table.</s></p>
+<p><s xml:id="o.j6.a1694.m11.s016"><lb n="4"/><note place="margin">Il etoit pres de 6. heures <del rend="strikethrough">et demie</del> quand l'on reuint</note></s>
+<pb n="362r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f771.item"/><fw type="head" place="top-right">Nouembre 1694.</fw><fw type="folio" place="top-right">362</fw></p>
+<p><s xml:id="o.j6.a1694.m11.s017"><lb n="1"/>La nuit on porta le coeur au petit choeur ou l'on fit la veille.</s></p>
+<p><s xml:id="o.j6.a1694.m11.s018"><lb n="2"/>Le Mecredy 10.e L'on dit Laudes ensuite de Matines Prime vn quart d'heure deuant 6. heures suiuie de <foreign xml:lang="la" rend="underline">Pretiosa</foreign>, de Laudes des Morts, de la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> et de l'enterrement,</s>
+<s xml:id="o.j6.a1694.m11.s019"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> N. officia <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de Magny Diacre, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace Soudiacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner porta le coeur, <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Des Essarts &amp; L'hermite assistans.</s>
+<s xml:id="o.j6.a1694.m11.s020">Le celebrant mit luy même le coeur dans la sepulture <del rend="strikethrough">auec</del> le Diacre &amp; le Soudiacre etant aussi a genoux.</s>
+<s xml:id="o.j6.a1694.m11.s021">L'on ne dit que <del rend="strikethrough">le</del> le <choice><abbr>Ps.</abbr><expan>Pseaume</expan></choice> <foreign xml:lang="la" rend="underline">In exitu</foreign> sous l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> <foreign xml:lang="la" rend="underline">Chorus</foreign></s>
+<s xml:id="o.j6.a1694.m11.s022">Il etoit pres de 9 heures quand l'on reuint</s>
+<s xml:id="o.j6.a1694.m11.s023"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Fontpertuis &amp; les 2. <choice><abbr>Eccl.</abbr><expan>Ecclesiastiques</expan></choice> s'en retournerent a Midy</s></p>
+<p><s xml:id="o.j6.a1694.m11.s024"><lb n="3"/><add place="above">voyez le Cahier du mois d'8bre 1694 ci apres le dernier de ce volume</add></s></p>
+<p><s xml:id="o.j6.a1694.m11.s025"><lb n="4"/><del rend="vertical-line">Ce Mois de Nouembre l'on commenca a deliberer qui l'on pourroit prendre pour Superieur en la place de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> auoit dechargé de cette commission. L'on crut pouuoir s'adresser a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Racine pour negotier cette affaire et <choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice> luy en ecriuit <add place="above">par</add> vne lettre qui fut portée le jour des Morts par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> L'hermite qui alloit a Paris. L'<choice><abbr>Ecclesiastiq.</abbr><expan>Ecclesiastiques</expan></choice> que l'on proposoit <del rend="strikethrough">qu'on proposoit</del> etoit <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Tronchet Chanoine de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Chapelle. Le 12.e Novemb. <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <choice><abbr>R.</abbr><expan>Racine</expan></choice> ecriuit ce billet a <choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice> A Versailles le 12.e Nouembre Je suis party exprés de Paris pour venir chercher icy <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> croyant que je luy pourrois parler plus commodement qu'a Paris. Je luy ay parlé en effet, et luy ay demandé s'il n'auoit <choice><abbr>p.t</abbr><expan>point</expan></choice> de reponce a vous faire Il m'a dit qu'il vous prioit de luy donner encore</del></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1694.m11">
+<pb n="359v"/>
+<head><s xml:id="m.j6.a1694.m11.s001" corresp="#o.j6.a1694.m11.s001">Novembre.</s></head>
+<p><s xml:id="m.j6.a1694.m11.s002" corresp="#o.j6.a1694.m11.s002">Le mardi 9, à midi, M. de Fontpertuis, avec M. des Essarts et M. N., arriva, apportant le cœur de M. Arnauld, selon qu'il l'a ordonné par son testament.</s>
+<s xml:id="m.j6.a1694.m11.s003" corresp="#o.j6.a1694.m11.s003">À une heure, notre mère assembla la communauté pour l'en avertir.</s>
+<s xml:id="m.j6.a1694.m11.s004" corresp="#o.j6.a1694.m11.s004">Ensuite l'on délibéra longtemps si l'on l'enterrerait présentement ou si l'on différerait jusqu'après le retour des personnes qui l'avaient apporté.</s>
+<s xml:id="m.j6.a1694.m11.s005" corresp="#o.j6.a1694.m11.s005">Comme ils désiraient beaucoup de pouvoir s'y trouver, il fut conclu que l'on ne différerait point.</s>
+<s xml:id="m.j6.a1694.m11.s006" corresp="#o.j6.a1694.m11.s006">L'on houssait l'église ce jour-là.</s>
+<s xml:id="m.j6.a1694.m11.s007" corresp="#o.j6.a1694.m11.s007">Ainsi l'on retarda vêpres jusqu'à quatre heures et demie, et l'on commença à disposer l'enterrement en levant le parquet et les lambourdes de l'endroit où le cœur devait être posé.</s>
+<s xml:id="m.j6.a1694.m11.s008" corresp="#o.j6.a1694.m11.s008">Après vêpres, l'on fit le convoi, la grille ouverte et les sœurs rangées en deux chœurs avec des cierges allumés.</s>
+<s xml:id="m.j6.a1694.m11.s009" corresp="#o.j6.a1694.m11.s009">M. N. le présenta à M. Eustace et fit le discours que voici.</s>
+<s xml:id="m.j6.a1694.m11.s010" corresp="#o.j6.a1694.m11.s010">M. Eustace lui répondit ce qui suit.</s></p>
+<p><s xml:id="m.j6.a1694.m11.s011" corresp="#o.j6.a1694.m11.s011">Ayant achevé de parler, il passa le cœur à notre mère par le guichet de la grille.</s>
+<s xml:id="m.j6.a1694.m11.s012" corresp="#o.j6.a1694.m11.s012">En même temps, l'on commença le répons.</s>
+<s xml:id="m.j6.a1694.m11.s013" corresp="#o.j6.a1694.m11.s013">Et ensuite vêpres des morts et un nocturne, chantés avec les répons.</s>
+<s xml:id="m.j6.a1694.m11.s014" corresp="#o.j6.a1694.m11.s014">M. Eustace y officia et dit la dernière leçon ; les deux autres furent dites par les assistants [?].</s>
+<s xml:id="m.j6.a1694.m11.s015" corresp="#o.j6.a1694.m11.s015">Il y avait huit cierges autour de la crédence où était le cœur, quatre grands en bas et quatre petits sur la table.</s></p>
+<p><s xml:id="m.j6.a1694.m11.s016" corresp="#o.j6.a1694.m11.s016">[En marge : Il était près de six heures quand l'on revint.]</s>
+<pb n="362r"/></p>
+<p><s xml:id="m.j6.a1694.m11.s017" corresp="#o.j6.a1694.m11.s017">La nuit, on porta le cœur au petit chœur, où l'on fit la veille.</s></p>
+<p><s xml:id="m.j6.a1694.m11.s018" corresp="#o.j6.a1694.m11.s018">Le mercredi 10, l'on dit laudes ensuite de matines ; prime, un quart d'heure avant six heures, suivie de Pretiosa, des laudes des morts, de la messe de Requiem et de l'enterrement.</s>
+<s xml:id="m.j6.a1694.m11.s019" corresp="#o.j6.a1694.m11.s019">M. N. officia, M. le curé de Magny diacre, M. Eustace sous-diacre ; M. Marigner porta le cœur ; MM. des Essarts et L'Hermite assistants.</s>
+<s xml:id="m.j6.a1694.m11.s020" corresp="#o.j6.a1694.m11.s020">Le célébrant mit lui-même le cœur dans la sépulture, le diacre et le sous-diacre étant aussi à genoux.</s>
+<s xml:id="m.j6.a1694.m11.s021" corresp="#o.j6.a1694.m11.s021">L'on ne dit que le psaume In exitu sous l'antienne Chorus.</s>
+<s xml:id="m.j6.a1694.m11.s022" corresp="#o.j6.a1694.m11.s022">Il était près de neuf heures quand l'on revint.</s>
+<s xml:id="m.j6.a1694.m11.s023" corresp="#o.j6.a1694.m11.s023">M. de Fontpertuis et les deux ecclésiastiques s'en retournèrent à midi.</s></p>
+<p><s xml:id="m.j6.a1694.m11.s024" corresp="#o.j6.a1694.m11.s024">[Note ajoutée : Voyez le cahier du mois d'octobre 1694, ci-après, le dernier de ce volume.]</s></p>
+<p><s xml:id="m.j6.a1694.m11.s025" corresp="#o.j6.a1694.m11.s025">[Passage barré : Ce mois de novembre, l'on commença à délibérer sur qui l'on pourrait prendre pour supérieur à la place de M. de la Grange, que M. l'archevêque avait déchargé de cette commission. L'on crut pouvoir s'adresser à M. Racine pour négocier cette affaire, et notre mère lui en écrivit par une lettre qui fut portée le jour des Morts par M. L'Hermite, qui allait à Paris. L'ecclésiastique que l'on proposait était M. Tronchet, chanoine de la Sainte-Chapelle. Le 12 novembre, M. Racine écrivit ce billet à notre mère : « À Versailles, le 12 novembre. Je suis parti exprès de Paris pour venir chercher ici M. l'archevêque, croyant que je lui pourrais parler plus commodément qu'à Paris. Je lui ai parlé en effet, et lui ai demandé s'il n'avait point de réponse à vous faire. Il m'a dit qu'il vous priait de lui donner encore… »]</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

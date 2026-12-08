@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j3.a1667.m03">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. III : mars 1667 (fol. 257r–258r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17776</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b525094090</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j3.a1667.m03">
+<pb n="257r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f519.item"/>
+<fw type="folio" place="top-right">257.</fw>
+<head><s xml:id="o.j3.a1667.m03.s001"><lb n="1"/>41. Acte Du 30 Mars 1667.</s></head>
+<p><s xml:id="o.j3.a1667.m03.s002"><lb n="2"/>Nous soussignées Abbesse, Prieure
+<lb n="3"/>et Religieuses de <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice> du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement <choice><abbr>aiāt</abbr><expan>aiant</expan></choice>
+<lb n="4"/>reçu les comptes que le Sieur Hilaire nous a
+<lb n="5"/>rendus tant de recette que de la depense qu'il a
+<lb n="6"/>faite pour nous depuis le premier jour d'avril
+<lb n="7"/>1666 jusqu'au dernier jour de Decembre de <choice><abbr>lad.</abbr><expan>ladite</expan></choice>
+<lb n="8"/>année, et nous trouvant obligées de lui donner
+<lb n="9"/>une décharge suffisante pour sa sureté, nous
+<lb n="10"/>avons examiné, arreté et signé l'état de recette
+<lb n="11"/>et de depense qu'il a dressé des susdits neuf mois
+<lb n="12"/>de l'année derniere l'ayant trouvé juste et
+<lb n="13"/>avons reconnus lui etre redevables de la <choice><abbr>sōme</abbr><expan>somme</expan></choice>
+<lb n="14"/>de 6213 <choice><abbr>lt</abbr><expan>livres</expan></choice> 2 <choice><abbr>s.</abbr><expan>sols</expan></choice> qu'il a avancée pour nous,
+<lb n="15"/>comme il se voit par le susdit état de recette
+<lb n="16"/>et de depense et que nous promettons lui
+<lb n="17"/>rendre.</s>
+<s xml:id="o.j3.a1667.m03.s003">Mais de crainte que la Sœur Marie
+<lb n="18"/>Dorotée qui se dit Abbesse de <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice> et celles
+<lb n="19"/>qui sont jointes à elle dans nôtre <choice><abbr>Monastre</abbr><expan>Monastere</expan></choice>
+<lb n="20"/>de <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice> de Paris ne voulussent tirer avantage
+<lb n="21"/>de ce que nous avons aprouvé ces comptes
+<lb n="22"/>par lesquels il paroit que tout le revenu de
+<lb n="23"/>l'Abbaïe ne se reçoit que sous son nom et sur
+<lb n="24"/>ses quittances et que nous ne jouissons que d'une
+<lb n="25"/>partie du bien de nôtre dite abbaye dont on ne
+<lb n="26"/>nous laisse pas même l'administration.</s>
+<s xml:id="o.j3.a1667.m03.s004">Nous
+<fw type="catch" place="bottom">avons</fw><pb n="257v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f520.item"/><lb n="1"/>avons à dessein declaré dans l'arreté du susdit
+<lb n="2"/>compte que nous ne l'aprouvions que quant
+<lb n="3"/>a la decharge dudit Sieur Hilaire, mais sans
+<lb n="4"/>prejudice de nos droits et pretentions.</s>
+<s xml:id="o.j3.a1667.m03.s005">Et en
+<lb n="5"/>outre avons dressé et signé le present acte
+<lb n="6"/>entre nous faute de le pouvoir faire pardevant
+<lb n="7"/>Notaire, pour declarer plus expressement et
+<lb n="8"/>tout de nouveau que nous persistons toujours
+<lb n="9"/>apelantes en adherant à nos premieres apella<lb n="10" break="no"/>tions de toutes les injustices et usurpations
+<lb n="11"/>entreprises contre nous et nommement de
+<lb n="12"/>l'intrusion de la <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Marie de <choice><abbr>Ste</abbr><expan>Sainte</expan></choice> Dorotée
+<lb n="13"/>dans la charge d'abesse, comme aussi de ce
+<lb n="14"/>qu'elle s'atribue en cette qualité l'adminis<lb n="15" break="no"/>tration de tout le bien de nôtre Abbaye, en ne
+<lb n="16"/>nous assignant qu'une portion pour nôtre
+<lb n="17"/>subsistance, pendant qu'elle charge nôtre
+<lb n="18"/>Monastere d'un grand nombre de filles
+<lb n="19"/>qu'elle reçoit sans nôtre consentement
+<lb n="20"/>dans nôtre susdite Maison de <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice> de <choice><abbr>P.</abbr><expan>Paris</expan></choice>
+<lb n="21"/>contre toutes lesquelles receptions, vêtures
+<lb n="22"/>et professions et toutes autres entreprises
+<lb n="23"/>de la susdite Sœur Marie de <choice><abbr>Ste</abbr><expan>Sainte</expan></choice> Dorothée
+<lb n="24"/>et ses adherantes nous renouvelons nos premi<lb n="25" break="no"/>eres protestations et apels.</s>
+<s xml:id="o.j3.a1667.m03.s006">Et pour avoir
+<lb n="26"/>des temoins de la presente declaration
+<lb n="27"/>nous venons de la faire de vive voix en
+<lb n="28"/>rendant au Sieur Hilaire parlant à lui
+<fw type="catch" place="bottom">au</fw><pb n="258r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f521.item"/><fw type="folio" place="top-right">258.</fw><lb n="1"/>au Parloir, le livre de ses comptes arreté et signé
+<lb n="2"/>de nous en presence de <choice><abbr>Mr</abbr><expan>Monsieur</expan></choice> de la Beuvre grand
+<lb n="3"/>Exemt des Gardes du Roy, lequel et ledit Sieur
+<lb n="4"/>Hilaire nous avons pris a temoins.</s></p>
+<p><s xml:id="o.j3.a1667.m03.s007"><lb n="5"/>Fait et dressé en notre Monastere de <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice>
+<lb n="6"/>des Champs, relu et signé de nos seings ce
+<lb n="7"/>30 Mars de la presente année 1667.</s>
+<s xml:id="o.j3.a1667.m03.s008">Ainsi
+<lb n="8"/>signé</s></p>
+<list>
+<item><s xml:id="o.j3.a1667.m03.s009"><lb n="9"/>Madeleine de Sainte Agnés Abbesse.</s></item>
+<item><s xml:id="o.j3.a1667.m03.s010"><lb n="10"/><choice><abbr>S.</abbr><expan>Sœur</expan></choice> Caterine Agnés de <choice><abbr>St</abbr><expan>Saint</expan></choice> Paul,</s></item>
+<item><s xml:id="o.j3.a1667.m03.s011"><lb n="11"/><choice><abbr>S.</abbr><expan>Sœur</expan></choice> Marie de <choice><abbr>Ste</abbr><expan>Sainte</expan></choice> Madeleine Prieure de <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice> des <choice><abbr>Ch.</abbr><expan>Champs</expan></choice>,</s></item>
+<item><s xml:id="o.j3.a1667.m03.s012"><lb n="12"/><choice><abbr>S.</abbr><expan>Sœur</expan></choice> Marie Dorotée de l'Incarnation Prieure de <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice> de Paris,</s></item>
+<item><s xml:id="o.j3.a1667.m03.s013"><lb n="13"/><choice><abbr>S.</abbr><expan>Sœur</expan></choice> Angelique de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jean Souprieure de <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice> de Paris.</s></item>
+</list>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j3.a1667.m03">
+<pb n="257r"/>
+<head><s xml:id="m.j3.a1667.m03.s001" corresp="#o.j3.a1667.m03.s001">Quarante et unième acte, du 30 mars 1667.</s></head>
+<p><s xml:id="m.j3.a1667.m03.s002" corresp="#o.j3.a1667.m03.s002">Nous, soussignées, abbesse, prieure et religieuses de Port-Royal du Saint-Sacrement, ayant reçu les comptes que le sieur Hilaire nous a rendus, tant de la recette que de la dépense qu'il a faite pour nous depuis le premier jour d'avril 1666 jusqu'au dernier jour de décembre de ladite année, et nous trouvant obligées de lui donner une décharge suffisante pour sa sûreté, nous avons examiné, arrêté et signé l'état de recette et de dépense qu'il a dressé pour les susdits neuf mois de l'année dernière ; l'ayant trouvé juste, nous avons reconnu lui être redevables de la somme de 6 213 livres 2 sols qu'il a avancée pour nous, comme on le voit par le susdit état de recette et de dépense, et que nous promettons de lui rendre.</s>
+<s xml:id="m.j3.a1667.m03.s003" corresp="#o.j3.a1667.m03.s003">Mais de crainte que la sœur Marie-Dorothée, qui se dit abbesse de Port-Royal, et celles qui lui sont jointes dans notre monastère de Port-Royal de Paris ne voulussent tirer avantage de ce que nous avons approuvé ces comptes, par lesquels il paraît que tout le revenu de l'abbaye ne se reçoit que sous son nom et sur ses quittances, et que nous ne jouissons que d'une partie du bien de notre dite abbaye, dont on ne nous laisse pas même l'administration.</s>
+<pb n="257v"/><s xml:id="m.j3.a1667.m03.s004" corresp="#o.j3.a1667.m03.s004">Nous avons à dessein déclaré dans l'arrêté du susdit compte que nous ne l'approuvions que pour la décharge dudit sieur Hilaire, mais sans préjudice de nos droits et prétentions.</s>
+<s xml:id="m.j3.a1667.m03.s005" corresp="#o.j3.a1667.m03.s005">Et en outre nous avons dressé et signé le présent acte entre nous, faute de pouvoir le faire par-devant notaire, pour déclarer plus expressément, et tout de nouveau, que nous persistons toujours, en adhérant à nos premiers appels, à appeler de toutes les injustices et usurpations entreprises contre nous, et nommément de l'intrusion de la sœur Marie de Sainte-Dorothée dans la charge d'abbesse, comme aussi de ce qu'elle s'attribue en cette qualité l'administration de tout le bien de notre abbaye, en ne nous assignant qu'une portion pour notre subsistance, tandis qu'elle charge notre monastère d'un grand nombre de filles qu'elle reçoit sans notre consentement dans notre susdite maison de Port-Royal de Paris ; contre toutes ces réceptions, vêtures et professions, et contre toutes les autres entreprises de la susdite sœur Marie de Sainte-Dorothée et de ses adhérentes, nous renouvelons nos premières protestations et nos appels.</s>
+<pb n="258r"/><s xml:id="m.j3.a1667.m03.s006" corresp="#o.j3.a1667.m03.s006">Et pour avoir des témoins de la présente déclaration, nous venons de la faire de vive voix en rendant au sieur Hilaire, en lui parlant à lui-même au parloir, le livre de ses comptes arrêté et signé par nous, en présence de Monsieur de La Beuvre, grand exempt des gardes du Roi, que nous avons pris à témoin avec ledit sieur Hilaire.</s></p>
+<p><s xml:id="m.j3.a1667.m03.s007" corresp="#o.j3.a1667.m03.s007">Fait et dressé en notre monastère de Port-Royal des Champs, relu et signé de nos seings ce 30 mars de la présente année 1667.</s>
+<s xml:id="m.j3.a1667.m03.s008" corresp="#o.j3.a1667.m03.s008">Ainsi signé :</s></p>
+<list>
+<item><s xml:id="m.j3.a1667.m03.s009" corresp="#o.j3.a1667.m03.s009">Madeleine de Sainte-Agnès, abbesse.</s></item>
+<item><s xml:id="m.j3.a1667.m03.s010" corresp="#o.j3.a1667.m03.s010">Sœur Catherine-Agnès de Saint-Paul.</s></item>
+<item><s xml:id="m.j3.a1667.m03.s011" corresp="#o.j3.a1667.m03.s011">Sœur Marie de Sainte-Madeleine, prieure de Port-Royal des Champs.</s></item>
+<item><s xml:id="m.j3.a1667.m03.s012" corresp="#o.j3.a1667.m03.s012">Sœur Marie-Dorothée de l'Incarnation, prieure de Port-Royal de Paris.</s></item>
+<item><s xml:id="m.j3.a1667.m03.s013" corresp="#o.j3.a1667.m03.s013">Sœur Angélique de Saint-Jean, sous-prieure de Port-Royal de Paris.</s></item>
+</list>
+      </div>
+    </body>
+  </text>
+</TEI>

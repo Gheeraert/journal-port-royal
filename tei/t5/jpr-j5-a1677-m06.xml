@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1677.m06">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : juin 1677 (fol. 227r–228r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1677.m06">
+<pb n="227r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f455.item"/>
+<fw type="head" place="top-right">1677. Juin</fw>
+<fw type="folio" place="top-right">227</fw>
+<head><s xml:id="o.j5.a1677.m06.s001"><lb n="1"/>Juin</s></head>
+<p><s xml:id="o.j5.a1677.m06.s002"><lb n="2"/><note place="margin"><supplied reason="reliure">{M.r|Monsieur}</supplied> de Sacy Diacre <supplied reason="reliure">{M.r|Monsieur}</supplied> de Tillemont Soudiacre</note>Le Mardy de la Pentecoste 8.e du Mois <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <del rend="strikethrough">Sacy</del> <add place="above"><choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist</add> donna l'habit a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Anne Geneuieue, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Tourneur la prescha.</s>
+<s xml:id="o.j5.a1677.m06.s003"><choice><abbr>Mad.e</abbr><expan>Madame</expan></choice> de Longueville et <choice><abbr>Mad.e</abbr><expan>Madame</expan></choice> de Brissac assisterent a cette Ceremonie qui avoit esté differé pour ce sujet.</s></p>
+<p><s xml:id="o.j5.a1677.m06.s004"><lb n="3"/>Le Mecredy 9.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Tourneur prescha une seconde fois pour acheuer son Sermon de la veille qu'il avoit esté obligé d'abreger.</s>
+<s xml:id="o.j5.a1677.m06.s005">Il s'adressa toujours a la Nouice qui estoit assise sur une chaire deuant la grille.</s></p>
+<p><s xml:id="o.j5.a1677.m06.s006"><lb n="4"/>Le Dimanche de la Trinité 13.e On auanca Vespres d'un quart d'heure, et apres l'Adoration, On chanta Vespres et un <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts avec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour l'Obit de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Longueville.</s></p>
+<p><s xml:id="o.j5.a1677.m06.s007"><lb n="5"/>Le Lundy 14.e Apres tierces Laudes et la Messe On y dit la Prose &amp; <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi> sur la representation qui estoit au dehors Ainsy on n'entra point.</s></p>
+<p><s xml:id="o.j5.a1677.m06.s008"><lb n="6"/>Le Mardy 15.e Nostre Mere proposa une seconde fois de donner l'habit a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marie Geneuieue.</s></p>
+<p><s xml:id="o.j5.a1677.m06.s009"><lb n="7"/>Le mesme Jour apres Vespres on dit Vespres et un <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts sans chanter pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Liancourt.</s></p>
+<p><s xml:id="o.j5.a1677.m06.s010"><lb n="8"/>Le Mecredy 16.e Apres tierces Laudes &amp; la Messe avec la Prose &amp; <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi> sur la representation On ne sonna que la grosse cloche.</s></p>
+<p><s xml:id="o.j5.a1677.m06.s011"><lb n="9"/><note place="margin"><supplied reason="reliure">Les 4.</supplied> Ecclesiastiques <supplied reason="reliure">estoien</supplied>t <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thiboust <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <supplied reason="reliure">{S.te|Sainte} Mart</supplied>he <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Abbé de la Vergne <gap reason="illisible"/>d et 2. dont je n'ay pas <supplied reason="reliure">les</supplied> noms. Les 2. acolites <gap reason="illisible"/>s <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Montguibert.</note>Le Joudy 17.e Jour de la feste Dieu <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld porta le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement a la Procession accompagné du Diacre &amp; du Soudiacre qui estoient <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Tillemont.</s>
+<s xml:id="o.j5.a1677.m06.s012"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois encensa un acolyte tenoit la Chappe, un autre la nauette, 4. Ecclesiastiques portoient le daix &amp; deux des Cierges.</s>
+<pb n="227v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f456.item"/><fw type="head" place="top-right">1677. Juin</fw></p>
+<p><s xml:id="o.j5.a1677.m06.s013"><lb n="1"/>Le Vendredy 18.e Nostre Mere fit venir Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marie Ge<supplied reason="reliure">neuieue</supplied> au Chapitre pour luy dire qu'elle estoit receue a l'habit.</s></p>
+<p><s xml:id="o.j5.a1677.m06.s014"><lb n="2"/>Le Mecredy 23.e Veille de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jean Baptiste et de l'octaue d<supplied reason="reliure">u</supplied> <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement Vers les onze heures du Matin <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Paulin mourut aux Granges tout en un moment sans qu'on se <supplied reason="reliure">fust</supplied> apperceu d'aucune agonie, une heure apres auoir pris med<supplied reason="reliure">ecine</supplied>.</s></p>
+<p><s xml:id="o.j5.a1677.m06.s015"><lb n="3"/>Le Jeudy 24.e Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist qui porta le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacr<supplied reason="reliure">ement</supplied> a la Procession, ou il se trouua 14. Ecclesiastiques, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Girard, le sousprincipal des Crassins <supplied reason="reliure">et un</supplied> autre porterent le daix, <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Arnauld, Thiboust, Borel, le T<supplied reason="reliure">ourneur</supplied> Janvier &amp; le Doyen de Liege portoient des Cierges, &amp; le rest<supplied reason="reliure">e</supplied> comme le jour de la feste.</s></p>
+<p><s xml:id="o.j5.a1677.m06.s016"><lb n="4"/>L'apresdinée on auanca None, &amp; apres Vespres on fit l'Adorati<supplied reason="reliure">on</supplied> laquelle on resserra le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement.</s></p>
+<p><s xml:id="o.j5.a1677.m06.s017"><lb n="5"/>A six heures et demie on fit le Conuoy de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Paulin mort de <supplied reason="reliure">la</supplied> veille deuant Midy, les <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> l'apporterent des Granges chan<supplied reason="reliure">tant</supplied> <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi>, En suitte duquel les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> chanterent Vespres des Morts seulement, Puis <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Tillemont commenca le <choice><abbr>R.</abbr><expan>Repons</expan></choice> <hi rend="underline"><foreign xml:lang="la" rend="underline">Qui Lazarum</foreign></hi> pour l'enterrement qui se fit dans l'Eglise en la mesme manier<supplied reason="reliure">e</supplied> que celuy des seculiers sans encensemens, Apres que le dehor<supplied reason="reliure">s</supplied> eust acheué de chanter le <choice><abbr>R.</abbr><expan>Repons</expan></choice> <hi rend="underline"><foreign xml:lang="la" rend="underline">De profundis</foreign></hi> &amp; l'oraison, on cha<supplied reason="reliure">nta</supplied> au dedans <hi rend="underline"><foreign xml:lang="la" rend="underline">Clementissime</foreign></hi> a quoy tous les Ecclesiastiques ass<supplied reason="reliure">is</supplied>terent rangez deuant le balustre de l'Autel.</s></p>
+<p><s xml:id="o.j5.a1677.m06.s018"><lb n="6"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Benoist qui estoit icy fit cet Enterrement.</s></p>
+<p><s xml:id="o.j5.a1677.m06.s019"><lb n="7"/>Le Vendredy 25.e il donna l'habit a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marie Geneuie<supplied reason="reliure">ue</supplied> qui fut preschée par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Tourneur, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy Diacre, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Tillemont Soudiacre.</s></p>
+<p><s xml:id="o.j5.a1677.m06.s020"><lb n="8"/>Le mesme jour apres disnée on dit Vespres &amp; les 3. Nocturnes d<supplied reason="reliure">es</supplied> Morts sans chanter pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Paulin.</s>
+<pb n="228r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f457.item"/><fw type="head" place="top-right">1677. Juin</fw><fw type="folio" place="top-right">228</fw></p>
+<p><s xml:id="o.j5.a1677.m06.s021"><lb n="1"/>Le Samedy 26.e Apres tierces on chanta Laudes, La Messe &amp; le <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi> pendant lequel les Ecclesiastiques furent a la representation qui estoit dans l'Eglise a la place de la fosse du deffunt.</s></p>
+<p><s xml:id="o.j5.a1677.m06.s022"><lb n="2"/>On a fait pour luy un trentin a <foreign xml:lang="la" rend="underline">Pretiosa</foreign> &amp; l'aumosne au Reffectoir.</s></p>
+<p><s xml:id="o.j5.a1677.m06.s023"><lb n="3"/>Le Mecredy 30.e A deux heures apres Midy <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist qui estoit venu expres baptisa dans nostre Eglise le fils de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Des prez Libraire de Paris qui fut tenu par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Luzancy qui le nomma Paul François, &amp; <add place="above">par</add> <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertus laquelle sortit pour cela au dehors habillée en seculiere.</s></p>
+<p><s xml:id="o.j5.a1677.m06.s024"><lb n="4"/>Cet Enfant agé de <gap reason="illisible"/> avoit esté ondoyé, Mais tout le reste des prieres et des Ceremonies se firent en la maniere ordinaire.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1677.m06">
+<pb n="227r"/>
+<head><s xml:id="m.j5.a1677.m06.s001" corresp="#o.j5.a1677.m06.s001">JUIN</s></head>
+<p><s xml:id="m.j5.a1677.m06.s002" corresp="#o.j5.a1677.m06.s002">[Note marginale : « M. de Sacy, diacre ; M. de Tillemont, sous-diacre. »] Le mardi de la Pentecôte, 8 du mois, M. de Saint-Benoît [corrigé sur « Sacy »] donna l'habit à ma sœur Anne-Geneviève ; M. Le Tourneux prêcha.</s>
+<s xml:id="m.j5.a1677.m06.s003" corresp="#o.j5.a1677.m06.s003">Mme de Longueville et Mme de Brissac assistèrent à cette cérémonie, qui avait été différée pour ce sujet.</s></p>
+<p><s xml:id="m.j5.a1677.m06.s004" corresp="#o.j5.a1677.m06.s004">Le mercredi 9, M. Le Tourneux prêcha une seconde fois pour achever son sermon de la veille, qu'il avait été obligé d'abréger.</s>
+<s xml:id="m.j5.a1677.m06.s005" corresp="#o.j5.a1677.m06.s005">Il s'adressa toujours à la novice, qui était assise sur une chaise devant la grille.</s></p>
+<p><s xml:id="m.j5.a1677.m06.s006" corresp="#o.j5.a1677.m06.s006">Le dimanche de la Trinité, 13, on avança vêpres d'un quart d'heure, et après l'adoration on chanta les vêpres et un nocturne des morts avec les répons pour l'obit de M. de Longueville.</s></p>
+<p><s xml:id="m.j5.a1677.m06.s007" corresp="#o.j5.a1677.m06.s007">Le lundi 14, après tierce, laudes et la messe ; on y dit la prose et le Libera sur la représentation, qui était au-dehors, de sorte qu'on n'entra point.</s></p>
+<p><s xml:id="m.j5.a1677.m06.s008" corresp="#o.j5.a1677.m06.s008">Le mardi 15, notre Mère proposa une seconde fois de donner l'habit à ma sœur Marie-Geneviève.</s></p>
+<p><s xml:id="m.j5.a1677.m06.s009" corresp="#o.j5.a1677.m06.s009">Le même jour, après vêpres, on dit vêpres et un nocturne des morts sans chanter pour M. de Liancourt.</s></p>
+<p><s xml:id="m.j5.a1677.m06.s010" corresp="#o.j5.a1677.m06.s010">Le mercredi 16, après tierce, laudes et la messe avec la prose et le Libera sur la représentation ; on ne sonna que la grosse cloche.</s></p>
+<p><s xml:id="m.j5.a1677.m06.s011" corresp="#o.j5.a1677.m06.s011">[Note marginale : « Les quatre ecclésiastiques étaient M. Thiboust, M. de Sainte-Marthe, M. l'abbé de La Vergne, […] et deux dont je n'ai pas les noms. Les deux acolytes étaient […] M. de Montguibert. »] Le jeudi 17, jour de la Fête-Dieu, M. Arnauld porta le Saint-Sacrement à la procession, accompagné du diacre et du sous-diacre, qui étaient M. de Sacy et M. de Tillemont.</s>
+<s xml:id="m.j5.a1677.m06.s012" corresp="#o.j5.a1677.m06.s012">M. Bourgeois encensa ; un acolyte tenait la chape, un autre la navette ; quatre ecclésiastiques portaient le dais, et deux les cierges.</s>
+<pb n="227v"/></p>
+<p><s xml:id="m.j5.a1677.m06.s013" corresp="#o.j5.a1677.m06.s013">Le vendredi 18, notre Mère fit venir au chapitre ma sœur Marie-Geneviève pour lui dire qu'elle était reçue à l'habit.</s></p>
+<p><s xml:id="m.j5.a1677.m06.s014" corresp="#o.j5.a1677.m06.s014">Le mercredi 23, veille de saint Jean-Baptiste et de l'octave du Saint-Sacrement, vers onze heures du matin, M. Paulin mourut aux Granges tout d'un coup, sans qu'on se fût aperçu d'aucune agonie, une heure après avoir pris médecine.</s></p>
+<p><s xml:id="m.j5.a1677.m06.s015" corresp="#o.j5.a1677.m06.s015">Le jeudi 24, ce fut M. de Saint-Benoît qui porta le Saint-Sacrement à la procession, où se trouvèrent quatorze ecclésiastiques ; M. de Sainte-Marthe, M. Girard, le sous-principal des Grassins et un autre portèrent le dais ; MM. Arnauld, Thiboust, Borel, Le Tourneux [lecture incertaine], Janvier et le doyen de Liège portaient des cierges, et le reste comme le jour de la fête.</s></p>
+<p><s xml:id="m.j5.a1677.m06.s016" corresp="#o.j5.a1677.m06.s016">L'après-dînée, on avança none, et après vêpres on fit l'adoration, après laquelle on resserra le Saint-Sacrement.</s></p>
+<p><s xml:id="m.j5.a1677.m06.s017" corresp="#o.j5.a1677.m06.s017">À six heures et demie, on fit le convoi de M. Paulin, mort la veille avant midi ; les Messieurs l'apportèrent des Granges en chantant le Libera, après quoi les religieuses chantèrent les vêpres des morts seulement ; puis M. de Tillemont commença le répons Qui Lazarum pour l'enterrement, qui se fit dans l'église de la même manière que celui des séculiers, sans encensements ; après que le dehors eut achevé de chanter le répons De profundis et l'oraison, on chanta au-dedans Clementissime, à quoi tous les ecclésiastiques assistèrent, rangés devant la balustrade de l'autel.</s></p>
+<p><s xml:id="m.j5.a1677.m06.s018" corresp="#o.j5.a1677.m06.s018">M. de Saint-Benoît, qui était ici, fit cet enterrement.</s></p>
+<p><s xml:id="m.j5.a1677.m06.s019" corresp="#o.j5.a1677.m06.s019">Le vendredi 25, il donna l'habit à ma sœur Marie-Geneviève, qui eut pour prédicateur M. Le Tourneux ; M. de Sacy fut diacre, M. de Tillemont sous-diacre.</s></p>
+<p><s xml:id="m.j5.a1677.m06.s020" corresp="#o.j5.a1677.m06.s020">Le même jour, après dîner, on dit les vêpres et les trois nocturnes des morts sans chanter pour M. Paulin.</s>
+<pb n="228r"/></p>
+<p><s xml:id="m.j5.a1677.m06.s021" corresp="#o.j5.a1677.m06.s021">Le samedi 26, après tierce, on chanta laudes, la messe et le Libera, pendant lequel les ecclésiastiques allèrent à la représentation, qui était dans l'église à la place de la fosse du défunt.</s></p>
+<p><s xml:id="m.j5.a1677.m06.s022" corresp="#o.j5.a1677.m06.s022">On a fait pour lui un trentain à Pretiosa, et l'aumône au réfectoire.</s></p>
+<p><s xml:id="m.j5.a1677.m06.s023" corresp="#o.j5.a1677.m06.s023">Le mercredi 30, à deux heures après midi, M. de Saint-Benoît, qui était venu exprès, baptisa dans notre église le fils de M. Desprez, libraire de Paris, qui fut tenu par M. de Luzancy, qui le nomma Paul-François, et par Mlle de Vertus, laquelle sortit pour cela au-dehors, habillée en séculière.</s></p>
+<p><s xml:id="m.j5.a1677.m06.s024" corresp="#o.j5.a1677.m06.s024">Cet enfant, âgé de […] [blanc dans le manuscrit], avait été ondoyé, mais tout le reste des prières et des cérémonies se fit de la manière ordinaire.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

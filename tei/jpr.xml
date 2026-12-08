@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="jpr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal (1661-1696)</title>
+        <respStmt><resp>direction scientifique</resp><name>Tony Gheeraert</name></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <publicationStmt><publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability></publicationStmt>
+      <sourceDesc><p>BnF, mss. Français 17774-17779 (6 vol.).</p></sourceDesc>
+    </fileDesc>
+    <profileDesc><langUsage><language ident="fr">français</language></langUsage></profileDesc>
+  </teiHeader>
+  <xi:include href="t1/jpr-v1.xml"/>
+  <xi:include href="t2/jpr-v2.xml"/>
+  <xi:include href="t3/jpr-v3.xml"/>
+  <xi:include href="t4/jpr-v4.xml"/>
+  <xi:include href="t5/jpr-v5.xml"/>
+  <xi:include href="t6/jpr-v6.xml"/>
+</teiCorpus>

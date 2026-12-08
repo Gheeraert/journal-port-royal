@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j1.a1661.m06">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. I : juin 1661 (fol. 26v–28r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17774</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b9063803w</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j1.a1661.m06">
+<pb n="26v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f33.item"/>
+<p><s xml:id="o.j1.a1661.m06.s001"><lb n="1"/>Le <choice><abbr>p<hi rend="sup">r</hi></abbr><expan>premier</expan></choice> Juin la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Angelique receut les <choice><abbr>SS.</abbr><expan>Saints</expan></choice> Sacremens<supplied reason="reliure">;</supplied>
+<lb n="2"/>ce fut <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> du Mont qui les lui donna.</s>
+<s xml:id="o.j1.a1661.m06.s002">Un moment ap<supplied reason="reliure">res</supplied>
+<lb n="3"/>qu'elle les eut receus, elle tomba dans une telle extre<lb n="4" break="no"/>mité qu'on la crut à l'Agonie, et que tout au plus el<supplied reason="reliure">le</supplied>
+<lb n="5"/>iroit jusqu'à midy.</s>
+<s xml:id="o.j1.a1661.m06.s003">Tous nos Confesseurs la vinrent
+<lb n="6"/>voir pour faire les prieres de l'agonie et pour l'assist<supplied reason="reliure">er</supplied>
+<lb n="7"/>à la mort, et <choice><abbr>cōe</abbr><expan>comme</expan></choice> on n'attendoit plus autre chose, elle
+<lb n="8"/>revint tout d'un coup, et parla, et fut beaucoup sou<lb n="9" break="no"/>lagée.</s></p>
+<p><s xml:id="o.j1.a1661.m06.s004"><lb n="10"/>Le 12. Juin jour de la <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Trinité nos Confesseur<supplied reason="reliure">s</supplied>
+<fw type="catch" place="bottom">se retirerent</fw><pb n="27r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f33.item"/><fw type="folio" place="top-right">27.</fw><lb n="1"/>se retirerent, <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de Rebours ayant dit la Messe d'apres Pri<lb n="2" break="no"/>mes, et <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> du Mont chanté la grande Messe, <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> d'Alençon
+<lb n="3"/>s'estant retiré dés la veille.</s>
+<s xml:id="o.j1.a1661.m06.s005">Nous demeurames donc sans
+<lb n="4"/>Confesseurs, <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Canut demeurant seul de prestre au
+<lb n="5"/>dehors pour les besoins, Encore <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Bail ne le permit il
+<lb n="6"/>que difficilement, et en consideration qu'on l'asseura qu'il
+<lb n="7"/>ne confessoit plus.</s></p>
+<p><s xml:id="o.j1.a1661.m06.s006"><lb n="8"/>Ensuite de cela <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> ecrivit à <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> le Juge pour le sup<lb n="9" break="no"/>plier de venir confesser la veille du <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Sacrement les sœurs
+<lb n="10"/>qui se presenteroient, ce qu'il fit avec beaucoup d'affection,
+<lb n="11"/>ce qu'il temoigna deux jours apres estant venu exprez
+<lb n="12"/>s'offrir pour ce qu'on desiroit de lui, parlant fort avantageu<lb n="13" break="no"/>sement de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Singlin et de sa conduitte.</s></p>
+<p><s xml:id="o.j1.a1661.m06.s007"><lb n="14"/>Quelques jours apres <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Bail vint ici dire la messe, il vou<lb n="15" break="no"/>lut voir le noviciat, et apres leur avoir dit deux ou trois mots
+<lb n="16"/>d'exhortation, il leur donna un petit Catechisme qu'il a
+<lb n="17"/>composé, leur recommandant fort de l'apprendre parce
+<lb n="18"/>qu'il les interrogeroit dessus.</s>
+<s xml:id="o.j1.a1661.m06.s008">Et sur ce qu'on lui representa
+<lb n="19"/>qu'il y en avoit plusieurs qui auroient bien de la peine à
+<lb n="20"/>l'apprendre par cœur, il repondit qu'il se contenteroit pour<lb n="21" break="no"/>vu qu'elles en sceussent la substance, et ainsi il les conge<lb n="22" break="no"/>dia fort satisfait de ce qu'on avoit accepté son Catechisme.</s>
+<s xml:id="o.j1.a1661.m06.s009"><lb n="23"/>Il donna à la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Prieure un autre livre pour la Commu<lb n="24" break="no"/>nauté portant pour titre <hi rend="underline">les exercices du Cœur</hi>, qu'il prisa
+<lb n="25"/>fort, lui disant qu'elle eut soin de le faire lire, mais que
+<lb n="26"/>pour le Catechisme qu'il falloit avoir grand soin de le
+<lb n="27"/>faire apprendre aux Novices, parceque tout dependoit
+<lb n="28"/>d'estre bien fondé dans la foy, et que puis apres en se ser<lb n="29" break="no"/>vant du livre qu'il venoit de donner pour la commu<lb n="30" break="no"/>nauté elles apprendroient sans peine à faire l'oraison.</s></p>
+<p><s xml:id="o.j1.a1661.m06.s010"><lb n="31"/>Le 22. Juin la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Angelique fut si <choice><abbr>extraordinairem<hi rend="sup">t</hi></abbr><expan>extraordinairement</expan></choice>
+<lb n="32"/>malade qu'on crut qu'elle ne pourroit pas passer la nuit,
+<lb n="33"/>c'est pourquoi on lui donna le <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>saint</expan></choice> Viatique entre dix et
+<lb n="34"/>onze heures du soir.</s>
+<s xml:id="o.j1.a1661.m06.s011">Depuis cette communion elle re<lb n="35" break="no"/>ceut un grand soulagement.</s></p>
+<p><s xml:id="o.j1.a1661.m06.s012"><lb n="36"/>Ce fut en ce tems <del rend="strikethrough">la</del> que <choice><abbr>M<hi rend="sup">rs</hi></abbr><expan>Messieurs</expan></choice> les Grands Vicaires publi<pb n="27v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f34.item"/><lb n="1" break="no"/>erent leur premier <choice><abbr>mandem<hi rend="sup">t</hi></abbr><expan>mandement</expan></choice> pour la signature du Formulai<lb n="2" break="no"/>re.</s>
+<s xml:id="o.j1.a1661.m06.s013"><choice><abbr>Cōe</abbr><expan>Comme</expan></choice> ils y avoient suffisament marqué la distinction
+<lb n="3"/>qu'il falloit faire entre ce qui appartenoit à la foy et ce qu<supplied reason="reliure">i</supplied>
+<lb n="4"/>n'estoit que de fait, toutes les personnes qui aimoient la
+<lb n="5"/>verité croyoient qu'on pourroit signer sans crainte en suite
+<lb n="6"/>de ce mandement.</s>
+<s xml:id="o.j1.a1661.m06.s014">L'on nous y obligea par cette raison, mais ce ne
+<lb n="7"/>fut pas sans d'extremes repugnances de nostre part, quoi qu'à la fi<supplied reason="reliure">n</supplied>
+<lb n="8"/>nous les soumismes aux lumieres des personnes de qui nous prenio<supplied reason="reliure">ns</supplied>
+<lb n="9"/>les avis, et qui nous firent voir que dans une occasion de cette
+<lb n="10"/>importance il ne falloit pas donner occasion au scandale qu<supplied reason="reliure">e</supplied>
+<lb n="11"/>l'on prendroit de nostre conduite, si par un scrupule qui n'avoi<supplied reason="reliure">t</supplied>
+<lb n="12"/>pas assez de fondement on refusoit de rendre cette marque de
+<lb n="13"/>soumission aux puissances Ecclesiastiques.</s>
+<s xml:id="o.j1.a1661.m06.s015">Ainsi nous si<lb n="14" break="no"/>gnasmes ce mandement le 23. juin avec beaucoup de peine,
+<lb n="15"/><note place="margin"><unclear>nous croyant que ce n'estoit que pour la forme, quoique l'on n'en ait pas inventé ce certificat</unclear></note>
+<lb n="16"/>Et la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Angelique qui estoit tres mal, temoigna qu'elle
+<lb n="17"/>avoit de la joye de ce que sa maladie lui estoit un sujet
+<lb n="18"/>legitime de ne le pas faire, n'y pouvant avoir qu'une
+<lb n="19"/>absolüe necessité qui dust contraindre à prendre part en
+<lb n="20"/>quelque maniere que ce pust estre à cet ouvrage de tene<lb n="21" break="no"/>bres, et à ce mystere d'iniquité.</s></p>
+<p><s xml:id="o.j1.a1661.m06.s016"><lb n="22"/><choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> Bail fit paroistre dans ce tems qu'il estoit fort m<supplied reason="reliure">al</supplied>
+<lb n="23"/>satisfait de ce mandement des grands vicaires, et comme
+<lb n="24"/>c'est un bon homme qui dit souvent des choses par sim<lb n="25" break="no"/>plicité à quoi il ne prend pas garde, parlant à quelqu<supplied reason="reliure">es</supplied><lb n="26" break="no"/>unes de nous sur ce sujet il rapportoit les divers avis d<supplied reason="reliure">e</supplied>
+<lb n="27"/>plusieurs personnes sur ce mandement, et que les Jansenis<lb n="28" break="no"/>tes en triomphoient, et il ajousta, mais nous autres nou<supplied reason="reliure">s</supplied>
+<lb n="29"/>machinons quelque chose, et l'on verra s'ils y trouveront
+<lb n="30"/>leur compte.</s></p>
+<p><s xml:id="o.j1.a1661.m06.s017"><lb n="31"/>Une de nos Sœurs fit un songe vers ce tems là qui f<supplied reason="reliure">ut</supplied>
+<lb n="32"/><choice><abbr>interpret<hi rend="sup">é</hi></abbr><expan>interpreté</expan></choice> par ce qui arriva depuis.</s>
+<s xml:id="o.j1.a1661.m06.s018">Car lors qu'on se rejou<supplied reason="reliure">is</supplied><lb n="33" break="no"/>soit davantage de la fermeté que Dieu donnoit à <choice><abbr>M<hi rend="sup">rs</hi></abbr><expan>Messieurs</expan></choice> les
+<lb n="34"/>Grands Vicaires pour soutenir leur mandement contre
+<lb n="35"/>les menaces qu'on leur faisoit de la Cour pour les oblig<supplied reason="reliure">er</supplied>
+<lb n="36"/>de le retracter, elle vit une nuit un grand arbre tout
+<lb n="37"/>fleury dont elle admiroit la beauté, et comme elle le
+<fw type="catch" place="bottom">regardoit</fw><pb n="28r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f34.item"/><fw type="folio" place="top-right">28.</fw><lb n="1"/>regardoit elle fut surprise de voir qu'il tomba par terre tout
+<lb n="2"/>en un moment, et quelqu'un lui dit, vous en estonnez vous, il
+<lb n="3"/>n'avoit pas de racines.</s></p>
+<p><s xml:id="o.j1.a1661.m06.s019"><lb n="4"/>Le 28. Juin <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Bail alla à <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice> des champs où il interro<lb n="5" break="no"/>gea toutes les Sœurs pour tascher à decouvrir les erreurs dont
+<lb n="6"/>nous sommes soupçonnées, mais il ne trouva pas ce qu'il
+<lb n="7"/>cherchoit pour user de ses termes;</s>
+<s xml:id="o.j1.a1661.m06.s020">Il dit à quelques unes que
+<lb n="8"/>c'estoit un miracle qu'ayant esté environnées depuis si long<lb n="9" break="no"/>tems de personnes suspectes, elles n'eussent point contracté
+<lb n="10"/>leur mauvaise doctrine:</s>
+<s xml:id="o.j1.a1661.m06.s021">de sorte que les preschant le len<lb n="11" break="no"/>demain jour de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Pierre et de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Paul, il justifia haute<lb n="12" break="no"/>ment leur innocence, les exhortant à laisser parler ces
+<lb n="13"/>langues venimeuses et serpentines, et de ne s'en point mettre
+<lb n="14"/>en peine; qu'il estoit temoin de la pureté de leur foy et de la
+<lb n="15"/>sincerité de leur vertu.</s>
+<s xml:id="o.j1.a1661.m06.s022">Il revint à Paris le mesme jour, <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>
+<lb n="16"/>d'Andilly l'ayant mené et ramené.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j1.a1661.m06">
+<pb n="26v"/>
+<p><s xml:id="m.j1.a1661.m06.s001" corresp="#o.j1.a1661.m06.s001">Le 1er juin, la mère Angélique reçut les saints sacrements ; ce fut M. du Mont qui les lui donna.</s>
+<s xml:id="m.j1.a1661.m06.s002" corresp="#o.j1.a1661.m06.s002">Un moment après qu'elle les eut reçus, elle tomba dans une telle extrémité qu'on la crut à l'agonie, et que tout au plus elle irait jusqu'à midi.</s>
+<s xml:id="m.j1.a1661.m06.s003" corresp="#o.j1.a1661.m06.s003">Tous nos confesseurs la vinrent voir pour faire les prières de l'agonie et pour l'assister à la mort ; et comme on n'attendait plus autre chose, elle revint tout d'un coup, parla, et fut beaucoup soulagée.</s></p>
+<p><pb n="27r"/><s xml:id="m.j1.a1661.m06.s004" corresp="#o.j1.a1661.m06.s004">Le 12 juin, jour de la Sainte-Trinité, nos confesseurs se retirèrent, M. de Rebours ayant dit la messe d'après prime et M. du Mont chanté la grand-messe, M. d'Alençon s'étant retiré dès la veille.</s>
+<s xml:id="m.j1.a1661.m06.s005" corresp="#o.j1.a1661.m06.s005">Nous demeurâmes donc sans confesseurs, M. Canut demeurant seul prêtre au dehors pour les besoins ; encore M. Bail ne le permit-il que difficilement, et en considération de ce qu'on l'assura qu'il ne confessait plus.</s></p>
+<p><s xml:id="m.j1.a1661.m06.s006" corresp="#o.j1.a1661.m06.s006">Ensuite de cela, notre Mère écrivit à M. Le Juge pour le supplier de venir confesser, la veille du Saint-Sacrement, les sœurs qui se présenteraient, ce qu'il fit avec beaucoup d'affection, ce qu'il témoigna deux jours après, étant venu exprès s'offrir pour ce qu'on désirait de lui, et parlant fort avantageusement de M. Singlin et de sa conduite.</s></p>
+<p><s xml:id="m.j1.a1661.m06.s007" corresp="#o.j1.a1661.m06.s007">Quelques jours après, M. Bail vint ici dire la messe ; il voulut voir le noviciat, et après leur avoir dit deux ou trois mots d'exhortation, il leur donna un petit catéchisme qu'il a composé, leur recommandant fort de l'apprendre parce qu'il les interrogerait dessus.</s>
+<s xml:id="m.j1.a1661.m06.s008" corresp="#o.j1.a1661.m06.s008">Et sur ce qu'on lui représenta qu'il y en avait plusieurs qui auraient bien de la peine à l'apprendre par cœur, il répondit qu'il se contenterait qu'elles en sussent la substance ; et ainsi il les congédia, fort satisfait de ce qu'on avait accepté son catéchisme.</s>
+<s xml:id="m.j1.a1661.m06.s009" corresp="#o.j1.a1661.m06.s009">Il donna à la mère prieure un autre livre pour la communauté, portant pour titre Les Exercices du cœur, qu'il prisa fort, lui disant qu'elle eût soin de le faire lire, mais que, pour le catéchisme, il fallait avoir grand soin de le faire apprendre aux novices, parce que tout dépendait d'être bien fondé dans la foi, et que puis après, en se servant du livre qu'il venait de donner pour la communauté, elles apprendraient sans peine à faire l'oraison.</s></p>
+<p><s xml:id="m.j1.a1661.m06.s010" corresp="#o.j1.a1661.m06.s010">Le 22 juin, la mère Angélique fut si extraordinairement malade qu'on crut qu'elle ne pourrait pas passer la nuit ; c'est pourquoi on lui donna le saint viatique entre dix et onze heures du soir.</s>
+<s xml:id="m.j1.a1661.m06.s011" corresp="#o.j1.a1661.m06.s011">Depuis cette communion, elle reçut un grand soulagement.</s></p>
+<p><pb n="27v"/><s xml:id="m.j1.a1661.m06.s012" corresp="#o.j1.a1661.m06.s012">Ce fut en ce temps que MM. les grands vicaires publièrent leur premier mandement pour la signature du Formulaire.</s>
+<s xml:id="m.j1.a1661.m06.s013" corresp="#o.j1.a1661.m06.s013">Comme ils y avaient suffisamment marqué la distinction qu'il fallait faire entre ce qui appartenait à la foi et ce qui n'était que de fait, toutes les personnes qui aimaient la vérité croyaient qu'on pourrait signer sans crainte en suite de ce mandement.</s>
+<s xml:id="m.j1.a1661.m06.s014" corresp="#o.j1.a1661.m06.s014">L'on nous y obligea par cette raison, mais ce ne fut pas sans d'extrêmes répugnances de notre part, quoiqu'à la fin nous les soumissions aux lumières des personnes de qui nous prenions les avis, et qui nous firent voir que, dans une occasion de cette importance, il ne fallait pas donner lieu au scandale que l'on prendrait de notre conduite si, par un scrupule qui n'avait pas assez de fondement, on refusait de rendre cette marque de soumission aux puissances ecclésiastiques.</s>
+<s xml:id="m.j1.a1661.m06.s015" corresp="#o.j1.a1661.m06.s015">Ainsi nous signâmes ce mandement le 23 juin avec beaucoup de peine ; et la mère Angélique, qui était très mal, témoigna qu'elle avait de la joie de ce que sa maladie lui était un sujet légitime de ne le pas faire, n'y pouvant avoir qu'une absolue nécessité qui dût contraindre à prendre part, de quelque manière que ce pût être, à cet ouvrage de ténèbres et à ce mystère d'iniquité.</s></p>
+<p><s xml:id="m.j1.a1661.m06.s016" corresp="#o.j1.a1661.m06.s016">M. Bail fit paraître dans ce temps qu'il était fort mal satisfait de ce mandement des grands vicaires ; et comme c'est un bonhomme qui dit souvent des choses par simplicité, à quoi il ne prend pas garde, parlant à quelques-unes de nous sur ce sujet, il rapportait les divers avis de plusieurs personnes sur ce mandement, et que les jansénistes en triomphaient ; et il ajouta : « Mais nous autres, nous machinons quelque chose, et l'on verra s'ils y trouveront leur compte. »</s></p>
+<p><s xml:id="m.j1.a1661.m06.s017" corresp="#o.j1.a1661.m06.s017">Une de nos sœurs fit vers ce temps-là un songe qui fut interprété par ce qui arriva depuis.</s>
+<pb n="28r"/><s xml:id="m.j1.a1661.m06.s018" corresp="#o.j1.a1661.m06.s018">Car lorsqu'on se réjouissait davantage de la fermeté que Dieu donnait à MM. les grands vicaires pour soutenir leur mandement contre les menaces qu'on leur faisait de la cour pour les obliger à le rétracter, elle vit une nuit un grand arbre tout fleuri dont elle admirait la beauté ; et comme elle le regardait, elle fut surprise de voir qu'il tomba par terre tout en un moment, et quelqu'un lui dit : « Vous en étonnez-vous ? Il n'avait pas de racines. »</s></p>
+<p><s xml:id="m.j1.a1661.m06.s019" corresp="#o.j1.a1661.m06.s019">Le 28 juin, M. Bail alla à Port-Royal des Champs, où il interrogea toutes les sœurs pour tâcher de découvrir les erreurs dont nous sommes soupçonnées ; mais il ne trouva pas ce qu'il cherchait, pour user de ses termes.</s>
+<s xml:id="m.j1.a1661.m06.s020" corresp="#o.j1.a1661.m06.s020">Il dit à quelques-unes que c'était un miracle qu'ayant été environnées depuis si longtemps de personnes suspectes, elles n'eussent point contracté leur mauvaise doctrine ;</s>
+<s xml:id="m.j1.a1661.m06.s021" corresp="#o.j1.a1661.m06.s021">de sorte que, les prêchant le lendemain, jour de saint Pierre et saint Paul, il justifia hautement leur innocence, les exhortant à laisser parler ces langues venimeuses et serpentines et à ne s'en point mettre en peine ; qu'il était témoin de la pureté de leur foi et de la sincérité de leur vertu.</s>
+<s xml:id="m.j1.a1661.m06.s022" corresp="#o.j1.a1661.m06.s022">Il revint à Paris le même jour, M. d'Andilly l'ayant mené et ramené.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

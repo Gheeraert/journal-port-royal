@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1680.m11r">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : novembre 1680 : relation de la visite de M. Le Moine à l'archevêque (fol. 108r–109v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1680.m11r">
+<pb n="108r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f249.item"/>
+<fw type="folio" place="top-right">108</fw>
+<p><s xml:id="o.j6.a1680.m11r.s001"><lb n="1"/>M. l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> de Paris ayant declaré a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Grenet ancien Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist le 14. du Mois de Nouembre 1680. qu'il approuuoit <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Moine pour Confesseur des Religieuses de Port Royal sur le temoignage que luy en auoit rendu M. le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Louis.</s>
+<s xml:id="o.j6.a1680.m11r.s002">M. le Moine alla le voir le 19. du mesme mois conduit par M. le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist, &amp; luy fit son compliment en ces termes.</s>
+<s xml:id="o.j6.a1680.m11r.s003">Je viens Monseigneur temoigner a vostre Grandeur ma tres humble reconnoissance de l'honneur qu'elle m'a fait de me nommer pour Confesseur des Religieuses de Port Royal &amp; receuoir les ordres qu'il luy plaira de me donner pour la direction de cette Maison.</s>
+<s xml:id="o.j6.a1680.m11r.s004">M. l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> luy rapporta auec vn visage ouuert le temoignage que M. le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> <del rend="strikethrough">Benoist</del> Louis auoit rendu de luy.</s>
+<s xml:id="o.j6.a1680.m11r.s005">En suite parlant a M. le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist &amp; a luy, mais se tournant bien plus souuent de son costé, &amp; touchant presque sa teste de la sienne, il se mit a leur declarer ses sentimens sur la conduite passée du Monastere de <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice> &amp; voicy les principales choses qu'il leur dit.</s>
+<s xml:id="o.j6.a1680.m11r.s006">Que depuis long temps cette maison auoit esté sous la conduite de personnes qui n'auoient point eu de dependance ny de relation a leur Superieur &amp; a leur Archeuesque; qu'ils auoient soustrait les Religieuses de son obeissance, &amp; tellement attachées a leurs sentimens, qu'elles ne vouloient plus ecouter ny suiure d'autre voix.</s>
+<s xml:id="o.j6.a1680.m11r.s007">Qu'il y auoit eu de la science dans cette maison, c'est a dire, dit il dans ceux qui la gouuernoient, &amp; qu'ils auoient esté les plus habiles du temps, mais que leur science n'auoit pas esté accompagnée d'humilité &amp; de soumission:</s>
+<s xml:id="o.j6.a1680.m11r.s008">Que <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist &amp; <choice><abbr>S.</abbr><expan>Saint</expan></choice> Bernard auoient enseigné a leurs Religieux vne obeissance presque aueugle, a tous les commandemens de leurs Superieurs, a moins qu'ils ne fussent manifestement contre la loy de Dieu</s>
+<s xml:id="o.j6.a1680.m11r.s009">que <choice><abbr>S.</abbr><expan>Saint</expan></choice> Bernard vouloit mesme qu'on obeist lors qu'il y auoit vne opinion
+<pb n="108v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f250.item"/><lb n="1"/>probable du costé du Superieur:</s>
+<s xml:id="o.j6.a1680.m11r.s010">qu'au contraire on auoit inspiré aux Religieuses vn esprit d'independance, &amp; de ne faire que ce que leurs Directeurs &amp; leurs amis approuuoient.</s>
+<s xml:id="o.j6.a1680.m11r.s011">Qu'il auoit fallu que l'ordre public leur cedast par condescendance, &amp; qu'au lieu de reconnoistre la grace qu'on leur faisoit, elles s'estoient vantées d'auoir forcé l'ordre public de leur ceder.</s>
+<s xml:id="o.j6.a1680.m11r.s012">Qu'on auoit enseigné des maximes qui tendoient a rendre les inferieurs independans d'autre jugement que du leur; &amp; que cela paroissoit principalement dans les Apologies qu'on auoit publiées pour les Religieuses de <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice></s>
+<s xml:id="o.j6.a1680.m11r.s013">M. le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist luy repondit que cela s'estoit fait du temps de son predecesseur.</s>
+<s xml:id="o.j6.a1680.m11r.s014">Il reprit la parole &amp; dit que les Requestes &amp; les lettres qu'on luy auoit adressées depuis qu'il estoit Archeuesque ressentoient tousjours le mesme esprit, qu'on estoit venu quelque fois luy proposer des bagatelles, mais que pour les choses plus importantes du gouuernem<choice><abbr>t.</abbr><expan>ent</expan></choice> on n'auoit eu aucune relation a luy:</s>
+<s xml:id="o.j6.a1680.m11r.s015">Qu'on auoit fait courir le bruit que ce qu'il auoit fait l'année passée a cette maison, il ne l'auoit fait que par le mouuement de la Cour &amp; par vne basse complaisance au Roy &amp; non par son propre mouuement, que cela n'estoit pas ainsy; qu'a la verité le Roy luy en auoit donné l'ordre, mais qu'il auoit aussy voulu le faire luy mesme, &amp; que le mal qu'il auoit fait a cette maison n'estoit que pour son bien, &amp; parce qu'il luy estoit expedient de la traitter comme il auoit fait, par ou il sembloit signifier que l'independance que les autres Confesseurs auoient de luy estoit le motif qui l'auoit porté a les exclure &amp; afin de se rendre plus maistre dans cette maison.</s></p>
+<p><s xml:id="o.j6.a1680.m11r.s016"><lb n="2"/>Marquant encore l'attache excessiue que les Religieuses auoient eu a leurs directeurs &amp; a leurs amis, il dit qu'il auoit en main vne boëtte ou il y auoit du crane de M. de Bagnols &amp; d'autres Reliques semblables que les Religieuses portoient sur elles.</s>
+<s xml:id="o.j6.a1680.m11r.s017">Il dit a M. le Moine qu'il deuoit trauailler a ramener les esprits des Religieuses a l'obeissance &amp; la soumission qu'elles deuoient a leur Superieur &amp; a leur Archeuesque, qu'il ne deuoit pas pourtant aller si loin
+<pb n="109r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f251.item"/><fw type="folio" place="top-right">109</fw><lb n="1"/>que celuy qui l'auoit precedé dans l'employ de Confesseur; qu'il falloit vser de moderation &amp; de discretion dans leur conduite, puis il ajousta qu'il n'esperoit presque pas qu'on pust les faire reuenir a leur deuoir, tant on les en auoit destournées.</s>
+<s xml:id="o.j6.a1680.m11r.s018">M. le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist pour temperer cette parole, qui fut la plus forte de tout son discours, luy dit alors, Monseigneur elles sont bien disposées a rendre toutes sortes de respects &amp; d'obeissances a Vostre Grandeur; &amp; elles esperent aussy qu'elle leur rendra la liberté qu'elle leur a ostée, &amp; les retablira dans leur premier estat.</s>
+<s xml:id="o.j6.a1680.m11r.s019">M. l'Archeuesque donna a entendre que c'estoit encore vne chose eloignée, &amp; que neanmoins si elles rentroient dans l'obeissance &amp; la dependance qu'il desiroit, il se porteroit volontiers a leur retablissement.</s>
+<s xml:id="o.j6.a1680.m11r.s020">Il assura qu'il auoit tousjours de la bonne volonté pour elles, &amp; qu'il les auoit fauorisées en quelques rencontres, particulierement dans l'affaire de M. de Pontis, dont il auoit esté l'arbitre:</s>
+<s xml:id="o.j6.a1680.m11r.s021">Qu'il n'auoit pas dessein de remuer l'ancien bourbier ny de toucher a cette Camarine.</s>
+<s xml:id="o.j6.a1680.m11r.s022">Qu'il souhaittoit que les Religieuses ne s'appliquassent qu'a l'obseruance de leur regle &amp; aux choses de leur profession, sans se mesler d'autres affaires.</s>
+<s xml:id="o.j6.a1680.m11r.s023">Enfin il conclut son entretien qui dura bien vne demie heure en disant a M. le Moine: <foreign xml:lang="la" rend="underline">Mitte sapientem &amp; nihil ei dicas.</foreign></s>
+<s xml:id="o.j6.a1680.m11r.s024">Et il parut par ce qu'il luy dit qu'il le croyoit vne personne neutre &amp; point preuenue de part ny d'autre.</s>
+<pb n="109v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f252.item"/></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1680.m11r">
+<pb n="108r"/>
+<p><s xml:id="m.j6.a1680.m11r.s001" corresp="#o.j6.a1680.m11r.s001">L'archevêque de Paris ayant déclaré le 14 novembre 1680 à M. Grenet, ancien curé de Saint-Benoît, qu'il approuvait M. Le Moine comme confesseur des religieuses de Port-Royal, sur le témoignage que lui en avait rendu M. le curé de Saint-Louis.</s>
+<s xml:id="m.j6.a1680.m11r.s002" corresp="#o.j6.a1680.m11r.s002">M. Le Moine alla le voir le 19 du même mois, conduit par M. le curé de Saint-Benoît, et lui fit son compliment en ces termes.</s>
+<s xml:id="m.j6.a1680.m11r.s003" corresp="#o.j6.a1680.m11r.s003">« Je viens, Monseigneur, témoigner à Votre Grandeur ma très humble reconnaissance de l'honneur qu'elle m'a fait de me nommer confesseur des religieuses de Port-Royal, et recevoir les ordres qu'il lui plaira de me donner pour la direction de cette maison. »</s>
+<s xml:id="m.j6.a1680.m11r.s004" corresp="#o.j6.a1680.m11r.s004">M. l'Archevêque lui rapporta, avec un visage ouvert, le témoignage que M. le curé de Saint-Louis avait rendu de lui.</s>
+<s xml:id="m.j6.a1680.m11r.s005" corresp="#o.j6.a1680.m11r.s005">Ensuite, parlant à M. le curé de Saint-Benoît et à lui, mais se tournant bien plus souvent de son côté, et touchant presque sa tête de la sienne, il se mit à leur déclarer ses sentiments sur la conduite passée du monastère de Port-Royal ; voici les principales choses qu'il leur dit.</s>
+<s xml:id="m.j6.a1680.m11r.s006" corresp="#o.j6.a1680.m11r.s006">Que depuis longtemps cette maison avait été sous la conduite de personnes qui n'avaient eu aucune dépendance ni aucune relation à l'égard de leur supérieur et de leur archevêque ; qu'ils avaient soustrait les religieuses à son obéissance, et les avaient si bien attachées à leurs sentiments qu'elles ne voulaient plus écouter ni suivre d'autre voix.</s>
+<s xml:id="m.j6.a1680.m11r.s007" corresp="#o.j6.a1680.m11r.s007">Qu'il y avait eu de la science dans cette maison, c'est-à-dire, précisa-t-il, chez ceux qui la gouvernaient, et qu'ils avaient été les plus habiles du temps, mais que leur science n'avait pas été accompagnée d'humilité et de soumission.</s>
+<s xml:id="m.j6.a1680.m11r.s008" corresp="#o.j6.a1680.m11r.s008">Que saint Benoît et saint Bernard avaient enseigné à leurs religieux une obéissance presque aveugle à tous les commandements de leurs supérieurs, à moins qu'ils ne fussent manifestement contraires à la loi de Dieu ;</s>
+<pb n="108v"/><s xml:id="m.j6.a1680.m11r.s009" corresp="#o.j6.a1680.m11r.s009">que saint Bernard voulait même qu'on obéît lorsqu'il y avait une opinion probable du côté du supérieur ;</s>
+<s xml:id="m.j6.a1680.m11r.s010" corresp="#o.j6.a1680.m11r.s010">qu'au contraire on avait inspiré aux religieuses un esprit d'indépendance, et de ne faire que ce que leurs directeurs et leurs amis approuvaient.</s>
+<s xml:id="m.j6.a1680.m11r.s011" corresp="#o.j6.a1680.m11r.s011">Qu'il avait fallu que l'ordre public leur cédât par condescendance, et qu'au lieu de reconnaître la grâce qu'on leur faisait, elles s'étaient vantées d'avoir forcé l'ordre public à leur céder.</s>
+<s xml:id="m.j6.a1680.m11r.s012" corresp="#o.j6.a1680.m11r.s012">Qu'on avait enseigné des maximes qui tendaient à rendre les inférieurs indépendants de tout autre jugement que le leur, et que cela paraissait principalement dans les apologies qu'on avait publiées pour les religieuses de Port-Royal.</s>
+<s xml:id="m.j6.a1680.m11r.s013" corresp="#o.j6.a1680.m11r.s013">M. le curé de Saint-Benoît lui répondit que cela s'était fait du temps de son prédécesseur.</s>
+<s xml:id="m.j6.a1680.m11r.s014" corresp="#o.j6.a1680.m11r.s014">Il reprit la parole et dit que les requêtes et les lettres qu'on lui avait adressées depuis qu'il était archevêque se ressentaient toujours du même esprit ; qu'on était venu quelquefois lui proposer des bagatelles, mais que, pour les choses les plus importantes du gouvernement, on n'avait eu aucune relation avec lui.</s>
+<s xml:id="m.j6.a1680.m11r.s015" corresp="#o.j6.a1680.m11r.s015">Qu'on avait fait courir le bruit que ce qu'il avait fait l'année passée à cette maison, il ne l'avait fait que sous l'impulsion de la cour et par une basse complaisance envers le roi, et non de son propre mouvement ; que cela n'était pas ainsi ; qu'à la vérité le roi lui en avait donné l'ordre, mais qu'il avait aussi voulu le faire lui-même, et que le mal qu'il avait fait à cette maison n'était que pour son bien, parce qu'il lui était utile d'être traitée comme il l'avait fait : par où il semblait signifier que l'indépendance que les autres confesseurs avaient à son égard était le motif qui l'avait porté à les exclure, afin de se rendre plus maître dans cette maison.</s></p>
+<p><s xml:id="m.j6.a1680.m11r.s016" corresp="#o.j6.a1680.m11r.s016">Marquant encore l'attachement excessif que les religieuses avaient eu pour leurs directeurs et leurs amis, il dit qu'il avait en main une boîte où il y avait du crâne de M. de Bagnols et d'autres reliques semblables que les religieuses portaient sur elles.</s>
+<pb n="109r"/><s xml:id="m.j6.a1680.m11r.s017" corresp="#o.j6.a1680.m11r.s017">Il dit à M. Le Moine qu'il devait travailler à ramener les esprits des religieuses à l'obéissance et à la soumission qu'elles devaient à leur supérieur et à leur archevêque, mais qu'il ne devait pas pourtant aller si loin que celui qui l'avait précédé dans l'emploi de confesseur ; qu'il fallait user de modération et de discrétion dans leur conduite ; puis il ajouta qu'il n'espérait presque pas qu'on pût les faire revenir à leur devoir, tant on les en avait détournées.</s>
+<s xml:id="m.j6.a1680.m11r.s018" corresp="#o.j6.a1680.m11r.s018">M. le curé de Saint-Benoît, pour tempérer cette parole, qui fut la plus forte de tout son discours, lui dit alors : « Monseigneur, elles sont bien disposées à rendre toutes sortes de respects et d'obéissance à Votre Grandeur, et elles espèrent aussi qu'elle leur rendra la liberté qu'elle leur a ôtée, et les rétablira dans leur premier état. »</s>
+<s xml:id="m.j6.a1680.m11r.s019" corresp="#o.j6.a1680.m11r.s019">M. l'Archevêque donna à entendre que c'était encore une chose éloignée, mais que néanmoins, si elles rentraient dans l'obéissance et la dépendance qu'il désirait, il se porterait volontiers à leur rétablissement.</s>
+<s xml:id="m.j6.a1680.m11r.s020" corresp="#o.j6.a1680.m11r.s020">Il assura qu'il avait toujours de la bonne volonté pour elles, et qu'il les avait favorisées en quelques rencontres, particulièrement dans l'affaire de M. de Pontis, dont il avait été l'arbitre.</s>
+<s xml:id="m.j6.a1680.m11r.s021" corresp="#o.j6.a1680.m11r.s021">Qu'il n'avait pas dessein de remuer l'ancien bourbier ni de toucher à cette Camarine [allusion au marais de Camarina, qu'il ne faut pas remuer].</s>
+<s xml:id="m.j6.a1680.m11r.s022" corresp="#o.j6.a1680.m11r.s022">Qu'il souhaitait que les religieuses ne s'appliquassent qu'à l'observance de leur règle et aux choses de leur profession, sans se mêler d'autres affaires.</s>
+<s xml:id="m.j6.a1680.m11r.s023" corresp="#o.j6.a1680.m11r.s023">Enfin il conclut son entretien, qui dura bien une demi-heure, en disant à M. Le Moine : « Mitte sapientem et nihil ei dicas » [Envoie un sage et ne lui dis rien].</s>
+<s xml:id="m.j6.a1680.m11r.s024" corresp="#o.j6.a1680.m11r.s024">Et il parut, par ce qu'il lui dit, qu'il le croyait une personne neutre et point prévenue d'un côté ni de l'autre.</s>
+<pb n="109v"/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

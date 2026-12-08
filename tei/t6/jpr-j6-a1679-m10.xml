@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1679.m10">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : octobre 1679 (fol. 59r–65r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1679.m10">
+<pb n="59r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f125.item"/>
+<fw type="head" place="top-right">1679.</fw>
+<fw type="folio" place="top-right">59</fw>
+<head><s xml:id="o.j6.a1679.m10.s001"><lb n="1"/>Octobre</s></head>
+<p><s xml:id="o.j6.a1679.m10.s002"><lb n="2"/><del rend="strikethrough">Le Vendredy 6.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite porta le <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Viatique a <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Miraumont au dehors <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Poligné estant lors a Paris <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thiboust la confessa Elle estoit malade du samedy precedent, et on l'apporta au dedans l'apresdinée.</del></s></p>
+<p><s xml:id="o.j6.a1679.m10.s003"><lb n="3"/>Le 9.e de Septembre Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Dorothée escriuit a Madame la Duchesse de Lesdiguieres la lettre suiuante, dont nous auons l'original qui n'est pas de sa main, mais signée d'elle.</s></p>
+<p><s xml:id="o.j6.a1679.m10.s004"><lb n="4"/>Gloire a <add place="above"><choice><abbr>N.S.</abbr><expan>Nostre Seigneur</expan></choice></add> Jesus <add place="above">Christ</add> au tres <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement</s></p>
+<p><s xml:id="o.j6.a1679.m10.s005"><lb n="5"/>Madame</s></p>
+<p><s xml:id="o.j6.a1679.m10.s006"><lb n="6"/>Comme nous honorions parfaitement feu <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> le Cardinal de Rets nous auions aussy toujours eu vn tres singulier respect pour son Eminence.</s>
+<s xml:id="o.j6.a1679.m10.s007">Il estoit d'vn merite si eleué au dessus du commun &amp; d'vne vertu si consommée que c'est auec justice que l'Eglise et les fidelles dont il estoit le modelle de sagesse et de pieté en plaignent extremement la perte et le regrettent comme vn flambeau eteint qui les conduisoit a la vie par son exemple et la pratique de ses actions les plus saintes.</s>
+<s xml:id="o.j6.a1679.m10.s008">Si en vostre particulier Madame, vous n'auiez besoin de toutes les consolations dans la douleur de cette perte que la proximité du sang et la tendresse d'vne affection sincere que nous sçauons que son Eminence auoit pour vous, vous rendent la plus sensible, quelque constante &amp; resolue que vous soyez de receuoir de la main de Dieu tout ce qu'il luy plaist de vous enuoyer, a l'imitation de cet Illustre Prelat et nourrie de son esprit, nous n'entreprendrions pas Madame l'honneur que nous nous donnons de vous en marquer nos sentiments et la part que nous prenons a vostre affliction par deux raisons qui nous font egalement deplorer vn si funeste coup, La premiere l'honneur qui nous reste d'auoir eu Madame du fargis au nombre de nos cheres soeurs, et l'autre de la consideration que feu <choice><abbr>Mond.t</abbr><expan>Mondit</expan></choice> <choice><abbr>Seig.r</abbr><expan>Seigneur</expan></choice>
+<pb n="59v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f126.item"/><fw type="head" place="top-right">1679. Septembre</fw><lb n="1"/>le Cardinal auoit pour nostre pauure maison, au point que ne nous sçachant pas riches et dans la sainte disposition ou son Eminence estoit d'acquitter ses debtes, il auoit toujours fait esperer de nous en payer vne qui va a plus de <del rend="strikethrough">deux</del> <add place="above">dix</add> Mille Escus depuis fort long temps et qui nous seroit tres necessaire, si vous auiez la bonté Madame, comme a present vnique heritiere de son Eminence et de feu <choice><abbr>Mon.r</abbr><expan>Monsieur</expan></choice> le Comte de la Rochepot qui s'estoit obligé a nostre Monastere a cette debte pour la reception de maditte Dame du fargis en iceluy, Ainsy que le porteur pourra vous le faire voir et dire en peu de mots si vous auez agreable de l'entendre, et de nous la faire payer autant qu'il est juste et que vous le pouuez par la grace de Dieu estant toute puissante, Ce qui seroit pour subuenir a nos pressans besoins.</s>
+<s xml:id="o.j6.a1679.m10.s009">Vous nous obligerez extremement Madame, et a continuer comme nous auons commencé nos prieres jour et nuit pour le repos de l'ame de feu son Eminence et celle de <choice><abbr>Mond.t</abbr><expan>Mondit</expan></choice> Sieur le Comte de la Rochepot et pour vostre consolation Madame &amp; vostre heureuse <del rend="strikethrough">consolation</del> <add place="above">conseruation</add> a laquelle je m'interesse le plus estant auec tres profond respect.</s></p>
+<p><s xml:id="o.j6.a1679.m10.s010"><lb n="2"/>Madame</s></p>
+<p><s xml:id="o.j6.a1679.m10.s011"><lb n="3"/>Vostre tres humble et tres obeissante seruante L'Abbesse de Port Royal.</s></p>
+<p><s xml:id="o.j6.a1679.m10.s012"><lb n="4"/>De Port Royal de Paris Ce 9. Septembre 1679.</s></p>
+<head><s xml:id="o.j6.a1679.m10.s013"><lb n="5"/>Responce de Madame la Duchesse de Lesdiguieres A Paris le 30.e <choice><abbr>7.bre</abbr><expan>Septembre</expan></choice> 1679</s></head>
+<p><s xml:id="o.j6.a1679.m10.s014"><lb n="6"/>A mon retour de fontainebleau l'on m'a rendu la lettre que vous m'a<supplied reason="reliure">uez</supplied> fait la grace de m'escrire.</s>
+<s xml:id="o.j6.a1679.m10.s015">l'on ne peut vous estre plus obligée que je le suis, de la part que vous voulez bien prendre a la perte que j'ay fa<supplied reason="reliure">ite</supplied>.</s>
+<s xml:id="o.j6.a1679.m10.s016">J'en ay toute la reconnoissance que je dois.</s>
+<s xml:id="o.j6.a1679.m10.s017">Je voy Madame comm<supplied reason="reliure">e</supplied>
+<pb n="60r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f127.item"/><fw type="head" place="top-right">1679 Septembre</fw><fw type="folio" place="top-right">60</fw><lb n="1"/>vous me demandez dix mil Escus, du dot de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> du fargis, vous voulez bien que je vous die que feu mon Oncle n'a rien eu de la succession de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Rochepot, et qu'au contraire il a payé <del rend="strikethrough">dix</del> Douze cents mille liures de ses debtes, Ainsy je ne croy pas vous deuoir rien, et d'autant plus que j'ay renoncé a la succession de mon <del rend="strikethrough"><gap reason="illisible"/></del> Oncle, Mais Madame si je deuois quelque chose assurement je ne vous le donnerois pas, Ce seroit au Port Royal des Champs dont je suis extremement amie et seruante.</s>
+<s xml:id="o.j6.a1679.m10.s018">Je vous suplie de ne le pas trouuer mauuais, Car j'y suis attachée par de si puissantes raisons que rien ne me peut faire changer de sentiment, Cependant je vous suplie de me faire l'honneur de me croire plus que personne, Vostre tres humble seruante</s></p>
+<p><s xml:id="o.j6.a1679.m10.s019"><lb n="2"/>De Gondy Duchesse de lesdiguieres</s></p>
+<head><s xml:id="o.j6.a1679.m10.s020"><lb n="3"/>Seconde lettre de Ma Soeur Dorothée a Madame la Duchesse de Lesdiguieres sur le mesme sujet</s></head>
+<p><s xml:id="o.j6.a1679.m10.s021"><lb n="4"/>Gloire a <choice><abbr>N.S.J.C.</abbr><expan>Nostre Seigneur Jesus Christ</expan></choice> au tres Saint Sacrement</s></p>
+<p><s xml:id="o.j6.a1679.m10.s022"><lb n="5"/>Madame</s></p>
+<p><s xml:id="o.j6.a1679.m10.s023"><lb n="6"/>Nous auons receu celle qu'il vous a plu nous faire l'honneur de nous escrire en reponce de la nostre, et pour vous eclaircir de vostre doute apparent sur la debte en question, outre ce que vous en pourra dire de viue voix le present porteur s'il vous plaist auoir agreable comme nous vous en suplions Madame de luy donner quelque peu d'audience, nous prendrons neantmoins la liberté Madame <del rend="strikethrough">de luy donner quelque peu d'audience</del> sans pretendre vous departir de la tendresse de vos sentimens pour Port Royal des champs dont nous ne deuons point estre jalouses parce que nous leur cedons volontiers en merite, Il n'y a rien cependant de plus
+<pb n="60v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f128.item"/><fw type="head" place="top-right">1679. Octobre</fw><lb n="1"/>juste que cette debte dont la meilleure partie nous est acqu<supplied reason="reliure">ise</supplied> par la separation des deux Monasteres des Champs et <supplied reason="reliure">de</supplied> la ville.</s>
+<s xml:id="o.j6.a1679.m10.s024">Il est ordonné par l'Arrest de partage rendu par l'ord<supplied reason="reliure">re</supplied> du Roy que les debtes nous seroient payées qui seroient deu<supplied reason="reliure">es</supplied> a l'Abbaye et que nous payerions aussy celles que l'Abbaye pouuoit deuoir alors, lesquelles estoient reelles et que l'on nous <supplied reason="reliure">a</supplied> fait payer, et payons encore ce qu'il en reste sans aucun relas<supplied reason="reliure">che</supplied>.</s>
+<s xml:id="o.j6.a1679.m10.s025">C'est Madame ce que vous ne sçauez peut estre pas, et ce qu<supplied reason="reliure">i</supplied> vous pourroit donner des pensées que nous vous demanderi<supplied reason="reliure">ons</supplied> sans vn legitime fondement qui vous scandaliseroit.</s>
+<s xml:id="o.j6.a1679.m10.s026">L'Arrest d<supplied reason="reliure">e</supplied> partage de ces deux Abbayes est vne chose publique que vous verrez quand il vous plaira, le grand temps qu'il y a de cette debte appuyé de la verité de ces considerations auec ce qu'<supplied reason="reliure">en effet nous</supplied> sommes fort pauures qui pourroient aussi faire celles de feu <supplied reason="reliure">son</supplied> Eminence <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> vostre oncle en secondant ses bonnes intentio<supplied reason="reliure">ns</supplied> de faire vostre possible Madame pour nous faire payer de ce q<supplied reason="reliure">ui</supplied> est <add place="above">tres</add> legitimement deu, le plustost s'il vous plaist, Vous ne s<supplied reason="reliure">çauriez</supplied> faire vne plus grande justice et charité tout ensemble, sel<supplied reason="reliure">on</supplied> vostre grandeur, dont Dieu sera assurement vostre recomp<supplied reason="reliure">ense</supplied>.</s>
+<s xml:id="o.j6.a1679.m10.s027">Nous l'en prions Madame, et pour vostre conseruation, et <supplied reason="reliure">je</supplied> seray toute ma vie auec vn profond respect.</s></p>
+<p><s xml:id="o.j6.a1679.m10.s028"><lb n="2"/>Madame</s></p>
+<p><s xml:id="o.j6.a1679.m10.s029"><lb n="3"/>Vostre tres humble &amp; tres obeissante s<supplied reason="reliure">eruante</supplied> L'Abbesse de Port Royal de Paris</s></p>
+<p><s xml:id="o.j6.a1679.m10.s030"><lb n="4"/>Du 3. Octobre 1679.</s>
+<pb n="65r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f137.item"/><fw type="head" place="top-right">1679 Octobre Decembre</fw><fw type="folio" place="top-right">65</fw></p>
+<head><s xml:id="o.j6.a1679.m10.s031"><lb n="1"/>Octobre</s></head>
+<p><s xml:id="o.j6.a1679.m10.s032"><lb n="2"/>Le Vendredy 6.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite porta le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Viatique a Madame de Miraumont au dehors, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Poligné estant lors a Paris, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thiboust la confessa.</s>
+<s xml:id="o.j6.a1679.m10.s033">Elle estoit malade du samedy precedent, et on l'apporta au dedans l'apresdisnée.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1679.m10">
+<pb n="59r"/>
+<head><s xml:id="m.j6.a1679.m10.s001" corresp="#o.j6.a1679.m10.s001">Octobre.</s></head>
+<p><s xml:id="m.j6.a1679.m10.s002" corresp="#o.j6.a1679.m10.s002">[Passage barré : Le vendredi 6, M. L'Hermite porta le saint viatique à Mme de Miraumont, au-dehors ; M. Poligné étant alors à Paris, M. Thiboust la confessa ; elle était malade depuis le samedi précédent, et on l'apporta au-dedans l'après-dînée.]</s></p>
+<p><s xml:id="m.j6.a1679.m10.s003" corresp="#o.j6.a1679.m10.s003">Le 9 septembre, ma sœur Dorothée écrivit à Mme la duchesse de Lesdiguières la lettre suivante, dont nous avons l'original, qui n'est pas de sa main, mais signé d'elle.</s></p>
+<p><s xml:id="m.j6.a1679.m10.s004" corresp="#o.j6.a1679.m10.s004">Gloire à Notre-Seigneur Jésus-Christ au très saint Sacrement.</s></p>
+<p><s xml:id="m.j6.a1679.m10.s005" corresp="#o.j6.a1679.m10.s005">Madame,</s></p>
+<p><s xml:id="m.j6.a1679.m10.s006" corresp="#o.j6.a1679.m10.s006">Comme nous honorions parfaitement feu Mgr le cardinal de Retz, nous avions aussi toujours eu un très singulier respect pour Son Éminence.</s>
+<s xml:id="m.j6.a1679.m10.s007" corresp="#o.j6.a1679.m10.s007">Il était d'un mérite si élevé au-dessus du commun et d'une vertu si consommée que c'est avec justice que l'Église et les fidèles, dont il était le modèle de sagesse et de piété, en plaignent extrêmement la perte et le regrettent comme un flambeau éteint qui les conduisait à la vie par son exemple et par la pratique de ses actions les plus saintes.</s>
+<pb n="59v"/><s xml:id="m.j6.a1679.m10.s008" corresp="#o.j6.a1679.m10.s008">Si, en votre particulier, Madame, vous n'aviez besoin de toutes les consolations dans la douleur de cette perte, que la proximité du sang et la tendresse d'une affection sincère que nous savons que Son Éminence avait pour vous vous rendent la plus sensible, quelque constante et résolue que vous soyez à recevoir de la main de Dieu tout ce qu'il lui plaît de vous envoyer, à l'imitation de cet illustre prélat et nourrie de son esprit, nous n'entreprendrions pas, Madame, de nous donner l'honneur de vous marquer nos sentiments et la part que nous prenons à votre affliction, pour deux raisons qui nous font également déplorer un si funeste coup : la première, l'honneur qui nous reste d'avoir eu Mme du Fargis au nombre de nos chères sœurs ; et l'autre, la considération que feu mondit seigneur le cardinal avait pour notre pauvre maison, au point que, nous sachant peu riches, et dans la sainte disposition où Son Éminence était d'acquitter ses dettes, il nous avait toujours fait espérer de nous en payer une qui monte à plus de dix mille écus depuis fort longtemps, et qui nous serait très nécessaire, si vous aviez la bonté, Madame, comme unique héritière à présent de Son Éminence et de feu M. le comte de La Rochepot, qui s'était obligé envers notre monastère pour cette dette lors de la réception de ladite dame du Fargis en celui-ci, ainsi que le porteur pourra vous le faire voir et dire en peu de mots, si vous avez agréable de l'entendre, de nous la faire payer autant qu'il est juste et que vous le pouvez, par la grâce de Dieu toute-puissante ; ce qui servirait à subvenir à nos pressants besoins.</s>
+<s xml:id="m.j6.a1679.m10.s009" corresp="#o.j6.a1679.m10.s009">Vous nous obligerez extrêmement, Madame, et à continuer comme nous avons commencé nos prières jour et nuit pour le repos de l'âme de feu Son Éminence et de celle dudit sieur comte de La Rochepot, et pour votre consolation, Madame, et votre heureuse conservation, à laquelle je m'intéresse le plus, étant avec un très profond respect,</s></p>
+<p><s xml:id="m.j6.a1679.m10.s010" corresp="#o.j6.a1679.m10.s010">Madame,</s></p>
+<p><s xml:id="m.j6.a1679.m10.s011" corresp="#o.j6.a1679.m10.s011">Votre très humble et très obéissante servante, l'abbesse de Port-Royal.</s></p>
+<p><s xml:id="m.j6.a1679.m10.s012" corresp="#o.j6.a1679.m10.s012">De Port-Royal de Paris, ce 9 septembre 1679.</s></p>
+<head><s xml:id="m.j6.a1679.m10.s013" corresp="#o.j6.a1679.m10.s013">Réponse de Mme la duchesse de Lesdiguières. À Paris, le 30 septembre 1679.</s></head>
+<p><s xml:id="m.j6.a1679.m10.s014" corresp="#o.j6.a1679.m10.s014">À mon retour de Fontainebleau, l'on m'a rendu la lettre que vous m'avez fait la grâce de m'écrire.</s>
+<s xml:id="m.j6.a1679.m10.s015" corresp="#o.j6.a1679.m10.s015">L'on ne peut vous être plus obligée que je le suis de la part que vous voulez bien prendre à la perte que j'ai faite.</s>
+<s xml:id="m.j6.a1679.m10.s016" corresp="#o.j6.a1679.m10.s016">J'en ai toute la reconnaissance que je dois.</s>
+<pb n="60r"/><s xml:id="m.j6.a1679.m10.s017" corresp="#o.j6.a1679.m10.s017">Je vois, Madame, que, comme vous me demandez dix mille écus pour la dot de Mme du Fargis, vous voulez bien que je vous dise que feu mon oncle n'a rien eu de la succession de M. de La Rochepot, et qu'au contraire il a payé douze cent mille livres de ses dettes ; ainsi je ne crois pas vous devoir rien, d'autant plus que j'ai renoncé à la succession de mon oncle ; mais, Madame, si je devais quelque chose, assurément je ne vous le donnerais pas : ce serait à Port-Royal des Champs, dont je suis extrêmement amie et servante.</s>
+<s xml:id="m.j6.a1679.m10.s018" corresp="#o.j6.a1679.m10.s018">Je vous supplie de ne le pas trouver mauvais, car j'y suis attachée par de si puissantes raisons que rien ne me peut faire changer de sentiment ; cependant je vous supplie de me faire l'honneur de me croire plus que personne votre très humble servante.</s></p>
+<p><s xml:id="m.j6.a1679.m10.s019" corresp="#o.j6.a1679.m10.s019">De Gondi, duchesse de Lesdiguières.</s></p>
+<head><s xml:id="m.j6.a1679.m10.s020" corresp="#o.j6.a1679.m10.s020">Seconde lettre de ma sœur Dorothée à Mme la duchesse de Lesdiguières sur le même sujet.</s></head>
+<p><s xml:id="m.j6.a1679.m10.s021" corresp="#o.j6.a1679.m10.s021">Gloire à Notre-Seigneur Jésus-Christ au très saint Sacrement.</s></p>
+<p><s xml:id="m.j6.a1679.m10.s022" corresp="#o.j6.a1679.m10.s022">Madame,</s></p>
+<p><pb n="60v"/><s xml:id="m.j6.a1679.m10.s023" corresp="#o.j6.a1679.m10.s023">Nous avons reçu celle qu'il vous a plu nous faire l'honneur de nous écrire en réponse à la nôtre ; et pour vous éclaircir de votre doute apparent sur la dette en question, outre ce que pourra vous en dire de vive voix le présent porteur, s'il vous plaît d'avoir agréable, comme nous vous en supplions, Madame, de lui donner quelque peu d'audience, nous prendrons néanmoins la liberté, Madame, sans prétendre vous détourner de la tendresse de vos sentiments pour Port-Royal des Champs, dont nous ne devons point être jalouses, parce que nous lui cédons volontiers en mérite, [de vous dire qu']il n'y a rien cependant de plus juste que cette dette, dont la meilleure partie nous est acquise par la séparation des deux monastères des Champs et de la ville.</s>
+<s xml:id="m.j6.a1679.m10.s024" corresp="#o.j6.a1679.m10.s024">Il est ordonné par l'arrêt de partage rendu par ordre du roi que les dettes qui seraient dues à l'abbaye nous seraient payées, et que nous paierions aussi celles que l'abbaye pouvait devoir alors, lesquelles étaient réelles, et que l'on nous a fait payer, et dont nous payons encore ce qui en reste sans aucun relâche.</s>
+<s xml:id="m.j6.a1679.m10.s025" corresp="#o.j6.a1679.m10.s025">C'est, Madame, ce que vous ne savez peut-être pas, et qui pourrait vous donner la pensée que nous vous demanderions sans un légitime fondement, ce qui vous scandaliserait.</s>
+<s xml:id="m.j6.a1679.m10.s026" corresp="#o.j6.a1679.m10.s026">L'arrêt de partage de ces deux abbayes est une chose publique, que vous verrez quand il vous plaira ; le grand temps qu'il y a que court cette dette, appuyé de la vérité de ces considérations, avec ce qu'en effet nous sommes fort pauvres, pourrait aussi vous faire, comme l'eût fait feu Son Éminence Mgr votre oncle, et en secondant ses bonnes intentions, faire votre possible, Madame, pour nous faire payer de ce qui nous est très légitimement dû, le plus tôt, s'il vous plaît ; vous ne sauriez faire une plus grande justice et charité tout ensemble, selon votre grandeur, dont Dieu sera assurément votre récompense.</s>
+<s xml:id="m.j6.a1679.m10.s027" corresp="#o.j6.a1679.m10.s027">Nous l'en prions, Madame, et pour votre conservation, et je serai toute ma vie avec un profond respect,</s></p>
+<p><s xml:id="m.j6.a1679.m10.s028" corresp="#o.j6.a1679.m10.s028">Madame,</s></p>
+<p><s xml:id="m.j6.a1679.m10.s029" corresp="#o.j6.a1679.m10.s029">Votre très humble et très obéissante servante, l'abbesse de Port-Royal de Paris.</s></p>
+<p><s xml:id="m.j6.a1679.m10.s030" corresp="#o.j6.a1679.m10.s030">Du 3 octobre 1679.</s>
+<pb n="65r"/></p>
+<head><s xml:id="m.j6.a1679.m10.s031" corresp="#o.j6.a1679.m10.s031">Octobre.</s></head>
+<p><s xml:id="m.j6.a1679.m10.s032" corresp="#o.j6.a1679.m10.s032">Le vendredi 6, M. L'Hermite porta le saint viatique à Mme de Miraumont, au-dehors ; M. Poligné étant alors à Paris, M. Thiboust la confessa.</s>
+<s xml:id="m.j6.a1679.m10.s033" corresp="#o.j6.a1679.m10.s033">Elle était malade depuis le samedi précédent, et on l'apporta au-dedans l'après-dînée.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

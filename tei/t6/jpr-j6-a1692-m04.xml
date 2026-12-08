@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1692.m04">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : avril 1692 : la Semaine sainte et Pâques ; mort de ma sœur Madeleine-Agathe ; alarme pour ma sœur Marie-Angélique (fol. 322r–323r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1692.m04">
+<pb n="322r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f691.item"/>
+<head><s xml:id="o.j6.a1692.m04.s001"><lb n="1"/>Auril</s></head>
+<p><s xml:id="o.j6.a1692.m04.s002"><lb n="2"/>Le Jeudy <choice><abbr>S.t</abbr><expan>Saint</expan></choice> 3.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner officia <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Serizay Diacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite Acolite.</s></p>
+<p><s xml:id="o.j6.a1692.m04.s003"><lb n="3"/>Le Vendredy <choice><abbr>S.</abbr><expan>Saint</expan></choice> 4.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner officia, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite Diacre, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Serizay Acolite</s></p>
+<p><s xml:id="o.j6.a1692.m04.s004"><lb n="4"/>Le Samedy <choice><abbr>S.</abbr><expan>Saint</expan></choice> 5.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Serizay officia, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite Diacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner Acolite</s></p>
+<p><s xml:id="o.j6.a1692.m04.s005"><lb n="5"/>Le Jour de Pasques 6.e du Mois <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner chanta la Messe, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Serizay Diacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite Acolite.</s></p>
+<p><s xml:id="o.j6.a1692.m04.s006"><lb n="6"/><note place="margin">La <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> communia pour Pasque Jeudy <choice><abbr>S.</abbr><expan>Saint</expan></choice> &amp; pour le Jubilé le jour de la feste excepté <choice><abbr>qq.s</abbr><expan>quelques</expan></choice> vnes qui l'ont differé n'ayant pû se confesser</note></s></p>
+<p><s xml:id="o.j6.a1692.m04.s007"><lb n="7"/>Le Lundy 7.e La Procession de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert arriua a trois heures chantant le <choice><abbr>R.</abbr><expan>Repons</expan></choice> Felix namque es &amp;c</s>
+<s xml:id="o.j6.a1692.m04.s008">Apres l'oraison Homo quidam &amp;c Puis Vespres, Et les Litanies de la Vierge en s'en retournant.</s>
+<pb n="322v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f692.item"/><fw type="head" place="top-right">Auril 1692</fw></p>
+<p><s xml:id="o.j6.a1692.m04.s009"><lb n="1"/>Le Samedy 19.e Apres la grande Messe <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner donna les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Madelene Agathe.</s>
+<s xml:id="o.j6.a1692.m04.s010">Elle étoit tombée malade la nuit du Mardy precedent <add place="above">15.e du mois</add> par vne colique grand mal de coeur auec frisson.</s>
+<s xml:id="o.j6.a1692.m04.s011">Le lendemain c'est a dire le Mecredy les crachats deuinrent meschans auec mal de côté.</s>
+<s xml:id="o.j6.a1692.m04.s012">Ce qui a toujours continué tantost vn peu plus mal tantost vn peu mieux.</s>
+<s xml:id="o.j6.a1692.m04.s013">On la purgea le <unclear>8.</unclear> assez bien, Mais sans soulagement</s>
+<s xml:id="o.j6.a1692.m04.s014">Et elle dura jusqu'au Jeudy apres l'Adoration qu'elle mourut sans agonie apres auoir esté froide &amp; suante toute l'apres dinée, &amp; venant encore de parler a son ordinaire sans se croire en cet état, Mais se rendant a ce que l'on luy dit lors que l'on s'apperceut qu'elle tournoit tout a fait a la mort, <del rend="strikethrough">et que l'on luy dit</del> qu'il falloit faire venir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner qui ne fut pas plustost venu &amp; la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> en même temps qu'elle expira ne faisant encore que dire les Litan<supplied reason="reliure">ies</supplied></s></p>
+<p><s xml:id="o.j6.a1692.m04.s015"><lb n="2"/>Le Mardy 22.e Vers 6. heures du soir <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Marie Angelique nous donna vne grande alarme ayant perdu tout d'vn coup connoissance, &amp; ne pouuant parler que de temps en temps <choice><abbr>qq.s</abbr><expan>quelques</expan></choice> mots sans raison.</s>
+<s xml:id="o.j6.a1692.m04.s016"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hecquet aprehendant la suite de cet accident luy fit donner l'extreme Onction qu'elle receut sans aucune connoissance.</s>
+<s xml:id="o.j6.a1692.m04.s017">Elle demeura dans cet état jusques vers Minuit ou vne heure qu'elle reuint peu a peu sans saignée dont <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hecquet ne la trouuoit pas capable ny d'autre remedes violens, mais seulement vn cordial qui la fit reuenir tout doucement.</s>
+<s xml:id="o.j6.a1692.m04.s018">Quoy qu'elle fut beaucoup mieux le lendemain <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hecquet crut
+<pb n="323r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f693.item"/><fw type="head" place="top-right">Auril 1692</fw><fw type="folio" place="top-right">323</fw><lb n="1"/>que le plus sur étoit de la faire confesser et communier.</s>
+<s xml:id="o.j6.a1692.m04.s019">Ainsi <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace qui étoit mieux la confessa l'apres dinée &amp; apres Vespres <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner luy donna le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Viatique accompagné de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Serizay <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite n'étant pas alors icy, Mais a Cheureuse</s></p>
+<p><s xml:id="o.j6.a1692.m04.s020"><lb n="2"/>Le Vendredy 25.e le lendemain de la Mort de <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Madelene Agathe a qui il faut reuenir l'on fit la Procession a l'ordinaire au Jardin.</s>
+<s xml:id="o.j6.a1692.m04.s021">On auanca seulement <add place="margin">Prime</add> d'vn quart d'heure a cause des domestiques.</s>
+<s xml:id="o.j6.a1692.m04.s022">L'on chanta la Messe du <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Apres tierces.</s></p>
+<p><s xml:id="o.j6.a1692.m04.s023"><lb n="3"/>L'apres dinée vn quart deuant deux heures l'on sonna None puis le Conuoy, Vespres et deux <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> sans chanter.</s>
+<s xml:id="o.j6.a1692.m04.s024">Apres vn petit espace Vespres du jour et le dernier Nocturne aussi sans chanter, Puis l'enterrement</s>
+<s xml:id="o.j6.a1692.m04.s025">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Serizay assistant.</s></p>
+<p><s xml:id="o.j6.a1692.m04.s026"><lb n="4"/>Le Samedy 26. Apres Tierces l'on chanta Laudes &amp; la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign>.</s>
+<s xml:id="o.j6.a1692.m04.s027">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Maire de Beauvais.</s>
+<s xml:id="o.j6.a1692.m04.s028">Il étoit arriué de Beauvais sans scauoir la maladie de <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Madelene comme l'on acheuoit son enterrement,</s>
+<s xml:id="o.j6.a1692.m04.s029">Cette mort le surprit beaucoup, Mais en la maniere que le peut estre vne personne de cette vertu.</s>
+<s xml:id="o.j6.a1692.m04.s030">Dieu permit que ce fut luy qui offrit pour elle le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrifice</s>
+<s xml:id="o.j6.a1692.m04.s031"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner fut Diacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Serizay Soudiacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite Acolite,</s>
+<s xml:id="o.j6.a1692.m04.s032"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson étoit encore malade</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1692.m04">
+<pb n="322r"/>
+<head><s xml:id="m.j6.a1692.m04.s001" corresp="#o.j6.a1692.m04.s001">Avril.</s></head>
+<p><s xml:id="m.j6.a1692.m04.s002" corresp="#o.j6.a1692.m04.s002">Le jeudi saint 3, M. Marignier officia, M. Serizay diacre, M. L'Hermite acolyte.</s></p>
+<p><s xml:id="m.j6.a1692.m04.s003" corresp="#o.j6.a1692.m04.s003">Le vendredi saint 4, M. Marignier officia, M. L'Hermite diacre, M. Serizay acolyte.</s></p>
+<p><s xml:id="m.j6.a1692.m04.s004" corresp="#o.j6.a1692.m04.s004">Le samedi saint 5, M. Serizay officia, M. L'Hermite diacre, M. Marignier acolyte.</s></p>
+<p><s xml:id="m.j6.a1692.m04.s005" corresp="#o.j6.a1692.m04.s005">Le jour de Pâques, 6 du mois, M. Marignier chanta la messe, M. Serizay diacre, M. L'Hermite acolyte.</s></p>
+<p><s xml:id="m.j6.a1692.m04.s006" corresp="#o.j6.a1692.m04.s006">[En marge : La communauté communia pour Pâques le jeudi saint, et pour le jubilé le jour de la fête, excepté quelques-unes qui l'ont différé, n'ayant pu se confesser.]</s></p>
+<p><s xml:id="m.j6.a1692.m04.s007" corresp="#o.j6.a1692.m04.s007">Le lundi 7, la procession de Saint-Lambert arriva à trois heures en chantant le répons Felix namque es, etc.</s>
+<s xml:id="m.j6.a1692.m04.s008" corresp="#o.j6.a1692.m04.s008">Après l'oraison, Homo quidam, etc., puis vêpres, et les litanies de la Vierge en s'en retournant.</s>
+<pb n="322v"/></p>
+<p><s xml:id="m.j6.a1692.m04.s009" corresp="#o.j6.a1692.m04.s009">Le samedi 19, après la grand-messe, M. Marignier donna les sacrements à ma sœur Madeleine-Agathe.</s>
+<s xml:id="m.j6.a1692.m04.s010" corresp="#o.j6.a1692.m04.s010">Elle était tombée malade la nuit du mardi précédent, 15 du mois, d'une colique, d'un grand mal de cœur avec frisson.</s>
+<s xml:id="m.j6.a1692.m04.s011" corresp="#o.j6.a1692.m04.s011">Le lendemain, c'est-à-dire le mercredi, les crachats devinrent mauvais, avec un mal de côté.</s>
+<s xml:id="m.j6.a1692.m04.s012" corresp="#o.j6.a1692.m04.s012">Ce qui a toujours continué, tantôt un peu plus mal, tantôt un peu mieux.</s>
+<s xml:id="m.j6.a1692.m04.s013" corresp="#o.j6.a1692.m04.s013">On la purgea le 8 [?] assez bien, mais sans soulagement.</s>
+<s xml:id="m.j6.a1692.m04.s014" corresp="#o.j6.a1692.m04.s014">Et elle dura jusqu'au jeudi après l'adoration, qu'elle mourut sans agonie, après avoir été froide et suante toute l'après-dînée, et venant encore de parler à son ordinaire sans se croire en cet état, mais se rendant à ce qu'on lui dit, lorsqu'on s'aperçut qu'elle tournait tout à fait à la mort, qu'il fallait faire venir M. Marignier, qui ne fut pas plus tôt venu, et la communauté en même temps, qu'elle expira, ne faisant encore que dire les litanies.</s></p>
+<p><s xml:id="m.j6.a1692.m04.s015" corresp="#o.j6.a1692.m04.s015">Le mardi 22, vers six heures du soir, ma sœur Marie-Angélique nous donna une grande alarme, ayant perdu tout d'un coup connaissance, et ne pouvant dire que de temps en temps quelques mots sans raison.</s>
+<s xml:id="m.j6.a1692.m04.s016" corresp="#o.j6.a1692.m04.s016">M. Hecquet, appréhendant la suite de cet accident, lui fit donner l'extrême-onction, qu'elle reçut sans aucune connaissance.</s>
+<s xml:id="m.j6.a1692.m04.s017" corresp="#o.j6.a1692.m04.s017">Elle demeura dans cet état jusque vers minuit ou une heure, qu'elle revint peu à peu, sans saignée, dont M. Hecquet ne la trouvait pas capable, ni d'autres remèdes violents, mais seulement un cordial qui la fit revenir tout doucement.</s>
+<pb n="323r"/><s xml:id="m.j6.a1692.m04.s018" corresp="#o.j6.a1692.m04.s018">Quoiqu'elle fût beaucoup mieux le lendemain, M. Hecquet crut que le plus sûr était de la faire confesser et communier.</s>
+<s xml:id="m.j6.a1692.m04.s019" corresp="#o.j6.a1692.m04.s019">Ainsi M. Eustace, qui était mieux, la confessa l'après-dînée, et après vêpres M. Marignier lui donna le saint viatique, accompagné de M. Serizay, M. L'Hermite n'étant pas alors ici, mais à Chevreuse.</s></p>
+<p><s xml:id="m.j6.a1692.m04.s020" corresp="#o.j6.a1692.m04.s020">Le vendredi 25, lendemain de la mort de ma sœur Madeleine-Agathe, à laquelle il faut revenir, on fit la procession à l'ordinaire au jardin.</s>
+<s xml:id="m.j6.a1692.m04.s021" corresp="#o.j6.a1692.m04.s021">On avança seulement prime d'un quart d'heure, à cause des domestiques.</s>
+<s xml:id="m.j6.a1692.m04.s022" corresp="#o.j6.a1692.m04.s022">On chanta la messe du saint après tierce.</s></p>
+<p><s xml:id="m.j6.a1692.m04.s023" corresp="#o.j6.a1692.m04.s023">L'après-dînée, un quart d'heure avant deux heures, on sonna none, puis le convoi, les vêpres et deux nocturnes sans chanter.</s>
+<s xml:id="m.j6.a1692.m04.s024" corresp="#o.j6.a1692.m04.s024">Après un petit intervalle, les vêpres du jour et le dernier nocturne, aussi sans chanter, puis l'enterrement.</s>
+<s xml:id="m.j6.a1692.m04.s025" corresp="#o.j6.a1692.m04.s025">Ce fut M. Marignier [qui officia], M. L'Hermite et M. Serizay assistant.</s></p>
+<p><s xml:id="m.j6.a1692.m04.s026" corresp="#o.j6.a1692.m04.s026">Le samedi 26, après tierce, on chanta les laudes et la messe de Requiem.</s>
+<s xml:id="m.j6.a1692.m04.s027" corresp="#o.j6.a1692.m04.s027">Ce fut M. Le Maire, de Beauvais [qui officia].</s>
+<s xml:id="m.j6.a1692.m04.s028" corresp="#o.j6.a1692.m04.s028">Il était arrivé de Beauvais, sans savoir la maladie de ma sœur Madeleine, comme on achevait son enterrement.</s>
+<s xml:id="m.j6.a1692.m04.s029" corresp="#o.j6.a1692.m04.s029">Cette mort le surprit beaucoup, mais de la manière dont peut l'être une personne de cette vertu.</s>
+<s xml:id="m.j6.a1692.m04.s030" corresp="#o.j6.a1692.m04.s030">Dieu permit que ce fût lui qui offrît pour elle le saint sacrifice.</s>
+<s xml:id="m.j6.a1692.m04.s031" corresp="#o.j6.a1692.m04.s031">M. Marignier fut diacre, M. Serizay sous-diacre, M. L'Hermite acolyte.</s>
+<s xml:id="m.j6.a1692.m04.s032" corresp="#o.j6.a1692.m04.s032">M. Sanson était encore malade.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

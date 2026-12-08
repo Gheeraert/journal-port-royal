@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1684.m10l">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : 3 octobre 1684 : lettre de M. de Mailly, prieur de Saint-Victor, à l'abbesse sur la mort du P. Taconnet (fol. 231r–232r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1684.m10l">
+<pb n="231r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f505.item"/>
+<fw type="folio" place="top-right">231</fw>
+<p><s xml:id="o.j6.a1684.m10l.s001"><lb n="1"/>Madame.</s></p>
+<p><s xml:id="o.j6.a1684.m10l.s002"><lb n="2"/>C'est auec toutes les Larmes qu'il est permis aux Chrétiens de verser a la Mort des Justes que je vous annonce celle du Reuerend Pere Taconnet, qui mourut hier lundy sur les quatre heures du Matin aprez auoir reçu le Sacrement de l'Extréme Onction six heures auparauant.</s>
+<s xml:id="o.j6.a1684.m10l.s003">Il n'est pas necessaire pour vous engager a le regretter de vous dire icy quel étoit son Merite;</s>
+<s xml:id="o.j6.a1684.m10l.s004">le Choix que vous fîtes de sa personne pour étre Superieur de vôtre Sainte Communeauté est vne preuue manifeste de la Connoissance que vous en eutes,</s>
+<s xml:id="o.j6.a1684.m10l.s005">&amp; l'on peut dire méme vne Recompense que Dieu rendit icy bas a sa Vertu.</s>
+<s xml:id="o.j6.a1684.m10l.s006">Quoy qu'il nous fut cher par plusieurs Endroits, le seul neamoins qui plus que tous les autres ensemble nous le rendoit recommandable, étoit en ce que nous le Considerions comme le lien qui vnissoit nôtre Compagnie a la Vôtre,</s>
+<s xml:id="o.j6.a1684.m10l.s007">&amp; nous serions jnconsolables dans
+<pb n="232r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f507.item"/><fw type="folio" place="top-right">232</fw><lb n="1"/>la perte que nous fesons si le passage que cet homme de Dieu a fait a la vie, rompoit cette vnion que nous souhaittons durer Eternellement.</s>
+<s xml:id="o.j6.a1684.m10l.s008">Nous le Recommandons a vos Prieres,</s>
+<s xml:id="o.j6.a1684.m10l.s009">et vous deuez étre d'autant plus portée a luy accorder les derniers deuoirs qu'il nous a temoigné plusieurs fois durant le cours de sa Maladie que si Dieu luy fesoit Misericorde il esperoit que ce feroit plûtôt vn effet de vos prieres que de quelque bonne action qu'il eut pu faire pendant sa vie.</s>
+<s xml:id="o.j6.a1684.m10l.s010">je suis auec tout le respect possible</s></p>
+<p><s xml:id="o.j6.a1684.m10l.s011"><lb n="2"/>Madame</s></p>
+<p><s xml:id="o.j6.a1684.m10l.s012"><lb n="3"/>Votre tres humble &amp; tres obeissant seruiteur De Mailly prieur Indigne de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Victor</s></p>
+<p><s xml:id="o.j6.a1684.m10l.s013"><lb n="4"/>ce mardy 3 octobre 1684.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1684.m10l">
+<pb n="231r"/>
+<p><s xml:id="m.j6.a1684.m10l.s001" corresp="#o.j6.a1684.m10l.s001">Madame,</s></p>
+<p><s xml:id="m.j6.a1684.m10l.s002" corresp="#o.j6.a1684.m10l.s002">C'est avec toutes les larmes qu'il est permis aux chrétiens de verser à la mort des justes que je vous annonce celle du révérend Père Taconnet, qui mourut hier lundi vers quatre heures du matin, après avoir reçu le sacrement de l'extrême-onction six heures auparavant.</s>
+<s xml:id="m.j6.a1684.m10l.s003" corresp="#o.j6.a1684.m10l.s003">Il n'est pas nécessaire, pour vous engager à le regretter, de vous dire ici quel était son mérite.</s>
+<s xml:id="m.j6.a1684.m10l.s004" corresp="#o.j6.a1684.m10l.s004">Le choix que vous fîtes de sa personne pour être supérieur de votre sainte communauté est une preuve manifeste de la connaissance que vous en aviez.</s>
+<s xml:id="m.j6.a1684.m10l.s005" corresp="#o.j6.a1684.m10l.s005">Et l'on peut même dire que ce fut une récompense que Dieu donna ici-bas à sa vertu.</s>
+<s xml:id="m.j6.a1684.m10l.s006" corresp="#o.j6.a1684.m10l.s006">Quoiqu'il nous fût cher à plusieurs égards, ce qui, plus que tout le reste ensemble, nous le rendait recommandable, c'est que nous le considérions comme le lien qui unissait notre compagnie à la vôtre.</s>
+<pb n="232r"/><s xml:id="m.j6.a1684.m10l.s007" corresp="#o.j6.a1684.m10l.s007">Et nous serions inconsolables de la perte que nous faisons si le passage que cet homme de Dieu a fait à la vie rompait cette union que nous souhaitons voir durer éternellement.</s>
+<s xml:id="m.j6.a1684.m10l.s008" corresp="#o.j6.a1684.m10l.s008">Nous le recommandons à vos prières.</s>
+<s xml:id="m.j6.a1684.m10l.s009" corresp="#o.j6.a1684.m10l.s009">Et vous devez être d'autant plus portée à lui accorder les derniers devoirs qu'il nous a témoigné plusieurs fois, au cours de sa maladie, que si Dieu lui faisait miséricorde, il espérait que ce serait plutôt un effet de vos prières que de quelque bonne action qu'il eût pu faire pendant sa vie.</s>
+<s xml:id="m.j6.a1684.m10l.s010" corresp="#o.j6.a1684.m10l.s010">Je suis avec tout le respect possible,</s></p>
+<p><s xml:id="m.j6.a1684.m10l.s011" corresp="#o.j6.a1684.m10l.s011">Madame,</s></p>
+<p><s xml:id="m.j6.a1684.m10l.s012" corresp="#o.j6.a1684.m10l.s012">Votre très humble et très obéissant serviteur, de Mailly, prieur indigne de Saint-Victor.</s></p>
+<p><s xml:id="m.j6.a1684.m10l.s013" corresp="#o.j6.a1684.m10l.s013">Ce mardi 3 octobre 1684.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

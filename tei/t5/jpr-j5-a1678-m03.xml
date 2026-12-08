@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1678.m03">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : mars 1678 (fol. 235r–236r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1678.m03">
+<pb n="235r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f471.item"/>
+<head><s xml:id="o.j5.a1678.m03.s001"><lb n="1"/>Mars.</s></head>
+<p><s xml:id="o.j5.a1678.m03.s002"><lb n="2"/>Le Mardy 8.e A une heure apres Midy <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy donna les Sacremens a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> François qui estoit fort malade.</s></p>
+<p><s xml:id="o.j5.a1678.m03.s003"><lb n="3"/><note place="margin"><supplied reason="reliure">3.e</supplied> <choice><abbr>Dim.</abbr><expan>Dimanche</expan></choice> de Caresme</note>Le Dimanche 13.e L'on fit l'ouuerture des prieres de quarante heures ordonnées par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Paris pour la prosperité des armes du Roy, Ce sont les termes du Mandement, lequel fut leu par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois apres l'offertoire de la premiere Messe et en suite il fit une petite exhortation a nos gens.</s></p>
+<p><s xml:id="o.j5.a1678.m03.s004"><lb n="4"/>Pour commencer ces prieres, Apres l'Eau beniste <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy chanta la Messe du Dimanche qui fut ditte solemnellement a deux Chantres et auec Diacre &amp; Sousdiacre, Mais sans encens neantmoins &amp; sans <hi rend="underline"><foreign xml:lang="la" rend="underline">Gloria in excelsis</foreign></hi>.</s>
+<s xml:id="o.j5.a1678.m03.s005">Apres la Messe on chanta selon la coutume le petit <hi rend="underline"><foreign xml:lang="la" rend="underline">Veni Sancte</foreign></hi> auec le verset &amp; l'oraison, &amp; puis une Antienne au <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement pour l'exposition, &amp; la benediction en suitte.</s></p>
+<p><s xml:id="o.j5.a1678.m03.s006"><lb n="5"/>Le soir apres Vespres on le resserra apres auoir fait l'Adoration.</s></p>
+<p><s xml:id="o.j5.a1678.m03.s007"><lb n="6"/>Le Lundy 14.e &amp; le Mardy 15.e Il n'y eut point de Messe du
+<pb n="235v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f472.item"/><fw type="head" place="top-right">1678. Mars.</fw><lb n="1"/>jeusne a onze heures comme les autres jours, Mais la Messe Conuentuelle se dit apres tierces que l'on sonna a 9. heures, &amp; <supplied reason="reliure">a</supplied> cette Messe on exposa le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement et on fit l'Adoration.</s></p>
+<p><s xml:id="o.j5.a1678.m03.s008"><lb n="2"/>Vespres furent chantées ces deux jours quoy que l'on fit de la f<supplied reason="reliure">erie</supplied>.</s>
+<s xml:id="o.j5.a1678.m03.s009">Le Lundy on dit celles de la Vierge en suitte auec toutes les petites Memoires auparauant que de faire l'Adoration, Mais le Mar<supplied reason="reliure">dy</supplied> on changea cela, cette psalmodie a voix basse n'estant gueres conuenable aux le chant que l'on venoit de faire, Ainsy on comm<supplied reason="reliure">enca</supplied> l'Adoration aussy tost que l'on eust chanté Vespres du jour, et on reserua le petit office pour apres l'Adoration.</s></p>
+<p><s xml:id="o.j5.a1678.m03.s010"><lb n="3"/>Le Mecredy 16.e Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Louyse Madeleine fut au Chapitre.</s></p>
+<p><s xml:id="o.j5.a1678.m03.s011"><lb n="4"/>Le Jeudy 17.e Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marie Catherine &amp; <choice><abbr>M.e</abbr><expan>Madame</expan></choice> du Boé.</s></p>
+<p><s xml:id="o.j5.a1678.m03.s012"><lb n="5"/>Le Samedy 19.e Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Anne Geneuieue &amp; Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> <choice><abbr>Mad.</abbr><expan>Madeleine</expan></choice> Gertru<supplied reason="reliure">de</supplied>.</s></p>
+<p><s xml:id="o.j5.a1678.m03.s013"><lb n="6"/>Le Dimanche 20.e du Mois &amp; le 4.e de Caresme, Apres l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> a<supplied reason="reliure">u</supplied> <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement qui se dit en suite de Vespres l'on fit la Procession ordonnée par le Mandement toutes les festes &amp; Dimanches po<supplied reason="reliure">ur</supplied> la mesme intention que les prieres de quarante heures, Elle se fit au tour de l'Eglise chantant les Litanies des Saints.</s></p>
+<p><s xml:id="o.j5.a1678.m03.s014"><lb n="7"/>Le Mardy 22.e Mes <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> Blandine &amp; Basilisse furent au Chapitre.</s></p>
+<p><s xml:id="o.j5.a1678.m03.s015"><lb n="8"/>Le Vendredy 25.e Jour de l'Annonciation.</s>
+<s xml:id="o.j5.a1678.m03.s016">Les Enfans chanterent la Messe selon leur coutume a la Chapelle de la Vierge &amp; il y eut outre cela les deux Conuentuelles d'apres tierces &amp; Sexte.</s>
+<s xml:id="o.j5.a1678.m03.s017">L'apresdinée apres None on fit la priere de la Passion a laquelle on chanta <hi rend="underline"><foreign xml:lang="la" rend="underline">Stabat</foreign></hi> comme a l'ordinaire &amp; puis <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Merbe prescha.</s>
+<s xml:id="o.j5.a1678.m03.s018">Apres le Sermon on dit Vespres &amp; l'Adoration, &amp; en suitte de l'Adoration la Procession, On y chanta les Litanies de la Vierge.</s></p>
+<p><s xml:id="o.j5.a1678.m03.s019"><lb n="9"/>Le Samedy 26.e Mes <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> Aurelie &amp; Tarsile furent au Chapit<supplied reason="reliure">re</supplied> comme les autres &amp; pour le mesme sujet.</s>
+<pb n="236r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f473.item"/><fw type="head" place="top-right">1678. Mars.</fw><fw type="folio" place="top-right">236</fw></p>
+<p><s xml:id="o.j5.a1678.m03.s020"><lb n="1"/>Le Dimanche de la Passion 27.e Apres l'Antienne du <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Sacrement on fit au tour de l'Eglise la Procession ordonnée par le Mandement &amp; on y chanta les Litanies de la Passion.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1678.m03">
+<pb n="235r"/>
+<head><s xml:id="m.j5.a1678.m03.s001" corresp="#o.j5.a1678.m03.s001">MARS</s></head>
+<p><s xml:id="m.j5.a1678.m03.s002" corresp="#o.j5.a1678.m03.s002">Le mardi 8, à une heure après midi, M. de Sacy donna les sacrements à M. François, qui était fort malade.</s></p>
+<p><s xml:id="m.j5.a1678.m03.s003" corresp="#o.j5.a1678.m03.s003">[Note marginale : « 3e dimanche de carême. »] Le dimanche 13, on fit l'ouverture des prières de quarante heures ordonnées par M. de Paris « pour la prospérité des armes du roi » : ce sont les termes du mandement, qui fut lu par M. Bourgeois après l'offertoire de la première messe ; ensuite il fit une petite exhortation à nos gens.</s></p>
+<p><s xml:id="m.j5.a1678.m03.s004" corresp="#o.j5.a1678.m03.s004">Pour commencer ces prières, après l'eau bénite, M. de Sacy chanta la messe du dimanche, qui fut dite solennellement, à deux chantres et avec diacre et sous-diacre, mais néanmoins sans encens et sans Gloria in excelsis.</s>
+<s xml:id="m.j5.a1678.m03.s005" corresp="#o.j5.a1678.m03.s005">Après la messe, on chanta selon la coutume le petit Veni Sancte avec le verset et l'oraison, puis une antienne au Saint-Sacrement pour l'exposition, et ensuite la bénédiction.</s></p>
+<p><s xml:id="m.j5.a1678.m03.s006" corresp="#o.j5.a1678.m03.s006">Le soir, après vêpres, on le resserra après avoir fait l'adoration.</s></p>
+<p><pb n="235v"/><s xml:id="m.j5.a1678.m03.s007" corresp="#o.j5.a1678.m03.s007">Le lundi 14 et le mardi 15, il n'y eut point de messe du jeûne à onze heures comme les autres jours, mais la messe conventuelle se dit après tierce, que l'on sonna à neuf heures, et à cette messe on exposa le Saint-Sacrement et l'on fit l'adoration.</s></p>
+<p><s xml:id="m.j5.a1678.m03.s008" corresp="#o.j5.a1678.m03.s008">Les vêpres furent chantées ces deux jours, quoique l'on fît de la férie.</s>
+<s xml:id="m.j5.a1678.m03.s009" corresp="#o.j5.a1678.m03.s009">Le lundi, on dit ensuite celles de la Vierge avec toutes les petites mémoires avant de faire l'adoration ; mais le mardi on changea cela, cette psalmodie à voix basse ne convenant guère après le chant que l'on venait de faire ; ainsi on commença l'adoration aussitôt après avoir chanté les vêpres du jour, et l'on réserva le petit office pour après l'adoration.</s></p>
+<p><s xml:id="m.j5.a1678.m03.s010" corresp="#o.j5.a1678.m03.s010">Le mercredi 16, ma sœur Louise-Madeleine vint au chapitre.</s></p>
+<p><s xml:id="m.j5.a1678.m03.s011" corresp="#o.j5.a1678.m03.s011">Le jeudi 17, ma sœur Marie-Catherine et Mme du Boé [lecture incertaine].</s></p>
+<p><s xml:id="m.j5.a1678.m03.s012" corresp="#o.j5.a1678.m03.s012">Le samedi 19, ma sœur Anne-Geneviève et ma sœur Madeleine-Gertrude.</s></p>
+<p><s xml:id="m.j5.a1678.m03.s013" corresp="#o.j5.a1678.m03.s013">Le dimanche 20 du mois, quatrième de carême, après l'antienne au Saint-Sacrement, qui se dit à la suite de vêpres, on fit la procession ordonnée par le mandement toutes les fêtes et dimanches, à la même intention que les prières de quarante heures ; elle se fit autour de l'église, en chantant les litanies des saints.</s></p>
+<p><s xml:id="m.j5.a1678.m03.s014" corresp="#o.j5.a1678.m03.s014">Le mardi 22, mes sœurs Blandine et Basilisse vinrent au chapitre.</s></p>
+<p><s xml:id="m.j5.a1678.m03.s015" corresp="#o.j5.a1678.m03.s015">Le vendredi 25, jour de l'Annonciation.</s>
+<s xml:id="m.j5.a1678.m03.s016" corresp="#o.j5.a1678.m03.s016">Les enfants chantèrent la messe à la chapelle de la Vierge selon leur coutume, et il y eut en outre les deux conventuelles, d'après tierce et d'après sexte.</s>
+<s xml:id="m.j5.a1678.m03.s017" corresp="#o.j5.a1678.m03.s017">L'après-dînée, après none, on fit la prière de la Passion, où l'on chanta le Stabat comme à l'ordinaire, puis M. de Merbes prêcha.</s>
+<s xml:id="m.j5.a1678.m03.s018" corresp="#o.j5.a1678.m03.s018">Après le sermon, on dit vêpres et l'adoration, et après l'adoration la procession, où l'on chanta les litanies de la Vierge.</s></p>
+<p><s xml:id="m.j5.a1678.m03.s019" corresp="#o.j5.a1678.m03.s019">Le samedi 26, mes sœurs Aurélie et Tarsile vinrent au chapitre, comme les autres et pour le même sujet.</s>
+<pb n="236r"/></p>
+<p><s xml:id="m.j5.a1678.m03.s020" corresp="#o.j5.a1678.m03.s020">Le dimanche de la Passion, 27, après l'antienne du Saint-Sacrement, on fit autour de l'église la procession ordonnée par le mandement, et l'on y chanta les litanies de la Passion.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

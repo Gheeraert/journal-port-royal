@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1677.m03">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : mars 1677 (fol. 220v–223r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1677.m03">
+<pb n="220v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f442.item"/>
+<head><s xml:id="o.j5.a1677.m03.s001"><lb n="1"/>Mars.</s></head>
+<p><s xml:id="o.j5.a1677.m03.s002"><lb n="2"/>La premiere semaine de Caresme je ne scay quel jour on chanta <supplied reason="reliure">une</supplied> Messe avec <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi> en suitte pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de Massy.</s></p>
+<p><s xml:id="o.j5.a1677.m03.s003"><lb n="3"/>Le 2.d Dimanche de Caresme 14.e du Mois on leut a la lecture a<supplied reason="reliure">vant</supplied> Complies la Bulle du Jubilé de l'Année Sainte qui se deuoit ouv<supplied reason="reliure">rir</supplied> le lendemain Lundy.</s></p>
+<p><s xml:id="o.j5.a1677.m03.s004"><lb n="4"/>Le Lundy 15.e Apres tierces on chanta pour ce sujet le <hi rend="underline"><foreign xml:lang="la" rend="underline">Veni Creator</foreign></hi>, puis la Messe de la ferie solemnellement et a deux chantres.</s></p>
+<p><s xml:id="o.j5.a1677.m03.s005"><lb n="5"/>Les Stations se commencerent en suitte en la maniere et dans l'ordr<supplied reason="reliure">e</supplied> marqué sur un Reglement qui nous est demeuré et dont je mettray icy la Copie telle qu'il fut exposé dans l'Avant Choeur.</s>
+<pb n="221r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f443.item"/><fw type="head" place="top-right">1677. Mars.</fw><fw type="folio" place="top-right">221</fw></p>
+<head><s xml:id="o.j5.a1677.m03.s006"><lb n="1"/>Reglement pour le Jubilé de l'Année Sainte.</s></head>
+<p><s xml:id="o.j5.a1677.m03.s007"><lb n="2"/>Ce Jubilé n'oblige a aucun Jeusne particulier et ne prescrit point d'autres bonnes oeuvres que les Stations.</s></p>
+<p><s xml:id="o.j5.a1677.m03.s008"><lb n="3"/>La Bulle ne marque point d'autre intention particuliere pour les prieres que ces quatre.</s>
+<s xml:id="o.j5.a1677.m03.s009">1. La remission des pechez.</s>
+<s xml:id="o.j5.a1677.m03.s010">2. La paix</s>
+<s xml:id="o.j5.a1677.m03.s011">3. L'extirpation des heresies.</s>
+<s xml:id="o.j5.a1677.m03.s012">4. Et tous les besoins de l'Eglise en general.</s></p>
+<p><s xml:id="o.j5.a1677.m03.s013"><lb n="4"/>On doit chaque jour visiter douze Autels au moins en quatre Eglises trois a chacune.</s>
+<s xml:id="o.j5.a1677.m03.s014">Il n'y a point de prieres prescrites d'obligation que Cinq <hi rend="underline"><foreign xml:lang="la" rend="underline">Pater</foreign></hi> &amp; Cinq <hi rend="underline"><foreign xml:lang="la" rend="underline">Ave</foreign></hi> deuant chaque autel.</s>
+<s xml:id="o.j5.a1677.m03.s015">Et ces stations se doiuent faire quinze jours durant.</s></p>
+<p><s xml:id="o.j5.a1677.m03.s016"><lb n="5"/>Pour satisfaire a cela nous ferons le mesme nombre de stations comme il sera marqué cy apres.</s>
+<s xml:id="o.j5.a1677.m03.s017">On les fera toutes ensemble processionellement.</s>
+<s xml:id="o.j5.a1677.m03.s018">On les sonnera comme une priere en public.</s>
+<s xml:id="o.j5.a1677.m03.s019">Toutes les Soeurs s'assembleront a la Chambre de la Communauté.</s>
+<s xml:id="o.j5.a1677.m03.s020">Le Noviciat &amp; les Enfans demeureront dans la Galerie.</s></p>
+<p><s xml:id="o.j5.a1677.m03.s021"><lb n="6"/>L'on psalmodiera en allant les Sept pseaumes, &amp; s'ils ne suffisent pas pour aller a toutes les Stations on y ajoutera les Litanies.</s></p>
+<p><s xml:id="o.j5.a1677.m03.s022"><lb n="7"/>On dira tout haut les <foreign xml:lang="la" rend="underline">Pater</foreign> choeur a choeur.</s>
+<s xml:id="o.j5.a1677.m03.s023">Les anciennes marcheront les premieres, &amp; l'on aura attention de se bien <del rend="strikethrough">placer</del> ranger pour faire place a tout le monde sur tout aux lieux ou il y a peu de place.</s></p>
+<p><s xml:id="o.j5.a1677.m03.s024"><lb n="8"/>A la fin de la derniere station Nostre Mere donnera l'Eau beniste d'apres Complies a la porte du Dortoir d'enhaut.</s></p>
+<head><s xml:id="o.j5.a1677.m03.s025"><lb n="9"/>Reglement des heures &amp; des lieux des Stations.</s></head>
+<head><s xml:id="o.j5.a1677.m03.s026"><lb n="10"/>Premiere Station.</s></head>
+<p><s xml:id="o.j5.a1677.m03.s027"><lb n="11"/>Un quart deuant six heures du matin l'on sonnera la Station Toutle monde s'assemblera a la Chambre de la Communauté
+<pb n="221v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f444.item"/><fw type="head" place="top-right">1677. Mars</fw><lb n="1"/>d'ou l'on partira pour aller a l'Eglise visiter le grand Autel.</s>
+<s xml:id="o.j5.a1677.m03.s028"><supplied reason="reliure">La</supplied> seconde visite dans la Chappelle des <choice><abbr>S.tes</abbr><expan>Saintes</expan></choice> Reliques a l'Autel de la <supplied reason="reliure">Croix</supplied>.</s>
+<s xml:id="o.j5.a1677.m03.s029">La 3.e visite au Chapitre deuant l'<foreign xml:lang="la" rend="underline">Ecce homo</foreign>.</s></p>
+<head><s xml:id="o.j5.a1677.m03.s030"><lb n="2"/>Seconde Station.</s></head>
+<p><s xml:id="o.j5.a1677.m03.s031"><lb n="3"/>Elle se fera apres tierces ou apres la Messe quand il s'en dit une a <supplied reason="reliure">cette</supplied> heure la.</s>
+<s xml:id="o.j5.a1677.m03.s032">L'on visittera d'abord l'Autel de l'Annonciation dans la Chappelle de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Vierge.</s>
+<s xml:id="o.j5.a1677.m03.s033">La seconde visite au Cloistre deuant <supplied reason="reliure">le</supplied> tableau de la Sepulture.</s>
+<s xml:id="o.j5.a1677.m03.s034">Et la troisieme au Cimetiere.</s></p>
+<head><s xml:id="o.j5.a1677.m03.s035"><lb n="4"/>Troisieme Station.</s></head>
+<p><s xml:id="o.j5.a1677.m03.s036"><lb n="5"/>Elle se fera deuant None a deux heures.</s>
+<s xml:id="o.j5.a1677.m03.s037">On ira de la Chambre <supplied reason="reliure">de la</supplied> Communauté au petit Choeur visitter l'Autel de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Laurens.</s>
+<s xml:id="o.j5.a1677.m03.s038">La seconde visite se fera a l'Autel de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Joseph dans la Chambre <supplied reason="reliure">des</supplied> petites pensionnaires.</s>
+<s xml:id="o.j5.a1677.m03.s039">Et la troisieme a l'Autel du bon Pas<supplied reason="reliure">teur</supplied> a la Chambre des grandes pensionnaires.</s></p>
+<head><s xml:id="o.j5.a1677.m03.s040"><lb n="6"/>Quatrieme station.</s></head>
+<p><s xml:id="o.j5.a1677.m03.s041"><lb n="7"/>Elle se fera apres Complies.</s>
+<s xml:id="o.j5.a1677.m03.s042">L'on fera l'Examen en particulier.</s>
+<s xml:id="o.j5.a1677.m03.s043">L'on fera la premiere visite au second Autel des Reliques, pour cet effet on en exposera quelques unes sur tout celle de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist <supplied reason="reliure">et</supplied> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Bernard.</s>
+<s xml:id="o.j5.a1677.m03.s044">La seconde visite au Chapitre deuant Nostre D<supplied reason="reliure">ame</supplied> de Pitié.</s>
+<s xml:id="o.j5.a1677.m03.s045">La troisieme a la tribune du Nouiciat deuant le gran<supplied reason="reliure">d</supplied> Autel dont <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jean Baptiste est l'un des patrons.</s></p>
+<head><s xml:id="o.j5.a1677.m03.s046"><lb n="8"/>Prieres qui se feront aux Stations.</s></head>
+<p><s xml:id="o.j5.a1677.m03.s047"><lb n="9"/>L'on chantera quelques Antiennes en nottes a la premiere visi<supplied reason="reliure">te</supplied> de chaque station.</s></p>
+<p><s xml:id="o.j5.a1677.m03.s048"><lb n="10"/><note place="margin">* <foreign xml:lang="la" rend="underline">Deus qui Ecclesiam</foreign> &amp;c <foreign xml:lang="la" rend="underline">Deus omnium fidelium</foreign> &amp;c pour le Pape.</note>1. Deuant le grand Autel, <hi rend="underline"><foreign xml:lang="la" rend="underline">O Sacramentum</foreign></hi>, le <choice><abbr>V.</abbr><expan>Verset</expan></choice> &amp; l'oraison *</s></p>
+<p><s xml:id="o.j5.a1677.m03.s049"><lb n="11"/>2. Deuant l'Autel de la Croix l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> <hi rend="underline"><foreign xml:lang="la" rend="underline">Saluator mundi salua <supplied reason="reliure">nos</supplied></foreign></hi>
+<lb n="12"/><hi rend="underline"><foreign xml:lang="la" rend="underline">qui per Crucem</foreign></hi> &amp;c sans chanter.</s>
+<s xml:id="o.j5.a1677.m03.s050"><foreign xml:lang="la" rend="underline">℣. Adoramus</foreign> Oraison <foreign xml:lang="la" rend="underline">Deus qui pro nobis</foreign> &amp;<supplied reason="reliure">c</supplied></s></p>
+<p><s xml:id="o.j5.a1677.m03.s051"><lb n="13"/>3. Deuant l'<foreign xml:lang="la" rend="underline">Ecce homo</foreign> du Chapitre <hi rend="underline"><foreign xml:lang="la" rend="underline">Aue Rex Judeorum</foreign></hi> sans c<supplied reason="reliure">hanter</supplied>
+<lb n="14"/><foreign xml:lang="la" rend="underline">℣. Protector.</foreign> Oraison <foreign xml:lang="la" rend="underline">Per sacrosanctam Filii tui</foreign> &amp;c</s>
+<pb n="222r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f445.item"/><fw type="head" place="top-right">1677. Mars</fw><fw type="folio" place="top-right">222</fw></p>
+<head><s xml:id="o.j5.a1677.m03.s052"><lb n="1"/>Seconde Station.</s></head>
+<p><s xml:id="o.j5.a1677.m03.s053"><lb n="2"/><note place="margin"><gap reason="illisible"/><foreign xml:lang="la" rend="underline"><supplied reason="reliure">M</supplied>ariae virginis</foreign> &amp;c <gap reason="illisible"/> <foreign xml:lang="la" rend="underline">qui proprium</foreign>.</note>1. Deuant l'Autel de l'Annonciation l'on chantera l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> <hi rend="underline"><foreign xml:lang="la" rend="underline">Aue</foreign></hi>
+<lb n="3"/><hi rend="underline"><foreign xml:lang="la" rend="underline">Maria</foreign></hi> &amp; <hi rend="underline"><foreign xml:lang="la" rend="underline">Ecce ancilla</foreign></hi> <foreign xml:lang="la" rend="underline">℣. Ora.</foreign> Oraison <foreign xml:lang="la" rend="underline">Deus qui de beatae</foreign> +</s></p>
+<p><s xml:id="o.j5.a1677.m03.s054"><lb n="4"/><note place="margin"><gap reason="illisible"/> <foreign xml:lang="la" rend="underline">Aestimatus sum.</foreign> <gap reason="illisible"/>on. <foreign xml:lang="la" rend="underline">Respice</foreign></note>2. Au Cloistre deuant la Sepulture, <hi rend="underline"><foreign xml:lang="la" rend="underline">Mortui estis</foreign></hi> sans chanter ℣.</s></p>
+<p><s xml:id="o.j5.a1677.m03.s055"><lb n="5"/><note place="margin"><gap reason="illisible"/><foreign xml:lang="la" rend="underline">rum &amp; deficient</foreign> <gap reason="illisible"/> <foreign xml:lang="la" rend="underline">pulverem suum</foreign> <gap reason="illisible"/><foreign xml:lang="la" rend="underline">tentur. ℟ Emittes</foreign> <gap reason="illisible"/><foreign xml:lang="la" rend="underline">um</foreign> &amp;c <gap reason="illisible"/>on <foreign xml:lang="la" rend="underline">Gratiam spiritus</foreign> <gap reason="illisible"/> <foreign xml:lang="la" rend="underline">Domine Deus,</foreign> <gap reason="illisible"/><foreign xml:lang="la" rend="underline">us nostris</foreign> &amp;c <gap reason="illisible"/> <foreign xml:lang="la" rend="underline">cujus miseratio</foreign><gap reason="illisible"/><foreign xml:lang="la" rend="underline">ima</foreign> &amp;c</note>3. Au Cimetiere <hi rend="underline"><foreign xml:lang="la" rend="underline">Saluatorem expectamus</foreign></hi>.</s>
+<s xml:id="o.j5.a1677.m03.s056"><foreign xml:lang="la" rend="underline">℣. Auferes spiritum</foreign> ⌀</s></p>
+<head><s xml:id="o.j5.a1677.m03.s057"><lb n="6"/>Troisieme station.</s></head>
+<p><s xml:id="o.j5.a1677.m03.s058"><lb n="7"/>1. Deuant l'Autel de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Laurens l'on chantera l'Antienne <hi rend="underline"><foreign xml:lang="la" rend="underline">Beatus Laurentius</foreign></hi>.</s>
+<s xml:id="o.j5.a1677.m03.s059"><foreign xml:lang="la" rend="underline">℣. Igne me.</foreign> Oraison du <choice><abbr>S.t</abbr><expan>Saint</expan></choice> &amp; <foreign xml:lang="la" rend="underline">Ecclesiae</foreign>.</s></p>
+<p><s xml:id="o.j5.a1677.m03.s060"><lb n="8"/>2. Deuant l'Autel de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Joseph <hi rend="underline"><foreign xml:lang="la" rend="underline">Flecte precibus nostris</foreign></hi> sans chanter <foreign xml:lang="la" rend="underline">Ora pro nobis</foreign>.</s>
+<s xml:id="o.j5.a1677.m03.s061">L'oraison <foreign xml:lang="la" rend="underline">Sanctissime</foreign></s></p>
+<p><s xml:id="o.j5.a1677.m03.s062"><lb n="9"/>3. A l'Autel du bon Pasteur <hi rend="underline"><foreign xml:lang="la" rend="underline">Bone Pastor panis vere</foreign></hi> sans chanter.</s>
+<s xml:id="o.j5.a1677.m03.s063"><foreign xml:lang="la" rend="underline">℣. <choice><abbr>D.nus</abbr><expan>Dominus</expan></choice> regit me</foreign> Oraison <foreign xml:lang="la" rend="underline">Familiam tuam quaesumus <choice><abbr>D.ne</abbr><expan>Domine</expan></choice> continua</foreign> &amp;c</s></p>
+<head><s xml:id="o.j5.a1677.m03.s064"><lb n="10"/>Quatrieme station.</s></head>
+<p><s xml:id="o.j5.a1677.m03.s065"><lb n="11"/><note place="margin"><gap reason="illisible"/><foreign xml:lang="la" rend="underline">re</foreign> &amp;c <foreign xml:lang="la" rend="underline">Excita</foreign> &amp;c <gap reason="illisible"/>. <foreign xml:lang="la" rend="underline">Benedictus</foreign> &amp; <gap reason="illisible"/><foreign xml:lang="la" rend="underline">rdus servierunt</foreign> <gap reason="illisible"/><foreign xml:lang="la" rend="underline">s a quo.</foreign></note>1. Deuant le second Autel des Reliques l'on chantera l'Antienne <hi rend="underline"><foreign xml:lang="la" rend="underline">Saluator mundi salua nos omnes</foreign></hi>.</s>
+<s xml:id="o.j5.a1677.m03.s066"><foreign xml:lang="la" rend="underline">℣. Mirabilis.</foreign> Oraison <foreign xml:lang="la" rend="underline">Propi<supplied reason="reliure">tiare</supplied></foreign> ▷</s></p>
+<p><s xml:id="o.j5.a1677.m03.s067"><lb n="12"/>2. Deuant Nostre Dame de Pitié <hi rend="underline"><foreign xml:lang="la" rend="underline">Ante thronum Trinitatis</foreign></hi> sans chanter.</s>
+<s xml:id="o.j5.a1677.m03.s068"><foreign xml:lang="la" rend="underline">℣. Tuam ipsius.</foreign> Oraison <foreign xml:lang="la" rend="underline">Interveniat</foreign></s></p>
+<p><s xml:id="o.j5.a1677.m03.s069"><lb n="13"/>3. Au Nouiciat <hi rend="underline"><foreign xml:lang="la" rend="underline">Hic est precursor dilectus</foreign></hi> sans chanter.</s>
+<s xml:id="o.j5.a1677.m03.s070"><foreign xml:lang="la" rend="underline">℣. Inter natos.</foreign> Oraison <foreign xml:lang="la" rend="underline">Presta</foreign> &amp;c <foreign xml:lang="la" rend="underline"><choice><abbr>D.ne</abbr><expan>Domine</expan></choice> non secundum</foreign>.</s></p>
+<p><s xml:id="o.j5.a1677.m03.s071"><lb n="14"/>Le mesme Jour Lundy 15.e du Mois apres Vespres on dit Vespres et un Nocturne des Morts sans chanter pour le bout de l'an de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Seuigné.</s></p>
+<p><s xml:id="o.j5.a1677.m03.s072"><lb n="15"/>Le Mardy 16.e Apres tierces Laudes la Messe le <hi rend="underline"><foreign xml:lang="la" rend="underline">libera</foreign></hi>, qui fut chanté en allant processionnellement au Cloistre sur la fosse du deffunt ou estoit la representation, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy officia a tout et entra accompagné de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe &amp; de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Tillemont et en surplis <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Thiboust, <del rend="strikethrough">Bourgeois</del> de Boisbuisson, Borel Rutdens, Montguibert.</s></p>
+<p><s xml:id="o.j5.a1677.m03.s073"><lb n="16"/>La Station du Jubilé avoit esté faitte deuant tierces</s>
+<pb n="222v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f446.item"/><fw type="head" place="top-right">1677. Mars.</fw></p>
+<p><s xml:id="o.j5.a1677.m03.s074"><lb n="1"/>Le Mardy 23.e Nous commencasmes les prieres de 40. heur<supplied reason="reliure">es</supplied> ordonnées <choice><abbr>p.</abbr><expan>pour</expan></choice> Paris par <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'Archeuesque des le commencement du Mois pour le Roy et le bon succes de la guerre, Mais dont nous n'avions receu le Mandement que depuis peu de jours.</s></p>
+<p><s xml:id="o.j5.a1677.m03.s075"><lb n="2"/>Apres la Messe de Onze heures <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe qui l'avoit <supplied reason="reliure">dite</supplied> exposa le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement en la maniere accoutumée en ces occasio<supplied reason="reliure">ns</supplied> qui est de chanter le petit <hi rend="underline"><foreign xml:lang="la" rend="underline">Veni Sancte</foreign></hi> le verset &amp; l'oraison, &amp; p<supplied reason="reliure">uis</supplied> une Antienne au <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Sacrement &amp;c.</s></p>
+<p><s xml:id="o.j5.a1677.m03.s076"><lb n="3"/>Le soir on fit la reposition a l'heure de la lecture de Complies apr<supplied reason="reliure">es</supplied> avoir fait l'Adoration.</s></p>
+<p><s xml:id="o.j5.a1677.m03.s077"><lb n="4"/>Le mesme jour l'on changea l'ordre des Stations afin que celles qui s<supplied reason="reliure">e</supplied> faisoient a l'Eglise, au petit Choeur, et au Nouiciat <del rend="strikethrough">&amp;</del> qui sont tou<supplied reason="reliure">s</supplied> lieux qui donnent sur le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement se pussent faire l'apresdine<supplied reason="reliure">e</supplied> dans le temps qu'il seroit exposé.</s>
+<s xml:id="o.j5.a1677.m03.s078">Pour cela la premiere de <supplied reason="reliure">{gap}</supplied> six heures se commencoit au Chapitre deuant l'<foreign xml:lang="la" rend="underline">Ecce homo</foreign>, En suitte dequoy l'on alloit a l'Autel de l'Annonciation, puis a celuy de la Croix deuant les <choice><abbr>S.tes</abbr><expan>Saintes</expan></choice> Reliques.</s></p>
+<p><s xml:id="o.j5.a1677.m03.s079"><lb n="5"/>2. Station Apres tierces l'on alloit au Cloistre au Cimetiere, au bon Pasteur.</s></p>
+<p><s xml:id="o.j5.a1677.m03.s080"><lb n="6"/>3. Station Deuant None on commencoit par le Nouiciat, d'ou on decendoit au petit Choeur, &amp; puis a l'Eglise.</s></p>
+<p><s xml:id="o.j5.a1677.m03.s081"><lb n="7"/>4. Station Apres Complies Elle se commencoit comme auparava<supplied reason="reliure">nt</supplied> par le second Autel des Reliques, en suitte on alloit au Chapitre deuant <choice><abbr>N.</abbr><expan>Nostre</expan></choice> Dame de Pitié, &amp; on finissoit par la Chambre des petites ou <choice><abbr>N.</abbr><expan>Nostre</expan></choice> Mere donnoit l'eau beniste.</s></p>
+<p><s xml:id="o.j5.a1677.m03.s082"><lb n="8"/>Cet ordre s'obserua ces trois Jours Mardy, Mecredy &amp; Jeudy fe<supplied reason="reliure">ste</supplied> de l'Annonciation qui furent les trois jours que le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement fut exposé.</s>
+<s xml:id="o.j5.a1677.m03.s083">L'exposition ne se faisoit qu'apres la Messe de Onze heures, jusqu'a l'heure de la lecture de Complies que l'on
+<pb n="223r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f447.item"/><fw type="head" place="top-right">1677. Mars.</fw><fw type="folio" place="top-right">223</fw><lb n="1"/>faisoit l'Adoration pour la reposition.</s></p>
+<p><s xml:id="o.j5.a1677.m03.s084"><lb n="2"/>La plus part des Soeurs communierent le jour de l'Annonciation pour gagner le Jubilé, les autres le Dimanche suiuant qui estoit le 4.e de Caresme, et quelques unes le Lundy 29.e du Mois dernier jour des Stations.</s></p>
+<p><s xml:id="o.j5.a1677.m03.s085"><lb n="3"/>Le Jour de l'Annonciation on auanca Matines d'un quart d'heure afin de pouuoir faire la Station de deuant Prime un quart deuant six heures comme a l'ordinaire.</s>
+<s xml:id="o.j5.a1677.m03.s086">La seconde Station se fit deuant tierces et non apres comme les autres jours, Ce qui s'obserua aussi le jour de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Benoist et tous les Dimanches.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1677.m03">
+<pb n="220v"/>
+<head><s xml:id="m.j5.a1677.m03.s001" corresp="#o.j5.a1677.m03.s001">MARS</s></head>
+<p><s xml:id="m.j5.a1677.m03.s002" corresp="#o.j5.a1677.m03.s002">La première semaine de carême, je ne sais quel jour, on chanta une messe, suivie du Libera, pour M. le curé de Massy.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s003" corresp="#o.j5.a1677.m03.s003">Le deuxième dimanche de carême, 14 du mois, on lut à la lecture avant complies la bulle du jubilé de l'Année sainte, qui devait s'ouvrir le lendemain lundi.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s004" corresp="#o.j5.a1677.m03.s004">Le lundi 15, après tierce, on chanta à ce sujet le Veni Creator, puis la messe de la férie, solennellement et à deux chantres.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s005" corresp="#o.j5.a1677.m03.s005">Les stations commencèrent ensuite de la manière et dans l'ordre marqués sur un règlement qui nous est resté, et dont je mettrai ici la copie telle qu'il fut affiché dans l'avant-chœur.</s>
+<pb n="221r"/></p>
+<head><s xml:id="m.j5.a1677.m03.s006" corresp="#o.j5.a1677.m03.s006">RÈGLEMENT POUR LE JUBILÉ DE L'ANNÉE SAINTE</s></head>
+<p><s xml:id="m.j5.a1677.m03.s007" corresp="#o.j5.a1677.m03.s007">Ce jubilé n'oblige à aucun jeûne particulier et ne prescrit point d'autres bonnes œuvres que les stations.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s008" corresp="#o.j5.a1677.m03.s008">La bulle ne marque point d'autre intention particulière pour les prières que ces quatre.</s>
+<s xml:id="m.j5.a1677.m03.s009" corresp="#o.j5.a1677.m03.s009">1. La rémission des péchés.</s>
+<s xml:id="m.j5.a1677.m03.s010" corresp="#o.j5.a1677.m03.s010">2. La paix.</s>
+<s xml:id="m.j5.a1677.m03.s011" corresp="#o.j5.a1677.m03.s011">3. L'extirpation des hérésies.</s>
+<s xml:id="m.j5.a1677.m03.s012" corresp="#o.j5.a1677.m03.s012">4. Et tous les besoins de l'Église en général.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s013" corresp="#o.j5.a1677.m03.s013">On doit chaque jour visiter au moins douze autels dans quatre églises, trois dans chacune.</s>
+<s xml:id="m.j5.a1677.m03.s014" corresp="#o.j5.a1677.m03.s014">Il n'y a point d'autres prières prescrites d'obligation que cinq Pater et cinq Ave devant chaque autel.</s>
+<s xml:id="m.j5.a1677.m03.s015" corresp="#o.j5.a1677.m03.s015">Et ces stations se doivent faire pendant quinze jours.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s016" corresp="#o.j5.a1677.m03.s016">Pour y satisfaire, nous ferons le même nombre de stations, comme il sera marqué ci-après.</s>
+<s xml:id="m.j5.a1677.m03.s017" corresp="#o.j5.a1677.m03.s017">On les fera toutes ensemble, processionnellement.</s>
+<s xml:id="m.j5.a1677.m03.s018" corresp="#o.j5.a1677.m03.s018">On les sonnera comme une prière publique.</s>
+<s xml:id="m.j5.a1677.m03.s019" corresp="#o.j5.a1677.m03.s019">Toutes les sœurs s'assembleront à la chambre de la communauté.</s>
+<s xml:id="m.j5.a1677.m03.s020" corresp="#o.j5.a1677.m03.s020">Le noviciat et les enfants demeureront dans la galerie.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s021" corresp="#o.j5.a1677.m03.s021">On psalmodiera en allant les sept psaumes, et s'ils ne suffisent pas pour aller à toutes les stations, on y ajoutera les litanies.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s022" corresp="#o.j5.a1677.m03.s022">On dira tout haut les Pater, chœur à chœur.</s>
+<s xml:id="m.j5.a1677.m03.s023" corresp="#o.j5.a1677.m03.s023">Les anciennes marcheront les premières, et l'on aura soin de bien se ranger pour faire place à tout le monde, surtout aux endroits où il y a peu de place.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s024" corresp="#o.j5.a1677.m03.s024">À la fin de la dernière station, notre Mère donnera l'eau bénite d'après complies à la porte du dortoir d'en haut.</s></p>
+<head><s xml:id="m.j5.a1677.m03.s025" corresp="#o.j5.a1677.m03.s025">RÈGLEMENT DES HEURES ET DES LIEUX DES STATIONS</s></head>
+<head><s xml:id="m.j5.a1677.m03.s026" corresp="#o.j5.a1677.m03.s026">PREMIÈRE STATION</s></head>
+<p><pb n="221v"/><s xml:id="m.j5.a1677.m03.s027" corresp="#o.j5.a1677.m03.s027">d'où l'on partira pour aller à l'église visiter le grand autel.</s>
+<s xml:id="m.j5.a1677.m03.s028" corresp="#o.j5.a1677.m03.s028">La seconde visite, dans la chapelle des saintes reliques, à l'autel de la Croix [lecture incertaine].</s>
+<s xml:id="m.j5.a1677.m03.s029" corresp="#o.j5.a1677.m03.s029">La troisième visite, au chapitre, devant l'Ecce homo.</s></p>
+<head><s xml:id="m.j5.a1677.m03.s030" corresp="#o.j5.a1677.m03.s030">SECONDE STATION</s></head>
+<p><s xml:id="m.j5.a1677.m03.s031" corresp="#o.j5.a1677.m03.s031">Elle se fera après tierce, ou après la messe quand il s'en dit une à cette heure-là.</s>
+<s xml:id="m.j5.a1677.m03.s032" corresp="#o.j5.a1677.m03.s032">On visitera d'abord l'autel de l'Annonciation, dans la chapelle de la sainte Vierge.</s>
+<s xml:id="m.j5.a1677.m03.s033" corresp="#o.j5.a1677.m03.s033">La seconde visite, au cloître, devant le tableau de la Sépulture.</s>
+<s xml:id="m.j5.a1677.m03.s034" corresp="#o.j5.a1677.m03.s034">Et la troisième, au cimetière.</s></p>
+<head><s xml:id="m.j5.a1677.m03.s035" corresp="#o.j5.a1677.m03.s035">TROISIÈME STATION</s></head>
+<p><s xml:id="m.j5.a1677.m03.s036" corresp="#o.j5.a1677.m03.s036">Elle se fera avant none, à deux heures.</s>
+<s xml:id="m.j5.a1677.m03.s037" corresp="#o.j5.a1677.m03.s037">On ira de la chambre de la communauté au petit chœur visiter l'autel de saint Laurent.</s>
+<s xml:id="m.j5.a1677.m03.s038" corresp="#o.j5.a1677.m03.s038">La seconde visite se fera à l'autel de saint Joseph, dans la chambre des petites pensionnaires.</s>
+<s xml:id="m.j5.a1677.m03.s039" corresp="#o.j5.a1677.m03.s039">Et la troisième, à l'autel du Bon Pasteur, dans la chambre des grandes pensionnaires.</s></p>
+<head><s xml:id="m.j5.a1677.m03.s040" corresp="#o.j5.a1677.m03.s040">QUATRIÈME STATION</s></head>
+<p><s xml:id="m.j5.a1677.m03.s041" corresp="#o.j5.a1677.m03.s041">Elle se fera après complies.</s>
+<s xml:id="m.j5.a1677.m03.s042" corresp="#o.j5.a1677.m03.s042">On fera l'examen en particulier.</s>
+<s xml:id="m.j5.a1677.m03.s043" corresp="#o.j5.a1677.m03.s043">On fera la première visite au second autel des reliques ; pour cet effet, on en exposera quelques-unes, surtout celles de saint Benoît et de saint Bernard.</s>
+<s xml:id="m.j5.a1677.m03.s044" corresp="#o.j5.a1677.m03.s044">La seconde visite, au chapitre, devant Notre-Dame de Pitié.</s>
+<s xml:id="m.j5.a1677.m03.s045" corresp="#o.j5.a1677.m03.s045">La troisième, à la tribune du noviciat, devant le grand autel, dont saint Jean-Baptiste est l'un des patrons.</s></p>
+<head><s xml:id="m.j5.a1677.m03.s046" corresp="#o.j5.a1677.m03.s046">PRIÈRES QUI SE FERONT AUX STATIONS</s></head>
+<p><s xml:id="m.j5.a1677.m03.s047" corresp="#o.j5.a1677.m03.s047">On chantera quelques antiennes en notes à la première visite de chaque station.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s048" corresp="#o.j5.a1677.m03.s048">[Note marginale : « Deus qui Ecclesiam, etc. ; Deus omnium fidelium, etc., pour le pape. »] 1. Devant le grand autel, O Sacramentum, le verset et l'oraison.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s049" corresp="#o.j5.a1677.m03.s049">2. Devant l'autel de la Croix, l'antienne Salvator mundi, salva nos, qui per crucem, etc., sans chanter.</s>
+<s xml:id="m.j5.a1677.m03.s050" corresp="#o.j5.a1677.m03.s050">Verset Adoramus ; oraison Deus qui pro nobis, etc.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s051" corresp="#o.j5.a1677.m03.s051">3. Devant l'Ecce homo du chapitre, Ave Rex Judaeorum, sans chanter ; verset Protector ; oraison Per sacrosanctam Filii tui, etc.</s>
+<pb n="222r"/></p>
+<head><s xml:id="m.j5.a1677.m03.s052" corresp="#o.j5.a1677.m03.s052">SECONDE STATION</s></head>
+<p><s xml:id="m.j5.a1677.m03.s053" corresp="#o.j5.a1677.m03.s053">[Note marginale, mutilée : « […] Mariae virginis, etc. […] qui proprium. »] 1. Devant l'autel de l'Annonciation, on chantera l'antienne Ave Maria et Ecce ancilla ; verset Ora ; oraison Deus qui de beatae [Mariae virginis…].</s></p>
+<p><s xml:id="m.j5.a1677.m03.s054" corresp="#o.j5.a1677.m03.s054">[Note marginale, mutilée : « […] Aestimatus sum. [Orais]on Respice. »] 2. Au cloître, devant la Sépulture, Mortui estis [lecture incertaine], sans chanter ; verset [Aestimatus sum].</s></p>
+<p><s xml:id="m.j5.a1677.m03.s055" corresp="#o.j5.a1677.m03.s055">[Note marginale, mutilée : « […]rum et deficient […] pulverem suum […]tentur. Répons Emittes […]um, etc. [Orais]on Gratiam spiritus […] Domine Deus […]us nostris, etc. […] cujus miseratio[ne] […]ima, etc. »] 3. Au cimetière, Salvatorem exspectamus.</s>
+<s xml:id="m.j5.a1677.m03.s056" corresp="#o.j5.a1677.m03.s056">Verset Auferes spiritum [eorum et deficient…].</s></p>
+<head><s xml:id="m.j5.a1677.m03.s057" corresp="#o.j5.a1677.m03.s057">TROISIÈME STATION</s></head>
+<p><s xml:id="m.j5.a1677.m03.s058" corresp="#o.j5.a1677.m03.s058">1. Devant l'autel de saint Laurent, on chantera l'antienne Beatus Laurentius.</s>
+<s xml:id="m.j5.a1677.m03.s059" corresp="#o.j5.a1677.m03.s059">Verset Igne me ; oraison du saint, et celle pour l'Église.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s060" corresp="#o.j5.a1677.m03.s060">2. Devant l'autel de saint Joseph, Flecte precibus nostris, sans chanter ; Ora pro nobis.</s>
+<s xml:id="m.j5.a1677.m03.s061" corresp="#o.j5.a1677.m03.s061">L'oraison Sanctissime.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s062" corresp="#o.j5.a1677.m03.s062">3. À l'autel du Bon Pasteur, Bone Pastor, panis vere, sans chanter.</s>
+<s xml:id="m.j5.a1677.m03.s063" corresp="#o.j5.a1677.m03.s063">Verset Dominus regit me ; oraison Familiam tuam, quaesumus, Domine, continua, etc.</s></p>
+<head><s xml:id="m.j5.a1677.m03.s064" corresp="#o.j5.a1677.m03.s064">QUATRIÈME STATION</s></head>
+<p><s xml:id="m.j5.a1677.m03.s065" corresp="#o.j5.a1677.m03.s065">[Note marginale, mutilée : « […]re, etc. Excita, etc. […] Benedictus et […]rdus servierunt […]s a quo. »] 1. Devant le second autel des reliques, on chantera l'antienne Salvator mundi, salva nos omnes.</s>
+<s xml:id="m.j5.a1677.m03.s066" corresp="#o.j5.a1677.m03.s066">Verset Mirabilis ; oraison Propitiare [suite en marge].</s></p>
+<p><s xml:id="m.j5.a1677.m03.s067" corresp="#o.j5.a1677.m03.s067">2. Devant Notre-Dame de Pitié, Ante thronum Trinitatis, sans chanter.</s>
+<s xml:id="m.j5.a1677.m03.s068" corresp="#o.j5.a1677.m03.s068">Verset Tuam ipsius ; oraison Interveniat.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s069" corresp="#o.j5.a1677.m03.s069">3. Au noviciat, Hic est praecursor dilectus, sans chanter.</s>
+<s xml:id="m.j5.a1677.m03.s070" corresp="#o.j5.a1677.m03.s070">Verset Inter natos ; oraisons Praesta, etc., et Domine, non secundum.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s071" corresp="#o.j5.a1677.m03.s071">Le même jour, lundi 15 du mois, après vêpres, on dit vêpres et un nocturne des morts sans chanter pour le bout de l'an de M. de Sévigné.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s072" corresp="#o.j5.a1677.m03.s072">Le mardi 16, après tierce, laudes, la messe et le Libera, qui fut chanté en allant processionnellement au cloître sur la fosse du défunt, où était la représentation ; M. de Sacy officia à tout et entra accompagné de M. de Sainte-Marthe et de M. de Tillemont, et en surplis MM. Thiboust, de Boisbuisson, Borel, Rutdens et Montguibert.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s073" corresp="#o.j5.a1677.m03.s073">La station du jubilé avait été faite avant tierce.</s>
+<pb n="222v"/></p>
+<p><s xml:id="m.j5.a1677.m03.s074" corresp="#o.j5.a1677.m03.s074">Le mardi 23, nous commençâmes les prières de quarante heures ordonnées pour Paris par Monsieur l'Archevêque dès le commencement du mois pour le roi et le bon succès de la guerre, mais dont nous n'avions reçu le mandement que depuis peu de jours.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s075" corresp="#o.j5.a1677.m03.s075">Après la messe de onze heures, M. de Sainte-Marthe, qui l'avait dite, exposa le Saint-Sacrement de la manière accoutumée en ces occasions, qui est de chanter le petit Veni Sancte, le verset et l'oraison, puis une antienne au Saint-Sacrement, etc.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s076" corresp="#o.j5.a1677.m03.s076">Le soir, on fit la reposition à l'heure de la lecture de complies, après avoir fait l'adoration.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s077" corresp="#o.j5.a1677.m03.s077">Le même jour, on changea l'ordre des stations, afin que celles qui se faisaient à l'église, au petit chœur et au noviciat, qui sont tous des lieux qui donnent sur le Saint-Sacrement, pussent se faire l'après-dînée pendant le temps où il serait exposé.</s>
+<s xml:id="m.j5.a1677.m03.s078" corresp="#o.j5.a1677.m03.s078">Pour cela, la première, de six heures, commençait au chapitre devant l'Ecce homo ; après quoi on allait à l'autel de l'Annonciation, puis à celui de la Croix, devant les saintes reliques.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s079" corresp="#o.j5.a1677.m03.s079">2e station : après tierce, on allait au cloître, au cimetière, au Bon Pasteur.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s080" corresp="#o.j5.a1677.m03.s080">3e station : avant none, on commençait par le noviciat, d'où l'on descendait au petit chœur, puis à l'église.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s081" corresp="#o.j5.a1677.m03.s081">4e station : après complies ; elle commençait comme auparavant par le second autel des reliques ; ensuite on allait au chapitre devant Notre-Dame de Pitié, et on finissait par la chambre des petites, où notre Mère donnait l'eau bénite.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s082" corresp="#o.j5.a1677.m03.s082">Cet ordre s'observa ces trois jours, mardi, mercredi et jeudi, fête de l'Annonciation, qui furent les trois jours où le Saint-Sacrement fut exposé.</s>
+<pb n="223r"/><s xml:id="m.j5.a1677.m03.s083" corresp="#o.j5.a1677.m03.s083">L'exposition ne se faisait qu'après la messe de onze heures, jusqu'à l'heure de la lecture de complies, où l'on faisait l'adoration pour la reposition.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s084" corresp="#o.j5.a1677.m03.s084">La plupart des sœurs communièrent le jour de l'Annonciation pour gagner le jubilé, les autres le dimanche suivant, qui était le quatrième de carême, et quelques-unes le lundi 29 du mois, dernier jour des stations.</s></p>
+<p><s xml:id="m.j5.a1677.m03.s085" corresp="#o.j5.a1677.m03.s085">Le jour de l'Annonciation, on avança matines d'un quart d'heure, afin de pouvoir faire la station d'avant prime un quart d'heure avant six heures, comme à l'ordinaire.</s>
+<s xml:id="m.j5.a1677.m03.s086" corresp="#o.j5.a1677.m03.s086">La seconde station se fit avant tierce et non après comme les autres jours, ce qui s'observa aussi le jour de saint Benoît et tous les dimanches.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

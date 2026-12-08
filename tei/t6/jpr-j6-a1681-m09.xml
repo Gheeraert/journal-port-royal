@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1681.m09">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : septembre 1681 (fol. 139r–139r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1681.m09">
+<pb n="139r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f317.item"/>
+<fw type="head" place="top-right">1681</fw>
+<fw type="head" place="top-right">Septembre</fw>
+<fw type="folio" place="top-right">139</fw>
+<head><s xml:id="o.j6.a1681.m09.s001"><lb n="1"/>Septembre</s></head>
+<p><s xml:id="o.j6.a1681.m09.s002"><lb n="2"/>Le Mecredy 3.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> thibout donna les <choice><abbr>S.S.</abbr><expan>Saints Sacrements</expan></choice> a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Celestine Bruneau Niece de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Constant laquelle estoit fort malade au dehors d'vne fieure maligne &amp; pourprée.</s>
+<s xml:id="o.j6.a1681.m09.s003"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite estoit allé a Paris</s></p>
+<p><s xml:id="o.j6.a1681.m09.s004"><lb n="3"/>Le Vendredy 12.e Apres Vespres on chanta Vespres et les 3. <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thaumas mort en exil a Kimper le 4.e de ce mois.</s></p>
+<p><s xml:id="o.j6.a1681.m09.s005"><lb n="4"/><note place="margin"><supplied reason="reliure">O</supplied>n a fait l'aumosne <supplied reason="reliure">po</supplied>ur luy, et vn trentin <foreign xml:lang="la" rend="underline"><supplied reason="reliure">P</supplied>retiosa</foreign></note></s></p>
+<p><s xml:id="o.j6.a1681.m09.s006"><lb n="5"/>Le Samedy 13.e Apres tierces on chanta Laudes &amp; la Messe sans le <foreign xml:lang="la" rend="underline">Libera</foreign> n'y ayant d'Ecclesiastique que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite qui officioit et point de Diacre ny de soudiacre</s></p>
+<p><s xml:id="o.j6.a1681.m09.s007"><lb n="6"/>Le Mecredy 17.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite fit la Ceremonie de l'Absolution des Morts sans exhortation.</s></p>
+<p><s xml:id="o.j6.a1681.m09.s008"><lb n="7"/>Le Vendredy 26.e Apres Vespres on chanta Vespres et vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts auec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour l'obijt de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> d'Andilly</s></p>
+<p><s xml:id="o.j6.a1681.m09.s009"><lb n="8"/>Le Samedy 27.e Apres tierces Laudes &amp; la Messe auec le <foreign xml:lang="la" rend="underline">Libera</foreign> en suitte pendant lequel la Communauté fut a la Sepulture ou il n'y auoit point neantmoins de representation non plus qu'au dehors, de sorte que l'officiant n'entra point et on dit au dedans les suffrages qui le doiuent suiure.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1681.m09">
+<pb n="139r"/>
+<head><s xml:id="m.j6.a1681.m09.s001" corresp="#o.j6.a1681.m09.s001">Septembre.</s></head>
+<p><s xml:id="m.j6.a1681.m09.s002" corresp="#o.j6.a1681.m09.s002">Le mercredi 3, M. Thiboust donna les sacrements à ma sœur Célestine Bruneau, nièce de M. Constant, qui était très malade au dehors d'une fièvre maligne et pourprée.</s>
+<s xml:id="m.j6.a1681.m09.s003" corresp="#o.j6.a1681.m09.s003">M. l'Hermite était allé à Paris.</s></p>
+<p><s xml:id="m.j6.a1681.m09.s004" corresp="#o.j6.a1681.m09.s004">Le vendredi 12, après vêpres, on chanta les vêpres et les trois nocturnes des morts, sans les répons, pour M. Thaumas, mort en exil à Quimper le 4 de ce mois.</s></p>
+<p><s xml:id="m.j6.a1681.m09.s005" corresp="#o.j6.a1681.m09.s005">[En marge : On a fait l'aumône pour lui, et un trentain de Pretiosa [« Précieuse aux yeux du Seigneur… »].]</s></p>
+<p><s xml:id="m.j6.a1681.m09.s006" corresp="#o.j6.a1681.m09.s006">Le samedi 13, après tierce, on chanta laudes et la messe sans le Libera, n'y ayant d'autre ecclésiastique que M. l'Hermite, qui officiait, et ni diacre ni sous-diacre.</s></p>
+<p><s xml:id="m.j6.a1681.m09.s007" corresp="#o.j6.a1681.m09.s007">Le mercredi 17, M. l'Hermite fit la cérémonie de l'absoute des morts, sans exhortation.</s></p>
+<p><s xml:id="m.j6.a1681.m09.s008" corresp="#o.j6.a1681.m09.s008">Le vendredi 26, après vêpres, on chanta les vêpres et un nocturne des morts avec les répons pour l'obit de M. d'Andilly.</s></p>
+<p><s xml:id="m.j6.a1681.m09.s009" corresp="#o.j6.a1681.m09.s009">Le samedi 27, après tierce, laudes et la messe, suivies du Libera, pendant lequel la communauté alla à la sépulture, où il n'y avait pourtant pas de représentation, non plus qu'au dehors ; de sorte que l'officiant n'entra pas, et l'on dit au dedans les suffrages qui doivent le suivre.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

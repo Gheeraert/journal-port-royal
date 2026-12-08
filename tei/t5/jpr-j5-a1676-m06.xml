@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1676.m06">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : juin 1676 (fol. 209r–209v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1676.m06">
+<pb n="209r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f419.item"/>
+<fw type="head" place="top-right">1676. Juin</fw>
+<fw type="folio" place="top-right">209</fw>
+<head><s xml:id="o.j5.a1676.m06.s001"><lb n="1"/>Juin</s></head>
+<p><s xml:id="o.j5.a1676.m06.s002"><lb n="2"/>Le Lundy 1.er On dit apres Vespres, Vespres et un <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts pour le service de Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Francoise Catherine qui avoit esté remis a cause qu'elle estoit morte le Lundy de la pentecoste que l'on n'en doit point faire publiquement.</s></p>
+<p><s xml:id="o.j5.a1676.m06.s003"><lb n="3"/>A l'heure de la lecture on dit les deux autres Nocturnes.</s></p>
+<p><s xml:id="o.j5.a1676.m06.s004"><lb n="4"/>Le Mardy 2.d Apres tierces on chanta pour elle Laudes &amp; la Messe.</s>
+<s xml:id="o.j5.a1676.m06.s005">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy.</s></p>
+<p><s xml:id="o.j5.a1676.m06.s006"><lb n="5"/>Le Jeudy 4.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy officia &amp; porta le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement a la procession, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Tillemont furent Diacre &amp; Sousdiacre, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois encensa, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bergas le predicateur, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustache, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Ruldens &amp; un autre Ecclesiast<supplied reason="reliure">ique</supplied> porterent le daix, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thiboust &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Borel des Cierges, &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Constant, la Navette.</s>
+<s xml:id="o.j5.a1676.m06.s007">Ce qui fait en tout 11. Ecclesiastiques.</s></p>
+<p><s xml:id="o.j5.a1676.m06.s008"><lb n="6"/>Le Dimanche 7.e Apres l'Adoration du soir on fit une Procession au Jardin chantant les <hi rend="underline"><foreign xml:lang="la" rend="underline">Miserere</foreign></hi>, pour demander a Dieu de la pluye dont on avoit un extreme besoin.</s>
+<s xml:id="o.j5.a1676.m06.s009">Il estoit huit heures et demie lors que l'on en revint.</s></p>
+<p><s xml:id="o.j5.a1676.m06.s010"><lb n="7"/>Le Lundy 8.e On en fit une seconde a la mesme heure.</s></p>
+<p><s xml:id="o.j5.a1676.m06.s011"><lb n="8"/>Le Mardy 9.e Il commenca a pleuvoir sur les trois et quatre heures du matin &amp; plut quasy tout le jour,</s>
+<s xml:id="o.j5.a1676.m06.s012">De sorte que l'on en demeura la sans faire la troisieme comme le dessein en estoit pris.</s></p>
+<p><s xml:id="o.j5.a1676.m06.s013"><lb n="9"/>Le Jeudy 11.e Jour de l'octave de la feste Dieu Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Benoist qui porta le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement a la Procession, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Tillemont Diacre &amp; Sousdiacre, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois encensa et outre cela il y assista Neuf Ecclesiastiques en surplis.</s>
+<pb n="209v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f420.item"/><fw type="head" place="top-right">1676. Juin.</fw></p>
+<p><s xml:id="o.j5.a1676.m06.s014"><lb n="1"/>Le Vendredy 12.e Apres l'Adoration on dit Vespres et un No<supplied reason="reliure">cturne</supplied> des Morts <hi rend="underline">sans chanter</hi> pour l'Obijt de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Longueville</s></p>
+<p><s xml:id="o.j5.a1676.m06.s015"><lb n="2"/>Le Samedy 13.e Apres tierces on chanta Laudes &amp; la Messe avec <supplied reason="reliure">la</supplied> Prose, Mais sans <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi> a la fin.</s></p>
+<p><s xml:id="o.j5.a1676.m06.s016"><lb n="3"/>Le Dimanche 14.e Apres Vespres <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson porta <supplied reason="reliure">les</supplied> Sacremens a <choice><abbr>M.re</abbr><expan>Maistre</expan></choice> Louys Bellomier Cuisinier des Granges q<supplied reason="reliure">ui</supplied> y estoit extremement malade</s></p>
+<p><s xml:id="o.j5.a1676.m06.s017"><lb n="4"/>Le Lundy 15.e Il mourut entre neuf &amp; dix heures du Matin</s></p>
+<p><s xml:id="o.j5.a1676.m06.s018"><lb n="5"/>Le mesme jour apres Vespres les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> dirent pour luy Vespres &amp; le<supplied reason="reliure">s</supplied> trois Nocturnes des Morts sans chanter.</s></p>
+<p><s xml:id="o.j5.a1676.m06.s019"><lb n="6"/>Le Mardy 16.e Apres Prime &amp; <foreign xml:lang="la" rend="underline">Pretiosa</foreign>, &amp; pendant que l'on a<supplied reason="reliure">chevoit</supplied> les Oraisons de <hi rend="underline"><foreign xml:lang="la" rend="underline">De profundis</foreign></hi> le corps arriva dans nostre Egl<supplied reason="reliure">ise</supplied>.</s>
+<s xml:id="o.j5.a1676.m06.s020">Aussy tost que les <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> eurent achevé leur <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi>, les Chant<supplied reason="reliure">res</supplied> commencerent Laudes des Morts en chant, puis la Messe, &amp; l'En<supplied reason="reliure">ter</supplied>rement qui fut chanté par le dehors &amp; qu'ils commencerent p<supplied reason="reliure">ar</supplied> le <choice><abbr>R.</abbr><expan>Repons</expan></choice> <hi rend="underline"><foreign xml:lang="la" rend="underline">Qui Lazarum</foreign></hi> ayant dit <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi> au Convoy,</s>
+<s xml:id="o.j5.a1676.m06.s021">le reste se fit a l'ordinaire de ces enterremens de seculiers.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1676.m06">
+<pb n="209r"/>
+<head><s xml:id="m.j5.a1676.m06.s001" corresp="#o.j5.a1676.m06.s001">Juin.</s></head>
+<p><s xml:id="m.j5.a1676.m06.s002" corresp="#o.j5.a1676.m06.s002">Le lundi 1er, on dit après Vêpres les Vêpres et un nocturne des morts pour le service de ma sœur Françoise-Catherine, qui avait été remis parce qu'elle était morte le lundi de la Pentecôte, jour où l'on ne doit pas en faire publiquement.</s></p>
+<p><s xml:id="m.j5.a1676.m06.s003" corresp="#o.j5.a1676.m06.s003">À l'heure de la lecture, on dit les deux autres nocturnes.</s></p>
+<p><s xml:id="m.j5.a1676.m06.s004" corresp="#o.j5.a1676.m06.s004">Le mardi 2, après Tierce, on chanta pour elle Laudes et la messe.</s>
+<s xml:id="m.j5.a1676.m06.s005" corresp="#o.j5.a1676.m06.s005">Ce fut M. de Sacy.</s></p>
+<p><s xml:id="m.j5.a1676.m06.s006" corresp="#o.j5.a1676.m06.s006">Le jeudi 4, M. de Sacy officia et porta le saint sacrement à la procession ; M. de Sainte-Marthe et M. de Tillemont furent diacre et sous-diacre, M. Bourgeois encensa ; M. Bergas, le prédicateur, M. Eustache, M. Ruldens et un autre ecclésiastique portèrent le dais, M. Thiboust et M. Borel des cierges, et M. Constant la navette.</s>
+<s xml:id="m.j5.a1676.m06.s007" corresp="#o.j5.a1676.m06.s007">Ce qui fait en tout onze ecclésiastiques.</s></p>
+<p><s xml:id="m.j5.a1676.m06.s008" corresp="#o.j5.a1676.m06.s008">Le dimanche 7, après l'adoration du soir, on fit une procession au jardin en chantant les Miserere, pour demander à Dieu de la pluie, dont on avait un extrême besoin.</s>
+<s xml:id="m.j5.a1676.m06.s009" corresp="#o.j5.a1676.m06.s009">Il était huit heures et demie quand on en revint.</s></p>
+<p><s xml:id="m.j5.a1676.m06.s010" corresp="#o.j5.a1676.m06.s010">Le lundi 8, on en fit une seconde à la même heure.</s></p>
+<p><s xml:id="m.j5.a1676.m06.s011" corresp="#o.j5.a1676.m06.s011">Le mardi 9, il commença à pleuvoir vers trois ou quatre heures du matin, et il plut presque toute la journée.</s>
+<s xml:id="m.j5.a1676.m06.s012" corresp="#o.j5.a1676.m06.s012">Si bien qu'on en resta là, sans faire la troisième comme on en avait pris le dessein.</s></p>
+<p><s xml:id="m.j5.a1676.m06.s013" corresp="#o.j5.a1676.m06.s013">Le jeudi 11, jour de l'octave de la Fête-Dieu, ce fut M. de Saint-Benoît qui porta le saint sacrement à la procession, M. de Sacy et M. de Tillemont étant diacre et sous-diacre, M. Bourgeois encensa, et il y assista en outre neuf ecclésiastiques en surplis.</s>
+<pb n="209v"/></p>
+<p><s xml:id="m.j5.a1676.m06.s014" corresp="#o.j5.a1676.m06.s014">Le vendredi 12, après l'adoration, on dit sans chanter les Vêpres et un nocturne des morts pour l'obit de M. de Longueville.</s></p>
+<p><s xml:id="m.j5.a1676.m06.s015" corresp="#o.j5.a1676.m06.s015">Le samedi 13, après Tierce, on chanta Laudes et la messe avec la prose, mais sans Libera à la fin.</s></p>
+<p><s xml:id="m.j5.a1676.m06.s016" corresp="#o.j5.a1676.m06.s016">Le dimanche 14, après Vêpres, M. de Boisbuisson porta les sacrements à maître Louis Bellomier, cuisinier des Granges, qui y était gravement malade.</s></p>
+<p><s xml:id="m.j5.a1676.m06.s017" corresp="#o.j5.a1676.m06.s017">Le lundi 15, il mourut entre neuf et dix heures du matin.</s></p>
+<p><s xml:id="m.j5.a1676.m06.s018" corresp="#o.j5.a1676.m06.s018">Le même jour, après Vêpres, les religieuses dirent pour lui sans chanter les Vêpres et les trois nocturnes des morts.</s></p>
+<p><s xml:id="m.j5.a1676.m06.s019" corresp="#o.j5.a1676.m06.s019">Le mardi 16, après Prime et le Pretiosa, pendant qu'on achevait les oraisons du De profundis, le corps arriva dans notre église.</s>
+<s xml:id="m.j5.a1676.m06.s020" corresp="#o.j5.a1676.m06.s020">Aussitôt que les Messieurs eurent achevé leur Libera, les chantres commencèrent les Laudes des morts en chant, puis la messe et l'enterrement, qui fut chanté par ceux du dehors, et qu'ils commencèrent par le répons Qui Lazarum, ayant dit le Libera au convoi.</s>
+<s xml:id="m.j5.a1676.m06.s021" corresp="#o.j5.a1676.m06.s021">Le reste se fit selon l'ordinaire des enterrements de séculiers.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

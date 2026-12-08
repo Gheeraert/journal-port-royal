@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1695.m03p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mars 1695 : la recherche d'un supérieur depuis décembre 1694 ; billet de M. Le Noir rapportant la démarche de M. Racine (fol. 362bisr–362bisv)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1695.m03p">
+<pb n="362bisr" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f773.item"/>
+<p type="piece"><s xml:id="o.j6.a1695.m03p.s001"><lb n="1"/>Depuis le Mois de Decembre que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> auoit accordé <add place="margin">pour <choice><abbr>Sup.</abbr><expan>Superieur</expan></choice> de cette maison</add> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Barde et s'étoit <add place="above">même</add> chargé de luy faire accepter cette commission <add place="above">au cas qu'il fit difficulté de l'accepter</add> <del rend="strikethrough">quand même il y feroit de la difficulté</del> l'on n'eut aucune nouuelle ny aucune reponce de luy, ny de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Barde qui ne recriuit point a <choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice></s>
+<s xml:id="o.j6.a1695.m03p.s002">Il ne refusoit pas d'abord absolument quoy qu'il fit quelques oppositions sur son age et ses infirmitez,</s>
+<s xml:id="o.j6.a1695.m03p.s003">Mais il remettoit toujours sa conclusion a vne entreuëe de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice></s>
+<s xml:id="o.j6.a1695.m03p.s004">et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> tout de même ne rendoit <choice><abbr>p.t</abbr><expan>point</expan></choice> reponce parce disoit il qu'il vouloit parler a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Barde.</s>
+<s xml:id="o.j6.a1695.m03p.s005">Toutes ces remises durerent longtemps sans que l'on eut aucune nouuelle.</s>
+<s xml:id="o.j6.a1695.m03p.s006">Enfin le 9.e Mars <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Noir ecriuit ce
+<pb n="362bisv" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f774.item"/><lb n="1"/>billet a <choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice></s></p>
+<p type="piece"><s xml:id="o.j6.a1695.m03p.s007"><lb n="2"/><hi rend="underline"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <choice><abbr>R.</abbr><expan>Racine</expan></choice> m'a fait l'honneur Ma tres chere Mere de me venir voir <del rend="strikethrough">Samedy</del> <add place="above">Vendredy</add> au soir.</hi></s>
+<s xml:id="o.j6.a1695.m03p.s008"><hi rend="underline">Il me dit qu'il auoit veu <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Paris a Versailles qui luy auoit dit que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Barde étoit toujours refusant</hi></s>
+<s xml:id="o.j6.a1695.m03p.s009"><hi rend="underline"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <choice><abbr>R.</abbr><expan>Racine</expan></choice> luy dit qu'il luy auoit proposé <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Carron Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Pierre aux boeufs qu'il l'auoit eu <choice><abbr>p.r</abbr><expan>pour</expan></choice> agreable.</hi></s>
+<s xml:id="o.j6.a1695.m03p.s010"><hi rend="underline"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>P.</abbr><expan>Paris</expan></choice> changea de langage et luy dit que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Caron <foreign xml:lang="la" rend="underline">Non habebat versatilem</foreign></hi></s>
+<s xml:id="o.j6.a1695.m03p.s011"><hi rend="underline">Il luy dit en suite de demander au Roy vn <choice><abbr>Sup.r</abbr><expan>Superieur</expan></choice> <choice><abbr>p.r</abbr><expan>pour</expan></choice> vne Maison</hi></s>
+<s xml:id="o.j6.a1695.m03p.s012"><hi rend="underline"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <choice><abbr>R.</abbr><expan>Racine</expan></choice> s'en defendit bien, &amp; luy dit que le Roy luy demanderoit Depuis quand donc Racine estes vous deuenu directeur de <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice>? et autres choses de cette <del rend="strikethrough">nature</del> <add place="above">sorte</add>.</hi></s>
+<s xml:id="o.j6.a1695.m03p.s013"><hi rend="underline"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>P.</abbr><expan>Paris</expan></choice> dit qu'il falloit donc penser a auoir vn Superieur.</hi></s>
+<s xml:id="o.j6.a1695.m03p.s014"><hi rend="underline">Voila Ma Mere ou en est <choice><abbr>vre</abbr><expan>vôtre</expan></choice> affaire</hi></s>
+<s xml:id="o.j6.a1695.m03p.s015"><hi rend="underline">Une personne de merite vit hyer <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Barde qui refuse toujours.</hi></s></p>
+<p><s xml:id="o.j6.a1695.m03p.s016"><lb n="3"/>Nous auons sceu depuis que lors que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <choice><abbr>R.</abbr><expan>Racine</expan></choice> auoit parlé a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> a Versailles il y auoit bien du monde dans la <choice><abbr>Ch.</abbr><expan>Chambre</expan></choice> et entre autres <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Evêque de Soissons qui l'ayant veu parler auec chaleur a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> luy <note place="margin">en demanda le sujet.</note></s>
+<s xml:id="o.j6.a1695.m03p.s017"><note place="margin"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <choice><abbr>R.</abbr><expan>Racine</expan></choice> le luy ayant dit <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Soissons repliqua.</note></s>
+<s xml:id="o.j6.a1695.m03p.s018"><note place="margin">Auez patience Ne vous</note> pressez point.</s>
+<s xml:id="o.j6.a1695.m03p.s019">Voyez vous pas bien la mort peinte sur son visage</s>
+<s xml:id="o.j6.a1695.m03p.s020">L'on suiuit en effet ce conseil et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> demeura aussi dans son <unclear>renos</unclear> <supplied reason="reliure">…</supplied></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1695.m03p">
+<pb n="362bisr"/>
+<p type="piece"><s xml:id="m.j6.a1695.m03p.s001" corresp="#o.j6.a1695.m03p.s001">Depuis le mois de décembre, où M. l'archevêque avait accordé M. de la Barde pour supérieur de cette maison, et s'était même chargé de lui faire accepter cette commission au cas qu'il fît difficulté de l'accepter, l'on n'eut aucune nouvelle ni aucune réponse de lui, ni de M. de la Barde, qui ne récrivit point à notre mère.</s>
+<s xml:id="m.j6.a1695.m03p.s002" corresp="#o.j6.a1695.m03p.s002">Il ne refusait pas d'abord absolument, quoiqu'il fît quelques oppositions sur son âge et ses infirmités.</s>
+<s xml:id="m.j6.a1695.m03p.s003" corresp="#o.j6.a1695.m03p.s003">Mais il remettait toujours sa conclusion à une entrevue avec M. l'archevêque,</s>
+<s xml:id="m.j6.a1695.m03p.s004" corresp="#o.j6.a1695.m03p.s004">et M. l'archevêque, tout de même, ne rendait point de réponse, parce que, disait-il, il voulait parler à M. de la Barde.</s>
+<s xml:id="m.j6.a1695.m03p.s005" corresp="#o.j6.a1695.m03p.s005">Toutes ces remises durèrent longtemps sans que l'on eût aucune nouvelle.</s>
+<pb n="362bisv"/><s xml:id="m.j6.a1695.m03p.s006" corresp="#o.j6.a1695.m03p.s006">Enfin, le 9 mars, M. Le Noir écrivit ce billet à notre mère :</s></p>
+<p type="piece"><s xml:id="m.j6.a1695.m03p.s007" corresp="#o.j6.a1695.m03p.s007">« M. Racine m'a fait l'honneur, ma très chère mère, de me venir voir vendredi au soir.</s>
+<s xml:id="m.j6.a1695.m03p.s008" corresp="#o.j6.a1695.m03p.s008">Il me dit qu'il avait vu M. de Paris à Versailles, qui lui avait dit que M. de la Barde était toujours refusant.</s>
+<s xml:id="m.j6.a1695.m03p.s009" corresp="#o.j6.a1695.m03p.s009">M. Racine lui dit qu'il lui avait proposé M. le Caron, curé de Saint-Pierre-aux-Bœufs, qu'il avait eu pour agréable.</s>
+<s xml:id="m.j6.a1695.m03p.s010" corresp="#o.j6.a1695.m03p.s010">M. de Paris changea de langage et lui dit que M. le Caron Non habebat versatilem [« n'avait pas l'esprit souple »].</s>
+<s xml:id="m.j6.a1695.m03p.s011" corresp="#o.j6.a1695.m03p.s011">Il lui dit ensuite de demander au roi un supérieur pour une maison.</s>
+<s xml:id="m.j6.a1695.m03p.s012" corresp="#o.j6.a1695.m03p.s012">M. Racine s'en défendit bien, et lui dit que le roi lui demanderait : “Depuis quand donc, Racine, êtes-vous devenu directeur de religieuses ?”, et autres choses de cette sorte.</s>
+<s xml:id="m.j6.a1695.m03p.s013" corresp="#o.j6.a1695.m03p.s013">M. de Paris dit qu'il fallait donc penser à avoir un supérieur.</s>
+<s xml:id="m.j6.a1695.m03p.s014" corresp="#o.j6.a1695.m03p.s014">Voilà, ma mère, où en est votre affaire.</s>
+<s xml:id="m.j6.a1695.m03p.s015" corresp="#o.j6.a1695.m03p.s015">Une personne de mérite vit hier M. de la Barde, qui refuse toujours. »</s></p>
+<p><s xml:id="m.j6.a1695.m03p.s016" corresp="#o.j6.a1695.m03p.s016">Nous avons su depuis que, lorsque M. Racine avait parlé à M. l'archevêque à Versailles, il y avait bien du monde dans la chambre, et entre autres M. l'évêque de Soissons, qui, l'ayant vu parler avec chaleur à M. l'archevêque, lui en demanda le sujet.</s>
+<s xml:id="m.j6.a1695.m03p.s017" corresp="#o.j6.a1695.m03p.s017">M. Racine le lui ayant dit, M. de Soissons répliqua :</s>
+<s xml:id="m.j6.a1695.m03p.s018" corresp="#o.j6.a1695.m03p.s018">« Ayez patience, ne vous pressez point.</s>
+<s xml:id="m.j6.a1695.m03p.s019" corresp="#o.j6.a1695.m03p.s019">Ne voyez-vous pas bien la mort peinte sur son visage ? »</s>
+<s xml:id="m.j6.a1695.m03p.s020" corresp="#o.j6.a1695.m03p.s020">L'on suivit en effet ce conseil, et M. l'archevêque demeura aussi dans son repos [?] […].</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

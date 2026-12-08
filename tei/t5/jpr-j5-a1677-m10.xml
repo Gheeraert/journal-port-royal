@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1677.m10">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : octobre 1677 (fol. 230r–231r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1677.m10">
+<pb n="230r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f461.item"/>
+<fw type="head" place="top-right">1677. Octobre</fw>
+<fw type="folio" place="top-right">230</fw>
+<head><s xml:id="o.j5.a1677.m10.s001"><lb n="1"/>Octobre</s></head>
+<p><s xml:id="o.j5.a1677.m10.s002"><lb n="2"/>Le Mardy 5.e vers 5. heures du matin <choice><abbr>M.re</abbr><expan>Maistre</expan></choice> François Audeuse mourut.</s>
+<s xml:id="o.j5.a1677.m10.s003">Il estoit natif de Castelnau d'Arry.</s></p>
+<p><s xml:id="o.j5.a1677.m10.s004"><lb n="3"/><note place="margin">Marie Catherine</note>Le mesme Jour Nostre Mere proposa au Chapitre de donner l'habit a Mes <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> Louyse Madeleine, <add place="above">^</add> &amp; Anne Paule Postulantes du Choeur Et a quatre postulantes Conuerses scauoir Mes <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> Agnes Blandine Denise Basilisse, Madeleine Aurelie &amp; Catherine Tarsile.</s></p>
+<p><s xml:id="o.j5.a1677.m10.s005"><lb n="4"/>Le mesme Jour apres Vespres on chanta Vespres et un Nocturne des Morts auec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour l'Anniuersaire de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> d'Andilly qui auoit esté remis jusqu'a ce jour a cause des parens qui y vouloient venir lesquels estoient arriuez.</s>
+<s xml:id="o.j5.a1677.m10.s006">On en sortit a plus de 5. heures et demie.</s></p>
+<p><s xml:id="o.j5.a1677.m10.s007"><lb n="5"/>Une petite demie heure apres les Messieurs firent le Conuoy du Menuisier chantant <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi>, et en suitte Vespres des Morts &amp; l'enterrement ou ils dirent le <choice><abbr>R.</abbr><expan>Repons</expan></choice> <hi rend="underline"><foreign xml:lang="la" rend="underline">Qui Lazarum</foreign></hi>, Le <hi rend="underline"><foreign xml:lang="la" rend="underline">libera</foreign></hi> venant d'estre dit au Conuoy.</s></p>
+<p><s xml:id="o.j5.a1677.m10.s008"><lb n="6"/>Le Mecredy 6.e Apres Prime ils chanterent Laudes &amp; la Messe de <hi rend="underline"><foreign xml:lang="la" rend="underline">Requiem</foreign></hi>, puis le <hi rend="underline"><foreign xml:lang="la" rend="underline">libera</foreign></hi> tout entier dont ils dirent une partie dans l'Eglise et le reste en allant au Cimetiere.</s>
+<s xml:id="o.j5.a1677.m10.s009"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois officia a tout estant son Confesseur, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe seruit de Diacre &amp; <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Burlugay &amp; Tillemont de Chantres.</s></p>
+<p><s xml:id="o.j5.a1677.m10.s010"><lb n="7"/>Le Seruice commenca vers 6. heures trois quarts et acheua a huit heures et un quart.</s></p>
+<p><s xml:id="o.j5.a1677.m10.s011"><lb n="8"/>A la demie on sonna tierces apres lesquelles les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> chanterent Laudes &amp; la Messe de <hi rend="underline"><foreign xml:lang="la" rend="underline">Requiem</foreign></hi> pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> d'Andilly, Et en suitte le grand <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi> sur la representation qui estoit dans le bas costé auec le poisle &amp; les herses, qui auoient esté mis <add place="above">et les cierges</add> allumez des Vespres de la veille, tous les <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Ecclesiastiques de la Maison entrerent et auec eux <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Burlugay &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert.</s></p>
+<p><s xml:id="o.j5.a1677.m10.s012"><lb n="9"/>Le Mardy 12.e <choice><abbr>N.M.</abbr><expan>Nostre Mere</expan></choice> fit venir au Chapitre Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Issalis, <del rend="strikethrough">et</del> qui estoit receue a l'habit
+<pb n="230v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f462.item"/><fw type="head" place="top-right">1677 Octobre</fw><lb n="1"/><del rend="strikethrough">pour l'interrogatoire ordinaire des Nouices</del>.</s>
+<s xml:id="o.j5.a1677.m10.s013">Et en mesme t<supplied reason="reliure">emps</supplied> elle proposa Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Madeleine Gertrude du Vallois pour <add place="above">le mesme</add> <del rend="strikethrough">l'h<supplied reason="reliure">abit</supplied></del>.</s></p>
+<p><s xml:id="o.j5.a1677.m10.s014"><lb n="2"/>Le Mecredy 13.e Elle dit a Mes <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> Anne Paule &amp; Louyse Madeleine leur reception.</s></p>
+<p><s xml:id="o.j5.a1677.m10.s015"><lb n="3"/>Le Jeudy 14.e A l'Assemblée elle parla a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> <choice><abbr>Mad.e</abbr><expan>Madeleine</expan></choice> Ger<supplied reason="reliure">trude</supplied> pour le mesme sujet.</s></p>
+<p><s xml:id="o.j5.a1677.m10.s016"><lb n="4"/>Le Vendredy 15.e Elle fit venir Mes <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> Bertrand &amp; Darie p<supplied reason="reliure">our</supplied> les interroger selon la Regle.</s></p>
+<p><s xml:id="o.j5.a1677.m10.s017"><lb n="5"/>Le Samedy 16.e Ce fut Mes <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> Anne Geneuieue &amp; Marie Geneu<supplied reason="reliure">ieue</supplied>.</s></p>
+<p><s xml:id="o.j5.a1677.m10.s018"><lb n="6"/>Le Dimanche 17.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Euesque de Beauvais fit l'eau beniste <supplied reason="reliure">et</supplied> dit la Messe en suitte et donna la benediction de la lectrice.</s></p>
+<p><s xml:id="o.j5.a1677.m10.s019"><lb n="7"/>Le Lundy 18.e Il confirma apres sa messe six de nos pensionn<supplied reason="reliure">aires</supplied>.</s>
+<s xml:id="o.j5.a1677.m10.s020">Il leur fit auparauant une petite exhortation.</s></p>
+<p><s xml:id="o.j5.a1677.m10.s021"><lb n="8"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld en nomma deux.</s>
+<s xml:id="o.j5.a1677.m10.s022">La petite de Pas de Feuquiere qu'il nomma Marguerite Angelique, Et la petite Catherine Charlote Patin a qui il ajouta (Angelique).</s></p>
+<p><s xml:id="o.j5.a1677.m10.s023"><lb n="9"/>Nostre Mere nomma l'aisnée Patin Charlote Gabrielle (Madeleine), Et la petite Chuppin Jeanne Angelique (Marie).</s></p>
+<p><s xml:id="o.j5.a1677.m10.s024"><lb n="10"/><choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertu nomma la petite de Billy Anne Geneuieue (Catherin<supplied reason="reliure">e</supplied>) Et la petite Perlier Anne Geneuieue (Françoise).</s></p>
+<p><s xml:id="o.j5.a1677.m10.s025"><lb n="11"/>Le mesme Jour 18.e a l'Assemblée Mes <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> Blandine &amp; Basilisse vinrent au Chapitre ou <choice><abbr>N.M.</abbr><expan>Nostre Mere</expan></choice> leur apprit qu'elles estoient receues a la Vesture.</s></p>
+<p><s xml:id="o.j5.a1677.m10.s026"><lb n="12"/>Le mesme Jour apres None <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois donna les Sacremens a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Paulus qui n'estoit malade que de la nuit du Samedy.</s></p>
+<p><s xml:id="o.j5.a1677.m10.s027"><lb n="13"/>Le Mardy 19.e Mes <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> Aurelie &amp; Tarsile furent au Chapitre pour le mesme sujet que les deux autres.</s></p>
+<p><s xml:id="o.j5.a1677.m10.s028"><lb n="14"/>Le Lundy 25.e On chanta Vespres et un Nocturne des Mor<supplied reason="reliure">ts</supplied> avec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour le bout de l'an de <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> Batrye.</s>
+<pb n="231r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f463.item"/><fw type="head" place="top-right">1677 Octobre</fw><fw type="folio" place="top-right">231</fw></p>
+<p><s xml:id="o.j5.a1677.m10.s029"><lb n="1"/>Le Mardy 26.e Apres tierces Laudes &amp; la Messe auec la Prose &amp; le <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi>.</s></p>
+<p><s xml:id="o.j5.a1677.m10.s030"><lb n="2"/>Le Jeudy 28.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist donna l'habit a Mes Soeurs Louyse Madeleine, Madeleine Gertrude, Marie Catherine &amp; Anne Paule.</s>
+<s xml:id="o.j5.a1677.m10.s031">Le Pere Cosme Feuillant les prescha.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1677.m10">
+<pb n="230r"/>
+<head><s xml:id="m.j5.a1677.m10.s001" corresp="#o.j5.a1677.m10.s001">OCTOBRE</s></head>
+<p><s xml:id="m.j5.a1677.m10.s002" corresp="#o.j5.a1677.m10.s002">Le mardi 5, vers cinq heures du matin, maître François Audeuse [lecture incertaine] mourut.</s>
+<s xml:id="m.j5.a1677.m10.s003" corresp="#o.j5.a1677.m10.s003">Il était natif de Castelnaudary.</s></p>
+<p><s xml:id="m.j5.a1677.m10.s004" corresp="#o.j5.a1677.m10.s004">[Note marginale : « Marie-Catherine », ajout à la liste.] Le même jour, notre Mère proposa au chapitre de donner l'habit à mes sœurs Louise-Madeleine, [Marie-Catherine] et Anne-Paule, postulantes du chœur, et à quatre postulantes converses, à savoir mes sœurs Agnès-Blandine, Denise-Basilisse, Madeleine-Aurélie et Catherine Tarsile.</s></p>
+<p><s xml:id="m.j5.a1677.m10.s005" corresp="#o.j5.a1677.m10.s005">Le même jour, après vêpres, on chanta les vêpres et un nocturne des morts avec les répons pour l'anniversaire de M. d'Andilly, qui avait été remis jusqu'à ce jour à cause des parents qui voulaient y venir, lesquels étaient arrivés.</s>
+<s xml:id="m.j5.a1677.m10.s006" corresp="#o.j5.a1677.m10.s006">On en sortit à plus de cinq heures et demie.</s></p>
+<p><s xml:id="m.j5.a1677.m10.s007" corresp="#o.j5.a1677.m10.s007">Une petite demi-heure après, les Messieurs firent le convoi du menuisier en chantant le Libera, et ensuite les vêpres des morts et l'enterrement, où ils dirent le répons Qui Lazarum, le Libera venant d'être dit au convoi.</s></p>
+<p><s xml:id="m.j5.a1677.m10.s008" corresp="#o.j5.a1677.m10.s008">Le mercredi 6, après prime, ils chantèrent laudes et la messe de Requiem, puis le Libera tout entier, dont ils dirent une partie dans l'église et le reste en allant au cimetière.</s>
+<s xml:id="m.j5.a1677.m10.s009" corresp="#o.j5.a1677.m10.s009">M. Bourgeois officia à tout, étant son confesseur ; M. de Sainte-Marthe servit de diacre, et MM. Burlugay et Tillemont de chantres.</s></p>
+<p><s xml:id="m.j5.a1677.m10.s010" corresp="#o.j5.a1677.m10.s010">Le service commença vers sept heures moins le quart et s'acheva à huit heures et quart.</s></p>
+<p><s xml:id="m.j5.a1677.m10.s011" corresp="#o.j5.a1677.m10.s011">À la demie, on sonna tierce, après laquelle les religieuses chantèrent laudes et la messe de Requiem pour M. d'Andilly, et ensuite le grand Libera sur la représentation, qui était dans le bas-côté avec le poêle et les herses, qu'on y avait mis, et les cierges allumés, dès les vêpres de la veille ; tous Messieurs les ecclésiastiques de la maison entrèrent, et avec eux M. Burlugay et M. le curé de Saint-Lambert.</s></p>
+<p><pb n="230v"/><s xml:id="m.j5.a1677.m10.s012" corresp="#o.j5.a1677.m10.s012">Le mardi 12, notre Mère fit venir au chapitre ma sœur Issalis, qui était reçue à l'habit.</s>
+<s xml:id="m.j5.a1677.m10.s013" corresp="#o.j5.a1677.m10.s013">Et en même temps elle proposa ma sœur Madeleine-Gertrude du Vallois pour le même sujet.</s></p>
+<p><s xml:id="m.j5.a1677.m10.s014" corresp="#o.j5.a1677.m10.s014">Le mercredi 13, elle annonça à mes sœurs Anne-Paule et Louise-Madeleine leur réception.</s></p>
+<p><s xml:id="m.j5.a1677.m10.s015" corresp="#o.j5.a1677.m10.s015">Le jeudi 14, à l'assemblée, elle parla pour le même sujet à ma sœur Madeleine-Gertrude.</s></p>
+<p><s xml:id="m.j5.a1677.m10.s016" corresp="#o.j5.a1677.m10.s016">Le vendredi 15, elle fit venir mes sœurs Bertrand et Darie pour les interroger selon la Règle.</s></p>
+<p><s xml:id="m.j5.a1677.m10.s017" corresp="#o.j5.a1677.m10.s017">Le samedi 16, ce furent mes sœurs Anne-Geneviève et Marie-Geneviève.</s></p>
+<p><s xml:id="m.j5.a1677.m10.s018" corresp="#o.j5.a1677.m10.s018">Le dimanche 17, M. l'évêque de Beauvais fit l'eau bénite, dit ensuite la messe et donna la bénédiction de la lectrice.</s></p>
+<p><s xml:id="m.j5.a1677.m10.s019" corresp="#o.j5.a1677.m10.s019">Le lundi 18, il confirma après sa messe six de nos pensionnaires.</s>
+<s xml:id="m.j5.a1677.m10.s020" corresp="#o.j5.a1677.m10.s020">Il leur fit auparavant une petite exhortation.</s></p>
+<p><s xml:id="m.j5.a1677.m10.s021" corresp="#o.j5.a1677.m10.s021">M. Arnauld en nomma deux.</s>
+<s xml:id="m.j5.a1677.m10.s022" corresp="#o.j5.a1677.m10.s022">La petite de Pas de Feuquières, qu'il nomma Marguerite-Angélique, et la petite Catherine-Charlotte Patin, à qui il ajouta le nom d'Angélique.</s></p>
+<p><s xml:id="m.j5.a1677.m10.s023" corresp="#o.j5.a1677.m10.s023">Notre Mère nomma l'aînée Patin, Charlotte-Gabrielle (Madeleine), et la petite Chuppin, Jeanne-Angélique (Marie).</s></p>
+<p><s xml:id="m.j5.a1677.m10.s024" corresp="#o.j5.a1677.m10.s024">Mlle de Vertus nomma la petite de Billy, Anne-Geneviève (Catherine), et la petite Perlier, Anne-Geneviève (Françoise).</s></p>
+<p><s xml:id="m.j5.a1677.m10.s025" corresp="#o.j5.a1677.m10.s025">Le même jour 18, à l'assemblée, mes sœurs Blandine et Basilisse vinrent au chapitre, où notre Mère leur apprit qu'elles étaient reçues à la vêture.</s></p>
+<p><s xml:id="m.j5.a1677.m10.s026" corresp="#o.j5.a1677.m10.s026">Le même jour, après none, M. Bourgeois donna les sacrements à M. Paulus, qui n'était malade que depuis la nuit du samedi.</s></p>
+<p><s xml:id="m.j5.a1677.m10.s027" corresp="#o.j5.a1677.m10.s027">Le mardi 19, mes sœurs Aurélie et Tarsile vinrent au chapitre pour le même sujet que les deux autres.</s></p>
+<p><s xml:id="m.j5.a1677.m10.s028" corresp="#o.j5.a1677.m10.s028">Le lundi 25, on chanta les vêpres et un nocturne des morts avec les répons pour le bout de l'an de Mlle Batrye.</s>
+<pb n="231r"/></p>
+<p><s xml:id="m.j5.a1677.m10.s029" corresp="#o.j5.a1677.m10.s029">Le mardi 26, après tierce, laudes et la messe avec la prose et le Libera.</s></p>
+<p><s xml:id="m.j5.a1677.m10.s030" corresp="#o.j5.a1677.m10.s030">Le jeudi 28, M. de Saint-Benoît donna l'habit à mes sœurs Louise-Madeleine, Madeleine-Gertrude, Marie-Catherine et Anne-Paule.</s>
+<s xml:id="m.j5.a1677.m10.s031" corresp="#o.j5.a1677.m10.s031">Le père Cosme, feuillant, prêcha.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

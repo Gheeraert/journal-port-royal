@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1674.m12">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : décembre 1674 (fol. 178v–179v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1674.m12">
+<pb n="178v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f358.item"/>
+<fw type="head" place="top-right">1674 Decembre</fw>
+<head><s xml:id="o.j5.a1674.m12.s001"><lb n="1"/>Decembre</s></head>
+<p><s xml:id="o.j5.a1674.m12.s002"><lb n="2"/>Le Lundy 3.e La Mere Superieure de Montargis vint au<supplied reason="reliure">ssy</supplied> ceans avec une autre <choice><abbr>R.se</abbr><expan>Religieuse</expan></choice> de la mesme Maison.</s></p>
+<p><s xml:id="o.j5.a1674.m12.s003"><lb n="3"/>Le Mecredy 5.e Elles s'en retournerent toutes a Paris pour negotier l'affaire de leur Election.</s></p>
+<p><s xml:id="o.j5.a1674.m12.s004"><lb n="4"/><note place="margin">Son propre nom est le Cerf. Il a eu plusieurs Cures et estoit a ce que l'on dit grand Predicateur.</note>Le Jeudy 6.e Devant Tierces <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois donna les Sa<supplied reason="reliure">cremens</supplied> a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Tartre qui estoit tout mourant depuis quelque tem<supplied reason="reliure">ps</supplied> et a qui il avoit pris le Lundy apres la Messe a laquelle il s'e<supplied reason="reliure">stoit</supplied> encore fait porter pour communier, une <choice><abbr>g.de</abbr><expan>grande</expan></choice> fluxion sur la poi<supplied reason="reliure">trine</supplied> que l'on crut des ce jour le devoir emporter promptement, et dont <supplied reason="reliure">il fut</supplied> en effet si mal le soir mesme que l'on fit au Choeur apres Compl<supplied reason="reliure">ies des</supplied> prieres craignant qu'il ne passast pas la nuit.</s></p>
+<p><s xml:id="o.j5.a1674.m12.s005"><lb n="5"/>Le mesme Jour on chanta Vespres et un <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> avec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour<gap reason="illisible"/> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Angran, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Angran en ayant prié</s></p>
+<p><s xml:id="o.j5.a1674.m12.s006"><lb n="6"/>Le Vendredy 7.e Apres Tierces Laudes et la Messe</s></p>
+<p><s xml:id="o.j5.a1674.m12.s007"><lb n="7"/>Le Samedy 8.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Tartre mourut vers neuf heures du <supplied reason="reliure">matin</supplied> avec une pleine connoissance et liberté d'esprit et dans de si <supplied reason="reliure">grands</supplied> sentimens d'humilité et de penitence qu'il ne se contenta pa<supplied reason="reliure">s de</supplied> demander d'estre enterré sans aucune ceremonie et en laï<supplied reason="reliure">que</supplied> qui est le rang qu'il avoit pris depuis longtemps ne faisant p<supplied reason="reliure">lus</supplied> aucune fonction de son caractere, et ne communiant plus mesm<supplied reason="reliure">e</supplied> qu'en cette sorte,</s>
+<s xml:id="o.j5.a1674.m12.s008">Mais il voulut encore choisir le dernier lieu p<supplied reason="reliure">our</supplied> sa sepulture, ayant ordonné qu'elle seroit dans le Cimetiere d<supplied reason="reliure">es</supplied> gens, Et prié en mesme temps qu'on le traittast en pauvre <supplied reason="reliure">et de</supplied> luy donner le moindre drap qui se pourroit trouver dans la maison pour l'ensevelir.</s></p>
+<p><s xml:id="o.j5.a1674.m12.s009"><lb n="8"/>Sa mort estant arrivée si proche de la messe on ne sonna <supplied reason="reliure">le</supplied> glaix que pendant Sexte.</s>
+<pb n="179r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f359.item"/><fw type="head" place="top-right">1674 Decembre</fw><fw type="folio" place="top-right">179</fw></p>
+<p><s xml:id="o.j5.a1674.m12.s010"><lb n="1"/>Le Soir a l'heure de la lecture les Messieurs firent le Convoy ou nous assistasmes la grille ouverte et a la fin duquel ils chanterent Vespres des Morts</s>
+<s xml:id="o.j5.a1674.m12.s011"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois y officia &amp; fut Chantre et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Borel estant malade &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Bourgis enrhumé <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Luzancy le fut avec luy.</s></p>
+<p><s xml:id="o.j5.a1674.m12.s012"><lb n="2"/>Le Dimanche 9.e Apres Prime et <foreign xml:lang="la" rend="underline">Pretiosa</foreign> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois dit une Messe basse de <foreign xml:lang="la" rend="underline">Requiem</foreign>, suivie de l'enterrement.</s>
+<s xml:id="o.j5.a1674.m12.s013">Aussy tost que cette Messe fut achevée on ouvrit la grille &amp; les <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> s'estant rangées dans les chaises d'en haut avec des Cierges elles chanterent les trois <choice><abbr>R.</abbr><expan>Repons</expan></choice> que l'on dit aux Religieuses</s>
+<s xml:id="o.j5.a1674.m12.s014">Apres lesquels les Chantres ayant commencé l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> <hi rend="underline"><foreign xml:lang="la" rend="underline">Chorus Angelorum</foreign></hi> &amp; le Pseaume <hi rend="underline"><foreign xml:lang="la" rend="underline">In convertendo</foreign></hi> elles descendirent toutes pour aller dans le bas costé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Laurens en mesme temps que l'on levoit le corps pour le porter au Cimetiere comme il l'avoit ordonné</s>
+<s xml:id="o.j5.a1674.m12.s015">Le Pseaume estant achevé les Religieuses continuerent de la a repondre a l'officiant les fenestres estant ouvertes, &amp; apres qu'il eut achevé toutes les oraisons ordinaires elles chanterent <hi rend="underline"><foreign xml:lang="la" rend="underline">Clementissime</foreign></hi> &amp; ce <add place="above">luy</add> qui se dit en suitte, Mais non pas le <choice><abbr>R.</abbr><expan>Repons</expan></choice> <hi rend="underline"><foreign xml:lang="la" rend="underline">Qui Lazarum</foreign></hi>. que l'on a accoustumé de chanter au retour de nos enterrem<supplied reason="reliure">ens</supplied>.</s></p>
+<p><s xml:id="o.j5.a1674.m12.s016"><lb n="3"/><note place="margin"><supplied reason="reliure">Service pou</supplied>r <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Tartre</note>Le Lundy 10.e Apres Tierces on chanta Laudes &amp; la Messe pour commencer le Service du deffunt.</s></p>
+<p><s xml:id="o.j5.a1674.m12.s017"><lb n="4"/>Et apres Vespres Vespres des Morts &amp; les 3. Nocturnes <del rend="strikethrough"><gap reason="illisible"/></del> excepté les <choice><abbr>R.</abbr><expan>Repons</expan></choice></s></p>
+<p><s xml:id="o.j5.a1674.m12.s018"><lb n="5"/>Le Mardy 11.e Apres None on dit les Sept pseaumes prosternées</s></p>
+<p><s xml:id="o.j5.a1674.m12.s019"><lb n="6"/>Le Vendredy 14.e Apres Vespres on dit Vespres &amp; les 3 Nocturnes sans chanter pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Houssaye qui estoit mort le Dimanche precedent.</s></p>
+<p><s xml:id="o.j5.a1674.m12.s020"><lb n="7"/><note place="margin">pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la <supplied reason="reliure">Houssa</supplied>ye.</note>Le Samedy 15.e Apres Tierces on chanta Laudes &amp; la Messe qui fut ditte par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld &amp; puis le <foreign xml:lang="la" rend="underline">Libera</foreign></s>
+<pb n="179v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f360.item"/><fw type="head" place="top-right">1674 Decembre</fw></p>
+<p><s xml:id="o.j5.a1674.m12.s021"><lb n="1"/><note place="margin">Service pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Girard le pere</note>Le Mecredy 19.e Apres <del rend="strikethrough">None et</del> Vespres chantées on dit Vespre<supplied reason="reliure">s</supplied> les trois Nocturnes des Morts sans chanter pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Girar<supplied reason="reliure">d</supplied> le Pere decedé au commencement du Mois de Novembre.</s></p>
+<p><s xml:id="o.j5.a1674.m12.s022"><lb n="2"/>Le Jeudy 20.e Apres Tierces on chanta Laudes &amp; la Messe, <supplied reason="reliure">et</supplied> le <foreign xml:lang="la" rend="underline">Libera</foreign>.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1674.m12">
+<pb n="178v"/>
+<head><s xml:id="m.j5.a1674.m12.s001" corresp="#o.j5.a1674.m12.s001">Décembre.</s></head>
+<p><s xml:id="m.j5.a1674.m12.s002" corresp="#o.j5.a1674.m12.s002">Le lundi 3, la Mère supérieure de Montargis vint aussi céans avec une autre religieuse de la même maison.</s></p>
+<p><s xml:id="m.j5.a1674.m12.s003" corresp="#o.j5.a1674.m12.s003">Le mercredi 5, elles s'en retournèrent toutes à Paris pour négocier l'affaire de leur élection.</s></p>
+<p><s xml:id="m.j5.a1674.m12.s004" corresp="#o.j5.a1674.m12.s004">[Note marginale : Son vrai nom est Le Cerf. Il a eu plusieurs cures et était, à ce que l'on dit, grand prédicateur.] Le jeudi 6, avant Tierce, M. Bourgeois donna les sacrements à M. du Tartre, qui était mourant depuis quelque temps et qu'avait pris le lundi, après la messe à laquelle il s'était encore fait porter pour communier, une grande fluxion de poitrine que l'on crut dès ce jour devoir l'emporter promptement ; et en effet il en fut si mal le soir même qu'on fit des prières au chœur après Complies, de crainte qu'il ne passât pas la nuit.</s></p>
+<p><s xml:id="m.j5.a1674.m12.s005" corresp="#o.j5.a1674.m12.s005">Le même jour, on chanta les Vêpres et un nocturne avec les répons pour [...] M. Angran, à la demande de M. Angran.</s></p>
+<p><s xml:id="m.j5.a1674.m12.s006" corresp="#o.j5.a1674.m12.s006">Le vendredi 7, après Tierce, Laudes et la messe.</s></p>
+<p><s xml:id="m.j5.a1674.m12.s007" corresp="#o.j5.a1674.m12.s007">Le samedi 8, M. du Tartre mourut vers neuf heures du matin, en pleine connaissance et liberté d'esprit, et dans de si grands sentiments d'humilité et de pénitence qu'il ne se contenta pas de demander à être enterré sans aucune cérémonie et en laïque, rang qu'il avait pris depuis longtemps, n'exerçant plus aucune fonction de son caractère et ne communiant même plus qu'en cette qualité.</s>
+<s xml:id="m.j5.a1674.m12.s008" corresp="#o.j5.a1674.m12.s008">Mais il voulut encore choisir le dernier lieu pour sa sépulture, ayant ordonné qu'elle serait dans le cimetière des gens, et demanda en même temps qu'on le traitât en pauvre et qu'on lui donnât le plus mauvais drap qu'on pourrait trouver dans la maison pour l'ensevelir.</s></p>
+<p><s xml:id="m.j5.a1674.m12.s009" corresp="#o.j5.a1674.m12.s009">Sa mort étant survenue si près de la messe, on ne sonna le glas que pendant Sexte.</s>
+<pb n="179r"/></p>
+<p><s xml:id="m.j5.a1674.m12.s010" corresp="#o.j5.a1674.m12.s010">Le soir, à l'heure de la lecture, les Messieurs firent le convoi, auquel nous assistâmes la grille ouverte, et à la fin duquel ils chantèrent les Vêpres des morts.</s>
+<s xml:id="m.j5.a1674.m12.s011" corresp="#o.j5.a1674.m12.s011">M. Bourgeois y officia et fut chantre ; M. Borel étant malade et M. de Bourgis enrhumé, M. de Luzancy le fut avec lui.</s></p>
+<p><s xml:id="m.j5.a1674.m12.s012" corresp="#o.j5.a1674.m12.s012">Le dimanche 9, après Prime et le Pretiosa, M. Bourgeois dit une messe basse de Requiem, suivie de l'enterrement.</s>
+<s xml:id="m.j5.a1674.m12.s013" corresp="#o.j5.a1674.m12.s013">Aussitôt cette messe achevée, on ouvrit la grille, et les sœurs, rangées dans les stalles hautes avec des cierges, chantèrent les trois répons que l'on dit pour les religieuses.</s>
+<s xml:id="m.j5.a1674.m12.s014" corresp="#o.j5.a1674.m12.s014">Après quoi, les chantres ayant commencé l'antienne Chorus Angelorum et le psaume In convertendo, elles descendirent toutes pour aller dans le bas-côté de Saint-Laurent, au moment où l'on levait le corps pour le porter au cimetière, comme il l'avait ordonné.</s>
+<s xml:id="m.j5.a1674.m12.s015" corresp="#o.j5.a1674.m12.s015">Le psaume achevé, les religieuses continuèrent de là à répondre à l'officiant, les fenêtres étant ouvertes, et quand il eut achevé toutes les oraisons ordinaires, elles chantèrent le Clementissime et ce qui se dit ensuite, mais non le répons Qui Lazarum, que l'on a coutume de chanter au retour de nos enterrements.</s></p>
+<p><s xml:id="m.j5.a1674.m12.s016" corresp="#o.j5.a1674.m12.s016">[Note marginale : Service pour M. du Tartre.] Le lundi 10, après Tierce, on chanta Laudes et la messe pour commencer le service du défunt.</s></p>
+<p><s xml:id="m.j5.a1674.m12.s017" corresp="#o.j5.a1674.m12.s017">Et après Vêpres, les Vêpres des morts et les trois nocturnes, excepté les répons.</s></p>
+<p><s xml:id="m.j5.a1674.m12.s018" corresp="#o.j5.a1674.m12.s018">Le mardi 11, après None, on dit les sept psaumes, prosternées.</s></p>
+<p><s xml:id="m.j5.a1674.m12.s019" corresp="#o.j5.a1674.m12.s019">Le vendredi 14, après Vêpres, on dit sans chanter les Vêpres et les trois nocturnes pour M. de La Houssaye, mort le dimanche précédent.</s></p>
+<p><s xml:id="m.j5.a1674.m12.s020" corresp="#o.j5.a1674.m12.s020">[Note marginale : Pour M. de La Houssaye.] Le samedi 15, après Tierce, on chanta Laudes et la messe, qui fut dite par M. Arnauld, puis le Libera.</s>
+<pb n="179v"/></p>
+<p><s xml:id="m.j5.a1674.m12.s021" corresp="#o.j5.a1674.m12.s021">Le mercredi 19, après Vêpres chantées, on dit sans chanter les Vêpres et les trois nocturnes des morts pour M. Girard le père, décédé au début du mois de novembre.</s></p>
+<p><s xml:id="m.j5.a1674.m12.s022" corresp="#o.j5.a1674.m12.s022">[Note marginale : Service pour M. Girard le père.] Le jeudi 20, après Tierce, on chanta Laudes et la messe, et le Libera.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

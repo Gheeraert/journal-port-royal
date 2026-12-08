@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1694.m06">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : juin 1694 : Fête-Dieu ; nouvelles processions pour la pluie ; orages et grêle des 23 et 24 juin (fol. 353v–355r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1694.m06">
+<pb n="353v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f754.item"/>
+<fw type="head" place="top-right">1694</fw>
+<head><s xml:id="o.j6.a1694.m06.s001"><lb n="1"/>Juin.</s></head>
+<p><s xml:id="o.j6.a1694.m06.s002"><lb n="2"/>La Procession de Poissy ne vint point comme elle a accoutumé le Mardy de la Pentecoste 1.er du Mois.</s></p>
+<p><s xml:id="o.j6.a1694.m06.s003"><lb n="3"/>Le Jeudy 10.e du Mois Jour du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange qui chanta la Messe &amp; porta le <choice><abbr>S.S.</abbr><expan>Saint Sacrement</expan></choice> a la Procession,</s>
+<s xml:id="o.j6.a1694.m06.s004"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Pontot &amp; <del rend="strikethrough">Tronchet</del> <add place="above">Tronchay</add> Diacre &amp; Soudiacre.</s>
+<s xml:id="o.j6.a1694.m06.s005"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> de Beaupuits &amp; Eustace Prestres assistans,</s>
+<s xml:id="o.j6.a1694.m06.s006"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> du Vallois, le Tarny, Vernage, Innesse Ecossois porterent le daix</s>
+<s xml:id="o.j6.a1694.m06.s007"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Rollin, Billet, Loüal, Danuilliers <del rend="strikethrough">&amp;</del> des flambeaux, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Puits Chanoine de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jacques de l'hospital qui deuoit prescher, vn Cierge, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> L'hermite Turifere.</s>
+<s xml:id="o.j6.a1694.m06.s008">Ce qui fait 14. personnes</s></p>
+<p><s xml:id="o.j6.a1694.m06.s009"><lb n="4"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Puits prescha toute l'octaue.</s></p>
+<p><s xml:id="o.j6.a1694.m06.s010"><lb n="5"/>Le Jeudy 17.e Jour de l'octaue Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Beaupuits qui chanta la Messe et porta le <choice><abbr>S.S.</abbr><expan>Saint Sacrement</expan></choice> a la Procession <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Vernage et Santueil Diacre et Soudiacre,</s>
+<s xml:id="o.j6.a1694.m06.s011">Les porte daix <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> du Puits Eustace Fontaine et Cornuot <unclear>l'acolitin de N.D.</unclear></s>
+<s xml:id="o.j6.a1694.m06.s012"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> L'hermite Turifaire, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Vaillant Prieur de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Paul et Chanoine de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Victor prestre assistant.</s>
+<s xml:id="o.j6.a1694.m06.s013">Ce qui fait 9. personnes.</s></p>
+<p><s xml:id="o.j6.a1694.m06.s014"><lb n="6"/>Le Dimanche 20.e A l'heure de la lecture l'on fit Procession au Jardin pour demander de nouueau de la pluye, la secheresse étant presque aussi grande que lors qu'on auoit decendu la Chasse de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Geneuieue.</s>
+<s xml:id="o.j6.a1694.m06.s015">L'on y dit les <foreign xml:lang="la" rend="underline">Miserere</foreign> auec les Litanies retranchant quelques Saints.</s>
+<pb n="354r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f755.item"/><fw type="head" place="top-right">Juin 1694.</fw><fw type="folio" place="top-right">354</fw></p>
+<p><s xml:id="o.j6.a1694.m06.s016"><lb n="1"/>Le Lundy 21.e l'on en fit vne 2.de</s>
+<s xml:id="o.j6.a1694.m06.s017">L'on y dit les 7. pseaumes, et a la fin l'hymne de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Geneuieue.</s>
+<s xml:id="o.j6.a1694.m06.s018">L'on ne fut point au Jardin, Mais au Cloître parce qu'il auoit pleu<del rend="strikethrough">uoit</del> vn peu, et qu'il faisoit mouillé</s></p>
+<p><s xml:id="o.j6.a1694.m06.s019"><lb n="2"/>Le Mardy 22.e L'on fit vne 3.e Procession en la maniere que l'on la fait le jour des Morts pour suiure le mouuement de quelques Soeurs qui auoient cette deuotion</s>
+<s xml:id="o.j6.a1694.m06.s020">L'on sortit de même par la porte de l'aile de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Laurens et l'on <del rend="strikethrough">fit aux mêmes</del> fit le même tour, Mais sans faire de Station en nul endroit.</s>
+<s xml:id="o.j6.a1694.m06.s021">En entrant dans le Preau on tourna a droit pour en faire tout le tour et lors que l'on fut a la porte ou <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Seuigné est enterré et par laquelle on étoit entré on trauersa l'Allée de la Croix pour passer deuant <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist et <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertu, et en suite dans l'allée de trauerse ou il y a deux rangs de fosses pour aller gagner la porte par ou l'on <del rend="strikethrough">reuient</del> retourne des Enterremens <del rend="strikethrough">p</del> au Choeur.</s>
+<s xml:id="o.j6.a1694.m06.s022">L'on portoit le Benestier pour en jetter sur les fosses, et l'on y dit les 7. pseaumes et ceux des vigiles ce qu'il fut necessaire pour acheuer la Procession</s>
+<s xml:id="o.j6.a1694.m06.s023">A la fin l'Oraison <foreign xml:lang="la" rend="underline">Deus cujus miseratione</foreign>.</s></p>
+<p><s xml:id="o.j6.a1694.m06.s024"><lb n="3"/>Le Mecredy 23. <del rend="strikethrough">Jour</del> Veille de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jean Baptiste Nous fusmes menacées <add place="above">tout le jour</add> d'vn grand orage qui fondit enfin sur les sept heures du soir par vne pluye et vne gresle qui ne dura gueres qu'vn quart d'heure Mais fut si violente que l'on pensoit que tout dut estre perdu, Comme en effet cela est arriué en diuers lieux.</s>
+<s xml:id="o.j6.a1694.m06.s025">Nous en auons esté traittées fauorablement
+<pb n="354v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f756.item"/><fw type="head" place="top-right">Juin 1694</fw><lb n="1"/>graces a Dieu aux Granges,</s>
+<s xml:id="o.j6.a1694.m06.s026">Car les bleds n'ont point esté gastez, mais seulement écaillez, on espere qu'ils se releueront,</s>
+<s xml:id="o.j6.a1694.m06.s027">Les auoines sont saines et entieres,</s>
+<s xml:id="o.j6.a1694.m06.s028">Les <unclear>Seigles</unclear> vn peu couchez, et vn arpent de la vigne gasté,</s>
+<s xml:id="o.j6.a1694.m06.s029">Le reste n'a eu que quelques grains attaquez et taquez, les grappes paroissent saines,</s>
+<s xml:id="o.j6.a1694.m06.s030">On ne peut encore juger ce qui en arriuera.</s>
+<s xml:id="o.j6.a1694.m06.s031"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <unclear>Desaux</unclear> qui n'a eu que de la gresle et point de pluye, a eu bien de la perte, et il l'a conte de dix Muids de blé <del rend="strikethrough">ou il n'y</del> y ayant 4. arpens ou il n'y a rien du tout a prendre et ou il ne fera pas même mettre la faucille.</s>
+<s xml:id="o.j6.a1694.m06.s032">Sa Vigne est aussi perdue, la plus <choice><abbr>g.de</abbr><expan>grande</expan></choice> partie de son Jardin et de ses fruits, et toutes ses vitres brisées.</s>
+<s xml:id="o.j6.a1694.m06.s033">La même chose est arriuée aussi au <unclear>Moulin</unclear> pour les Vitres,</s>
+<s xml:id="o.j6.a1694.m06.s034">La filace y est perdue, Mais les fruits ne sont point gastez.</s>
+<s xml:id="o.j6.a1694.m06.s035">L'orage fut si terrible que <choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice> fit sonner les Cloches, ce que l'on n'a point fait depuis long temps,</s>
+<s xml:id="o.j6.a1694.m06.s036">Cela reussit car il dura tres peu depuis que l'on eut commencé.</s>
+<s xml:id="o.j6.a1694.m06.s037">Le tonnere fut peu de chose quoy qu'il eut grondé tout le jour, et il n'y eut point d'éclairs.</s></p>
+<p><s xml:id="o.j6.a1694.m06.s038"><lb n="2"/>Le Jeudy 24 Jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jean et lendemain de cette orage <unclear>&amp; gresle</unclear> nous eusmes encore vn autre orage a la même heure et qui dura tout du long de Complies et jusques sur les neuf heures, et recommença encore plus violemment apres dix heures.</s>
+<s xml:id="o.j6.a1694.m06.s039">Il n'y eut point de gresle, la pluye ne fut point excessiue, <del rend="strikethrough">Mais</del> les ruisseaux coulerent peu, Mais le tonnerre fut grand, &amp; les eclairs continuels jusques apres
+<pb n="355r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f757.item"/><fw type="head" place="top-right">Juin 1694</fw><fw type="folio" place="top-right">355</fw><lb n="1"/>Minuit.</s>
+<s xml:id="o.j6.a1694.m06.s040">Tout le monde se releua, et les vnes furent au Choeur, les autres au petit Choeur.</s>
+<s xml:id="o.j6.a1694.m06.s041">L'on alluma le Cierge Paschal dans le Choeur &amp; l'on sonna les Cloches qui firent cesser le tonnerre bien tôt apres que l'on eut commencé, au moins l'attribue t'on a cette sonnerie.</s></p>
+<p><s xml:id="o.j6.a1694.m06.s042"><lb n="2"/>Le Vendredy 25.e Apres Tierces l'on chanta la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> et le <foreign xml:lang="la" rend="underline">Libera</foreign> en suite pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Gerard Chanoine de l'Eglise de Beauuais decedé <del rend="strikethrough">en ce</del> <add place="above">audit</add> Diocese le 14.e de May.</s></p>
+<p><s xml:id="o.j6.a1694.m06.s043"><lb n="3"/>Le Samedy 26. A l'heure de la lecture l'on fit au Jardin vne Procession d'Action de grace de ce que Dieu nous auoit preseruées &amp; conseruées plus que l'on ne l'auroit ozé esperer d'vn tel orage.</s>
+<s xml:id="o.j6.a1694.m06.s044">L'on chanta d'abord <foreign xml:lang="la" rend="underline">Te Deum Patrem</foreign>, Puis des Pseaumes, et a la fin <foreign xml:lang="la" rend="underline">Aue Maris stella</foreign> a la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Vierge, et l'hymne de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Geneuieue.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1694.m06">
+<pb n="353v"/>
+<head><s xml:id="m.j6.a1694.m06.s001" corresp="#o.j6.a1694.m06.s001">Juin.</s></head>
+<p><s xml:id="m.j6.a1694.m06.s002" corresp="#o.j6.a1694.m06.s002">La procession de Poissy ne vint point, comme elle a accoutumé, le mardi de la Pentecôte, 1er du mois.</s></p>
+<p><s xml:id="m.j6.a1694.m06.s003" corresp="#o.j6.a1694.m06.s003">Le jeudi 10 du mois, jour du Saint-Sacrement, ce fut M. de La Grange qui chanta la messe et porta le saint sacrement à la procession.</s>
+<s xml:id="m.j6.a1694.m06.s004" corresp="#o.j6.a1694.m06.s004">MM. Pontot et du Tronchay, diacre et sous-diacre.</s>
+<s xml:id="m.j6.a1694.m06.s005" corresp="#o.j6.a1694.m06.s005">MM. de Beaupuis et Eustace, prêtres assistants.</s>
+<s xml:id="m.j6.a1694.m06.s006" corresp="#o.j6.a1694.m06.s006">MM. du Vallois, Le Tarny, Vernage, Innes, Écossais, portèrent le dais.</s>
+<s xml:id="m.j6.a1694.m06.s007" corresp="#o.j6.a1694.m06.s007">MM. Rollin, Billet, Louail, Danvilliers, des flambeaux ; M. du Puits, chanoine de Saint-Jacques-de-l'Hôpital, qui devait prêcher, un cierge ; M. L'Hermite, thuriféraire.</s>
+<s xml:id="m.j6.a1694.m06.s008" corresp="#o.j6.a1694.m06.s008">Ce qui fait quatorze personnes.</s></p>
+<p><s xml:id="m.j6.a1694.m06.s009" corresp="#o.j6.a1694.m06.s009">M. du Puits prêcha toute l'octave.</s></p>
+<p><s xml:id="m.j6.a1694.m06.s010" corresp="#o.j6.a1694.m06.s010">Le jeudi 17, jour de l'octave, ce fut M. de Beaupuis qui chanta la messe et porta le saint sacrement à la procession ; MM. Vernage et Santeul, diacre et sous-diacre.</s>
+<s xml:id="m.j6.a1694.m06.s011" corresp="#o.j6.a1694.m06.s011">Les porte-dais : MM. du Puits, Eustace, Fontaine et Cornuot, l'acolyte [?] de Notre-Dame.</s>
+<s xml:id="m.j6.a1694.m06.s012" corresp="#o.j6.a1694.m06.s012">M. L'Hermite, thuriféraire ; M. Vaillant, prieur de Saint-Paul et chanoine de Saint-Victor, prêtre assistant.</s>
+<s xml:id="m.j6.a1694.m06.s013" corresp="#o.j6.a1694.m06.s013">Ce qui fait neuf personnes.</s></p>
+<p><s xml:id="m.j6.a1694.m06.s014" corresp="#o.j6.a1694.m06.s014">Le dimanche 20, à l'heure de la lecture, on fit une procession au jardin pour demander de nouveau de la pluie, la sécheresse étant presque aussi grande que lorsqu'on avait descendu la châsse de sainte Geneviève.</s>
+<s xml:id="m.j6.a1694.m06.s015" corresp="#o.j6.a1694.m06.s015">On y dit les Miserere avec les litanies, en retranchant quelques saints.</s>
+<pb n="354r"/></p>
+<p><s xml:id="m.j6.a1694.m06.s016" corresp="#o.j6.a1694.m06.s016">Le lundi 21, on en fit une seconde.</s>
+<s xml:id="m.j6.a1694.m06.s017" corresp="#o.j6.a1694.m06.s017">On y dit les sept psaumes, et à la fin l'hymne de sainte Geneviève.</s>
+<s xml:id="m.j6.a1694.m06.s018" corresp="#o.j6.a1694.m06.s018">On n'alla point au jardin, mais au cloître, parce qu'il avait plu un peu et qu'il faisait mouillé.</s></p>
+<p><s xml:id="m.j6.a1694.m06.s019" corresp="#o.j6.a1694.m06.s019">Le mardi 22, on fit une troisième procession, en la manière qu'on la fait le jour des Morts, pour suivre le mouvement de quelques sœurs qui avaient cette dévotion.</s>
+<s xml:id="m.j6.a1694.m06.s020" corresp="#o.j6.a1694.m06.s020">On sortit de même par la porte de l'aile de Saint-Laurent, et l'on fit le même tour, mais sans faire de station en aucun endroit.</s>
+<s xml:id="m.j6.a1694.m06.s021" corresp="#o.j6.a1694.m06.s021">En entrant dans le préau, on tourna à droite pour en faire tout le tour ; et lorsqu'on fut à la porte où M. de Sévigné est enterré, et par laquelle on était entré, on traversa l'allée de la Croix pour passer devant M. de Saint-Benoît et Mlle de Vertus, et ensuite dans l'allée de traverse, où il y a deux rangs de fosses, pour aller gagner la porte par où l'on retourne des enterrements au chœur.</s>
+<s xml:id="m.j6.a1694.m06.s022" corresp="#o.j6.a1694.m06.s022">On portait le bénitier pour en jeter sur les fosses, et l'on y dit les sept psaumes et ceux des vigiles, ce qui fut nécessaire pour achever la procession.</s>
+<s xml:id="m.j6.a1694.m06.s023" corresp="#o.j6.a1694.m06.s023">À la fin, l'oraison Deus cujus miseratione.</s></p>
+<p><s xml:id="m.j6.a1694.m06.s024" corresp="#o.j6.a1694.m06.s024">Le mercredi 23, veille de saint Jean-Baptiste, nous fûmes menacées tout le jour d'un grand orage, qui fondit enfin sur les sept heures du soir par une pluie et une grêle qui ne durèrent guère qu'un quart d'heure, mais furent si violentes qu'on pensait que tout dût être perdu, comme en effet cela est arrivé en divers lieux.</s>
+<pb n="354v"/><s xml:id="m.j6.a1694.m06.s025" corresp="#o.j6.a1694.m06.s025">Nous en avons été traitées favorablement, grâces à Dieu, aux Granges.</s>
+<s xml:id="m.j6.a1694.m06.s026" corresp="#o.j6.a1694.m06.s026">Car les blés n'ont point été gâtés, mais seulement égrenés ; on espère qu'ils se relèveront.</s>
+<s xml:id="m.j6.a1694.m06.s027" corresp="#o.j6.a1694.m06.s027">Les avoines sont saines et entières.</s>
+<s xml:id="m.j6.a1694.m06.s028" corresp="#o.j6.a1694.m06.s028">Les seigles [?] un peu couchés, et un arpent de la vigne gâté.</s>
+<s xml:id="m.j6.a1694.m06.s029" corresp="#o.j6.a1694.m06.s029">Le reste n'a eu que quelques grains attaqués et tachés ; les grappes paraissent saines.</s>
+<s xml:id="m.j6.a1694.m06.s030" corresp="#o.j6.a1694.m06.s030">On ne peut encore juger ce qui en arrivera.</s>
+<s xml:id="m.j6.a1694.m06.s031" corresp="#o.j6.a1694.m06.s031">M. Desaux [?], qui n'a eu que de la grêle et point de pluie, a eu bien de la perte, et il la compte à dix muids de blé, y ayant quatre arpents où il n'y a rien du tout à prendre, et où il ne fera pas même mettre la faucille.</s>
+<s xml:id="m.j6.a1694.m06.s032" corresp="#o.j6.a1694.m06.s032">Sa vigne est aussi perdue, la plus grande partie de son jardin et de ses fruits, et toutes ses vitres brisées.</s>
+<s xml:id="m.j6.a1694.m06.s033" corresp="#o.j6.a1694.m06.s033">La même chose est arrivée aussi au Moulin [?] pour les vitres.</s>
+<s xml:id="m.j6.a1694.m06.s034" corresp="#o.j6.a1694.m06.s034">La filasse y est perdue, mais les fruits ne sont point gâtés.</s>
+<s xml:id="m.j6.a1694.m06.s035" corresp="#o.j6.a1694.m06.s035">L'orage fut si terrible que notre mère fit sonner les cloches, ce qu'on n'a point fait depuis longtemps.</s>
+<s xml:id="m.j6.a1694.m06.s036" corresp="#o.j6.a1694.m06.s036">Cela réussit, car il dura très peu depuis qu'on eut commencé.</s>
+<s xml:id="m.j6.a1694.m06.s037" corresp="#o.j6.a1694.m06.s037">Le tonnerre fut peu de chose, quoiqu'il eût grondé tout le jour, et il n'y eut point d'éclairs.</s></p>
+<p><s xml:id="m.j6.a1694.m06.s038" corresp="#o.j6.a1694.m06.s038">Le jeudi 24, jour de saint Jean, et lendemain de cet orage et [?] de cette grêle, nous eûmes encore un autre orage à la même heure, qui dura tout le long de complies et jusque sur les neuf heures, et recommença encore plus violemment après dix heures.</s>
+<pb n="355r"/><s xml:id="m.j6.a1694.m06.s039" corresp="#o.j6.a1694.m06.s039">Il n'y eut point de grêle, la pluie ne fut point excessive, les ruisseaux coulèrent peu, mais le tonnerre fut grand, et les éclairs continuels jusqu'après minuit.</s>
+<s xml:id="m.j6.a1694.m06.s040" corresp="#o.j6.a1694.m06.s040">Tout le monde se releva, et les unes allèrent au chœur, les autres au petit chœur.</s>
+<s xml:id="m.j6.a1694.m06.s041" corresp="#o.j6.a1694.m06.s041">On alluma le cierge pascal dans le chœur, et l'on sonna les cloches, qui firent cesser le tonnerre bientôt après qu'on eut commencé ; du moins l'attribue-t-on à cette sonnerie.</s></p>
+<p><s xml:id="m.j6.a1694.m06.s042" corresp="#o.j6.a1694.m06.s042">Le vendredi 25, après tierce, on chanta la messe de Requiem, et le Libera ensuite, pour M. Gérard, chanoine de l'église de Beauvais, décédé audit diocèse le 14 mai.</s></p>
+<p><s xml:id="m.j6.a1694.m06.s043" corresp="#o.j6.a1694.m06.s043">Le samedi 26, à l'heure de la lecture, on fit au jardin une procession d'action de grâces de ce que Dieu nous avait préservées et conservées plus qu'on ne l'aurait osé espérer d'un tel orage.</s>
+<s xml:id="m.j6.a1694.m06.s044" corresp="#o.j6.a1694.m06.s044">On chanta d'abord Te Deum Patrem, puis des psaumes, et à la fin Ave maris stella à la sainte Vierge, et l'hymne de sainte Geneviève.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

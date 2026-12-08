@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1683.m11">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : novembre 1683 : action de grâces pour la restitution des bois ; service pour Mme de Saint-Paul, nièce de M. d'Aumont (fol. 211r–211r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1683.m11">
+<pb n="211r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f465.item"/>
+<head><s xml:id="o.j6.a1683.m11.s001"><lb n="1"/>Nouembre</s></head>
+<p><s xml:id="o.j6.a1683.m11.s002"><lb n="2"/><add place="above">Nouembre 7. Le <choice><abbr>Dim.</abbr><expan>Dimanche</expan></choice> dans l'octaue de la toussaints <choice><abbr>N.M.</abbr><expan>Nostre Mere</expan></choice> parla a l'assemblée sur ce que le Roy auoit rendu les bois de l'Abbaye &amp; sur ce que nous auions obtenu <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace <choice><abbr>p.r</abbr><expan>pour</expan></choice> <choice><abbr>Conf.r</abbr><expan>Confesseur</expan></choice></add></s>
+<s xml:id="o.j6.a1683.m11.s003"><add place="above">Apres None on chanta pour action de grace le <choice><abbr>Ps.</abbr><expan>Pseaume</expan></choice> <foreign xml:lang="la" rend="underline">Te decet</foreign> auec le verset &amp; l'oraison d'action de graces.</add></s></p>
+<p><s xml:id="o.j6.a1683.m11.s004"><lb n="3"/>Le Mardy 16.e Apres vespres l'on dit Vespres &amp; les trois <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts chantées excepté les Repons pour <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Paul niece de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> D'Aumont nôtre bienfaittrice</s></p>
+<p><s xml:id="o.j6.a1683.m11.s005"><lb n="4"/>Le Mecredy 17. apres tierces Laudes &amp; la Messe &amp; le Libera auec Diacre &amp; Soudiacre</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1683.m11">
+<pb n="211r"/>
+<head><s xml:id="m.j6.a1683.m11.s001" corresp="#o.j6.a1683.m11.s001">Novembre.</s></head>
+<p><s xml:id="m.j6.a1683.m11.s002" corresp="#o.j6.a1683.m11.s002">Le 7 novembre, dimanche dans l'octave de la Toussaint, notre Mère parla à l'assemblée de ce que le Roi avait rendu les bois de l'abbaye, et de ce que nous avions obtenu M. Eustace pour confesseur.</s>
+<s xml:id="m.j6.a1683.m11.s003" corresp="#o.j6.a1683.m11.s003">Après none, on chanta pour action de grâces le psaume Te decet (« À vous convient la louange »), avec le verset et l'oraison d'action de grâces.</s></p>
+<p><s xml:id="m.j6.a1683.m11.s004" corresp="#o.j6.a1683.m11.s004">Le mardi 16, après vêpres, on dit les vêpres et les trois nocturnes des morts, chantés excepté les répons, pour Mme de Saint-Paul, nièce de M. d'Aumont, notre bienfaitrice.</s></p>
+<p><s xml:id="m.j6.a1683.m11.s005" corresp="#o.j6.a1683.m11.s005">Le mercredi 17, après tierce, laudes, la messe et le Libera, avec diacre et sous-diacre.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

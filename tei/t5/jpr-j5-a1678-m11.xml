@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1678.m11">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : novembre 1678 (fol. 247r–247r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1678.m11">
+<pb n="247r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f495.item"/>
+<fw type="head" place="top-right">1678. Nouembre Decembre</fw>
+<fw type="folio" place="top-right">247</fw>
+<head><s xml:id="o.j5.a1678.m11.s001"><lb n="1"/>Nouembre</s></head>
+<p><s xml:id="o.j5.a1678.m11.s002"><lb n="2"/>Le Mardy 8.e Mes <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> Marie Catherine &amp; <choice><abbr>Mad.</abbr><expan>Madeleine</expan></choice> Gertrude firent profession Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Saint</expan></choice> Benoist qui fit la Ceremonie <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Estienne les prescha.</s></p>
+<p><s xml:id="o.j5.a1678.m11.s003"><lb n="3"/>Le Lundy 21.e Jour de la Presentation Nostre Mere fit professe les quatre Nouices Conuerses.</s>
+<s xml:id="o.j5.a1678.m11.s004">On joignit Laudes a Matines Prime se dirent a six heures Et a huit heures la Ceremonie Apres laquelle on chanta tierces &amp; la Messe.</s>
+<s xml:id="o.j5.a1678.m11.s005">La procession fut remise a l'apresdinée.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1678.m11">
+<pb n="247r"/>
+<head><s xml:id="m.j5.a1678.m11.s001" corresp="#o.j5.a1678.m11.s001">NOVEMBRE</s></head>
+<p><s xml:id="m.j5.a1678.m11.s002" corresp="#o.j5.a1678.m11.s002">Le mardi 8, mes sœurs Marie-Catherine et Madeleine-Gertrude firent profession ; ce fut M. de Saint-Benoît qui fit la cérémonie, et M. le curé de Saint-Étienne prêcha.</s></p>
+<p><s xml:id="m.j5.a1678.m11.s003" corresp="#o.j5.a1678.m11.s003">Le lundi 21, jour de la Présentation, notre Mère fit professes les quatre novices converses.</s>
+<s xml:id="m.j5.a1678.m11.s004" corresp="#o.j5.a1678.m11.s004">On joignit laudes à matines ; prime se dit à six heures, et à huit heures la cérémonie, après laquelle on chanta tierce et la messe.</s>
+<s xml:id="m.j5.a1678.m11.s005" corresp="#o.j5.a1678.m11.s005">La procession fut remise à l'après-dînée.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

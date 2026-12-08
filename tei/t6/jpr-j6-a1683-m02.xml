@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1683.m02">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : février 1683 : mort de sœur Marie de Saint-Ignace ; sœur Madeleine Candide malade (fol. 193r–193v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1683.m02">
+<pb n="193r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f429.item"/>
+<head><s xml:id="o.j6.a1683.m02.s001"><lb n="1"/>Feurier</s></head>
+<p><s xml:id="o.j6.a1683.m02.s002"><lb n="2"/>Le Samedy 20.e Apres None <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Lhermite donna les Sacremens a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marie de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Ignace qui depuis quelques Mois commençoit a enfler et depuis le Lundy precedent auoit vne fluxion sur la poitrine auec la fieure.</s></p>
+<p><s xml:id="o.j6.a1683.m02.s003"><lb n="3"/>Le Mardy 23.e Apres Complies <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Lhermite fit vne partie des prieres de l'agonie la Communauté presente, la Malade estant dans vn etat qui faisoit craindre d'estre surprises la nuit.</s></p>
+<p><s xml:id="o.j6.a1683.m02.s004"><lb n="4"/>Le Mecredy 24.e Jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Mathias a sept heures et demie du Matin elle mourut,</s>
+<s xml:id="o.j6.a1683.m02.s005">Son rasle cessa tout a coup sans que celles qui estoient aupres d'elle s'en apperceussent,</s>
+<s xml:id="o.j6.a1683.m02.s006">On appella la Communauté,</s>
+<s xml:id="o.j6.a1683.m02.s007">Mais la plus part la trouuerent morte &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Lhermite ne put non plus y estre assez a temps.</s>
+<s xml:id="o.j6.a1683.m02.s008">Il dit les prieres d'apres la mort.</s></p>
+<p><s xml:id="o.j6.a1683.m02.s009"><lb n="5"/>Apres None <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Lhermite donna les Sacremens a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Madeleine
+<pb n="193v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f430.item"/><fw type="head" place="top-right">1683.</fw><fw type="head" place="top-right">Mars</fw><lb n="1"/>Candide qui n'estoit alictée que du Lundy apres la Messe qu'elle auoit encore entendue <add place="above">a l'Eglise</add> et au retour le frisson luy auoit <supplied reason="reliure">pris</supplied>.</s>
+<s xml:id="o.j6.a1683.m02.s010">Elle estoit deja si mal ce jour cy que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon ne crut pa<supplied reason="reliure">s</supplied> deuoir attendre jusqu'au lendemain a les luy faire donner ay<supplied reason="reliure">ant</supplied> la fieure tres forte auec grande oppression et rasle</s></p>
+<p><s xml:id="o.j6.a1683.m02.s011"><lb n="2"/>Apres Vespres et l'adoration on fit le Conuoy de Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Mar<supplied reason="reliure">ie</supplied> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Ignace et en suitte l'on dit Vespres des Morts &amp; vn Noct<supplied reason="reliure">urne</supplied></s>
+<s xml:id="o.j6.a1683.m02.s012">Et apres Matines les deux autres</s></p>
+<p><s xml:id="o.j6.a1683.m02.s013"><lb n="3"/>Le Jeudy 25.e Apres tierces on chanta Laudes des Morts &amp; la Messe &amp; puis l'enterrement ou <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Lhermite officia seul <add place="above">sans Diacre ny Soudiacre</add> n'y ayant point alors d'Ecclesiastiques ceans,</s>
+<s xml:id="o.j6.a1683.m02.s014"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thiboust entra a l'enterrement auec les deux Acolites <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Brun &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Montguibert</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1683.m02">
+<pb n="193r"/>
+<head><s xml:id="m.j6.a1683.m02.s001" corresp="#o.j6.a1683.m02.s001">Février.</s></head>
+<p><s xml:id="m.j6.a1683.m02.s002" corresp="#o.j6.a1683.m02.s002">Le samedi 20, après none, M. Lhermite donna les sacrements à ma sœur Marie de Saint-Ignace, qui depuis quelques mois commençait à enfler et qui avait depuis le lundi précédent une fluxion de poitrine avec la fièvre.</s></p>
+<p><s xml:id="m.j6.a1683.m02.s003" corresp="#o.j6.a1683.m02.s003">Le mardi 23, après complies, M. Lhermite fit une partie des prières de l'agonie, la communauté présente, la malade étant dans un état qui faisait craindre d'être prises au dépourvu pendant la nuit.</s></p>
+<p><s xml:id="m.j6.a1683.m02.s004" corresp="#o.j6.a1683.m02.s004">Le mercredi 24, jour de saint Matthias, à sept heures et demie du matin, elle mourut.</s>
+<s xml:id="m.j6.a1683.m02.s005" corresp="#o.j6.a1683.m02.s005">Son râle cessa tout à coup sans que celles qui étaient auprès d'elle s'en aperçussent.</s>
+<s xml:id="m.j6.a1683.m02.s006" corresp="#o.j6.a1683.m02.s006">On appela la communauté.</s>
+<s xml:id="m.j6.a1683.m02.s007" corresp="#o.j6.a1683.m02.s007">Mais la plupart la trouvèrent morte, et M. Lhermite ne put pas non plus arriver à temps.</s>
+<s xml:id="m.j6.a1683.m02.s008" corresp="#o.j6.a1683.m02.s008">Il dit les prières d'après la mort.</s></p>
+<p><pb n="193v"/><s xml:id="m.j6.a1683.m02.s009" corresp="#o.j6.a1683.m02.s009">Après none, M. Lhermite donna les sacrements à ma sœur Madeleine Candide, qui ne s'était alitée que depuis le lundi, après la messe qu'elle avait encore entendue à l'église ; au retour, le frisson l'avait prise.</s>
+<s xml:id="m.j6.a1683.m02.s010" corresp="#o.j6.a1683.m02.s010">Elle était déjà si mal ce jour-là que M. Hamon ne crut pas devoir attendre au lendemain pour les lui faire donner, car elle avait une très forte fièvre, avec une grande oppression et un râle.</s></p>
+<p><s xml:id="m.j6.a1683.m02.s011" corresp="#o.j6.a1683.m02.s011">Après vêpres et l'adoration, on fit le convoi de ma sœur Marie de Saint-Ignace, et ensuite on dit les vêpres des morts et un nocturne.</s>
+<s xml:id="m.j6.a1683.m02.s012" corresp="#o.j6.a1683.m02.s012">Et après matines, les deux autres.</s></p>
+<p><s xml:id="m.j6.a1683.m02.s013" corresp="#o.j6.a1683.m02.s013">Le jeudi 25, après tierce, on chanta les laudes des morts et la messe, puis l'enterrement, où M. Lhermite officia seul, sans diacre ni sous-diacre, n'y ayant point alors d'ecclésiastiques céans.</s>
+<s xml:id="m.j6.a1683.m02.s014" corresp="#o.j6.a1683.m02.s014">M. Thiboust assista à l'enterrement avec les deux acolytes, M. Le Brun et M. Montguibert.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

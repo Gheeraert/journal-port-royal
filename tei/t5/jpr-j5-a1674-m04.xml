@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1674.m04">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : avril 1674 (fol. 163v–164v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1674.m04">
+<pb n="163v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f328.item"/>
+<fw type="head" place="top-right">1674. avril</fw>
+<head><s xml:id="o.j5.a1674.m04.s001"><lb n="1"/>Avril.</s></head>
+<p><s xml:id="o.j5.a1674.m04.s002"><lb n="2"/><note place="margin">L'on chanta Matines entieres avec tous les <choice><abbr>R.</abbr><expan>Repons</expan></choice> ces trois jours de feste.</note>Le Dimanche de Quasimodo 1.er du Mois L'on fit l'enclin <supplied reason="reliure">de</supplied> l'Annonciation de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Vierge qui n'avoit <add place="above">point</add> esté fait parce <supplied reason="reliure">qu'il</supplied> estoit arrivé le Samedy Saint.</s></p>
+<p><s xml:id="o.j5.a1674.m04.s003"><lb n="3"/>Le Lundy 2.d du Mois L'on fit l'Annonciation de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Vie<supplied reason="reliure">rge</supplied> qui fut chaumée</s>
+<s xml:id="o.j5.a1674.m04.s004"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert n'ayant pû ven<supplied reason="reliure">ir le</supplied> Lundy de Pasques choisit ce jour cy pour le faire</s>
+<s xml:id="o.j5.a1674.m04.s005">Ils arrivere<supplied reason="reliure">nt a</supplied> deux heures &amp; demie chantant le <choice><abbr>R.</abbr><expan>Repons</expan></choice> <hi rend="underline"><foreign xml:lang="la" rend="underline">Felix namque es</foreign></hi> &amp;c</s>
+<s xml:id="o.j5.a1674.m04.s006">Apres lequel ayant chanté <hi rend="underline"><foreign xml:lang="la" rend="underline">Ave Maria</foreign></hi> le verset &amp; l'oraiso<supplied reason="reliure">n de</supplied> la feste, on chanta None puis <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson presc<supplied reason="reliure">ha et</supplied> en suitte l'on dit Vespres ou <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé officia <add place="above">l'on ayant prié</add>.</s>
+<s xml:id="o.j5.a1674.m04.s007">&amp; <del rend="strikethrough">toute</del> <supplied reason="reliure">la</supplied> Paroisse assista a tout (car il estoit venu dans ce dessein) a<supplied reason="reliure">vec</supplied> edification &amp; sans bruit.</s>
+<s xml:id="o.j5.a1674.m04.s008"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé ayant achevé <supplied reason="reliure">l'oraison</supplied> d'apres <hi rend="underline"><foreign xml:lang="la" rend="underline">Regina</foreign></hi>, commença les Litanies de la Vierge avec <supplied reason="reliure">{M.r|Monsieur} de</supplied> Tillemont pour s'en retourner,</s>
+<s xml:id="o.j5.a1674.m04.s009">Aussy tost qu'ils furent p<supplied reason="reliure">artis</supplied> les Chantres commencerent <hi rend="underline"><foreign xml:lang="la" rend="underline">Pange lingua</foreign></hi> pour l'Adoratio<supplied reason="reliure">n du</supplied> <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement</s>
+<s xml:id="o.j5.a1674.m04.s010">Il estoit alors plus de cinq heures qui avoi<supplied reason="reliure">ent</supplied> sonné a la fin de Vespres</s></p>
+<p><s xml:id="o.j5.a1674.m04.s011"><lb n="4"/><note place="margin">L'on chanta Matines et tous les <choice><abbr>R.</abbr><expan>Repons</expan></choice> ces trois jours de feste</note>Le Mardy 3.e Nous fismes feste chaumée de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benois<supplied reason="reliure">t qui</supplied> avoit aussy esté remis</s>
+<s xml:id="o.j5.a1674.m04.s012">&amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de Magny presc<supplied reason="reliure">ha</supplied> dans la petite Chapelle de la Vierge</s></p>
+<p><s xml:id="o.j5.a1674.m04.s013"><lb n="5"/>Le Jeudy 5.e Nous fismes l'office de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Joachim &amp; p<gap reason="illisible"/> du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld ayant resolu le doute q<supplied reason="reliure">ui</supplied> estoit de ce qui se devoit faire</s></p>
+<p><s xml:id="o.j5.a1674.m04.s014"><lb n="6"/>Le mesme jour apres l'Adoration on chanta Vespres &amp; les tr<supplied reason="reliure">ois</supplied> <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Fonpertuis qui e<supplied reason="reliure">st</supplied> mort depuis peu, &amp; <choice><abbr>M.e</abbr><expan>Madame</expan></choice> sa femme qui estoit venue icy p<supplied reason="reliure">resque</supplied> aussy tost avoit demandé qu'on luy fit un service</s>
+<pb n="164r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f329.item"/><fw type="head" place="top-right">1674 Avril</fw><fw type="folio" place="top-right">164</fw></p>
+<p><s xml:id="o.j5.a1674.m04.s015"><lb n="1"/><note place="margin"><supplied reason="reliure">Servi</supplied>ce de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Fon<supplied reason="reliure">pertui</supplied>s.</note>Le Vendredy 6.e Apres Tierces Laudes &amp; la Messe puis le <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi>.</s></p>
+<p><s xml:id="o.j5.a1674.m04.s016"><lb n="2"/>Le Samedy 7.e Nous fismes l'office de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Joseph qui avoit esté fait dans le Diocese le Mardy precedent, ou nous avions esté obligées de faire la feste de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist a cause que ce jour avoit esté pris pour cela dans tout son ordre</s></p>
+<p><s xml:id="o.j5.a1674.m04.s017"><lb n="3"/>Le mesme Jour Vendredy Nostre Mere avertit au Chapitre que l'on prendroit dans huit jours les voix pour <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Marie Anne &amp; <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Marie Françoise.</s>
+<s xml:id="o.j5.a1674.m04.s018">Et en suitte elle dit qu'elle avoit pensé de retrancher le Voeu de <choice><abbr>S.</abbr><expan>Saint</expan></choice> <del rend="strikethrough">Be</del>Joseph qu'il y avoit tant d'années que l'on faisoit pour nous mettre sous sa protection dans tous les besoins que la Maison en avoit eus pendant ce temps,</s>
+<s xml:id="o.j5.a1674.m04.s019">Que les choses estant a present restablies &amp; y ayant 4 ans que nous le faisions pour action de graces, elle croyoit que l'on pouvoit <del rend="strikethrough">a present</del> le suprimer, la Communauté estant deja chargée de beaucoup de suffrages apres tous les offices</s>
+<s xml:id="o.j5.a1674.m04.s020">Ce qui n'empescheroit pas que l'on ne fit tous les Mois la Procession accoutumée, Mais que nous ne serions plus obligées a faire dire la Messe a cette intention, et que l'on ne diroit plus non plus son Antienne a moins que quelqu'une n'en eut la devotion en son particulier</s></p>
+<p><s xml:id="o.j5.a1674.m04.s021"><lb n="4"/>Le Lundy 9.e Apres Vespres on dit Vespres &amp; les trois <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans chanter pour la Servante de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Champagne qui nous a laissé en mourant la somme de 800 <choice><abbr>lt</abbr><expan>livres</expan></choice></s></p>
+<p><s xml:id="o.j5.a1674.m04.s022"><lb n="5"/><note place="margin"><supplied reason="reliure">Servi</supplied>ce pour la Servante <supplied reason="reliure">de M.</supplied>r Champaigne.</note>Le Mardy 10.e Apres Tierces on chanta pour elle Laudes &amp; la Messe puis le <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi></s></p>
+<p><s xml:id="o.j5.a1674.m04.s023"><lb n="6"/>Le Vendredy 13.e On prit les voix pour <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Marie Anne</s></p>
+<p><s xml:id="o.j5.a1674.m04.s024"><lb n="7"/>Le Lundy 16.e On les prit pour <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Marie Françoise.</s></p>
+<p><s xml:id="o.j5.a1674.m04.s025"><lb n="8"/>Le Mardy 17.e Nostre Mere leur dit leur reception a toutes deux
+<pb n="164v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f330.item"/><fw type="head" place="top-right">1674. Avril</fw><lb n="1"/>au Chapitre</s></p>
+<p><s xml:id="o.j5.a1674.m04.s026"><lb n="2"/><note place="margin">Bout de l'an de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> Saureux</note>Le Vendredy 20.e Apres Vespres on chanta Vespres et u<supplied reason="reliure">n Nocturne</supplied> des Morts sans les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour le bout de l'an de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> Saure<supplied reason="reliure">ux</supplied> morte le Jeudy Saint de l'année passée</s></p>
+<p><s xml:id="o.j5.a1674.m04.s027"><lb n="3"/>Le Samedy 21.e Apres Tierces Laudes, la Messe, et le L<supplied reason="reliure">ibera</supplied></s></p>
+<p><s xml:id="o.j5.a1674.m04.s028"><lb n="4"/>Le Vendredy 27.e Nostre Mere proposa pour la Profess<supplied reason="reliure">ion</supplied> Mes <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> Brigide et Albine.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1674.m04">
+<pb n="163v"/>
+<head><s xml:id="m.j5.a1674.m04.s001" corresp="#o.j5.a1674.m04.s001">Avril</s></head>
+<p><s xml:id="m.j5.a1674.m04.s002" corresp="#o.j5.a1674.m04.s002">[Note marginale : On chanta Matines entières avec tous les répons ces trois jours de fête.] Le dimanche de Quasimodo, 1er du mois, on fit l'inclination de l'Annonciation de la Sainte Vierge, qui n'avait pas été faite parce que la fête était tombée le Samedi saint.</s></p>
+<p><s xml:id="m.j5.a1674.m04.s003" corresp="#o.j5.a1674.m04.s003">Le lundi 2 du mois, on fit l'Annonciation de la Sainte Vierge, qui fut chômée.</s>
+<s xml:id="m.j5.a1674.m04.s004" corresp="#o.j5.a1674.m04.s004">M. le curé de Saint-Lambert, n'ayant pu venir le lundi de Pâques, choisit ce jour-ci pour le faire.</s>
+<s xml:id="m.j5.a1674.m04.s005" corresp="#o.j5.a1674.m04.s005">Ils arrivèrent à deux heures et demie en chantant le répons Felix namque es, etc.</s>
+<s xml:id="m.j5.a1674.m04.s006" corresp="#o.j5.a1674.m04.s006">Après quoi, ayant chanté l'Ave Maria, le verset et l'oraison de la fête, on chanta None ; puis M. de Boisbuisson prêcha, et ensuite on dit Vêpres, où M. le curé officia, l'en ayant prié.</s>
+<s xml:id="m.j5.a1674.m04.s007" corresp="#o.j5.a1674.m04.s007">Et la paroisse assista à tout (car il était venu dans ce dessein) avec édification et sans bruit.</s>
+<s xml:id="m.j5.a1674.m04.s008" corresp="#o.j5.a1674.m04.s008">M. le curé, ayant achevé l'oraison d'après le Regina, commença les litanies de la Vierge avec M. de Tillemont pour s'en retourner.</s>
+<s xml:id="m.j5.a1674.m04.s009" corresp="#o.j5.a1674.m04.s009">Aussitôt qu'ils furent partis, les chantres commencèrent le Pange lingua pour l'adoration du Saint-Sacrement.</s>
+<s xml:id="m.j5.a1674.m04.s010" corresp="#o.j5.a1674.m04.s010">Il était alors plus de cinq heures, qui avaient sonné à la fin de Vêpres.</s></p>
+<p><s xml:id="m.j5.a1674.m04.s011" corresp="#o.j5.a1674.m04.s011">[Note marginale : On chanta Matines et tous les répons ces trois jours de fête.] Le mardi 3, nous fîmes la fête chômée de saint Benoît, qui avait aussi été remise.</s>
+<s xml:id="m.j5.a1674.m04.s012" corresp="#o.j5.a1674.m04.s012">Et M. le curé de Magny prêcha dans la petite chapelle de la Vierge.</s></p>
+<p><s xml:id="m.j5.a1674.m04.s013" corresp="#o.j5.a1674.m04.s013">Le jeudi 5, nous fîmes l'office de saint Joachim et […] du Saint-Sacrement, M. Arnauld ayant résolu le doute qu'on avait sur ce qui se devait faire.</s></p>
+<p><s xml:id="m.j5.a1674.m04.s014" corresp="#o.j5.a1674.m04.s014">Le même jour, après l'Adoration, on chanta les Vêpres et les trois nocturnes des morts, sans les répons, pour M. de Fonpertuis, mort depuis peu, Mme sa femme, venue ici presque aussitôt, ayant demandé qu'on lui fît un service.</s>
+<pb n="164r"/></p>
+<p><s xml:id="m.j5.a1674.m04.s015" corresp="#o.j5.a1674.m04.s015">[Note marginale : Service de M. de Fonpertuis.] Le vendredi 6, après Tierce, Laudes et la messe, puis le Libera.</s></p>
+<p><s xml:id="m.j5.a1674.m04.s016" corresp="#o.j5.a1674.m04.s016">Le samedi 7, nous fîmes l'office de saint Joseph, qui avait été fait dans le diocèse le mardi précédent, jour où nous avions été obligées de faire la fête de saint Benoît, parce que ce jour avait été choisi pour cela dans tout son ordre.</s></p>
+<p><s xml:id="m.j5.a1674.m04.s017" corresp="#o.j5.a1674.m04.s017">Le même jour, vendredi, notre Mère avertit au chapitre qu'on prendrait dans huit jours les voix pour ma sœur Marie-Anne et ma sœur Marie-Françoise.</s>
+<s xml:id="m.j5.a1674.m04.s018" corresp="#o.j5.a1674.m04.s018">Ensuite elle dit qu'elle avait pensé à retrancher le vœu de saint Joseph, que l'on faisait depuis tant d'années pour nous mettre sous sa protection dans tous les besoins que la maison avait eus pendant ce temps.</s>
+<s xml:id="m.j5.a1674.m04.s019" corresp="#o.j5.a1674.m04.s019">Que, les choses étant à présent rétablies, et y ayant quatre ans que nous le faisions en action de grâces, elle croyait qu'on pouvait le supprimer, la communauté étant déjà chargée de beaucoup de suffrages après tous les offices.</s>
+<s xml:id="m.j5.a1674.m04.s020" corresp="#o.j5.a1674.m04.s020">Ce qui n'empêcherait pas qu'on fît tous les mois la procession accoutumée, mais nous ne serions plus obligées de faire dire la messe à cette intention, et l'on ne dirait plus non plus son antienne, à moins que quelqu'une n'en eût la dévotion en particulier.</s></p>
+<p><s xml:id="m.j5.a1674.m04.s021" corresp="#o.j5.a1674.m04.s021">Le lundi 9, après Vêpres, on dit sans chant les Vêpres et les trois nocturnes des morts pour la servante de M. Champaigne, qui nous a laissé en mourant la somme de 800 livres.</s></p>
+<p><s xml:id="m.j5.a1674.m04.s022" corresp="#o.j5.a1674.m04.s022">[Note marginale : Service pour la servante de M. Champaigne.] Le mardi 10, après Tierce, on chanta pour elle Laudes et la messe, puis le Libera.</s></p>
+<p><s xml:id="m.j5.a1674.m04.s023" corresp="#o.j5.a1674.m04.s023">Le vendredi 13, on prit les voix pour ma sœur Marie-Anne.</s></p>
+<p><s xml:id="m.j5.a1674.m04.s024" corresp="#o.j5.a1674.m04.s024">Le lundi 16, on les prit pour ma sœur Marie-Françoise.</s></p>
+<p><pb n="164v"/><s xml:id="m.j5.a1674.m04.s025" corresp="#o.j5.a1674.m04.s025">Le mardi 17, notre Mère leur annonça au chapitre leur réception à toutes deux.</s></p>
+<p><s xml:id="m.j5.a1674.m04.s026" corresp="#o.j5.a1674.m04.s026">[Note marginale : Bout de l'an de Mme Saureux.] Le vendredi 20, après Vêpres, on chanta les Vêpres et un nocturne des morts, sans les répons, pour le bout de l'an de Mme Saureux, morte le Jeudi saint de l'année passée.</s></p>
+<p><s xml:id="m.j5.a1674.m04.s027" corresp="#o.j5.a1674.m04.s027">Le samedi 21, après Tierce, Laudes, la messe et le Libera.</s></p>
+<p><s xml:id="m.j5.a1674.m04.s028" corresp="#o.j5.a1674.m04.s028">Le vendredi 27, notre Mère proposa pour la profession mes sœurs Brigide et Albine.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

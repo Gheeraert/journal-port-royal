@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1687.m08">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : août 1687 : enterrement des entrailles du petit comte d'Hénin ; Saint-Bernard (fol. 270v–271r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1687.m08">
+<pb n="270v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f584.item"/>
+<head><s xml:id="o.j6.a1687.m08.s001"><lb n="1"/>Aoust</s></head>
+<p><s xml:id="o.j6.a1687.m08.s002"><lb n="2"/>Le Lundy 18.e On enterra les entrailles du petit Comte d'Henin <choice><abbr>2.d</abbr><expan>second</expan></choice> fils de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Bournonuille qu'elle auoit apportées elle même le Samedy precedent dans vne boëtte de plomb.</s>
+<s xml:id="o.j6.a1687.m08.s003">La ceremonie se fit par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange qui étoit arriué la veille &amp; venoit de dire la Messe</s>
+<s xml:id="o.j6.a1687.m08.s004"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite seule y assista.</s>
+<s xml:id="o.j6.a1687.m08.s005"><del rend="strikethrough">Il fut</del> <add place="above">Elles furent</add> tout du long de la
+<pb n="271r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f585.item"/><fw type="head" place="top-right">1687 Aoust</fw><fw type="folio" place="top-right">271</fw><lb n="1"/>Messe exposées dans le Choeur sur vne petite credence.</s>
+<s xml:id="o.j6.a1687.m08.s006">On prit pour ce sujet la petite table qui sert au Reliques,</s>
+<s xml:id="o.j6.a1687.m08.s007">On mit dessus le taffetas rouge que l'on a accoutumé de mettre quand on les expose et sur ce taffetas vne grande tauayolle sur quoy étoit la boite <del rend="strikethrough">dans le milieu de la table</del></s>
+<s xml:id="o.j6.a1687.m08.s008">Sur la boite on mit encore vn taffetas rouge couuert d'vne seconde tauayole pas si grande que celle de dessus</s>
+<s xml:id="o.j6.a1687.m08.s009">A l'entour de cette table étoit les six grands chandeliers a terre.</s>
+<s xml:id="o.j6.a1687.m08.s010">Il n'y en auoit point d'autres sur la table.</s></p>
+<p><s xml:id="o.j6.a1687.m08.s011"><lb n="2"/>L'enterrement se commença comme il est marqué <choice><abbr>ds</abbr><expan>dans</expan></choice> les liures d'Eglise pour les Enfans.</s>
+<s xml:id="o.j6.a1687.m08.s012">Le celebrant dit d'abord <foreign xml:lang="la" rend="underline">Sit nomen Domini</foreign>,</s>
+<s xml:id="o.j6.a1687.m08.s013">Le Chantre <foreign xml:lang="la" rend="underline">Laudate pueri</foreign> <add place="above">le celebrant</add> le verset &amp; l'oraison marquée, puis le <choice><abbr>Ps.</abbr><expan>Pseaume</expan></choice> <foreign xml:lang="la" rend="underline">Domine Dominus noster</foreign> pendant que l'on enterra les entrailles et que l'on les couurit &amp; puis l'on dit encore vne Oraison marquée dans les liures</s></p>
+<p><s xml:id="o.j6.a1687.m08.s014"><lb n="3"/>Le Mecredy 20.e Jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Bernard <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange officia <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Santeuil soudiacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson Diacre</s>
+<s xml:id="o.j6.a1687.m08.s015"><choice><abbr>Mons.r</abbr><expan>Monsieur</expan></choice> Bourdon aussi de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Victor <del rend="strikethrough">a</del> precha</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1687.m08">
+<pb n="270v"/>
+<head><s xml:id="m.j6.a1687.m08.s001" corresp="#o.j6.a1687.m08.s001">Août.</s></head>
+<p><s xml:id="m.j6.a1687.m08.s002" corresp="#o.j6.a1687.m08.s002">Le lundi 18, on enterra les entrailles du petit comte d'Hénin, second fils de Mme de Bournonville, qu'elle avait apportées elle-même le samedi précédent dans une boîte de plomb.</s>
+<s xml:id="m.j6.a1687.m08.s003" corresp="#o.j6.a1687.m08.s003">La cérémonie se fit par M. de La Grange, qui était arrivé la veille et venait de dire la messe.</s>
+<s xml:id="m.j6.a1687.m08.s004" corresp="#o.j6.a1687.m08.s004">M. L'Hermite seul y assista.</s>
+<pb n="271r"/><s xml:id="m.j6.a1687.m08.s005" corresp="#o.j6.a1687.m08.s005">Elles furent exposées dans le chœur sur une petite crédence pendant toute la messe.</s>
+<s xml:id="m.j6.a1687.m08.s006" corresp="#o.j6.a1687.m08.s006">On prit pour cela la petite table qui sert aux reliques.</s>
+<s xml:id="m.j6.a1687.m08.s007" corresp="#o.j6.a1687.m08.s007">On mit dessus le taffetas rouge qu'on a coutume de mettre quand on les expose, et sur ce taffetas une grande touaille, sur laquelle était la boîte.</s>
+<s xml:id="m.j6.a1687.m08.s008" corresp="#o.j6.a1687.m08.s008">Sur la boîte, on mit encore un taffetas rouge couvert d'une seconde touaille, pas si grande que la première.</s>
+<s xml:id="m.j6.a1687.m08.s009" corresp="#o.j6.a1687.m08.s009">Autour de cette table étaient les six grands chandeliers, à terre.</s>
+<s xml:id="m.j6.a1687.m08.s010" corresp="#o.j6.a1687.m08.s010">Il n'y en avait point d'autres sur la table.</s></p>
+<p><s xml:id="m.j6.a1687.m08.s011" corresp="#o.j6.a1687.m08.s011">L'enterrement commença comme il est marqué dans les livres d'Église pour les enfants.</s>
+<s xml:id="m.j6.a1687.m08.s012" corresp="#o.j6.a1687.m08.s012">Le célébrant dit d'abord Sit nomen Domini.</s>
+<s xml:id="m.j6.a1687.m08.s013" corresp="#o.j6.a1687.m08.s013">Le chantre, Laudate pueri ; le célébrant, le verset et l'oraison marquée, puis le psaume Domine Dominus noster, pendant qu'on enterrait les entrailles et qu'on les couvrait, puis on dit encore une oraison marquée dans les livres.</s></p>
+<p><s xml:id="m.j6.a1687.m08.s014" corresp="#o.j6.a1687.m08.s014">Le mercredi 20, jour de saint Bernard, M. de La Grange officia, M. de Santeul sous-diacre et M. Sanson diacre.</s>
+<s xml:id="m.j6.a1687.m08.s015" corresp="#o.j6.a1687.m08.s015">M. Bourdon, lui aussi de Saint-Victor, prêcha.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1685.m12">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : décembre 1685 : bout de l'an de M. Thomas ; Noël ; les sacrements à la sœur Euphrosine (fol. 243r–243r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1685.m12">
+<pb n="243r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f529.item"/>
+<head><s xml:id="o.j6.a1685.m12.s001"><lb n="1"/>Decembre</s></head>
+<p><s xml:id="o.j6.a1685.m12.s002"><lb n="2"/>Le Dimanche 16. Apres <unclear>Rorate</unclear> l'on dit Vespres &amp; vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts <add place="above">tout chanté</add> pour le bout de l'an de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thomas</s>
+<s xml:id="o.j6.a1685.m12.s003"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> ses Enfans étant venus icy pour cela le Samedy</s></p>
+<p><s xml:id="o.j6.a1685.m12.s004"><lb n="3"/>Le Lundy 17. Apres tierces Laudes la Messe <foreign xml:lang="la" rend="underline">Libera</foreign></s>
+<s xml:id="o.j6.a1685.m12.s005">La representation auec les 4. chandeliers</s>
+<s xml:id="o.j6.a1685.m12.s006"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Thomas entrerent auec les prestres</s></p>
+<p><s xml:id="o.j6.a1685.m12.s007"><lb n="4"/>Le Mardy 25.e jour de Noel <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange chanta toutes les trois Messes <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bocquilot Diacre &amp; l'Abbé Nolet Sousdiacre excepté a la Messe du point du jour que ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson.</s>
+<s xml:id="o.j6.a1685.m12.s008">Les officians entrerent pour communier a l'Infirmerie pendant Laudes <choice><abbr>M.es S.rs</abbr><expan>Mes Soeurs</expan></choice> Euphrosine Jsabelle Geneuieue <add place="above">de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Michel</add> &amp; Tarsile.</s>
+<s xml:id="o.j6.a1685.m12.s009">Il n'y auoit que celle cy de couchée les deux autres étoient assises.</s></p>
+<p><s xml:id="o.j6.a1685.m12.s010"><lb n="5"/>Le Jeudy 27. Jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jean Apres Vespres <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace donna les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Euphrosine qui étoit hydropique il y auoit deux ans,</s>
+<s xml:id="o.j6.a1685.m12.s011">&amp; empiroit fort depuis la toussaints qu'elle ne pouuoit plus se tenir couchée</s>
+<s xml:id="o.j6.a1685.m12.s012">Il y auoit pris ce jour a onze heures de nuit vn grand frisson suiui de fieure qui firent craindre a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon que quelque accident semblable ne l'emporta en peu de temps.</s>
+<s xml:id="o.j6.a1685.m12.s013">Elle les receut assise dans sa chaise ne pouuant a cause de son etouffement se tenir au lit</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1685.m12">
+<pb n="243r"/>
+<head><s xml:id="m.j6.a1685.m12.s001" corresp="#o.j6.a1685.m12.s001">Décembre.</s></head>
+<p><s xml:id="m.j6.a1685.m12.s002" corresp="#o.j6.a1685.m12.s002">Le dimanche 16, après le Rorate [?], on dit, tout chanté, les vêpres et un nocturne des morts pour le bout de l'an de M. Thomas.</s>
+<s xml:id="m.j6.a1685.m12.s003" corresp="#o.j6.a1685.m12.s003">Messieurs ses enfants étaient venus ici pour cela le samedi.</s></p>
+<p><s xml:id="m.j6.a1685.m12.s004" corresp="#o.j6.a1685.m12.s004">Le lundi 17, après tierce, laudes, la messe, le Libera.</s>
+<s xml:id="m.j6.a1685.m12.s005" corresp="#o.j6.a1685.m12.s005">La représentation avec les quatre chandeliers.</s>
+<s xml:id="m.j6.a1685.m12.s006" corresp="#o.j6.a1685.m12.s006">MM. Thomas entrèrent avec les prêtres.</s></p>
+<p><s xml:id="m.j6.a1685.m12.s007" corresp="#o.j6.a1685.m12.s007">Le mardi 25, jour de Noël, M. de La Grange chanta les trois messes, M. Bocquillot diacre et l'abbé Nolet sous-diacre, excepté à la messe de l'aurore, où ce fut M. Sanson.</s>
+<s xml:id="m.j6.a1685.m12.s008" corresp="#o.j6.a1685.m12.s008">Les officiants entrèrent pour communier à l'infirmerie, pendant laudes, mes sœurs Euphrosine, Isabelle-Geneviève de Saint-Michel et Tarsile.</s>
+<s xml:id="m.j6.a1685.m12.s009" corresp="#o.j6.a1685.m12.s009">Il n'y avait que cette dernière de couchée ; les deux autres étaient assises.</s></p>
+<p><s xml:id="m.j6.a1685.m12.s010" corresp="#o.j6.a1685.m12.s010">Le jeudi 27, jour de saint Jean, après vêpres, M. Eustace donna les sacrements à ma sœur Euphrosine, qui était hydropique depuis deux ans.</s>
+<s xml:id="m.j6.a1685.m12.s011" corresp="#o.j6.a1685.m12.s011">Et son état empirait fort depuis la Toussaint, si bien qu'elle ne pouvait plus se tenir couchée.</s>
+<s xml:id="m.j6.a1685.m12.s012" corresp="#o.j6.a1685.m12.s012">Il lui avait pris ce jour-là, à onze heures de nuit, un grand frisson suivi de fièvre, qui fit craindre à M. Hamon que quelque accident semblable ne l'emportât en peu de temps.</s>
+<s xml:id="m.j6.a1685.m12.s013" corresp="#o.j6.a1685.m12.s013">Elle les reçut assise dans sa chaise, ne pouvant, à cause de son étouffement, se tenir au lit.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

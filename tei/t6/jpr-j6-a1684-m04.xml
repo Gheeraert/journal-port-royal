@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1684.m04">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : avril 1684 : mort de sœur Eustoquie ; maladie de M. Grenet et recherche d'un nouveau supérieur ; obit de M. Le Roy, abbé de Haute-Fontaine (fol. 222v–223v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1684.m04">
+<pb n="222v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f488.item"/>
+<p><s xml:id="o.j6.a1684.m04.s001"><lb n="1"/>Le Mardy de Pasques 4.e du Mois, Il prit vn grand rhume a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Grenet,</s>
+<s xml:id="o.j6.a1684.m04.s002">&amp; le lendemain Mecredy la fieure auec <choice><abbr>q.q.s</abbr><expan>quelques</expan></choice> accidens fascheux que ses grandes toux augmentoient beaucoup &amp; qui l'vn &amp; l'autre le rendirent si mal que la nuit du Jeudy au Vendredy on luy donna le Viatique.</s>
+<s xml:id="o.j6.a1684.m04.s003">On pensa aussi tôt a se pouruoir d'vn Superieur,</s>
+<s xml:id="o.j6.a1684.m04.s004">Et apres auoir bien deliberé <add place="margin">qui on pourroit demander on jetta les yeux sur trois <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <add place="above">l'Abbé</add> Lameth <choice><abbr>q.</abbr><expan>que</expan></choice> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Grenet luy même auoit indiqué <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <unclear>Charsebras</unclear> &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Louis</add></s></p>
+<p><s xml:id="o.j6.a1684.m04.s005"><lb n="2"/><note place="margin"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Duc de Roannez voulut bien se charger <del rend="strikethrough">luy même</del> de les proposer <add place="above">a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice></add> de la part de <choice><abbr>N.M.</abbr><expan>Nostre Mere</expan></choice></note></s></p>
+<p><s xml:id="o.j6.a1684.m04.s006"><lb n="3"/><note place="margin">Et <del rend="strikethrough">il fut trouuer pour ce sujet <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> qui</del> <add place="above"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice></add> refusa le <choice><abbr>1.er</abbr><expan>premier</expan></choice> parce qu'il est parent de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le <choice><abbr>Card.</abbr><expan>Cardinal</expan></choice> de Rets &amp; qu'il s'étoit melé de <choice><abbr>q.q.</abbr><expan>quelque</expan></choice> affaire qui le luy rendoit suspect.</note></s></p>
+<p><s xml:id="o.j6.a1684.m04.s007"><lb n="4"/><note place="margin">Le <choice><abbr>2.d</abbr><expan>second</expan></choice> parce qu'il auoit <del rend="strikethrough">eu part aux affaires de</del> <add place="above">serui</add> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le <choice><abbr>Card.</abbr><expan>Cardinal</expan></choice> de Rets</note></s></p>
+<p><s xml:id="o.j6.a1684.m04.s008"><lb n="5"/><note place="margin">&amp; le 3.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <supplied reason="reliure">de {S.|Saint} Louis</supplied> parce qu'il l'auoit trompé a l'occasion de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Moine dont il luy auoit repondu.</note></s></p>
+<p><s xml:id="o.j6.a1684.m04.s009"><lb n="6"/><note place="margin">Cette reponce obligea a prendre d'autres mesures</note></s></p>
+<p><s xml:id="o.j6.a1684.m04.s010"><lb n="7"/><note place="margin">&amp; apres y auoir bien pensé l'on creut <choice><abbr>q.</abbr><expan>que</expan></choice> le mieux seroit de <del rend="strikethrough">dire</del> <add place="above">temoigner</add> a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> que puis qu'il n'agreoit pas les personnes qui luy auoient esté proposées <del rend="strikethrough"><gap reason="illisible"/></del> nous luy demandions qu'il nous fit la grace de vouloir estre luy même nostre Superieur immediat a qui nous aurions recours dans nos besoins.</note></s></p>
+<p><s xml:id="o.j6.a1684.m04.s011"><lb n="8"/><note place="margin">Depuis <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Roannez retourna vne <choice><abbr>2.de</abbr><expan>seconde</expan></choice> fois faire cette proposition a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> qui temoigna en estre fort obligé</note></s></p>
+<p><s xml:id="o.j6.a1684.m04.s012"><lb n="9"/><note place="margin">&amp; repondit que <del rend="strikethrough">la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> luy</del> parlant de la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> elles me font trop d'honneur,</note></s></p>
+<p><s xml:id="o.j6.a1684.m04.s013"><lb n="10"/><note place="margin">Mais laissons mourir le bonhomme,</note></s></p>
+<p><s xml:id="o.j6.a1684.m04.s014"><lb n="11"/><note place="margin">Et puis elles auiseront qui elles voudront demander.</note></s>
+<pb n="223r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f489.item"/><fw type="head" place="top-right">1684.</fw><fw type="folio" place="top-right">223</fw></p>
+<head><s xml:id="o.j6.a1684.m04.s015"><lb n="1"/>Auril</s></head>
+<p><s xml:id="o.j6.a1684.m04.s016"><lb n="2"/>Le Samedy saint <choice><abbr>1.er</abbr><expan>premier</expan></choice> Jour du Mois Vers six heures du Matin <choice><abbr>Ma S.r</abbr><expan>ma Soeur</expan></choice> Eustoquie tourna tout d'vn coup a la mort,</s>
+<s xml:id="o.j6.a1684.m04.s017">Elle auoit été fort mal toute la nuit, quoy qu'elle ne laissa pas de parler encore <del rend="strikethrough">fort facilement</del> <add place="above">beaucoup</add></s>
+<s xml:id="o.j6.a1684.m04.s018">&amp; elle l'auoit fait encore pendant Matines &amp; depuis Matines que la <choice><abbr>M. P.</abbr><expan>Mere Prieure</expan></choice> l'auoit été voir</s>
+<s xml:id="o.j6.a1684.m04.s019">A 5. heures &amp; demie enuiron elle perdit entierement la parole,</s>
+<s xml:id="o.j6.a1684.m04.s020">On appella aussitôt la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> &amp; l'on disposa promptement toutes choses pour luy donner l'extreme Onction qu'elle receut par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Treuué sans qu'elle temoignast aucune connoissance,</s>
+<s xml:id="o.j6.a1684.m04.s021"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Brun y assista,</s>
+<s xml:id="o.j6.a1684.m04.s022">Entre sept &amp; huit elle mourut <del rend="strikethrough"><gap reason="illisible"/></del> <add place="above">assise</add> <del rend="strikethrough"><gap reason="illisible"/></del> dans sa chaise ou elle auoit accoutumé de passer <del rend="strikethrough">toujours</del> le jour &amp; vne partie des nuits.</s></p>
+<p><s xml:id="o.j6.a1684.m04.s023"><lb n="3"/>Tout le seruice de ce jour fut fait par les mêmes personnes que celuy de la veille</s></p>
+<p><s xml:id="o.j6.a1684.m04.s024"><lb n="4"/>A 5. heures et demie du soir on sonna <del rend="strikethrough">son</del> <add place="above">le</add> glais de <choice><abbr>Ma S.r</abbr><expan>ma Soeur</expan></choice> <add place="above">Eustoquie</add>.</s>
+<s xml:id="o.j6.a1684.m04.s025">A 6. heures trois quarts Complies puis le Conuoy &amp; l'enterrement tout de suite.</s>
+<s xml:id="o.j6.a1684.m04.s026">On remit son seruice apres l'octaue</s>
+<s xml:id="o.j6.a1684.m04.s027">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Treuué qui l'enterra,</s>
+<s xml:id="o.j6.a1684.m04.s028"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Noir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Priual &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Brun y assisterent.</s></p>
+<p><s xml:id="o.j6.a1684.m04.s029"><lb n="5"/>Le Lundy de Pasques 3.e du Mois La Paroisse de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert vint selon sa coutume <add place="above">Il estoit 2 heures &amp; <unclear>vn quart</unclear></add> proche de Vespres.</s>
+<s xml:id="o.j6.a1684.m04.s030">Ils chantoient les <choice><abbr>R.</abbr><expan>Repons</expan></choice> <foreign xml:lang="la" rend="underline">Vnus panis</foreign> &amp;c &amp; s'en retournerent disant les Litanies</s></p>
+<p><s xml:id="o.j6.a1684.m04.s031"><lb n="6"/>Le Lundy <add place="above">de Quasimodo</add> 10. Apres Vespres on chanta Vespres &amp; <add place="above">les</add> trois <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts <add place="above">auec les <choice><abbr>R.</abbr><expan>Repons</expan></choice></add> pour <choice><abbr>Ma S.r</abbr><expan>ma Soeur</expan></choice> Eustoquie</s></p>
+<p><s xml:id="o.j6.a1684.m04.s032"><lb n="7"/>Le Mardy 11.e Laudes apres tierces &amp; la Messe en suite.</s></p>
+<p><s xml:id="o.j6.a1684.m04.s033"><lb n="8"/><del rend="strikethrough">Dans ce temps la l'on apprit la maladie de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist c'est a dire dans la semaine de Pasques</del></s>
+<pb n="223v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f490.item"/><fw type="head" place="top-right">1684 May</fw></p>
+<p><s xml:id="o.j6.a1684.m04.s034"><lb n="1"/>Le Vendredy 14.e Apres vespres on dit Vespres &amp; les 3. <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans <del rend="strikethrough">les <choice><abbr>R.</abbr><expan>Repons</expan></choice></del> chanter pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Roy Abbé de Hautefontaine.</s>
+<s xml:id="o.j6.a1684.m04.s035">Il étoit mort le Dimanche de la Passion 19.e de Mars &amp; n'auoit été malade que depuis le Vendredy precedent 17.e</s></p>
+<p><s xml:id="o.j6.a1684.m04.s036"><lb n="2"/>Le Samedy 15.e Apres tierces l'on chanta Laudes la Messe &amp; le <foreign xml:lang="la" rend="underline">Libera</foreign> en suite.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1684.m04">
+<pb n="222v"/>
+<p><s xml:id="m.j6.a1684.m04.s001" corresp="#o.j6.a1684.m04.s001">Le mardi de Pâques, 4 du mois, M. Grenet prit un grand rhume.</s>
+<s xml:id="m.j6.a1684.m04.s002" corresp="#o.j6.a1684.m04.s002">Et le lendemain mercredi, la fièvre, avec quelques accidents fâcheux que ses grandes toux augmentaient beaucoup ; l'un et l'autre le rendirent si mal que, dans la nuit du jeudi au vendredi, on lui donna le viatique.</s>
+<s xml:id="m.j6.a1684.m04.s003" corresp="#o.j6.a1684.m04.s003">On pensa aussitôt à se pourvoir d'un supérieur.</s>
+<s xml:id="m.j6.a1684.m04.s004" corresp="#o.j6.a1684.m04.s004">Et après avoir bien délibéré sur qui l'on pourrait demander, on jeta les yeux sur trois personnes : M. l'abbé de Lameth, que M. Grenet lui-même avait indiqué, M. Charsebras [?] et M. de Saint-Louis.</s></p>
+<p><s xml:id="m.j6.a1684.m04.s005" corresp="#o.j6.a1684.m04.s005">[En marge : M. le duc de Roannez voulut bien se charger de les proposer à M. l'Archevêque de la part de notre Mère.]</s></p>
+<p><s xml:id="m.j6.a1684.m04.s006" corresp="#o.j6.a1684.m04.s006">[En marge : Et M. l'Archevêque refusa le premier parce qu'il est parent de M. le cardinal de Retz et qu'il s'était mêlé de quelque affaire qui le lui rendait suspect.]</s></p>
+<p><s xml:id="m.j6.a1684.m04.s007" corresp="#o.j6.a1684.m04.s007">[En marge : Le deuxième, parce qu'il avait servi M. le cardinal de Retz.]</s></p>
+<p><s xml:id="m.j6.a1684.m04.s008" corresp="#o.j6.a1684.m04.s008">[En marge : Et le troisième, M. de Saint-Louis, parce qu'il l'avait trompé à l'occasion de M. Le Moine, dont il lui avait répondu.]</s></p>
+<p><s xml:id="m.j6.a1684.m04.s009" corresp="#o.j6.a1684.m04.s009">[En marge : Cette réponse obligea à prendre d'autres mesures.]</s></p>
+<p><s xml:id="m.j6.a1684.m04.s010" corresp="#o.j6.a1684.m04.s010">[En marge : Et après y avoir bien pensé, on crut que le mieux serait de témoigner à M. l'Archevêque que, puisqu'il n'agréait pas les personnes qui lui avaient été proposées, nous lui demandions de nous faire la grâce de vouloir être lui-même notre supérieur immédiat, à qui nous aurions recours dans nos besoins.]</s></p>
+<p><s xml:id="m.j6.a1684.m04.s011" corresp="#o.j6.a1684.m04.s011">[En marge : Depuis, M. de Roannez retourna une seconde fois faire cette proposition à M. l'Archevêque, qui témoigna en être fort obligé.]</s></p>
+<p><s xml:id="m.j6.a1684.m04.s012" corresp="#o.j6.a1684.m04.s012">[En marge : Et il répondit, parlant de la communauté : « Elles me font trop d'honneur. ]</s></p>
+<p><s xml:id="m.j6.a1684.m04.s013" corresp="#o.j6.a1684.m04.s013">[En marge : Mais laissons mourir le bonhomme. ]</s></p>
+<p><s xml:id="m.j6.a1684.m04.s014" corresp="#o.j6.a1684.m04.s014">[En marge : Et puis elles aviseront qui elles voudront demander. »]</s>
+<pb n="223r"/></p>
+<head><s xml:id="m.j6.a1684.m04.s015" corresp="#o.j6.a1684.m04.s015">Avril.</s></head>
+<p><s xml:id="m.j6.a1684.m04.s016" corresp="#o.j6.a1684.m04.s016">Le Samedi saint, 1er jour du mois, vers six heures du matin, ma sœur Eustoquie tourna tout d'un coup à la mort.</s>
+<s xml:id="m.j6.a1684.m04.s017" corresp="#o.j6.a1684.m04.s017">Elle avait été fort mal toute la nuit, quoiqu'elle ne laissât pas de parler encore beaucoup.</s>
+<s xml:id="m.j6.a1684.m04.s018" corresp="#o.j6.a1684.m04.s018">Et elle l'avait fait encore pendant matines, et depuis matines, quand la Mère prieure était allée la voir.</s>
+<s xml:id="m.j6.a1684.m04.s019" corresp="#o.j6.a1684.m04.s019">Vers cinq heures et demie, elle perdit entièrement la parole.</s>
+<s xml:id="m.j6.a1684.m04.s020" corresp="#o.j6.a1684.m04.s020">On appela aussitôt la communauté et l'on disposa promptement toutes choses pour lui donner l'extrême-onction, qu'elle reçut de M. Tréuvé sans témoigner aucune connaissance.</s>
+<s xml:id="m.j6.a1684.m04.s021" corresp="#o.j6.a1684.m04.s021">M. Le Brun y assista.</s>
+<s xml:id="m.j6.a1684.m04.s022" corresp="#o.j6.a1684.m04.s022">Entre sept et huit heures, elle mourut, assise dans sa chaise, où elle avait coutume de passer le jour et une partie des nuits.</s></p>
+<p><s xml:id="m.j6.a1684.m04.s023" corresp="#o.j6.a1684.m04.s023">Tout le service de ce jour fut fait par les mêmes personnes que celui de la veille.</s></p>
+<p><s xml:id="m.j6.a1684.m04.s024" corresp="#o.j6.a1684.m04.s024">À cinq heures et demie du soir, on sonna le glas de ma sœur Eustoquie.</s>
+<s xml:id="m.j6.a1684.m04.s025" corresp="#o.j6.a1684.m04.s025">À six heures trois quarts, complies, puis le convoi et l'enterrement tout de suite.</s>
+<s xml:id="m.j6.a1684.m04.s026" corresp="#o.j6.a1684.m04.s026">On remit son service après l'octave.</s>
+<s xml:id="m.j6.a1684.m04.s027" corresp="#o.j6.a1684.m04.s027">Ce fut M. Tréuvé qui l'enterra.</s>
+<s xml:id="m.j6.a1684.m04.s028" corresp="#o.j6.a1684.m04.s028">M. Le Noir, M. Sanson, M. Prival et M. Le Brun y assistèrent.</s></p>
+<p><s xml:id="m.j6.a1684.m04.s029" corresp="#o.j6.a1684.m04.s029">Le lundi de Pâques, 3 du mois, la paroisse de Saint-Lambert vint selon sa coutume, vers deux heures et quart [?], peu avant vêpres.</s>
+<s xml:id="m.j6.a1684.m04.s030" corresp="#o.j6.a1684.m04.s030">Ils chantaient les répons Unus panis, etc., et s'en retournèrent en disant les litanies.</s></p>
+<p><s xml:id="m.j6.a1684.m04.s031" corresp="#o.j6.a1684.m04.s031">Le lundi de Quasimodo, 10, après vêpres, on chanta les vêpres et les trois nocturnes des morts, avec les répons, pour ma sœur Eustoquie.</s></p>
+<p><s xml:id="m.j6.a1684.m04.s032" corresp="#o.j6.a1684.m04.s032">Le mardi 11, laudes après tierce, et la messe ensuite.</s></p>
+<p><s xml:id="m.j6.a1684.m04.s033" corresp="#o.j6.a1684.m04.s033">[Biffé : Dans ce temps-là, on apprit la maladie de M. de Saint-Benoît, c'est-à-dire dans la semaine de Pâques.]</s>
+<pb n="223v"/></p>
+<p><s xml:id="m.j6.a1684.m04.s034" corresp="#o.j6.a1684.m04.s034">Le vendredi 14, après vêpres, on dit sans chanter les vêpres et les trois nocturnes des morts pour M. Le Roy, abbé de Haute-Fontaine.</s>
+<s xml:id="m.j6.a1684.m04.s035" corresp="#o.j6.a1684.m04.s035">Il était mort le dimanche de la Passion, 19 mars, et n'avait été malade que depuis le vendredi précédent, 17.</s></p>
+<p><s xml:id="m.j6.a1684.m04.s036" corresp="#o.j6.a1684.m04.s036">Le samedi 15, après tierce, on chanta laudes, la messe, et le Libera ensuite.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

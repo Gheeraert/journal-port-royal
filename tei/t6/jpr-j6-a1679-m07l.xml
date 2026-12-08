@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1679.m07l">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : Lettre de M. L'Hermite, 9 juillet 1679 (fol. 45–46) (fol. 45r–46v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1679.m07l">
+<pb n="45r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f97.item"/>
+<fw type="folio" place="top-right">45</fw>
+<p><s xml:id="o.j6.a1679.m07l.s001"><lb n="1"/>De Soucy le 9.e de Juillet 1679</s></p>
+<p><s xml:id="o.j6.a1679.m07l.s002"><lb n="2"/>Madame</s></p>
+<p><s xml:id="o.j6.a1679.m07l.s003"><lb n="3"/>Ayant eu l'honneur de parler a <choice><abbr>Monsg.r</abbr><expan>Monseigneur</expan></choice> de paris, hier a vne heure auec <choice><abbr>Monsg.r</abbr><expan>Monseigneur</expan></choice> de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Benoist, Lequel me fit bon accueil
+<pb n="46r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f99.item"/><fw type="folio" place="top-right">46</fw><lb n="1"/>ce qui luy est fort ordinaire: me <supplied reason="reliure">l</supplied>ouant d'abord les vertus, et grands <supplied reason="reliure">m</supplied>erittes de <choice><abbr>monseig.r</abbr><expan>monseigneur</expan></choice> mon archeuesque <supplied reason="reliure">de</supplied> Cambray, et le grand estime que le <supplied reason="reliure">R</supplied>oy en fait, m'excitat a l'imitation <supplied reason="reliure">de</supplied> son grand zele vers les ames, et <supplied reason="reliure">s</supplied>incerité de ses bons sentiment et <unclear>ainsi</unclear>: je ne pourai jamais que bien fair<supplied reason="reliure">e</supplied>.</s>
+<s xml:id="o.j6.a1679.m07l.s004"><supplied reason="reliure">S</supplied>ur quoy <choice><abbr>Monsr.</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Benoist luy dit <supplied reason="reliure">q</supplied>ue Messieurs de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Nicolas me <supplied reason="reliure">d</supplied>econseilloint d'aller chez vous: ce <choice><abbr>q.</abbr><expan>que</expan></choice> je <supplied reason="reliure">c</supplied>royoit estre obligé de dire a vostre <supplied reason="reliure">g</supplied>randeur:</s>
+<s xml:id="o.j6.a1679.m07l.s005"><choice><abbr>Monsg.r</abbr><expan>Monseigneur</expan></choice> me prennant par <supplied reason="reliure">l</supplied>a main me dit: <choice><abbr>Monsr.</abbr><expan>Monsieur</expan></choice> il ne faut <supplied reason="reliure">p</supplied>as croir ce conseille, au contrair
+<pb n="45v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f98.item"/><lb n="1"/>Il faut que vous y alliez <del rend="strikethrough"><gap reason="illisible"/></del>, et que vous y trauailliez en ce quelles requierent de vous en l'emploi de Chappelain pour quoy je vous ferai depecher vne patente la septmainne prochainne, et que c'estoit vne maison de bien.</s>
+<s xml:id="o.j6.a1679.m07l.s006"><choice><abbr>Monsr.</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Benoit me dit qu'il le voiroit Jeudy, qu'il ne pouuoit deuant: a qui j'ay laissez toutes mes lettres pour les fair voir a <choice><abbr>Monsg.r</abbr><expan>Monseigneur</expan></choice> et ensuitte <unclear>le net</unclear>.</s>
+<s xml:id="o.j6.a1679.m07l.s007">La patente s'elle est faite: il me dit qu'il ne falloit pas trop presser les choses: et moy je me suis remis a tous ce qu'il luy plairrat: croyant asseurement que je receurai leurs ordres par vostre moien, je me dirai en attendant Madame Vostre tres humble et tres obeissant seruiteur P. B. L'Hermitte</s>
+<pb n="46v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f100.item"/></p>
+<p><s xml:id="o.j6.a1679.m07l.s008"><lb n="1"/>Monsieur Le Curé de Loison vous presente ses tres humbles respects, esperant de receuoir la satisfaction de vous en asseurer quelque fois en personne, par le succez de cette affaire.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1679.m07l">
+<pb n="45r"/>
+<p><s xml:id="m.j6.a1679.m07l.s001" corresp="#o.j6.a1679.m07l.s001">De Soucy, le 9 juillet 1679.</s></p>
+<p><s xml:id="m.j6.a1679.m07l.s002" corresp="#o.j6.a1679.m07l.s002">Madame,</s></p>
+<p><pb n="46r"/><s xml:id="m.j6.a1679.m07l.s003" corresp="#o.j6.a1679.m07l.s003">Ayant eu l'honneur de parler hier à une heure à Mgr de Paris, avec M. de Saint-Benoît, il me fit bon accueil, ce qui lui est fort ordinaire : me louant d'abord les vertus et les grands mérites de Mgr mon archevêque de Cambrai, et la grande estime que le roi en fait, il m'excita à imiter son grand zèle pour les âmes et la sincérité de ses bons sentiments, et ainsi je ne pourrai jamais que bien faire.</s>
+<s xml:id="m.j6.a1679.m07l.s004" corresp="#o.j6.a1679.m07l.s004">Sur quoi M. de Saint-Benoît lui dit que Messieurs de Saint-Nicolas me déconseillaient d'aller chez vous, ce qu'il croyait être obligé de dire à Sa Grandeur.</s>
+<pb n="45v"/><s xml:id="m.j6.a1679.m07l.s005" corresp="#o.j6.a1679.m07l.s005">Monseigneur, me prenant par la main, me dit : « Monsieur, il ne faut pas croire ce conseil ; au contraire, il faut que vous y alliez, et que vous y travailliez en ce qu'elles requièrent de vous dans l'emploi de chapelain ; pour quoi je vous ferai dépêcher une patente la semaine prochaine » ; et il ajouta que c'était une maison de bien.</s>
+<s xml:id="m.j6.a1679.m07l.s006" corresp="#o.j6.a1679.m07l.s006">M. de Saint-Benoît me dit qu'il le verrait jeudi, qu'il ne le pouvait avant ; je lui ai laissé toutes mes lettres pour les faire voir à Monseigneur, et ensuite […].</s>
+<s xml:id="m.j6.a1679.m07l.s007" corresp="#o.j6.a1679.m07l.s007">Quant à la patente, si elle est faite : il me dit qu'il ne fallait pas trop presser les choses ; et moi, je m'en suis remis à tout ce qu'il lui plaira, croyant assurément que je recevrai leurs ordres par votre moyen ; je me dirai en attendant, Madame, votre très humble et très obéissant serviteur, P. B. L'Hermite.</s>
+<pb n="46v"/></p>
+<p><s xml:id="m.j6.a1679.m07l.s008" corresp="#o.j6.a1679.m07l.s008">M. le curé de Loison vous présente ses très humbles respects, espérant avoir la satisfaction de vous en assurer quelquefois en personne, par le succès de cette affaire.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

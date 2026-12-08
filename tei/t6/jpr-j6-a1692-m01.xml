@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1692.m01">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : janvier 1692 : mort subite de ma sœur Marguerite-Thècle ; service pour Baucher et sa femme ; mort de ma sœur Jeanne-Pélagie ; bout de l'an de Madame Hippolyte (fol. 317r–319v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1692.m01">
+<pb n="317r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f681.item"/>
+<fw type="folio" place="top-right">317</fw>
+<head><s xml:id="o.j6.a1692.m01.s001"><lb n="1"/>Janvier 1692.</s></head>
+<p><s xml:id="o.j6.a1692.m01.s002"><lb n="2"/>Le Vendredy 4.e <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Marguerite Thecle mourut en trois heures de maladie.</s>
+<s xml:id="o.j6.a1692.m01.s003">Elle étoit enrumée depuis quelques jours auoit esté saignée le Dimanche precedent, Mais neantmoins alloit et venoit comme a son ordinaire.</s>
+<s xml:id="o.j6.a1692.m01.s004">Depuis quelques années elle étoit deuenue fort infirme, faisoit beaucoup de remedes, les Medecins la voyant souuent chez <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertus qui étoit le lieu de son obeissance.</s>
+<s xml:id="o.j6.a1692.m01.s005">Elle auoit temoigné vers Noel a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hecquet qu'elle se trouuoit mieux qu'elle n'auoit fait il y auoit du temps &amp; se sentoit moins oppressée.</s></p>
+<p><s xml:id="o.j6.a1692.m01.s006"><lb n="3"/>Ce jour cy donc Vendredy 4.e il luy prit vers quatre heures vn grand frisson.</s>
+<s xml:id="o.j6.a1692.m01.s007">J'oubliois qu'elle auoit esté diner au Reffectoir ou elle auoit fort bien mangé.</s>
+<s xml:id="o.j6.a1692.m01.s008">Auec ce frisson elle toussoit et crachoit beaucoup, et <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertu remarqua que sa toux étoit toute extraordinaire.</s>
+<s xml:id="o.j6.a1692.m01.s009">Elle se mit dans l'Antichambre aupres du feu ou <choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice> la trouua par vne prouidence de Dieu allant a cette heure la voir <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertu.</s>
+<s xml:id="o.j6.a1692.m01.s010">Elle luy parut si mal qu'elle luy dit d'aller a l'Infirmerie.</s>
+<s xml:id="o.j6.a1692.m01.s011"><choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> <choice><abbr>Marg.</abbr><expan>Marguerite</expan></choice> la pria d'attendre jusqu'au lendemain, A quoy <choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice> ne voulut point consentir.</s>
+<s xml:id="o.j6.a1692.m01.s012">Elle se mit donc en chemin <del rend="strikethrough">suiuie de</del> <add place="above">soutenue de</add> deux personnes.</s>
+<s xml:id="o.j6.a1692.m01.s013">Elle y arriua vers cinq heures et demie, empirant a veu d'oeil, Et comme on la
+<pb n="317v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f682.item"/><fw type="head" place="top-right">Janvier 1692.</fw><lb n="1"/>couchoit on s'apperceut qu'elle crachoit le sang tout clair,</s>
+<s xml:id="o.j6.a1692.m01.s014">On courut porter ce qu'elle auoit craché a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hecquet qui étoit chez <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de <choice><abbr>V.</abbr><expan>Vertus</expan></choice> ou il l'auoit veue deuant que de partir sans juger cette extremité.</s>
+<s xml:id="o.j6.a1692.m01.s015">Il ordonna que l'on la saigna promptement et qu'en même temps on la confessa.</s>
+<s xml:id="o.j6.a1692.m01.s016">On se mit en deuoir de faire l'vn et l'autre, et comme on luy prenoit le bras pour la saigner elle se leua a son seant d'vne grande violence disant qu'elle étoit croyoit estre a l'agonie.</s>
+<s xml:id="o.j6.a1692.m01.s017">Ce que nous n'eusmes pas peine a croire la voyant dans la derniere agitation et angoisse, crachant a tout moment le sang tout pur, faisant de l'vrine <del rend="strikethrough">de</del> de demy quart d'heure en demy quart et raslant effectiuement comme vne personne qui alloit passer.</s>
+<s xml:id="o.j6.a1692.m01.s018">Dans cét état l'on ne crut pas deuoir hazarder la saignée sans vn nouuel auis.</s>
+<s xml:id="o.j6.a1692.m01.s019">L'on recourt a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hecquet et en même temps on presse pour vn Confesseur deuant que l'on disposoit <unclear>l'alh.</unclear> pour les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice>.</s>
+<s xml:id="o.j6.a1692.m01.s020">L'on auoit été d'abord a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner Mais <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace ayant aussi été auerti voulut venir luy même.</s>
+<s xml:id="o.j6.a1692.m01.s021">Ce qui retarda vn peu, ce qui étoit encore plus pressé que l'on ne le croyoit.</s>
+<s xml:id="o.j6.a1692.m01.s022"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hecquet reuint de chez <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de <choice><abbr>V.</abbr><expan>Vertus</expan></choice> presque en même temps que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace venoit d'entrer.</s>
+<s xml:id="o.j6.a1692.m01.s023">Ce retardement luy fit beaucoup de peine et comme on voulut luy faire voir la malade, disant <choice><abbr>q.</abbr><expan>que</expan></choice> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<pb n="318r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f683.item"/><fw type="head" place="top-right">Janvier 1692.</fw><fw type="folio" place="top-right">318</fw><lb n="1"/>Eustace ne faisoit qu'arriuer et qu'il n'auroit pas commencé a la confesser, il le refusa ne pouuant a ce qu'il dit hazarder quoy que ce soit qu'elle n'eust receu les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> et se retira dans <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Michel Car la malade étoit a <choice><abbr>S.</abbr><expan>Saint</expan></choice> Luc.</s>
+<s xml:id="o.j6.a1692.m01.s024">Durant cela on ne laissoit pas de disposer tout pour les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice></s>
+<s xml:id="o.j6.a1692.m01.s025"><del rend="strikethrough">durant</del> <add place="above">quoy</add> que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace <del rend="strikethrough">etoit</del> <add place="above">fut</add> aupres de la Malade qu'il apperceut tourner tout a fait a la mort aussi tôt qu'il eut commencé a luy parler <del rend="strikethrough">Happ</del> Son rasle cessant, et ne luy repondant point.</s>
+<s xml:id="o.j6.a1692.m01.s026">Il appella et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hecquet ayant <del rend="strikethrough">esté</del> auerti incontinent auec les <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> qui s'étoient retirées, Nous arriuasmes comme elle expiroit</s>
+<s xml:id="o.j6.a1692.m01.s027">tout ce que l'on pût faire fut de luy donner le Cierge benit et de commencer les recommandations de l'ame,</s>
+<s xml:id="o.j6.a1692.m01.s028"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace auoit fait auertir d'apporter promptement les <choice><abbr>S.tes</abbr><expan>Saintes</expan></choice> huiles, ne purent quelques diligences que l'on fit arriuer assez a temps et elle venoit d'expirer.</s>
+<s xml:id="o.j6.a1692.m01.s029">Durant cela l'on commencoit Complies, et l'on commenca aussi a sonner les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice></s>
+<s xml:id="o.j6.a1692.m01.s030">Mais l'on arresta incontinent pour appeller les <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> par la Cloche des dizaines pour faire les prieres aupres de la Mourante qui étoit passée deuant que l'on arriuast.</s>
+<s xml:id="o.j6.a1692.m01.s031">Il n'étoit je croy pas sept heures</s></p>
+<p><s xml:id="o.j6.a1692.m01.s032"><lb n="2"/>Le Samedy 5.e Apres Tierces <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner fit le Conuoy suiuie de Laudes des Morts et de la
+<pb n="318v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f684.item"/><fw type="head" place="top-right">Janvier 1692.</fw><lb n="1"/>Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign></s>
+<s xml:id="o.j6.a1692.m01.s033">Vn quart deuant deux heures l'on dit None puis Vespres des Morts &amp; les trois Nocturnes sans chanter, et l'Enterrement ensuite</s>
+<s xml:id="o.j6.a1692.m01.s034">Il fut acheué a 4. heures qui sonnerent comme l'on commencoit le <choice><abbr>R.</abbr><expan>Repons</expan></choice> Qui Lazarum</s>
+<s xml:id="o.j6.a1692.m01.s035">L'on fit espace d'vn petit quart d'heure, puis l'on chanta Vespres de l'Epiphanie</s>
+<s xml:id="o.j6.a1692.m01.s036">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite qui fit l'enterrement assisté de <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Eustace &amp; Marigner qui n'estoient pas assez bien pour cela, et de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson.</s></p>
+<p><s xml:id="o.j6.a1692.m01.s037"><lb n="2"/>Le <del rend="strikethrough">Mecredy</del> <add place="above">Mardy</add> 22.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner dit vne Messe basse de <foreign xml:lang="la" rend="underline">Requiem</foreign> pour Baucher beau frere de Marie la Grande &amp; sa Soeur <add place="above">femme dudit Baucher</add> decedez l'vn le 21. Decembre et l'autre le <gap reason="illisible"/> de ce Mois de Janvier.</s>
+<s xml:id="o.j6.a1692.m01.s038">Cette Messe fut Conuentuelle &amp; l'on chanta ensuite le Libera, et De profundis en sonnant la petite cloche</s></p>
+<p><s xml:id="o.j6.a1692.m01.s039"><lb n="3"/>Le Vendredy 25.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner donna les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Jeanne Pelagie qui n'étoit a l'Infirmerie que du Mardy precedent a Midy.</s>
+<s xml:id="o.j6.a1692.m01.s040">Sa Maladie étoit vne fluxion sur la poitrine qui ne paroissoit guere differente de ces rhumes ordinaires accompagnez de <choice><abbr>g.des</abbr><expan>grandes</expan></choice> toux oppression &amp; maniere de rasle.</s>
+<s xml:id="o.j6.a1692.m01.s041">Vn mal de côté qu'elle eut le Samedy se passa a ce qu'elle disoit en luy <del rend="strikethrough">chauffant</del> <add place="above">mettant</add> vn chauffoir dessus.</s>
+<s xml:id="o.j6.a1692.m01.s042">Mais la
+<pb n="319r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f685.item"/><fw type="head" place="top-right">Janvier 1692.</fw><fw type="folio" place="top-right">319</fw><lb n="1"/>fluxion se fixant tout a fait sur la poitrine et crachant peu quoy qu'on la crut mieux et que pour ce sujet on ne la veilla point la nuit suiuante elle la passa neantmoins si mal qu'apres s'estre recouchée le Matin ayant été obligée de se leuer deuant le feu a cause de son étouffement elle tourna tout a fait a la mort raslant beaucoup, Mais étant tranquille et sans les inquietudes de l'Agonie.</s>
+<s xml:id="o.j6.a1692.m01.s043">On appella <choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice> qui étoit <add place="above">a Prime</add> au Choeur et quelques Soeurs.</s>
+<s xml:id="o.j6.a1692.m01.s044">Mais comme l'on crut pouuoir aller a la Messe l'on y alla recommandant d'obseruer les moindres changemens.</s>
+<s xml:id="o.j6.a1692.m01.s045">A la fin de cette Messe la Communion faite l'on retourna au Choeur auertir de son extremité ne parlant plus et n'ayant presque plus de respiration.</s>
+<s xml:id="o.j6.a1692.m01.s046">L'on sonna en même temps la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> a l'ordinaire.</s>
+<s xml:id="o.j6.a1692.m01.s047">Elle y fut encore assez a temps &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner <add place="above">aussi</add> que l'on fit entrer en même temps pour faire les recommandations de l'ame &amp; dire plusieurs autres prieres pendant plus d'vn bon grand quart d'heure.</s></p>
+<p><s xml:id="o.j6.a1692.m01.s048"><lb n="2"/>Le Même jour Dimanche 27.e Apres l'Adoration du soir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner fit le Conuoy, ensuite duquel l'on dit Vespres et deux <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans chanter.</s></p>
+<p><s xml:id="o.j6.a1692.m01.s049"><lb n="3"/>Le Lundy 28.e Apres Matines l'on dit le 3.e <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice>.</s>
+<s xml:id="o.j6.a1692.m01.s050">Apres tierces Laudes la Messe &amp; l'Enterrement qui fut fait par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner Acolite
+<pb n="319v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f686.item"/><fw type="head" place="top-right">Feurier 1692</fw><lb n="1"/>et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Breuil Vicaire de Montigny Diacre et Soudiacre.</s>
+<s xml:id="o.j6.a1692.m01.s051">Elle fut mise dans le Cloître ayant commencé a neger la nuit et le temps en paroissant tout couuert Mais il fit neantmoins beau pendant son enterrement et il ne negea que le lendemain.</s></p>
+<p><s xml:id="o.j6.a1692.m01.s052"><lb n="2"/>Le Jeudy 31.e Apres l'Adoration l'on dit Vespres et vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts sans chanter pour le bout de l'an de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> Hippolite decedée le 7.e Janvier de l'Année precedente.</s>
+<s xml:id="o.j6.a1692.m01.s053"><choice><abbr>M.e</abbr><expan>Madame</expan></choice> Clement étoit arriuée la veille pour ce sujet</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1692.m01">
+<pb n="317r"/>
+<head><s xml:id="m.j6.a1692.m01.s001" corresp="#o.j6.a1692.m01.s001">Janvier 1692.</s></head>
+<p><s xml:id="m.j6.a1692.m01.s002" corresp="#o.j6.a1692.m01.s002">Le vendredi 4, ma sœur Marguerite-Thècle mourut en trois heures de maladie.</s>
+<s xml:id="m.j6.a1692.m01.s003" corresp="#o.j6.a1692.m01.s003">Elle était enrhumée depuis quelques jours et avait été saignée le dimanche précédent, mais néanmoins elle allait et venait comme à son ordinaire.</s>
+<s xml:id="m.j6.a1692.m01.s004" corresp="#o.j6.a1692.m01.s004">Depuis quelques années, elle était devenue fort infirme et faisait beaucoup de remèdes, les médecins la voyant souvent chez Mlle de Vertus, qui était le lieu de son obédience.</s>
+<s xml:id="m.j6.a1692.m01.s005" corresp="#o.j6.a1692.m01.s005">Elle avait témoigné vers Noël à M. Hecquet qu'elle se trouvait mieux qu'elle n'avait fait depuis longtemps, et se sentait moins oppressée.</s></p>
+<p><s xml:id="m.j6.a1692.m01.s006" corresp="#o.j6.a1692.m01.s006">Ce jour-ci donc, vendredi 4, il lui prit vers quatre heures un grand frisson.</s>
+<s xml:id="m.j6.a1692.m01.s007" corresp="#o.j6.a1692.m01.s007">J'oubliais qu'elle avait été dîner au réfectoire, où elle avait fort bien mangé.</s>
+<s xml:id="m.j6.a1692.m01.s008" corresp="#o.j6.a1692.m01.s008">Avec ce frisson, elle toussait et crachait beaucoup, et Mlle de Vertus remarqua que sa toux était tout extraordinaire.</s>
+<s xml:id="m.j6.a1692.m01.s009" corresp="#o.j6.a1692.m01.s009">Elle se mit dans l'antichambre auprès du feu, où notre mère la trouva par une providence de Dieu, allant à cette heure voir Mlle de Vertus.</s>
+<s xml:id="m.j6.a1692.m01.s010" corresp="#o.j6.a1692.m01.s010">Elle lui parut si mal qu'elle lui dit d'aller à l'infirmerie.</s>
+<s xml:id="m.j6.a1692.m01.s011" corresp="#o.j6.a1692.m01.s011">Ma sœur Marguerite la pria d'attendre jusqu'au lendemain, à quoi notre mère ne voulut point consentir.</s>
+<s xml:id="m.j6.a1692.m01.s012" corresp="#o.j6.a1692.m01.s012">Elle se mit donc en chemin, soutenue par deux personnes.</s>
+<pb n="317v"/><s xml:id="m.j6.a1692.m01.s013" corresp="#o.j6.a1692.m01.s013">Elle y arriva vers cinq heures et demie, empirant à vue d'œil ; et, comme on la couchait, on s'aperçut qu'elle crachait le sang tout clair.</s>
+<s xml:id="m.j6.a1692.m01.s014" corresp="#o.j6.a1692.m01.s014">On courut porter ce qu'elle avait craché à M. Hecquet, qui était chez Mlle de Vertus, où il l'avait vue avant de partir sans juger de cette extrémité.</s>
+<s xml:id="m.j6.a1692.m01.s015" corresp="#o.j6.a1692.m01.s015">Il ordonna qu'on la saignât promptement et qu'en même temps on la confessât.</s>
+<s xml:id="m.j6.a1692.m01.s016" corresp="#o.j6.a1692.m01.s016">On se mit en devoir de faire l'un et l'autre ; et, comme on lui prenait le bras pour la saigner, elle se leva sur son séant avec une grande violence, disant qu'elle croyait être à l'agonie.</s>
+<s xml:id="m.j6.a1692.m01.s017" corresp="#o.j6.a1692.m01.s017">Ce que nous n'eûmes pas peine à croire, la voyant dans la dernière agitation et angoisse, crachant à tout moment le sang tout pur, urinant de demi-quart d'heure en demi-quart d'heure, et râlant effectivement comme une personne qui allait passer.</s>
+<s xml:id="m.j6.a1692.m01.s018" corresp="#o.j6.a1692.m01.s018">Dans cet état, on ne crut pas devoir hasarder la saignée sans un nouvel avis.</s>
+<s xml:id="m.j6.a1692.m01.s019" corresp="#o.j6.a1692.m01.s019">On recourt à M. Hecquet, et en même temps on presse pour un confesseur, pendant qu'on disposait l'autel [?] pour les sacrements.</s>
+<s xml:id="m.j6.a1692.m01.s020" corresp="#o.j6.a1692.m01.s020">On était allé d'abord chez M. Marignier, mais M. Eustace, ayant aussi été averti, voulut venir lui-même.</s>
+<s xml:id="m.j6.a1692.m01.s021" corresp="#o.j6.a1692.m01.s021">Ce qui retarda un peu ce qui était encore plus pressé qu'on ne le croyait.</s>
+<s xml:id="m.j6.a1692.m01.s022" corresp="#o.j6.a1692.m01.s022">M. Hecquet revint de chez Mlle de Vertus presque en même temps que M. Eustace venait d'entrer.</s>
+<pb n="318r"/><s xml:id="m.j6.a1692.m01.s023" corresp="#o.j6.a1692.m01.s023">Ce retardement lui fit beaucoup de peine ; et, comme on voulut lui faire voir la malade, disant que M. Eustace ne faisait qu'arriver et qu'il n'aurait pas commencé à la confesser, il le refusa, ne pouvant, à ce qu'il dit, rien hasarder qu'elle n'eût reçu les sacrements, et se retira dans Saint-Michel, car la malade était à Saint-Luc.</s>
+<s xml:id="m.j6.a1692.m01.s024" corresp="#o.j6.a1692.m01.s024">Durant cela, on ne laissait pas de tout disposer pour les sacrements.</s>
+<s xml:id="m.j6.a1692.m01.s025" corresp="#o.j6.a1692.m01.s025">Comme M. Eustace était auprès de la malade, il l'aperçut tourner tout à fait à la mort aussitôt qu'il eut commencé à lui parler, son râle cessant et ne lui répondant point.</s>
+<s xml:id="m.j6.a1692.m01.s026" corresp="#o.j6.a1692.m01.s026">Il appela, et M. Hecquet ayant averti aussitôt les sœurs qui s'étaient retirées, nous arrivâmes comme elle expirait.</s>
+<s xml:id="m.j6.a1692.m01.s027" corresp="#o.j6.a1692.m01.s027">Tout ce qu'on put faire fut de lui donner le cierge bénit et de commencer les recommandations de l'âme.</s>
+<s xml:id="m.j6.a1692.m01.s028" corresp="#o.j6.a1692.m01.s028">M. Marignier et M. L'Hermite, que M. Eustace avait fait avertir d'apporter promptement les saintes huiles, ne purent, quelque diligence qu'on fît, arriver assez à temps, et elle venait d'expirer.</s>
+<s xml:id="m.j6.a1692.m01.s029" corresp="#o.j6.a1692.m01.s029">Durant cela, on commençait complies, et on commença aussi à sonner les sacrements.</s>
+<s xml:id="m.j6.a1692.m01.s030" corresp="#o.j6.a1692.m01.s030">Mais on s'arrêta aussitôt pour appeler les sœurs par la cloche des dizaines afin de faire les prières auprès de la mourante, qui était passée avant qu'on arrivât.</s>
+<s xml:id="m.j6.a1692.m01.s031" corresp="#o.j6.a1692.m01.s031">Il n'était pas, je crois, sept heures.</s></p>
+<p><pb n="318v"/><s xml:id="m.j6.a1692.m01.s032" corresp="#o.j6.a1692.m01.s032">Le samedi 5, après tierce, M. Marignier fit le convoi, suivi des laudes des morts et de la messe de Requiem.</s>
+<s xml:id="m.j6.a1692.m01.s033" corresp="#o.j6.a1692.m01.s033">Un quart d'heure avant deux heures, on dit none, puis les vêpres des morts et les trois nocturnes sans chanter, et l'enterrement ensuite.</s>
+<s xml:id="m.j6.a1692.m01.s034" corresp="#o.j6.a1692.m01.s034">Il fut achevé à quatre heures, qui sonnèrent comme on commençait le répons Qui Lazarum.</s>
+<s xml:id="m.j6.a1692.m01.s035" corresp="#o.j6.a1692.m01.s035">On fit une pause d'un petit quart d'heure, puis on chanta les vêpres de l'Épiphanie.</s>
+<s xml:id="m.j6.a1692.m01.s036" corresp="#o.j6.a1692.m01.s036">Ce fut M. L'Hermite qui fit l'enterrement, assisté de MM. Eustace et Marignier, qui n'étaient pas assez bien pour le faire, et de M. Sanson.</s></p>
+<p><s xml:id="m.j6.a1692.m01.s037" corresp="#o.j6.a1692.m01.s037">Le mardi 22, M. Marignier dit une messe basse de Requiem pour Baucher, beau-frère de Marie la Grande, et pour sa sœur, femme dudit Baucher, décédés l'un le 21 décembre et l'autre le […] de ce mois de janvier.</s>
+<s xml:id="m.j6.a1692.m01.s038" corresp="#o.j6.a1692.m01.s038">Cette messe fut conventuelle, et on chanta ensuite le Libera et le De profundis en sonnant la petite cloche.</s></p>
+<p><s xml:id="m.j6.a1692.m01.s039" corresp="#o.j6.a1692.m01.s039">Le vendredi 25, M. Marignier donna les sacrements à ma sœur Jeanne-Pélagie, qui n'était à l'infirmerie que depuis le mardi précédent à midi.</s>
+<s xml:id="m.j6.a1692.m01.s040" corresp="#o.j6.a1692.m01.s040">Sa maladie était une fluxion sur la poitrine, qui ne paraissait guère différente de ces rhumes ordinaires accompagnés de grande toux, d'oppression et d'une manière de râle.</s>
+<s xml:id="m.j6.a1692.m01.s041" corresp="#o.j6.a1692.m01.s041">Un mal de côté qu'elle eut le samedi passa, à ce qu'elle disait, en lui mettant un chauffoir dessus.</s>
+<pb n="319r"/><s xml:id="m.j6.a1692.m01.s042" corresp="#o.j6.a1692.m01.s042">Mais la fluxion se fixant tout à fait sur la poitrine, et crachant peu, quoiqu'on la crût mieux, et que pour ce sujet on ne la veillât point la nuit suivante, elle la passa néanmoins si mal qu'après s'être recouchée le matin, ayant été obligée de se lever devant le feu à cause de son étouffement, elle tourna tout à fait à la mort, râlant beaucoup, mais tranquille et sans les inquiétudes de l'agonie.</s>
+<s xml:id="m.j6.a1692.m01.s043" corresp="#o.j6.a1692.m01.s043">On appela notre mère, qui était à prime au chœur, et quelques sœurs.</s>
+<s xml:id="m.j6.a1692.m01.s044" corresp="#o.j6.a1692.m01.s044">Mais, comme on crut pouvoir aller à la messe, on y alla, en recommandant d'observer les moindres changements.</s>
+<s xml:id="m.j6.a1692.m01.s045" corresp="#o.j6.a1692.m01.s045">À la fin de cette messe, la communion faite, on retourna au chœur avertir de son extrémité : elle ne parlait plus et n'avait presque plus de respiration.</s>
+<s xml:id="m.j6.a1692.m01.s046" corresp="#o.j6.a1692.m01.s046">On sonna en même temps la communauté à l'ordinaire.</s>
+<s xml:id="m.j6.a1692.m01.s047" corresp="#o.j6.a1692.m01.s047">Elle y fut encore assez à temps, et M. Marignier aussi, qu'on fit entrer en même temps pour faire les recommandations de l'âme et dire plusieurs autres prières pendant plus d'un bon grand quart d'heure.</s></p>
+<p><s xml:id="m.j6.a1692.m01.s048" corresp="#o.j6.a1692.m01.s048">Le même jour, dimanche 27, après l'adoration du soir, M. Marignier fit le convoi, ensuite duquel on dit les vêpres et deux nocturnes des morts sans chanter.</s></p>
+<p><s xml:id="m.j6.a1692.m01.s049" corresp="#o.j6.a1692.m01.s049">Le lundi 28, après matines, on dit le troisième nocturne.</s>
+<pb n="319v"/><s xml:id="m.j6.a1692.m01.s050" corresp="#o.j6.a1692.m01.s050">Après tierce, les laudes, la messe et l'enterrement, qui fut fait par M. L'Hermite, M. Marignier acolyte, et M. Sanson et M. du Breuil, vicaire de Montigny, diacre et sous-diacre.</s>
+<s xml:id="m.j6.a1692.m01.s051" corresp="#o.j6.a1692.m01.s051">Elle fut mise dans le cloître, parce qu'il avait commencé à neiger la nuit et que le temps en paraissait tout couvert ; mais il fit néanmoins beau pendant son enterrement, et il ne neigea que le lendemain.</s></p>
+<p><s xml:id="m.j6.a1692.m01.s052" corresp="#o.j6.a1692.m01.s052">Le jeudi 31, après l'adoration, on dit les vêpres et un nocturne des morts sans chanter pour le bout de l'an de Madame Hippolyte, décédée le 7 janvier de l'année précédente.</s>
+<s xml:id="m.j6.a1692.m01.s053" corresp="#o.j6.a1692.m01.s053">Madame Clément était arrivée la veille pour ce sujet.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

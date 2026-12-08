@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1670.m09">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : septembre 1670 (fol. 102v–104r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1670.m09">
+<pb n="102v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f206.item"/>
+<fw type="head" place="top-right">1670. Septembre</fw>
+<head><s xml:id="o.j5.a1670.m09.s001"><lb n="1"/>Septembre.</s></head>
+<p><s xml:id="o.j5.a1670.m09.s002"><lb n="2"/>Le Mecredy 3.e La petite Eart qui estoit tombée malade le Vend<supplied reason="reliure">redy</supplied>
+<lb n="3"/>22.e Aoust tourna tout d'un coup a la mort en suitte de gran<supplied reason="reliure">des</supplied>
+<lb n="4"/>douleurs qui l'avoient fait crier toute l'apresdisnée et qui donno<supplied reason="reliure">ient</supplied>
+<lb n="5"/>sujet de craindre une inflammation d'entrailles qui fut bien tost
+<lb n="6"/>formée.</s>
+<s xml:id="o.j5.a1670.m09.s003">Car des le soir sur les six heures et demie elle changea si fo<supplied reason="reliure">rt</supplied>
+<lb n="7"/>tout a coup que ce fut tout ce que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe pust faire
+<lb n="8"/>que d'estre arrivé assez a temps dans la Chambre pour luy donne<supplied reason="reliure">r</supplied>
+<lb n="9"/>les <choice><abbr>S.tes</abbr><expan>Saintes</expan></choice> huiles ayant expiré incontinent apres qu'elle les eust rece<supplied reason="reliure">ues</supplied>
+<lb n="10"/>en sorte qu'elle estoit morte a sept heures.</s></p>
+<p><s xml:id="o.j5.a1670.m09.s004"><lb n="11"/>Le Jeudy 4.e Apres <foreign xml:lang="la" rend="underline">Pretiosa</foreign> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe fit le Convoy &amp;
+<lb n="12"/>dit en suite une Messe basse pour elle.</s>
+<s xml:id="o.j5.a1670.m09.s005">A Six heures et demie d<supplied reason="reliure">u</supplied>
+<lb n="13"/>soir on chanta Vespres des Morts puis <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson fit l'enter<lb n="14" break="no"/>rement comme celuy des seculieres.</s>
+<s xml:id="o.j5.a1670.m09.s006">L'on ne dit point le reste des
+<lb n="15"/>Vigiles cet Enfant n'ayant que neuf ans et estant tres innocente.</s></p>
+<p><s xml:id="o.j5.a1670.m09.s007"><lb n="16"/><note place="margin">Voix pour Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Demetriade Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Perpetue Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marie Eugenie et Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marie Michelle</note>Le Vendredy 5.e L'on tira les voix pour les quatre Novices qui
+<lb n="17"/>furent receues par la pluralité.</s></p>
+<p><s xml:id="o.j5.a1670.m09.s008"><lb n="18"/>Le Mardy 9.e Nostre Mere fit venir Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Demetriade au
+<lb n="19"/>Chapitre pour luy dire sa reception</s></p>
+<p><s xml:id="o.j5.a1670.m09.s009"><lb n="20"/>Le Mecredy 10.e Ce fut Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marie Eugenie et Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Michelle</s>
+<s xml:id="o.j5.a1670.m09.s010"><lb n="21"/>Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Perpetue n'y alla point parce qu'elle estoit malade au l<supplied reason="reliure">it</supplied></s></p>
+<p><s xml:id="o.j5.a1670.m09.s011"><lb n="22"/>Le Vendredy 12.e A deux heures apres Midy le corps de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de
+<lb n="23"/>la Potherie (qui estoit mort le Mecredy precedent 10.e du Mois)
+<lb n="24"/>arriva ceans dans un Carosse de dueil, accompagné d'un autre
+<lb n="25"/>dans lequel estoit ceux qui l'amenoient sçavoir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de
+<lb n="26"/><choice><abbr>S.</abbr><expan>Saint</expan></choice> Jacques deux autres <add place="above">Ecclesiastiques</add> de sa paroisse <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> son Neveu &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<lb n="27"/>l'Abbé du Tronchet.</s>
+<s xml:id="o.j5.a1670.m09.s012">On commenca a sonner la grosse cloche
+<lb n="28"/>aussy tost que les Carosses furent proche de l'Eglise et lors qu'ils
+<lb n="29"/>arriverent
+<pb n="103r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f207.item"/><fw type="head" place="top-right">1670 Septembre</fw><fw type="folio" place="top-right">103</fw><lb n="1"/>a la porte <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson receut le corps du deffunt que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<lb n="2"/>de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jacques luy deposa apres avoir harangué assez longtemps a sa
+<lb n="3"/>louange.</s>
+<s xml:id="o.j5.a1670.m09.s013">A quoy <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson ayant repondu on commenca
+<lb n="4"/>aussy tost le <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi>.</s>
+<s xml:id="o.j5.a1670.m09.s014">En suitte duquel le corps estant posé dans l'Eglise
+<lb n="5"/>de dehors on chanta Vespres des Morts &amp; puis on dit None dont il
+<lb n="6"/>estoit l'heure.</s></p>
+<p><s xml:id="o.j5.a1670.m09.s015"><lb n="7"/>Apres Vespres du jour on chanta les trois Nocturnes sans les repons</s></p>
+<p><s xml:id="o.j5.a1670.m09.s016"><lb n="8"/>Le Samedy 13.e Apres Tierces on chanta Laudes et la Messe, puis
+<lb n="9"/>l'enterrement qui se fit avec grande Ceremonie.</s>
+<s xml:id="o.j5.a1670.m09.s017">Le corps demeura tousj<supplied reason="reliure">ours</supplied>
+<lb n="10"/>au dehors ou on fit les encensemens ordinaires pendant que les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice>
+<lb n="11"/>chanterent les trois Reponds, a quoy l'on ajousta un <del rend="strikethrough">tr</del> 4.e qui se dit
+<lb n="12"/>pour les prestres.</s>
+<s xml:id="o.j5.a1670.m09.s018">En suitte de ces Reponds la Procession ayant mar<lb n="13" break="no"/>ché au lieu de la sepulture qui est au milieu de l'estrade vis a vis
+<lb n="14"/><note place="margin"><supplied reason="reliure">La porte qu'on</supplied> appelle des Reliques <supplied reason="reliure">n'e</supplied>st pas encore faitte, ni <supplied reason="reliure">n'a</supplied> esté que depuis que <supplied reason="reliure">nous</supplied> avons eu les siennes</note>la porte d'embas du choeur, l'on ouvrit la porte des Sacremens pour
+<lb n="15"/>entrer le corps qui estoit porté par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sevigné, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Mercier
+<lb n="16"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Charles, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire, Nicolas le Menuisier, et
+<lb n="17"/>Nicolas le Cordonnier qui l'avoit servi dans sa derniere maladie.</s>
+<s xml:id="o.j5.a1670.m09.s019"><lb n="18"/>Il estoit accompagné outre cela de sept Ecclesiastiques en surplis
+<lb n="19"/>sçavoir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de Magny, l'Abbé du Tronchet, <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> de
+<lb n="20"/>Boisbuisson, Borel, Banlup Giroust &amp; un autre <del rend="strikethrough">Ecclesiastique</del>
+<lb n="21"/>prestre de la paroisse de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jacques.</s>
+<s xml:id="o.j5.a1670.m09.s020"><note place="margin"><supplied reason="reliure">C'est</supplied> une faute cela <supplied reason="reliure">ne</supplied> se devoit pas.</note><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé officioit,
+<lb n="22"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Burlugay servoit de Diacre, et le Curé des Troux de Sousdiacre.</s>
+<s xml:id="o.j5.a1670.m09.s021"><lb n="23"/>Les Messieurs qui l'avoient porté le decendirent dans la fosse qui
+<lb n="24"/>fut aussy tost couverte du poisle que quatre d'eux tinrent tous<lb n="25" break="no"/>jours suspendu en l'air au dessus tant que les Ecclesiastiques
+<lb n="26"/>&amp; les autres personnes seculieres l'eurent entierement remplie de
+<lb n="27"/>terre</s>
+<note place="margin"><supplied reason="reliure">On</supplied> a chanté tous les jours <supplied reason="reliure">de s</supplied>on trentin le <foreign xml:lang="la" rend="underline">Libera</foreign> com<supplied reason="reliure">me</supplied> on fait aux <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice></note></p>
+<p><s xml:id="o.j5.a1670.m09.s022"><lb n="28"/>Le Mecredy 17.e Devant Prime <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe donna les
+<lb n="29"/>Sacremens a la petite le Gagneur qui estoit demeurée malade le 1.er du Mois.</s>
+<pb n="103v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f208.item"/><fw type="head" place="top-right">1670 Septembre</fw></p>
+<p><s xml:id="o.j5.a1670.m09.s023"><lb n="1"/>Le Lundy 22.e Apres la premiere Messe <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson les
+<lb n="2"/>donna a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Perpetue.</s></p>
+<p><s xml:id="o.j5.a1670.m09.s024"><lb n="3"/>Le Mardy 23.e Il les donna apres la grande Messe a Ma Soeur
+<lb n="4"/>Françoise de la Croix.</s></p>
+<p><s xml:id="o.j5.a1670.m09.s025"><lb n="5"/>Le Mecredy 24.e A 5. heures du soir il arriva deux Carosses qu<supplied reason="reliure">i</supplied>
+<lb n="6"/>amenoient les Reliques de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Potherie qu'il nous a toutes la<supplied reason="reliure">issées</supplied>
+<lb n="7"/>par son testament.</s>
+<s xml:id="o.j5.a1670.m09.s026"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> et <choice><abbr>Mad.</abbr><expan>Madame</expan></choice> du Tronchet et aussy l'Abbé <supplied reason="reliure">du</supplied>
+<lb n="8"/>Tronchet avec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire les conduisirent dans un des Carosse<supplied reason="reliure">s</supplied>
+<lb n="9"/>depuis Paris jusques icy ou elles furent receues solennellement <supplied reason="reliure">a</supplied>
+<lb n="10"/>la porte des Sacremens, les Soeurs chantant les hymnes des Marty<supplied reason="reliure">rs</supplied>
+<lb n="11"/>et ayant leurs manteaux &amp; leurs grands voiles avec des cierges a<supplied reason="reliure">llu=</supplied>
+<lb n="12"/>mez.</s>
+<s xml:id="o.j5.a1670.m09.s027">Ces quatre personnes que nous avons nommées avec tous <supplied reason="reliure">les</supplied>
+<lb n="13"/>Messieurs de ceans excepté les Ecclesiastiques qui ne s'y rencontr<supplied reason="reliure">erent</supplied>
+<lb n="14"/>pas entrerent tous, chargez chacun <add place="above">d'une de ces</add> <del rend="strikethrough">de leurs</del> Reliques qui furent
+<lb n="15"/>conduites en procession par le bas costé de la Vierge dans nostre
+<lb n="16"/>Choeur ou l'on avoit preparé vis a vis de la grille comme une pet<supplied reason="reliure">ite</supplied>
+<lb n="17"/>estrade <del rend="strikethrough">&amp;</del> couverte d'un tapis avec quatre grands chandeliers au<supplied reason="reliure">x</supplied>
+<lb n="18"/>quatre coins, et cela avec assez de precipitation n'ayant point esté
+<lb n="19"/>averties que cette entrée se feroit de la sorte pour laquelle on auroi<supplied reason="reliure">t</supplied>
+<lb n="20"/>fait plus de preparation.</s>
+<s xml:id="o.j5.a1670.m09.s028">L'on ouvrit sur le champ toutes les
+<lb n="21"/>Cassettes &amp; tous les estuis &amp; l'on mit toutes les Reliques sur ledit
+<lb n="22"/>tapis dans le meilleur ordre que l'on pust.</s></p>
+<p><s xml:id="o.j5.a1670.m09.s029"><lb n="23"/>La nuit suivante elles demeurerent exposées, et le lendemain
+<lb n="24"/>tout le jour jusques au soir,</s>
+<s xml:id="o.j5.a1670.m09.s030">Mais sur une maniere d'Autel
+<lb n="25"/>que l'on dressa afin que l'on les pust voir du dedans et du deho<supplied reason="reliure">rs</supplied>
+<lb n="26"/>et qu'elles fussent plus decemment.</s></p>
+<p><s xml:id="o.j5.a1670.m09.s031"><lb n="27"/>Le Mardy 30.e Il prit la nuit un crachement de sang a la pe<supplied reason="reliure">tite</supplied>
+<lb n="28"/>le Gagneur qui fut suivi d'un rasle qui augmenta tousjours
+<lb n="29"/>jusqu'a trois heures apres Midy qu'elle mourut en suitte d'une
+<pb n="104r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f209.item"/><fw type="head" place="top-right">1670 Septembre</fw><fw type="folio" place="top-right">104</fw><lb n="1"/>maladie de 30. jours dont elle avoit paru quasi rechappée</s>
+<s xml:id="o.j5.a1670.m09.s032"><lb n="2"/>Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson qui l'assista &amp; la Communauté se
+<lb n="3"/>trouva aussi presente a sa mort.</s>
+<s xml:id="o.j5.a1670.m09.s033">Apres Vespres on dit Vespres
+<lb n="4"/>des Morts et un Noct. pour elle sans chanter.</s>
+<s xml:id="o.j5.a1670.m09.s034">On ne luy a
+<lb n="5"/>point dit les deux autres.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1670.m09">
+<pb n="102v"/>
+<head><s xml:id="m.j5.a1670.m09.s001" corresp="#o.j5.a1670.m09.s001">Septembre.</s></head>
+<p><s xml:id="m.j5.a1670.m09.s002" corresp="#o.j5.a1670.m09.s002">Le mercredi 3, la petite Eart, qui était tombée malade le vendredi 22 août, tourna tout d'un coup à la mort, à la suite de grandes douleurs qui l'avaient fait crier tout l'après-midi et qui donnaient sujet de craindre une inflammation d'entrailles, laquelle fut bientôt formée.</s>
+<s xml:id="m.j5.a1670.m09.s003" corresp="#o.j5.a1670.m09.s003">Car dès le soir, vers six heures et demie, elle changea si fort tout à coup que M. de Sainte-Marthe put tout juste arriver assez à temps dans la chambre pour lui donner les saintes huiles, et elle expira aussitôt après les avoir reçues, de sorte qu'elle était morte à sept heures.</s></p>
+<p><s xml:id="m.j5.a1670.m09.s004" corresp="#o.j5.a1670.m09.s004">Le jeudi 4, après le Pretiosa, M. de Sainte-Marthe fit le convoi et dit ensuite une messe basse pour elle.</s>
+<s xml:id="m.j5.a1670.m09.s005" corresp="#o.j5.a1670.m09.s005">À six heures et demie du soir, on chanta les Vêpres des morts, puis M. de Boisbuisson fit l'enterrement comme celui des séculières.</s>
+<s xml:id="m.j5.a1670.m09.s006" corresp="#o.j5.a1670.m09.s006">On ne dit point le reste des vigiles, cette enfant n'ayant que neuf ans et étant très innocente.</s></p>
+<p><s xml:id="m.j5.a1670.m09.s007" corresp="#o.j5.a1670.m09.s007">[Note marginale : Voix pour ma sœur Démétriade, ma sœur Perpétue, ma sœur Marie-Eugénie et ma sœur Marie-Michelle.] Le vendredi 5, on recueillit les voix pour les quatre novices, qui furent reçues à la pluralité.</s></p>
+<p><s xml:id="m.j5.a1670.m09.s008" corresp="#o.j5.a1670.m09.s008">Le mardi 9, notre Mère fit venir ma sœur Démétriade au chapitre pour lui annoncer sa réception.</s></p>
+<p><s xml:id="m.j5.a1670.m09.s009" corresp="#o.j5.a1670.m09.s009">Le mercredi 10, ce fut le tour de ma sœur Marie-Eugénie et de ma sœur Michelle.</s>
+<s xml:id="m.j5.a1670.m09.s010" corresp="#o.j5.a1670.m09.s010">Ma sœur Perpétue n'y alla point, parce qu'elle était malade au lit.</s></p>
+<p><s xml:id="m.j5.a1670.m09.s011" corresp="#o.j5.a1670.m09.s011">Le vendredi 12, à deux heures de l'après-midi, le corps de M. de La Potherie (qui était mort le mercredi précédent, 10 du mois) arriva céans dans un carrosse de deuil, accompagné d'un autre dans lequel étaient ceux qui l'amenaient, à savoir M. le curé de Saint-Jacques, deux autres ecclésiastiques de sa paroisse, M. son neveu et M. l'abbé du Tronchet.</s>
+<pb n="103r"/><s xml:id="m.j5.a1670.m09.s012" corresp="#o.j5.a1670.m09.s012">Lorsqu'ils arrivèrent à la porte, M. de Boisbuisson reçut le corps du défunt, que M. de Saint-Jacques lui remit après avoir prononcé une assez longue harangue à sa louange.</s>
+<s xml:id="m.j5.a1670.m09.s013" corresp="#o.j5.a1670.m09.s013">M. de Boisbuisson y ayant répondu, on commença aussitôt le Libera.</s>
+<s xml:id="m.j5.a1670.m09.s014" corresp="#o.j5.a1670.m09.s014">À la suite de quoi, le corps ayant été posé dans l'église du dehors, on chanta les Vêpres des morts, puis on dit None, dont c'était l'heure.</s></p>
+<p><s xml:id="m.j5.a1670.m09.s015" corresp="#o.j5.a1670.m09.s015">Après les Vêpres du jour, on chanta les trois nocturnes sans les répons.</s></p>
+<p><s xml:id="m.j5.a1670.m09.s016" corresp="#o.j5.a1670.m09.s016">Le samedi 13, après Tierce, on chanta Laudes et la messe, puis l'enterrement, qui se fit en grande cérémonie.</s>
+<s xml:id="m.j5.a1670.m09.s017" corresp="#o.j5.a1670.m09.s017">Le corps demeura toujours au-dehors, où l'on fit les encensements ordinaires pendant que les religieuses chantaient les trois répons, auxquels on ajouta un quatrième qui se dit pour les prêtres.</s>
+<s xml:id="m.j5.a1670.m09.s018" corresp="#o.j5.a1670.m09.s018">À la suite de ces répons, la procession s'étant rendue au lieu de la sépulture, qui est au milieu de l'estrade vis-à-vis [Note marginale : La porte qu'on appelle des Reliques n'est pas encore faite, et ne l'a été que depuis que nous avons eu les siennes] de la porte d'en bas du chœur, on ouvrit la porte des sacrements pour faire entrer le corps, qui était porté par M. de Sévigné, M. Mercier, M. Charles, M. Hamon, M. Hilaire, Nicolas le menuisier et Nicolas le cordonnier, qui l'avait servi dans sa dernière maladie.</s>
+<s xml:id="m.j5.a1670.m09.s019" corresp="#o.j5.a1670.m09.s019">Il était accompagné en outre de sept ecclésiastiques en surplis, à savoir M. le curé de Magny, l'abbé du Tronchet, MM. de Boisbuisson, Borel, Banlup, Giroust et un autre prêtre de la paroisse de Saint-Jacques.</s>
+<s xml:id="m.j5.a1670.m09.s020" corresp="#o.j5.a1670.m09.s020">[Note marginale : C'est une faute, cela ne se devait pas.] M. le curé officiait, M. Burlugay servait de diacre, et le curé des Troux de sous-diacre.</s>
+<s xml:id="m.j5.a1670.m09.s021" corresp="#o.j5.a1670.m09.s021">Ces messieurs qui l'avaient porté le descendirent dans la fosse, qui fut aussitôt couverte du poêle, que quatre d'entre eux tinrent toujours suspendu en l'air au-dessus jusqu'à ce que les ecclésiastiques et les autres personnes séculières l'eussent entièrement remplie de terre. [Note marginale : On a chanté tous les jours de son trentain le Libera, comme on le fait pour les religieuses.]</s></p>
+<p><s xml:id="m.j5.a1670.m09.s022" corresp="#o.j5.a1670.m09.s022">Le mercredi 17, avant Prime, M. de Sainte-Marthe donna les sacrements à la petite Le Gagneur, qui était tombée malade le 1er du mois.</s>
+<pb n="103v"/></p>
+<p><s xml:id="m.j5.a1670.m09.s023" corresp="#o.j5.a1670.m09.s023">Le lundi 22, après la première messe, M. de Boisbuisson les donna à ma sœur Perpétue.</s></p>
+<p><s xml:id="m.j5.a1670.m09.s024" corresp="#o.j5.a1670.m09.s024">Le mardi 23, il les donna après la grand-messe à ma sœur Françoise de la Croix.</s></p>
+<p><s xml:id="m.j5.a1670.m09.s025" corresp="#o.j5.a1670.m09.s025">Le mercredi 24, à cinq heures du soir, arrivèrent deux carrosses qui amenaient les reliques de M. de La Potherie, qu'il nous a toutes laissées par son testament.</s>
+<s xml:id="m.j5.a1670.m09.s026" corresp="#o.j5.a1670.m09.s026">M. et Madame du Tronchet, ainsi que l'abbé du Tronchet, avec M. Hilaire, les conduisirent dans l'un des carrosses depuis Paris jusqu'ici, où elles furent reçues solennellement à la porte des sacrements, les sœurs chantant les hymnes des martyrs, avec leurs manteaux, leurs grands voiles et des cierges allumés.</s>
+<s xml:id="m.j5.a1670.m09.s027" corresp="#o.j5.a1670.m09.s027">Ces quatre personnes que nous avons nommées, avec tous les messieurs de céans, excepté les ecclésiastiques, qui ne s'y trouvèrent pas, entrèrent tous, chacun chargé de l'une de ces reliques, qui furent conduites en procession par le bas-côté de la Vierge jusque dans notre chœur, où l'on avait préparé, vis-à-vis de la grille, une sorte de petite estrade couverte d'un tapis, avec quatre grands chandeliers aux quatre coins ; et cela avec assez de précipitation, n'ayant point été averties que cette entrée se ferait de la sorte, pour laquelle on aurait fait plus de préparatifs.</s>
+<s xml:id="m.j5.a1670.m09.s028" corresp="#o.j5.a1670.m09.s028">On ouvrit sur-le-champ toutes les cassettes et tous les étuis, et l'on mit toutes les reliques sur ledit tapis dans le meilleur ordre possible.</s></p>
+<p><s xml:id="m.j5.a1670.m09.s029" corresp="#o.j5.a1670.m09.s029">La nuit suivante, elles demeurèrent exposées, et le lendemain tout le jour jusqu'au soir.</s>
+<s xml:id="m.j5.a1670.m09.s030" corresp="#o.j5.a1670.m09.s030">Mais ce fut sur une sorte d'autel que l'on dressa, afin qu'on pût les voir du dedans et du dehors et qu'elles fussent plus décemment placées.</s></p>
+<p><pb n="104r"/><s xml:id="m.j5.a1670.m09.s031" corresp="#o.j5.a1670.m09.s031">Le mardi 30, la petite Le Gagneur fut prise dans la nuit d'un crachement de sang, suivi d'un râle qui augmenta toujours jusqu'à trois heures de l'après-midi, où elle mourut, à la suite d'une maladie de trente jours dont elle avait paru presque réchappée.</s>
+<s xml:id="m.j5.a1670.m09.s032" corresp="#o.j5.a1670.m09.s032">Ce fut M. de Boisbuisson qui l'assista, et la communauté fut aussi présente à sa mort.</s>
+<s xml:id="m.j5.a1670.m09.s033" corresp="#o.j5.a1670.m09.s033">Après Vêpres, on dit pour elle les Vêpres des morts et un nocturne sans chant.</s>
+<s xml:id="m.j5.a1670.m09.s034" corresp="#o.j5.a1670.m09.s034">On ne lui a point dit les deux autres.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

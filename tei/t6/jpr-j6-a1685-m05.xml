@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1685.m05">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mai 1685 : processions pour la pluie ; mort et enterrement de Maître Quentin ; anniversaire de M. Grenet ; Rogations (fol. 238r–239v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1685.m05">
+<pb n="238r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f519.item"/>
+<head><s xml:id="o.j6.a1685.m05.s001"><lb n="1"/>May</s></head>
+<p><s xml:id="o.j6.a1685.m05.s002"><lb n="2"/>Le Dimanche 6.e <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Justine fit profession apres la grande Messe.</s>
+<s xml:id="o.j6.a1685.m05.s003">L'on auança tierce</s>
+<s xml:id="o.j6.a1685.m05.s004">Il y eut Catechisme comme a l'ordinaire</s></p>
+<p><s xml:id="o.j6.a1685.m05.s005"><lb n="3"/>Dans cette <add place="above"><unclear>2.de</unclear></add> semaine <add place="above">apres Pasques</add> l'on fit deux Processions au Jardin pour demander de la pluye en disant les pseaumes sans chanter.</s></p>
+<p><s xml:id="o.j6.a1685.m05.s006"><lb n="4"/>La troisieme se fit le Lundy 14.e Et au lieu de celle de <choice><abbr>N.re</abbr><expan>Nostre</expan></choice> Dame de Montsarrat qui se doit faire le 13.e &amp; qui ne l'auoit point esté a cause du Dimanche</s>
+<s xml:id="o.j6.a1685.m05.s007">L'on y chanta les Litanies de la Vierge
+<pb n="238v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f520.item"/><fw type="head" place="top-right">1685. May</fw><lb n="1"/>&amp; des hymnes tout ce qu'il en fallut pour le chemin</s>
+<s xml:id="o.j6.a1685.m05.s008">Car ce fut encore au Jardin.</s>
+<s xml:id="o.j6.a1685.m05.s009">Il plut l'apresdinée auec tonnerre,</s>
+<s xml:id="o.j6.a1685.m05.s010">Mais la pluye fut sans orage,</s>
+<s xml:id="o.j6.a1685.m05.s011">Il gresla vn peu en quelques endroits, Mais non i<supplied reason="reliure">cy</supplied>.</s>
+<s xml:id="o.j6.a1685.m05.s012">Il plut encore le Samedy suiuant auec tonnerre Mais la pluye fut tres douce.</s></p>
+<p><s xml:id="o.j6.a1685.m05.s013"><lb n="2"/>Le Dimanche 20.e Apres la premiere Messe <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bocquilot donna les Sacremens a <choice><abbr>M.tre</abbr><expan>Maistre</expan></choice> Quentin qui étoit malade depuis le Dimanche precedent qu'<supplied reason="reliure">il</supplied> s'étoit allicté.</s>
+<s xml:id="o.j6.a1685.m05.s014">Le Lundy il auoit quitté sa porte <gap reason="illisible"/> l'auoit mis a la <choice><abbr>Ch.</abbr><expan>Chambre</expan></choice> des malades paroissant mal<supplied reason="reliure">ade</supplied> étant fort accablé</s>
+<s xml:id="o.j6.a1685.m05.s015">Le Jeudy ses crachats parurent mechans Et sa fieure deuenant plus forte ce fut <gap reason="illisible"/> obligea de luy donner les Sacremens ce jour cy</s>
+<s xml:id="o.j6.a1685.m05.s016">On le trouua <add place="above">ensuite</add> considerablement mieux &amp; on commençoit <supplied reason="reliure">a</supplied> esperer qu'il en pourroit reuenir,</s>
+<s xml:id="o.j6.a1685.m05.s017">Mais la nuit du Mardy au Mecredy vn redoublement qui luy prit <gap reason="illisible"/> engagea la teste</s>
+<s xml:id="o.j6.a1685.m05.s018"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon pensoit le saigner du pied sa poitrine étant mieux &amp; ses crachats meilleurs</s>
+<s xml:id="o.j6.a1685.m05.s019">Mais on ne pût le saigner</s>
+<s xml:id="o.j6.a1685.m05.s020">Sur les quatre ou cinq heures il perdit <del rend="strikethrough">la par</del> toute connoissance &amp; n'entendoit plus</s>
+<s xml:id="o.j6.a1685.m05.s021">Ce qui obligea a faire les prieres <add place="above">au Choeur</add> apres Complies</s>
+<s xml:id="o.j6.a1685.m05.s022">On le fit de même au dehors.</s>
+<s xml:id="o.j6.a1685.m05.s023">Il demeura dans cet état jusqu'au lendemain <add place="above">Jeudy</add> l'heure de None qu'il passa sans que la connoissance luy reuint.</s>
+<s xml:id="o.j6.a1685.m05.s024">Il y auoit vne heure que l'on auoit encore faites les prieres des <choice><abbr>R.ons</abbr><expan>Recommandations</expan></choice> de l'ame au Choeur pour luy &amp; de même au dehors ou <del rend="strikethrough">l'on passa</del> <add place="above">la plus part passerent</add> la plus grande partie de la nuit aupres de luy.</s></p>
+<p><s xml:id="o.j6.a1685.m05.s025"><lb n="3"/>Le même Jeudy l'on auança d'vn quart d'heure l'Adoration</s>
+<s xml:id="o.j6.a1685.m05.s026">l'on dit Vespres du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement ensuite &amp; <gap reason="illisible"/>
+<pb n="239r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f521.item"/><fw type="head" place="top-right">1685. May</fw><fw type="folio" place="top-right">239</fw><lb n="1"/>les <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> chanterent Vespres des Morts &amp; tous les <choice><abbr>3.</abbr><expan>trois</expan></choice> <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> auec les <choice><abbr>R.ons</abbr><expan>Repons</expan></choice></s>
+<s xml:id="o.j6.a1685.m05.s027">La Communauté y assista.</s>
+<s xml:id="o.j6.a1685.m05.s028">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bocquilot qui officia <del rend="strikethrough"><gap reason="illisible"/></del></s>
+<s xml:id="o.j6.a1685.m05.s029">Il n'y auoit d'Ecclesiastiques que les ordinaires sçauoir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thiboust &amp; l'extraordinaire <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <del rend="strikethrough">Ferrier</del> <add place="above">frere de <choice><abbr>M.tre</abbr><expan>Maistre</expan></choice> <unclear>Raingarde</unclear> qui dit deux leçons</add></s></p>
+<p><s xml:id="o.j6.a1685.m05.s030"><lb n="2"/>Le Vendredy 25. Apres tierces que l'on sonna a huit heures ils firent le Conuoy <del rend="strikethrough">puis les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice></del> chantant le <foreign xml:lang="la" rend="underline">Libera</foreign> jusqu'au verset <foreign xml:lang="la" rend="underline">Vox de coelis</foreign> <add place="above">ou ils finirent</add> <del rend="strikethrough"><gap reason="illisible"/></del> &amp; les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> commencerent Laudes des Morts en chant</s>
+<s xml:id="o.j6.a1685.m05.s031">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bocquilot qui y officia &amp; a la Messe qui fut chantée aussi par les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice></s></p>
+<p><s xml:id="o.j6.a1685.m05.s032"><lb n="3"/><note place="margin"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace fut Diacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson Soudiacre</note></s></p>
+<p><s xml:id="o.j6.a1685.m05.s033"><lb n="4"/>L'enterrement se fit ensuite par les <del rend="strikethrough"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice></del> <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice></s>
+<s xml:id="o.j6.a1685.m05.s034">Il fut commencé par le <foreign xml:lang="la" rend="underline">Libera</foreign> dont ils dirent le <choice><abbr>1.er</abbr><expan>premier</expan></choice> Verset &amp; puis reprirent a <foreign xml:lang="la" rend="underline">Vox de coelis</foreign> &amp;c ou ils étoient demeurez du Conuoy.</s>
+<s xml:id="o.j6.a1685.m05.s035">Tous les gens generalement assisterent a ce seruice &amp; a celuy de la veille</s></p>
+<p><s xml:id="o.j6.a1685.m05.s036"><lb n="5"/>Le même jour apres <del rend="strikethrough">Vespres</del> Vespres que l'on auança d'vn quart d'heure l'on chanta Vespres &amp; vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts auec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour le bout de l'an de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Grenet</s>
+<s xml:id="o.j6.a1685.m05.s037"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Berin étant arriué icy pour ce sujet dés le Jeudy pendant le seruice de <choice><abbr>M.tre</abbr><expan>Maistre</expan></choice> Quentin qui fit differer celuy cy.</s></p>
+<p><s xml:id="o.j6.a1685.m05.s038"><lb n="6"/>Le Samedy 26. Apres tierces On chanta Laudes &amp; la Messe &amp; le <foreign xml:lang="la" rend="underline">Libera</foreign> ensuite pendant lequel les Ecclesiastiques vinrent a la sepulture au Cimetiere</s>
+<s xml:id="o.j6.a1685.m05.s039"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace officioit <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bocquilot Diacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson Soudiacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite Acolite <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thiboust assistant</s></p>
+<p><s xml:id="o.j6.a1685.m05.s040"><lb n="7"/>Le Lundy des Rogations 28.e du Mois La Procession se fit a la Croix &amp; l'on reuint <choice><abbr>co(m)me</abbr><expan>comme</expan></choice> a l'ordinaire par l'allée des groseillers</s></p>
+<p><s xml:id="o.j6.a1685.m05.s041"><lb n="8"/>Le Mardy des Rogations 29.e On fut chez <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Long par le chemin ordinaire,</s>
+<s xml:id="o.j6.a1685.m05.s042">En descendant de la terrasse
+<pb n="239v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f522.item"/><fw type="head" place="top-right">1685. May</fw><lb n="1"/>l'on entra dans la petite Cour des ecuries, de celle dans la grande ou l'on tourna sur le paué le plus proche de la muraille de dehors,</s>
+<s xml:id="o.j6.a1685.m05.s043">l'on fit tout le Carré jusqu'a la grande porte blanche <del rend="strikethrough">qui est au bas du degré</del> par laquelle l'on rentre dans le passage de la Cuisine &amp; de la Caue que l'on trauersa pour rentrer par la porte de vis a vis dans le Jardin en la maniere ordinaire</s>
+<s xml:id="o.j6.a1685.m05.s044">C'est a dire par la descente de la Coquille jusqu'a l'allée au dessus du Canal d'ou l'on entra dans celle de la petite Maison a Louis en passant par <del rend="strikethrough">le pauillon vert ou l</del> vn petit passage que l'on a fait pour cela pour gagner par le pauillon vert la ditte Allée que l'on fit entiere jusqu'a la porte rouge de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Anthoine d'ou l'on tourna dans le petit Jardin de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Paulin &amp; de la dans le Cloitre</s>
+<s xml:id="o.j6.a1685.m05.s045">l'on dit les Litanies entieres &amp; <foreign xml:lang="la" rend="underline">Regina</foreign> en entrant au Choeur</s></p>
+<p><s xml:id="o.j6.a1685.m05.s046"><lb n="2"/>Le Mecredy 30.e La Procession de Montigny arriua <del rend="strikethrough">comme</del> pendant que nous faisions la nôtre au Jardin,</s>
+<s xml:id="o.j6.a1685.m05.s047">Vn Ecclesiastique des amis de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé dit la Messe qui n'étoit pas acheuée quand nous reuinsmes.</s>
+<s xml:id="o.j6.a1685.m05.s048">Nôtre Procession se fit dans l'allée des Crapeaux <add place="above">de la</add> dans l'allée de l'<unclear>Ormoir</unclear> dans la Solitude jusqu'au bout du pont proche le glacis</s>
+<s xml:id="o.j6.a1685.m05.s049">puis l'on decendit dans la rauine d'ou l'on monta dans l'espalier de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Anthoine pour reuenir par la basse Cour</s>
+<s xml:id="o.j6.a1685.m05.s050">L'on ne faisoit que commencer les <foreign xml:lang="la" rend="underline">Libera nos</foreign> en arriuant au Choeur</s>
+<s xml:id="o.j6.a1685.m05.s051">Ensuite des Litanies l'on fit vne petite espace pour laisser <del rend="strikethrough">passer</del> <add place="above">partir</add> la Procession de Montigny qui s'en retourna chantant les Litanies apres auoir dit 3. fois <foreign xml:lang="la" rend="underline">Sancte Laurenti</foreign></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1685.m05">
+<pb n="238r"/>
+<head><s xml:id="m.j6.a1685.m05.s001" corresp="#o.j6.a1685.m05.s001">Mai.</s></head>
+<p><s xml:id="m.j6.a1685.m05.s002" corresp="#o.j6.a1685.m05.s002">Le dimanche 6, ma sœur Justine fit profession après la grand-messe.</s>
+<s xml:id="m.j6.a1685.m05.s003" corresp="#o.j6.a1685.m05.s003">On avança tierce.</s>
+<s xml:id="m.j6.a1685.m05.s004" corresp="#o.j6.a1685.m05.s004">Il y eut catéchisme comme à l'ordinaire.</s></p>
+<p><s xml:id="m.j6.a1685.m05.s005" corresp="#o.j6.a1685.m05.s005">Dans cette deuxième [?] semaine après Pâques, on fit deux processions au jardin pour demander de la pluie, en disant les psaumes sans chanter.</s></p>
+<p><s xml:id="m.j6.a1685.m05.s006" corresp="#o.j6.a1685.m05.s006">La troisième se fit le lundi 14, au lieu de celle de Notre-Dame de Montserrat, qui doit se faire le 13 et qui ne s'était point faite à cause du dimanche.</s>
+<pb n="238v"/><s xml:id="m.j6.a1685.m05.s007" corresp="#o.j6.a1685.m05.s007">On y chanta les litanies de la Vierge et des hymnes, tout ce qu'il en fallut pour le chemin.</s>
+<s xml:id="m.j6.a1685.m05.s008" corresp="#o.j6.a1685.m05.s008">Car ce fut encore au jardin.</s>
+<s xml:id="m.j6.a1685.m05.s009" corresp="#o.j6.a1685.m05.s009">Il plut l'après-dînée avec tonnerre.</s>
+<s xml:id="m.j6.a1685.m05.s010" corresp="#o.j6.a1685.m05.s010">Mais la pluie fut sans orage.</s>
+<s xml:id="m.j6.a1685.m05.s011" corresp="#o.j6.a1685.m05.s011">Il grêla un peu en quelques endroits, mais non ici.</s>
+<s xml:id="m.j6.a1685.m05.s012" corresp="#o.j6.a1685.m05.s012">Il plut encore le samedi suivant avec tonnerre, mais la pluie fut très douce.</s></p>
+<p><s xml:id="m.j6.a1685.m05.s013" corresp="#o.j6.a1685.m05.s013">Le dimanche 20, après la première messe, M. Bocquillot donna les sacrements à maître Quentin, qui était malade depuis le dimanche précédent, où il s'était alité.</s>
+<s xml:id="m.j6.a1685.m05.s014" corresp="#o.j6.a1685.m05.s014">Le lundi, il avait quitté sa porte, [et on] l'avait mis à la chambre des malades, paraissant malade et fort accablé.</s>
+<s xml:id="m.j6.a1685.m05.s015" corresp="#o.j6.a1685.m05.s015">Le jeudi, ses crachats parurent mauvais, et sa fièvre devenant plus forte, ce fut [ce qui] obligea à lui donner les sacrements ce jour-ci.</s>
+<s xml:id="m.j6.a1685.m05.s016" corresp="#o.j6.a1685.m05.s016">On le trouva ensuite considérablement mieux, et on commençait à espérer qu'il en pourrait revenir.</s>
+<s xml:id="m.j6.a1685.m05.s017" corresp="#o.j6.a1685.m05.s017">Mais la nuit du mardi au mercredi, un redoublement qui le prit [lui] engagea la tête.</s>
+<s xml:id="m.j6.a1685.m05.s018" corresp="#o.j6.a1685.m05.s018">M. Hamon pensait le saigner du pied, sa poitrine étant mieux et ses crachats meilleurs.</s>
+<s xml:id="m.j6.a1685.m05.s019" corresp="#o.j6.a1685.m05.s019">Mais on ne put le saigner.</s>
+<s xml:id="m.j6.a1685.m05.s020" corresp="#o.j6.a1685.m05.s020">Sur les quatre ou cinq heures, il perdit toute connaissance et n'entendait plus.</s>
+<s xml:id="m.j6.a1685.m05.s021" corresp="#o.j6.a1685.m05.s021">Ce qui obligea à faire les prières au chœur après complies.</s>
+<s xml:id="m.j6.a1685.m05.s022" corresp="#o.j6.a1685.m05.s022">On le fit de même au dehors.</s>
+<s xml:id="m.j6.a1685.m05.s023" corresp="#o.j6.a1685.m05.s023">Il demeura dans cet état jusqu'au lendemain jeudi, à l'heure de none, où il passa sans que la connaissance lui revînt.</s>
+<s xml:id="m.j6.a1685.m05.s024" corresp="#o.j6.a1685.m05.s024">Il y avait une heure qu'on avait encore fait pour lui les prières de la recommandation de l'âme au chœur, et de même au dehors, où la plupart passèrent la plus grande partie de la nuit auprès de lui.</s></p>
+<p><s xml:id="m.j6.a1685.m05.s025" corresp="#o.j6.a1685.m05.s025">Le même jeudi, on avança l'adoration d'un quart d'heure.</s>
+<pb n="239r"/><s xml:id="m.j6.a1685.m05.s026" corresp="#o.j6.a1685.m05.s026">On dit ensuite les vêpres du saint Sacrement, et [puis] ces messieurs chantèrent les vêpres des morts et les trois nocturnes avec les répons.</s>
+<s xml:id="m.j6.a1685.m05.s027" corresp="#o.j6.a1685.m05.s027">La communauté y assista.</s>
+<s xml:id="m.j6.a1685.m05.s028" corresp="#o.j6.a1685.m05.s028">Ce fut M. Bocquillot qui officia.</s>
+<s xml:id="m.j6.a1685.m05.s029" corresp="#o.j6.a1685.m05.s029">Il n'y avait d'ecclésiastiques que les ordinaires, savoir M. Eustace, M. L'Hermite, M. Sanson, M. Thiboust, et un extraordinaire, M. [biffé : Ferrier] le frère de maître Raingarde [?], qui dit deux leçons.</s></p>
+<p><s xml:id="m.j6.a1685.m05.s030" corresp="#o.j6.a1685.m05.s030">Le vendredi 25, après tierce, que l'on sonna à huit heures, ils firent le convoi en chantant le Libera jusqu'au verset Vox de caelis, où ils s'arrêtèrent, et les religieuses commencèrent les laudes des morts en chant.</s>
+<s xml:id="m.j6.a1685.m05.s031" corresp="#o.j6.a1685.m05.s031">Ce fut M. Bocquillot qui y officia, et à la messe, qui fut chantée aussi par les religieuses.</s></p>
+<p><s xml:id="m.j6.a1685.m05.s032" corresp="#o.j6.a1685.m05.s032">[En marge : M. Eustace fut diacre, M. Sanson sous-diacre.]</s></p>
+<p><s xml:id="m.j6.a1685.m05.s033" corresp="#o.j6.a1685.m05.s033">L'enterrement se fit ensuite par ces messieurs.</s>
+<s xml:id="m.j6.a1685.m05.s034" corresp="#o.j6.a1685.m05.s034">Il fut commencé par le Libera, dont ils dirent le premier verset, puis ils reprirent à Vox de caelis, etc., où ils en étaient restés au convoi.</s>
+<s xml:id="m.j6.a1685.m05.s035" corresp="#o.j6.a1685.m05.s035">Tous les gens, sans exception, assistèrent à ce service et à celui de la veille.</s></p>
+<p><s xml:id="m.j6.a1685.m05.s036" corresp="#o.j6.a1685.m05.s036">Le même jour, après vêpres, que l'on avança d'un quart d'heure, on chanta les vêpres et un nocturne des morts avec les répons pour le bout de l'an de M. Grenet.</s>
+<s xml:id="m.j6.a1685.m05.s037" corresp="#o.j6.a1685.m05.s037">M. Berin était arrivé ici à ce sujet dès le jeudi, pendant le service de maître Quentin, ce qui fit différer celui-ci.</s></p>
+<p><s xml:id="m.j6.a1685.m05.s038" corresp="#o.j6.a1685.m05.s038">Le samedi 26, après tierce, on chanta laudes, la messe, et le Libera ensuite, pendant lequel les ecclésiastiques vinrent à la sépulture au cimetière.</s>
+<s xml:id="m.j6.a1685.m05.s039" corresp="#o.j6.a1685.m05.s039">M. Eustace officiait, M. Bocquillot diacre, M. Sanson sous-diacre, M. L'Hermite acolyte, M. Thiboust assistant.</s></p>
+<p><s xml:id="m.j6.a1685.m05.s040" corresp="#o.j6.a1685.m05.s040">Le lundi des Rogations, 28 du mois, la procession se fit à la Croix, et on revint comme à l'ordinaire par l'allée des groseilliers.</s></p>
+<p><s xml:id="m.j6.a1685.m05.s041" corresp="#o.j6.a1685.m05.s041">Le mardi des Rogations, 29, on alla chez M. de Long par le chemin ordinaire.</s>
+<pb n="239v"/><s xml:id="m.j6.a1685.m05.s042" corresp="#o.j6.a1685.m05.s042">En descendant de la terrasse, on entra dans la petite cour des écuries, de celle-ci dans la grande, où l'on tourna sur le pavé le plus proche de la muraille du dehors.</s>
+<s xml:id="m.j6.a1685.m05.s043" corresp="#o.j6.a1685.m05.s043">On fit tout le carré jusqu'à la grande porte blanche, par laquelle on rentre dans le passage de la cuisine et de la cave, que l'on traversa pour rentrer dans le jardin par la porte d'en face, de la manière ordinaire.</s>
+<s xml:id="m.j6.a1685.m05.s044" corresp="#o.j6.a1685.m05.s044">C'est-à-dire par la descente de la Coquille jusqu'à l'allée au-dessus du canal, d'où l'on entra dans celle de la petite maison à Louis, en passant par un petit passage que l'on a fait pour cela, afin de gagner par le pavillon vert ladite allée, que l'on fit tout entière jusqu'à la porte rouge de Saint-Antoine ; de là, on tourna dans le petit jardin de Saint-Paulin, et de là dans le cloître.</s>
+<s xml:id="m.j6.a1685.m05.s045" corresp="#o.j6.a1685.m05.s045">On dit les litanies entières, et le Regina en entrant au chœur.</s></p>
+<p><s xml:id="m.j6.a1685.m05.s046" corresp="#o.j6.a1685.m05.s046">Le mercredi 30, la procession de Montigny arriva pendant que nous faisions la nôtre au jardin.</s>
+<s xml:id="m.j6.a1685.m05.s047" corresp="#o.j6.a1685.m05.s047">Un ecclésiastique des amis de M. le curé dit la messe, qui n'était pas achevée quand nous revînmes.</s>
+<s xml:id="m.j6.a1685.m05.s048" corresp="#o.j6.a1685.m05.s048">Notre procession se fit dans l'allée des Crapauds, de là dans l'allée de l'Ormoir [?], dans la Solitude jusqu'au bout du pont près du glacis.</s>
+<s xml:id="m.j6.a1685.m05.s049" corresp="#o.j6.a1685.m05.s049">Puis on descendit dans la ravine, d'où l'on monta dans l'espalier de Saint-Antoine pour revenir par la basse-cour.</s>
+<s xml:id="m.j6.a1685.m05.s050" corresp="#o.j6.a1685.m05.s050">On ne faisait que commencer le Libera nos en arrivant au chœur.</s>
+<s xml:id="m.j6.a1685.m05.s051" corresp="#o.j6.a1685.m05.s051">Après les litanies, on fit une petite pause pour laisser partir la procession de Montigny, qui s'en retourna en chantant les litanies, après avoir dit trois fois Sancte Laurenti.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

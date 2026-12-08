@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j3.a1664.m09">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. III : septembre 1664 (fol. 29v–30v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17776</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b525094090</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j3.a1664.m09">
+<pb n="29v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f64.item"/>
+<head><s xml:id="o.j3.a1664.m09.s001"><lb n="1"/>9. Acte Du 9. <choice><abbr>Sept<hi rend="sup">bre</hi></abbr><expan>Septembre</expan></choice> 1664.</s></head>
+<p><s xml:id="o.j3.a1664.m09.s002"><lb n="2"/>Aujourd'hui <add place="above">+</add> neuviéme Septembre
+<lb n="3"/>1664.</s>
+<s xml:id="o.j3.a1664.m09.s003">Nous Prieure et Religieuses de l'Abbaïe
+<lb n="4"/>de Port Royal du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement etant au <choice><abbr>Monast<hi rend="sup">re</hi></abbr><expan>Monastere</expan></choice>
+<lb n="5"/>des Champs, soussignées etant assemblées Capitu<lb n="6" break="no"/>lairement en nôtre dit Monastere, Sur l'avis qui
+<lb n="7"/>nous a été donné que le Mardi 26. d'Aout dernier
+<lb n="8"/><choice><abbr>Mg<hi rend="sup">r.</hi></abbr><expan>Monseigneur</expan></choice> l'Archevêque de Paris fut en nôtre Monas<lb n="9" break="no"/>tere de Paris, accompagné de <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Lieutenant
+<lb n="10"/>Civil, du Chevalier du Guet, du Prevôt de
+<lb n="11"/>l'Isle, de plusieurs Commissaires et Exemts et
+<lb n="12"/>d'environ deux cens archers armez: Que là
+<lb n="13"/>sans avoir rendu aucun jugement contre nôtre
+<lb n="14"/>Mere Abbesse et nos Sœurs, il declara qu'il
+<lb n="15"/>étoit venu pour en enlever douze qu'il nomma,
+<lb n="16"/>savoir nôtredite Mere Abbesse, la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Agnès
+<lb n="17"/>la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Marie de l'Incarnation Prieure, et les
+<lb n="18"/>Sœurs Angelique de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jean, Agnès de la Mere
+<lb n="19"/>de Dieu, Madeleine de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Candide, Marguerite
+<lb n="20"/>de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Gertrude, Marie de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Claire, Heleine
+<lb n="21"/>de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Agnès, Anne de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Eugenie, Angelique
+<lb n="22"/>de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Therese et Anne de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Cecile.</s>
+<s xml:id="o.j3.a1664.m09.s004">Et de fait
+<lb n="23"/>il enleva et fit sortir de nôtredit Monastere de
+<lb n="24"/>Paris nosdites Meres et Sœurs sans avoir rendu
+<lb n="25"/>contre elles aucun jugement, sans avoir voulu
+<lb n="26"/>leur donner acte de l'apel qu'elles interjetterent
+<fw type="catch" place="bottom">de</fw><pb n="30r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f65.item"/><fw type="folio" place="top-right">30.</fw><lb n="1"/>de ce procedé violent et inoui, ni en avoir dressé au<lb n="2" break="no"/>cun procès verbal; et les fit mener <choice><abbr>scandaleusem<hi rend="sup">t.</hi></abbr><expan>scandaleusement</expan></choice>
+<lb n="3"/>dans diverses Maisons Religieuses de cette ville où
+<lb n="4"/>nous avons appris qu'elles sont traitées avec une
+<lb n="5"/>dureté sans exemple, ne voiant personne de leurs
+<lb n="6"/>parens, et ne parlant à personne du dedans de
+<lb n="7"/>ces Monasteres, où elles sont regardées comme des
+<lb n="8"/>excommuniées et des heretiques.</s>
+<s xml:id="o.j3.a1664.m09.s005">Que le même jour
+<lb n="9"/>ledit Seigneur Archevêque avoit chassé de <choice><abbr>nôtred.</abbr><expan>nôtredite</expan></choice>
+<lb n="10"/>Maison un Jardinier Anglois qui les sert depuis
+<lb n="11"/>22. ans et qui a quitté son païs pour la foi Ca<lb n="12" break="no"/>tholique, et une de nos Tourieres; et en même
+<lb n="13"/>tems introduit dans <choice><abbr>nôtred.</abbr><expan>nôtredit</expan></choice> Monastere six <choice><abbr>Rel<hi rend="sup">es</hi></abbr><expan>Religieuses</expan></choice>
+<lb n="14"/>de Sainte Marie et deux Tourieres du même
+<lb n="15"/>lieu sans avoir voulu écouter l'apel que nos
+<lb n="16"/>Sœurs restées dans nôtre dit Monastere interjet<lb n="17" break="no"/>terent encore de cette intrusion, et les <choice><abbr>protestatiõs</abbr><expan>protestations</expan></choice>
+<lb n="18"/>de nullité qu'elles firent, comme aussi contre la
+<lb n="19"/>declaration que <choice><abbr>led.</abbr><expan>ledit</expan></choice> Seigneur <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice> leur fit
+<lb n="20"/>qu'il leur donnoit <choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice> Chamillard pour Supe<lb n="21" break="no"/>rieur et pour conseil et Confesseur unique, ce qui
+<lb n="22"/>est contraire à nos Constitutions, qui ordonnent
+<lb n="23"/>que la Communauté aura pour Superieur
+<lb n="24"/>celui qu'elle aura élu, ou qu'elles auront fait
+<lb n="25"/>accepter par <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> l'Archevêque.</s>
+<s xml:id="o.j3.a1664.m09.s006">Ainsi nos
+<lb n="26"/>Meres et Sœurs se trouvent prisonnieres
+<lb n="27"/>tant dedans que dehors nôtre Monastere et
+<lb n="28"/>destituées de toutes sortes de Conseils.</s>
+<s xml:id="o.j3.a1664.m09.s007">C'est pour<fw type="catch" place="bottom">quoi</fw><pb n="30v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f66.item"/><lb n="1" break="no"/>quoi pour remedier à un si grand mal qui viole
+<lb n="2"/>egalement les loix du Roiaume et celles du
+<lb n="3"/>Christianisme nous nous trouvons obligées
+<lb n="4"/>en conscience d'apeler <choice><abbr>comẽ</abbr><expan>comme</expan></choice> d'abus, comme nous
+<lb n="5"/>apelons par ces presentes de toute cette procedure
+<lb n="6"/>de <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> qui est tout à fait abusive et
+<lb n="7"/>insoutenable.</s>
+<s xml:id="o.j3.a1664.m09.s008">Et pour relever nôtredit apel au
+<lb n="8"/>Parlement conjointement à celui de nos Sœurs
+<lb n="9"/>faire intimer sur icelui qui il apartiendra
+<lb n="10"/>et pour suivre l'affaire jusqu'à arrêt definitif,
+<lb n="11"/>plaider, opposer, apeler, elire domicile, substituer
+<lb n="12"/>un ou plusieurs Procureurs, Nous avons fait
+<lb n="13"/>et constitué nôtre Procureur Général et special
+<lb n="14"/><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> N. auquel nous donnons pouvoir de ce faire
+<lb n="15"/>et de faire en outre tout ce qu'audit cas ap<lb n="16" break="no"/>partiendra.</s>
+<s xml:id="o.j3.a1664.m09.s009">Fait et deliberé en nôtredit Mo<lb n="17" break="no"/>nastere de Port Roïal des Champs, Relu
+<lb n="18"/>et signé de nos seings ordinaires dans
+<lb n="19"/>nôtre Chapitre où nous etions assemblées
+<lb n="20"/>au son de la Cloche ledit jour et an que dessus.</s></p>
+<p><s xml:id="o.j3.a1664.m09.s010"><lb n="21"/>Signé de toute la Communauté.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j3.a1664.m09">
+<pb n="29v"/>
+<head><s xml:id="m.j3.a1664.m09.s001" corresp="#o.j3.a1664.m09.s001">Neuvième acte, du 9 septembre 1664.</s></head>
+<p><s xml:id="m.j3.a1664.m09.s002" corresp="#o.j3.a1664.m09.s002">Aujourd'hui, neuf septembre 1664.</s>
+<s xml:id="m.j3.a1664.m09.s003" corresp="#o.j3.a1664.m09.s003">Nous, prieure et religieuses de l'abbaye de Port-Royal du Saint-Sacrement, étant au monastère des Champs, soussignées, assemblées en chapitre en notredit monastère, sur l'avis qui nous a été donné que le mardi 26 août dernier, Monseigneur l'archevêque de Paris vint en notre monastère de Paris, accompagné de M. le lieutenant civil, du chevalier du guet, du prévôt de l'Île, de plusieurs commissaires et exempts et d'environ deux cents archers armés ; que là, sans avoir rendu aucun jugement contre notre mère abbesse et nos sœurs, il déclara qu'il était venu pour en enlever douze, qu'il nomma, à savoir notredite mère abbesse, la mère Agnès, la mère Marie de l'Incarnation, prieure, et les sœurs Angélique de Saint-Jean, Agnès de la Mère de Dieu, Madeleine de Sainte-Candide, Marguerite de Sainte-Gertrude, Marie de Sainte-Claire, Hélène de Sainte-Agnès, Anne de Sainte-Eugénie, Angélique de Sainte-Thérèse et Anne de Sainte-Cécile.</s>
+<pb n="30r"/><s xml:id="m.j3.a1664.m09.s004" corresp="#o.j3.a1664.m09.s004">Et de fait, il enleva et fit sortir de notredit monastère de Paris nosdites mères et sœurs sans avoir rendu contre elles aucun jugement, sans avoir voulu leur donner acte de l'appel qu'elles interjetèrent de ce procédé violent et inouï, ni en avoir dressé aucun procès-verbal ; et il les fit mener scandaleusement dans diverses maisons religieuses de cette ville, où nous avons appris qu'elles sont traitées avec une dureté sans exemple, ne voyant personne de leurs parents et ne parlant à personne du dedans de ces monastères, où elles sont regardées comme des excommuniées et des hérétiques.</s>
+<s xml:id="m.j3.a1664.m09.s005" corresp="#o.j3.a1664.m09.s005">Que le même jour, ledit seigneur archevêque avait chassé de notredite maison un jardinier anglais, qui les sert depuis vingt-deux ans et qui a quitté son pays pour la foi catholique, et l'une de nos tourières ; et qu'il avait en même temps introduit dans notredit monastère six religieuses de Sainte-Marie et deux tourières du même lieu, sans avoir voulu écouter l'appel que nos sœurs restées dans notredit monastère interjetèrent encore de cette intrusion, ni les protestations de nullité qu'elles firent, comme aussi contre la déclaration que ledit seigneur archevêque leur fit qu'il leur donnait M. Chamillard pour supérieur, pour conseil et pour confesseur unique, ce qui est contraire à nos constitutions, qui ordonnent que la communauté aura pour supérieur celui qu'elle aura élu ou qu'elle aura fait accepter par Monseigneur l'archevêque.</s>
+<s xml:id="m.j3.a1664.m09.s006" corresp="#o.j3.a1664.m09.s006">Ainsi nos mères et sœurs se trouvent prisonnières, tant au-dedans qu'au-dehors de notre monastère, et privées de toutes sortes de conseils.</s>
+<pb n="30v"/><s xml:id="m.j3.a1664.m09.s007" corresp="#o.j3.a1664.m09.s007">C'est pourquoi, pour remédier à un si grand mal, qui viole également les lois du royaume et celles du christianisme, nous nous trouvons obligées en conscience d'appeler comme d'abus, comme nous appelons par ces présentes, de toute cette procédure de Monseigneur l'archevêque, qui est tout à fait abusive et insoutenable.</s>
+<s xml:id="m.j3.a1664.m09.s008" corresp="#o.j3.a1664.m09.s008">Et pour relever notredit appel au Parlement conjointement à celui de nos sœurs, faire intimer sur celui-ci qui il appartiendra, et pour suivre l'affaire jusqu'à l'arrêt définitif, plaider, s'opposer, appeler, élire domicile, substituer un ou plusieurs procureurs, nous avons fait et constitué notre procureur général et spécial M. N., auquel nous donnons pouvoir de ce faire et de faire en outre tout ce qu'il appartiendra en pareil cas.</s>
+<s xml:id="m.j3.a1664.m09.s009" corresp="#o.j3.a1664.m09.s009">Fait et délibéré en notredit monastère de Port-Royal des Champs, relu et signé de nos seings ordinaires dans notre chapitre, où nous étions assemblées au son de la cloche, les jour et an que dessus.</s></p>
+<p><s xml:id="m.j3.a1664.m09.s010" corresp="#o.j3.a1664.m09.s010">Signé de toute la communauté.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

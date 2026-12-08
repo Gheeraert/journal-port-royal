@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1674.m06">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : juin 1674 (fol. 166v–167r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1674.m06">
+<pb n="166v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f334.item"/>
+<fw type="head" place="top-right">1674 Juin</fw>
+<head><s xml:id="o.j5.a1674.m06.s001"><lb n="1"/>Juin.</s></head>
+<p><s xml:id="o.j5.a1674.m06.s002"><lb n="2"/>Le Lundy 11.e Jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Barnabé Apres l'Adoration on chan<supplied reason="reliure">ta</supplied> Vespres des Morts pour <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> de Longueville,</s>
+<s xml:id="o.j5.a1674.m06.s003">Et a l'heure <supplied reason="reliure">de la</supplied> lecture le Nocturne avec les <choice><abbr>R.</abbr><expan>Repons</expan></choice>.</s></p>
+<p><s xml:id="o.j5.a1674.m06.s004"><lb n="3"/><note place="margin">Service pour <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> de Longueville</note>Le Mardy 12.e Apres Tierces Laudes &amp; la Messe puis le <supplied reason="reliure">{la:Libera}</supplied> qui se chanta sur la representation au dehors sans entrer.</s>
+<s xml:id="o.j5.a1674.m06.s005">On dit que ce service se fera ainsy tous les ans.</s></p>
+<p><s xml:id="o.j5.a1674.m06.s006"><lb n="4"/>Le Samedy 16.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld et <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Bellisy amenerent a<supplied reason="reliure">u parloir</supplied> <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Roche pour dire a Dieu a la Communauté ayant ses <supplied reason="reliure">Bulles</supplied>.</s>
+<s xml:id="o.j5.a1674.m06.s007">Il y avoit avec elle une autre <choice><abbr>R.se</abbr><expan>Religieuse</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Dizier qui venoit po<supplied reason="reliure">ur</supplied> demeurer icy quelque temps.</s>
+<s xml:id="o.j5.a1674.m06.s008">C'est celle pour qui <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> de Cha<supplied reason="reliure">alons</supplied> avoit demandé place l'année passée et de laquelle nous avons d<supplied reason="reliure">eja parlé</supplied>.</s></p>
+<p><s xml:id="o.j5.a1674.m06.s009"><lb n="5"/>Le Lundy 18.e L'ancienne Abbesse de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Dizier &amp; les deux Dam<supplied reason="reliure">es de</supplied> Roche partirent d'icy pour s'en retourner a Paris &amp; de la a leur Abba<supplied reason="reliure">ye</supplied>.</s>
+<s xml:id="o.j5.a1674.m06.s010"><supplied reason="reliure">Elles</supplied> temoignerent en s'en allant beaucoup d'edification et de regret de qui<supplied reason="reliure">tter la</supplied> Maison qui estoit aussy de sa part fort edifiée de leur conduitte ayant p<supplied reason="reliure">aru</supplied> estre fort touchées et dans de grands mouvemens de penitence, au<supplied reason="reliure">ec beau</supplied>coup de desir de s'instruire <del rend="strikethrough">de s'instruire</del> et de se renouveller, su<supplied reason="reliure">rtout</supplied> l'Ancienne Abbesse qui voulut pour cela estre au Noviciat et s'a<supplied reason="reliure">ssu</supplied>jettir a toutes choses comme une Novice pendant le temps qu'elle <supplied reason="reliure">y fut</supplied></s>
+<s xml:id="o.j5.a1674.m06.s011">de quoy les autres avoient moins de besoin ayant tousjours esté dans une maison reglée.</s></p>
+<p><s xml:id="o.j5.a1674.m06.s012"><lb n="6"/><note place="margin">1.ere fois</note>Le Mecredy 27.e Nostre Mere fit venir au <choice><abbr>Chap.</abbr><expan>Chapitre</expan></choice> <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Oportu<supplied reason="reliure">ne et</supplied> <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Françoise Catherine pour leur parler sur la regle</s></p>
+<p><s xml:id="o.j5.a1674.m06.s013"><lb n="7"/><note place="margin">1.ere fois</note>Le Samedy 30.e Ce fut <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Marcelline &amp; <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Anastasie <supplied reason="reliure">qui</supplied> y allerent,</s>
+<s xml:id="o.j5.a1674.m06.s014"><choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Sophie y avoit esté le Lundy ou le Mardy
+<pb n="167r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f335.item"/><fw type="head" place="top-right">1674 Juillet</fw><fw type="folio" place="top-right">167</fw><lb n="1"/>precedent</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1674.m06">
+<pb n="166v"/>
+<head><s xml:id="m.j5.a1674.m06.s001" corresp="#o.j5.a1674.m06.s001">Juin</s></head>
+<p><s xml:id="m.j5.a1674.m06.s002" corresp="#o.j5.a1674.m06.s002">Le lundi 11, jour de saint Barnabé, après l'Adoration, on chanta les Vêpres des morts pour Monseigneur de Longueville.</s>
+<s xml:id="m.j5.a1674.m06.s003" corresp="#o.j5.a1674.m06.s003">Et à l'heure de la lecture, le nocturne avec les répons.</s></p>
+<p><s xml:id="m.j5.a1674.m06.s004" corresp="#o.j5.a1674.m06.s004">[Note marginale : Service pour Monseigneur de Longueville.] Le mardi 12, après Tierce, Laudes et la messe, puis le Libera, qui se chanta sur la représentation, au dehors, sans entrer.</s>
+<s xml:id="m.j5.a1674.m06.s005" corresp="#o.j5.a1674.m06.s005">On dit que ce service se fera ainsi tous les ans.</s></p>
+<p><s xml:id="m.j5.a1674.m06.s006" corresp="#o.j5.a1674.m06.s006">Le samedi 16, M. Arnauld et Mme de Bellisy amenèrent au parloir Mme de Roche, pour dire adieu à la communauté, maintenant qu'elle avait ses bulles.</s>
+<s xml:id="m.j5.a1674.m06.s007" corresp="#o.j5.a1674.m06.s007">Il y avait avec elle une autre religieuse de Saint-Dizier, qui venait demeurer ici quelque temps.</s>
+<s xml:id="m.j5.a1674.m06.s008" corresp="#o.j5.a1674.m06.s008">C'est celle pour qui Monseigneur de Châlons avait demandé une place l'année passée, et dont nous avons déjà parlé.</s></p>
+<p><s xml:id="m.j5.a1674.m06.s009" corresp="#o.j5.a1674.m06.s009">Le lundi 18, l'ancienne abbesse de Saint-Dizier et les deux dames de Roche partirent d'ici pour retourner à Paris, et de là à leur abbaye.</s>
+<s xml:id="m.j5.a1674.m06.s010" corresp="#o.j5.a1674.m06.s010">Elles témoignèrent en partant beaucoup d'édification et de regret de quitter la maison, qui était aussi de son côté fort édifiée de leur conduite, car elles avaient paru fort touchées et dans de grands mouvements de pénitence, avec un grand désir de s'instruire et de se renouveler, surtout l'ancienne abbesse, qui voulut pour cela être au noviciat et s'assujettir à toutes choses comme une novice pendant le temps qu'elle y fut.</s>
+<s xml:id="m.j5.a1674.m06.s011" corresp="#o.j5.a1674.m06.s011">Les autres en avaient moins besoin, ayant toujours été dans une maison réglée.</s></p>
+<p><s xml:id="m.j5.a1674.m06.s012" corresp="#o.j5.a1674.m06.s012">[Note marginale : Première fois.] Le mercredi 27, notre Mère fit venir au chapitre ma sœur Opportune et ma sœur Françoise-Catherine pour leur parler sur la règle.</s></p>
+<p><s xml:id="m.j5.a1674.m06.s013" corresp="#o.j5.a1674.m06.s013">[Note marginale : Première fois.] Le samedi 30, ce furent ma sœur Marcelline et ma sœur Anastasie qui y allèrent.</s>
+<pb n="167r"/><s xml:id="m.j5.a1674.m06.s014" corresp="#o.j5.a1674.m06.s014">Ma sœur Sophie y avait été le lundi ou le mardi précédent.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

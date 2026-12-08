@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1682.m05">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mai 1682 : processions des Rogations et de la Pentecôte ; tremblement de terre du 12 mai (fol. 168v–169v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1682.m05">
+<pb n="168v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f376.item"/>
+<fw type="head" place="top-right">1682. May</fw>
+<head><s xml:id="o.j6.a1682.m05.s001"><lb n="1"/>May.</s></head>
+<p><s xml:id="o.j6.a1682.m05.s002"><lb n="2"/><note place="margin">Mecredy des Rogations</note></s></p>
+<p><s xml:id="o.j6.a1682.m05.s003"><lb n="3"/>Le Mecredy 6.e A six heures La procession de Montigny arriua comme l'on sonnoit la nostre que l'on fit au Cloistre parce qu'il commença a pleuuoir <del rend="strikethrough">quand</del> <add place="above">lors</add> que l'on y allait.</s>
+<s xml:id="o.j6.a1682.m05.s004">Ils chantoient en entrant dans l'Eglise le verset du <choice><abbr>R.</abbr><expan>Repons</expan></choice> de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Laurens.</s>
+<s xml:id="o.j6.a1682.m05.s005">Apres l'oraison de ce saint ils dirent <foreign xml:lang="la" rend="underline">Regina</foreign> &amp; <foreign xml:lang="la" rend="underline">Al.</foreign></s>
+<s xml:id="o.j6.a1682.m05.s006">puis <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé commença la Messe pendant laquelle nous fismes la Procession que l'on termina au Chapitre, a cause <add place="above">que</add> <del rend="strikethrough">de</del> celle de Montigny <del rend="strikethrough">qui</del> estoit preste de s'en aller, &amp; qui ne commença neantmoins ses litanies que comme on reuenoit de la nostre</s></p>
+<p><s xml:id="o.j6.a1682.m05.s007"><lb n="4"/><note place="margin">″ Le Mardy dans l'octaue de l'Ascension douzieme du Mois la terre trembla en diuers lieux A Paris a Gif, haute bruyere ceans <choice><abbr>plus.rs</abbr><expan>plusieurs</expan></choice> Conuens &amp;c.</note></s></p>
+<p><s xml:id="o.j6.a1682.m05.s008"><lb n="5"/>Le Mardy de la Pentecoste 19.e du Mois A Midy et demy vint celle de Poissy chantant la reprise du <choice><abbr>R.</abbr><expan>Repons</expan></choice> de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Vierge <foreign xml:lang="la" rend="underline">Felix namque</foreign>, apres le verset &amp; le <foreign xml:lang="la" rend="underline">Gloria Patri</foreign>, <foreign xml:lang="la" rend="underline">Regina coeli</foreign> suiui de l'oraison</s>
+<s xml:id="o.j6.a1682.m05.s009">puis les litanies qu'ils commencerent par <foreign xml:lang="la" rend="underline">Sancta Maria</foreign> qu'ils repetterent trois fois sans auoir dit <del rend="strikethrough"><gap reason="illisible"/></del> <foreign xml:lang="la" rend="underline">Kirie</foreign> auparauant</s></p>
+<p><s xml:id="o.j6.a1682.m05.s010"><lb n="6"/><note place="margin">A 3 heures et demie Elles reuenoient l'vne et l'autre de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Julienne</note></s></p>
+<p><s xml:id="o.j6.a1682.m05.s011"><lb n="7"/>Bientost apres arriua Montigny.</s>
+<s xml:id="o.j6.a1682.m05.s012">Ils chanterent d'abord <foreign xml:lang="la" rend="underline">Veni Creator</foreign> le verset et l'oraison <foreign xml:lang="la" rend="underline">Adsit nobis</foreign>, <foreign xml:lang="la" rend="underline">Tantum ergo Sacramentum</foreign> deux fois <foreign xml:lang="la" rend="underline">Genitori genitoque</foreign> l'oraison <foreign xml:lang="la" rend="underline">Deus qui nobis</foreign> &amp;c</s>
+<s xml:id="o.j6.a1682.m05.s013">Puis les grandes Litanies en s'en retournant.</s></p>
+<p><s xml:id="o.j6.a1682.m05.s014"><lb n="8"/>Le Jeudy 28. feste du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le tourneux chanta la Messe &amp; porta le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement a la procession</s>
+<s xml:id="o.j6.a1682.m05.s015"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Beaupuits encensa, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnodin &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite furent Dia<supplied reason="reliure">cre</supplied> &amp; Soudiacre &amp; porterent le daix auec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le fort &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Jan<supplied reason="reliure">uier</supplied></s>
+<s xml:id="o.j6.a1682.m05.s016"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> thibout &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> des touches portoient des cierges &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Sacristin seruoit celuy qui encensoit.</s></p>
+<p><s xml:id="o.j6.a1682.m05.s017"><lb n="9"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le tourneux precha l'apres dinée.</s></p>
+<p><s xml:id="o.j6.a1682.m05.s018"><lb n="10"/>Le Dimanche 31. Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnodin <gap reason="illisible"/></s>
+<s xml:id="o.j6.a1682.m05.s019">C'est vn prestre de la parroisse de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Paul qui estime fort la Maison &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnau<supplied reason="reliure">ld</supplied></s>
+<pb n="169r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f377.item"/><fw type="folio" place="top-right">169</fw></p>
+<p><s xml:id="o.j6.a1682.m05.s020"><lb n="1"/>″ L'on a sceu depuis que ce tremblement de terre a esté fort loin et a fait de grands desordres,</s>
+<s xml:id="o.j6.a1682.m05.s021">en des endroits ou il a duré long temps, En quelques vns <add place="above">il a continué</add> plus d'vn Mois, en d'autres il s'est fait des concauitez &amp; comme des abysmes, des colines se sont eloignées de leur place ordinaire de <gap reason="illisible"/> toises, des Maisons ont esté abismées des clochers renuersez,</s>
+<s xml:id="o.j6.a1682.m05.s022">Ca esté partout a la mesme heure a deux heures apres Minuit,</s>
+<s xml:id="o.j6.a1682.m05.s023">Comme c'est l'heure de Matines <del rend="strikethrough">ceux</del>, plusieurs <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> qui y alloient et marchoient ne s'en apperceurent point, cela n'ayant pas duré la longueur d'vn <foreign xml:lang="la" rend="underline">Miserere</foreign>,</s>
+<s xml:id="o.j6.a1682.m05.s024">Mais <add place="above">la plus part de</add> <del rend="strikethrough">toutes</del> les autres qui estoient dans leur lit et qui n'y deuoient pas aller le sentirent &amp; l'entendirent,</s>
+<s xml:id="o.j6.a1682.m05.s025">Et celles <add place="above">de mesme</add> qui estoient en vne place,</s>
+<s xml:id="o.j6.a1682.m05.s026"><choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> <choice><abbr>Mag.</abbr><expan>Magdelaine</expan></choice> christine qui estoit au Choeur sentit les chaises remuer,</s>
+<s xml:id="o.j6.a1682.m05.s027"><del rend="strikethrough"><choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Marg. Lucie</del> <add place="above">Vne autre</add> vit les pilliers des bas costez bransler,</s>
+<s xml:id="o.j6.a1682.m05.s028"><del rend="strikethrough">&amp;</del> Il n'y eut point de lieu excepté l'<unclear>Ab.</unclear> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Bernard ou quelqu'vn ne s'en apperceut quelque eloignez qu'ils fussent les vns des autres</s>
+<s xml:id="o.j6.a1682.m05.s029">A tous les deux Dortoirs et en tous les endroits <del rend="strikethrough">du</del> <add place="above">de ces</add> Dortoirs, A l'Infirmerie et a toutes les Chambres des enuirons, Au petit Dortoir de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist Aux Chambres de la Galerie, A <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Epiphane, a la Chambre de <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Jeanne Marthe.</s>
+<s xml:id="o.j6.a1682.m05.s030">Les premieres qui en parlerent furent les malades de l'infirmerie qui ayant ouy &amp; senti ce tremblement toutes ensemble en parlerent le matin comme de quelque chose qu'ils croyoient estre arriué au Dortoir dont ils auoient senty et ouy le bruit,</s>
+<s xml:id="o.j6.a1682.m05.s031">Mais il se trouua que celles qui l'apprirent <add place="above">d'elles</add> par rencontre <del rend="strikethrough">dirent</del> et qui n'osoient dire ce qui leur estoit arriué croyant que c'estoit imagination et resuerie, s'estoient <del rend="strikethrough"><gap reason="illisible"/></del> <add place="above">aussi</add> presque toutes chacune en leur particulier apperceu de ce tremblement.</s>
+<s xml:id="o.j6.a1682.m05.s032">Comme il estoit alors le temps de la retraite des dix jours pendant lesquels on ne fait point de Conference, plusieurs n'en parlerent point qu'apres que ce temps fut passé qu'il se trouua peu de personnes qui ne l'eussent senty ou entendu en diuerses manieres.</s>
+<s xml:id="o.j6.a1682.m05.s033">Ce qui augmenta la crainte d'vne chose si extraordinaire dont on n'auoit pas eu la mesme peur qu'elle deuoit faire a cause que son peu de durée faisoit quasy douter qu'il n'y eust quelque imagination dont on auroit pû
+<pb n="169v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f378.item"/><lb n="1"/>se railler.</s>
+<s xml:id="o.j6.a1682.m05.s034">Peu de personnes au dehors s'apperceurent d<supplied reason="reliure">u</supplied> tremblement,</s>
+<s xml:id="o.j6.a1682.m05.s035">Il n'y eut que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> fontenelle icy bas &amp; <unclear>Chen</unclear><supplied reason="reliure">…</supplied> aux Granges,</s>
+<s xml:id="o.j6.a1682.m05.s036">Au moins nous n'auons appris que ceux la.</s></p>
+<p><s xml:id="o.j6.a1682.m05.s037"><lb n="2"/>Nous apprismes deux jours apres <del rend="strikethrough">que</del> par vn passant qui venoit de Gif que la mesme chose estoit arriuée en ce pays <del rend="strikethrough">de quoy</del> <add place="above">que</add> les Religieuses auoient eu vne extreme frayeur n'<supplied reason="reliure">en</supplied> ayant eu que dix qui ne s'en fussent pas apperceues.</s></p>
+<p><s xml:id="o.j6.a1682.m05.s038"><lb n="3"/>Le lendemain Mecredy 13.e du Mois on fit vne procession dans le Jardin pour demander misericorde a Dieu,</s>
+<s xml:id="o.j6.a1682.m05.s039">On y chanta les litanies de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Vierge, Les <foreign xml:lang="la" rend="underline">Sanctus</foreign> deuant la Croix du Cimetiere, et des pseaumes en reuenant.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1682.m05">
+<pb n="168v"/>
+<head><s xml:id="m.j6.a1682.m05.s001" corresp="#o.j6.a1682.m05.s001">Mai.</s></head>
+<p><s xml:id="m.j6.a1682.m05.s002" corresp="#o.j6.a1682.m05.s002">[En marge : Mercredi des Rogations.]</s></p>
+<p><s xml:id="m.j6.a1682.m05.s003" corresp="#o.j6.a1682.m05.s003">Le mercredi 6, à six heures, la procession de Montigny arriva comme on sonnait la nôtre, qu'on fit au cloître, parce qu'il commença à pleuvoir au moment où l'on y allait.</s>
+<s xml:id="m.j6.a1682.m05.s004" corresp="#o.j6.a1682.m05.s004">Ils chantaient en entrant dans l'église le verset du répons de saint Laurent.</s>
+<s xml:id="m.j6.a1682.m05.s005" corresp="#o.j6.a1682.m05.s005">Après l'oraison de ce saint, ils dirent le Regina [coeli] et l'Alleluia.</s>
+<s xml:id="m.j6.a1682.m05.s006" corresp="#o.j6.a1682.m05.s006">Puis M. le curé commença la messe, pendant laquelle nous fîmes la procession, qu'on termina au chapitre, parce que celle de Montigny était prête à s'en aller, et qui ne commença néanmoins ses litanies qu'au moment où l'on revenait de la nôtre.</s></p>
+<p><s xml:id="m.j6.a1682.m05.s007" corresp="#o.j6.a1682.m05.s007">[En marge : ″ Le mardi dans l'octave de l'Ascension, douzième du mois, la terre trembla en divers lieux : à Paris, à Gif, à Hautebruyère, céans, dans plusieurs couvents, etc.]</s></p>
+<p><s xml:id="m.j6.a1682.m05.s008" corresp="#o.j6.a1682.m05.s008">Le mardi de la Pentecôte, 19 du mois, à midi et demi, vint celle de Poissy, chantant la reprise du répons de la Sainte Vierge Felix namque ; après le verset et le Gloria Patri, le Regina coeli, suivi de l'oraison.</s>
+<s xml:id="m.j6.a1682.m05.s009" corresp="#o.j6.a1682.m05.s009">Puis les litanies, qu'ils commencèrent par Sancta Maria, répété trois fois, sans avoir dit auparavant le Kyrie.</s></p>
+<p><s xml:id="m.j6.a1682.m05.s010" corresp="#o.j6.a1682.m05.s010">[En marge : À trois heures et demie, elles revenaient l'une et l'autre de Sainte-Julienne.]</s></p>
+<p><s xml:id="m.j6.a1682.m05.s011" corresp="#o.j6.a1682.m05.s011">Bientôt après arriva Montigny.</s>
+<s xml:id="m.j6.a1682.m05.s012" corresp="#o.j6.a1682.m05.s012">Ils chantèrent d'abord le Veni Creator, le verset et l'oraison Adsit nobis, deux fois le Tantum ergo Sacramentum, le Genitori genitoque, l'oraison Deus qui nobis, etc.</s>
+<s xml:id="m.j6.a1682.m05.s013" corresp="#o.j6.a1682.m05.s013">Puis les grandes litanies en s'en retournant.</s></p>
+<p><s xml:id="m.j6.a1682.m05.s014" corresp="#o.j6.a1682.m05.s014">Le jeudi 28, fête du Saint-Sacrement, M. Le Tourneux chanta la messe et porta le Saint-Sacrement à la procession.</s>
+<s xml:id="m.j6.a1682.m05.s015" corresp="#o.j6.a1682.m05.s015">M. de Beaupuis encensa ; M. Arnodin et M. l'Hermite furent diacre et sous-diacre, et portèrent le dais avec M. Le Fort et M. Janvier.</s>
+<s xml:id="m.j6.a1682.m05.s016" corresp="#o.j6.a1682.m05.s016">M. Thiboust et M. des Touches portaient des cierges, et M. le sacristain servait celui qui encensait.</s></p>
+<p><s xml:id="m.j6.a1682.m05.s017" corresp="#o.j6.a1682.m05.s017">M. Le Tourneux prêcha l'après-dînée.</s></p>
+<p><s xml:id="m.j6.a1682.m05.s018" corresp="#o.j6.a1682.m05.s018">Le dimanche 31, ce fut M. Arnodin […].</s>
+<s xml:id="m.j6.a1682.m05.s019" corresp="#o.j6.a1682.m05.s019">C'est un prêtre de la paroisse de Saint-Paul, qui estime fort la maison et M. Arnauld.</s>
+<pb n="169r"/></p>
+<p><s xml:id="m.j6.a1682.m05.s020" corresp="#o.j6.a1682.m05.s020">″ On a su depuis que ce tremblement de terre s'est étendu fort loin et a fait de grands dégâts.</s>
+<s xml:id="m.j6.a1682.m05.s021" corresp="#o.j6.a1682.m05.s021">En certains endroits il a duré longtemps, en quelques-uns il a continué plus d'un mois ; en d'autres il s'est fait des cavités et comme des abîmes ; des collines se sont éloignées de leur place ordinaire de […] toises ; des maisons ont été englouties, des clochers renversés.</s>
+<s xml:id="m.j6.a1682.m05.s022" corresp="#o.j6.a1682.m05.s022">Partout ce fut à la même heure, à deux heures après minuit.</s>
+<s xml:id="m.j6.a1682.m05.s023" corresp="#o.j6.a1682.m05.s023">Comme c'est l'heure de matines, plusieurs sœurs qui y allaient et marchaient ne s'en aperçurent point, la secousse n'ayant pas duré le temps d'un Miserere.</s>
+<s xml:id="m.j6.a1682.m05.s024" corresp="#o.j6.a1682.m05.s024">Mais la plupart des autres, qui étaient dans leur lit et ne devaient pas y aller, le sentirent et l'entendirent.</s>
+<s xml:id="m.j6.a1682.m05.s025" corresp="#o.j6.a1682.m05.s025">Et de même celles qui étaient immobiles en un endroit.</s>
+<s xml:id="m.j6.a1682.m05.s026" corresp="#o.j6.a1682.m05.s026">Ma sœur Madeleine-Christine, qui était au chœur, sentit les chaises remuer.</s>
+<s xml:id="m.j6.a1682.m05.s027" corresp="#o.j6.a1682.m05.s027">Une autre vit les piliers des bas-côtés branler.</s>
+<s xml:id="m.j6.a1682.m05.s028" corresp="#o.j6.a1682.m05.s028">Il n'y eut point d'endroit, excepté l'Ab. [?] de Saint-Bernard, où quelqu'un ne s'en aperçût, si éloignés qu'ils fussent les uns des autres.</s>
+<s xml:id="m.j6.a1682.m05.s029" corresp="#o.j6.a1682.m05.s029">Dans les deux dortoirs, et en tous les endroits de ces dortoirs, à l'infirmerie et dans toutes les chambres des environs, au petit dortoir de Saint-Benoît, aux chambres de la galerie, à Saint-Épiphane, à la chambre de ma sœur Jeanne-Marthe.</s>
+<s xml:id="m.j6.a1682.m05.s030" corresp="#o.j6.a1682.m05.s030">Les premières qui en parlèrent furent les malades de l'infirmerie, qui, ayant entendu et senti ce tremblement toutes ensemble, en parlèrent le matin comme de quelque chose qu'elles croyaient être arrivé au dortoir, dont elles avaient senti et entendu le bruit.</s>
+<s xml:id="m.j6.a1682.m05.s031" corresp="#o.j6.a1682.m05.s031">Mais il se trouva que celles qui l'apprirent d'elles par hasard, et qui n'osaient dire ce qui leur était arrivé, croyant que c'était imagination et rêverie, s'étaient presque toutes aussi, chacune en particulier, aperçues de ce tremblement.</s>
+<s xml:id="m.j6.a1682.m05.s032" corresp="#o.j6.a1682.m05.s032">Comme c'était alors le temps de la retraite des dix jours, pendant lesquels on ne fait point de conférence, plusieurs n'en parlèrent qu'une fois ce temps passé, et il se trouva peu de personnes qui ne l'eussent senti ou entendu de diverses manières.</s>
+<pb n="169v"/><s xml:id="m.j6.a1682.m05.s033" corresp="#o.j6.a1682.m05.s033">Ce qui augmenta la crainte d'une chose si extraordinaire, dont on n'avait pas eu la peur qu'elle devait inspirer, parce que son peu de durée faisait presque douter qu'il n'y eût là quelque imagination dont on aurait pu se moquer.</s>
+<s xml:id="m.j6.a1682.m05.s034" corresp="#o.j6.a1682.m05.s034">Peu de personnes au dehors s'aperçurent du tremblement.</s>
+<s xml:id="m.j6.a1682.m05.s035" corresp="#o.j6.a1682.m05.s035">Il n'y eut que M. Fontenelle, ici en bas, et Chen[…] [?] aux Granges.</s>
+<s xml:id="m.j6.a1682.m05.s036" corresp="#o.j6.a1682.m05.s036">Du moins nous n'avons appris que ceux-là.</s></p>
+<p><s xml:id="m.j6.a1682.m05.s037" corresp="#o.j6.a1682.m05.s037">Nous apprîmes deux jours après, par un passant qui venait de Gif, que la même chose était arrivée en ce pays-là, et que les religieuses en avaient eu une extrême frayeur, dix d'entre elles seulement ne s'en étant pas aperçues.</s></p>
+<p><s xml:id="m.j6.a1682.m05.s038" corresp="#o.j6.a1682.m05.s038">Le lendemain, mercredi 13 du mois, on fit une procession dans le jardin pour demander miséricorde à Dieu.</s>
+<s xml:id="m.j6.a1682.m05.s039" corresp="#o.j6.a1682.m05.s039">On y chanta les litanies de la Sainte Vierge, les Sanctus devant la croix du cimetière, et des psaumes en revenant.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

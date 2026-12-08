@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1693.m10">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : octobre 1693 : M. Marignier reçoit les sacrements (fol. 341v–341v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1693.m10">
+<pb n="341v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f730.item"/>
+<fw type="head" place="top-right">1693.</fw>
+<head><s xml:id="o.j6.a1693.m10.s001"><lb n="1"/>Octobre</s></head>
+<p><s xml:id="o.j6.a1693.m10.s002"><lb n="2"/>Le Mecredy 14.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace donna les <choice><abbr>S.S.</abbr><expan>Saints Sacremens</expan></choice> a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner qui étoit tombé malade il y auoit vn mois enuiron et qui <del rend="strikethrough">auoit</del> étoit si fort empiré vers le Midy que l'on le trouua comme vn homme qui alloit mourir ne parlant presque plus.</s>
+<s xml:id="o.j6.a1693.m10.s003">On crut ne deuoir pas differer ses <choice><abbr>S.S.</abbr><expan>Saints Sacremens</expan></choice> d'vn moment,</s>
+<s xml:id="o.j6.a1693.m10.s004">Ainsi on les luy donna vers les deux heures,</s>
+<s xml:id="o.j6.a1693.m10.s005"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> son frere étoit arriué vers le Midy sans sçauoir l'état ou il etoit</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1693.m10">
+<pb n="341v"/>
+<head><s xml:id="m.j6.a1693.m10.s001" corresp="#o.j6.a1693.m10.s001">Octobre.</s></head>
+<p><s xml:id="m.j6.a1693.m10.s002" corresp="#o.j6.a1693.m10.s002">Le mercredi 14, M. Eustace donna les saints sacrements à M. Marignier, qui était tombé malade il y avait un mois environ, et qui avait si fort empiré vers midi qu'on le trouva comme un homme qui allait mourir, ne parlant presque plus.</s>
+<s xml:id="m.j6.a1693.m10.s003" corresp="#o.j6.a1693.m10.s003">On crut ne devoir pas différer ses sacrements d'un moment.</s>
+<s xml:id="m.j6.a1693.m10.s004" corresp="#o.j6.a1693.m10.s004">Ainsi on les lui donna vers deux heures.</s>
+<s xml:id="m.j6.a1693.m10.s005" corresp="#o.j6.a1693.m10.s005">Monsieur son frère était arrivé vers midi, sans savoir l'état où il était.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

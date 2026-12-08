@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1695.m08p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : août 1695 : lettre de Bruxelles sur le bombardement (15 août) ; lettre d'une parente à la sœur Marie-Angélique de Sainte-Thérèse (24 août) (fol. 370r–372v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1695.m08p">
+<pb n="370r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f789.item"/>
+<fw type="folio" place="top-right">370</fw>
+<head><s xml:id="o.j6.a1695.m08p.s001"><lb n="1"/>de Bruxelles le 15 aout 95</s></head>
+<p type="piece"><s xml:id="o.j6.a1695.m08p.s002"><lb n="2"/>Je n'ay point voulu manquer a vous faire part du pitoiable <del rend="strikethrough">estat lequel</del> <add place="above">dans</add> le marechal de villeroy a mis notre ville de Bruxelles par vne incendie qui ne s'est jamais veue de pareille, tant par bombes que par canons et boulets rouges qui ont commencee a tirer le 13 a sept heures du soir auec 28 a 30 mortiers qui ont tiré auec la derniere cruauté,</s>
+<s xml:id="o.j6.a1695.m08p.s003">enfin ils ont brulle plus de la moitié de la ville et le feu brulle encore en plusieurs endroits.</s>
+<s xml:id="o.j6.a1695.m08p.s004"><del rend="strikethrough">on</del> enfin ce n'est qu'vn monceaux de pierre de tant de beaux battiments et des eglises dont voici les noms</s>
+<s xml:id="o.j6.a1695.m08p.s005">l'eglise de la chapelle, de la paroisse de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Nicolas, <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Gery, <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Jean, la chapelle de l'hopital, la magdelaine, la chapelle de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> anne les vrsulaines, les brigitines, les carmes chaussés les bougars les dominiquains, les recolets, notre dame de bon secours, les soeurs noires, la maison de ville, le mont de pieté, la maison de l'infante elisabeth</s>
+<s xml:id="o.j6.a1695.m08p.s006">enfin je ne vous <del rend="strikethrough">scaurois</del> en scaurois assez exprimer la desolation</s>
+<pb n="371r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f791.item"/><fw type="folio" place="top-right">371</fw></p>
+<head><s xml:id="o.j6.a1695.m08p.s007"><lb n="1"/>Ce 24 Aoust 1695</s></head>
+<p type="piece"><s xml:id="o.j6.a1695.m08p.s008"><lb n="2"/>Je ne puis m'empescher de vous ecrire vne nouuelle bien terrible que ie viens d'aprendre sur le champ</s>
+<s xml:id="o.j6.a1695.m08p.s009">qui est que les Curez de paris ayant resolu de faire tous ensemble vn seruice solemnel <add place="above"><unclear>pour l'archeuesque</unclear></add> dans l'eglise de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Paul ils prierent Monsieur de Blampignon vre Curé de se charger d'y faire l'oraison funebre de feu <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'archeuesque</s>
+<s xml:id="o.j6.a1695.m08p.s010">il ne le voula pas accepter sans scauoir la volonté du roy</s>
+<s xml:id="o.j6.a1695.m08p.s011">il fut a versaille pour cela</s>
+<s xml:id="o.j6.a1695.m08p.s012">mais le roy luy fit dire par le pere de la Chese qu'il ne falloit point faire ce seruice ny d'oraison funebre</s>
+<s xml:id="o.j6.a1695.m08p.s013">Monsieur de Bontemps qui le rancontra la dit a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Blampignon que l'archeuesque estoit mort bien a propos pour empescher vne ruine</s>
+<s xml:id="o.j6.a1695.m08p.s014">parce qu'il auoit esté resolu de reunir les deux maisons en vne qu'il n'y auroit esté que celle de paris qui eust subsisté et que toutes les religieuses de la maison des champs auroiet esté dispersée en plusieurs maisons
+<pb n="372r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f793.item"/><fw type="folio" place="top-right">372</fw><lb n="1"/>ausquelles on auroit donné de tres petites pensions</s>
+<s xml:id="o.j6.a1695.m08p.s015">cela estoit si bien arresté et resolu qu'on alloit trauailler incessament a vous enleuer toutes</s>
+<s xml:id="o.j6.a1695.m08p.s016">il ne falloit pas que ce miserable homme mourut plus tard pour empescher l'accomplissement de son detestable dessein</s>
+<s xml:id="o.j6.a1695.m08p.s017">vous voyez par la ma chere Cousine le soin que dieu prend de vous proteger</s>
+<s xml:id="o.j6.a1695.m08p.s018">cela merite de grandes actions de graces</s>
+<s xml:id="o.j6.a1695.m08p.s019">dieu mercy nous auons vn digne archeuesque et on a tout lieu d'esperer qu'il se conduira en vray pasteur.</s>
+<s xml:id="o.j6.a1695.m08p.s020">je suis toujours bien mortifiée de ne pouuoir auoir l'honneur de vous voir si toit</s>
+<s xml:id="o.j6.a1695.m08p.s021">en faisant part de cette nouuelle a <choice><abbr>vre</abbr><expan>vôtre</expan></choice> mere je vous prie de l'assurer de mes tres humbles respects et d'estre bien persuadée que je suis parfaitement a vous <unclear>et votre tres humble seruante</unclear> <supplied reason="reliure">…</supplied></s></p>
+<p type="piece"><s xml:id="o.j6.a1695.m08p.s022"><lb n="2"/>J'ay sceu d'original que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la barde que vous auiez nommé pour superieur est <unclear>tres</unclear> opposé a tout ce qui a raport a <choice><abbr>vre</abbr><expan>vôtre</expan></choice> maison</s>
+<s xml:id="o.j6.a1695.m08p.s023">il faudroit <supplied reason="reliure">…</supplied> de personne que vous choisirez</s>
+<pb n="372v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f794.item"/></p>
+<head><s xml:id="o.j6.a1695.m08p.s024"><lb n="1"/>A Ma tres chere Ma tres chere Soeur Marie Angelique de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Therese A port royal des champs</s></head>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1695.m08p">
+<pb n="370r"/>
+<head><s xml:id="m.j6.a1695.m08p.s001" corresp="#o.j6.a1695.m08p.s001">De Bruxelles, le 15 août 1695.</s></head>
+<p type="piece"><s xml:id="m.j6.a1695.m08p.s002" corresp="#o.j6.a1695.m08p.s002">Je n'ai point voulu manquer de vous faire part du pitoyable état dans lequel le maréchal de Villeroy a mis notre ville de Bruxelles par un incendie tel qu'on n'en a jamais vu de pareil, tant par les bombes que par les canons et les boulets rouges, qui ont commencé à tirer le 13, à sept heures du soir, avec vingt-huit à trente mortiers qui ont tiré avec la dernière cruauté.</s>
+<s xml:id="m.j6.a1695.m08p.s003" corresp="#o.j6.a1695.m08p.s003">Enfin ils ont brûlé plus de la moitié de la ville, et le feu brûle encore en plusieurs endroits.</s>
+<s xml:id="m.j6.a1695.m08p.s004" corresp="#o.j6.a1695.m08p.s004">Enfin ce n'est qu'un monceau de pierres de tant de beaux bâtiments et d'églises, dont voici les noms :</s>
+<s xml:id="m.j6.a1695.m08p.s005" corresp="#o.j6.a1695.m08p.s005">l'église de la Chapelle, la paroisse de Saint-Nicolas, Saint-Géry, Saint-Jean, la chapelle de l'Hôpital, la Madeleine, la chapelle de Sainte-Anne, les Ursulines, les Brigittines, les Carmes chaussés, les Béguards, les Dominicains, les Récollets, Notre-Dame-de-Bon-Secours, les Sœurs noires, l'hôtel de ville, le mont-de-piété, la maison de l'infante Isabelle.</s>
+<s xml:id="m.j6.a1695.m08p.s006" corresp="#o.j6.a1695.m08p.s006">Enfin je ne saurais assez vous en exprimer la désolation.</s>
+<pb n="371r"/></p>
+<head><s xml:id="m.j6.a1695.m08p.s007" corresp="#o.j6.a1695.m08p.s007">Ce 24 août 1695.</s></head>
+<p type="piece"><s xml:id="m.j6.a1695.m08p.s008" corresp="#o.j6.a1695.m08p.s008">Je ne puis m'empêcher de vous écrire une nouvelle bien terrible, que je viens d'apprendre sur-le-champ :</s>
+<s xml:id="m.j6.a1695.m08p.s009" corresp="#o.j6.a1695.m08p.s009">c'est que les curés de Paris, ayant résolu de faire tous ensemble un service solennel pour l'archevêque [?] dans l'église de Saint-Paul, prièrent M. Blampignon, votre curé, de se charger d'y faire l'oraison funèbre de feu M. l'archevêque.</s>
+<s xml:id="m.j6.a1695.m08p.s010" corresp="#o.j6.a1695.m08p.s010">Il ne voulut pas l'accepter sans savoir la volonté du roi.</s>
+<s xml:id="m.j6.a1695.m08p.s011" corresp="#o.j6.a1695.m08p.s011">Il alla à Versailles pour cela.</s>
+<s xml:id="m.j6.a1695.m08p.s012" corresp="#o.j6.a1695.m08p.s012">Mais le roi lui fit dire par le père de La Chaise qu'il ne fallait point faire ce service ni d'oraison funèbre.</s>
+<s xml:id="m.j6.a1695.m08p.s013" corresp="#o.j6.a1695.m08p.s013">M. Bontemps, qui le rencontra, dit à M. Blampignon que l'archevêque était mort bien à propos pour empêcher une ruine,</s>
+<pb n="372r"/><s xml:id="m.j6.a1695.m08p.s014" corresp="#o.j6.a1695.m08p.s014">parce qu'il avait été résolu de réunir les deux maisons en une, qu'il n'y aurait que celle de Paris qui eût subsisté, et que toutes les religieuses de la maison des Champs auraient été dispersées en plusieurs maisons, auxquelles on aurait donné de très petites pensions.</s>
+<s xml:id="m.j6.a1695.m08p.s015" corresp="#o.j6.a1695.m08p.s015">Cela était si bien arrêté et résolu qu'on allait travailler incessamment à vous enlever toutes.</s>
+<s xml:id="m.j6.a1695.m08p.s016" corresp="#o.j6.a1695.m08p.s016">Il ne fallait pas que ce misérable homme mourût plus tard pour empêcher l'accomplissement de son détestable dessein.</s>
+<s xml:id="m.j6.a1695.m08p.s017" corresp="#o.j6.a1695.m08p.s017">Vous voyez par là, ma chère cousine, le soin que Dieu prend de vous protéger.</s>
+<s xml:id="m.j6.a1695.m08p.s018" corresp="#o.j6.a1695.m08p.s018">Cela mérite de grandes actions de grâces.</s>
+<s xml:id="m.j6.a1695.m08p.s019" corresp="#o.j6.a1695.m08p.s019">Dieu merci, nous avons un digne archevêque, et on a tout lieu d'espérer qu'il se conduira en vrai pasteur.</s>
+<s xml:id="m.j6.a1695.m08p.s020" corresp="#o.j6.a1695.m08p.s020">Je suis toujours bien mortifiée de ne pouvoir avoir l'honneur de vous voir sitôt.</s>
+<s xml:id="m.j6.a1695.m08p.s021" corresp="#o.j6.a1695.m08p.s021">En faisant part de cette nouvelle à votre mère, je vous prie de l'assurer de mes très humbles respects, et d'être bien persuadée que je suis parfaitement à vous, et votre très humble servante [?] […].</s></p>
+<p type="piece"><s xml:id="m.j6.a1695.m08p.s022" corresp="#o.j6.a1695.m08p.s022">J'ai su de source sûre que M. de la Barde, que vous aviez nommé pour supérieur, est très opposé à tout ce qui a rapport à votre maison.</s>
+<s xml:id="m.j6.a1695.m08p.s023" corresp="#o.j6.a1695.m08p.s023">Il faudrait […] de personne que vous choisirez.</s>
+<pb n="372v"/></p>
+<head><s xml:id="m.j6.a1695.m08p.s024" corresp="#o.j6.a1695.m08p.s024">[Adresse :] À ma très chère, ma très chère sœur Marie-Angélique de Sainte-Thérèse, à Port-Royal des Champs.</s></head>
+      </div>
+    </body>
+  </text>
+</TEI>

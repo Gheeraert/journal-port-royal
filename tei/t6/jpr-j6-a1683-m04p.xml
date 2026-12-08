@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1683.m04p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : 30 avril 1683 : lettre de l'abbesse à l'archevêque de Paris (religieuses de Liesse, privilèges de Cîteaux, choix d'un confesseur) (fol. 195r–196v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1683.m04p">
+<pb n="195r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f433.item"/>
+<fw type="folio" place="top-right">195</fw>
+<head><s xml:id="o.j6.a1683.m04p.s001"><lb n="1"/>Gloire a Jesus au <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Sacrement.</s></head>
+<head><s xml:id="o.j6.a1683.m04p.s002"><lb n="2"/>Monseigneur</s></head>
+<p><s xml:id="o.j6.a1683.m04p.s003"><lb n="3"/><supplied reason="reliure">L</supplied>es Euesques estant dans l'Eglise l'Image de <choice><abbr>J.C.</abbr><expan>Jesus Christ</expan></choice> ressuscité <supplied reason="reliure">je</supplied> croy qu'il nous est permis dans le temps de la Resurrection <supplied reason="reliure">de</supplied> former des souhaits &amp; peut estre mesme des prieres pour <supplied reason="reliure">ob</supplied>tenir qu'ils nous donnent de sa part la paix qu'il a luy mes<supplied reason="reliure">me</supplied> donnée a ses Disciples apres estre ressuscité.</s>
+<s xml:id="o.j6.a1683.m04p.s004">Nous l'atten<supplied reason="reliure">dons</supplied>, Monseigneur, dans le temps que Dieu a marqué,</s>
+<s xml:id="o.j6.a1683.m04p.s005">Mais <supplied reason="reliure">p</supplied>our meriter qu'il nous l'accorde, nous desirerions extremement <supplied reason="reliure">de</supplied> pouuoir contribuer a la procurer a d'autres parce que c'est <supplied reason="reliure">la</supplied> loy de l'Euangile d'agir enuers les autres comme nous <supplied reason="reliure">s</supplied>ouhaittons que l'on agisse enuers nous.</s>
+<s xml:id="o.j6.a1683.m04p.s006">Nous auons appris <supplied reason="reliure">d</supplied>epuis peu que la Maison de Liesse n'est pas encore dans le <supplied reason="reliure">c</supplied>alme comme on l'auoit esperé, &amp; que l'on parle de nouueau <supplied reason="reliure">de</supplied> separer quelques vnes des Religieuses.</s>
+<s xml:id="o.j6.a1683.m04p.s007">Je me donnay l'honneur <supplied reason="reliure">de</supplied> vous temoigner l'Année passée que Nostre Communauté <supplied reason="reliure">es</supplied>toit preste a les receuoir si vous l'auiez agreable,</s>
+<s xml:id="o.j6.a1683.m04p.s008">&amp; nous <supplied reason="reliure">n</supplied>ous persuadons, Monseigneur, que vous trouuant <add place="above">deuant</add> Dieu <supplied reason="reliure">c</supplied>hargé de ces ames vous serez plus aise de les garder dans <supplied reason="reliure">v</supplied>ostre Diocese que de les voir separées de vostre troupeau
+<pb n="195v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f434.item"/><lb n="1"/>ce qui est toujours penible a la tendresse d'vn bon Pasteur.</s>
+<s xml:id="o.j6.a1683.m04p.s009">Nous vous renouuelons donc, Monseigneur, les mesmes off<supplied reason="reliure">res</supplied> &amp; nous y ajoustons mesme si vous nous le permettez de<supplied reason="reliure">s</supplied> humbles prieres, parce que nous trouuant vnies a present <supplied reason="reliure">a</supplied> celles de leurs Soeurs qui sont deja auec nous, nous entron<supplied reason="reliure">s dans</supplied> les sentimens d'amitié &amp; de compassion qu'elles ont pour elles &amp; nous souhaitterions de soulager la peine des vnes &amp; des autres.</s>
+<s xml:id="o.j6.a1683.m04p.s010">Il se rencontre aussy vne facilité a les mettre icy plustost qu'ailleurs leur maison n'estant pas accommodée parce que nous ne demanderions point de pension,</s>
+<s xml:id="o.j6.a1683.m04p.s011">Nous auons perdu depuis cinq mois trois de nos Soeurs Ancie<supplied reason="reliure">nnes</supplied></s>
+<s xml:id="o.j6.a1683.m04p.s012">Ces Religieuses peuuent pour vn temps entrer en leur pl<supplied reason="reliure">ace</supplied> sans que nostre Maison en soit fort chargée,</s>
+<s xml:id="o.j6.a1683.m04p.s013">&amp; nous auons fait beaucoup d'experiences que Dieu benit tou<supplied reason="reliure">jours</supplied> la charité, &amp; qu'elle est le fonds le plus assuré que puissent auoir des Communautez Religieuses.</s></p>
+<p><s xml:id="o.j6.a1683.m04p.s014"><lb n="2"/>Comme j'apprehende Monseigneur, de derober des mo<supplied reason="reliure">mens</supplied> pretieux de vostre temps, je n'ose repeter des cho<supplied reason="reliure">ses</supplied> dont je croy que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Grenet aura pû vous rendre compte</s>
+<s xml:id="o.j6.a1683.m04p.s015">Je scay qu'il deuoit vous faire voir la Copie de l'Arrest du Grand Conseil qui nous maintient dan<supplied reason="reliure">s la</supplied>
+<pb n="196r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f435.item"/><fw type="folio" place="top-right">196</fw><lb n="1"/>possession des Priuileges de l'Ordre de Cisteaux &amp; des <supplied reason="reliure">li</supplied>bertez que les Euesques vos Predecesseurs ont accordées a <supplied reason="reliure">no</supplied>stre Eglise dont nous esperons de jouir en paix sous vostre <supplied reason="reliure">pro</supplied>tection.</s></p>
+<p><s xml:id="o.j6.a1683.m04p.s016"><lb n="2"/><supplied reason="reliure">J</supplied>e ne scay si <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Grenet ne vous aura pas aussy parlé <choice><abbr><supplied reason="reliure">Mo</supplied>nseig.r</abbr><expan>Monseigneur</expan></choice> d'vn Ecclesiastique que nous croyons qui ne re<supplied reason="reliure">f</supplied>useroit pas d'estre nostre Confesseur, &amp; qui n'a aucun de<supplied reason="reliure">s</supplied> empeschemens qui font donner l'exclusion a d'autres que <supplied reason="reliure">n</supplied>ous souhaitterions &amp; que nous connoissons dauantage.</s>
+<s xml:id="o.j6.a1683.m04p.s017">Il est du Diocese de Seez &amp; y demeure.</s>
+<s xml:id="o.j6.a1683.m04p.s018">Il a fait ses estudes a Paris.</s>
+<s xml:id="o.j6.a1683.m04p.s019">Il est d'vne capacité suffisante, d'vn age <supplied reason="reliure">pro</supplied>portionné,</s>
+<s xml:id="o.j6.a1683.m04p.s020">on nous assure que sa vie est exemplaire <supplied reason="reliure">et</supplied> qu'il aime la retraitte &amp; la priere, ce qui est fort neces<supplied reason="reliure">s</supplied>aire pour pouuoir subsister icy ou la solitude est fort <choice><abbr>g.de</abbr><expan>grande</expan></choice> presentement.</s>
+<s xml:id="o.j6.a1683.m04p.s021">Il n'est attaché a aucun employ,</s>
+<s xml:id="o.j6.a1683.m04p.s022">&amp; si vous <supplied reason="reliure">n</supplied>ous le permettez, Monseigneur, nous luy proposerons <supplied reason="reliure">ce</supplied>luy cy, &amp; luy manderons qu'il peut venir se presenter pour receuoir vos ordres.</s>
+<s xml:id="o.j6.a1683.m04p.s023">Je les attendray tousjours <choice><abbr>M.gr</abbr><expan>Monseigneur</expan></choice> <supplied reason="reliure">s</supplied>ur toutes choses auec beaucoup de respect puisque je <supplied reason="reliure">su</supplied>is auec vne parfaitte soumission</s></p>
+<p><s xml:id="o.j6.a1683.m04p.s024"><lb n="3"/>Monseigneur</s></p>
+<p><s xml:id="o.j6.a1683.m04p.s025"><lb n="4"/>Vostre tres humble &amp;c</s></p>
+<p><s xml:id="o.j6.a1683.m04p.s026"><lb n="5"/>De <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> des Champs le 30. Auril 1683.</s>
+<pb n="196v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f436.item"/></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1683.m04p">
+<pb n="195r"/>
+<head><s xml:id="m.j6.a1683.m04p.s001" corresp="#o.j6.a1683.m04p.s001">Gloire à Jésus au Saint-Sacrement.</s></head>
+<head><s xml:id="m.j6.a1683.m04p.s002" corresp="#o.j6.a1683.m04p.s002">Monseigneur,</s></head>
+<p><s xml:id="m.j6.a1683.m04p.s003" corresp="#o.j6.a1683.m04p.s003">Les évêques étant dans l'Église l'image de Jésus-Christ ressuscité, je crois qu'il nous est permis, au temps de la Résurrection, de former des souhaits, et peut-être même des prières, pour obtenir qu'ils nous donnent de sa part la paix qu'il a lui-même donnée à ses disciples après être ressuscité.</s>
+<s xml:id="m.j6.a1683.m04p.s004" corresp="#o.j6.a1683.m04p.s004">Nous l'attendons, Monseigneur, au temps que Dieu a marqué.</s>
+<s xml:id="m.j6.a1683.m04p.s005" corresp="#o.j6.a1683.m04p.s005">Mais pour mériter qu'il nous l'accorde, nous désirerions extrêmement pouvoir contribuer à la procurer à d'autres, parce que c'est la loi de l'Évangile d'agir envers les autres comme nous souhaitons que l'on agisse envers nous.</s>
+<s xml:id="m.j6.a1683.m04p.s006" corresp="#o.j6.a1683.m04p.s006">Nous avons appris depuis peu que la maison de Liesse n'est pas encore dans le calme, comme on l'avait espéré, et qu'on parle de nouveau d'en séparer quelques religieuses.</s>
+<s xml:id="m.j6.a1683.m04p.s007" corresp="#o.j6.a1683.m04p.s007">Je me donnai l'honneur de vous témoigner l'année passée que notre communauté était prête à les recevoir, si vous l'aviez agréable.</s>
+<pb n="195v"/><s xml:id="m.j6.a1683.m04p.s008" corresp="#o.j6.a1683.m04p.s008">Et nous nous persuadons, Monseigneur, que, vous trouvant chargé de ces âmes devant Dieu, vous serez plus aise de les garder dans votre diocèse que de les voir séparées de votre troupeau, ce qui est toujours pénible à la tendresse d'un bon pasteur.</s>
+<s xml:id="m.j6.a1683.m04p.s009" corresp="#o.j6.a1683.m04p.s009">Nous vous renouvelons donc, Monseigneur, les mêmes offres, et nous y ajoutons même, si vous nous le permettez, d'humbles prières, parce que, nous trouvant unies à présent à celles de leurs sœurs qui sont déjà avec nous, nous entrons dans les sentiments d'amitié et de compassion qu'elles ont pour elles, et nous souhaiterions soulager la peine des unes et des autres.</s>
+<s xml:id="m.j6.a1683.m04p.s010" corresp="#o.j6.a1683.m04p.s010">Il se rencontre aussi une facilité à les mettre ici plutôt qu'ailleurs, leur maison n'étant pas aisée, parce que nous ne demanderions point de pension.</s>
+<s xml:id="m.j6.a1683.m04p.s011" corresp="#o.j6.a1683.m04p.s011">Nous avons perdu depuis cinq mois trois de nos sœurs anciennes.</s>
+<s xml:id="m.j6.a1683.m04p.s012" corresp="#o.j6.a1683.m04p.s012">Ces religieuses peuvent pour un temps prendre leur place sans que notre maison en soit fort chargée.</s>
+<s xml:id="m.j6.a1683.m04p.s013" corresp="#o.j6.a1683.m04p.s013">Et nous avons fait souvent l'expérience que Dieu bénit toujours la charité, et qu'elle est le fonds le plus assuré que puissent avoir des communautés religieuses.</s></p>
+<p><s xml:id="m.j6.a1683.m04p.s014" corresp="#o.j6.a1683.m04p.s014">Comme j'appréhende, Monseigneur, de dérober des moments précieux de votre temps, je n'ose répéter des choses dont je crois que M. Grenet aura pu vous rendre compte.</s>
+<pb n="196r"/><s xml:id="m.j6.a1683.m04p.s015" corresp="#o.j6.a1683.m04p.s015">Je sais qu'il devait vous faire voir la copie de l'arrêt du Grand Conseil qui nous maintient dans la possession des privilèges de l'ordre de Cîteaux et des libertés que les évêques vos prédécesseurs ont accordées à notre église, dont nous espérons jouir en paix sous votre protection.</s></p>
+<p><s xml:id="m.j6.a1683.m04p.s016" corresp="#o.j6.a1683.m04p.s016">Je ne sais si M. Grenet ne vous aura pas aussi parlé, Monseigneur, d'un ecclésiastique qui, nous le croyons, ne refuserait pas d'être notre confesseur, et qui n'a aucun des empêchements qui font exclure d'autres que nous souhaiterions et que nous connaissons davantage.</s>
+<s xml:id="m.j6.a1683.m04p.s017" corresp="#o.j6.a1683.m04p.s017">Il est du diocèse de Sées et y demeure.</s>
+<s xml:id="m.j6.a1683.m04p.s018" corresp="#o.j6.a1683.m04p.s018">Il a fait ses études à Paris.</s>
+<s xml:id="m.j6.a1683.m04p.s019" corresp="#o.j6.a1683.m04p.s019">Il est d'une capacité suffisante et d'un âge convenable.</s>
+<s xml:id="m.j6.a1683.m04p.s020" corresp="#o.j6.a1683.m04p.s020">On nous assure que sa vie est exemplaire et qu'il aime la retraite et la prière, ce qui est fort nécessaire pour pouvoir subsister ici, où la solitude est fort grande présentement.</s>
+<s xml:id="m.j6.a1683.m04p.s021" corresp="#o.j6.a1683.m04p.s021">Il n'est attaché à aucun emploi.</s>
+<s xml:id="m.j6.a1683.m04p.s022" corresp="#o.j6.a1683.m04p.s022">Et si vous nous le permettez, Monseigneur, nous lui proposerons celui-ci, et nous lui manderons qu'il peut venir se présenter pour recevoir vos ordres.</s>
+<s xml:id="m.j6.a1683.m04p.s023" corresp="#o.j6.a1683.m04p.s023">Je les attendrai toujours, Monseigneur, en toutes choses avec beaucoup de respect, puisque je suis avec une parfaite soumission,</s></p>
+<p><s xml:id="m.j6.a1683.m04p.s024" corresp="#o.j6.a1683.m04p.s024">Monseigneur,</s></p>
+<p><s xml:id="m.j6.a1683.m04p.s025" corresp="#o.j6.a1683.m04p.s025">Votre très humble, etc.</s></p>
+<p><s xml:id="m.j6.a1683.m04p.s026" corresp="#o.j6.a1683.m04p.s026">De Port-Royal des Champs, le 30 avril 1683.</s>
+<pb n="196v"/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1692.m08">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : août 1692 : mort de Charles Chambort, menuisier ; sacrements à ma sœur Louise-Madeleine (fol. 328r–328r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1692.m08">
+<pb n="328r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f703.item"/>
+<fw type="head" place="top-right">Aoust 1692.</fw>
+<fw type="folio" place="top-right">328</fw>
+<head><s xml:id="o.j6.a1692.m08.s001"><lb n="1"/>Aoust</s></head>
+<p><s xml:id="o.j6.a1692.m08.s002"><lb n="2"/>Le <del rend="strikethrough">Mardy</del> <add place="above">Lundy</add> 4.e <del rend="strikethrough">Apres</del> dix heures <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson donna les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> a Charles Chambort Menuisier</s>
+<s xml:id="o.j6.a1692.m08.s003"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Dodart &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hequet le jugerent si mal qu'ils <del rend="strikethrough">ne</del> crurent <del rend="strikethrough">pas</del> qu'il ne viuroit pas deux heures.</s>
+<s xml:id="o.j6.a1692.m08.s004"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner étoit a Paris de la <del rend="strikethrough">le Mardy 5.e</del> veille ne l'ayant pas cru si mal</s>
+<s xml:id="o.j6.a1692.m08.s005">Il étoit malade du Mardy de la Semaine precedente de fieure auec fluxion sur la poitrine</s></p>
+<p><s xml:id="o.j6.a1692.m08.s006"><lb n="3"/><note place="margin">Il y auoit plus de deux ans qu'il étoit <supplied reason="reliure">ce</supplied>ans</note></s></p>
+<p><s xml:id="o.j6.a1692.m08.s007"><lb n="4"/>Le Mardy 5.e Il mourut vers quatre heures et demie du Matin.</s>
+<s xml:id="o.j6.a1692.m08.s008"><add place="above"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson luy fit les prieres.</add> Apres tierces l'on dit Laudes des Morts sans chanter pour commencer son Seruice.</s>
+<s xml:id="o.j6.a1692.m08.s009">Apres Laudes la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> chantée</s>
+<s xml:id="o.j6.a1692.m08.s010">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite qui la dit, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson Diacre</s>
+<s xml:id="o.j6.a1692.m08.s011">Apres None l'on dit Vespres &amp; deux <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> sans chanter.</s>
+<s xml:id="o.j6.a1692.m08.s012">Apres Complies les <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> firent le Conuoy Puis l'on dit au dedans le 3.e <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice></s>
+<s xml:id="o.j6.a1692.m08.s013">Les <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> dirent les lecons <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson la 1.ere <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace la 2.de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner la 3.e</s>
+<s xml:id="o.j6.a1692.m08.s014">Il estoit arriué a Midy.</s>
+<s xml:id="o.j6.a1692.m08.s015">Apres ce <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> on fit l'enterrement</s></p>
+<p><s xml:id="o.j6.a1692.m08.s016"><lb n="5"/>Le Samedy 23.e <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Eustace donna les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> apres la 1.ere Messe a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Louise Madelene.</s>
+<s xml:id="o.j6.a1692.m08.s017">Elle n'étoit guere sortie de l'Infirmerie depuis pres d'vn An Mais depuis peu elle étoit bien empirée et auoit vne toux presque continuelle</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1692.m08">
+<pb n="328r"/>
+<head><s xml:id="m.j6.a1692.m08.s001" corresp="#o.j6.a1692.m08.s001">Août.</s></head>
+<p><s xml:id="m.j6.a1692.m08.s002" corresp="#o.j6.a1692.m08.s002">Le lundi 4, à dix heures, M. Sanson donna les sacrements à Charles Chambort, menuisier.</s>
+<s xml:id="m.j6.a1692.m08.s003" corresp="#o.j6.a1692.m08.s003">M. Dodart et M. Hecquet le jugèrent si mal qu'ils crurent qu'il ne vivrait pas deux heures.</s>
+<s xml:id="m.j6.a1692.m08.s004" corresp="#o.j6.a1692.m08.s004">M. Marignier était à Paris depuis la veille, ne l'ayant pas cru si mal.</s>
+<s xml:id="m.j6.a1692.m08.s005" corresp="#o.j6.a1692.m08.s005">Il était malade depuis le mardi de la semaine précédente, de fièvre avec fluxion sur la poitrine.</s></p>
+<p><s xml:id="m.j6.a1692.m08.s006" corresp="#o.j6.a1692.m08.s006">[En marge : Il y avait plus de deux ans qu'il était céans.]</s></p>
+<p><s xml:id="m.j6.a1692.m08.s007" corresp="#o.j6.a1692.m08.s007">Le mardi 5, il mourut vers quatre heures et demie du matin.</s>
+<s xml:id="m.j6.a1692.m08.s008" corresp="#o.j6.a1692.m08.s008">M. Sanson lui fit les prières ; après tierce, on dit les laudes des morts sans chanter pour commencer son service.</s>
+<s xml:id="m.j6.a1692.m08.s009" corresp="#o.j6.a1692.m08.s009">Après laudes, la messe de Requiem chantée.</s>
+<s xml:id="m.j6.a1692.m08.s010" corresp="#o.j6.a1692.m08.s010">Ce fut M. L'Hermite qui la dit, M. Sanson diacre.</s>
+<s xml:id="m.j6.a1692.m08.s011" corresp="#o.j6.a1692.m08.s011">Après none, on dit les vêpres et deux nocturnes sans chanter.</s>
+<s xml:id="m.j6.a1692.m08.s012" corresp="#o.j6.a1692.m08.s012">Après complies, ces messieurs firent le convoi, puis on dit au dedans le troisième nocturne.</s>
+<s xml:id="m.j6.a1692.m08.s013" corresp="#o.j6.a1692.m08.s013">Ces messieurs dirent les leçons : M. Sanson la première, M. Eustace la deuxième, M. Marignier la troisième.</s>
+<s xml:id="m.j6.a1692.m08.s014" corresp="#o.j6.a1692.m08.s014">Il était arrivé à midi.</s>
+<s xml:id="m.j6.a1692.m08.s015" corresp="#o.j6.a1692.m08.s015">Après ce nocturne, on fit l'enterrement.</s></p>
+<p><s xml:id="m.j6.a1692.m08.s016" corresp="#o.j6.a1692.m08.s016">Le samedi 23, M. Eustace donna les sacrements, après la première messe, à ma sœur Louise-Madeleine.</s>
+<s xml:id="m.j6.a1692.m08.s017" corresp="#o.j6.a1692.m08.s017">Elle n'était guère sortie de l'infirmerie depuis près d'un an, mais depuis peu elle avait bien empiré et avait une toux presque continuelle.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

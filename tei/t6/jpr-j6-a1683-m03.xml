@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1683.m03">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mars 1683 : mort de sœur Madeleine Candide ; le procès contre le curé de Magny jugé en faveur de la maison (fol. 193v–194v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1683.m03">
+<pb n="193v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f430.item"/>
+<head><s xml:id="o.j6.a1683.m03.s001"><lb n="1"/>Mars</s></head>
+<p><s xml:id="o.j6.a1683.m03.s002"><lb n="2"/>Le Lundy <choice><abbr>1.er</abbr><expan>premier</expan></choice> Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Candide mourut a trois heures et demie enuiron,</s>
+<s xml:id="o.j6.a1683.m03.s003">On auoit fait les prieres le soir craignant qu'elle ne pust passer la nuit</s>
+<s xml:id="o.j6.a1683.m03.s004">et en effet <del rend="strikethrough">elle</del> on peut conter qu'elle estoit a l'agonie des quatre heures du jour precedent ayant vn rouge qui ne passa point (comme on le croyoit) qu'en mourant,</s>
+<s xml:id="o.j6.a1683.m03.s005">et pour son rasle il diminua plustost a mesure qu'elle commença a ne plus cracher,</s>
+<s xml:id="o.j6.a1683.m03.s006">Ce qui est extraordinaire et fut cause que ne la croyant pas si pressée nos Meres que l'on auoit deja fait releuer a douze heures et qui ne venoient que de partir il n'y auoit pas plus d'vne demie heure ne furent auerties que comme elle expiroit et n'arriuerent que comme elle rendoit les derniers
+<pb n="194r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f431.item"/><fw type="folio" place="top-right">194</fw><lb n="1"/>soupirs.</s>
+<s xml:id="o.j6.a1683.m03.s007">La Communauté qui estoit au Choeur a Matines vint au retour a sa Chambre pour chanter <foreign xml:lang="la" rend="underline">Subuenite</foreign>,</s>
+<s xml:id="o.j6.a1683.m03.s008">Celles qui ne chantoient pas auoient deja esté appellées.</s></p>
+<p><s xml:id="o.j6.a1683.m03.s009"><lb n="2"/>Le mesme jour apres <del rend="strikethrough">tierces</del> <add place="above">Vespres</add> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Lhermite fit le Conuoy</s>
+<s xml:id="o.j6.a1683.m03.s010">puis l'on chanta <del rend="strikethrough">Laudes &amp; la Messe de Requiem</del> Vespres des Morts &amp; les trois Nocturnes sans les Repons excepté le dernier qui fut chanté</s></p>
+<p><s xml:id="o.j6.a1683.m03.s011"><lb n="3"/>Le Mardy 2.e Apres tierces on chanta Laudes et la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> suiuie de l'enterrement ou officia <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Lhermite,</s>
+<s xml:id="o.j6.a1683.m03.s012"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert fut Diacre &amp; assista a l'enterrement auec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de Dampierre qui auoit eu dessein de seruir de Diacre,</s>
+<s xml:id="o.j6.a1683.m03.s013">Mais il n'arriua pas assez tost.</s>
+<s xml:id="o.j6.a1683.m03.s014">Il y auoit outre cela <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thiboust &amp; les deux Acolites</s></p>
+<p><s xml:id="o.j6.a1683.m03.s015"><lb n="4"/>Le Vendredy 5.e Jour des Cinq playes <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert benit la Chappelle de <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertu en ayant ordre de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Archeuesque</s>
+<s xml:id="o.j6.a1683.m03.s016">Et y dit ensuitte la premiere Messe</s></p>
+<p><s xml:id="o.j6.a1683.m03.s017"><lb n="5"/>Le Jeudy 11.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Lhermite donna les Sacremens a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Louyse Madeleine malade depuis tres longtemps</s></p>
+<p><s xml:id="o.j6.a1683.m03.s018"><lb n="6"/>Le Jeudy <unclear>25.e</unclear> Jour de l'Annonciation On chanta deux Messes selon la coutume de ce jour</s>
+<s xml:id="o.j6.a1683.m03.s019">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Treuué Aumosnier de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> la Duchesse de Lesdiguieres qui chanta la premiere qui se dit a la Chappelle et il fit le Diacre a l'autre</s></p>
+<p><s xml:id="o.j6.a1683.m03.s020"><lb n="7"/>Le Vendredy 26.e Jour que l'on faisoit la Commemoration du <choice><abbr>1.er</abbr><expan>premier</expan></choice> Miracle de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Epine l'affaire que nous auons auec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de Magny fut traittée au Conseil pour la juger en dernier ressort comme on le souhaittoit pendant le semestre de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Feideau Calande nostre Rapporteur qui en estoit deja tout informé, &amp; qui n'auoit plus que le reste du Mois a agir</s></p>
+<p><s xml:id="o.j6.a1683.m03.s021"><lb n="8"/>Le Samedy 27.e <add place="above">a sept heures du soir</add> Elle fut jugée heureusement a l'exception des baptesmes &amp; des mariages qui se feront a sa paroisse.</s></p>
+<p><s xml:id="o.j6.a1683.m03.s022"><lb n="9"/>Le Dimanche 28.e Nous en apprismes les nouuelles sur les
+<pb n="194v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f432.item"/><fw type="head" place="top-right">Mars</fw><fw type="head" place="top-right">1683.</fw><lb n="1"/>six heures du soir</s>
+<s xml:id="o.j6.a1683.m03.s023">Nous attendions que l'on feroit plus <supplied reason="reliure">de</supplied> diligence pour nous oster de peine <del rend="strikethrough">&amp;</del> ayant deux de nos gens a Paris,</s>
+<s xml:id="o.j6.a1683.m03.s024">Mais Guerinet <del rend="strikethrough">ayant</del> voulu<del rend="strikethrough">t on</del> faire h<supplied reason="reliure">onneur</supplied> a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Brun qui y estoit aussy <del rend="strikethrough">ce fut luy qui</del> et ne <supplied reason="reliure">vint</supplied> qu'auec luy afin de ne le pas preceder.</s>
+<s xml:id="o.j6.a1683.m03.s025">La Communauté estoit alors au Reffectoir ou Nostre Mere <del rend="strikethrough">fut</del> <add place="above">se trouua</add> comme il acheuoit pour auertir les Soeurs de la nouuelle qu'elle venoit de receuoir et en rendre graces a Dieu de ce succez plus heureux que <del rend="strikethrough">nous</del> <add place="above">l'on</add> ne l'esperoit ce jour la <del rend="strikethrough">au</del> ce grand retardement nous en <del rend="strikethrough">auoit</del> <add place="above">ayant</add> fait aprehender vn contraire.</s>
+<s xml:id="o.j6.a1683.m03.s026">On <del rend="strikethrough">dit</del> commença par dire les graces du souper qu'on fut acheuer au Choeur chantant le <choice><abbr>℟.</abbr><expan>Repons</expan></choice> <foreign xml:lang="la" rend="underline">Benedicam Dominum in omni tempore</foreign>,</s>
+<s xml:id="o.j6.a1683.m03.s027">Ce que l'on n'auoit point encore fait depuis le Caresme <del rend="strikethrough">ou</del> l'on a accoutumé de les dire dans le Reffectoir comme l'on fait tout l'hyuer.</s>
+<s xml:id="o.j6.a1683.m03.s028">Quand elles furent acheuées l'on chanta le <foreign xml:lang="la" rend="underline">Magnificat</foreign> solemnellement auec vne Oraison a la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Vierge et d'action de graces</s>
+<s xml:id="o.j6.a1683.m03.s029">Toute la Maison se trouua au Choeur a cette heure la <choice><abbr>N.M.</abbr><expan>Nostre Mere</expan></choice> ayant fait sonner comme vne priere</s></p>
+<p><s xml:id="o.j6.a1683.m03.s030"><lb n="2"/>Au sortir l'on fut dire <foreign xml:lang="la" rend="underline">Sub tuum</foreign> sans chant dans le bas costé <add place="above">de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Laurens deuant la</add> <del rend="strikethrough">chappelle</del> de la Vierge qui a esté le lieu ou la Communauté l'a <del rend="strikethrough">prié</del> <add place="above">priée</add> presque tous les jours en commun pour cette affaire depuis le 30.e d'Auril de l'année passée que l'on commença a la traitter.</s></p>
+<p><s xml:id="o.j6.a1683.m03.s031"><lb n="3"/><note place="margin">L'on a continué cette priere a la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Vierge jusqu'a la semaine <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> &amp; on l'a reprise le <choice><abbr>Dim.</abbr><expan>Dimanche</expan></choice> de Quasimodo.</note></s></p>
+<p><s xml:id="o.j6.a1683.m03.s032"><lb n="4"/><note place="margin">Mais au lieu de la faire dans le bas costé come deuant la conclusion du procez on la fait presentem<supplied reason="reliure">ent</supplied> dans le <choice><abbr>Ch.r</abbr><expan>Choeur</expan></choice> <del rend="strikethrough">deuant la</del> apres l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> du <choice><abbr>S.S.</abbr><expan>Saint Sacrement</expan></choice> qui se dit deuant la grille en suitte de Vespres</note></s></p>
+<p><s xml:id="o.j6.a1683.m03.s033"><lb n="5"/>Le Mardy 30.e Apres Vespres l'on dit Vespres &amp; les trois <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans chanter pour <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de la Feuillade morte le Samedy 13.e de Feurier</s></p>
+<p><s xml:id="o.j6.a1683.m03.s034"><lb n="6"/>Le Mecredy 31.e Apres tierces on chanta Laudes la Messe <supplied reason="reliure">&amp;</supplied> <foreign xml:lang="la" rend="underline">Libera</foreign></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1683.m03">
+<pb n="193v"/>
+<head><s xml:id="m.j6.a1683.m03.s001" corresp="#o.j6.a1683.m03.s001">Mars.</s></head>
+<p><s xml:id="m.j6.a1683.m03.s002" corresp="#o.j6.a1683.m03.s002">Le lundi 1er, ma sœur Candide mourut vers trois heures et demie.</s>
+<s xml:id="m.j6.a1683.m03.s003" corresp="#o.j6.a1683.m03.s003">On avait fait les prières le soir, craignant qu'elle ne pût passer la nuit.</s>
+<s xml:id="m.j6.a1683.m03.s004" corresp="#o.j6.a1683.m03.s004">Et en effet on peut compter qu'elle était à l'agonie depuis quatre heures du jour précédent, avec une rougeur qui ne passa point (comme on le croyait) qu'en mourant.</s>
+<s xml:id="m.j6.a1683.m03.s005" corresp="#o.j6.a1683.m03.s005">Quant à son râle, il diminua plutôt à mesure qu'elle cessait de cracher.</s>
+<pb n="194r"/><s xml:id="m.j6.a1683.m03.s006" corresp="#o.j6.a1683.m03.s006">Ce qui est extraordinaire et fut cause que, ne la croyant pas si pressée, nos Mères, qu'on avait déjà fait relever à minuit et qui ne venaient de partir que depuis une demi-heure au plus, ne furent averties que lorsqu'elle expirait, et n'arrivèrent que lorsqu'elle rendait les derniers soupirs.</s>
+<s xml:id="m.j6.a1683.m03.s007" corresp="#o.j6.a1683.m03.s007">La communauté, qui était au chœur à matines, vint au retour à sa chambre pour chanter Subvenite.</s>
+<s xml:id="m.j6.a1683.m03.s008" corresp="#o.j6.a1683.m03.s008">Celles qui ne chantaient pas avaient déjà été appelées.</s></p>
+<p><s xml:id="m.j6.a1683.m03.s009" corresp="#o.j6.a1683.m03.s009">Le même jour, après vêpres, M. Lhermite fit le convoi.</s>
+<s xml:id="m.j6.a1683.m03.s010" corresp="#o.j6.a1683.m03.s010">Puis on chanta les vêpres des morts et les trois nocturnes sans les répons, excepté le dernier, qui fut chanté.</s></p>
+<p><s xml:id="m.j6.a1683.m03.s011" corresp="#o.j6.a1683.m03.s011">Le mardi 2, après tierce, on chanta laudes et la messe de Requiem, suivie de l'enterrement, où officia M. Lhermite.</s>
+<s xml:id="m.j6.a1683.m03.s012" corresp="#o.j6.a1683.m03.s012">M. le curé de Saint-Lambert fut diacre et assista à l'enterrement avec M. le curé de Dampierre, qui avait eu dessein de servir de diacre.</s>
+<s xml:id="m.j6.a1683.m03.s013" corresp="#o.j6.a1683.m03.s013">Mais il n'arriva pas assez tôt.</s>
+<s xml:id="m.j6.a1683.m03.s014" corresp="#o.j6.a1683.m03.s014">Il y avait en outre M. Thiboust et les deux acolytes.</s></p>
+<p><s xml:id="m.j6.a1683.m03.s015" corresp="#o.j6.a1683.m03.s015">Le vendredi 5, jour des Cinq Plaies, M. le curé de Saint-Lambert bénit la chapelle de Mlle de Vertus, sur l'ordre de M. l'Archevêque.</s>
+<s xml:id="m.j6.a1683.m03.s016" corresp="#o.j6.a1683.m03.s016">Et il y dit ensuite la première messe.</s></p>
+<p><s xml:id="m.j6.a1683.m03.s017" corresp="#o.j6.a1683.m03.s017">Le jeudi 11, M. Lhermite donna les sacrements à ma sœur Louise-Madeleine, malade depuis très longtemps.</s></p>
+<p><s xml:id="m.j6.a1683.m03.s018" corresp="#o.j6.a1683.m03.s018">Le jeudi 25, jour de l'Annonciation, on chanta deux messes selon la coutume de ce jour.</s>
+<s xml:id="m.j6.a1683.m03.s019" corresp="#o.j6.a1683.m03.s019">Ce fut M. Tréuvé, aumônier de Mme la duchesse de Lesdiguières, qui chanta la première, qui se dit à la chapelle, et il fit le diacre à l'autre.</s></p>
+<p><s xml:id="m.j6.a1683.m03.s020" corresp="#o.j6.a1683.m03.s020">Le vendredi 26, jour où l'on faisait la commémoration du premier miracle de la Sainte Épine, l'affaire que nous avons avec M. le curé de Magny fut traitée au Conseil, pour être jugée en dernier ressort, comme on le souhaitait, pendant le semestre de M. Feydeau de Callande, notre rapporteur, qui en était déjà tout informé et à qui il ne restait plus que le reste du mois pour agir.</s></p>
+<p><s xml:id="m.j6.a1683.m03.s021" corresp="#o.j6.a1683.m03.s021">Le samedi 27, à sept heures du soir, elle fut jugée heureusement, à l'exception des baptêmes et des mariages, qui se feront à sa paroisse.</s></p>
+<p><pb n="194v"/><s xml:id="m.j6.a1683.m03.s022" corresp="#o.j6.a1683.m03.s022">Le dimanche 28, nous en apprîmes la nouvelle vers six heures du soir.</s>
+<s xml:id="m.j6.a1683.m03.s023" corresp="#o.j6.a1683.m03.s023">Nous attendions qu'on ferait plus de diligence pour nous ôter de peine, ayant deux de nos gens à Paris.</s>
+<s xml:id="m.j6.a1683.m03.s024" corresp="#o.j6.a1683.m03.s024">Mais Guérinet voulut faire honneur à M. Le Brun, qui y était aussi, et ne vint qu'avec lui, afin de ne pas le précéder.</s>
+<s xml:id="m.j6.a1683.m03.s025" corresp="#o.j6.a1683.m03.s025">La communauté était alors au réfectoire, où notre Mère se rendit comme il finissait, pour avertir les sœurs de la nouvelle qu'elle venait de recevoir et en rendre grâces à Dieu, ce succès étant plus heureux qu'on ne l'espérait ce jour-là, ce grand retard nous en ayant fait appréhender un contraire.</s>
+<s xml:id="m.j6.a1683.m03.s026" corresp="#o.j6.a1683.m03.s026">On commença par dire les grâces du souper, qu'on alla achever au chœur en chantant le répons Benedicam Dominum in omni tempore.</s>
+<s xml:id="m.j6.a1683.m03.s027" corresp="#o.j6.a1683.m03.s027">Ce qu'on n'avait point encore fait depuis le Carême, car on a coutume de les dire au réfectoire comme on le fait tout l'hiver.</s>
+<s xml:id="m.j6.a1683.m03.s028" corresp="#o.j6.a1683.m03.s028">Quand elles furent achevées, on chanta solennellement le Magnificat avec une oraison à la Sainte Vierge et une d'action de grâces.</s>
+<s xml:id="m.j6.a1683.m03.s029" corresp="#o.j6.a1683.m03.s029">Toute la maison se trouva au chœur à cette heure-là, notre Mère ayant fait sonner comme pour une prière.</s></p>
+<p><s xml:id="m.j6.a1683.m03.s030" corresp="#o.j6.a1683.m03.s030">Au sortir, on alla dire Sub tuum, sans chant, dans le bas-côté de Saint-Laurent devant la Vierge, qui a été le lieu où la communauté l'a priée presque tous les jours en commun pour cette affaire depuis le 30 avril de l'année passée, où l'on commença à la traiter.</s></p>
+<p><s xml:id="m.j6.a1683.m03.s031" corresp="#o.j6.a1683.m03.s031">[En marge : On a continué cette prière à la Sainte Vierge jusqu'à la Semaine sainte, et on l'a reprise le dimanche de Quasimodo.]</s></p>
+<p><s xml:id="m.j6.a1683.m03.s032" corresp="#o.j6.a1683.m03.s032">[En marge : Mais au lieu de la faire dans le bas-côté, comme avant la conclusion du procès, on la fait à présent dans le chœur, après l'antienne du Saint-Sacrement qui se dit devant la grille à la suite des vêpres.]</s></p>
+<p><s xml:id="m.j6.a1683.m03.s033" corresp="#o.j6.a1683.m03.s033">Le mardi 30, après vêpres, on dit les vêpres et les trois nocturnes des morts, sans chanter, pour Mme de La Feuillade, morte le samedi 13 février.</s></p>
+<p><s xml:id="m.j6.a1683.m03.s034" corresp="#o.j6.a1683.m03.s034">Le mercredi 31, après tierce, on chanta laudes, la messe et Libera.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

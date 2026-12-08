@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1682.m02">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : février 1682 : billet de Mlle de Vertus à l'archevêque pour obtenir M. de Sacy (fol. 150v–151r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1682.m02">
+<pb n="150v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f340.item"/>
+<fw type="head" place="top-right">1682</fw>
+<fw type="head" place="top-right">feurier</fw>
+<head><s xml:id="o.j6.a1682.m02.s001"><lb n="1"/>Feurier</s></head>
+<p><s xml:id="o.j6.a1682.m02.s002"><lb n="2"/>Le Mecredy 11.e Jour des Cendres la Ceremonie se fit au bas de l'Eglise proche <del rend="strikethrough">le</del> la grille sur vne table couuerte d'vne tauayole</s></p>
+<p><s xml:id="o.j6.a1682.m02.s003"><lb n="3"/>Le Jeudy 26.e Mademoiselle de Vertu escriuit a <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> le billet dont voicy la copie</s>
+<s xml:id="o.j6.a1682.m02.s004">Elle estoit m<supplied reason="reliure">alade</supplied> depuis quelque temps d'vn mal de costé et d'vn estou<supplied reason="reliure">f</supplied>fement dont <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> hamon craignoit la suite</s></p>
+<p><s xml:id="o.j6.a1682.m02.s005"><lb n="4"/>Ce 26 feuri<supplied reason="reliure">er</supplied></s></p>
+<p><s xml:id="o.j6.a1682.m02.s006"><lb n="5"/>La bienueillance dont vous m'auez <del rend="strikethrough">honoré</del> toujours hono<supplied reason="reliure">rée</supplied> et le respect que j'ay toujours eu pour vous Monsieur m<supplied reason="reliure">e</supplied> donnent la liberté, et de vous apprendre que depuis quelq<supplied reason="reliure">ues</supplied> jours je suis tombée malade d'vne oppression qui au jug<supplied reason="reliure">ement</supplied> des medecins me peut estouffer tout d'vn coup, et de vous supplier instamment de trouuer bon que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy vi<supplied reason="reliure">enne</supplied> icy pour me confesser.</s>
+<s xml:id="o.j6.a1682.m02.s007">Il y a tres longtemps que ma consc<supplied reason="reliure">ience</supplied> est entre ses mains, il connoist les egaremens de ma <add place="above">miserable</add> vie <del rend="strikethrough"><unclear>pa</unclear></del> je ne suis nullement en estat d'en recommencer l'histoire a vn autre, et vous scauez Monsieur que la conduite de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Sacy a toujours esté si sainte si sage et si eloignée de <supplied reason="reliure">se</supplied> mesler de quelque chose que la calomnie mesme n'a ri<supplied reason="reliure">en</supplied> trouué a luy imputer.</s>
+<s xml:id="o.j6.a1682.m02.s008">Ainsi Monsieur la grace que je vous demande estant reuestue de tant de circonstances qui la rendent juste vous l'estes trop sans doute pour <supplied reason="reliure">ne</supplied> me la pas accorder.</s>
+<s xml:id="o.j6.a1682.m02.s009">Vous trouuerez peut estre a propos <supplied reason="reliure">de</supplied> la demander au Roy pour moy, et j'y consens Monsieur pourueu que vous le fassiez auec la mesme bonté que <supplied reason="reliure">vous</supplied> luy auez deja demandé que je <del rend="strikethrough">demeure</del> <add place="above">demeurasse</add> icy, Car je
+<pb n="151r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f341.item"/><fw type="head" place="top-right">1682</fw><fw type="head" place="top-right">Mars</fw><fw type="folio" place="top-right">151</fw><lb n="1"/>suis trop persuadée de la justice de la pieté et de l'humanité de sa Majesté pour craindre qu'elle me refuse vn secours dont j'ay tant de besoin si vous voulez bien m'accorder vostre protection pour l'obtenir.</s>
+<s xml:id="o.j6.a1682.m02.s010">Je vous la demande a genoux Monsieur aussi bien que vostre benediction, et je vous suplie de me faire l'honneur de croire que je seray toute ma vie auec bien du respect et de la reconnoissance Vostre tres humble et tres obeissante seruante</s></p>
+<p><s xml:id="o.j6.a1682.m02.s011"><lb n="2"/><unclear>C.</unclear> de Bretaigne</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1682.m02">
+<pb n="150v"/>
+<head><s xml:id="m.j6.a1682.m02.s001" corresp="#o.j6.a1682.m02.s001">Février.</s></head>
+<p><s xml:id="m.j6.a1682.m02.s002" corresp="#o.j6.a1682.m02.s002">Le mercredi 11, jour des Cendres, la cérémonie se fit au bas de l'église, près de la grille, sur une table couverte d'une touaille.</s></p>
+<p><s xml:id="m.j6.a1682.m02.s003" corresp="#o.j6.a1682.m02.s003">Le jeudi 26, Mademoiselle de Vertus écrivit à M. l'Archevêque le billet dont voici la copie.</s>
+<s xml:id="m.j6.a1682.m02.s004" corresp="#o.j6.a1682.m02.s004">Elle était malade depuis quelque temps d'un mal de côté et d'un étouffement dont M. Hamon craignait la suite.</s></p>
+<p><s xml:id="m.j6.a1682.m02.s005" corresp="#o.j6.a1682.m02.s005">« Ce 26 février.</s></p>
+<p><s xml:id="m.j6.a1682.m02.s006" corresp="#o.j6.a1682.m02.s006">La bienveillance dont vous m'avez toujours honorée et le respect que j'ai toujours eu pour vous, Monsieur, me donnent la liberté de vous apprendre que depuis quelques jours je suis tombée malade d'une oppression qui, au jugement des médecins, peut m'étouffer tout d'un coup, et de vous supplier instamment de trouver bon que M. de Sacy vienne ici pour me confesser.</s>
+<s xml:id="m.j6.a1682.m02.s007" corresp="#o.j6.a1682.m02.s007">Il y a très longtemps que ma conscience est entre ses mains ; il connaît les égarements de ma misérable vie ; je ne suis nullement en état d'en recommencer l'histoire à un autre ; et vous savez, Monsieur, que la conduite de M. de Sacy a toujours été si sainte, si sage et si éloignée de se mêler de quoi que ce soit, que la calomnie même n'a rien trouvé à lui imputer.</s>
+<s xml:id="m.j6.a1682.m02.s008" corresp="#o.j6.a1682.m02.s008">Ainsi, Monsieur, la grâce que je vous demande étant revêtue de tant de circonstances qui la rendent juste, vous l'êtes trop, sans doute, pour ne pas me l'accorder.</s>
+<pb n="151r"/><s xml:id="m.j6.a1682.m02.s009" corresp="#o.j6.a1682.m02.s009">Vous trouverez peut-être à propos de la demander au Roi pour moi, et j'y consens, Monsieur, pourvu que vous le fassiez avec la même bonté que vous lui avez déjà demandé que je demeurasse ici ; car je suis trop persuadée de la justice, de la piété et de l'humanité de Sa Majesté pour craindre qu'elle me refuse un secours dont j'ai tant besoin, si vous voulez bien m'accorder votre protection pour l'obtenir.</s>
+<s xml:id="m.j6.a1682.m02.s010" corresp="#o.j6.a1682.m02.s010">Je vous la demande à genoux, Monsieur, aussi bien que votre bénédiction, et je vous supplie de me faire l'honneur de croire que je serai toute ma vie, avec bien du respect et de la reconnaissance, votre très humble et très obéissante servante,</s></p>
+<p><s xml:id="m.j6.a1682.m02.s011" corresp="#o.j6.a1682.m02.s011">C. [?] de Bretagne. »</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1674.m08">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : août 1674 (fol. 167v–167v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1674.m08">
+<pb n="167v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f336.item"/>
+<fw type="head" place="top-right">1674. Aoust</fw>
+<head><s xml:id="o.j5.a1674.m08.s001"><lb n="1"/>Aoust.</s></head>
+<p><s xml:id="o.j5.a1674.m08.s002"><lb n="2"/>Le Vendredy 3.e Apres Vespres on dit Vespres et un Nocturn<supplied reason="reliure">e des</supplied> Morts sans chanter &amp; sans sonner pour <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Angelique <supplied reason="reliure">Madeleine</supplied> Religieuse Annonciade de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Jeanne a Boulogne.</s>
+<s xml:id="o.j5.a1674.m08.s003">Elle a demeu<supplied reason="reliure">ré</supplied> ceans autrefois et <del rend="strikethrough">a</del> prié dans sa derniere maladie qu'on luy <supplied reason="reliure">fit</supplied> un service <del rend="strikethrough">ceans</del> apres sa mort comme on luy <del rend="strikethrough">avoit</del><add place="above">a</add> promis a ce q<supplied reason="reliure">u'elle a</supplied> dit depuis qu'elle en est sortie.</s></p>
+<p><s xml:id="o.j5.a1674.m08.s004"><lb n="3"/><note place="margin">Service pour <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Ang. Madeleine</note>Le Samedy 4.e Apres Tierces on dit Laudes &amp; la Messe de Req<supplied reason="reliure">uiem</supplied> et tout sans chanter et sans sonner.</s></p>
+<p><s xml:id="o.j5.a1674.m08.s005"><lb n="4"/>Le Vendredy 17.e Apres Vespres on chanta Vespres et les trois N<supplied reason="reliure">octurnes</supplied> des Morts avec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Champagne qui estoit mort le Dimanche precedent.</s></p>
+<p><s xml:id="o.j5.a1674.m08.s006"><lb n="5"/><note place="margin">Service pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Champagne</note>Le Samedy 18.e Apres Tierces Laudes &amp; la Messe &amp; le <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi> en suitte.</s>
+<s xml:id="o.j5.a1674.m08.s007">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy qui chanta la grande Mess<supplied reason="reliure">e</supplied></s></p>
+<p><s xml:id="o.j5.a1674.m08.s008"><lb n="6"/>Le Jeudy 30.e Apres l'Adoration on chanta Vespres &amp; les 3 <choice><abbr>N.</abbr><expan>Nocturnes</expan></choice> des Morts avec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Liancourt decedé le <supplied reason="reliure">{gap}</supplied> jour de ce Mois.</s></p>
+<p><s xml:id="o.j5.a1674.m08.s009"><lb n="7"/><note place="margin">Service pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Liancourt.</note>Le Vendredy 31.e Apres Tierces Laudes &amp; la Messe qui fu<supplied reason="reliure">t</supplied> encore chantée par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy, puis le <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi>.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1674.m08">
+<pb n="167v"/>
+<head><s xml:id="m.j5.a1674.m08.s001" corresp="#o.j5.a1674.m08.s001">Août</s></head>
+<p><s xml:id="m.j5.a1674.m08.s002" corresp="#o.j5.a1674.m08.s002">Le vendredi 3, après Vêpres, on dit sans chant et sans sonner les Vêpres et un nocturne des morts pour ma sœur Angélique-Madeleine, religieuse annonciade de Sainte-Jeanne à Boulogne.</s>
+<s xml:id="m.j5.a1674.m08.s003" corresp="#o.j5.a1674.m08.s003">Elle a demeuré ici autrefois et a demandé, dans sa dernière maladie, qu'on lui fît un service après sa mort, comme on le lui a promis, à ce qu'elle a dit, depuis qu'elle en est sortie.</s></p>
+<p><s xml:id="m.j5.a1674.m08.s004" corresp="#o.j5.a1674.m08.s004">[Note marginale : Service pour ma sœur Angélique-Madeleine.] Le samedi 4, après Tierce, on dit Laudes et la messe de Requiem, le tout sans chanter et sans sonner.</s></p>
+<p><s xml:id="m.j5.a1674.m08.s005" corresp="#o.j5.a1674.m08.s005">Le vendredi 17, après Vêpres, on chanta les Vêpres et les trois nocturnes des morts avec les répons pour M. Champaigne, mort le dimanche précédent.</s></p>
+<p><s xml:id="m.j5.a1674.m08.s006" corresp="#o.j5.a1674.m08.s006">[Note marginale : Service pour M. Champaigne.] Le samedi 18, après Tierce, Laudes et la messe, et le Libera ensuite.</s>
+<s xml:id="m.j5.a1674.m08.s007" corresp="#o.j5.a1674.m08.s007">Ce fut M. de Sacy qui chanta la grand-messe.</s></p>
+<p><s xml:id="m.j5.a1674.m08.s008" corresp="#o.j5.a1674.m08.s008">Le jeudi 30, après l'Adoration, on chanta les Vêpres et les trois nocturnes des morts avec les répons pour M. de Liancourt, décédé le […] de ce mois.</s></p>
+<p><s xml:id="m.j5.a1674.m08.s009" corresp="#o.j5.a1674.m08.s009">[Note marginale : Service pour M. de Liancourt.] Le vendredi 31, après Tierce, Laudes et la messe, encore chantée par M. de Sacy, puis le Libera.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

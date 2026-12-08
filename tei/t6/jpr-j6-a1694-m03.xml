@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1694.m03">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mars 1694 : billet à l'archevêque sur la taxe du clergé ; mort de Claude Louvain et de Grand Louis ; publication du jubilé (fol. 346v–348v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1694.m03">
+<pb n="346v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f740.item"/>
+<head><s xml:id="o.j6.a1694.m03.s001"><lb n="1"/>Mars</s></head>
+<p><s xml:id="o.j6.a1694.m03.s002"><lb n="2"/>Le Mardy 2.d du Mois l'on chanta apres Tierces vne grande Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> pour la Courtoise et le <foreign xml:lang="la" rend="underline">Libera</foreign> en suite</s></p>
+<p><s xml:id="o.j6.a1694.m03.s003"><lb n="3"/>Le <del rend="strikethrough">Mecredy</del> Mardy 16. Notre Mere ecriuit a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> le billet dont voicy la Copie</s>
+<s xml:id="o.j6.a1694.m03.s004">Elle auoit appris par vn de <unclear>M.rs de M.r</unclear> de Vaux que nous n'auions esté taxées dans l'Assemblée du Clergé qu'a 21 <choice><abbr>lt</abbr><expan>liures</expan></choice>.</s></p>
+<p><s xml:id="o.j6.a1694.m03.s005"><lb n="4"/>Le Mecredy 17.e Apres la 1.ere Messe <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner donna les <choice><abbr>S.S.</abbr><expan>Saints Sacremens</expan></choice> a Claude Louuain qui estoit reuenu malade de Paris le Samedy veille du 1.er Dimanche de Caresme 27. Feurier.</s>
+<s xml:id="o.j6.a1694.m03.s006">Son
+<pb n="348r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f743.item"/><fw type="head" place="top-right">Mars 1694</fw><fw type="folio" place="top-right">348</fw><lb n="1"/>Maistre chez qui il estoit en aprentisage pour <del rend="strikethrough">le mestier de</del> tricoter des bats et toute autre chose auec le mestier l'auoit renuoyé auec la fieure et vn deuoyement dont il estoit deja fort mal quand il <del rend="strikethrough">apprit</del> entreprit ce voyage a pied,</s>
+<s xml:id="o.j6.a1694.m03.s007">Il eut bien de la peine a le faire et n'arriua icy que tard quoy qu'il fut parti dés sept heures.</s>
+<s xml:id="o.j6.a1694.m03.s008">On le mit aussi tôt au lit ne pouuant se soutenir.</s>
+<s xml:id="o.j6.a1694.m03.s009">La fieure luy continua toujours auec des redoublemens ou il n'étoit pas a luy, et vn deuoyement tres facheux.</s>
+<s xml:id="o.j6.a1694.m03.s010">Depuis ses Sacremens il empira toujours n'y ayant <choice><abbr>p.t</abbr><expan>point</expan></choice> de jour ou l'on ne crut qu'il mourreroit.</s>
+<s xml:id="o.j6.a1694.m03.s011">Il dura neantmoins jusqu'au <choice><abbr>Dim.</abbr><expan>Dimanche</expan></choice> 21. qu'il mourut a vne heure <add place="above">et demie</add> apres Midy, tout le dehors y assistant.</s>
+<s xml:id="o.j6.a1694.m03.s012">Il eut connoissance jusqu'a vne heure deuant sa mort, et temoigna bien de la douceur et de la pieté dans sa maladie ou il edifia tout le monde.</s></p>
+<p><s xml:id="o.j6.a1694.m03.s013"><lb n="2"/>Le Lundy 22.e que l'on faisoit feste chomée de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist qui auoit esté remis, l'on fit apres l'Adoration son conuoy en suite duquel on dit au dedans Vespres des Morts, Et apres Complies vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice></s>
+<s xml:id="o.j6.a1694.m03.s014">Le dehors officia a l'vn et a l'autre</s></p>
+<p><s xml:id="o.j6.a1694.m03.s015"><lb n="3"/>Le Mardy 23. Apres tierces L'on dit Laudes des Morts sans chanter puis la Messe que l'on chanta et en suite l'enterrement,</s>
+<s xml:id="o.j6.a1694.m03.s016"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner officia a tout auec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> L'hermite.</s>
+<pb n="348v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f744.item"/></p>
+<p><s xml:id="o.j6.a1694.m03.s017"><lb n="1"/><note place="margin">Le Vendredy 26. apres None <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace donna les <choice><abbr>S.S.</abbr><expan>Saints Sacremens</expan></choice> a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Domitile qui auoit vn <choice><abbr>g.d</abbr><expan>grand</expan></choice> rume depuis <choice><abbr>qq.s</abbr><expan>quelques</expan></choice> jours et commencoit a enfler</note></s></p>
+<p><s xml:id="o.j6.a1694.m03.s018"><lb n="2"/>Le Samedy 27. A vne heure apres Midy <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> L'hermite &amp; tous les domestiques partirent d'icy pour aller querir le Corps de Grand Louis qui etoit mort la veille au soir a dix heures, et auoit choisi icy sa sepulture.</s>
+<s xml:id="o.j6.a1694.m03.s019">La paroisse l'apporta jusqu'a la riuiere qui separe les terres de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert des nôtres.</s>
+<s xml:id="o.j6.a1694.m03.s020"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner le receut apres que le Curé eut harangué.</s>
+<s xml:id="o.j6.a1694.m03.s021">Le Corps étant arriué dans l'Eglise l'on dit au dehors Vespres des Morts chantée puis on fit l'enterrement au Cimetiere.</s></p>
+<p><s xml:id="o.j6.a1694.m03.s022"><lb n="3"/>Le Dimanche 28.e Apres Vespres l'on dit au dedans sans chanter Vespres des Morts, et deux Nocturnes.</s></p>
+<p><s xml:id="o.j6.a1694.m03.s023"><lb n="4"/><note place="margin">Ce même Dimanche 28.e du Mois <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner lut la Bulle pour le Jubilé au Catechisme</note></s></p>
+<p><s xml:id="o.j6.a1694.m03.s024"><lb n="5"/>Le Lundy 29.e A six heures le 3.e <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> suiui de Prime et Pretiosa.</s>
+<s xml:id="o.j6.a1694.m03.s025">Apres Tierces Laudes, la Messe qui fut chantée, et <foreign xml:lang="la" rend="underline">Libera</foreign></s>
+<s xml:id="o.j6.a1694.m03.s026"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner chanta la grande Messe <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> L'hermite Acolite.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1694.m03">
+<pb n="346v"/>
+<head><s xml:id="m.j6.a1694.m03.s001" corresp="#o.j6.a1694.m03.s001">Mars.</s></head>
+<p><s xml:id="m.j6.a1694.m03.s002" corresp="#o.j6.a1694.m03.s002">Le mardi 2 du mois, on chanta après tierce une grand-messe de Requiem pour la Courtoise, et le Libera ensuite.</s></p>
+<p><s xml:id="m.j6.a1694.m03.s003" corresp="#o.j6.a1694.m03.s003">Le mardi 16, notre mère écrivit à Monseigneur l'archevêque le billet dont voici la copie.</s>
+<s xml:id="m.j6.a1694.m03.s004" corresp="#o.j6.a1694.m03.s004">Elle avait appris par un des gens de M. de Vaux [?] que nous n'avions été taxées dans l'assemblée du clergé qu'à vingt et une livres.</s></p>
+<p><s xml:id="m.j6.a1694.m03.s005" corresp="#o.j6.a1694.m03.s005">Le mercredi 17, après la première messe, M. Marignier donna les saints sacrements à Claude Louvain, qui était revenu malade de Paris le samedi veille du premier dimanche de Carême, 27 février.</s>
+<pb n="348r"/><s xml:id="m.j6.a1694.m03.s006" corresp="#o.j6.a1694.m03.s006">Son maître, chez qui il était en apprentissage pour tricoter des bas et toute autre chose avec le métier, l'avait renvoyé avec la fièvre et un dévoiement, dont il était déjà fort mal quand il entreprit ce voyage à pied.</s>
+<s xml:id="m.j6.a1694.m03.s007" corresp="#o.j6.a1694.m03.s007">Il eut bien de la peine à le faire, et n'arriva ici que tard, quoiqu'il fût parti dès sept heures.</s>
+<s xml:id="m.j6.a1694.m03.s008" corresp="#o.j6.a1694.m03.s008">On le mit aussitôt au lit, ne pouvant se soutenir.</s>
+<s xml:id="m.j6.a1694.m03.s009" corresp="#o.j6.a1694.m03.s009">La fièvre lui continua toujours, avec des redoublements où il n'était pas à lui, et un dévoiement très fâcheux.</s>
+<s xml:id="m.j6.a1694.m03.s010" corresp="#o.j6.a1694.m03.s010">Depuis ses sacrements, il empira toujours, n'y ayant point de jour où l'on ne crût qu'il mourrait.</s>
+<s xml:id="m.j6.a1694.m03.s011" corresp="#o.j6.a1694.m03.s011">Il dura néanmoins jusqu'au dimanche 21, qu'il mourut à une heure et demie après midi, tout le dehors y assistant.</s>
+<s xml:id="m.j6.a1694.m03.s012" corresp="#o.j6.a1694.m03.s012">Il eut sa connaissance jusqu'à une heure avant sa mort, et témoigna bien de la douceur et de la piété dans sa maladie, où il édifia tout le monde.</s></p>
+<p><s xml:id="m.j6.a1694.m03.s013" corresp="#o.j6.a1694.m03.s013">Le lundi 22, où l'on faisait fête chômée de saint Benoît, qui avait été remise, on fit après l'adoration son convoi, à la suite duquel on dit au dedans les vêpres des morts, et après complies un nocturne.</s>
+<s xml:id="m.j6.a1694.m03.s014" corresp="#o.j6.a1694.m03.s014">Le dehors officia à l'un et à l'autre.</s></p>
+<p><s xml:id="m.j6.a1694.m03.s015" corresp="#o.j6.a1694.m03.s015">Le mardi 23, après tierce, on dit les laudes des morts sans chanter, puis la messe, qu'on chanta, et ensuite l'enterrement.</s>
+<s xml:id="m.j6.a1694.m03.s016" corresp="#o.j6.a1694.m03.s016">M. Marignier officia à tout avec M. L'Hermite.</s>
+<pb n="348v"/></p>
+<p><s xml:id="m.j6.a1694.m03.s017" corresp="#o.j6.a1694.m03.s017">[En marge : Le vendredi 26, après none, M. Eustace donna les saints sacrements à ma sœur Domitille, qui avait un grand rhume depuis quelques jours et commençait à enfler.]</s></p>
+<p><s xml:id="m.j6.a1694.m03.s018" corresp="#o.j6.a1694.m03.s018">Le samedi 27, à une heure après midi, M. Marignier, M. L'Hermite et tous les domestiques partirent d'ici pour aller quérir le corps de Grand Louis, qui était mort la veille au soir à dix heures, et avait choisi ici sa sépulture.</s>
+<s xml:id="m.j6.a1694.m03.s019" corresp="#o.j6.a1694.m03.s019">La paroisse l'apporta jusqu'à la rivière qui sépare les terres de Saint-Lambert des nôtres.</s>
+<s xml:id="m.j6.a1694.m03.s020" corresp="#o.j6.a1694.m03.s020">M. Marignier le reçut après que le curé eut harangué.</s>
+<s xml:id="m.j6.a1694.m03.s021" corresp="#o.j6.a1694.m03.s021">Le corps étant arrivé dans l'église, on dit au dehors les vêpres des morts chantées, puis on fit l'enterrement au cimetière.</s></p>
+<p><s xml:id="m.j6.a1694.m03.s022" corresp="#o.j6.a1694.m03.s022">Le dimanche 28, après vêpres, on dit au dedans, sans chanter, les vêpres des morts et deux nocturnes.</s></p>
+<p><s xml:id="m.j6.a1694.m03.s023" corresp="#o.j6.a1694.m03.s023">[En marge : Ce même dimanche 28 du mois, M. Marignier lut la bulle du jubilé au catéchisme.]</s></p>
+<p><s xml:id="m.j6.a1694.m03.s024" corresp="#o.j6.a1694.m03.s024">Le lundi 29, à six heures, le troisième nocturne, suivi de prime et de Pretiosa.</s>
+<s xml:id="m.j6.a1694.m03.s025" corresp="#o.j6.a1694.m03.s025">Après tierce, les laudes, la messe, qui fut chantée, et le Libera.</s>
+<s xml:id="m.j6.a1694.m03.s026" corresp="#o.j6.a1694.m03.s026">M. Marignier chanta la grand-messe, M. L'Hermite acolyte.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

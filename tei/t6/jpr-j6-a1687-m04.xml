@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1687.m04">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : avril 1687 : maladie et mort de M. Charles ; mort de Joseph, valet de cour de Changarnier (fol. 264r–265r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1687.m04">
+<pb n="264r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f571.item"/>
+<head><s xml:id="o.j6.a1687.m04.s001"><lb n="1"/>Auril</s></head>
+<p><s xml:id="o.j6.a1687.m04.s002"><lb n="2"/>Le Jeudy 3.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Burlugay qui étoit arriué de la veille donna les Sacremens a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Charles ensuite de la procession d'apres Vespres</s>
+<s xml:id="o.j6.a1687.m04.s003"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace estoit fort enrhumé &amp; ne pouuoit parler.</s></p>
+<p><s xml:id="o.j6.a1687.m04.s004"><lb n="3"/><note place="margin"><supplied reason="reliure">Le</supplied> même Jeudy <supplied reason="reliure">pe</supplied>ndant que l'on <supplied reason="reliure">dis</supplied>posoit toutes <supplied reason="reliure">cho</supplied>ses pour les <supplied reason="reliure">Sacr</supplied>emens <choice><abbr>N.M.</abbr><expan>Nostre Mere</expan></choice> <supplied reason="reliure">assembla</supplied> la <unclear>Conf.</unclear> du <supplied reason="reliure">Nou</supplied>iciat &amp; en<supplied reason="reliure">suite el</supplied>le leur donna <supplied reason="reliure">la S.</supplied>r Isabelle <supplied reason="reliure">de S.</supplied>te Anne <choice><abbr>p.r</abbr><expan>pour</expan></choice> <supplied reason="reliure">Mai</supplied>tresse a la place de la <supplied reason="reliure">Sou</supplied>prieure</note></s></p>
+<p><s xml:id="o.j6.a1687.m04.s005"><lb n="4"/>La maladie de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Charles auoit commencé le Jour de Pasques apres Complies ou il assista encore en toussant beaucoup comme il faisoit depuis plus de quinze jours qu'il auoit vn tres mechant rhume pour lequel il <del rend="strikethrough">n'auoit</del> <add place="above">ne faisoit</add> rien <del rend="strikethrough">fait</del> ayant toujours continué le grand jeune.</s>
+<s xml:id="o.j6.a1687.m04.s006">Il luy prit vn frisson dans l'Eglise même auec de grandes douleurs dans les reins et dans les jambes en sorte qu'il eut bien de la peine a remonter.</s>
+<s xml:id="o.j6.a1687.m04.s007">Il fut tres mal le Lundy &amp; Mardy de Pasques</s>
+<s xml:id="o.j6.a1687.m04.s008">Mais le Mecredy a Minuit il parut mieux et plus en repos ce qui faisoit esperer le Medecin</s>
+<s xml:id="o.j6.a1687.m04.s009">Mais l'accés de la nuit du Mecredy <add place="above">au Jeudy</add> changea ce mieux la fieure parut plus violente la toux continuelle le mal de teste intolerable.</s>
+<s xml:id="o.j6.a1687.m04.s010">Ce qui obligea a luy donner les Sacremens et depuis cela empira toujours <add place="above">la poitrine s'engagea</add> jusqu'au Dimanche pendant l'Adoration que Dieu le retira a luy agé de 69. ans.</s>
+<s xml:id="o.j6.a1687.m04.s011">Il étoit a l'agonie &amp; sans parole depuis deux heures apres Midy</s>
+<s xml:id="o.j6.a1687.m04.s012">L'on auoit fait les prieres a cette heure la au Choeur &amp; l'on auoit dit la Passion en suite.</s>
+<s xml:id="o.j6.a1687.m04.s013">On les auoit dittes dés la veille Samedy enuiron a pareille heure parce qu'il luy auoit pris
+<pb n="264v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f572.item"/><fw type="head" place="top-right">1687 Auril</fw><lb n="1"/>vne foiblesse qui auoit fait craindre qu'il n'allast passer.</s></p>
+<p><s xml:id="o.j6.a1687.m04.s014"><lb n="2"/><del rend="strikethrough">Le Lundy 31. Mars</del> Le Lundy 7.e Auril L'on fit la feste de l'Annonciation de la <supplied reason="reliure">Vierge</supplied></s>
+<s xml:id="o.j6.a1687.m04.s015">et ce fut pour ce sujet que l'on remit le Conuoy apres Vespres.</s>
+<s xml:id="o.j6.a1687.m04.s016">Le mauuais temps qu'il auoit fait toute l'apresdinée &amp; qui augment<supplied reason="reliure">oit</supplied> encore a cette heure la par vn grand vent &amp; la nege faisoit bal<supplied reason="reliure">ancer</supplied> a le differer <add place="above">encore</add> au lendemain Matin,</s>
+<s xml:id="o.j6.a1687.m04.s017">Mais le desir que l'on auoit au dedans de veiller au moins vne nuit ce <choice><abbr>S.t</abbr><expan>saint</expan></choice> corps fit resoudre les <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> de le faire.</s>
+<s xml:id="o.j6.a1687.m04.s018">L'on chanta en suite Vespres des morts &amp; les Ecclesiastiques officierent</s></p>
+<p><s xml:id="o.j6.a1687.m04.s019"><lb n="3"/>Le Mardy 8. Apres tierces L'on chanta Laudes &amp; la Messe &amp; l'ent<supplied reason="reliure">errement</supplied> en suite.</s>
+<s xml:id="o.j6.a1687.m04.s020">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Burlugay qui officia a tout.</s>
+<s xml:id="o.j6.a1687.m04.s021"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> de Mo<supplied reason="reliure">ntigny</supplied> &amp; de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Lambert Diacre &amp; soudiacre, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Magny &amp; les Ecclesiastiques de la Maison <del rend="strikethrough">pr</del> assistans,</s>
+<s xml:id="o.j6.a1687.m04.s022">Il y eut bien du monde nonobstant le grand vent &amp; la nege qui étoit fort epaisse et auroit rendu en toutes manieres le Conuoy plus difficile qu'il ne l'auoit esté la veille,</s>
+<s xml:id="o.j6.a1687.m04.s023">Et l'enterrement l'auroit esté d'auantage dans le Cimetiere comme plusieurs se portoient a faire pour suiure disoit on l'intention du defunt qui n'en auoit <add place="above">neantmoins</add> rien marqué dans son testament <add place="above">mais</add> par vne parole ditte verbal<supplied reason="reliure">ement</supplied> a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace.</s></p>
+<p><s xml:id="o.j6.a1687.m04.s024"><lb n="4"/>Apres None l'on chanta les 3. Nocturnes sans les Repons</s>
+<s xml:id="o.j6.a1687.m04.s025">A l'heure de la lecture l'on dit les sept Pseaumes</s></p>
+<p><s xml:id="o.j6.a1687.m04.s026"><lb n="5"/><del rend="strikethrough">May</del> <del rend="strikethrough">Le Lundy des Rogations 6.e de May</del> Le Samedy 26.e Auril Joseph <gap reason="illisible"/> Valet de Cour de Changarnier mourut sur les <del rend="strikethrough">huit</del> neuf heures du Matin</s>
+<s xml:id="o.j6.a1687.m04.s027">Il auoit receu les Sacremens le Jeudy precedent &amp; étoit tombé malade le <del rend="strikethrough">Mecredy</del> <add place="above">Jeudy</add> ou Vendredy de la semaine d'auparauant <del rend="strikethrough">19.e</del> Auril.</s>
+<s xml:id="o.j6.a1687.m04.s028"><add place="above">dans sa paroisse</add> Tous nos gens au moins ceux qui se trouuerent icy furent a l'enterrem.t a 6. heures du soir &amp; n'en reuinrent qu'a plus de 8 et demie</s>
+<s xml:id="o.j6.a1687.m04.s029"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Dessaux auoit aussi prié qu'
+<pb n="265r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f573.item"/><fw type="head" place="top-right">1687 May</fw><fw type="folio" place="top-right">265</fw><lb n="1"/>allassent aux Sacremens et ils y auoient assisté.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1687.m04">
+<pb n="264r"/>
+<head><s xml:id="m.j6.a1687.m04.s001" corresp="#o.j6.a1687.m04.s001">Avril.</s></head>
+<p><s xml:id="m.j6.a1687.m04.s002" corresp="#o.j6.a1687.m04.s002">Le jeudi 3, M. Burlugay, qui était arrivé la veille, donna les sacrements à M. Charles, à la suite de la procession d'après vêpres.</s>
+<s xml:id="m.j6.a1687.m04.s003" corresp="#o.j6.a1687.m04.s003">M. Eustace était fort enrhumé et ne pouvait parler.</s></p>
+<p><s xml:id="m.j6.a1687.m04.s004" corresp="#o.j6.a1687.m04.s004">[En marge : Le même jeudi, pendant qu'on disposait toutes choses pour les sacrements, notre Mère assembla [?] la conférence [?] du noviciat, et ensuite leur donna la sœur Isabelle de Sainte-Anne pour maîtresse à la place de la sous-prieure.]</s></p>
+<p><s xml:id="m.j6.a1687.m04.s005" corresp="#o.j6.a1687.m04.s005">La maladie de M. Charles avait commencé le jour de Pâques après complies, où il assista encore en toussant beaucoup, comme il faisait depuis plus de quinze jours qu'il avait un très méchant rhume pour lequel il ne faisait rien, ayant toujours continué le grand jeûne.</s>
+<s xml:id="m.j6.a1687.m04.s006" corresp="#o.j6.a1687.m04.s006">Un frisson le prit dans l'église même, avec de grandes douleurs dans les reins et dans les jambes, en sorte qu'il eut bien de la peine à remonter.</s>
+<s xml:id="m.j6.a1687.m04.s007" corresp="#o.j6.a1687.m04.s007">Il fut très mal le lundi et le mardi de Pâques.</s>
+<s xml:id="m.j6.a1687.m04.s008" corresp="#o.j6.a1687.m04.s008">Mais le mercredi à minuit il parut mieux et plus en repos, ce qui donnait de l'espoir au médecin.</s>
+<s xml:id="m.j6.a1687.m04.s009" corresp="#o.j6.a1687.m04.s009">Mais l'accès de la nuit du mercredi au jeudi changea ce mieux : la fièvre parut plus violente, la toux continuelle, le mal de tête intolérable.</s>
+<s xml:id="m.j6.a1687.m04.s010" corresp="#o.j6.a1687.m04.s010">Ce qui obligea à lui donner les sacrements, et depuis lors il empira toujours, la poitrine s'engagea, jusqu'au dimanche, où, pendant l'adoration, Dieu le retira à lui, âgé de soixante-neuf ans.</s>
+<s xml:id="m.j6.a1687.m04.s011" corresp="#o.j6.a1687.m04.s011">Il était à l'agonie et sans parole depuis deux heures après midi.</s>
+<s xml:id="m.j6.a1687.m04.s012" corresp="#o.j6.a1687.m04.s012">On avait fait les prières à cette heure-là au chœur, et l'on avait dit la Passion ensuite.</s>
+<pb n="264v"/><s xml:id="m.j6.a1687.m04.s013" corresp="#o.j6.a1687.m04.s013">On les avait dites dès la veille, samedi, à peu près à la même heure, parce qu'il lui avait pris une faiblesse qui avait fait craindre qu'il n'allât passer.</s></p>
+<p><s xml:id="m.j6.a1687.m04.s014" corresp="#o.j6.a1687.m04.s014">Le lundi 7 avril, on fit la fête de l'Annonciation de la Vierge.</s>
+<s xml:id="m.j6.a1687.m04.s015" corresp="#o.j6.a1687.m04.s015">Et ce fut pour cette raison qu'on remit le convoi après vêpres.</s>
+<s xml:id="m.j6.a1687.m04.s016" corresp="#o.j6.a1687.m04.s016">Le mauvais temps qu'il avait fait toute l'après-dînée, et qui augmentait encore à cette heure-là par un grand vent et la neige, faisait hésiter à le différer encore au lendemain matin.</s>
+<s xml:id="m.j6.a1687.m04.s017" corresp="#o.j6.a1687.m04.s017">Mais le désir qu'on avait au dedans de veiller au moins une nuit ce saint corps fit résoudre ces messieurs à le faire.</s>
+<s xml:id="m.j6.a1687.m04.s018" corresp="#o.j6.a1687.m04.s018">On chanta ensuite les vêpres des morts, et les ecclésiastiques officièrent.</s></p>
+<p><s xml:id="m.j6.a1687.m04.s019" corresp="#o.j6.a1687.m04.s019">Le mardi 8, après tierce, on chanta laudes et la messe, et l'enterrement ensuite.</s>
+<s xml:id="m.j6.a1687.m04.s020" corresp="#o.j6.a1687.m04.s020">Ce fut M. Burlugay qui officia à tout.</s>
+<s xml:id="m.j6.a1687.m04.s021" corresp="#o.j6.a1687.m04.s021">MM. de Montigny et de Saint-Lambert diacre et sous-diacre, M. de Magny et les ecclésiastiques de la maison assistants.</s>
+<s xml:id="m.j6.a1687.m04.s022" corresp="#o.j6.a1687.m04.s022">Il y eut bien du monde, malgré le grand vent et la neige, qui était fort épaisse et aurait rendu de toute manière le convoi plus difficile qu'il ne l'avait été la veille.</s>
+<s xml:id="m.j6.a1687.m04.s023" corresp="#o.j6.a1687.m04.s023">Et l'enterrement l'aurait été davantage dans le cimetière, comme plusieurs étaient portés à le faire pour suivre, disait-on, l'intention du défunt, qui n'en avait pourtant rien marqué dans son testament, mais seulement par une parole dite de vive voix à M. Eustace.</s></p>
+<p><s xml:id="m.j6.a1687.m04.s024" corresp="#o.j6.a1687.m04.s024">Après none, on chanta les trois nocturnes sans les répons.</s>
+<s xml:id="m.j6.a1687.m04.s025" corresp="#o.j6.a1687.m04.s025">À l'heure de la lecture, on dit les sept psaumes.</s></p>
+<p><s xml:id="m.j6.a1687.m04.s026" corresp="#o.j6.a1687.m04.s026">Le samedi 26 avril, Joseph […], valet de cour de Changarnier, mourut vers neuf heures du matin.</s>
+<s xml:id="m.j6.a1687.m04.s027" corresp="#o.j6.a1687.m04.s027">Il avait reçu les sacrements le jeudi précédent, et était tombé malade le jeudi ou le vendredi de la semaine d'auparavant.</s>
+<s xml:id="m.j6.a1687.m04.s028" corresp="#o.j6.a1687.m04.s028">Tous nos gens, du moins ceux qui se trouvaient ici, furent à l'enterrement, dans sa paroisse, à six heures du soir, et n'en revinrent qu'après huit heures et demie.</s>
+<pb n="265r"/><s xml:id="m.j6.a1687.m04.s029" corresp="#o.j6.a1687.m04.s029">M. Dessaux avait aussi demandé qu'ils allassent aux sacrements, et ils y avaient assisté.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

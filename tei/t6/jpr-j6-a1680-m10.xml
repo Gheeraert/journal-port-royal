@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1680.m10">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : octobre 1680 (fol. 107v–107v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1680.m10">
+<pb n="107v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f248.item"/>
+<head><s xml:id="o.j6.a1680.m10.s001"><lb n="1"/>Octobre</s></head>
+<p><s xml:id="o.j6.a1680.m10.s002"><lb n="2"/>Le Dimanche 6.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Burlugay qui se rencontra icy donna le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Viatique a <choice><abbr>Ma S.r</abbr><expan>Ma Sœur</expan></choice> <choice><abbr>Marg.</abbr><expan>Marguerite</expan></choice> de la passion qui empiroit beaucoup.</s></p>
+<p><s xml:id="o.j6.a1680.m10.s003"><lb n="3"/>Le Mardy 8.e Elle mourut sur les Cinq heures du soir comme l'on acheuoit Vespres au Choeur</s></p>
+<p><s xml:id="o.j6.a1680.m10.s004"><lb n="4"/>Le Mecredy 9.e Apres None On fit son Conuoy <add place="above">puis on chanta Vespres des morts</add> <del rend="strikethrough">le seruice</del> &amp; l'enterrement ou <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Burlugay officia</s>
+<s xml:id="o.j6.a1680.m10.s005">Apres l'enterrement on chanta Vespres de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Denis &amp; l'Adoration ensuitte.</s></p>
+<p><s xml:id="o.j6.a1680.m10.s006"><lb n="5"/>Le mesme jour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thaumas fut arresté &amp; mené prisonnier a la bastille</s></p>
+<p><s xml:id="o.j6.a1680.m10.s007"><lb n="6"/><add place="above">Le Jeudy 10.e on ne fit point du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement</add></s></p>
+<p><s xml:id="o.j6.a1680.m10.s008"><lb n="7"/><add place="above">Apres tierces on chanta Laudes et la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign></add></s></p>
+<p><s xml:id="o.j6.a1680.m10.s009"><lb n="8"/><add place="above">Et apres None on dit les 3. <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> pour acheuer le seruice.</add></s></p>
+<p><s xml:id="o.j6.a1680.m10.s010"><lb n="9"/>Le Samedy 12.e l'on commença a Vespres a dire les pseaumes de la ferie selon la permission que l'on auoit obtenue de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Paris de dire le pseautier toutes les semaines.</s></p>
+<p><s xml:id="o.j6.a1680.m10.s011"><lb n="10"/>Le Mecredy 30.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Moine commença a demeurer ceans et a confesser <add place="above">tout le dehors &amp; le dedans on ayant eu permis-sion de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice></add> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite ne le fit plus depuis cela.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1680.m10">
+<pb n="107v"/>
+<head><s xml:id="m.j6.a1680.m10.s001" corresp="#o.j6.a1680.m10.s001">Octobre.</s></head>
+<p><s xml:id="m.j6.a1680.m10.s002" corresp="#o.j6.a1680.m10.s002">Le dimanche 6, M. Burlugay, qui se trouvait ici, donna le saint viatique à ma sœur Marguerite de la Passion, dont l'état empirait beaucoup.</s></p>
+<p><s xml:id="m.j6.a1680.m10.s003" corresp="#o.j6.a1680.m10.s003">Le mardi 8, elle mourut vers cinq heures du soir, comme on achevait vêpres au chœur.</s></p>
+<p><s xml:id="m.j6.a1680.m10.s004" corresp="#o.j6.a1680.m10.s004">Le mercredi 9, après none, on fit son convoi, puis on chanta les vêpres des morts, et l'enterrement, où M. Burlugay officia.</s>
+<s xml:id="m.j6.a1680.m10.s005" corresp="#o.j6.a1680.m10.s005">Après l'enterrement, on chanta les vêpres de saint Denis, et l'adoration ensuite.</s></p>
+<p><s xml:id="m.j6.a1680.m10.s006" corresp="#o.j6.a1680.m10.s006">Le même jour, M. Thaumas fut arrêté et mené prisonnier à la Bastille.</s></p>
+<p><s xml:id="m.j6.a1680.m10.s007" corresp="#o.j6.a1680.m10.s007">Le jeudi 10, on ne fit point l'office du Saint-Sacrement.</s></p>
+<p><s xml:id="m.j6.a1680.m10.s008" corresp="#o.j6.a1680.m10.s008">Après tierce, on chanta laudes et la messe de Requiem.</s></p>
+<p><s xml:id="m.j6.a1680.m10.s009" corresp="#o.j6.a1680.m10.s009">Et après none, on dit les trois nocturnes pour achever le service.</s></p>
+<p><s xml:id="m.j6.a1680.m10.s010" corresp="#o.j6.a1680.m10.s010">Le samedi 12, on commença à vêpres à dire les psaumes de la férie, selon la permission qu'on avait obtenue de M. de Paris de dire le psautier toutes les semaines.</s></p>
+<p><s xml:id="m.j6.a1680.m10.s011" corresp="#o.j6.a1680.m10.s011">Le mercredi 30, M. Le Moine commença à demeurer céans et à confesser tout le dehors et le dedans, la permission en ayant été obtenue de M. l'Archevêque ; M. L'Hermite ne le fit plus depuis.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

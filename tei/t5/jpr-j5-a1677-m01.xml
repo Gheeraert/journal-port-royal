@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1677.m01">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : janvier 1677 (fol. 220r–220r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1677.m01">
+<pb n="220r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f441.item"/>
+<fw type="head" place="top-right">1677. Januier</fw>
+<fw type="folio" place="top-right">220</fw>
+<head><s xml:id="o.j5.a1677.m01.s001"><lb n="1"/>Année 1677.</s></head>
+<head><s xml:id="o.j5.a1677.m01.s002"><lb n="2"/>Januier.</s></head>
+<p><s xml:id="o.j5.a1677.m01.s003"><lb n="3"/>Le Dimanche 10.e Apres None <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe donna les Sacremens a Louys Forge nostre Jardinier malade du jour des Rois d'une grosse fieure avec mal de costé et oppression.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1677.m01">
+<pb n="220r"/>
+<head><s xml:id="m.j5.a1677.m01.s001" corresp="#o.j5.a1677.m01.s001">ANNÉE 1677</s></head>
+<head><s xml:id="m.j5.a1677.m01.s002" corresp="#o.j5.a1677.m01.s002">JANVIER</s></head>
+<p><s xml:id="m.j5.a1677.m01.s003" corresp="#o.j5.a1677.m01.s003">Le dimanche 10, après none, M. de Sainte-Marthe donna les sacrements à Louis Forge, notre jardinier, malade depuis le jour des Rois d'une forte fièvre avec point de côté et oppression.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

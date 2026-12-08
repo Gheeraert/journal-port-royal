@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1695.m11">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : novembre 1695 : feu à la cheminée de la cuisine ; mort de M. Nicole ; lettre de la communauté à M. de Noailles pour sa prise de possession (fol. 374v–376r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1695.m11">
+<pb n="374v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f800.item"/>
+<fw type="head" place="top-right">1695</fw>
+<head><s xml:id="o.j6.a1695.m11.s001"><lb n="1"/>Nouembre</s></head>
+<p><s xml:id="o.j6.a1695.m11.s002"><lb n="2"/><del rend="strikethrough">Le Vendredy 18.e</del></s></p>
+<p><s xml:id="o.j6.a1695.m11.s003"><lb n="3"/>Le Mardy 15.e Le feu prit a la Cuisine maigre a la fin de Laudes,</s>
+<s xml:id="o.j6.a1695.m11.s004">L'on fut tout etonné que l'Eglise parut comme tout en feu en <del rend="strikethrough">regardant</del> sorte que l'on auroit jugé que l'embrasement étoit general dans la Cour.</s>
+<s xml:id="o.j6.a1695.m11.s005">Tout le monde sortit du Choeur a l'exception de quatre <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> dont l'vne etoit la Semainiere qui disoit alors la derniere Oraison.</s>
+<s xml:id="o.j6.a1695.m11.s006">Les vnes croyoient que c'etoit le dernier jugement et qu'ainsi l'on auroit aussi bien fait de demeurer au Choeur ne pouuant estre mieux que deuant le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement,</s>
+<s xml:id="o.j6.a1695.m11.s007">Et toutes generalement étoient dans vne grande frayeur la nuit faisant que le feu paroissoit extraordinaire.</s>
+<s xml:id="o.j6.a1695.m11.s008">En entrant dans le pallier nous fusmes vn peu plus rassurées, voyant que ce feu qui nous auoit paru si terrible étoit seulement dans la cheminée de la Cuisine de la Maigre par dessus laquelle il passoit de deux ou trois pieds &amp; les flammesches tomboient toutes embrasées sur la couuerture d'ardoise du Cloître.</s>
+<s xml:id="o.j6.a1695.m11.s009">Tout le dehors qui <del rend="strikethrough">voyoit</del> <add place="above">auoit</add> apperceu la grande lueur de ce feu s'assembla pour entrer.</s>
+<s xml:id="o.j6.a1695.m11.s010">Les vns demeurerent en bas a la Cuisine, &amp; les autres monterent au Grenier ou il y auoit plus a craindre <del rend="strikethrough">qu'a</del> <add place="above">pour</add> la charpente.</s>
+<s xml:id="o.j6.a1695.m11.s011">Lainé &amp; Nicolas Louuain Jardinier du chasteau qui auoit veu le feu de son Jardin
+<pb n="377r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f805.item"/><fw type="head" place="top-right">Nouembre 1695</fw><fw type="folio" place="top-right">377</fw><lb n="1"/>firent vn trou a la couuerture, et quoy qu'il ne parut point encore se hazarderent de monter pour jetter de l'eau par le haut de la <del rend="strikethrough">fumée</del> <add place="above">cheminée</add> le feu étant encore grand.</s>
+<s xml:id="o.j6.a1695.m11.s012">Auec ce secours il s'etaignit bientôt apres, Mais dura neantmoins presque tout du long de la Messe que l'on n'auoit pas commencée si tôt a cause de cet accident,</s>
+<s xml:id="o.j6.a1695.m11.s013">et peu de personnes l'entendirent tout le monde etant occupé ou a porter de l'eau ou a faire autre chose necessaire.</s>
+<s xml:id="o.j6.a1695.m11.s014">Le même jour l'on fit venir vn ramoneur de Versailles pour nettoyer cette cheminée et les autres, &amp; vn Maçon pour visiter la cheminée qu'il rejointilla seulement n'y ayant d'ailleurs aucune fente ny fracture dans tout le conduit.</s></p>
+<p><s xml:id="o.j6.a1695.m11.s015"><lb n="2"/><note place="margin">C'etoit au sujet de <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> <unclear>Stumbert</unclear></note></s></p>
+<p><s xml:id="o.j6.a1695.m11.s016"><lb n="3"/><note place="margin">Le Mecredy 16.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <choice><abbr>R.</abbr><expan>Racine</expan></choice> ecriuit a <choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice> qu'il auoit eu l'honneur de voir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> la veille qui luy auoit temoigné auec beaucoup de bonté qu'il estimoit tres particulierement <choice><abbr>nre</abbr><expan>nôtre</expan></choice> Maison.</note></s>
+<s xml:id="o.j6.a1695.m11.s017"><note place="margin">Qu'il luy auoit demandé s'il etoit temps de luy donner vn <choice><abbr>Sup.r</abbr><expan>Superieur</expan></choice> et s'il auoit <choice><abbr>qq.</abbr><expan>quelque</expan></choice> chose a luy dire la dessus.</note></s>
+<s xml:id="o.j6.a1695.m11.s018"><note place="margin">Qu'il luy auoit repondu <del rend="strikethrough">qu'elle étoit Mere</del> <add place="above">ce sont ses termes</add> qu'on ne luy auoit point donné ordre de luy parler, qu'il croyoit même que rien ne nous pressoit et que l'election d'vne abbesse ne se deuant faire qu'au Mois de feurier prochain nous <del rend="strikethrough">pourrions</del> pourriez peutestre attendre qu'il se donnat la peine de se transporter chez vous auant ce temps afin qu'il pust connoistre par luy même tous vos besoins et le veritable etat de <choice><abbr>vre</abbr><expan>vôtre</expan></choice> maison.</note></s>
+<s xml:id="o.j6.a1695.m11.s019"><note place="margin">Il me fit <add place="above">entendre que cela ne seroit pas impossible et qu'il pourroit prendre son temps <choice><abbr>p.r</abbr><expan>pour</expan></choice> y aller</add></note></s></p>
+<p><s xml:id="o.j6.a1695.m11.s020"><lb n="4"/>Le Vendredy 18.e A vne heure apres Minuit la bonne femme Francoise Foulon mourut</s>
+<s xml:id="o.j6.a1695.m11.s021">Il y auoit longtemps qu'elle étoit mal, et elle auoit receu les <choice><abbr>S.S.</abbr><expan>Saints Sacremens</expan></choice></s>
+<s xml:id="o.j6.a1695.m11.s022">je ne me souuiens pas du jour.</s></p>
+<p><s xml:id="o.j6.a1695.m11.s023"><lb n="5"/>Le même jour Vendredy Apres tierces l'on fit son Conuoy &amp; les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> psalmodierent Laudes des Morts &amp; chanterent la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign>.</s>
+<s xml:id="o.j6.a1695.m11.s024"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner officia a Laudes et a <del rend="strikethrough">Vespres</del> la Messe</s>
+<s xml:id="o.j6.a1695.m11.s025">Apres None les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> dirent Vespres &amp; les 3 <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans chanter, &amp; puis l'enterrement se fit au dehors</s>
+<s xml:id="o.j6.a1695.m11.s026"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner officia a tout.</s></p>
+<p><s xml:id="o.j6.a1695.m11.s027"><lb n="6"/>Le Dimanche 20.e l'on apprit la mort de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Nicole arriuée le Mecredy precedent 16. du Mois.</s>
+<pb n="376v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f804.item"/></p>
+<p><s xml:id="o.j6.a1695.m11.s028"><lb n="1"/>Le Lundy 21. Jour de la Presentation <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace partit pour aller a Paris presenter <del rend="strikethrough">cette</del> <add place="above">la</add> lettre <add place="above">qui suit</add> a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> a qui on auoit cru qu'il falloit <add place="above">faire</add> les complimens de la Maison a l'occasion de sa prise de possession.</s>
+<s xml:id="o.j6.a1695.m11.s029"><del rend="strikethrough">qui</del> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> etoit alors a Versailles.</s>
+<s xml:id="o.j6.a1695.m11.s030">De sorte que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace ne l'ayant point trouué a Paris il attendit son retour jusqu'au Vendredy suiuant jour de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Cath. que ne pouuant <del rend="strikethrough">plus</del> demeurer dauantage il le <unclear>prit a la porte</unclear> de la <unclear>j.re</unclear> <del rend="strikethrough">rencontre</del> <add place="above">occasion qu'il trouua</add> qui ne fut pas heureuse pour luy <del rend="strikethrough">pour</del> pouuoir parler en la maniere qu'il l'esperoit,</s>
+<s xml:id="o.j6.a1695.m11.s031">Car il alloit monter en Carosse auec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Evêque de Chartres et etoit accompagné de bien du monde.</s>
+<s xml:id="o.j6.a1695.m11.s032"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace luy presenta la lettre <add place="above">de <choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice> que</add> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> <del rend="strikethrough">qu'il</del> prit disant qu'il la liroit et y feroit reponce par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Racine.</s>
+<s xml:id="o.j6.a1695.m11.s033"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace luy voulut dire <choice><abbr>qq.</abbr><expan>quelque</expan></choice> chose de l'état de la Maison <add place="above">Mais</add> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> luy temoigna qu'il scauoit tout cela, et <add place="above">luy dit</add> qu'il n'y auoit qu'a laisser les choses dans l'état qu'elles etoient, jusqu'a nouuel ordre.</s></p>
+<p><s xml:id="o.j6.a1695.m11.s034"><lb n="2"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace reuint le lendemain Samedy.</s>
+<s xml:id="o.j6.a1695.m11.s035">L'on n'a <choice><abbr>p.t</abbr><expan>point</expan></choice> eu reponce de cette lettre</s>
+<pb n="375r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f801.item"/><fw type="head" place="top-right">21 9bre 1695</fw><fw type="folio" place="top-right">375</fw></p>
+<head><s xml:id="o.j6.a1695.m11.s036"><lb n="1"/>Gloire a Jesus au Saint Sacrement.</s></head>
+<p type="piece"><s xml:id="o.j6.a1695.m11.s037"><lb n="2"/>Monseigneur</s>
+<s xml:id="o.j6.a1695.m11.s038">Nous n'auons pas eté les premieres a assurer Votre grandeur de la parfaite soumission dans la quelle nous esperons que Dieu nous fera la grace de viure toujours sous l'autorité dont il a plu a Jesus C. de reuetir Vostre personne sacrée pour le gouuernement de l'Eglise.</s>
+<s xml:id="o.j6.a1695.m11.s039">Mais nous pouuons bien vous assurer Monseigneur que nous n'auons pas eté les dernieres a temoigner a Dieu nostre reconnoissance pour la grace qu'il nous a faite de nous mettre entre les mains d'vn Pasteur qu'il a choisi selon son coeur &amp; qu'il a rempli de son Esprit,</s>
+<s xml:id="o.j6.a1695.m11.s040">nous aurions eu quelque crainte que nostre empressement ne vous eust eté importun si nous auions pris la liberté de vous aborder &amp; de vous rendre nos deuoirs dans vn tems ou vous seriez enuironné de tant de grand monde &amp; occupé de plusieurs affaire importantes.</s>
+<s xml:id="o.j6.a1695.m11.s041">Mais comme Dieu regarde plus le don du coeur que celuy des mains nous n'auons point douté que vous ne vous contentassiez dauantage du sacri
+<pb n="376r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f803.item"/><fw type="folio" place="top-right">376</fw><lb n="1"/>fice interieur de louange &amp; d'action de grace que nous luy auons offert pour vostre prise de possession auec celuy de nos coeurs &amp; de nos volontez que nous luy presenterons tous les jours de nostre vie dans l'obeissance que nous rendrons auec le secours de sa misericorde a Vostre autorité, que tous les temoignages et toutes les assurances que nous vous pourrions donner des sentimens ou Dieu nous a mises.</s>
+<s xml:id="o.j6.a1695.m11.s042">Personne n'est mieux instruit <add place="above">de nos veritables dispositions</add> que Monsieur Eustace nostre Confesseur qui nous connoist depuis longtems <del rend="strikethrough">de nos veritables dispositions</del>,</s>
+<s xml:id="o.j6.a1695.m11.s043">Et nous l'auons chargé Monseigneur de prendre la liberté de vous en aller assurer au meme tems qu'il va receuoir la Mission qu'il plaira a Votre Grandeur de luy donner pour nostre conduitte.</s>
+<s xml:id="o.j6.a1695.m11.s044">Nous nous jettons toutes a vos pieds Monseigneur pour vous suplier tres humblement de nous donner vostre benediction pastorale en attendant les graces du Ciel que nous esperons par votre Ministere sacré lors qu'il plaira au <choice><abbr>Seig.r</abbr><expan>Seigneur</expan></choice> de vous inspirer le mouuement &amp; de vous donner le temps de visiter vn troupeau qui ne desire rien tant que d'estre <choice><abbr>parfaitem.t</abbr><expan>parfaitement</expan></choice> connu de son Pasteur &amp; d'entendre sa voix pour la suiure auec toute la fidelité <add place="above">qui luy sera</add> possibles.</s>
+<s xml:id="o.j6.a1695.m11.s045">Et pour mon particulier je serai toute ma vie auec vn tres profond respect de Votre Grandeur Monseigneur Vostre tres humble et tres obeissante fille et seruante <supplied reason="reliure">…</supplied></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1695.m11">
+<pb n="374v"/>
+<head><s xml:id="m.j6.a1695.m11.s001" corresp="#o.j6.a1695.m11.s001">Novembre.</s></head>
+<p><s xml:id="m.j6.a1695.m11.s002" corresp="#o.j6.a1695.m11.s002">[Ligne biffée : Le vendredi 18.]</s></p>
+<p><s xml:id="m.j6.a1695.m11.s003" corresp="#o.j6.a1695.m11.s003">Le mardi 15, le feu prit à la cuisine maigre à la fin de laudes.</s>
+<s xml:id="m.j6.a1695.m11.s004" corresp="#o.j6.a1695.m11.s004">L'on fut tout étonné que l'église parût comme tout en feu, en sorte que l'on aurait jugé que l'embrasement était général dans la cour.</s>
+<s xml:id="m.j6.a1695.m11.s005" corresp="#o.j6.a1695.m11.s005">Tout le monde sortit du chœur, à l'exception de quatre sœurs, dont l'une était la semainière, qui disait alors la dernière oraison.</s>
+<s xml:id="m.j6.a1695.m11.s006" corresp="#o.j6.a1695.m11.s006">Les unes croyaient que c'était le jugement dernier, et qu'ainsi l'on aurait aussi bien fait de demeurer au chœur, ne pouvant être mieux que devant le Saint-Sacrement.</s>
+<s xml:id="m.j6.a1695.m11.s007" corresp="#o.j6.a1695.m11.s007">Et toutes généralement étaient dans une grande frayeur, la nuit faisant paraître le feu extraordinaire.</s>
+<s xml:id="m.j6.a1695.m11.s008" corresp="#o.j6.a1695.m11.s008">En entrant sur le palier, nous fûmes un peu plus rassurées, voyant que ce feu, qui nous avait paru si terrible, était seulement dans la cheminée de la cuisine maigre, par-dessus laquelle il passait de deux ou trois pieds, et les flammèches tombaient toutes embrasées sur la couverture d'ardoise du cloître.</s>
+<s xml:id="m.j6.a1695.m11.s009" corresp="#o.j6.a1695.m11.s009">Tout le dehors, qui avait aperçu la grande lueur de ce feu, s'assembla pour entrer.</s>
+<s xml:id="m.j6.a1695.m11.s010" corresp="#o.j6.a1695.m11.s010">Les uns demeurèrent en bas, à la cuisine, et les autres montèrent au grenier, où il y avait plus à craindre pour la charpente.</s>
+<pb n="377r"/><s xml:id="m.j6.a1695.m11.s011" corresp="#o.j6.a1695.m11.s011">Lainé et Nicolas Louvain, jardinier du château, qui avait vu le feu de son jardin, firent un trou à la couverture, et, quoiqu'il ne parût point encore, se hasardèrent à monter pour jeter de l'eau par le haut de la cheminée, le feu étant encore grand.</s>
+<s xml:id="m.j6.a1695.m11.s012" corresp="#o.j6.a1695.m11.s012">Avec ce secours il s'éteignit bientôt après, mais il dura néanmoins presque tout le long de la messe, que l'on n'avait pas commencée si tôt à cause de cet accident ;</s>
+<s xml:id="m.j6.a1695.m11.s013" corresp="#o.j6.a1695.m11.s013">et peu de personnes l'entendirent, tout le monde étant occupé ou à porter de l'eau ou à faire quelque autre chose nécessaire.</s>
+<s xml:id="m.j6.a1695.m11.s014" corresp="#o.j6.a1695.m11.s014">Le même jour, l'on fit venir un ramoneur de Versailles pour nettoyer cette cheminée et les autres, et un maçon pour visiter la cheminée, qu'il rejointoya seulement, n'y ayant d'ailleurs aucune fente ni fracture dans tout le conduit.</s></p>
+<p><s xml:id="m.j6.a1695.m11.s015" corresp="#o.j6.a1695.m11.s015">[En marge : C'était au sujet de Mlle Stumbert [?].]</s></p>
+<p><s xml:id="m.j6.a1695.m11.s016" corresp="#o.j6.a1695.m11.s016">[En marge : Le mercredi 16, M. Racine écrivit à notre mère qu'il avait eu l'honneur de voir M. l'archevêque la veille, qui lui avait témoigné avec beaucoup de bonté qu'il estimait très particulièrement notre maison.]</s>
+<s xml:id="m.j6.a1695.m11.s017" corresp="#o.j6.a1695.m11.s017">[Qu'il lui avait demandé s'il était temps de lui donner un supérieur, et s'il avait quelque chose à lui dire là-dessus.]</s>
+<s xml:id="m.j6.a1695.m11.s018" corresp="#o.j6.a1695.m11.s018">[Qu'il lui avait répondu (ce sont ses termes) qu'on ne lui avait point donné ordre de lui parler, qu'il croyait même que rien ne nous pressait, et que, l'élection d'une abbesse ne se devant faire qu'au mois de février prochain, vous pourriez peut-être attendre qu'il se donnât la peine de se transporter chez vous avant ce temps, afin qu'il pût connaître par lui-même tous vos besoins et le véritable état de votre maison.]</s>
+<s xml:id="m.j6.a1695.m11.s019" corresp="#o.j6.a1695.m11.s019">[Il me fit entendre que cela ne serait pas impossible et qu'il pourrait prendre son temps pour y aller.]</s></p>
+<p><s xml:id="m.j6.a1695.m11.s020" corresp="#o.j6.a1695.m11.s020">Le vendredi 18, à une heure après minuit, la bonne femme Françoise Foulon mourut.</s>
+<s xml:id="m.j6.a1695.m11.s021" corresp="#o.j6.a1695.m11.s021">Il y avait longtemps qu'elle était mal, et elle avait reçu les sacrements ;</s>
+<s xml:id="m.j6.a1695.m11.s022" corresp="#o.j6.a1695.m11.s022">je ne me souviens pas du jour.</s></p>
+<p><s xml:id="m.j6.a1695.m11.s023" corresp="#o.j6.a1695.m11.s023">Le même jour, vendredi, après tierce, l'on fit son convoi, et les religieuses psalmodièrent laudes des morts et chantèrent la messe de Requiem.</s>
+<s xml:id="m.j6.a1695.m11.s024" corresp="#o.j6.a1695.m11.s024">M. Marigner officia à laudes et à la messe.</s>
+<s xml:id="m.j6.a1695.m11.s025" corresp="#o.j6.a1695.m11.s025">Après none, les religieuses dirent vêpres et les trois nocturnes des morts sans chanter, et puis l'enterrement se fit au-dehors.</s>
+<s xml:id="m.j6.a1695.m11.s026" corresp="#o.j6.a1695.m11.s026">M. Marigner officia à tout.</s></p>
+<p><s xml:id="m.j6.a1695.m11.s027" corresp="#o.j6.a1695.m11.s027">Le dimanche 20, l'on apprit la mort de M. Nicole, arrivée le mercredi précédent, 16 du mois.</s>
+<pb n="376v"/></p>
+<p><s xml:id="m.j6.a1695.m11.s028" corresp="#o.j6.a1695.m11.s028">Le lundi 21, jour de la Présentation, M. Eustace partit pour aller à Paris présenter la lettre qui suit à M. l'archevêque, à qui l'on avait cru qu'il fallait faire les compliments de la maison à l'occasion de sa prise de possession.</s>
+<s xml:id="m.j6.a1695.m11.s029" corresp="#o.j6.a1695.m11.s029">M. l'archevêque était alors à Versailles.</s>
+<s xml:id="m.j6.a1695.m11.s030" corresp="#o.j6.a1695.m11.s030">De sorte que M. Eustace, ne l'ayant point trouvé à Paris, attendit son retour jusqu'au vendredi suivant, jour de sainte Catherine, où, ne pouvant demeurer davantage, il le prit à la porte [?], à la première [?] occasion qu'il trouva, qui ne fut pas heureuse pour qu'il pût lui parler en la manière qu'il l'espérait.</s>
+<s xml:id="m.j6.a1695.m11.s031" corresp="#o.j6.a1695.m11.s031">Car il allait monter en carrosse avec M. l'évêque de Chartres et était accompagné de bien du monde.</s>
+<s xml:id="m.j6.a1695.m11.s032" corresp="#o.j6.a1695.m11.s032">M. Eustace lui présenta la lettre de notre mère, que M. l'archevêque prit, disant qu'il la lirait et y ferait réponse par M. Racine.</s>
+<s xml:id="m.j6.a1695.m11.s033" corresp="#o.j6.a1695.m11.s033">M. Eustace voulut lui dire quelque chose de l'état de la maison, mais M. l'archevêque lui témoigna qu'il savait tout cela, et lui dit qu'il n'y avait qu'à laisser les choses dans l'état où elles étaient jusqu'à nouvel ordre.</s></p>
+<p><s xml:id="m.j6.a1695.m11.s034" corresp="#o.j6.a1695.m11.s034">M. Eustace revint le lendemain samedi.</s>
+<s xml:id="m.j6.a1695.m11.s035" corresp="#o.j6.a1695.m11.s035">L'on n'a point eu de réponse à cette lettre.</s>
+<pb n="375r"/></p>
+<head><s xml:id="m.j6.a1695.m11.s036" corresp="#o.j6.a1695.m11.s036">Gloire à Jésus au Saint-Sacrement.</s></head>
+<p type="piece"><s xml:id="m.j6.a1695.m11.s037" corresp="#o.j6.a1695.m11.s037">Monseigneur,</s>
+<s xml:id="m.j6.a1695.m11.s038" corresp="#o.j6.a1695.m11.s038">Nous n'avons pas été les premières à assurer Votre Grandeur de la parfaite soumission dans laquelle nous espérons que Dieu nous fera la grâce de vivre toujours, sous l'autorité dont il a plu à Jésus-Christ de revêtir votre personne sacrée pour le gouvernement de l'Église.</s>
+<s xml:id="m.j6.a1695.m11.s039" corresp="#o.j6.a1695.m11.s039">Mais nous pouvons bien vous assurer, Monseigneur, que nous n'avons pas été les dernières à témoigner à Dieu notre reconnaissance pour la grâce qu'il nous a faite de nous mettre entre les mains d'un pasteur qu'il a choisi selon son cœur et qu'il a rempli de son Esprit.</s>
+<s xml:id="m.j6.a1695.m11.s040" corresp="#o.j6.a1695.m11.s040">Nous aurions eu quelque crainte que notre empressement ne vous eût été importun si nous avions pris la liberté de vous aborder et de vous rendre nos devoirs dans un temps où vous étiez environné de tant de monde et occupé de plusieurs affaires importantes.</s>
+<pb n="376r"/><s xml:id="m.j6.a1695.m11.s041" corresp="#o.j6.a1695.m11.s041">Mais comme Dieu regarde plus le don du cœur que celui des mains, nous n'avons point douté que vous ne vous contentassiez davantage du sacrifice intérieur de louange et d'action de grâces que nous lui avons offert pour votre prise de possession, avec celui de nos cœurs et de nos volontés, que nous lui présenterons tous les jours de notre vie dans l'obéissance que nous rendrons, avec le secours de sa miséricorde, à votre autorité, que de tous les témoignages et de toutes les assurances que nous pourrions vous donner des sentiments où Dieu nous a mises.</s>
+<s xml:id="m.j6.a1695.m11.s042" corresp="#o.j6.a1695.m11.s042">Personne n'est mieux instruit de nos véritables dispositions que M. Eustace, notre confesseur, qui nous connaît depuis longtemps.</s>
+<s xml:id="m.j6.a1695.m11.s043" corresp="#o.j6.a1695.m11.s043">Et nous l'avons chargé, Monseigneur, de prendre la liberté d'aller vous en assurer au même temps qu'il va recevoir la mission qu'il plaira à Votre Grandeur de lui donner pour notre conduite.</s>
+<s xml:id="m.j6.a1695.m11.s044" corresp="#o.j6.a1695.m11.s044">Nous nous jetons toutes à vos pieds, Monseigneur, pour vous supplier très humblement de nous donner votre bénédiction pastorale, en attendant les grâces du ciel que nous espérons par votre ministère sacré, lorsqu'il plaira au Seigneur de vous en inspirer le mouvement et de vous donner le temps de visiter un troupeau qui ne désire rien tant que d'être parfaitement connu de son pasteur et d'entendre sa voix pour la suivre avec toute la fidélité qui lui sera possible.</s>
+<s xml:id="m.j6.a1695.m11.s045" corresp="#o.j6.a1695.m11.s045">Et pour mon particulier, je serai toute ma vie, avec un très profond respect, de Votre Grandeur, Monseigneur, la très humble et très obéissante fille et servante […].</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

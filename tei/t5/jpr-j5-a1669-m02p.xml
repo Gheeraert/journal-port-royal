@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1669.m02p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : pièce insérée, février 1669 (requête des religieuses) (fol. 8r–23r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1669.m02p">
+<pb n="8r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f19.item"/>
+<fw type="folio" place="top-right">8</fw>
+<p><s xml:id="o.j5.a1669.m02p.s001"><lb n="1"/><note place="margin">Je croy que c'est icy la Requeste dont il est parlé en cet endroit</note></s></p>
+<p type="piece"><s xml:id="o.j5.a1669.m02p.s002"><lb n="2"/>Supplient humblement les Religieuses de Port Royal disans:
+<lb n="3"/>Que quoy qu'elles ayent tousjours esperé que Vostre Grandeur se
+<lb n="4"/>laisseroit enfin fleschir à leurs tres humbles prieres apres qu'une
+<lb n="5"/>si longue espreuve auroit disipé tous les soupçons que l'on a
+<lb n="6"/>tasché de luy donner contre la pureté de leur foy, et la sincerité de
+<lb n="7"/>leurs intentions; Il est vray neanmoins que cette esperance s'est
+<lb n="8"/>beaucoup augmentée, et qu'elles ont creu que leur deliurance estoit
+<lb n="9"/>proche lors qu'elles ont appris que sa Sainteté s'estoit appliquée avec
+<lb n="10"/>tant de bonté et tant de succez à pacifier les troubles de l'Eglise, qu'elles
+<lb n="11"/>estoient presque les seules qui ne jouissoient pas encore de la tranquillité
+<lb n="12"/>et de la paix qu'elle a eu dessein de procurer à toute l'Eglise de France</s></p>
+<p><s xml:id="o.j5.a1669.m02p.s003"><lb n="13"/>C'est ce qui nous oblige, Monseigneur, de nous jetter de nouveau à
+<lb n="14"/>voz pieds pour vous prier de ne nous pas exclure de cette grace dont
+<lb n="15"/>il semble que nous puissions croire avec raison que nous ne sommes
+<lb n="16"/>pas tout à fait indignes, puisque Dieu nous est tesmoin que nous
+<lb n="17"/>avons dans le coeur les sentimens de respect, de sousmission et <del rend="strikethrough">de</del>
+<lb n="18"/><del rend="strikethrough">respect</del> d'obeissance qu'il nous oblige d'avoir pour vostre authorité
+<lb n="19"/>sacrée, et que si l'on a tasché de vous rendre nostre foy suspecte, (ce
+<lb n="20"/>qui est cause du malheur où nous sommes tombées) nous pouvons vous
+<lb n="21"/>assurer avec une entiere sincerité que nous n'avons pas merité que
+<lb n="22"/>l'on formast de nous ces jugemens ayant tousjours esté inviolablement
+<lb n="23"/>attachées à la doctrine de l'Eglise Catholique, Apostolique et Romaine
+<pb n="8v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f20.item"/><lb n="1"/>et prestes de respandre <add place="above">tout</add> nostre Sang pour la moindre des veritez
+<lb n="2"/>qu'elle enseigne</s></p>
+<p><s xml:id="o.j5.a1669.m02p.s004"><lb n="3"/>Dans cet esprit nous avons condamné avec toute sorte de sincerité
+<lb n="4"/>sans exception, n'y restriction les cinq propositions dans tous les sens
+<lb n="5"/>que l'Eglise <add place="above">les</add> a condamnées.</s>
+<s xml:id="o.j5.a1669.m02p.s005">Nous avons tousjours esté et nous <choice><abbr>sõmes</abbr><expan>sommes</expan></choice>
+<lb n="6"/>encore tres esloignées par la grace de Dieu de soustenir aucune de ses
+<lb n="7"/>erreurs, n'y de donner aucune atteinte à la condamnation que l'Eglise
+<lb n="8"/>en a faitte, n'y ayant point de Religieuses qui soient plus attachées
+<lb n="9"/>que nous à sa foy et à sa doctrine sur ces points et sur <add place="above">tous les autres</add> <del rend="strikethrough">matieres</del></s></p>
+<p><s xml:id="o.j5.a1669.m02p.s006"><lb n="10"/>Et quant à l'attribution de ses propositions au Livre de Monsieur
+<lb n="11"/>Jansenius Evesque d'Ipre, nous sommes aussy à cet esgard dans la
+<lb n="12"/>disposition du profond respect dû au <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Siege conforme à nostre
+<lb n="13"/>profession et à nostre estat, et que nostre ignorance mesme nous rend
+<lb n="14"/>necessaire, qui est de ne nous eslever jamais, n'y par nos actions n'y
+<lb n="15"/>par nos paroles contre ce qui en a esté decidé par les Papes.</s></p>
+<p><s xml:id="o.j5.a1669.m02p.s007"><lb n="16"/>Ce sont là Monseigneur nos veritables sentimens, et nous pouvons
+<lb n="17"/>assurer Vostre Grandeur que nous n'en avons jamais eu d'autres
+<lb n="18"/>quelques efforts que l'on ait fait de nous descrier auprès d'elle.</s>
+<s xml:id="o.j5.a1669.m02p.s008"><lb n="19"/>Que si elle juge comme elle fera sans doute que cette disposition
+<lb n="20"/>n'a rien qui nous doive separer des autres Catholiques qui ressen<lb n="21" break="no"/>tent les effets de la bonté de sa Sainteté; Nous esperons qu'elle
+<lb n="22"/>aura de la joye de suivre l'esprit du Pape en restablissant dans
+<pb n="9r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f21.item"/><fw type="folio" place="top-right">9</fw><lb n="1"/>son premier estat un des plus anciens, et des plus considerables
+<lb n="2"/>Monasteres de son Diocese composé d'un si grand nombre de Religieuses
+<lb n="3"/>qui ne cesseront jour et nuit d'implorer la misericorde de Dieu sur
+<lb n="4"/>sa personne sacrée afin qu'il la comble de toutes sortes de graces.</s>
+<pb n="9v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f22.item"/><pb n="20r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f43.item"/><fw type="folio" place="top-right">20</fw><fw type="head" place="top-right">1</fw></p>
+<head><s xml:id="o.j5.a1669.m02p.s009"><lb n="1"/>LETTRE DES RELIGIEUSES DE PORT-ROYAL qui sont en la maison de <choice><abbr>P. R.</abbr><expan>Port-Royal</expan></choice> des Champs, aux Reli<lb n="2" break="no"/>gieuses du mesme Monastere qui sont en la maison de
+<lb n="3"/>Paris.</s></head>
+<p><s xml:id="o.j5.a1669.m02p.s010"><lb n="4"/>Gloire à Jesus au tres-saint Sacrement.</s></p>
+<p><s xml:id="o.j5.a1669.m02p.s011"><lb n="5"/>Ce 19. Fevrier 1669.</s></p>
+<p><s xml:id="o.j5.a1669.m02p.s012"><lb n="6"/>MES TRES-CHERES SOEURS,</s></p>
+<p><s xml:id="o.j5.a1669.m02p.s013"><lb n="7"/>Dans la consolation &amp; la reconnoissance où nous sommes
+<lb n="8"/>de la grace que Dieu vient de nous faire, n'est-il pas juste que
+<lb n="9"/>vous soyez les premieres que nous convions comme nos plus
+<lb n="10"/>proches, selon la parabole de l'Evangile, à venir prendre part
+<lb n="11"/>à nostre joye?</s>
+<s xml:id="o.j5.a1669.m02p.s014">Il est mesme si necessaire que nous la partagions
+<lb n="12"/>ensemble, que sans cela elle seroit imparfaite, puisque le bon<lb n="13" break="no"/>heur de la paix, qui est un des fruits de la charité, consiste
+<lb n="14"/>dans l'union des cœurs; &amp; que ceux que Dieu a joints aussy
+<lb n="15"/>étroitement que le sont les nostres, doivent estre incapables
+<lb n="16"/>de se separer jamais par aucun interest humain.</s>
+<s xml:id="o.j5.a1669.m02p.s015">C'est, Mes
+<lb n="17"/>tres-cheres Sœurs, ce que nous éprouvons en nous-mesmes,
+<lb n="18"/>n'ayant rien perdu de l'affection que nous avons pour vous tou<lb n="19" break="no"/>tes, nonobstant nostre éloignement &amp; l'impuissance où nous
+<lb n="20"/>avons esté jusques icy de vous en donner des preuves.</s>
+<s xml:id="o.j5.a1669.m02p.s016">Il vous
+<lb n="21"/>sera facile d'en faire l'experience quand vous voudrez, car il
+<lb n="22"/>ne tiendra plus qu'à vous desormais que nous ne fassions qu'un
+<lb n="23"/>mesme corps, comme nous sommes nourries d'un mesme pain:</s>
+<s xml:id="o.j5.a1669.m02p.s017"><lb n="24"/>Et pour vous avoüer la verité nostre rétablissement ne nous
+<fw type="catch" place="bottom">A</fw><pb n="20v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f44.item"/><fw type="head" place="top-right">2</fw><lb n="1"/>donneroit qu'une consolation fort imparfaite si nous ne re<lb n="2" break="no"/>trouvions pas tout ce que nous avons quitté, &amp; que nous avons
+<lb n="3"/>toujours aimé dans le lieu où vous estes, c'estadire toutes les
+<lb n="4"/>personnes à qui Dieu nous avoit unies, &amp; dont la separation a
+<lb n="5"/>toujours esté la plus sensible de nos peines.</s>
+<s xml:id="o.j5.a1669.m02p.s018">Nous vous ferions
+<lb n="6"/>tort sans doute, Mes tres-cheres Sœurs, si nous vous croyions
+<lb n="7"/>capables de n'estre pas dans ces mesmes sentimens à nostre
+<lb n="8"/>egard.</s>
+<s xml:id="o.j5.a1669.m02p.s019">Cette inclination de la charité qui tend toujours à
+<lb n="9"/>l'union, &amp; qui apprehende la division, est dans les ames com<lb n="10" break="no"/>me dans les corps la marque la plus certaine qu'elles vivent;
+<lb n="11"/>&amp; l'on pourroit asseurer qu'une personne seroit déja morte, qui
+<lb n="12"/>n'auroit nul sentiment de douleur quand on separe un de ses
+<lb n="13"/>membres.</s>
+<s xml:id="o.j5.a1669.m02p.s020">Mais ce qui pourroit bien estre arrivé, sans que vous
+<lb n="14"/>eussiez cessé de nous aimer, c'est que l'on vous auroit donné
+<lb n="15"/>de nous des impressions fausses, en vous faisant croire que tout
+<lb n="16"/>ce qui s'est passé depuis ces dernieres affaires, nous auroit re<lb n="17" break="no"/>froidies envers vous, &amp; que nous ne pourrions plus vivre en<lb n="18" break="no"/>semble dans la mesme union qu'autrefois, &amp; sans conserver
+<lb n="19"/>quelque souvenir des choses passées, qui seroit aux unes &amp;
+<lb n="20"/>aux autres une occasion continuelle de peine &amp; de trouble.</s>
+<s xml:id="o.j5.a1669.m02p.s021"><lb n="21"/>Sur ce point, Mes tres-cheres Sœurs, vous nous feriez inju<lb n="22" break="no"/>stice si vous ne nous donniez pas plus de creance qu'à toutes
+<lb n="23"/>les personnes qui pourroient vous avoir prevenuës de ces soup<lb n="24" break="no"/>çons sans fondement.</s>
+<s xml:id="o.j5.a1669.m02p.s022">Il n'y a que nous-mesmes qui sçachions
+<lb n="25"/>ce qui est dans nostre cœur, &amp; nous vous asseurons devant
+<lb n="26"/>Dieu, qu'il est tout rempli d'affection &amp; de tendresse pour
+<lb n="27"/>vous; que le comble de nostre joye seroit de vous embrasser
+<lb n="28"/>toutes; &amp; que ce que nous souhaittons avec plus d'ardeur,
+<lb n="29"/>est de voir nos ruines reparées par vostre reünion; jusques là
+<lb n="30"/>que pour ne pas faire de difficulté à vostre retour, nous n'en
+<lb n="31"/>ferions pas à recevoir avec vous celles que vous ne sçauriez
+<lb n="32"/>plus abandonner, &amp; que nous aimerons comme nos veritables
+<lb n="33"/>Sœurs, si nous reconnoissons qu'elles soient de veritables Re<lb n="34" break="no"/>ligieuses.</s>
+<s xml:id="o.j5.a1669.m02p.s023">Trouvez bon que nous les en asseurions icy elles-mes<lb n="35" break="no"/>mes, afin qu'elles commencent à nous connoistre par ce té<lb n="36" break="no"/>moignage que nous leur rendons de nostre cœur, &amp; qu'elles
+<lb n="37"/>puissent se porter ensuitte à faire un choix qui leur soit avan<lb n="38" break="no"/>tageux.</s>
+<s xml:id="o.j5.a1669.m02p.s024">Car aprés avoir consideré les obligations de la chari<pb n="21r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f45.item"/><fw type="folio" place="top-right">21</fw><fw type="head" place="top-right">3</fw><lb n="1" break="no"/>té, &amp; le danger qu'il y a d'introduire la division où Dieu avoit
+<lb n="2"/>établi de tout temps une union si parfaite; il est permis aussy
+<lb n="3"/>de regarder avec prudence quel est le parti que l'on prend en
+<lb n="4"/>se separant, &amp; si l'on ne se jette point dans les difficultez &amp; les
+<lb n="5"/>embaras qui ruinent tant de communautez dont l'établisse<lb n="6" break="no"/>ment n'est pas assez asseuré.</s>
+<s xml:id="o.j5.a1669.m02p.s025">Il y auroit mesme sujet de crain<lb n="7" break="no"/>dre que cette conduite ne donnast lieu de juger moins favo<lb n="8" break="no"/>rablement de celle que vous avez tenuë dans l'affaire qui nous a
+<lb n="9"/>separées, puisque toutes les raisons dont vous pouviez tirer
+<lb n="10"/>avantage alors ne subsistant plus, comme tout le monde le
+<lb n="11"/>voit clairement, on pourroit peutestre attribuer à d'autres in<lb n="12" break="no"/>terests qu'à l'amour de l'obeïssance, ce qui vous a portées à
+<lb n="13"/>vous diviser; au lieu qu'il n'y auroit personne qui ne fust edi<lb n="14" break="no"/>fié de voir parmi nous toutes, cette charité sincere par laquelle
+<lb n="15"/>Jesus-Christ a voulu que l'on discernast ses disciples, &amp; qui
+<lb n="16"/>paroistroit visiblement en cette occasion, si en mesme temps
+<lb n="17"/>qu'une cause exterieure cesse qui nous avoit fait violence en
+<lb n="18"/>nous separant, nous reprenions comme naturellement le cours
+<lb n="19"/>ordinaire que nous donne la pente de nostre cœur, qui va
+<lb n="20"/>toujours à nous unir de corps &amp; d'esprit, pour ne faire toutes
+<lb n="21"/>ensemble qu'un seul cœur, une seule ame &amp; une mesme com<lb n="22" break="no"/>munauté, comme Dieu nous a jointes par sa charité dans une
+<lb n="23"/>mesme vocation, &amp; dans une mesme esperance.</s>
+<s xml:id="o.j5.a1669.m02p.s026">Nous ne pou<lb n="24" break="no"/>vons douter que le souhait que nous faisons en cela ne soit fort
+<lb n="25"/>juste, puisqu'il est conforme au dessein de Jesus-Christ qui
+<lb n="26"/>n'a donné sa vie, qu'afin de reünir les enfans de Dieu qui
+<lb n="27"/>estoient dispersez, &amp; rassembler dans une seule Bergerie, &amp;
+<lb n="28"/>sous un seul Pasteur, toutes ses brebys rachettées de son sang.</s>
+<s xml:id="o.j5.a1669.m02p.s027"><lb n="29"/>Mais de vostre costé, Mes tres-cheres Sœurs, vous ne pouvez
+<lb n="30"/>non plus douter que Monseigneur l'Archevesque nostre com<lb n="31" break="no"/>mun Superieur n'agreast fort de vous voir dans ce sentiment.</s>
+<s xml:id="o.j5.a1669.m02p.s028"><lb n="32"/>Il est Pere, comme il nous l'a dit plusieurs fois, &amp; en cette
+<lb n="33"/>qualité il ne sçauroit qu'il n'ait de la douleur de voir la divi<lb n="34" break="no"/>sion entre ses enfans.</s>
+<s xml:id="o.j5.a1669.m02p.s029">Mais l'on peut dire qu'il a déja com<lb n="35" break="no"/>mencé à y rétablir la paix lorsqu'il nous a rappellées à la par<lb n="36" break="no"/>ticipation de la mesme table pour manger ensemble cet
+<lb n="37"/>Agneau divin, qui a reconcilié le ciel &amp; la terre, &amp; qui s'est
+<lb n="38"/>rendu dans ce Sacrement le signe de l'unité des Fidelles, &amp;
+<pb n="21v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f46.item"/><fw type="head" place="top-right">4</fw><lb n="1"/>le lien de la charité qui les unit entr'eux &amp; avec Dieu.</s>
+<s xml:id="o.j5.a1669.m02p.s030">Aprés
+<lb n="2"/>cela quel pretexte nous resteroit-il encore pour nous separer
+<lb n="3"/>les unes des autres: &amp; tout le monde n'auroit-il pas plutost
+<lb n="4"/>sujet de s'étonner, que Dieu ayant pacifié si heureusement
+<lb n="5"/>les troubles qui agitoient l'Eglise de France, il ne se trou<lb n="6" break="no"/>vast qu'entre nous de la difficulté à nous reünir?</s>
+<s xml:id="o.j5.a1669.m02p.s031">Ce que
+<lb n="7"/>nous pouvons vous asseurer, Mes tres-cheres Sœurs, c'est
+<lb n="8"/>qu'elle ne viendra jamais de nostre part, &amp; que nous aurons
+<lb n="9"/>toujours la plus grande joye du monde de vous pouvoir té<lb n="10" break="no"/>moigner encore plus par des effets, que par nos paroles, que
+<lb n="11"/>nous sommes sans changement &amp; avec une affection tres-
+<lb n="12"/>sincere,</s></p>
+<p><s xml:id="o.j5.a1669.m02p.s032"><lb n="13"/>MES TRES-CHERES SOEURS,</s></p>
+<p><s xml:id="o.j5.a1669.m02p.s033"><lb n="14"/>Vos tres-humbles &amp; tres-affectionnées Sœurs
+<lb n="15"/>&amp; servantes, Les Meres &amp; toutes les Sœurs
+<lb n="16"/>de Port-Royal des Champs.</s>
+<pb n="22r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f47.item"/><fw type="folio" place="top-right">22</fw></p>
+<p><s xml:id="o.j5.a1669.m02p.s034"><lb n="1"/><note place="margin">Je ne scay en quel temps ce projet de requeste a esté fait, Mais il n'a point <del rend="strikethrough">esté fait</del> servi.</note></s></p>
+<head><s xml:id="o.j5.a1669.m02p.s035"><lb n="2"/>A
+<lb n="3"/>Monseigneur
+<lb n="4"/>Monseigneur l'Illustrissime et Reverendissime
+<lb n="5"/>Archevesque de Paris.</s></head>
+<p><s xml:id="o.j5.a1669.m02p.s036"><lb n="6"/>Supplient humblement</s></p>
+<p><s xml:id="o.j5.a1669.m02p.s037"><lb n="7"/>disant qu'ayant tousjours cherché depuis trois ans l'occasion de pouvoir avoir quelque
+<lb n="8"/>acces auprès de vostre Grandeur pour luy representer la douleur qu'elles souffrent de
+<lb n="9"/>se voir depuis si longtemps separé des divins sacremens dont la grace est si necessaire
+<lb n="10"/>pour le soustien des ames foibles, l'estroite captivité ou elles sont detenues leur a tellement
+<lb n="11"/>fermé toutes les voyes de se pouvoir faire entendre qu'il pourroit estre arrivé que vous
+<lb n="12"/>auriez pris leur silence ou pour une marque qu'elles auroient esté moins sensibles a une
+<lb n="13"/>si rude separation, ou pour un temoignage qu'elles n'auroient pas eu des preuves assez
+<lb n="14"/>suffisantes pour se justifier devant vous des accusations dont on les a chargées, et qui ont
+<lb n="15"/>donné sujet a ne leur point relascher une si rigoureuse peine depuis plus de quatre ans
+<lb n="16"/>qu'elle leur a esté imposée.</s>
+<s xml:id="o.j5.a1669.m02p.s038">Nous ne sçaurions nous persuader <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> qu'ayant <choice><abbr>naturellem.</abbr><expan>naturellement</expan></choice>
+<lb n="17"/>de la bonté pour tout le monde nous fussions seules assez malheureuses pour rencontrer
+<lb n="18"/>vostre coeur paternel insensible a la misere extreme que souffrent vos enfans si vous
+<lb n="19"/>aviez daigné leur permettre de vous l'exposer, et que la calomnie qui trouble les
+<lb n="20"/>Sages n'eust pas eu le credit de vous rendre suspectes les raisons les plus justes et les
+<lb n="21"/>protestations les plus sinceres que nous aurions pû employer pour justifier nostre
+<lb n="22"/>innocence.</s>
+<s xml:id="o.j5.a1669.m02p.s039">Nous reconnoissons neantmoins <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> qu'il a pû aisement arriver qu'on vous
+<lb n="23"/>ait fait concevoir de nous une idée si desavantageuse que nous serions devenues en effet
+<lb n="24"/>dans vostre esprit indignes de toute creance si vous avez ajousté foy a des depositions
+<lb n="25"/>aussy hardies et aussy calomnieuses que celles que nous avons appris par les prestres
+<lb n="26"/>que vous avez mis icy avoir esté faittes contre nous, et rendues publiques dans des
+<lb n="27"/>Escrits imprimez depuis que nostre captivité nous a mises hors d'estat de pouvoir estre
+<lb n="28"/>entendues dans nos justes deffences.</s>
+<s xml:id="o.j5.a1669.m02p.s040">Il y auroit de la temerité de nostre part
+<lb n="29"/><choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> a vous demander la grace d'estre restablies dans la participation des sacremens
+<lb n="30"/>avant que d'avoir effacé de vostre esprit ces soupçons si injurieux que l'on s'est efforcé
+<lb n="31"/>de vous faire concevoir contre la pureté de nostre foy et la sincerité de nostre soumission
+<lb n="32"/>a l'Eglise.</s>
+<s xml:id="o.j5.a1669.m02p.s041">Mais graces a Dieu nous pouvons protester hardiment et nous protestons
+<lb n="33"/>en effet devant Dieu et a vous Monseigneur comme aussy a toute l'Eglise que
+<pb n="22v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f48.item"/><lb n="1"/>sont les plus noires de toutes les impostures que celles par lesquelles M. Chamil<supplied reason="reliure">lard</supplied>
+<lb n="2"/>et autres nous ont attribué: Que nous faisons une Eglise a part, Que nous ne
+<lb n="3"/>reconnoissons plus l'autorité de l'Eglise universelle, ny celle du Pape qui en est <supplied reason="reliure">le</supplied>
+<lb n="4"/>Chef, que nous ne nous soumettons point aux decisions de foy que toute l'Eglise
+<lb n="5"/>a receues, et que non seulement nous retenons dans le coeur les erreurs qu'elle a
+<lb n="6"/>condamnées, mais qu'il y en a mesme parmy nous qui dogmatisent et instruis<supplied reason="reliure">ent</supplied>
+<lb n="7"/>les autres de ces mechantes opinions.</s>
+<s xml:id="o.j5.a1669.m02p.s042">Tout ce que nous avons souffert depuis
+<lb n="8"/>quatre ans et ce que nous souffrons encore ne seroit que trop juste si l'on pouv<supplied reason="reliure">oit</supplied>
+<lb n="9"/>prouver contre nous la moindre de ces accusations; Au lieu que nous sommes
+<lb n="10"/>prestes a prouver quand il vous plaira qu'elles nous ont esté toutes faussement
+<lb n="11"/>et malicieusement imposées tant par le susdit sieur Chamillard que par les
+<lb n="12"/>personnes dont il dit l'avoir appris, et par tous autres qui ont eu la hardiesse
+<lb n="13"/>de publier ces mesmes impostures et d'autres semblables a dessein de noircir
+<lb n="14"/>nostre reputation et d'exciter contre nous la juste indignation de toutes les puis<lb n="15" break="no"/>sances de l'Eglise et de l'Estat.</s>
+<s xml:id="o.j5.a1669.m02p.s043">A ces causes nous vous requerrons humblem<supplied reason="reliure">ent</supplied>
+<lb n="16"/><choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> qu'il nous soit permis de nous purger de toutes ces accusations atroces
+<lb n="17"/>par les voyes de droit: Et des a present apres les avoir desavouées et detestées
+<lb n="18"/>de tout nostre coeur des dispositions aussy criminelles et aussy eloignées de nos
+<lb n="19"/>sentimens que celles que l'on nous attribue, Nous declarons et vous protestons
+<lb n="20"/><choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> avec une entiere sincerité que nous ne reconnoissons point d'autre Eglise
+<lb n="21"/>que l'Eglise Catholique Apostolique et Romaine dans le sein de laquelle par la
+<lb n="22"/>grace de Dieu nous avons tousjours vescu et voulons vivre et mourir, Que nous
+<lb n="23"/>reconnoissons le Pape successeur de <choice><abbr>S.t</abbr><expan>saint</expan></choice> Pierre pour chef visible de l'Eglise et le
+<lb n="24"/>Vicaire de <choice><abbr>J.C.</abbr><expan>Jesus Christ</expan></choice> en terre.</s>
+<s xml:id="o.j5.a1669.m02p.s044">Que nous condamnons et rejettons tres sincerement
+<lb n="25"/>les erreurs des Cinq propositions que nos <choice><abbr>S.ts</abbr><expan>saints</expan></choice> Peres les Papes Innocent X. et
+<lb n="26"/>Alexandre VII. ont condamnées, et qu'il n'y a eu et n'y a encore que la seule
+<lb n="27"/>conscience et la crainte d'offencer Dieu sans aucune autre consideration
+<lb n="28"/>humaine n'y attachement a qui que ce soit qui nous empesche de faire d'avan<lb n="29" break="no"/>tage, et d'ozer affirmer par nostre signature et avec serment un fait dont la
+<lb n="30"/>verité ne nous est pas connue et dont la connoissance ne nous est point necessaire</s>
+<s xml:id="o.j5.a1669.m02p.s045"><lb n="31"/>Apres cette confession si nette et si precise que nous vous faisons <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> a la
+<lb n="32"/>face de Dieu et de ses Anges que nous prenons pour temoins de la verité
+<lb n="33"/>avec laquelle nous vous parlons, Permettez <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> a vos pauvres filles de so<pb n="23r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f49.item"/><fw type="folio" place="top-right">23</fw><lb n="1" break="no"/>prosterner a vos pieds pour vous conjurer de ne plus refuser a des
+<lb n="2"/>fidelles enfans de l'Eglise le pain que vous n'avez pas dû jetter aux
+<lb n="3"/>chiens tant que la calomnie vous a fait croire que nostre infidelité
+<lb n="4"/>et nostre rebellion meritoit que l'on nous mit en ce rang.</s>
+<s xml:id="o.j5.a1669.m02p.s046">Commencez s'il
+<lb n="5"/>vous plaist <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> d'estre touché de leur misere dont il nous seroit facile
+<lb n="6"/>de vous faire un recit capable d'attendrir le coeur d'un pere si nous ne
+<lb n="7"/>voulions esperer que Dieu aura deja prevenu nos paroles.</s>
+<s xml:id="o.j5.a1669.m02p.s047">Et ne differez
+<lb n="8"/>plus au nom de Dieu d'accorder vostre paix a celles qui vous la deman<lb n="9" break="no"/>dent en toute humilité, et qui l'ont tousjours conservée avec vous dans
+<lb n="10"/>leur coeur au plus fort de leurs douleurs et de leurs souffrances.</s>
+<s xml:id="o.j5.a1669.m02p.s048">Ce
+<lb n="11"/>consideré <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> il vous plaise accorder aux supplientes la grace d'estre
+<lb n="12"/>restablies dans la participation des <choice><abbr>S.ts</abbr><expan>saints</expan></choice> sacremens, et attendu que pour
+<lb n="13"/>celuy de la penitence il est necessaire que la conscience puisse estre libre
+<lb n="14"/>elles vous suplient de trouver bon qu'elles ayent la liberté de vous
+<lb n="15"/>nommer des Confesseurs approuvez dans vostre diocese d'entre lesquels
+<lb n="16"/>il vous plaira de choisir ceux que vous leur voudrez accorder pouvant
+<lb n="17"/>moins que jamais apres des experiences toutes recentes recevoir indifferem<lb n="18" break="no"/>ment des personnes qui leur seroient <add place="above">in</add>connues, pour de bonnes et importantes
+<lb n="19"/>raisons dont elles sont prestes a vous rendre conte quand vous desirerez
+<lb n="20"/>qu'elles vous en informent.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1669.m02p">
+<pb n="8r"/>
+<p><s xml:id="m.j5.a1669.m02p.s001" corresp="#o.j5.a1669.m02p.s001">[Note d'une main postérieure :] Je crois que c'est ici la requête dont il est parlé en cet endroit.</s></p>
+<p type="piece"><s xml:id="m.j5.a1669.m02p.s002" corresp="#o.j5.a1669.m02p.s002">Supplient humblement les religieuses de Port-Royal, disant que, quoiqu'elles aient toujours espéré que Votre Grandeur se laisserait enfin fléchir par leurs très humbles prières après qu'une si longue épreuve aurait dissipé tous les soupçons que l'on a tâché de lui donner contre la pureté de leur foi et la sincérité de leurs intentions, il est vrai néanmoins que cette espérance s'est beaucoup augmentée, et qu'elles ont cru que leur délivrance était proche, lorsqu'elles ont appris que Sa Sainteté s'était appliquée avec tant de bonté et tant de succès à pacifier les troubles de l'Église qu'elles étaient presque les seules à ne pas jouir encore de la tranquillité et de la paix qu'elle a eu dessein de procurer à toute l'Église de France.</s></p>
+<p><pb n="8v"/><s xml:id="m.j5.a1669.m02p.s003" corresp="#o.j5.a1669.m02p.s003">C'est ce qui nous oblige, Monseigneur, à nous jeter de nouveau à vos pieds pour vous prier de ne pas nous exclure de cette grâce, dont il semble que nous puissions croire avec raison que nous ne sommes pas tout à fait indignes, puisque Dieu nous est témoin que nous avons dans le cœur les sentiments de respect, de soumission et d'obéissance qu'il nous oblige d'avoir pour votre autorité sacrée, et que, si l'on a tâché de vous rendre notre foi suspecte (ce qui est cause du malheur où nous sommes tombées), nous pouvons vous assurer avec une entière sincérité que nous n'avons pas mérité que l'on formât de nous ces jugements, ayant toujours été inviolablement attachées à la doctrine de l'Église catholique, apostolique et romaine, et prêtes à répandre tout notre sang pour la moindre des vérités qu'elle enseigne.</s></p>
+<p><s xml:id="m.j5.a1669.m02p.s004" corresp="#o.j5.a1669.m02p.s004">Dans cet esprit, nous avons condamné avec toute sorte de sincérité, sans exception ni restriction, les cinq propositions dans tous les sens où l'Église les a condamnées.</s>
+<s xml:id="m.j5.a1669.m02p.s005" corresp="#o.j5.a1669.m02p.s005">Nous avons toujours été, et nous sommes encore, par la grâce de Dieu, très éloignées de soutenir aucune de ces erreurs ou de porter aucune atteinte à la condamnation que l'Église en a faite, n'y ayant point de religieuses plus attachées que nous à sa foi et à sa doctrine sur ces points et sur tous les autres.</s></p>
+<p><s xml:id="m.j5.a1669.m02p.s006" corresp="#o.j5.a1669.m02p.s006">Et quant à l'attribution de ces propositions au livre de Monsieur Jansénius, évêque d'Ypres, nous sommes aussi à cet égard dans la disposition du profond respect dû au Saint-Siège, conforme à notre profession et à notre état, et que notre ignorance même nous rend nécessaire, qui est de ne jamais nous élever, ni par nos actions ni par nos paroles, contre ce qui en a été décidé par les papes.</s></p>
+<p><s xml:id="m.j5.a1669.m02p.s007" corresp="#o.j5.a1669.m02p.s007">Ce sont là, Monseigneur, nos véritables sentiments, et nous pouvons assurer Votre Grandeur que nous n'en avons jamais eu d'autres, quelques efforts que l'on ait faits pour nous décrier auprès d'elle.</s>
+<pb n="9r"/><s xml:id="m.j5.a1669.m02p.s008" corresp="#o.j5.a1669.m02p.s008">Que si elle juge, comme elle le fera sans doute, que cette disposition n'a rien qui doive nous séparer des autres catholiques qui ressentent les effets de la bonté de Sa Sainteté, nous espérons qu'elle aura de la joie de suivre l'esprit du pape en rétablissant dans son premier état l'un des plus anciens et des plus considérables monastères de son diocèse, composé d'un si grand nombre de religieuses, qui ne cesseront jour et nuit d'implorer la miséricorde de Dieu sur sa personne sacrée, afin qu'il la comble de toutes sortes de grâces.</s>
+<pb n="9v"/>
+<pb n="20r"/></p>
+<head><s xml:id="m.j5.a1669.m02p.s009" corresp="#o.j5.a1669.m02p.s009">Lettre des religieuses de Port-Royal qui sont en la maison de Port-Royal des Champs aux religieuses du même monastère qui sont en la maison de Paris.</s></head>
+<p><s xml:id="m.j5.a1669.m02p.s010" corresp="#o.j5.a1669.m02p.s010">Gloire à Jésus au très saint sacrement.</s></p>
+<p><s xml:id="m.j5.a1669.m02p.s011" corresp="#o.j5.a1669.m02p.s011">Ce 19 février 1669.</s></p>
+<p><s xml:id="m.j5.a1669.m02p.s012" corresp="#o.j5.a1669.m02p.s012">Mes très chères sœurs,</s></p>
+<p><s xml:id="m.j5.a1669.m02p.s013" corresp="#o.j5.a1669.m02p.s013">Dans la consolation et la reconnaissance où nous sommes de la grâce que Dieu vient de nous faire, n'est-il pas juste que vous soyez les premières que nous invitions, comme nos plus proches, selon la parabole de l'Évangile, à venir prendre part à notre joie ?</s>
+<s xml:id="m.j5.a1669.m02p.s014" corresp="#o.j5.a1669.m02p.s014">Il est même si nécessaire que nous la partagions ensemble que, sans cela, elle serait imparfaite, puisque le bonheur de la paix, qui est l'un des fruits de la charité, consiste dans l'union des cœurs, et que ceux que Dieu a joints aussi étroitement que le sont les nôtres doivent être incapables de se séparer jamais pour aucun intérêt humain.</s>
+<s xml:id="m.j5.a1669.m02p.s015" corresp="#o.j5.a1669.m02p.s015">C'est, mes très chères sœurs, ce que nous éprouvons en nous-mêmes, n'ayant rien perdu de l'affection que nous avons pour vous toutes, malgré notre éloignement et l'impuissance où nous avons été jusqu'ici de vous en donner des preuves.</s>
+<s xml:id="m.j5.a1669.m02p.s016" corresp="#o.j5.a1669.m02p.s016">Il vous sera facile d'en faire l'expérience quand vous voudrez, car il ne tiendra plus désormais qu'à vous que nous ne fassions qu'un même corps, comme nous sommes nourries d'un même pain.</s>
+<pb n="20v"/><s xml:id="m.j5.a1669.m02p.s017" corresp="#o.j5.a1669.m02p.s017">Et, pour vous avouer la vérité, notre rétablissement ne nous donnerait qu'une consolation fort imparfaite si nous ne retrouvions pas tout ce que nous avons quitté et que nous avons toujours aimé dans le lieu où vous êtes, c'est-à-dire toutes les personnes à qui Dieu nous avait unies et dont la séparation a toujours été la plus sensible de nos peines.</s>
+<s xml:id="m.j5.a1669.m02p.s018" corresp="#o.j5.a1669.m02p.s018">Nous vous ferions tort sans doute, mes très chères sœurs, si nous vous croyions capables de n'être pas dans ces mêmes sentiments à notre égard.</s>
+<s xml:id="m.j5.a1669.m02p.s019" corresp="#o.j5.a1669.m02p.s019">Cette inclination de la charité, qui tend toujours à l'union et qui appréhende la division, est dans les âmes comme dans les corps la marque la plus certaine qu'elles vivent ; et l'on pourrait assurer qu'une personne serait déjà morte, qui n'aurait nul sentiment de douleur quand on sépare l'un de ses membres.</s>
+<s xml:id="m.j5.a1669.m02p.s020" corresp="#o.j5.a1669.m02p.s020">Mais ce qui pourrait bien être arrivé, sans que vous eussiez cessé de nous aimer, c'est que l'on vous aurait donné de nous des impressions fausses, en vous faisant croire que tout ce qui s'est passé depuis ces dernières affaires nous aurait refroidies envers vous, et que nous ne pourrions plus vivre ensemble dans la même union qu'autrefois, sans conserver quelque souvenir des choses passées, qui serait aux unes et aux autres une occasion continuelle de peine et de trouble.</s>
+<s xml:id="m.j5.a1669.m02p.s021" corresp="#o.j5.a1669.m02p.s021">Sur ce point, mes très chères sœurs, vous nous feriez injustice si vous ne nous donniez pas plus de créance qu'à toutes les personnes qui pourraient vous avoir prévenues de ces soupçons sans fondement.</s>
+<s xml:id="m.j5.a1669.m02p.s022" corresp="#o.j5.a1669.m02p.s022">Il n'y a que nous-mêmes qui sachions ce qui est dans notre cœur, et nous vous assurons devant Dieu qu'il est tout rempli d'affection et de tendresse pour vous ; que le comble de notre joie serait de vous embrasser toutes ; et que ce que nous souhaitons avec le plus d'ardeur est de voir nos ruines réparées par votre réunion, au point que, pour ne pas faire de difficulté à votre retour, nous n'en ferions pas pour recevoir avec vous celles que vous ne sauriez plus abandonner, et que nous aimerons comme nos véritables sœurs si nous reconnaissons qu'elles sont de véritables religieuses.</s>
+<s xml:id="m.j5.a1669.m02p.s023" corresp="#o.j5.a1669.m02p.s023">Trouvez bon que nous les en assurions ici elles-mêmes, afin qu'elles commencent à nous connaître par ce témoignage que nous leur rendons de notre cœur, et qu'elles puissent se porter ensuite à faire un choix qui leur soit avantageux.</s>
+<pb n="21r"/><s xml:id="m.j5.a1669.m02p.s024" corresp="#o.j5.a1669.m02p.s024">Car, après avoir considéré les obligations de la charité et le danger qu'il y a à introduire la division là où Dieu avait établi de tout temps une union si parfaite, il est permis aussi de regarder avec prudence quel parti l'on prend en se séparant, et si l'on ne se jette point dans les difficultés et les embarras qui ruinent tant de communautés dont l'établissement n'est pas assez assuré.</s>
+<s xml:id="m.j5.a1669.m02p.s025" corresp="#o.j5.a1669.m02p.s025">Il y aurait même sujet de craindre que cette conduite ne donnât lieu de juger moins favorablement celle que vous avez tenue dans l'affaire qui nous a séparées : puisque toutes les raisons dont vous pouviez tirer avantage alors ne subsistent plus, comme tout le monde le voit clairement, on pourrait peut-être attribuer à d'autres intérêts qu'à l'amour de l'obéissance ce qui vous a portées à vous diviser ; au lieu qu'il n'y aurait personne qui ne fût édifié de voir parmi nous toutes cette charité sincère par laquelle Jésus-Christ a voulu que l'on reconnût ses disciples, et qui paraîtrait visiblement en cette occasion si, au moment même où cesse une cause extérieure qui nous avait fait violence en nous séparant, nous reprenions comme naturellement le cours ordinaire que nous donne la pente de notre cœur, qui va toujours à nous unir de corps et d'esprit, pour ne faire toutes ensemble qu'un seul cœur, une seule âme et une même communauté, comme Dieu nous a jointes par sa charité dans une même vocation et dans une même espérance.</s>
+<s xml:id="m.j5.a1669.m02p.s026" corresp="#o.j5.a1669.m02p.s026">Nous ne pouvons douter que le souhait que nous faisons en cela ne soit fort juste, puisqu'il est conforme au dessein de Jésus-Christ, qui n'a donné sa vie qu'afin de réunir les enfants de Dieu qui étaient dispersés, et de rassembler dans une seule bergerie et sous un seul pasteur toutes ses brebis rachetées de son sang.</s>
+<s xml:id="m.j5.a1669.m02p.s027" corresp="#o.j5.a1669.m02p.s027">Mais de votre côté, mes très chères sœurs, vous ne pouvez pas davantage douter que Monseigneur l'archevêque, notre commun supérieur, n'ait fort agréable de vous voir dans ce sentiment.</s>
+<s xml:id="m.j5.a1669.m02p.s028" corresp="#o.j5.a1669.m02p.s028">Il est père, comme il nous l'a dit plusieurs fois, et en cette qualité il ne peut manquer d'éprouver de la douleur à voir la division entre ses enfants.</s>
+<pb n="21v"/><s xml:id="m.j5.a1669.m02p.s029" corresp="#o.j5.a1669.m02p.s029">Mais l'on peut dire qu'il a déjà commencé à y rétablir la paix lorsqu'il nous a rappelées à la participation de la même table, pour manger ensemble cet Agneau divin qui a réconcilié le ciel et la terre, et qui s'est rendu dans ce sacrement le signe de l'unité des fidèles et le lien de la charité qui les unit entre eux et avec Dieu.</s>
+<s xml:id="m.j5.a1669.m02p.s030" corresp="#o.j5.a1669.m02p.s030">Après cela, quel prétexte nous resterait-il encore pour nous séparer les unes des autres ? Et tout le monde n'aurait-il pas plutôt sujet de s'étonner que, Dieu ayant pacifié si heureusement les troubles qui agitaient l'Église de France, il ne se trouvât qu'entre nous de la difficulté à nous réunir ?</s>
+<s xml:id="m.j5.a1669.m02p.s031" corresp="#o.j5.a1669.m02p.s031">Ce que nous pouvons vous assurer, mes très chères sœurs, c'est qu'elle ne viendra jamais de notre part, et que nous aurons toujours la plus grande joie du monde à pouvoir vous témoigner, encore plus par des effets que par nos paroles, que nous sommes sans changement, et avec une affection très sincère,</s></p>
+<p><s xml:id="m.j5.a1669.m02p.s032" corresp="#o.j5.a1669.m02p.s032">Mes très chères sœurs,</s></p>
+<p><s xml:id="m.j5.a1669.m02p.s033" corresp="#o.j5.a1669.m02p.s033">Vos très humbles et très affectionnées sœurs et servantes, les mères et toutes les sœurs de Port-Royal des Champs.</s>
+<pb n="22r"/></p>
+<p><s xml:id="m.j5.a1669.m02p.s034" corresp="#o.j5.a1669.m02p.s034">[Note d'une autre main :] Je ne sais en quel temps ce projet de requête a été fait, mais il n'a point servi.</s></p>
+<head><s xml:id="m.j5.a1669.m02p.s035" corresp="#o.j5.a1669.m02p.s035">À Monseigneur, Monseigneur l'illustrissime et révérendissime archevêque de Paris.</s></head>
+<p><s xml:id="m.j5.a1669.m02p.s036" corresp="#o.j5.a1669.m02p.s036">Supplient humblement [les religieuses de Port-Royal des Champs],</s></p>
+<p><s xml:id="m.j5.a1669.m02p.s037" corresp="#o.j5.a1669.m02p.s037">disant qu'ayant toujours cherché depuis trois ans l'occasion de pouvoir avoir quelque accès auprès de Votre Grandeur pour lui représenter la douleur qu'elles éprouvent de se voir depuis si longtemps séparées des divins sacrements, dont la grâce est si nécessaire pour le soutien des âmes faibles, l'étroite captivité où elles sont détenues leur a tellement fermé toutes les voies de se faire entendre qu'il pourrait être arrivé que vous ayez pris leur silence soit pour une marque qu'elles auraient été moins sensibles à une si rude séparation, soit pour un témoignage qu'elles n'auraient pas eu de preuves suffisantes pour se justifier devant vous des accusations dont on les a chargées, et qui ont donné sujet à ne point leur relâcher une peine si rigoureuse depuis plus de quatre ans qu'elle leur a été imposée.</s>
+<s xml:id="m.j5.a1669.m02p.s038" corresp="#o.j5.a1669.m02p.s038">Nous ne saurions nous persuader, Monseigneur, vous qui avez naturellement de la bonté pour tout le monde, que nous fussions seules assez malheureuses pour trouver votre cœur paternel insensible à la misère extrême que souffrent vos enfants, si vous aviez daigné leur permettre de vous l'exposer, ni que la calomnie, qui trouble les sages, eût eu le pouvoir de vous rendre suspectes les raisons les plus justes et les protestations les plus sincères que nous aurions pu employer pour justifier notre innocence.</s>
+<s xml:id="m.j5.a1669.m02p.s039" corresp="#o.j5.a1669.m02p.s039">Nous reconnaissons néanmoins, Monseigneur, qu'il a pu aisément arriver qu'on vous ait fait concevoir de nous une idée si désavantageuse que nous serions devenues en effet, dans votre esprit, indignes de toute créance, si vous avez ajouté foi à des dépositions aussi hardies et aussi calomnieuses que celles qui, comme nous l'avons appris par les prêtres que vous avez mis ici, ont été faites contre nous et rendues publiques dans des écrits imprimés depuis que notre captivité nous a mises hors d'état d'être entendues dans nos justes défenses.</s>
+<s xml:id="m.j5.a1669.m02p.s040" corresp="#o.j5.a1669.m02p.s040">Il y aurait de la témérité de notre part, Monseigneur, à vous demander la grâce d'être rétablies dans la participation des sacrements avant d'avoir effacé de votre esprit ces soupçons si injurieux que l'on s'est efforcé de vous faire concevoir contre la pureté de notre foi et la sincérité de notre soumission à l'Église.</s>
+<pb n="22v"/><s xml:id="m.j5.a1669.m02p.s041" corresp="#o.j5.a1669.m02p.s041">Mais, grâce à Dieu, nous pouvons protester hardiment, et nous protestons en effet devant Dieu et devant vous, Monseigneur, comme aussi devant toute l'Église, que les plus noires de toutes les impostures sont celles par lesquelles M. Chamillard et d'autres nous ont attribué de faire une Église à part, de ne plus reconnaître l'autorité de l'Église universelle ni celle du pape, qui en est le chef, de ne pas nous soumettre aux décisions de foi que toute l'Église a reçues, et non seulement de retenir dans le cœur les erreurs qu'elle a condamnées, mais même qu'il y en aurait parmi nous qui dogmatisent et instruisent les autres de ces méchantes opinions.</s>
+<s xml:id="m.j5.a1669.m02p.s042" corresp="#o.j5.a1669.m02p.s042">Tout ce que nous avons souffert depuis quatre ans et ce que nous souffrons encore ne serait que trop juste si l'on pouvait prouver contre nous la moindre de ces accusations ; alors que nous sommes prêtes à prouver, quand il vous plaira, qu'elles nous ont toutes été faussement et malicieusement imputées, tant par ledit sieur Chamillard que par les personnes dont il dit les avoir apprises, et par tous les autres qui ont eu la hardiesse de publier ces mêmes impostures et d'autres semblables, à dessein de noircir notre réputation et d'exciter contre nous la juste indignation de toutes les puissances de l'Église et de l'État.</s>
+<s xml:id="m.j5.a1669.m02p.s043" corresp="#o.j5.a1669.m02p.s043">À ces causes, nous vous requérons humblement, Monseigneur, qu'il nous soit permis de nous purger de toutes ces accusations atroces par les voies de droit ; et dès à présent, après avoir désavoué et détesté de tout notre cœur des dispositions aussi criminelles et aussi éloignées de nos sentiments que celles que l'on nous attribue, nous déclarons et vous protestons, Monseigneur, avec une entière sincérité, que nous ne reconnaissons point d'autre Église que l'Église catholique, apostolique et romaine, dans le sein de laquelle, par la grâce de Dieu, nous avons toujours vécu et voulons vivre et mourir ; que nous reconnaissons le pape, successeur de saint Pierre, pour chef visible de l'Église et vicaire de Jésus-Christ sur la terre.</s>
+<s xml:id="m.j5.a1669.m02p.s044" corresp="#o.j5.a1669.m02p.s044">Que nous condamnons et rejetons très sincèrement les erreurs des cinq propositions que nos saints pères les papes Innocent X et Alexandre VII ont condamnées, et que c'est la seule conscience et la crainte d'offenser Dieu, sans aucune autre considération humaine ni attachement à qui que ce soit, qui nous a empêchées et nous empêche encore d'aller plus loin et d'oser affirmer par notre signature et avec serment un fait dont la vérité ne nous est pas connue et dont la connaissance ne nous est point nécessaire.</s>
+<pb n="23r"/><s xml:id="m.j5.a1669.m02p.s045" corresp="#o.j5.a1669.m02p.s045">Après cette confession si nette et si précise que nous vous faisons, Monseigneur, à la face de Dieu et de ses anges, que nous prenons pour témoins de la vérité avec laquelle nous vous parlons, permettez, Monseigneur, à vos pauvres filles de se prosterner à vos pieds pour vous conjurer de ne plus refuser à des enfants fidèles de l'Église le pain que vous avez cru ne pas devoir jeter aux chiens tant que la calomnie vous a fait croire que notre infidélité et notre rébellion méritaient que l'on nous mît en ce rang.</s>
+<s xml:id="m.j5.a1669.m02p.s046" corresp="#o.j5.a1669.m02p.s046">Commencez, s'il vous plaît, Monseigneur, à être touché de leur misère, dont il nous serait facile de vous faire un récit capable d'attendrir le cœur d'un père, si nous ne voulions espérer que Dieu aura déjà prévenu nos paroles.</s>
+<s xml:id="m.j5.a1669.m02p.s047" corresp="#o.j5.a1669.m02p.s047">Et ne différez plus, au nom de Dieu, d'accorder votre paix à celles qui vous la demandent en toute humilité et qui l'ont toujours conservée avec vous dans leur cœur au plus fort de leurs douleurs et de leurs souffrances.</s>
+<s xml:id="m.j5.a1669.m02p.s048" corresp="#o.j5.a1669.m02p.s048">Ce considéré, Monseigneur, qu'il vous plaise accorder aux suppliantes la grâce d'être rétablies dans la participation des saints sacrements ; et, attendu que pour celui de la pénitence il est nécessaire que la conscience puisse être libre, elles vous supplient de trouver bon qu'elles aient la liberté de vous nommer des confesseurs approuvés dans votre diocèse, parmi lesquels il vous plaira de choisir ceux que vous voudrez leur accorder, car elles peuvent moins que jamais, après des expériences toutes récentes, recevoir indifféremment des personnes qui leur seraient inconnues, pour de bonnes et importantes raisons dont elles sont prêtes à vous rendre compte quand vous désirerez qu'elles vous en informent.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

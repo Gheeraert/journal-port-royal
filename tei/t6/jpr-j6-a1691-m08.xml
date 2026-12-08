@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1691.m08">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : août 1691 : bout de l'an de M. de Santeul (fol. 314r–314r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1691.m08">
+<pb n="314r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f675.item"/>
+<head><s xml:id="o.j6.a1691.m08.s001"><lb n="1"/>Aoust</s></head>
+<p><s xml:id="o.j6.a1691.m08.s002"><lb n="2"/>Le Mardy 28.e Apres l'Adoration l'on chanta <choice><abbr>Vesp.</abbr><expan>Vespres</expan></choice> &amp; vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> auec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Santeuil Cousin du <choice><abbr>R.d</abbr><expan>Reuerend</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Victor.</s>
+<s xml:id="o.j6.a1691.m08.s003">C'est sa veuve qui a souhaité que l'on fit ceans son bout de l'an.</s></p>
+<p><s xml:id="o.j6.a1691.m08.s004"><lb n="3"/>Le Mecredy 29. Apres tierces L'on chanta Laudes &amp; la Messe</s>
+<s xml:id="o.j6.a1691.m08.s005">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jacques qui estoit venu pour ce Seruice, le defunt étant de sa paroisse &amp; les parens l'ayant amené auec eux.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1691.m08">
+<pb n="314r"/>
+<head><s xml:id="m.j6.a1691.m08.s001" corresp="#o.j6.a1691.m08.s001">Août.</s></head>
+<p><s xml:id="m.j6.a1691.m08.s002" corresp="#o.j6.a1691.m08.s002">Le mardi 28, après l'adoration, on chanta les vêpres et un nocturne avec les répons pour M. de Santeul, cousin du révérend [Père Santeul] de Saint-Victor.</s>
+<s xml:id="m.j6.a1691.m08.s003" corresp="#o.j6.a1691.m08.s003">C'est sa veuve qui a souhaité qu'on fît céans son bout de l'an.</s></p>
+<p><s xml:id="m.j6.a1691.m08.s004" corresp="#o.j6.a1691.m08.s004">Le mercredi 29, après tierce, on chanta les laudes et la messe.</s>
+<s xml:id="m.j6.a1691.m08.s005" corresp="#o.j6.a1691.m08.s005">Ce fut M. le curé de Saint-Jacques [qui officia], qui était venu pour ce service, le défunt étant de sa paroisse et les parents l'ayant amené avec eux.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

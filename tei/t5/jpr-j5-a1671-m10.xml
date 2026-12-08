@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1671.m10">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : octobre 1671 (fol. 123v–124v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1671.m10">
+<pb n="123v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f248.item"/>
+<fw type="head" place="top-right">1671 Octobre</fw>
+<head><s xml:id="o.j5.a1671.m10.s001"><lb n="1"/>Octobre</s></head>
+<p><s xml:id="o.j5.a1671.m10.s002"><lb n="2"/>Le Mardy 20.e Apres Vespres on chanta Vespres &amp; un Nocturn<supplied reason="reliure">e</supplied> pour le bout de l'an de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Potherie</s></p>
+<p><s xml:id="o.j5.a1671.m10.s003"><lb n="3"/><note place="margin">Vigiles pour le bout de l'an de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Potherie</note>Le Mecredy 21.e Apres Tierces Laudes et la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign></s></p>
+<p><s xml:id="o.j5.a1671.m10.s004"><lb n="4"/>Le Jeudy 22.e que nous faisions Office solemnelle du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrem<supplied reason="reliure">ent</supplied> pour la commemoration du jour que l'on prit l'habit, &amp; que l'on a<supplied reason="reliure">voit</supplied> pour ce sujet destiné a la benediction du Cloistre, <del rend="strikethrough"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Be<supplied reason="reliure">noist</supplied> avant</del> n'y ayant pas de jour proche plus remarquable il fut ex<supplied reason="reliure">pres</supplied> achevé avec beaucoup de travail a l'heure mesme que se de<supplied reason="reliure">voit</supplied> faire la Ceremonie c'est a dire apres Tierces</s>
+<s xml:id="o.j5.a1671.m10.s005">On la sonna comme <supplied reason="reliure">l'eau</supplied> beniste des Dimanches &amp; toute la Communauté s'estant assemblée au Cloistre on en ferma toutes les portes &amp; celles de l'Eglise a<supplied reason="reliure">fin</supplied> que les seculiers qui entroient par celle qui est sur le degré du Vestibule (ayant permission d'assister a cette benediction) ne pussen<supplied reason="reliure">t</supplied> aller plus avant dans la Maison.</s>
+<s xml:id="o.j5.a1671.m10.s006">Les Soeurs se rangerent aussy dans le Cimetiere autour de la Croix tout en rond comme une grande Couronne les plus anciennes vis a vis de la Croix chacu<supplied reason="reliure">ne</supplied> de leur choeur, les Novices les <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> Converses les Postulantes du Choeur les Pensionnaires &amp; les Postulantes Converses derriere la Croix a l'opposite du Celebrant qui estoit <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist <unclear>qui l'avoit</unclear> souhaitté de faire cette Ceremonie.</s>
+<s xml:id="o.j5.a1671.m10.s007">Lors qu'il fut arrivé tout le monde estant debout il dit une oraison,</s>
+<s xml:id="o.j5.a1671.m10.s008">En suitte de laque<supplied reason="reliure">lle</supplied> deux Soeurs commencerent les Litanies des Saints durant les qu<supplied reason="reliure">elles</supplied> l'on fut tousjours a genoux le visage tourné vers la Croix</s>
+<s xml:id="o.j5.a1671.m10.s009">A l'endroit de la Litanie ou il y a <hi rend="underline"><foreign xml:lang="la" rend="underline">Ut hoc cemeterium</foreign></hi> &amp;c le celeb<supplied reason="reliure">rant</supplied> se leva pour le chanter, Mais personne ne bougea &amp; on demeur<supplied reason="reliure">a</supplied> a genoux.</s>
+<s xml:id="o.j5.a1671.m10.s010">La Litanie achevée il benit la Croix &amp; on chanta <hi rend="underline"><foreign xml:lang="la" rend="underline">Asperges</foreign></hi> et en suitte le <hi rend="underline"><foreign xml:lang="la" rend="underline">Miserere</foreign></hi> sur le 7.e ton pendant qu<supplied reason="reliure">e</supplied>
+<pb n="124r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f249.item"/><fw type="head" place="top-right">1671. Octobre</fw><fw type="folio" place="top-right">124</fw><lb n="1"/>le Celebrant accompagné de ses assistans qui estoient <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Bourgis <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois &amp; fit le tour du Cimetiere &amp; le benit en jettant de l'eau beniste sans que personne remua de sa place,</s>
+<s xml:id="o.j5.a1671.m10.s011">puis il revint devant la Croix, et le pseaume estant achevé on repetta <hi rend="underline"><foreign xml:lang="la" rend="underline">Asperges</foreign></hi></s>
+<s xml:id="o.j5.a1671.m10.s012">Et le Celebrant en mesme temps sortit du Cimetiere et entra dans le Cloistre par la porte qui est vis a vis de la Croix &amp; aussy tost qu'il y fut entré s'arresta vis a vis d'une Croix de bois qui <del rend="strikethrough">estoit</del> devant la porte ou il dit une oraison apres que le chant d'<hi rend="underline"><foreign xml:lang="la" rend="underline">Asperges</foreign></hi> fut achevé</s>
+<s xml:id="o.j5.a1671.m10.s013">En suitte il commença a faire le tour du Cloistre &amp; toute la <choice><abbr>Com.té</abbr><expan>Communauté</expan></choice> suivit en procession dans le mesme ordre qu'on estoit rangé dans le Cimetiere</s>
+<s xml:id="o.j5.a1671.m10.s014">On y chanta a voix mediocre en simple psalmodie les <add place="above">Sept</add> <del rend="strikethrough">autres</del> pseaumes <del rend="strikethrough">des 7</del> excepté le <hi rend="underline"><foreign xml:lang="la" rend="underline">Miserere</foreign></hi> qui estoit deja dit.</s>
+<s xml:id="o.j5.a1671.m10.s015">Aux trois autres costez du Cloistre il s'arresta vis a vis de la Croix qui est au milieu de chaque costé comme il avoit fait a la premiere pour dire une Oraison &amp; la benir &amp; encenser</s>
+<s xml:id="o.j5.a1671.m10.s016">Durant cela on cessoit le chant &amp; on reprenoit en suitte ou on en estoit demeuré.</s>
+<s xml:id="o.j5.a1671.m10.s017">Le tour du Cloistre estant fait il rentra par la mesme porte du Cloistre dans le Cimetiere ou toute la Procession se rangea promptement dans le mesme cercle que l'on faisoit la premiere fois.</s>
+<s xml:id="o.j5.a1671.m10.s018">Les Sept pseaumes estant achevez il monta a l'echelle pour mettre luy mesme les Cierges sur la Croix selon la coutume puis il l'encensa &amp; apres avoir dit encore une oraison se retira suivi de la Communauté jusqu'au Choeur ou l'on chanta solemnellement la Messe du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement</s></p>
+<p><s xml:id="o.j5.a1671.m10.s019"><lb n="2"/>Tous les ouvriers tant ceux du bastiment de Madame de Longueville que les nostres se trouverent a cette Ceremonie avec tous nos domestiq<supplied reason="reliure">ues</supplied> &amp; <del rend="strikethrough">tous</del> les seculiers qui en furent avertis &amp; cela avec bien de la devotion, au moins paroissoient ils bien recueillis.</s>
+<s xml:id="o.j5.a1671.m10.s020">Les Messieurs
+<pb n="124v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f250.item"/><fw type="head" place="top-right">1671 Octobre</fw><lb n="1"/>et nos principaux domestiques furent tousjours a genoux dans <supplied reason="reliure">le C</supplied>loistre du costé du Parloir durant les litanies &amp;c &amp; les autres personnes dans le costé de l'Eglise &amp; l'allée des Morts &amp; tous s<supplied reason="reliure">ui</supplied>virent la Procession quand elle fut commencée.</s></p>
+<p><s xml:id="o.j5.a1671.m10.s021"><lb n="2"/>Depuis cette heure nous entrasmes en possession de nostre Clois<supplied reason="reliure">tre</supplied> &amp; la Closture y fut mise,</s>
+<s xml:id="o.j5.a1671.m10.s022">L'on y fit apres le disner la Procession <supplied reason="reliure">d'action de</supplied> Graces qui s'y est tousjours continuée depuis.</s></p>
+<p><s xml:id="o.j5.a1671.m10.s023"><lb n="3"/>Le Samedy 24.e Apres la grande Messe L'on y fit la Procession <supplied reason="reliure">d'</supplied>Action de graces qui <del rend="strikethrough">le</del> se fait tous les ans ce jour la qui est celuy que l'on a pris l'habit du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement.</s>
+<s xml:id="o.j5.a1671.m10.s024">Il est remarqua<supplied reason="reliure">ble</supplied> qu'elle se soit rencontrée estre la premiere dans nostre Cloistre, <gap reason="illisible"/> se peut appeller la premiere puisque nous n'en estions point encore <supplied reason="reliure">en</supplied> possession quand celles du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement &amp; de la Nativité de la <supplied reason="reliure">Vierge</supplied> s'estoient faittes &amp; qu'il avoit tousjours esté depuis en hasteli<supplied reason="reliure">er</supplied> les ouvriers y travaillant tousjours</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1671.m10">
+<pb n="123v"/>
+<head><s xml:id="m.j5.a1671.m10.s001" corresp="#o.j5.a1671.m10.s001">Octobre</s></head>
+<p><s xml:id="m.j5.a1671.m10.s002" corresp="#o.j5.a1671.m10.s002">Le mardi 20, après Vêpres, on chanta les Vêpres et un nocturne des morts pour le bout de l'an de M. de la Potherie.</s></p>
+<p><s xml:id="m.j5.a1671.m10.s003" corresp="#o.j5.a1671.m10.s003">[Note marginale : Vigiles pour le bout de l'an de M. de la Potherie.] Le mercredi 21, après Tierce, Laudes et la messe de Requiem.</s></p>
+<p><s xml:id="m.j5.a1671.m10.s004" corresp="#o.j5.a1671.m10.s004">Le jeudi 22, jour où nous faisions l'office solennel du Saint-Sacrement pour commémorer le jour où l'on prit l'habit, et que l'on avait pour ce motif destiné à la bénédiction du cloître, faute de jour proche plus remarquable, celui-ci fut achevé tout exprès, avec beaucoup de travail, à l'heure même où devait se faire la cérémonie, c'est-à-dire après Tierce.</s>
+<s xml:id="m.j5.a1671.m10.s005" corresp="#o.j5.a1671.m10.s005">On la sonna comme l'eau bénite des dimanches, et toute la communauté s'étant assemblée au cloître, on en ferma toutes les portes, ainsi que celles de l'église, afin que les séculiers qui entraient par celle qui donne sur le degré du vestibule (ayant permission d'assister à cette bénédiction) ne pussent aller plus avant dans la maison.</s>
+<s xml:id="m.j5.a1671.m10.s006" corresp="#o.j5.a1671.m10.s006">Les sœurs se rangèrent aussi dans le cimetière autour de la croix, tout en rond, comme une grande couronne : les plus anciennes de chaque chœur vis-à-vis de la croix, les novices, les sœurs converses, les postulantes du chœur, les pensionnaires et les postulantes converses derrière la croix, à l'opposé du célébrant, qui était M. de Saint-Benoist, lequel avait souhaité faire cette cérémonie.</s>
+<s xml:id="m.j5.a1671.m10.s007" corresp="#o.j5.a1671.m10.s007">Lorsqu'il fut arrivé, tout le monde étant debout, il dit une oraison.</s>
+<s xml:id="m.j5.a1671.m10.s008" corresp="#o.j5.a1671.m10.s008">Ensuite deux sœurs commencèrent les litanies des saints, pendant lesquelles on resta toujours à genoux, le visage tourné vers la croix.</s>
+<s xml:id="m.j5.a1671.m10.s009" corresp="#o.j5.a1671.m10.s009">À l'endroit de la litanie où se trouve « Ut hoc cemeterium », etc., le célébrant se leva pour le chanter, mais personne ne bougea et l'on demeura à genoux.</s>
+<pb n="124r"/><s xml:id="m.j5.a1671.m10.s010" corresp="#o.j5.a1671.m10.s010">La litanie achevée, il bénit la croix, et l'on chanta « Asperges », puis le Miserere sur le septième ton, pendant que le célébrant, accompagné de ses assistants, M. de Bourgis et M. Bourgeois, faisait le tour du cimetière et le bénissait en jetant de l'eau bénite, sans que personne ne bougeât de sa place.</s>
+<s xml:id="m.j5.a1671.m10.s011" corresp="#o.j5.a1671.m10.s011">Puis il revint devant la croix, et le psaume achevé, on répéta « Asperges ».</s>
+<s xml:id="m.j5.a1671.m10.s012" corresp="#o.j5.a1671.m10.s012">En même temps, le célébrant sortit du cimetière et entra dans le cloître par la porte qui est vis-à-vis de la croix ; aussitôt entré, il s'arrêta devant une croix de bois placée devant la porte, où il dit une oraison quand le chant de l'« Asperges » fut achevé.</s>
+<s xml:id="m.j5.a1671.m10.s013" corresp="#o.j5.a1671.m10.s013">Ensuite il commença à faire le tour du cloître, et toute la communauté suivit en procession, dans le même ordre où l'on s'était rangé dans le cimetière.</s>
+<s xml:id="m.j5.a1671.m10.s014" corresp="#o.j5.a1671.m10.s014">On y chanta à voix moyenne, en simple psalmodie, les sept psaumes, excepté le Miserere, qui avait déjà été dit.</s>
+<s xml:id="m.j5.a1671.m10.s015" corresp="#o.j5.a1671.m10.s015">Aux trois autres côtés du cloître, il s'arrêta devant la croix qui est au milieu de chaque côté, comme il avait fait au premier, pour dire une oraison, la bénir et l'encenser.</s>
+<s xml:id="m.j5.a1671.m10.s016" corresp="#o.j5.a1671.m10.s016">Pendant ce temps on interrompait le chant, et on le reprenait ensuite là où on l'avait laissé.</s>
+<s xml:id="m.j5.a1671.m10.s017" corresp="#o.j5.a1671.m10.s017">Le tour du cloître fait, il rentra par la même porte dans le cimetière, où toute la procession se rangea promptement dans le même cercle que la première fois.</s>
+<s xml:id="m.j5.a1671.m10.s018" corresp="#o.j5.a1671.m10.s018">Les sept psaumes achevés, il monta à l'échelle pour mettre lui-même les cierges sur la croix, selon la coutume, puis il l'encensa, et après avoir dit encore une oraison, il se retira, suivi de la communauté, jusqu'au chœur, où l'on chanta solennellement la messe du Saint-Sacrement.</s></p>
+<p><s xml:id="m.j5.a1671.m10.s019" corresp="#o.j5.a1671.m10.s019">Tous les ouvriers, tant ceux du bâtiment de Mme de Longueville que les nôtres, assistèrent à cette cérémonie avec tous nos domestiques et les séculiers qui en avaient été avertis, et cela avec beaucoup de dévotion ; du moins paraissaient-ils bien recueillis.</s>
+<pb n="124v"/><s xml:id="m.j5.a1671.m10.s020" corresp="#o.j5.a1671.m10.s020">Les Messieurs et nos principaux domestiques restèrent toujours à genoux dans le cloître, du côté du parloir, pendant les litanies, etc., et les autres personnes du côté de l'église et dans l'allée des morts, et tous suivirent la procession quand elle eut commencé.</s></p>
+<p><s xml:id="m.j5.a1671.m10.s021" corresp="#o.j5.a1671.m10.s021">Dès ce moment nous entrâmes en possession de notre cloître, et la clôture y fut mise.</s>
+<s xml:id="m.j5.a1671.m10.s022" corresp="#o.j5.a1671.m10.s022">Après le dîner, on y fit la procession d'action de grâces, qui s'y est toujours continuée depuis.</s></p>
+<p><s xml:id="m.j5.a1671.m10.s023" corresp="#o.j5.a1671.m10.s023">Le samedi 24, après la grand-messe, on y fit la procession d'action de grâces qui se fait tous les ans ce jour-là, qui est celui où l'on a pris l'habit du Saint-Sacrement.</s>
+<s xml:id="m.j5.a1671.m10.s024" corresp="#o.j5.a1671.m10.s024">Il est remarquable qu'elle se soit trouvée la première dans notre cloître ; [car elle] peut s'appeler la première, puisque nous n'en étions pas encore en possession quand s'étaient faites celles du Saint-Sacrement et de la Nativité de la Vierge, et qu'il avait toujours été depuis en chantier, les ouvriers y travaillant toujours.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

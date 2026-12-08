@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1683.m09">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : septembre 1683 : bout de l'an de Mme Hamelin ; obit de M. d'Andilly (fol. 211r–211r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1683.m09">
+<pb n="211r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f465.item"/>
+<fw type="head" place="top-right">Septembre 1683</fw>
+<fw type="folio" place="top-right">211</fw>
+<head><s xml:id="o.j6.a1683.m09.s001"><lb n="1"/>Septembre</s></head>
+<p><s xml:id="o.j6.a1683.m09.s002"><lb n="2"/>Le Lundy 6. Apres tierces on chanta vne Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> auec la Prose &amp; le Libera pour le bout de l'an de <choice><abbr>Mad.</abbr><expan>Madame</expan></choice> Hamelin</s>
+<s xml:id="o.j6.a1683.m09.s003">On n'entra point au Libera.</s></p>
+<p><s xml:id="o.j6.a1683.m09.s004"><lb n="3"/>Le Vendredy 24.e On commença vn seruice entier pour <choice><abbr>M.e</abbr><expan>Madame</expan></choice> Hamelin</s>
+<s xml:id="o.j6.a1683.m09.s005"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> ses enfans qui n'auoient pas été auertis de la Messe que l'on auoit chantée pour elle ayant demandé que l'on luy fit vn bout de l'an ou ils vouloient assister comme ils firent estant arriuez pour ce sujet l'apresdinée de ce jour cy, ou on dit apres Vespres Vespres &amp; vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts <del rend="strikethrough">sans</del> chantez <add place="above">excepté les repons</add>.</s></p>
+<p><s xml:id="o.j6.a1683.m09.s006"><lb n="4"/>Le samedy 24. Apres tierces on chanta Laudes &amp; la Messe auec le Libera sans entrer</s>
+<s xml:id="o.j6.a1683.m09.s007">Il y eust Diacre &amp; Sousdiacre</s></p>
+<p><s xml:id="o.j6.a1683.m09.s008"><lb n="5"/><add place="above">Le Jeudy 30. Septembre apres l'adoration</add> <del rend="strikethrough">Le Lundy 4. ou le Mardy 5.e</del> l'on dit <del rend="strikethrough">apres vespres</del> Vespres vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts sans chanter pour l'obit de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> D'Andilly</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1683.m09">
+<pb n="211r"/>
+<head><s xml:id="m.j6.a1683.m09.s001" corresp="#o.j6.a1683.m09.s001">Septembre.</s></head>
+<p><s xml:id="m.j6.a1683.m09.s002" corresp="#o.j6.a1683.m09.s002">Le lundi 6, après tierce, on chanta une messe de Requiem avec la prose et le Libera pour le bout de l'an de Mme Hamelin.</s>
+<s xml:id="m.j6.a1683.m09.s003" corresp="#o.j6.a1683.m09.s003">On n'entra point au Libera.</s></p>
+<p><s xml:id="m.j6.a1683.m09.s004" corresp="#o.j6.a1683.m09.s004">Le vendredi 24, on commença un service entier pour Mme Hamelin.</s>
+<s xml:id="m.j6.a1683.m09.s005" corresp="#o.j6.a1683.m09.s005">Messieurs ses enfants, qui n'avaient pas été avertis de la messe qu'on avait chantée pour elle, avaient demandé qu'on lui fît un bout de l'an auquel ils voulaient assister, comme ils le firent, étant arrivés pour ce sujet l'après-dînée de ce jour-là ; on dit après vêpres les vêpres et un nocturne des morts, chantés, excepté les répons.</s></p>
+<p><s xml:id="m.j6.a1683.m09.s006" corresp="#o.j6.a1683.m09.s006">Le samedi 25, après tierce, on chanta laudes et la messe avec le Libera, sans entrer.</s>
+<s xml:id="m.j6.a1683.m09.s007" corresp="#o.j6.a1683.m09.s007">Il y eut diacre et sous-diacre.</s></p>
+<p><s xml:id="m.j6.a1683.m09.s008" corresp="#o.j6.a1683.m09.s008">Le jeudi 30 septembre, après l'adoration, on dit les vêpres et un nocturne des morts, sans chanter, pour l'obit de M. d'Andilly.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

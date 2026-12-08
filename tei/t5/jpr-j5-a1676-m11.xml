@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1676.m11">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : novembre 1676 (fol. 216v–217r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1676.m11">
+<pb n="216v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f434.item"/>
+<fw type="head" place="top-right">1676. Nouembre</fw>
+<head><s xml:id="o.j5.a1676.m11.s001"><lb n="1"/>Nouembre.</s></head>
+<p><s xml:id="o.j5.a1676.m11.s002"><lb n="2"/>Le Lundy 16.e Apres Vespres on chanta Vigiles entieres les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> Batrye morte le 21. Octobre.</s></p>
+<p><s xml:id="o.j5.a1676.m11.s003"><lb n="3"/>Le Mardy 17.e Laudes des Morts la Messe &amp; le <hi rend="underline"><foreign xml:lang="la" rend="underline">Liber<supplied reason="reliure">a</supplied></foreign></hi>.</s></p>
+<p><s xml:id="o.j5.a1676.m11.s004"><lb n="4"/>On a fait son trentin a <foreign xml:lang="la" rend="underline">Pretiosa</foreign> &amp; l'Aumosne au Re<supplied reason="reliure">fectoire</supplied>.</s></p>
+<p><s xml:id="o.j5.a1676.m11.s005"><lb n="5"/>Le Mecredy 18.e Apres tierces on chanta une Messe de <hi rend="underline"><foreign xml:lang="la" rend="underline">Requiem</foreign></hi> pour <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> du Pin &amp; <hi rend="underline"><foreign xml:lang="la" rend="underline">libera</foreign></hi> en suitte sur la <supplied reason="reliure">repré</supplied>sentation.</s>
+<s xml:id="o.j5.a1676.m11.s006">Les parens estoient icy qui l'avoient demand<supplied reason="reliure">ée</supplied>.</s></p>
+<p><s xml:id="o.j5.a1676.m11.s007"><lb n="6"/>L'apresdinée apres None <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois donna l'extrem<supplied reason="reliure">e</supplied> onction a <choice><abbr>Mad.e</abbr><expan>Madame</expan></choice> de Nointel qui demeuroit ceans depuis 1671.</s></p>
+<p><s xml:id="o.j5.a1676.m11.s008"><lb n="7"/>Le Jeudy 19.e Apres None elle entra a l'agonie, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Sainte</expan></choice> <supplied reason="reliure">Marthe</supplied> fit les prieres ou la <choice><abbr>Com.té</abbr><expan>Communauté</expan></choice> assista.</s>
+<s xml:id="o.j5.a1676.m11.s009">Il commenca par les s<supplied reason="reliure">ept</supplied> pseaumes, puis les <choice><abbr>R.ons</abbr><expan>Recommandations</expan></choice> de l'ame, &amp; la Passion pendant l<supplied reason="reliure">aquelle</supplied> elle mourut a trois heures et un quart enuiron.</s></p>
+<p><s xml:id="o.j5.a1676.m11.s010"><lb n="8"/>Le soir a l'heure de la lecture on dit Vespres et un Nocturn<supplied reason="reliure">e</supplied> des Morts sans chanter.</s></p>
+<p><s xml:id="o.j5.a1676.m11.s011"><lb n="9"/>Le Vendredy 20.e Jour de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Elizabeth qui avoit esté rem<supplied reason="reliure">ise</supplied> a cause du Jeudy <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe fit apres tierces le Conu<supplied reason="reliure">oy</supplied> en suitte duquel on chanta Laudes &amp; la Messe.</s></p>
+<p><s xml:id="o.j5.a1676.m11.s012"><lb n="10"/>Apres None le second Nocturne reservant le 3.e pour le d<supplied reason="reliure">ire</supplied> quand les parens seroient venus immediatement deuan<supplied reason="reliure">t</supplied> l'enterrement.</s>
+<s xml:id="o.j5.a1676.m11.s013">Pendant cette attente on dit Vespres <del rend="strikethrough">et d<supplied reason="reliure">u</supplied></del> jour a trois heures et demie, et on se retira encore jusq<supplied reason="reliure">u'a</supplied> Cinq heures que ne pouuant plus differer on commenca le 3.e <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> en chant, croyant qu'ils pourroient arriver dura<supplied reason="reliure">nt</supplied> comme ils firent presque aussy tost, de sorte que l'enterre<supplied reason="reliure">ment</supplied> se fit apres ce Nocturne.</s>
+<s xml:id="o.j5.a1676.m11.s014">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Sainte</expan></choice> <supplied reason="reliure">Marthe</supplied>
+<pb n="217r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f435.item"/><fw type="head" place="top-right">1676 Nouembre</fw><fw type="folio" place="top-right">217</fw><lb n="1"/>Marthe, Thiboust, Borel, de Boisbuisson &amp; Constant y assisteren<supplied reason="reliure">t</supplied>.</s></p>
+<p><s xml:id="o.j5.a1676.m11.s015"><lb n="2"/>La defunte estoit dans une bierre couverte du poisle.</s>
+<s xml:id="o.j5.a1676.m11.s016">On mit les herses pendant ce dernier <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice></s>
+<s xml:id="o.j5.a1676.m11.s017">Mais le reste du jour elle n'eut que quatre cierges.</s></p>
+<p><s xml:id="o.j5.a1676.m11.s018"><lb n="3"/>Le Samedy 21.e Jour de la Presentation de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Vierge on joignit Laudes a Matines sans les chanter.</s>
+<s xml:id="o.j5.a1676.m11.s019">A six heures on chanta Prime, &amp; <foreign xml:lang="la" rend="underline">Pretiosa</foreign> au Chapitre pendant lequel on dit une Messe de deuotion.</s>
+<s xml:id="o.j5.a1676.m11.s020">A huit heures on sonna tierces, puis la Procession, la grande Messe &amp; Sexte, tout chanté.</s>
+<s xml:id="o.j5.a1676.m11.s021">Apres quoy il fallut attendre quelques uns des parens de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Nointel qui avoient mandé qu'ils se trouueroient icy le matin pour assister a une grande Messe de <hi rend="underline"><foreign xml:lang="la" rend="underline">Requiem</foreign></hi> qu'ils desiroient que l'on dit pour la defunte.</s>
+<s xml:id="o.j5.a1676.m11.s022"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> son fils estoit venu des la veille au soir avec d'autres.</s>
+<s xml:id="o.j5.a1676.m11.s023">Vers onze heures une partie de ceux qu'on attendoit arriuerent les autres n'ayant pû venir, on commenca incontinent la Messe &amp; en suitte le <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi> pendant lequel les Ecclesiastiques au mesme nombre que la veille a l'enterrement entrerent <del rend="strikethrough">au dedans</del> pour venir a la representation qui estoit au dedans sur la fosse avec les herses.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1676.m11">
+<pb n="216v"/>
+<head><s xml:id="m.j5.a1676.m11.s001" corresp="#o.j5.a1676.m11.s001">NOVEMBRE</s></head>
+<p><s xml:id="m.j5.a1676.m11.s002" corresp="#o.j5.a1676.m11.s002">Le lundi 16, après vêpres, on chanta les vigiles entières avec les répons pour Mlle Batrye [lecture incertaine], morte le 21 octobre.</s></p>
+<p><s xml:id="m.j5.a1676.m11.s003" corresp="#o.j5.a1676.m11.s003">Le mardi 17, laudes des morts, la messe et le Libera.</s></p>
+<p><s xml:id="m.j5.a1676.m11.s004" corresp="#o.j5.a1676.m11.s004">On a fait son trentain à Pretiosa, et l'aumône au réfectoire.</s></p>
+<p><s xml:id="m.j5.a1676.m11.s005" corresp="#o.j5.a1676.m11.s005">Le mercredi 18, après tierce, on chanta une messe de Requiem pour Mlle du Pin, et ensuite le Libera sur la représentation.</s>
+<s xml:id="m.j5.a1676.m11.s006" corresp="#o.j5.a1676.m11.s006">Ses parents, qui l'avaient demandée, étaient ici.</s></p>
+<p><s xml:id="m.j5.a1676.m11.s007" corresp="#o.j5.a1676.m11.s007">L'après-dînée, après none, M. Bourgeois donna l'extrême-onction à Mme de Nointel, qui demeurait céans depuis 1671.</s></p>
+<p><s xml:id="m.j5.a1676.m11.s008" corresp="#o.j5.a1676.m11.s008">Le jeudi 19, après none, elle entra en agonie ; M. de Sainte-Marthe fit les prières, auxquelles la communauté assista.</s>
+<s xml:id="m.j5.a1676.m11.s009" corresp="#o.j5.a1676.m11.s009">Il commença par les sept psaumes, puis les recommandations de l'âme et la Passion, pendant laquelle elle mourut, vers trois heures et quart.</s></p>
+<p><s xml:id="m.j5.a1676.m11.s010" corresp="#o.j5.a1676.m11.s010">Le soir, à l'heure de la lecture, on dit vêpres et un nocturne des morts sans chanter.</s></p>
+<p><s xml:id="m.j5.a1676.m11.s011" corresp="#o.j5.a1676.m11.s011">Le vendredi 20, jour de sainte Élisabeth, qui avait été remise à cause du jeudi, M. de Sainte-Marthe fit après tierce le convoi [lecture incertaine], à la suite duquel on chanta laudes et la messe.</s></p>
+<p><s xml:id="m.j5.a1676.m11.s012" corresp="#o.j5.a1676.m11.s012">Après none, le second nocturne, en réservant le troisième pour le dire quand les parents seraient venus, immédiatement avant l'enterrement.</s>
+<s xml:id="m.j5.a1676.m11.s013" corresp="#o.j5.a1676.m11.s013">Pendant cette attente, on dit les vêpres du jour à trois heures et demie, et l'on se retira encore jusqu'à cinq heures, où, ne pouvant plus différer, on commença le troisième nocturne en chant, croyant qu'ils pourraient arriver pendant ce temps, comme ils firent presque aussitôt, de sorte que l'enterrement se fit après ce nocturne.</s>
+<pb n="217r"/><s xml:id="m.j5.a1676.m11.s014" corresp="#o.j5.a1676.m11.s014">Ce furent M. Bourgeois, MM. de Sainte-Marthe, Thiboust, Borel, de Boisbuisson et Constant qui y assistèrent.</s></p>
+<p><s xml:id="m.j5.a1676.m11.s015" corresp="#o.j5.a1676.m11.s015">La défunte était dans une bière couverte du poêle.</s>
+<s xml:id="m.j5.a1676.m11.s016" corresp="#o.j5.a1676.m11.s016">On mit les herses pendant ce dernier nocturne.</s>
+<s xml:id="m.j5.a1676.m11.s017" corresp="#o.j5.a1676.m11.s017">Mais le reste du jour elle n'eut que quatre cierges.</s></p>
+<p><s xml:id="m.j5.a1676.m11.s018" corresp="#o.j5.a1676.m11.s018">Le samedi 21, jour de la Présentation de la sainte Vierge, on joignit laudes à matines sans les chanter.</s>
+<s xml:id="m.j5.a1676.m11.s019" corresp="#o.j5.a1676.m11.s019">À six heures, on chanta prime, et Pretiosa au chapitre, pendant lequel on dit une messe de dévotion.</s>
+<s xml:id="m.j5.a1676.m11.s020" corresp="#o.j5.a1676.m11.s020">À huit heures, on sonna tierce, puis la procession, la grand-messe et sexte, le tout chanté.</s>
+<s xml:id="m.j5.a1676.m11.s021" corresp="#o.j5.a1676.m11.s021">Après quoi il fallut attendre quelques-uns des parents de Mme de Nointel, qui avaient fait savoir qu'ils se trouveraient ici le matin pour assister à une grand-messe de Requiem qu'ils désiraient que l'on dît pour la défunte.</s>
+<s xml:id="m.j5.a1676.m11.s022" corresp="#o.j5.a1676.m11.s022">Monsieur son fils était venu dès la veille au soir avec d'autres.</s>
+<s xml:id="m.j5.a1676.m11.s023" corresp="#o.j5.a1676.m11.s023">Vers onze heures, une partie de ceux qu'on attendait arrivèrent, les autres n'ayant pu venir ; on commença aussitôt la messe, et ensuite le Libera, pendant lequel les ecclésiastiques, au même nombre que la veille à l'enterrement, entrèrent pour venir à la représentation, qui était au-dedans, sur la fosse, avec les herses.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

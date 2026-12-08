@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1683.m07l">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : 2 juillet 1683 : lettre de M. Eustace, prêtre, à une dame, sur sa conduite passée (fol. 199r–200v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1683.m07l">
+<pb n="199r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f441.item"/>
+<fw type="folio" place="top-right">199</fw>
+<p><s xml:id="o.j6.a1683.m07l.s001"><lb n="1"/>Puisque l'apostre ne veut point qu'on admette de ministres aux fonctions sacrées qui ne soient eprouuez auparauant, il est bien juste madame que je vous donne les eclaircissemens sur le sujet de ma conduitte que vous jugez necessaires, si l'on a dessein de me proposer pour le ministere auquel vous auez bien voulu faire penser en ma consideration.</s>
+<s xml:id="o.j6.a1683.m07l.s002">Pour satisfaire donc vostre desir je vous diray madame que quoique je reconnoisse fort sincerement que je ne suis point irreprochable je puis cependant assurer auec vne entiere verité qu'on ne m'a jusqu'icy fait aucun reproche qui me note nommement et qu'il n'y a eu aucun acte contre ma personne particuliere.</s>
+<s xml:id="o.j6.a1683.m07l.s003">Il ne m'est pas difficile de le justifier en repassant par tous les lieux ou j'ay demeuré depuis que je suis dans l'etat Ecclesiastique.</s>
+<s xml:id="o.j6.a1683.m07l.s004">L'on me fist entrer dans cet estat il y a pres de vingt ans comme je demeurois dans le Seminaire de Vallongnes ou j'auois passé quelques années a m'eprouuer et a consulter sur ma vocation</s>
+<s xml:id="o.j6.a1683.m07l.s005">J'y demeuray encore plusieurs années depuis que j'eu commencé a prendre des Ordres Sacrées parceque j'aimois la douceur et le repos de la vie d'vne communauté reglée ou je trouuois le temps et les commoditez necessaires
+<pb n="199v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f442.item"/><lb n="1"/>pour l'etude que <del rend="strikethrough">j'auois</del> j'auois embrassé,</s>
+<s xml:id="o.j6.a1683.m07l.s006">et comme je n'au<supplied reason="reliure">ois</supplied> point d'employ determiné l'on m'obligea de faire des conferen<supplied reason="reliure">ces</supplied> a vne partie des Ecclesiastiques qui y demeuroient.</s>
+<s xml:id="o.j6.a1683.m07l.s007">Il arriva lorsque je faisois ces exercices que <choice><abbr>m.r</abbr><expan>monsieur</expan></choice> de la Luthumiere qui est le Superieur et le fondateur de cette maison tomba pour des raisons que je ne scay pas bien dans la disgrace de <choice><abbr>m.r</abbr><expan>monsieur</expan></choice> l'Euesque de Coutance qui le voulut obliger a prendre de sa main des professeurs pour y faire les leçons.</s>
+<s xml:id="o.j6.a1683.m07l.s008"><choice><abbr>m.r</abbr><expan>monsieur</expan></choice> de la Luthumiere en accepta vn pour faire les instructions aux ordinands que <choice><abbr>m.r</abbr><expan>monsieur</expan></choice> de Coutance jugeroit apropos d'y enuoyer:</s>
+<s xml:id="o.j6.a1683.m07l.s009">mais pour les autres qu'on luy vouloit donner il aima mieux que sa maison <add place="above">demeurast</add> deserte et inutile que d'y establir des personnes qu'il ne connoissoit <choice><abbr>p.t</abbr><expan>point</expan></choice>, en ayant dont il estoit assuré depuis long temps et qu'il y auoit pour la plus part eleuez.</s>
+<s xml:id="o.j6.a1683.m07l.s010"><choice><abbr>m.r</abbr><expan>monsieur</expan></choice> de Coutance estant le maistre de son diocese pour faire instruire ses Ecclesiastiques dans les lieux et par les personnes qu'il luy plaist nous nous trouuasmes sans employ parcequ'il ne nous enuoyoit plus personne,</s>
+<s xml:id="o.j6.a1683.m07l.s011">et cela me fit resoudre a me retirer de cette maison auec quelques autres encore dans la pensée que <choice><abbr>m.r</abbr><expan>monsieur</expan></choice> de la Luthumiere consentiroit peutestre plus facilement dans la suite a receuoir des personnes de la part de <choice><abbr>m.r</abbr><expan>monsieur</expan></choice> de Coutance ce qui retabliroit ce Seminaire que nous estions fachez
+<pb n="200r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f443.item"/><fw type="folio" place="top-right">200</fw><lb n="1"/>de voir inutile dans vn pays ou l'on en a tant de besoin d'vn bon.</s>
+<s xml:id="o.j6.a1683.m07l.s012">J'en sorty de mon propre mouuement et sans aucun acte particulier de <choice><abbr>m.r</abbr><expan>monsieur</expan></choice> de Coutance contre moy n'ayant <del rend="strikethrough">point aussy part</del> esté autrement dans sa disgrace que pour auoir esté membre d'vne Communauté qui ne luy estoit pas agreable.</s>
+<s xml:id="o.j6.a1683.m07l.s013">Il est vray que dans la resolution qu'il auoit prise de n'admettre aux ordres aucun de ceux qui y demeuroient il m'auoit refusé quelques années auant ma sortie l'ordre de la prestrise;</s>
+<s xml:id="o.j6.a1683.m07l.s014">mais ce fut sans me notter par aucun acte et en me faisant entendre au contraire par quelques vns de ses gens que si je la voulois quitter il me donneroit toute sorte de satisfaction.</s>
+<s xml:id="o.j6.a1683.m07l.s015">Vous vous souuenez encore madame qu'au sortir de cette maison ayant eu l'honneur de venir demeurer chez vous pour instruire <choice><abbr>m.r</abbr><expan>monsieur</expan></choice> vostre fils je fus ordonné deux ans apres a paris auec la permission expresse de <choice><abbr>m.gr</abbr><expan>monseigneur</expan></choice> l'archeuesque a la vigilance duquel rien ne pouuant echapper qui ne soit bien dans l'ordre je n'aurois pas esté receu a l'ordination si j'eusse esté notté nommement ou qu'il y eust eu quelque opposition ou empeschement.</s>
+<s xml:id="o.j6.a1683.m07l.s016">Je croy que vous n'auriez pas aussy de peine a me cautionner en ce point pour le temps que j'ay eu l'auantage de demeurer chez vous y ayant mené vne vie assez retirée pour ne m'attirer aucune affaire qui
+<pb n="200v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f444.item"/><lb n="1"/>me pust faire noter.</s>
+<s xml:id="o.j6.a1683.m07l.s017">Ainsy il ne me reste plus pour vous rendre vn compte entier de l'exterieur de ma conduite que les six années que j'ay passées dans ce lieu;</s>
+<s xml:id="o.j6.a1683.m07l.s018"><del rend="strikethrough">dont</del> <add place="above">Et</add> tout ce que je vous en puis dire c'est que quoique je n'y aye pas esté sans plusieurs difficultez de la part d'vn peuple qui n'aime guere le joug de la discipline de l'Eglise et que j'aye toujours taché de les instruire des veritez de la morale chretienne les plus importantes pour le salut, je ne sçache point qu'on m'ait encore accusé d'auoir rien enseigné qui puisse causer du trouble mal apropos, ny d'auoir rien auancé dans aucune des compagnies ou des conferences ou je me suis quelquefois trouué dont personne se soit blessé.</s>
+<s xml:id="o.j6.a1683.m07l.s019">Je ne scay point les plaintes que les particuliers pourroient faire de ma conduite;</s>
+<s xml:id="o.j6.a1683.m07l.s020">mais quelles quelles puissent estre vous verrez qu'on n'en a encore fait aucune qui m'ait rendu suspect ny fait noter par nos Superieurs et qu'ils ne me jugent point indigne de leur approbation.</s>
+<s xml:id="o.j6.a1683.m07l.s021">Je souhaitterois de n'estre pas plus indigne de l'approbation du Souuerain pasteur et c'est vne grace madame que je vous supplie de luy demander pour moy dans vos saintes prieres.</s>
+<s xml:id="o.j6.a1683.m07l.s022">Je suis auec beaucoup de respect a vostre tres humble seruice</s></p>
+<p><s xml:id="o.j6.a1683.m07l.s023"><lb n="2"/>Eustace <choice><abbr>p.s.</abbr><expan>prestre</expan></choice></s></p>
+<p><s xml:id="o.j6.a1683.m07l.s024"><lb n="3"/>a Fresnes ce 2. Juillet 1683</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1683.m07l">
+<pb n="199r"/>
+<p><s xml:id="m.j6.a1683.m07l.s001" corresp="#o.j6.a1683.m07l.s001">Puisque l'Apôtre ne veut point qu'on admette aux fonctions sacrées des ministres qui n'aient été éprouvés auparavant, il est bien juste, madame, que je vous donne sur ma conduite les éclaircissements que vous jugez nécessaires, si l'on a dessein de me proposer pour le ministère auquel vous avez bien voulu faire penser en ma faveur.</s>
+<s xml:id="m.j6.a1683.m07l.s002" corresp="#o.j6.a1683.m07l.s002">Pour satisfaire donc votre désir, je vous dirai, madame, que, quoique je reconnaisse très sincèrement que je ne suis point irréprochable, je puis cependant assurer en toute vérité qu'on ne m'a jusqu'ici fait aucun reproche qui me désigne nommément, et qu'il n'y a eu aucun acte contre ma personne en particulier.</s>
+<s xml:id="m.j6.a1683.m07l.s003" corresp="#o.j6.a1683.m07l.s003">Il ne m'est pas difficile de le justifier en repassant par tous les lieux où j'ai demeuré depuis que je suis dans l'état ecclésiastique.</s>
+<s xml:id="m.j6.a1683.m07l.s004" corresp="#o.j6.a1683.m07l.s004">On me fit entrer dans cet état il y a près de vingt ans, alors que je demeurais au séminaire de Valognes, où j'avais passé quelques années à m'éprouver et à consulter sur ma vocation.</s>
+<pb n="199v"/><s xml:id="m.j6.a1683.m07l.s005" corresp="#o.j6.a1683.m07l.s005">J'y demeurai encore plusieurs années après avoir commencé à recevoir les ordres sacrés, parce que j'aimais la douceur et le repos de la vie d'une communauté réglée, où je trouvais le temps et les commodités nécessaires pour l'étude que j'avais embrassée.</s>
+<s xml:id="m.j6.a1683.m07l.s006" corresp="#o.j6.a1683.m07l.s006">Et comme je n'avais point d'emploi déterminé, on m'obligea à faire des conférences à une partie des ecclésiastiques qui y demeuraient.</s>
+<s xml:id="m.j6.a1683.m07l.s007" corresp="#o.j6.a1683.m07l.s007">Il arriva, pendant que je faisais ces exercices, que M. de La Luthumière, qui est le supérieur et le fondateur de cette maison, tomba, pour des raisons que je ne sais pas bien, dans la disgrâce de M. l'évêque de Coutances, qui voulut l'obliger à prendre de sa main des professeurs pour y faire les leçons.</s>
+<s xml:id="m.j6.a1683.m07l.s008" corresp="#o.j6.a1683.m07l.s008">M. de La Luthumière en accepta un pour faire les instructions aux ordinands que M. de Coutances jugerait à propos d'y envoyer.</s>
+<s xml:id="m.j6.a1683.m07l.s009" corresp="#o.j6.a1683.m07l.s009">Mais pour les autres qu'on voulait lui donner, il aima mieux que sa maison demeurât déserte et inutile que d'y établir des personnes qu'il ne connaissait point, alors qu'il en avait dont il était assuré depuis longtemps et qu'il y avait pour la plupart élevées.</s>
+<s xml:id="m.j6.a1683.m07l.s010" corresp="#o.j6.a1683.m07l.s010">M. de Coutances étant le maître de son diocèse pour faire instruire ses ecclésiastiques dans les lieux et par les personnes qu'il lui plaît, nous nous trouvâmes sans emploi, parce qu'il ne nous envoyait plus personne.</s>
+<pb n="200r"/><s xml:id="m.j6.a1683.m07l.s011" corresp="#o.j6.a1683.m07l.s011">Et cela me fit résoudre à me retirer de cette maison avec quelques autres encore, dans la pensée que M. de La Luthumière consentirait peut-être plus facilement par la suite à recevoir des personnes de la part de M. de Coutances, ce qui rétablirait ce séminaire, que nous étions fâchés de voir inutile dans un pays où l'on a tant besoin d'un bon.</s>
+<s xml:id="m.j6.a1683.m07l.s012" corresp="#o.j6.a1683.m07l.s012">J'en sortis de mon propre mouvement et sans aucun acte particulier de M. de Coutances contre moi, n'ayant été dans sa disgrâce que pour avoir été membre d'une communauté qui ne lui était pas agréable.</s>
+<s xml:id="m.j6.a1683.m07l.s013" corresp="#o.j6.a1683.m07l.s013">Il est vrai que, dans la résolution qu'il avait prise de n'admettre aux ordres aucun de ceux qui y demeuraient, il m'avait refusé, quelques années avant ma sortie, l'ordre de la prêtrise.</s>
+<s xml:id="m.j6.a1683.m07l.s014" corresp="#o.j6.a1683.m07l.s014">Mais ce fut sans me noter par aucun acte, et en me faisant entendre au contraire par quelques-uns de ses gens que, si je voulais la quitter, il me donnerait toute sorte de satisfaction.</s>
+<s xml:id="m.j6.a1683.m07l.s015" corresp="#o.j6.a1683.m07l.s015">Vous vous souvenez encore, madame, qu'au sortir de cette maison, ayant eu l'honneur de venir demeurer chez vous pour instruire M. votre fils, je fus ordonné deux ans après à Paris, avec la permission expresse de Monseigneur l'Archevêque, à la vigilance duquel rien ne peut échapper qui ne soit bien dans l'ordre : je n'aurais pas été reçu à l'ordination si j'avais été noté nommément ou s'il y avait eu quelque opposition ou empêchement.</s>
+<pb n="200v"/><s xml:id="m.j6.a1683.m07l.s016" corresp="#o.j6.a1683.m07l.s016">Je crois que vous n'auriez pas non plus de peine à vous porter garante de moi sur ce point pour le temps où j'ai eu l'avantage de demeurer chez vous, y ayant mené une vie assez retirée pour ne m'attirer aucune affaire qui pût me faire noter.</s>
+<s xml:id="m.j6.a1683.m07l.s017" corresp="#o.j6.a1683.m07l.s017">Ainsi il ne me reste plus, pour vous rendre un compte entier de l'extérieur de ma conduite, que les six années que j'ai passées en ce lieu.</s>
+<s xml:id="m.j6.a1683.m07l.s018" corresp="#o.j6.a1683.m07l.s018">Et tout ce que je puis vous en dire, c'est que, bien que je n'y aie pas été sans plusieurs difficultés de la part d'un peuple qui n'aime guère le joug de la discipline de l'Église, et que j'aie toujours tâché de les instruire des vérités de la morale chrétienne les plus importantes pour le salut, je ne sache point qu'on m'ait encore accusé d'avoir rien enseigné qui pût causer du trouble mal à propos, ni d'avoir rien avancé, dans aucune des compagnies ou des conférences où je me suis quelquefois trouvé, dont personne se soit blessé.</s>
+<s xml:id="m.j6.a1683.m07l.s019" corresp="#o.j6.a1683.m07l.s019">Je ne sais point les plaintes que des particuliers pourraient faire de ma conduite.</s>
+<s xml:id="m.j6.a1683.m07l.s020" corresp="#o.j6.a1683.m07l.s020">Mais quelles qu'elles puissent être, vous verrez qu'on n'en a encore fait aucune qui m'ait rendu suspect ou fait noter par nos supérieurs, et qu'ils ne me jugent point indigne de leur approbation.</s>
+<s xml:id="m.j6.a1683.m07l.s021" corresp="#o.j6.a1683.m07l.s021">Je souhaiterais n'être pas plus indigne de l'approbation du souverain Pasteur, et c'est une grâce, madame, que je vous supplie de lui demander pour moi dans vos saintes prières.</s>
+<s xml:id="m.j6.a1683.m07l.s022" corresp="#o.j6.a1683.m07l.s022">Je suis avec beaucoup de respect à votre très humble service.</s></p>
+<p><s xml:id="m.j6.a1683.m07l.s023" corresp="#o.j6.a1683.m07l.s023">Eustace, prêtre.</s></p>
+<p><s xml:id="m.j6.a1683.m07l.s024" corresp="#o.j6.a1683.m07l.s024">À Fresnes, ce 2 juillet 1683.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

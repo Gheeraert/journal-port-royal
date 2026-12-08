@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1673.m09">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : septembre 1673 (fol. 153r–153r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1673.m09">
+<pb n="153r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f307.item"/>
+<fw type="head" place="top-right">1673. Septembre</fw>
+<fw type="folio" place="top-right">153</fw>
+<head><s xml:id="o.j5.a1673.m09.s001"><lb n="1"/>Septembre</s></head>
+<p><s xml:id="o.j5.a1673.m09.s002"><lb n="2"/>Le Mardy 12.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson donna les Sacremens a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Marguerite Angelique qui estoit fort mal d'une grande fluxion sur la poitrine avec fievre continue.</s>
+<s xml:id="o.j5.a1673.m09.s003"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy l'avoit confessée, Mais ne se pouvant tenir debout a cause d'une heresipelle qu'il avoit a la jambe il ne peut pas luy donner les Sacremens.</s></p>
+<p><s xml:id="o.j5.a1673.m09.s004"><lb n="3"/>Le Mecredy 20.e Il benit la Chambre de Madame de Liancourt, celle de <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de la Rocheguion<add place="above">t</add>, les Greniers au dessus.</s>
+<s xml:id="o.j5.a1673.m09.s005">Et puis tous les Parloirs qui ne l'avoient point encore esté, la Vitrerie &amp; la petite Chambre qui en est proche.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1673.m09">
+<pb n="153r"/>
+<head><s xml:id="m.j5.a1673.m09.s001" corresp="#o.j5.a1673.m09.s001">Septembre</s></head>
+<p><s xml:id="m.j5.a1673.m09.s002" corresp="#o.j5.a1673.m09.s002">Le mardi 12, M. de Boisbuisson donna les sacrements à ma sœur Marguerite-Angélique, qui était fort mal d'une grande fluxion de poitrine avec fièvre continue.</s>
+<s xml:id="m.j5.a1673.m09.s003" corresp="#o.j5.a1673.m09.s003">M. de Sacy l'avait confessée, mais, ne pouvant se tenir debout à cause d'un érysipèle qu'il avait à la jambe, il ne put lui donner les sacrements.</s></p>
+<p><s xml:id="m.j5.a1673.m09.s004" corresp="#o.j5.a1673.m09.s004">Le mercredi 20, il bénit la chambre de Mme de Liancourt, celle de Mlle de La Roche-Guyon et les greniers au-dessus.</s>
+<s xml:id="m.j5.a1673.m09.s005" corresp="#o.j5.a1673.m09.s005">Puis tous les parloirs qui ne l'avaient pas encore été, la vitrerie et la petite chambre qui en est proche.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

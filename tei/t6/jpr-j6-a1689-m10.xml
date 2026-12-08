@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1689.m10">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : octobre 1689 : apoplexie et mort de la sœur Anne-Christine (fol. 285r–284v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1689.m10">
+<pb n="285r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f615.item"/>
+<head><s xml:id="o.j6.a1689.m10.s001"><lb n="1"/>Octobre</s></head>
+<p><s xml:id="o.j6.a1689.m10.s002"><lb n="2"/>Le Jeudy 6. <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Anne Christine tomba en apoplexie vers Midy</s>
+<s xml:id="o.j6.a1689.m10.s003">Comme on ne la vit point a l'Infirmerie a cette heure la on la fut chercher dans les lieux ou <del rend="strikethrough">elle</del> l'on la trouua sans parole &amp; sans connoissance la teste en embas preste a tomber.</s>
+<s xml:id="o.j6.a1689.m10.s004">On la porta a l'Infirmerie &amp; on la coucha sans qu'elle reuint a elle.</s>
+<s xml:id="o.j6.a1689.m10.s005">Ce qui obligea de luy donner l'extreme onction apres None.</s>
+<s xml:id="o.j6.a1689.m10.s006">On luy fit
+<pb n="284v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f614.item"/><fw type="head" place="top-right">Octobre 1689</fw><lb n="1"/>toutes sortes de remedes pour la faire reuenir Mais tous inutilement, et sans qu'elle donnast aucun signe de raison et de connoissance.</s>
+<s xml:id="o.j6.a1689.m10.s007">Ce qui dura jusqu'au Lundy qu'elle en temoigna vn peu ayant baisé son Crucifix <del rend="strikethrough">et</del> qui étoit la marque qu'on luy demandoit pour juger si elle en auoit &amp; si elle desiroit de communier.</s>
+<s xml:id="o.j6.a1689.m10.s008">L'on jugea que cela pouuoit suffire &amp; la dessus on luy donna le Viatique sur le soir.</s></p>
+<p><s xml:id="o.j6.a1689.m10.s009"><lb n="2"/><add place="margin">Le Mardy 11. entre vne et deux heures apres Minuit elle mourut l'on auoit appellé la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> il y auoit bien vne demie heure.</add> <del rend="strikethrough">A <gap reason="illisible"/> heures l'on appella la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> pour faire les prieres aupres d'elle &amp; elle mourut vne h<supplied reason="reliure">eure</supplied> apres</del></s></p>
+<p><s xml:id="o.j6.a1689.m10.s010"><lb n="3"/>Le même jour l'on fit le Conuoy apres None</s>
+<s xml:id="o.j6.a1689.m10.s011">On dit en suite Vespres &amp; deux <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans chanter.</s>
+<s xml:id="o.j6.a1689.m10.s012">Et a l'heure de la lecture de Complies le 3.me</s></p>
+<p><s xml:id="o.j6.a1689.m10.s013"><lb n="4"/>Le Mecredy 12.e l'on dit <del rend="strikethrough">Laudes Prime</del> <add place="above">Pretiosa</add> en suite de Prime, puis Laudes des Morts chantées apres lesquelles l'on dit vne Messe basse en attendant vne des parentes de la defun<supplied reason="reliure">te</supplied> que l'on auoit auertie de l'enterrement.</s>
+<s xml:id="o.j6.a1689.m10.s014">A huit heures l'on sonna Tierces et en suite l'on chanta la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> &amp; l'on fit l'enterrement.</s>
+<s xml:id="o.j6.a1689.m10.s015">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner son confesseur qui officia, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <unclear>l'h<supplied reason="reliure">ermite</supplied></unclear> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Breuil Vicaire de Montigny y assist<supplied reason="reliure">erent</supplied></s>
+<s xml:id="o.j6.a1689.m10.s016"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson étoit malade</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1689.m10">
+<pb n="285r"/>
+<head><s xml:id="m.j6.a1689.m10.s001" corresp="#o.j6.a1689.m10.s001">Octobre.</s></head>
+<p><s xml:id="m.j6.a1689.m10.s002" corresp="#o.j6.a1689.m10.s002">Le jeudi 6, ma sœur Anne-Christine tomba en apoplexie vers midi.</s>
+<s xml:id="m.j6.a1689.m10.s003" corresp="#o.j6.a1689.m10.s003">Comme on ne la vit point à l'infirmerie à cette heure-là, on alla la chercher aux lieux, où on la trouva sans parole et sans connaissance, la tête en bas, prête à tomber.</s>
+<s xml:id="m.j6.a1689.m10.s004" corresp="#o.j6.a1689.m10.s004">On la porta à l'infirmerie et on la coucha sans qu'elle revînt à elle.</s>
+<s xml:id="m.j6.a1689.m10.s005" corresp="#o.j6.a1689.m10.s005">Ce qui obligea de lui donner l'extrême-onction après none.</s>
+<pb n="284v"/><s xml:id="m.j6.a1689.m10.s006" corresp="#o.j6.a1689.m10.s006">On lui fit toutes sortes de remèdes pour la faire revenir, mais tous inutilement, et sans qu'elle donnât aucun signe de raison ni de connaissance.</s>
+<s xml:id="m.j6.a1689.m10.s007" corresp="#o.j6.a1689.m10.s007">Ce qui dura jusqu'au lundi, où elle en témoigna un peu en baisant son crucifix, ce qui était la marque qu'on lui demandait pour juger si elle en avait et si elle désirait communier.</s>
+<s xml:id="m.j6.a1689.m10.s008" corresp="#o.j6.a1689.m10.s008">On jugea que cela pouvait suffire, et là-dessus on lui donna le viatique sur le soir.</s></p>
+<p><s xml:id="m.j6.a1689.m10.s009" corresp="#o.j6.a1689.m10.s009">[En marge, remplaçant un passage barré : Le mardi 11, entre une et deux heures après minuit, elle mourut ; on avait appelé la communauté il y avait bien une demi-heure.]</s></p>
+<p><s xml:id="m.j6.a1689.m10.s010" corresp="#o.j6.a1689.m10.s010">Le même jour, on fit le convoi après none.</s>
+<s xml:id="m.j6.a1689.m10.s011" corresp="#o.j6.a1689.m10.s011">On dit ensuite les vêpres et deux nocturnes des morts sans chanter.</s>
+<s xml:id="m.j6.a1689.m10.s012" corresp="#o.j6.a1689.m10.s012">Et à l'heure de la lecture de complies, le troisième.</s></p>
+<p><s xml:id="m.j6.a1689.m10.s013" corresp="#o.j6.a1689.m10.s013">Le mercredi 12, on dit Pretiosa à la suite de prime, puis les laudes des morts chantées, après lesquelles on dit une messe basse en attendant une des parentes de la défunte, qu'on avait avertie de l'enterrement.</s>
+<s xml:id="m.j6.a1689.m10.s014" corresp="#o.j6.a1689.m10.s014">À huit heures, on sonna tierce, et ensuite on chanta la messe de requiem et on fit l'enterrement.</s>
+<s xml:id="m.j6.a1689.m10.s015" corresp="#o.j6.a1689.m10.s015">Ce fut M. Marignier, son confesseur, qui officia ; M. Eustace, M. L'Hermite [?] et M. du Breuil, vicaire de Montigny, y assistèrent.</s>
+<s xml:id="m.j6.a1689.m10.s016" corresp="#o.j6.a1689.m10.s016">M. Sanson était malade.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

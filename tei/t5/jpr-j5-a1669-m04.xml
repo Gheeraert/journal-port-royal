@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1669.m04">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : avril 1669 (fol. 30r–34r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1669.m04">
+<pb n="30r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f63.item"/>
+<fw type="folio" place="top-right">30</fw>
+<fw type="head" place="top-right">1669 avril</fw>
+<head><s xml:id="o.j5.a1669.m04.s001"><lb n="1"/>Avril</s></head>
+<p><s xml:id="o.j5.a1669.m04.s002"><lb n="2"/>Le Lundy 1.er <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire apprit en arrivant de Paris que
+<lb n="3"/>les Juges s'estoient assemblez, Mais qu'ils n'avoient pas dit un mot
+<lb n="4"/>de l'affaire et n'avoient pas mesme pris jour pour en traitter.</s></p>
+<p><s xml:id="o.j5.a1669.m04.s003"><lb n="5"/>Le Mardy 2.d Nos amis envoyerent un projet de procuration dont
+<lb n="6"/>ils estoient d'avis pour s'opposer a Rome et par tout ailleurs a tout ce
+<lb n="7"/>qui pourroit arriver dans la suitte.</s>
+<s xml:id="o.j5.a1669.m04.s004"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire qui ne craignoit
+<lb n="8"/>rien quoy qu'il y en eust assez de sujet se chargeoit d'estre nostre procu<lb n="9" break="no"/>reur et de faire nos oppositions.</s>
+<s xml:id="o.j5.a1669.m04.s005">Mais parce qu'il se trouva quelques
+<lb n="10"/>difficultez a cet Acte on se crut obligées de le renvoyer pour y faire
+<lb n="11"/>du changement.</s>
+<s xml:id="o.j5.a1669.m04.s006">Ce qui avoit donné lieu a cette pensée de s'adresser
+<lb n="12"/>a Rome estoit un avis que l'on avoit eu que Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Dorothée estoit
+<lb n="13"/>en resolution de permuter son tiltre d'Abbesse et se pourvoir d'un autre
+<lb n="14"/>benefice nous laissant ainsy dans la necessité d'avoir un proces avec celle
+<lb n="15"/>avec qui elle auroit traitté, A quoy comme il est porté dans ledit Acte
+<lb n="16"/>l'on nous conseilloit de nous pourvoir par opposition a l'expedition
+<lb n="17"/>de toutes les Bulles qui pourroient estre demandées en Cour de Rome
+<lb n="18"/>soit pour cette permutation de Ma Soeur Dorothée ou autrement,
+<lb n="19"/>comme aussy a toute innovation que l'on pourroit faire dans nostre
+<lb n="20"/>Communauté ou en divisant les deux Maisons ou en partageant le
+<lb n="21"/>bien ou pretendant eriger un nouveau titre dans l'une ou l'autre
+<lb n="22"/>des deux Maisons, Car l'on commencoit a parler de cela.</s></p>
+<p><s xml:id="o.j5.a1669.m04.s007"><lb n="23"/>Le Mecredy 3.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire partit de grand matin pour re<lb n="24" break="no"/>porter a Paris ce projet de procuration, Il mena avec luy un garcon
+<lb n="25"/>qui la devoit raporter le jour mesme en estat d'estre signée.</s>
+<s xml:id="o.j5.a1669.m04.s008">En
+<lb n="26"/>effet il le renvoya le soir assez tard Et manda en mesme temps
+<lb n="27"/>que les Commissaires devoient s'assembler ce jour la a trois heures
+<lb n="28"/>Mais pour nous condamner seulement, le Roy ayant ordonné la
+<pb n="30v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f64.item"/><fw type="head" place="top-right">1669 avril</fw><lb n="1"/>veille a M. le Chancelier de fermer la bouche a tous ceux qui
+<lb n="2"/>voudroient entrer en connoissance du fond de l'affaire, Et que
+<lb n="3"/>pour cela il diroit aux Juges tout d'abord qu'ils n'estoient assemblez
+<lb n="4"/>que pour deliberer de la forme et non du fond.</s>
+<s xml:id="o.j5.a1669.m04.s009">Que sa Majesté
+<lb n="5"/>avoit aussy declaré tout de nouveau audit Sieur Chancelier qu'il
+<lb n="6"/>vouloit laisser la triennalité aux champs et que Paris fut une
+<lb n="7"/>Abbaye a sa nomination.</s></p>
+<p><s xml:id="o.j5.a1669.m04.s010"><lb n="8"/>A la fin de la lettre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire ajoustoit que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Archevesque
+<lb n="9"/>avoit mandé a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Prince en partant pour aller a Romaine
+<lb n="10"/>que si on vouloit laisser la Maison des Champs a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Dorothée
+<lb n="11"/>avec dix mille livres de rente <choice><abbr>ql</abbr><expan>qu'il</expan></choice> ne s'y opposeroit pas.</s>
+<s xml:id="o.j5.a1669.m04.s011">Ce qu'il disoit
+<lb n="12"/>selon toute apparence pour contenter <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Longueville en suitte
+<lb n="13"/>de ce que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Prince luy avoit temoigné du dessein qu'elle avoit
+<lb n="14"/>de se retirer a Port Royal de Paris si les choses se restablissoient.</s></p>
+<p><s xml:id="o.j5.a1669.m04.s012"><lb n="15"/>Le Jeudy 4.e On assembla la Communauté des cinq heures &amp;
+<lb n="16"/>demie pour la procuration dont nous venons de parler qui fut
+<lb n="17"/>signée en suitte et renvoyée en diligence sur les dix heures par le
+<lb n="18"/>mesme garcon qui l'avoit raportée la veille, Car on en pressoit
+<lb n="19"/>parce qu'il en falloit expedier deux copies ce jour la.</s></p>
+<p><s xml:id="o.j5.a1669.m04.s013"><lb n="20"/>Le Soir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire renvoya encore ce mesme garcon et manda
+<lb n="21"/>que les Commissaires s'estoient assemblez la veille a l'exception de
+<lb n="22"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Colbert qui ne s'estoit point trouvé au Conseil.</s>
+<s xml:id="o.j5.a1669.m04.s014">Que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Pussort
+<lb n="23"/>nonobstant ce qu'avoit dit <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Chancelier n'avoit pas laissé de
+<lb n="24"/>parler en nostre faveur quoy qu'en supposant la volonté du Roy</s>
+<s xml:id="o.j5.a1669.m04.s015"><lb n="25"/>Que <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> le Tellier et de Lionne avoient aussy bien fait et tasché
+<lb n="26"/>d'embarasser l'affaire et de la faire traisner de long.</s>
+<s xml:id="o.j5.a1669.m04.s016">Que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<lb n="27"/>le Chancelier opinoit a rendre M. de Paris maistre de l'affaire,
+<lb n="28"/>Mais que neantmoins il avoit conclu qu'il feroit son rapport au
+<lb n="29"/>Roy en presence de <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Pussort et le Tellier, Que ce dernier
+<pb n="31r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f65.item"/><fw type="folio" place="top-right">31</fw><fw type="head" place="top-right">1669 avril</fw><lb n="1"/>sur tout estoit porté a faire retarder l'affaire jusqu'apres Pasques.</s></p>
+<p><s xml:id="o.j5.a1669.m04.s017"><lb n="2"/>Le Samedy 6.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire revint de Paris qui apprit des nouvelles
+<lb n="3"/>plus particulieres du conseil ou les Juges s'estoient trouvez d'opinions
+<lb n="4"/>differentes touchant la separation du bien, les uns comme <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Villeroy
+<lb n="5"/>ne voulant nous donner dans le partage que la moitié du bien, Et les
+<lb n="6"/>autres pretendant que nous devions au moins avoir les deux tiers puis<lb n="7" break="no"/>que nous estions le plus grand nombre.</s>
+<s xml:id="o.j5.a1669.m04.s018">Il s'estoit encore proposé d'autres
+<lb n="8"/>choses dans ce conseil comme de transferer entierement la fondation et
+<lb n="9"/>les titres a la Maison de Paris, de faire erection d'un nouveau titre
+<lb n="10"/>pour ce Monastere des Champs, de nommer des Commissaires pour
+<lb n="11"/>examiner le bien, D'obtenir un Arrest pour informer de celles qui
+<lb n="12"/>voudroient passer d'une maison a l'autre.</s></p>
+<p><s xml:id="o.j5.a1669.m04.s019"><lb n="13"/>Le Lundy 8.e <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertus arriva icy, et amena avec elle la
+<lb n="14"/>petite Olympe le Maistre.</s></p>
+<p><s xml:id="o.j5.a1669.m04.s020"><lb n="15"/>Le Mardy 9.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire retourna a Paris.</s></p>
+<p><s xml:id="o.j5.a1669.m04.s021"><lb n="16"/><note place="margin"><supplied reason="reliure">Premi</supplied>ere Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> <supplied reason="reliure">depuis le</supplied> restablissement a esté <supplied reason="reliure">chantée</supplied> pour nos cinq Soeurs mor<supplied reason="reliure">tes durant</supplied> la persecution</note></s></p>
+<p><s xml:id="o.j5.a1669.m04.s022"><lb n="17"/>Le Mecredy 10.e Apres Tierces nous chantasmes une grande
+<lb n="18"/>Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> qui fut solemnelle avec Diacre et Sousdiacre
+<lb n="19"/>pour nos cinq Soeurs mortes durant la persecution sans Sacremens
+<lb n="20"/>et privées apres leur mort de ce Saint Sacrifice par la dureté de
+<lb n="21"/>M. de Paris et de ceux qu'il avoit establis icy de sa part.</s>
+<s xml:id="o.j5.a1669.m04.s023"><lb n="22"/>C'est la premiere Messe des Morts que l'on ait chantée dans nostre
+<lb n="23"/>Eglise depuis le restablissement</s></p>
+<p><s xml:id="o.j5.a1669.m04.s024"><lb n="24"/>Le Jeudy 11.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire arriva de Paris ou il ne s'estoit
+<lb n="25"/>encore rien fait pour nos affaires.</s></p>
+<p><s xml:id="o.j5.a1669.m04.s025"><lb n="26"/>Le Vendredy 12.e Jour de la Compassion de la Vierge <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé
+<lb n="27"/>de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Jean des trous nous prescha a l'Evangile de la Messe</s></p>
+<p><s xml:id="o.j5.a1669.m04.s026"><lb n="28"/>Le Samedy 13.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson apprit en arrivant de
+<lb n="29"/>Paris a une heure apres Midy que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hillerin estoit a l'extremité
+<lb n="30"/>et que l'on mandoit en diligence <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe et Hilaire
+<pb n="31v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f66.item"/><fw type="head" place="top-right">1669 avril</fw><lb n="1"/>pour l'assister.</s>
+<s xml:id="o.j5.a1669.m04.s027">Ils partirent a l'instant l'un et l'autre et
+<lb n="2"/>quoy qu'ils ne fussent que deux heures en chemin ils trouverent
+<lb n="3"/>le malade deja sans connoissance <del rend="strikethrough">qui</del><add place="above">laquelle</add> ne luy revint point du
+<lb n="4"/>tout encore qu'il ne laissa pas de durer jusqu'a deux heures
+<lb n="5"/>apres Minuit.</s>
+<s xml:id="o.j5.a1669.m04.s028">Il n'estoit malade que du Jeudy a Midy.</s></p>
+<p><s xml:id="o.j5.a1669.m04.s029"><lb n="6"/><note place="margin">C'estoit <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <choice><abbr>Hil.</abbr><expan>Hilaire</expan></choice> qui en avoit chargé <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Collé. <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archevesque</expan></choice> s'estant adressé a luy pour <choice><abbr>n.s</abbr><expan>nous</expan></choice> l'envoyer, Il luy avoit demandé lors qu'il l'avoit esté voir si nous l'avions. Et luy ayant repondu que non et <choice><abbr>ql</abbr><expan>qu'il</expan></choice> n'estoit pas encore signifié a la campagne. <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>arch.</abbr><expan>archevesque</expan></choice> luy dit <choice><abbr>ql</abbr><expan>qu'il</expan></choice> ne vouloit pas laisser de nous l'envoyer.</note></s></p>
+<p><s xml:id="o.j5.a1669.m04.s030"><lb n="7"/>Le Mardy Saint 16. <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Collé qui estoit party de grand
+<lb n="8"/>matin pour assister a l'enterrement de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hillerin qui se
+<lb n="9"/>faisoit ce jour la et dont il avoit esté prié revint le soir, et
+<lb n="10"/>apporta en mesme temps la Bulle et le Mandement pour
+<lb n="11"/>le Jubilé que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Paris nous donnoit quoy qu'il ne fut pa<supplied reason="reliure">s</supplied>
+<lb n="12"/>encore signifié a la campagne et qu'il ne fut commencé a Par<supplied reason="reliure">is</supplied>
+<lb n="13"/>que du Dimanche precedent.</s></p>
+<p><s xml:id="o.j5.a1669.m04.s031"><lb n="14"/>Ce mesme Soir encore plus tard <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire revint aussy
+<lb n="15"/>de Paris qui ne pût parler a personne parce que l'on estoit
+<lb n="16"/>retiré.</s></p>
+<p><s xml:id="o.j5.a1669.m04.s032"><lb n="17"/>Le Mecredy 17.e A l'heure de Matines il fit dire a nos Meres
+<lb n="18"/>qu'il avoit a leur parler estant obligé de s'en retourner le <del rend="strikethrough">jour</del><add place="above">matin</add>
+<lb n="19"/>mesme.</s>
+<s xml:id="o.j5.a1669.m04.s033">Elles y furent donc le trouver au Parloir a 4 heures.</s>
+<s xml:id="o.j5.a1669.m04.s034"><lb n="20"/>Il leur dit qu'il n'estoit venu que pour chercher des papiers dont
+<lb n="21"/>il avoit necessairement besoin pour la partition du bien, a quoy
+<lb n="22"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Pussor luy avoit dit que le Roy vouloit que l'on travaillast
+<lb n="23"/>incessamment et que l'on pressast cette affaire.</s>
+<s xml:id="o.j5.a1669.m04.s035">Que la dessus
+<lb n="24"/>luy <choice><abbr>S.r</abbr><expan>Sieur</expan></choice> Hilaire avoit tasché d'obtenir de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Pussor de tempo<lb n="25" break="no"/>riser encore, Mais qu'il luy avoit repondu qu'il ne le pouvoi<supplied reason="reliure">t</supplied>
+<lb n="26"/>parce que le Roy le pressoit, Et que c'estoit a luy a voir ce qu'il
+<lb n="27"/>vouloit faire, parce que s'il trouvoit de la difficulté a les ap<lb n="28" break="no"/>porter ils termineroient bien l'affaire sans cela.</s>
+<s xml:id="o.j5.a1669.m04.s036">Ce qui avoit
+<lb n="29"/>fait juger qu'il ne falloit point perdre de temps pour le satis<lb n="30" break="no"/>faire, Mais tascher seulement d'obtenir de luy que les choses
+<pb n="32r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f67.item"/><fw type="folio" place="top-right">32</fw><fw type="head" place="top-right">1669 avril</fw><lb n="1"/>se reglassent le plus a nostre avantage qu'il se pourroit.</s>
+<s xml:id="o.j5.a1669.m04.s037">Il partit
+<lb n="2"/>donc des le matin avec ces papiers Et a son arrivée a Paris <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Pussor
+<lb n="3"/>luy donna une grande audience dans laquelle il contredit un memoire
+<lb n="4"/>qu'avoit donné <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Chamillard &amp;c.</s></p>
+<p><s xml:id="o.j5.a1669.m04.s038"><lb n="5"/><note place="margin"><supplied reason="reliure">D</supplied>ans ce mesme temps <supplied reason="reliure">M.</supplied> l'<choice><abbr>Arch.</abbr><expan>Archevesque</expan></choice> temoigna a <supplied reason="reliure">M.</supplied>r <choice><abbr>Hil.</abbr><expan>Hilaire</expan></choice> et a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bignon <choice><abbr>ql</abbr><expan>qu'il</expan></choice> n'avoit nulle part a <supplied reason="reliure">ce</supplied> qui se faisoit, mais <supplied reason="reliure">que</supplied> les parens auroient dû <supplied reason="reliure">l</supplied>e prendre et s'opposer.</note></s></p>
+<p><s xml:id="o.j5.a1669.m04.s039"><lb n="6"/>Ce mesme Jour Mecredy Saint les Soeurs furent averties que
+<lb n="7"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archevesque</expan></choice> nous donnoit le Jubilé.</s>
+<s xml:id="o.j5.a1669.m04.s040">On leut a l'Assemblée la
+<lb n="8"/>Bulle et le Mandement et l'on en fit l'ouverture apres Tierces que
+<lb n="9"/>l'on chanta pour ce sujet le <foreign xml:lang="la" rend="underline">Veni Creator</foreign> et en suitte la Messe du <choice><abbr>S.t</abbr><expan>Saint</expan></choice>
+<lb n="10"/>Esprit, Les Stations furent remises a la Semaine de Pasques a cause
+<lb n="11"/>que l'on devoit estre tout occupé ces jours la au service, Et pour le
+<lb n="12"/>Jeusne on crut le pouvoir faire le Mecredy, Vendredy, et Samedy
+<lb n="13"/>de celle cy.</s></p>
+<p><s xml:id="o.j5.a1669.m04.s041"><lb n="14"/>Apres Midy le <choice><abbr>P.</abbr><expan>Pere</expan></choice> Bouchard arriva ceans <add place="above">et</add> avec <add place="above">luy</add> Maistre Nicolas
+<lb n="15"/>le Menuisier qui revenoit y demeurer et que l'on luy donna pour l'ac<lb n="16" break="no"/>compagner ayant besoin de quelqu'un.</s>
+<s xml:id="o.j5.a1669.m04.s042">Ce Pere venoit confesser pour
+<lb n="17"/>le Jubilé.</s>
+<s xml:id="o.j5.a1669.m04.s043">Nos amis ayant esté d'avis que l'on le demanda encore
+<lb n="18"/>et que l'on ne parla point d'eux.</s></p>
+<p><s xml:id="o.j5.a1669.m04.s044"><lb n="19"/>Le Jeudy Saint 18.e Il s'en retourna avec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Collé a une heure
+<lb n="20"/>apres Midy.</s>
+<s xml:id="o.j5.a1669.m04.s045">Il assista a tout le service du matin en surplis
+<lb n="21"/>seulement n'ayant voulu servir que d'Acolite, Ce fut un Ecclesiastiq<supplied reason="reliure">ue</supplied>
+<lb n="22"/>nommé <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Fevre qui demeuroit depuis quelque temps a Magny
+<lb n="23"/>qui officia &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson fut Diacre.</s>
+<s xml:id="o.j5.a1669.m04.s046">Tout le service
+<lb n="24"/>se fit avec chant et grande solemnité, et non pas comme les années
+<lb n="25"/>precedentes ou l'on peut dire que nos Ceremonies estoient devenues
+<lb n="26"/>un spectacle de douleur et digne de larmes lors que l'on considé<lb n="27" break="no"/>roit qui estoient les personnes que nous voyions en la place de
+<lb n="28"/>ceux qui avoient officié autrefois dans nostre Eglise.</s>
+<s xml:id="o.j5.a1669.m04.s047">Mais je ne
+<lb n="29"/>pretends pas m'arrester aux reflexions qui se pourroient faire
+<lb n="30"/>la dessus, Il suffit de marquer que Dieu nous en ayant delivr<supplied reason="reliure">ées</supplied>
+<pb n="32v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f68.item"/><fw type="head" place="top-right">1669. avril</fw><lb n="1"/><del rend="strikethrough">cette année</del> par sa misericorde cette année tout s'observa selon
+<lb n="2"/>l'usage ordinaire.</s>
+<s xml:id="o.j5.a1669.m04.s048">Nos Messieurs joignirent <del rend="strikethrough">nos</del> leurs voix
+<lb n="3"/>aux nostres comme ils estoient demeurez en silence avec nous</s>
+<s xml:id="o.j5.a1669.m04.s049"><lb n="4"/>Et ce fut eux qui porterent ce jour cy et le lendemain Vendredy
+<lb n="5"/>le daix du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement que nous avions veu trois années de
+<lb n="6"/>suitte estre porté par les Gardes du Roy</s></p>
+<p><s xml:id="o.j5.a1669.m04.s050"><lb n="7"/>Le Samedy <choice><abbr>S.t</abbr><expan>Saint</expan></choice> 20.e A l'heure de la lecture de Complies
+<lb n="8"/><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Arnauld et de Sacy arriverent icy ensemble avec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<lb n="9"/>Lancelot et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Fontaine</s></p>
+<p><s xml:id="o.j5.a1669.m04.s051"><lb n="10"/>Le Dimanche 21. Jour de Pasques <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire revint de grand
+<lb n="11"/>matin de Paris afin d'estre a la Messe ceans.</s>
+<s xml:id="o.j5.a1669.m04.s052">Il ne sçavoit point
+<lb n="12"/>d'autre nouvelle sinon que l'on disoit que le Roy vouloit laisser chaque
+<lb n="13"/>maison a celles qui y estoient sans les estimer et donner les deux tiers
+<lb n="14"/>du bien ceans.</s></p>
+<p><s xml:id="o.j5.a1669.m04.s053"><lb n="15"/>Il s'agissoit aussy d'une proposition sur laquelle on delibéroit qui estoit
+<lb n="16"/>si on laisseroit faire le partage du bien par l'arrest, ou si l'on demande<lb n="17" break="no"/>roit des Commissaires pour faire l'estimation.</s>
+<s xml:id="o.j5.a1669.m04.s054">La conclusion fut que
+<lb n="18"/>l'on laisseroit agir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Pussor et que l'on se remettroit a luy de
+<lb n="19"/>toute l'affaire</s></p>
+<p><s xml:id="o.j5.a1669.m04.s055"><lb n="20"/>Le Lundy 22.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire retourna avant le jour, Et estant
+<lb n="21"/>arrivé de bonne heure chez <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Pussor il y trouva <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Paris
+<lb n="22"/>&amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Chamillard, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archevesque</expan></choice> rougit lors qu'il le vit entrer.</s>
+<s xml:id="o.j5.a1669.m04.s056"><lb n="23"/>Comme <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire estoit mandé pour s'expliquer sur la difference
+<lb n="24"/>du Memoire qu'il avoit donné avec celuy de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Chamillard <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<lb n="25"/>Pussor qui ne pouvoit traitter cela a l'heure a cause que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<lb n="26"/>l'<choice><abbr>Arch.</abbr><expan>Archevesque</expan></choice> estoit present <del rend="strikethrough">il</del> remit au lendemain qu'il voulut qu'ils se
+<lb n="27"/>trouvassent ensemble chez luy des le matin.</s>
+<s xml:id="o.j5.a1669.m04.s057">Ce qu'ils firent, Mais
+<lb n="28"/>ils ne purent s'accorder De sorte que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Pussor leur dit que
+<lb n="29"/>puisqu'il ne pouvoit s'eclaircir par eux il feroit son rapport
+<pb n="33r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f69.item"/><fw type="folio" place="top-right">33</fw><fw type="head" place="top-right">1669 avril</fw><lb n="1"/>au Roy</s>
+<s xml:id="o.j5.a1669.m04.s058">En suitte <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire monstra deux Extraits d'Arrests
+<lb n="2"/>qu'il avoit eus a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Pussor qui en reconnut un pour luy avoir esté
+<lb n="3"/>envoyé par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archevesque</expan></choice> et tous deux faux et mechans</s></p>
+<p><s xml:id="o.j5.a1669.m04.s059"><lb n="4"/>Le Mardy de Pasques 23.e du Mois La Procession de Magny vint
+<lb n="5"/>ceans et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé chanta la grande Messe selon la coustume</s></p>
+<p><s xml:id="o.j5.a1669.m04.s060"><lb n="6"/>Le Mecredy de Pasques 24.e On recommenca a jeusner pour le
+<lb n="7"/>Jubilé ayant appris qu'il falloit jeusner la mesme semaine que l'on
+<lb n="8"/>faisoit les stations et qu'il ne suffisoit pas de l'avoir fait la precedente
+<lb n="9"/>comme nous l'avions crû.</s>
+<s xml:id="o.j5.a1669.m04.s061">Les Stations se firent aussy le mesme
+<lb n="10"/>jour en la mesme maniere que l'on les avoit faittes a Noel.</s>
+<s xml:id="o.j5.a1669.m04.s062">La premiere
+<lb n="11"/>se fit dans le Choeur.</s>
+<s xml:id="o.j5.a1669.m04.s063">La seconde devant l'autel des Reliques Et la 3.e
+<lb n="12"/>au petit Choeur d'enhaut devant l'Autel de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Laurens.</s></p>
+<p><s xml:id="o.j5.a1669.m04.s064"><lb n="13"/>Ce mesme Jour Mecredy 24.e Nous signasmes entre nous un Acte
+<lb n="14"/>d'opposition contre la pretendue division et separation qu'on vouloi<supplied reason="reliure">t</supplied>
+<lb n="15"/>faire de nostre maison &amp; Monasteres de Paris et des Champs,
+<lb n="16"/>partage de bien &amp;c.</s></p>
+<p><s xml:id="o.j5.a1669.m04.s065"><lb n="17"/>Le Jeudy de Pasques 25.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire revenant de Paris rapporta
+<lb n="18"/>ce que nous avons deja dit qui s'estoit passé chez <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Pussor le
+<lb n="19"/>22. &amp; 23.e du Mois et temoigna en mesme temps qu'il croyoit
+<lb n="20"/>nos affaires aller tres mal mesme pour la triennalité dont on ne
+<lb n="21"/>disoit rien dans tous ces projets d'Arrests, Mais on y donnoit a la
+<lb n="22"/>maison de Paris onze mille livres du plus beau bien de la maison
+<lb n="23"/>et mesme la ferme de Troux.</s>
+<s xml:id="o.j5.a1669.m04.s066"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archevesque</expan></choice> qui avoit eu part
+<lb n="24"/>a ces projets s'estoit retiré en suitte a Romaine.</s></p>
+<p><s xml:id="o.j5.a1669.m04.s067"><lb n="25"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Pussor assura pourtant <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire dans ce voyage la
+<lb n="26"/>mesme qu'il n'y avoit encore rien de conclu qu'il n'avoit point
+<lb n="27"/>fait son rapport au Roy et que l'Arrest n'estoit point encore don<supplied reason="reliure">né</supplied>.</s></p>
+<p><s xml:id="o.j5.a1669.m04.s068"><lb n="28"/>Le Vendredy 26.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire repartit pour Paris.</s></p>
+<p><s xml:id="o.j5.a1669.m04.s069"><lb n="29"/>Ce mesme Jour nous fismes le Jeusne &amp; les stations comme le
+<pb n="33v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f70.item"/><fw type="head" place="top-right">1669 avril</fw><lb n="1"/>Mecredy precedent.</s></p>
+<p><s xml:id="o.j5.a1669.m04.s070"><lb n="2"/>Le Samedy 27.e tout de mesmes</s></p>
+<p><s xml:id="o.j5.a1669.m04.s071"><lb n="3"/>Ce mesme Jour 27. <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire écrivit par une lettre dattée
+<lb n="4"/>du mesme Jour qu'il n'y avoit encore rien de reglé pour nos affaires</s>
+<s xml:id="o.j5.a1669.m04.s072"><lb n="5"/>Qu'il avoit entretenu la veille <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Pussor tres longtemps sur les
+<lb n="6"/>pretensions de Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Dorothée sur toute l'Abbaye, lequel l'avoit
+<lb n="7"/>écouté avec application et estoit entré dans toutes les propositions
+<lb n="8"/>qu'il luy avoit faittes pour y mettre des bornes et pour assurer a
+<lb n="9"/>perpetuité la triennalité et le reste du bien que l'on nous laissoit</s>
+<s xml:id="o.j5.a1669.m04.s073"><lb n="10"/>Qu'il luy avoit aussi promis de garder la justice en cette partition
+<lb n="11"/>autant qu'il dependroit de luy, c'est a dire sans sortir d'un pas des
+<lb n="12"/>ordres que le Roy <add place="above">luy</add> prescriroit (ce sont ces termes) et que sa Majesté
+<lb n="13"/>le pressoit de finir cette affaire a quoy il travailloit sans cesse.</s></p>
+<p><s xml:id="o.j5.a1669.m04.s074"><lb n="14"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <choice><abbr>Hil.</abbr><expan>Hilaire</expan></choice> ajoustoit que M. de Meaux estoit arrivé la veille bien tard
+<lb n="15"/>et que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Pussor &amp; luy devoient l'aller trouver ce jour la.</s>
+<s xml:id="o.j5.a1669.m04.s075"><lb n="16"/>Que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> des Touches avoit envoyé en forme la decharge qu'il <unclear>fai<supplied reason="reliure">t</supplied></unclear>
+<lb n="17"/>a la Maison de prendre des filles pour la fondation, que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Pussor
+<lb n="18"/>l'avoit veue qui la trouvoit bien et qu'ainsy Montigny entreroit
+<lb n="19"/>dans la masse avec les autres biens de l'Abbaye</s>
+<s xml:id="o.j5.a1669.m04.s076"><lb n="20"/>Que Madame de Longueville avoit écrit a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Pussor en <choice><abbr>n.re</abbr><expan>nostre</expan></choice>
+<lb n="21"/>faveur de la maniere la plus obligeante</s></p>
+<p><s xml:id="o.j5.a1669.m04.s077"><lb n="22"/>Le Lundy 29.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire manda par une autre lettre
+<lb n="23"/>dattée aussy du jour qu'il envoyoit, que l'on avoit le matin
+<lb n="24"/>fait rapport au Roy de l'estat de nos affaires, et que la resolution
+<lb n="25"/>que l'on prenoit estoit, 1. De laisser a Paris toutes les Maisons
+<lb n="26"/>adjacentes de Port Royal par preciput sans qu'il en revint
+<lb n="27"/>rien a nostre profit</s>
+<s xml:id="o.j5.a1669.m04.s078">2. Que toutes les Reliques et ornemens
+<lb n="28"/>d'Eglise qui sont a Paris y demeureroient et que ceux que nous
+<lb n="29"/>pouvons avoir nous demeureroient aussy</s>
+<s xml:id="o.j5.a1669.m04.s079">3. Que l'on
+<pb n="34r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f71.item"/><fw type="folio" place="top-right">34</fw><fw type="head" place="top-right">1669. avril</fw><lb n="1"/>refusoit de nous donner les 40000. sur <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Guenegauld pour
+<lb n="2"/>faire les reparations de cette Maison.</s>
+<s xml:id="o.j5.a1669.m04.s080">4. Que les Religieuses de Paris
+<lb n="3"/>auroient les tiers des fonds de terre, Qu'elles demandoient Changarnier
+<lb n="4"/>et Troux dans un dernier projet qu'elles avoient fait au moins a ce
+<lb n="5"/>que luy avoit dit <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Pusor, Mais qu'il esperoit qu'elles n'auroient ny
+<lb n="6"/>l'un ny l'autre, qu'il estoit seulement en peine ou on pourroit trouver des
+<lb n="7"/>fonds de terre pour faire les tiers des fonds qu'il leur falloit.</s>
+<s xml:id="o.j5.a1669.m04.s081">5. Que les
+<lb n="8"/>pensions des <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> les suivroient au lieu ou elles seroient.</s>
+<s xml:id="o.j5.a1669.m04.s082">6. Qu'il esperoit
+<lb n="9"/>que la rente de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bignon demeureroit ceans durant la vie de
+<lb n="10"/>Ma Soeur Briquet comme une pension</s>
+<s xml:id="o.j5.a1669.m04.s083">7. Que les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> de Paris porte<lb n="11" break="no"/>roient leur part des charges que la maison doit tant des viageres que
+<lb n="12"/>des perpetuelles.</s>
+<s xml:id="o.j5.a1669.m04.s084">8. Que le depost qui estoit chez <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Gallois seroit
+<lb n="13"/>partagé que les deux tiers nous appartiendroient et l'autre a Paris.</s>
+<s xml:id="o.j5.a1669.m04.s085"><lb n="14"/>9. Que le Roy consentoit que l'on assurast la triennalité dans cette
+<lb n="15"/>Maison des Champs, Et qu'il avoit dit a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Pussor touchant l'Institut
+<lb n="16"/>du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement que puisqu'il estoit estably dans les deux Maisons il
+<lb n="17"/>seroit bon qu'il y demeurast.</s>
+<s xml:id="o.j5.a1669.m04.s086">Et que tout ce qu'il mandoit (luy Sieur
+<lb n="18"/>Hilaire) estoit ce que sa Majesté elle mesme avoit dit a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Pussor
+<lb n="19"/>a qui elle avoit donné ordre de dresser l'arrest conformement a
+<lb n="20"/>tout ce qui est icy marqué et de le porter aussy tost a <choice><abbr>S.</abbr><expan>Saint</expan></choice> Germain
+<lb n="21"/>auparavant que de le mettre au greffe.</s></p>
+<p><s xml:id="o.j5.a1669.m04.s087"><lb n="22"/>Ce mesme Jour Lundy 29.e entre trois et quatre heures apres Midy
+<lb n="23"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Saugey et <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> des Cassiers amenerent ceans nos trois Soeurs
+<lb n="24"/>de Paris sçavoir Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Madeleine Melthide, Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marguerite
+<lb n="25"/>Euphrosine &amp; Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marie Aimée</s>
+<s xml:id="o.j5.a1669.m04.s088">Elles avoient enfin obtenu de
+<lb n="26"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archevesque</expan></choice> leur obedience qu'elles luy demandoient depuis longtemps
+<lb n="27"/>ne pouvant plus souffrir la conduite de Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Dorothée &amp; de se
+<lb n="28"/>voir desunies &amp; separées de la Communauté.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1669.m04">
+<pb n="30r"/>
+<head><s xml:id="m.j5.a1669.m04.s001" corresp="#o.j5.a1669.m04.s001">Avril.</s></head>
+<p><s xml:id="m.j5.a1669.m04.s002" corresp="#o.j5.a1669.m04.s002">Le lundi premier, Monsieur Hilaire apprit en arrivant à Paris que les juges s'étaient assemblés, mais qu'ils n'avaient pas dit un mot de l'affaire et n'avaient pas même pris jour pour en traiter.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s003" corresp="#o.j5.a1669.m04.s003">Le mardi deux, nos amis envoyèrent un projet de procuration, qu'ils jugeaient bon pour faire opposition à Rome et partout ailleurs à tout ce qui pourrait arriver par la suite.</s>
+<s xml:id="m.j5.a1669.m04.s004" corresp="#o.j5.a1669.m04.s004">Monsieur Hilaire, qui ne craignait rien, quoiqu'il y en eût assez de sujet, se chargeait d'être notre procureur et de faire nos oppositions.</s>
+<s xml:id="m.j5.a1669.m04.s005" corresp="#o.j5.a1669.m04.s005">Mais, parce qu'il se trouva quelques difficultés dans cet acte, on se crut obligées de le renvoyer pour y faire des changements.</s>
+<s xml:id="m.j5.a1669.m04.s006" corresp="#o.j5.a1669.m04.s006">Ce qui avait donné lieu à cette pensée de s'adresser à Rome était un avis que l'on avait eu que ma sœur Dorothée était résolue à permuter son titre d'abbesse et à se pourvoir d'un autre bénéfice, nous laissant ainsi dans la nécessité d'avoir un procès avec celle avec qui elle aurait traité ; à quoi, comme il est porté dans ledit acte, on nous conseillait de nous pourvoir par opposition à l'expédition de toutes les bulles qui pourraient être demandées en cour de Rome, soit pour cette permutation de ma sœur Dorothée, soit autrement, comme aussi à toute innovation que l'on pourrait faire dans notre communauté, soit en divisant les deux maisons, soit en partageant les biens, soit en prétendant ériger un nouveau titre dans l'une ou l'autre des deux maisons, car l'on commençait à parler de cela.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s007" corresp="#o.j5.a1669.m04.s007">Le mercredi trois, Monsieur Hilaire partit de grand matin pour reporter à Paris ce projet de procuration ; il emmena avec lui un garçon qui devait la rapporter le jour même en état d'être signée.</s>
+<pb n="30v"/><s xml:id="m.j5.a1669.m04.s008" corresp="#o.j5.a1669.m04.s008">En effet, il le renvoya le soir assez tard, et fit savoir en même temps que les commissaires devaient s'assembler ce jour-là à trois heures, mais seulement pour nous condamner, le roi ayant ordonné la veille à Monsieur le chancelier de fermer la bouche à tous ceux qui voudraient entrer dans la connaissance du fond de l'affaire, et que, pour cela, il dirait d'emblée aux juges qu'ils n'étaient assemblés que pour délibérer de la forme et non du fond.</s>
+<s xml:id="m.j5.a1669.m04.s009" corresp="#o.j5.a1669.m04.s009">Que Sa Majesté avait aussi déclaré tout de nouveau audit sieur chancelier qu'il voulait laisser la triennalité aux Champs et que Paris fût une abbaye à sa nomination.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s010" corresp="#o.j5.a1669.m04.s010">À la fin de la lettre, Monsieur Hilaire ajoutait que Monsieur l'archevêque avait fait savoir à Monsieur le Prince, en partant pour Romaine [lecture incertaine], que si l'on voulait laisser la maison des Champs à ma sœur Dorothée avec dix mille livres de rente, il ne s'y opposerait pas.</s>
+<s xml:id="m.j5.a1669.m04.s011" corresp="#o.j5.a1669.m04.s011">Ce qu'il disait selon toute apparence pour contenter Madame de Longueville, à la suite de ce que Monsieur le Prince lui avait témoigné du dessein qu'elle avait de se retirer à Port-Royal de Paris si les choses se rétablissaient.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s012" corresp="#o.j5.a1669.m04.s012">Le jeudi quatre, on assembla la communauté dès cinq heures et demie pour la procuration dont nous venons de parler, qui fut signée ensuite et renvoyée en diligence vers dix heures par le même garçon qui l'avait rapportée la veille, car on la pressait, parce qu'il fallait en expédier deux copies ce jour-là.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s013" corresp="#o.j5.a1669.m04.s013">Le soir, Monsieur Hilaire renvoya encore ce même garçon et fit savoir que les commissaires s'étaient assemblés la veille, à l'exception de Monsieur Colbert, qui ne s'était point trouvé au Conseil.</s>
+<s xml:id="m.j5.a1669.m04.s014" corresp="#o.j5.a1669.m04.s014">Que Monsieur Pussort, nonobstant ce qu'avait dit Monsieur le chancelier, n'avait pas laissé de parler en notre faveur, quoique en supposant la volonté du roi.</s>
+<s xml:id="m.j5.a1669.m04.s015" corresp="#o.j5.a1669.m04.s015">Que Messieurs Le Tellier et de Lionne avaient aussi bien fait et tâché d'embarrasser l'affaire et de la faire traîner en longueur.</s>
+<pb n="31r"/><s xml:id="m.j5.a1669.m04.s016" corresp="#o.j5.a1669.m04.s016">Que Monsieur le chancelier opinait à rendre Monsieur de Paris maître de l'affaire, mais que néanmoins il avait conclu qu'il ferait son rapport au roi en présence de Messieurs Pussort et Le Tellier ; que ce dernier surtout était porté à faire retarder l'affaire jusqu'après Pâques.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s017" corresp="#o.j5.a1669.m04.s017">Le samedi six, Monsieur Hilaire revint de Paris ; il avait appris des nouvelles plus précises du Conseil, où les juges s'étaient trouvés d'opinions différentes touchant la séparation des biens, les uns, comme Monsieur de Villeroy, ne voulant nous donner dans le partage que la moitié des biens, et les autres prétendant que nous devions au moins en avoir les deux tiers, puisque nous étions le plus grand nombre.</s>
+<s xml:id="m.j5.a1669.m04.s018" corresp="#o.j5.a1669.m04.s018">On avait encore proposé d'autres choses dans ce Conseil, comme de transférer entièrement la fondation et les titres à la maison de Paris, de faire l'érection d'un nouveau titre pour ce monastère des Champs, de nommer des commissaires pour examiner les biens, et d'obtenir un arrêt pour s'informer de celles qui voudraient passer d'une maison à l'autre.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s019" corresp="#o.j5.a1669.m04.s019">Le lundi huit, Mademoiselle de Vertus arriva ici et amena avec elle la petite Olympe Le Maistre.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s020" corresp="#o.j5.a1669.m04.s020">Le mardi neuf, Monsieur Hilaire retourna à Paris.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s021" corresp="#o.j5.a1669.m04.s021">[Note marginale :] Première messe de requiem chantée depuis le rétablissement pour nos cinq sœurs mortes durant la persécution.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s022" corresp="#o.j5.a1669.m04.s022">Le mercredi dix, après tierce, nous chantâmes une grand-messe de requiem, qui fut solennelle, avec diacre et sous-diacre, pour nos cinq sœurs mortes durant la persécution sans sacrements et privées après leur mort de ce saint sacrifice par la dureté de Monsieur de Paris et de ceux qu'il avait établis ici de sa part.</s>
+<s xml:id="m.j5.a1669.m04.s023" corresp="#o.j5.a1669.m04.s023">C'est la première messe des morts que l'on ait chantée dans notre église depuis le rétablissement.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s024" corresp="#o.j5.a1669.m04.s024">Le jeudi onze, Monsieur Hilaire arriva de Paris, où il ne s'était encore rien fait pour nos affaires.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s025" corresp="#o.j5.a1669.m04.s025">Le vendredi douze, jour de la Compassion de la Vierge, Monsieur le curé de Saint-Jean-des-Trous nous prêcha à l'évangile de la messe.</s></p>
+<p><pb n="31v"/><s xml:id="m.j5.a1669.m04.s026" corresp="#o.j5.a1669.m04.s026">Le samedi treize, Monsieur de Boisbuisson apprit en arrivant de Paris, à une heure de l'après-midi, que Monsieur Hillerin était à l'extrémité et que l'on faisait venir en diligence Messieurs de Sainte-Marthe et Hilaire pour l'assister.</s>
+<s xml:id="m.j5.a1669.m04.s027" corresp="#o.j5.a1669.m04.s027">Ils partirent à l'instant l'un et l'autre et, bien qu'ils n'eussent été que deux heures en chemin, ils trouvèrent le malade déjà sans connaissance, laquelle ne lui revint point du tout, bien qu'il ne laissât pas de durer jusqu'à deux heures après minuit.</s>
+<s xml:id="m.j5.a1669.m04.s028" corresp="#o.j5.a1669.m04.s028">Il n'était malade que depuis le jeudi à midi.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s029" corresp="#o.j5.a1669.m04.s029">[Note marginale :] C'était Monsieur Hilaire qui en avait chargé Monsieur Collé : Monsieur l'archevêque s'étant adressé à lui pour nous l'envoyer, lui avait demandé, lorsqu'il était allé le voir, si nous l'avions ; et, lui ayant répondu que non et qu'il n'était pas encore signifié à la campagne, Monsieur l'archevêque lui dit qu'il ne voulait pas laisser de nous l'envoyer.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s030" corresp="#o.j5.a1669.m04.s030">Le mardi saint seize, Monsieur Collé, qui était parti de grand matin pour assister à l'enterrement de Monsieur Hillerin, qui se faisait ce jour-là et auquel il avait été prié, revint le soir et apporta en même temps la bulle et le mandement pour le jubilé que Monsieur de Paris nous donnait, quoiqu'il ne fût pas encore signifié à la campagne et qu'il n'eût commencé à Paris que le dimanche précédent.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s031" corresp="#o.j5.a1669.m04.s031">Ce même soir, encore plus tard, Monsieur Hilaire revint aussi de Paris ; il ne put parler à personne parce que l'on était retiré.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s032" corresp="#o.j5.a1669.m04.s032">Le mercredi dix-sept, à l'heure de matines, il fit dire à nos mères qu'il avait à leur parler, étant obligé de s'en retourner le matin même.</s>
+<s xml:id="m.j5.a1669.m04.s033" corresp="#o.j5.a1669.m04.s033">Elles allèrent donc le trouver au parloir à quatre heures.</s>
+<s xml:id="m.j5.a1669.m04.s034" corresp="#o.j5.a1669.m04.s034">Il leur dit qu'il n'était venu que pour chercher des papiers dont il avait absolument besoin pour le partage des biens, auquel Monsieur Pussort lui avait dit que le roi voulait que l'on travaillât sans relâche, et que l'on pressât cette affaire.</s>
+<s xml:id="m.j5.a1669.m04.s035" corresp="#o.j5.a1669.m04.s035">Que là-dessus, lui, le sieur Hilaire, avait tâché d'obtenir de Monsieur Pussort qu'il temporisât encore, mais qu'il lui avait répondu qu'il ne le pouvait, parce que le roi le pressait, et que c'était à lui de voir ce qu'il voulait faire, car s'il trouvait de la difficulté à les apporter, ils termineraient bien l'affaire sans cela.</s>
+<pb n="32r"/><s xml:id="m.j5.a1669.m04.s036" corresp="#o.j5.a1669.m04.s036">Ce qui avait fait juger qu'il ne fallait point perdre de temps pour le satisfaire, mais seulement tâcher d'obtenir de lui que les choses se réglassent le plus possible à notre avantage.</s>
+<s xml:id="m.j5.a1669.m04.s037" corresp="#o.j5.a1669.m04.s037">Il partit donc dès le matin avec ces papiers, et à son arrivée à Paris Monsieur Pussort lui donna une longue audience, dans laquelle il contredit un mémoire qu'avait donné Monsieur Chamillard, etc.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s038" corresp="#o.j5.a1669.m04.s038">[Note marginale :] Dans ce même temps, Monsieur l'archevêque témoigna à Monsieur Hilaire et à Monsieur Bignon qu'il n'avait nulle part à ce qui se faisait, mais que les parents auraient dû s'en saisir et s'y opposer.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s039" corresp="#o.j5.a1669.m04.s039">Ce même jour, mercredi saint, les sœurs furent averties que Monsieur l'archevêque nous donnait le jubilé.</s>
+<s xml:id="m.j5.a1669.m04.s040" corresp="#o.j5.a1669.m04.s040">On lut au chapitre la bulle et le mandement, et l'on en fit l'ouverture après tierce ; on chanta pour cela le Veni Creator, puis la messe du Saint-Esprit ; les stations furent remises à la semaine de Pâques, parce que l'on devait être tout occupé ces jours-là par l'office ; et pour le jeûne, on crut pouvoir le faire le mercredi, le vendredi et le samedi de celle-ci.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s041" corresp="#o.j5.a1669.m04.s041">L'après-midi, le père Bouchard arriva céans, et avec lui maître Nicolas, le menuisier, qui revenait y demeurer et qu'on lui donna pour l'accompagner, ayant besoin de quelqu'un.</s>
+<s xml:id="m.j5.a1669.m04.s042" corresp="#o.j5.a1669.m04.s042">Ce père venait confesser pour le jubilé.</s>
+<s xml:id="m.j5.a1669.m04.s043" corresp="#o.j5.a1669.m04.s043">Nos amis avaient été d'avis qu'on le demandât encore et que l'on ne parlât point d'eux.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s044" corresp="#o.j5.a1669.m04.s044">Le jeudi saint dix-huit, il s'en retourna avec Monsieur Collé à une heure de l'après-midi.</s>
+<s xml:id="m.j5.a1669.m04.s045" corresp="#o.j5.a1669.m04.s045">Il assista à tout l'office du matin en surplis seulement, n'ayant voulu servir que comme acolyte ; ce fut un ecclésiastique nommé Monsieur Le Fèvre, qui demeurait depuis quelque temps à Magny, qui officia, et Monsieur de Boisbuisson fut diacre.</s>
+<s xml:id="m.j5.a1669.m04.s046" corresp="#o.j5.a1669.m04.s046">Tout l'office se fit avec chant et grande solennité, et non pas comme les années précédentes, où l'on peut dire que nos cérémonies étaient devenues un spectacle de douleur et digne de larmes, quand on considérait qui étaient les personnes que nous voyions à la place de ceux qui avaient officié autrefois dans notre église.</s>
+<pb n="32v"/><s xml:id="m.j5.a1669.m04.s047" corresp="#o.j5.a1669.m04.s047">Mais je ne prétends pas m'arrêter aux réflexions que l'on pourrait faire là-dessus : il suffit de marquer que, Dieu nous en ayant délivrées par sa miséricorde, cette année tout s'observa selon l'usage ordinaire.</s>
+<s xml:id="m.j5.a1669.m04.s048" corresp="#o.j5.a1669.m04.s048">Nos messieurs joignirent leurs voix aux nôtres, comme ils étaient demeurés en silence avec nous.</s>
+<s xml:id="m.j5.a1669.m04.s049" corresp="#o.j5.a1669.m04.s049">Et ce furent eux qui portèrent ce jour-ci et le lendemain vendredi le dais du Saint-Sacrement, que nous avions vu trois années de suite porté par les gardes du roi.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s050" corresp="#o.j5.a1669.m04.s050">Le samedi saint vingt, à l'heure de la lecture de complies, Messieurs Arnauld et de Sacy arrivèrent ici ensemble avec Monsieur Lancelot et Monsieur Fontaine.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s051" corresp="#o.j5.a1669.m04.s051">Le dimanche vingt et un, jour de Pâques, Monsieur Hilaire revint de grand matin de Paris afin d'être à la messe céans.</s>
+<s xml:id="m.j5.a1669.m04.s052" corresp="#o.j5.a1669.m04.s052">Il ne savait point d'autre nouvelle, sinon que l'on disait que le roi voulait laisser chaque maison à celles qui y étaient, sans les estimer, et donner les deux tiers des biens à celle-ci.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s053" corresp="#o.j5.a1669.m04.s053">Il s'agissait aussi d'une proposition sur laquelle on délibérait : si l'on laisserait faire le partage des biens par l'arrêt, ou si l'on demanderait des commissaires pour en faire l'estimation.</s>
+<s xml:id="m.j5.a1669.m04.s054" corresp="#o.j5.a1669.m04.s054">La conclusion fut que l'on laisserait agir Monsieur Pussort et que l'on s'en remettrait à lui de toute l'affaire.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s055" corresp="#o.j5.a1669.m04.s055">Le lundi vingt-deux, Monsieur Hilaire repartit avant le jour ; étant arrivé de bonne heure chez Monsieur Pussort, il y trouva Monsieur de Paris et Monsieur Chamillard ; Monsieur l'archevêque rougit quand il le vit entrer.</s>
+<s xml:id="m.j5.a1669.m04.s056" corresp="#o.j5.a1669.m04.s056">Comme Monsieur Hilaire était appelé pour s'expliquer sur la différence entre le mémoire qu'il avait donné et celui de Monsieur Chamillard, Monsieur Pussort, qui ne pouvait traiter cela sur l'heure parce que Monsieur l'archevêque était présent, remit l'affaire au lendemain, voulant qu'ils se trouvassent ensemble chez lui dès le matin.</s>
+<pb n="33r"/><s xml:id="m.j5.a1669.m04.s057" corresp="#o.j5.a1669.m04.s057">Ce qu'ils firent, mais ils ne purent s'accorder, de sorte que Monsieur Pussort leur dit que, puisqu'il ne pouvait s'éclaircir par eux, il ferait son rapport au roi.</s>
+<s xml:id="m.j5.a1669.m04.s058" corresp="#o.j5.a1669.m04.s058">Ensuite Monsieur Hilaire montra à Monsieur Pussort deux extraits d'arrêts qu'il avait eus, dont celui-ci reconnut l'un pour lui avoir été envoyé par Monsieur l'archevêque, et tous deux faux et méchants.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s059" corresp="#o.j5.a1669.m04.s059">Le mardi de Pâques, vingt-trois du mois, la procession de Magny vint céans, et Monsieur le curé chanta la grand-messe selon la coutume.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s060" corresp="#o.j5.a1669.m04.s060">Le mercredi de Pâques vingt-quatre, on recommença à jeûner pour le jubilé, ayant appris qu'il fallait jeûner la même semaine où l'on faisait les stations, et qu'il ne suffisait pas de l'avoir fait la précédente, comme nous l'avions cru.</s>
+<s xml:id="m.j5.a1669.m04.s061" corresp="#o.j5.a1669.m04.s061">Les stations se firent aussi le même jour, de la même manière qu'on les avait faites à Noël.</s>
+<s xml:id="m.j5.a1669.m04.s062" corresp="#o.j5.a1669.m04.s062">La première se fit dans le chœur.</s>
+<s xml:id="m.j5.a1669.m04.s063" corresp="#o.j5.a1669.m04.s063">La seconde devant l'autel des reliques, et la troisième au petit chœur d'en haut, devant l'autel de Saint-Laurent.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s064" corresp="#o.j5.a1669.m04.s064">Ce même jour, mercredi vingt-quatre, nous signâmes entre nous un acte d'opposition contre la prétendue division et séparation que l'on voulait faire de notre maison et monastères de Paris et des Champs, partage des biens, etc.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s065" corresp="#o.j5.a1669.m04.s065">Le jeudi de Pâques vingt-cinq, Monsieur Hilaire, revenant de Paris, rapporta ce que nous avons déjà dit qui s'était passé chez Monsieur Pussort les vingt-deux et vingt-trois du mois, et témoigna en même temps qu'il croyait que nos affaires allaient très mal, même pour la triennalité, dont on ne disait rien dans tous ces projets d'arrêts ; mais on y donnait à la maison de Paris onze mille livres du plus beau bien de la maison, et même la ferme de Troux.</s>
+<s xml:id="m.j5.a1669.m04.s066" corresp="#o.j5.a1669.m04.s066">Monsieur l'archevêque, qui avait eu part à ces projets, s'était retiré ensuite à Romaine [lecture incertaine].</s></p>
+<p><s xml:id="m.j5.a1669.m04.s067" corresp="#o.j5.a1669.m04.s067">Monsieur Pussort assura pourtant Monsieur Hilaire, dans ce voyage-là même, qu'il n'y avait encore rien de conclu, qu'il n'avait point fait son rapport au roi et que l'arrêt n'était point encore donné.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s068" corresp="#o.j5.a1669.m04.s068">Le vendredi vingt-six, Monsieur Hilaire repartit pour Paris.</s></p>
+<p><pb n="33v"/><s xml:id="m.j5.a1669.m04.s069" corresp="#o.j5.a1669.m04.s069">Ce même jour, nous fîmes le jeûne et les stations comme le mercredi précédent.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s070" corresp="#o.j5.a1669.m04.s070">Le samedi vingt-sept, de même.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s071" corresp="#o.j5.a1669.m04.s071">Ce même jour vingt-sept, Monsieur Hilaire écrivit, par une lettre datée du même jour, qu'il n'y avait encore rien de réglé pour nos affaires.</s>
+<s xml:id="m.j5.a1669.m04.s072" corresp="#o.j5.a1669.m04.s072">Qu'il avait entretenu la veille Monsieur Pussort très longtemps des prétentions de ma sœur Dorothée sur toute l'abbaye, et que celui-ci l'avait écouté avec attention et était entré dans toutes les propositions qu'il lui avait faites pour y mettre des bornes et pour assurer à perpétuité la triennalité et le reste des biens que l'on nous laissait.</s>
+<s xml:id="m.j5.a1669.m04.s073" corresp="#o.j5.a1669.m04.s073">Qu'il lui avait aussi promis de garder la justice dans ce partage autant qu'il dépendrait de lui, c'est-à-dire sans s'écarter d'un pas des ordres que le roi lui prescrirait (ce sont ses termes), et que Sa Majesté le pressait de finir cette affaire, à quoi il travaillait sans cesse.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s074" corresp="#o.j5.a1669.m04.s074">Monsieur Hilaire ajoutait que Monsieur de Meaux était arrivé la veille bien tard, et que Monsieur Pussort et lui devaient aller le trouver ce jour-là.</s>
+<s xml:id="m.j5.a1669.m04.s075" corresp="#o.j5.a1669.m04.s075">Que Monsieur des Touches avait envoyé en forme la décharge qu'il fait [lecture incertaine] à la maison de prendre des filles pour la fondation, que Monsieur Pussort l'avait vue et la trouvait bonne, et qu'ainsi Montigny entrerait dans la masse avec les autres biens de l'abbaye.</s>
+<s xml:id="m.j5.a1669.m04.s076" corresp="#o.j5.a1669.m04.s076">Que Madame de Longueville avait écrit à Monsieur Pussort en notre faveur de la manière la plus obligeante.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s077" corresp="#o.j5.a1669.m04.s077">Le lundi vingt-neuf, Monsieur Hilaire fit savoir par une autre lettre, datée elle aussi du jour où il l'envoyait, que l'on avait le matin fait rapport au roi de l'état de nos affaires, et que la résolution que l'on prenait était : 1. de laisser à Paris par préciput toutes les maisons adjacentes de Port-Royal, sans qu'il en revînt rien à notre profit ;</s>
+<s xml:id="m.j5.a1669.m04.s078" corresp="#o.j5.a1669.m04.s078">2. que toutes les reliques et ornements d'église qui sont à Paris y demeureraient, et que ceux que nous pouvons avoir nous demeureraient aussi ;</s>
+<pb n="34r"/><s xml:id="m.j5.a1669.m04.s079" corresp="#o.j5.a1669.m04.s079">3. que l'on refusait de nous donner les quarante mille livres sur Monsieur de Guénégaud pour faire les réparations de cette maison.</s>
+<s xml:id="m.j5.a1669.m04.s080" corresp="#o.j5.a1669.m04.s080">4. Que les religieuses de Paris auraient le tiers des fonds de terre ; qu'elles demandaient Changarnier et Troux dans un dernier projet qu'elles avaient fait, du moins à ce que lui avait dit Monsieur Pussort, mais qu'il espérait qu'elles n'auraient ni l'un ni l'autre, et qu'il était seulement en peine de savoir où l'on pourrait trouver des fonds de terre pour faire le tiers des fonds qu'il leur fallait.</s>
+<s xml:id="m.j5.a1669.m04.s081" corresp="#o.j5.a1669.m04.s081">5. Que les pensions des religieuses les suivraient au lieu où elles seraient.</s>
+<s xml:id="m.j5.a1669.m04.s082" corresp="#o.j5.a1669.m04.s082">6. Qu'il espérait que la rente de Monsieur Bignon demeurerait céans durant la vie de ma sœur Briquet, comme une pension.</s>
+<s xml:id="m.j5.a1669.m04.s083" corresp="#o.j5.a1669.m04.s083">7. Que les religieuses de Paris porteraient leur part des charges que la maison doit, tant viagères que perpétuelles.</s>
+<s xml:id="m.j5.a1669.m04.s084" corresp="#o.j5.a1669.m04.s084">8. Que le dépôt qui était chez Monsieur Gallois serait partagé : les deux tiers nous appartiendraient et l'autre à Paris.</s>
+<s xml:id="m.j5.a1669.m04.s085" corresp="#o.j5.a1669.m04.s085">9. Que le roi consentait que l'on assurât la triennalité dans cette maison des Champs ; et qu'il avait dit à Monsieur Pussort, touchant l'institut du Saint-Sacrement, que puisqu'il était établi dans les deux maisons, il serait bon qu'il y demeurât.</s>
+<s xml:id="m.j5.a1669.m04.s086" corresp="#o.j5.a1669.m04.s086">Et que tout ce qu'il mandait (lui, le sieur Hilaire) était ce que Sa Majesté elle-même avait dit à Monsieur Pussort, à qui elle avait donné ordre de dresser l'arrêt conformément à tout ce qui est ici marqué, et de le porter aussitôt à Saint-Germain avant de le mettre au greffe.</s></p>
+<p><s xml:id="m.j5.a1669.m04.s087" corresp="#o.j5.a1669.m04.s087">Ce même jour, lundi vingt-neuf, entre trois et quatre heures de l'après-midi, Monsieur du Saugey et Mademoiselle des Cassiers amenèrent céans nos trois sœurs de Paris, à savoir ma sœur Madeleine-Melthide, ma sœur Marguerite-Euphrosine et ma sœur Marie-Aimée.</s>
+<s xml:id="m.j5.a1669.m04.s088" corresp="#o.j5.a1669.m04.s088">Elles avaient enfin obtenu de Monsieur l'archevêque leur obédience, qu'elles lui demandaient depuis longtemps, ne pouvant plus souffrir la conduite de ma sœur Dorothée ni de se voir désunies et séparées de la communauté.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

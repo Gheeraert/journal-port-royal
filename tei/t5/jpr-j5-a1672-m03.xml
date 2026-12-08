@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1672.m03">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : mars 1672 (fol. 130r–130r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1672.m03">
+<pb n="130r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f261.item"/>
+<fw type="head" place="top-right">1672. Mars</fw>
+<fw type="folio" place="top-right">130</fw>
+<head><s xml:id="o.j5.a1672.m03.s001"><lb n="1"/>Mars</s></head>
+<p><s xml:id="o.j5.a1672.m03.s002"><lb n="2"/>Le Jeudy 17. les Enfans qui habitoient depuis l'hivert l'estage d'en haut du nouveau bastiment au dessus le Moulin decendirent a celuy d'en bas ou elles sont a present.</s>
+<s xml:id="o.j5.a1672.m03.s003">Et le londemain Vendredy 18.e l'Infirmerie qui avoit esté jusques la dans les Chambres de la grande Galerie fut transportée a l'estage d'en haut que les Enfans quittoient et ou elles n'avoient esté qu'en attendant et parce que l'on craignoit qu'il fit trop humide en bas pour les y faire loger l'hyver.</s></p>
+<p><s xml:id="o.j5.a1672.m03.s004"><lb n="3"/>Le mesme Jour l'on separa les petites d'avec les grandes que l'on establit dans la galerie neuve en galetas qui est au dessus du costé du Cloistre que l'on appelle l'allée des Morts.</s></p>
+<p><s xml:id="o.j5.a1672.m03.s005"><lb n="4"/>Le Dimanche 20.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois benit leur Chambre</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1672.m03">
+<pb n="130r"/>
+<head><s xml:id="m.j5.a1672.m03.s001" corresp="#o.j5.a1672.m03.s001">Mars</s></head>
+<p><s xml:id="m.j5.a1672.m03.s002" corresp="#o.j5.a1672.m03.s002">Le jeudi 17, les enfants, qui habitaient depuis l'hiver l'étage supérieur du nouveau bâtiment, au-dessus du moulin, descendirent à celui du bas, où elles sont à présent.</s>
+<s xml:id="m.j5.a1672.m03.s003" corresp="#o.j5.a1672.m03.s003">Et le lendemain, vendredi 18, l'infirmerie, qui avait été jusque-là dans les chambres de la grande galerie, fut transportée à l'étage supérieur que quittaient les enfants, qui n'y avaient été qu'en attendant, parce que l'on craignait qu'il ne fît trop humide en bas pour les y loger l'hiver.</s></p>
+<p><s xml:id="m.j5.a1672.m03.s004" corresp="#o.j5.a1672.m03.s004">Le même jour, on sépara les petites des grandes, que l'on établit dans la galerie neuve, en galetas, qui se trouve au-dessus, du côté du cloître que l'on appelle l'allée des morts.</s></p>
+<p><s xml:id="m.j5.a1672.m03.s005" corresp="#o.j5.a1672.m03.s005">Le dimanche 20, M. Bourgeois bénit leur chambre.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

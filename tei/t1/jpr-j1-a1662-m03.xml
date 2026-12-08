@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j1.a1662.m03">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. I : mars–avril 1662 (fol. 68v–70r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17774</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b9063803w</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j1.a1662.m03">
+<pb n="68v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f75.item"/>
+<p><s xml:id="o.j1.a1662.m03.s001"><lb n="1"/>Les graces si particulieres qu'il a plu à Dieu de repandre sur
+<lb n="2"/>cette maison par l'intercession de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Joseph que <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> reverons depuis
+<lb n="3"/><choice><abbr>plus<hi rend="sup">rs</hi></abbr><expan>plusieurs</expan></choice> années <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> un de nos <choice><abbr>S<hi rend="sup">ts</hi></abbr><expan>saints</expan></choice> protecteurs, et en l'<choice><abbr>honn<hi rend="sup">r</hi></abbr><expan>honneur</expan></choice> duquel <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice>
+<lb n="4"/>avons deja fait <choice><abbr>plus<hi rend="sup">rs</hi></abbr><expan>plusieurs</expan></choice> vœux, donnerent le <choice><abbr>mouvem<hi rend="sup">t</hi></abbr><expan>mouvement</expan></choice> à nos meres
+<lb n="5"/>et à toute la <choice><abbr>comm<hi rend="sup">te</hi></abbr><expan>communauté</expan></choice> de le renouveller cette année, et de nous mettre
+<lb n="6"/>de nouveau sous la protection d'un si <choice><abbr>g<hi rend="sup">d</hi></abbr><expan>grand</expan></choice> saint, esperant que comme
+<lb n="7"/>il a nourri et <del rend="strikethrough"><gap reason="illisible"/></del> conservé <choice><abbr>J.C.</abbr><expan>Jesus Christ</expan></choice> même dans son enfance le
+<lb n="8"/>preservant par sa fuite en Egypte de la <choice><abbr>persecu<hi rend="sup">on</hi></abbr><expan>persecution</expan></choice> d'Herode, il
+<lb n="9"/>ne dedaignera pas de proteger et d'interceder auprez du même
+<lb n="10"/>Sauveur pour <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice>, qui nous reconnoissant dans un estat foible
+<lb n="11"/>et impuissant, nous trouvons neanmoins engagées à souffrir
+<lb n="12"/>une grande persecution, sans qu'il <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> soit permis de prendre la
+<lb n="13"/>fuite, et qu'ayant esté la consolation et le soutien de la <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Vierge
+<fw type="catch" place="bottom">dans ses</fw><pb n="69r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f75.item"/><fw type="folio" place="top-right">69.</fw><lb n="1"/>dans ses travaux, il fera sentir les effets de sa bonté à des ames qui sont
+<lb n="2"/>toutes dediées au service de cette reine de misericorde et leur servira
+<lb n="3"/>auprés de Dieu de pere et de puissant deffenseur dans l'abandon<lb n="4" break="no"/>nement où elles se trouvent de tout secours humain.</s>
+<s xml:id="o.j1.a1662.m03.s002">Ce vœu est
+<lb n="5"/>conceu en ces termes.</s></p>
+<p type="piece"><s xml:id="o.j1.a1662.m03.s003"><lb n="6"/>Nous soussignées, <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> estant trouvées du même <choice><abbr>sentim<hi rend="sup">t</hi></abbr><expan>sentiment</expan></choice> avec
+<lb n="7"/>toutes nos Sœurs des 2. maisons, <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> avons resolu de renouveller
+<lb n="8"/>le vœu que <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> avons fait à Dieu depuis plusieurs années en
+<lb n="9"/>l'<choice><abbr>honn<hi rend="sup">r</hi></abbr><expan>honneur</expan></choice> de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Joseph pour les intentions suivantes.</s></p>
+<list>
+<item><s xml:id="o.j1.a1662.m03.s004"><lb n="10"/>Pour rendre de tres humbles actions de graces à Dieu de ce
+<lb n="11"/>qu'estant tombées dans la persecution de laquelle <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> avons esté pre<lb n="12" break="no"/>servées les années precedentes par la protection de Dieu et les pri<lb n="13" break="no"/>eres de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Joseph, ces mêmes prieres <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> nous avons sujet de le croire
+<lb n="14"/><choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> ont obtenu la grace de ne succomber <choice><abbr>p<hi rend="sup">t</hi></abbr><expan>point</expan></choice> à l'affliction, et de de<lb n="15" break="no"/>meurer dans la simplicité de notre voye, sans <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> servir de moy<lb n="16" break="no"/>ens humains <choice><abbr>p<hi rend="sup">r</hi></abbr><expan>pour</expan></choice> nous delivrer.</s></item>
+<item><s xml:id="o.j1.a1662.m03.s005"><lb n="17"/>La <choice><abbr>2<hi rend="sup">de</hi></abbr><expan>seconde</expan></choice> intention sera pour demander à <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Joseph qui a
+<lb n="18"/>esté choisi de Dieu pour estre le protecteur de l'humanité <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>sainte</expan></choice>
+<lb n="19"/>de <choice><abbr>J.C.</abbr><expan>Jesus Christ</expan></choice> qu'il <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> obtienne la grace de conserver et de faire crois<lb n="20" break="no"/>tre dans nos ames, les semences de fidelité et de fermeté que la
+<lb n="21"/>Grace y a jettées, et que l'on veut étouffer par la violence, de
+<lb n="22"/>même que <choice><abbr>J.C.</abbr><expan>Jesus Christ</expan></choice> ayant esté persecuté dez le <choice><abbr>commencem<hi rend="sup">t</hi></abbr><expan>commencement</expan></choice> de
+<lb n="23"/>sa vie, a esté preservé de la mort par les soins de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Joseph.</s></item>
+<item><s xml:id="o.j1.a1662.m03.s006"><lb n="24"/>Pour l'Eglise de Paris qui a esté en quelque maniere sans
+<lb n="25"/>pasteur depuis tant d'années et qui attend de Dieu seul le
+<lb n="26"/>remede de tant de playes qu'elle a receües et pour lesquel<lb n="27" break="no"/>les <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> devrions gemir sans cesse pour attirer sur elle la
+<lb n="28"/>misericorde de Dieu.</s></item>
+<item><s xml:id="o.j1.a1662.m03.s007"><lb n="29"/>Pour six personnes dont l'estat est connu de Dieu, afin
+<lb n="30"/>qu'il leur donne, s'il lui plaist, ce qui leur est necessaire pour
+<lb n="31"/>leur salut, auquel <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> devons prendre un interest particu<lb n="32" break="no"/>lier par reconnoissance de nos <choice><abbr>obliga<hi rend="sup">ons</hi></abbr><expan>obligations</expan></choice> veritables.</s></item>
+</list>
+<p><s xml:id="o.j1.a1662.m03.s008"><lb n="33"/>La priere que <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> ferons pendant l'annuel sera de dire
+<lb n="34"/>tous les jours au Chœur l'antienne <hi rend="underline"><foreign xml:lang="la" rend="underline">Flecte precibus nostris</foreign></hi>
+<lb n="35"/>avec le Verset et les 2. Oraisons accoutumées, et de faire
+<lb n="36"/>tous les mois une procession au jour qui sera le plus propre.</s>
+<s xml:id="o.j1.a1662.m03.s009"><lb n="37"/>Et parce que le culte de Dieu et de ses saints qui sont un
+<pb n="69v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f76.item"/><lb n="1"/>même esprit avec lui ne peut estre enfermé dans les choses exte<lb n="2" break="no"/>rieures, et que sans la pureté de cœur, Dieu n'ecoute point
+<lb n="3"/>les prieres qu'on lui fait, il faut lui demander sa grace <choice><abbr>p<hi rend="sup">r</hi></abbr><expan>pour</expan></choice>
+<lb n="4"/>entreprendre de se corriger de toutes les fautes dans les<lb n="5" break="no"/>quelles on tombe <choice><abbr>volontairem<hi rend="sup">t</hi></abbr><expan>volontairement</expan></choice> ou par negligence, et
+<lb n="6"/>s'appliquer <choice><abbr>principalem<hi rend="sup">t</hi></abbr><expan>principalement</expan></choice> au deffaut qui est le plus con<lb n="7" break="no"/>traire à l'esprit de religion, pour estre le plus opposé
+<lb n="8"/>à l'humilité et au <choice><abbr>renoncem<hi rend="sup">t</hi></abbr><expan>renoncement</expan></choice> de son propre esprit, que la
+<lb n="9"/>regle ordonne de ne pas suivre dans le monastere ; ce
+<lb n="10"/>qui se fait quand on prend part aux choses dont on ne
+<lb n="11"/>se doit pas mesler, soit de la conduite de ceux qui gou<lb n="12" break="no"/>vernent, ou des actions des particuliers, <gap reason="illisible"/> com<lb n="13" break="no"/>muniquer le <choice><abbr>sentim<hi rend="sup">t</hi></abbr><expan>sentiment</expan></choice> qu'on a de l'un et de l'autre ; <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice>
+<lb n="14"/>aussi la liberté qu'on se donne de <choice><abbr>f.</abbr><expan>faire</expan></choice> paroistre ses foiblesses
+<lb n="15"/>et ses repugnances que le moindre degré de vertu oblige
+<lb n="16"/>de cacher, afin que le silence donne plus de moyen de
+<lb n="17"/>les combatre et de les surmonter, au lieu que cette liberté
+<lb n="18"/>ou plustost hardiesse qu'on a de se décharger de ce
+<lb n="19"/>qui deplait, ouvre le chemin à d'autres pour en faire
+<lb n="20"/>de même et les faire tomber dans une erreur si dan<lb n="21" break="no"/>gereuse que de croire qu'il n'y a guerre de mal en une
+<lb n="22"/>chose, parceque <choice><abbr>plus<hi rend="sup">rs</hi></abbr><expan>plusieurs</expan></choice> y tombent, contre la parole de
+<lb n="23"/><choice><abbr>J.C.</abbr><expan>Jesus Christ</expan></choice> qui se doit aussi bien entendre des choses qui ne pa<lb n="24" break="no"/>roissent pas grandes que des plus importantes : Malheur
+<lb n="25"/>à celui qui donne scandale.</s></p>
+<p><s xml:id="o.j1.a1662.m03.s010"><lb n="26"/>Nous supplions <choice><abbr>t.h.</abbr><expan>tres humblement</expan></choice> sa divine <choice><abbr>M<hi rend="sup">té</hi></abbr><expan>Majesté</expan></choice> estant proster<lb n="27" break="no"/>nées au pied de son <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> autel d'avoir agreable cette de<lb n="28" break="no"/>votion et de <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> accorder l'effet de nos prieres pour la
+<lb n="29"/>gloire de son nom et le salut de nos ames.</s></p>
+<p><s xml:id="o.j1.a1662.m03.s011"><lb n="30"/>Nous desirons de plus faire un vœu par anticipation
+<lb n="31"/>au cas qu'il plaise à Dieu de nous delivrer de l'oppres<lb n="32" break="no"/>sion où <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> sommes pendant l'année de notre vœu, et
+<lb n="33"/>restablir la maison dans l'estat, où elle estoit, ou en tout,
+<lb n="34"/>ou en partie, de faire un autre annuel d'action de
+<lb n="35"/>Graces, pendant lequel on fera les prieres que <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice>
+<lb n="36"/>ordonnera, et pour y joindre une chose interieure
+<lb n="37"/>et qui porte à Dieu, de faire toutes les semaines
+<fw type="catch" place="bottom">un jour</fw><pb n="70r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f76.item"/><fw type="folio" place="top-right">70.</fw><lb n="1"/>un jour de retraite en se privant de la conference, ce qui se fera au
+<lb n="2"/>meme jour de la semaine qu'on aura celebré la feste de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Joseph,
+<lb n="3"/>sinon qu'il arrive ce jour là une feste chaumée, auquel cas on
+<lb n="4"/>prendroit un autre jour.</s></p>
+<p><s xml:id="o.j1.a1662.m03.s012"><lb n="5"/>Que si Dieu <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> fait tant de misericorde que de <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> rendre la sainte
+<lb n="6"/>conduite qu'on nous a ostée.</s>
+<s xml:id="o.j1.a1662.m03.s013"><choice><abbr>n<hi rend="sup">s</hi></abbr><expan>Nous</expan></choice> <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> obligeons dez à present, et autant qu'il
+<lb n="7"/>est en notre pouvoir, toutes les Religieuses qui <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> succederont jusqu'à la
+<lb n="8"/>fin du monde, de se souvenir de ce grand bien fait de Dieu et qui aura
+<lb n="9"/>esté obtenu par l'intercession de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Joseph, afin qu'elles l'honnorent <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice>
+<lb n="10"/>le protecteur et le liberateur de la maison, et qu'en cette qualité on fasse
+<lb n="11"/>tous les jours une priere à ce saint en commun et une procession tous les
+<lb n="12"/>ans le jour de sa feste.</s>
+<s xml:id="o.j1.a1662.m03.s014">Fait à <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> de Paris ce 15. mars 1662.</s>
+<s xml:id="o.j1.a1662.m03.s015">Signé
+<lb n="13"/><choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Madeleine de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Agnes Abbesse, <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Catherine Agnes de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Paul, <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice>
+<lb n="14"/>Marie Dorothée de l'<choice><abbr>Incarn.</abbr><expan>Incarnation</expan></choice> prieure de <choice><abbr>P.</abbr><expan>Paris</expan></choice> <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Marie de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> <choice><abbr>Madel.</abbr><expan>Madeleine</expan></choice>
+<lb n="15"/><choice><abbr>P<hi rend="sup">re</hi></abbr><expan>Prieure</expan></choice> de <choice><abbr>P.R.D.C.</abbr><expan>Port Royal des Champs</expan></choice> <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Angelique de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Jean souprieure de <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> de Paris.</s></p>
+<p><s xml:id="o.j1.a1662.m03.s016"><lb n="16"/>Le 28. avril <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> fut à <choice><abbr>P.R.D.C.</abbr><expan>Port Royal des Champs</expan></choice> où elle n'avoit point esté depuis
+<lb n="17"/>son election, l'estat des affaires faisant juger qu'il estoit plus à propos de ne
+<lb n="18"/>pas differer davantage.</s></p>
+<head><s xml:id="o.j1.a1662.m03.s017"><lb n="19"/>Achevé le 29. avril 1662.</s></head>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j1.a1662.m03">
+<pb n="68v"/>
+<p><pb n="69r"/><s xml:id="m.j1.a1662.m03.s001" corresp="#o.j1.a1662.m03.s001">Les grâces si particulières qu'il a plu à Dieu de répandre sur cette maison par l'intercession de saint Joseph, que nous révérons depuis plusieurs années comme un de nos saints protecteurs, et en l'honneur duquel nous avons déjà fait plusieurs vœux, donnèrent le mouvement à nos Mères et à toute la communauté de le renouveler cette année, et de nous mettre de nouveau sous la protection d'un si grand saint, espérant que, comme il a nourri et conservé Jésus-Christ même dans son enfance, le préservant par sa fuite en Égypte de la persécution d'Hérode, il ne dédaignera pas de protéger et d'intercéder auprès du même Sauveur pour nous, qui, nous reconnaissant dans un état faible et impuissant, nous trouvons néanmoins engagées à souffrir une grande persécution, sans qu'il nous soit permis de prendre la fuite ; et qu'ayant été la consolation et le soutien de la sainte Vierge dans ses travaux, il fera sentir les effets de sa bonté à des âmes qui sont toutes dédiées au service de cette reine de miséricorde, et leur servira auprès de Dieu de père et de puissant défenseur dans l'abandonnement où elles se trouvent de tout secours humain.</s>
+<s xml:id="m.j1.a1662.m03.s002" corresp="#o.j1.a1662.m03.s002">Ce vœu est conçu en ces termes.</s></p>
+<p type="piece"><s xml:id="m.j1.a1662.m03.s003" corresp="#o.j1.a1662.m03.s003">Nous soussignées, nous étant trouvées du même sentiment que toutes nos sœurs des deux maisons, nous avons résolu de renouveler le vœu que nous avons fait à Dieu depuis plusieurs années en l'honneur de saint Joseph, pour les intentions suivantes.</s></p>
+<list>
+<item><s xml:id="m.j1.a1662.m03.s004" corresp="#o.j1.a1662.m03.s004">Pour rendre de très humbles actions de grâces à Dieu de ce qu'étant tombées dans la persécution, de laquelle nous avons été préservées les années précédentes par la protection de Dieu et les prières de saint Joseph, ces mêmes prières, comme nous avons sujet de le croire, nous ont obtenu la grâce de ne succomber point à l'affliction, et de demeurer dans la simplicité de notre voie, sans nous servir de moyens humains pour nous délivrer.</s></item>
+<item><s xml:id="m.j1.a1662.m03.s005" corresp="#o.j1.a1662.m03.s005">La seconde intention sera pour demander à saint Joseph, qui a été choisi de Dieu pour être le protecteur de l'humanité sainte de Jésus-Christ, qu'il nous obtienne la grâce de conserver et de faire croître dans nos âmes les semences de fidélité et de fermeté que la grâce y a jetées, et que l'on veut étouffer par la violence ; de même que Jésus-Christ, ayant été persécuté dès le commencement de sa vie, a été préservé de la mort par les soins de saint Joseph.</s></item>
+<item><s xml:id="m.j1.a1662.m03.s006" corresp="#o.j1.a1662.m03.s006">Pour l'Église de Paris, qui a été en quelque manière sans pasteur depuis tant d'années, et qui attend de Dieu seul le remède de tant de plaies qu'elle a reçues, et pour lesquelles nous devrions gémir sans cesse pour attirer sur elle la miséricorde de Dieu.</s></item>
+<item><s xml:id="m.j1.a1662.m03.s007" corresp="#o.j1.a1662.m03.s007">Pour six personnes dont l'état est connu de Dieu, afin qu'il leur donne, s'il lui plaît, ce qui leur est nécessaire pour leur salut, auquel nous devons prendre un intérêt particulier par reconnaissance de nos obligations véritables.</s></item>
+</list>
+<p><s xml:id="m.j1.a1662.m03.s008" corresp="#o.j1.a1662.m03.s008">La prière que nous ferons pendant l'annuel sera de dire tous les jours au chœur l'antienne Flecte precibus nostris, avec le verset et les deux oraisons accoutumées, et de faire tous les mois une procession au jour qui sera le plus propre.</s>
+<pb n="69v"/><s xml:id="m.j1.a1662.m03.s009" corresp="#o.j1.a1662.m03.s009">Et parce que le culte de Dieu et de ses saints, qui sont un même esprit avec lui, ne peut être enfermé dans les choses extérieures, et que sans la pureté de cœur Dieu n'écoute point les prières qu'on lui fait, il faut lui demander sa grâce pour entreprendre de se corriger de toutes les fautes dans lesquelles on tombe volontairement ou par négligence, et s'appliquer principalement au défaut qui est le plus contraire à l'esprit de religion, pour être le plus opposé à l'humilité et au renoncement de son propre esprit, que la règle ordonne de ne pas suivre dans le monastère ; ce qui se fait quand on prend part aux choses dont on ne se doit pas mêler, soit de la conduite de ceux qui gouvernent, ou des actions des particuliers, [?] communiquer le sentiment qu'on a de l'un et de l'autre ; comme aussi la liberté qu'on se donne de faire paraître ses faiblesses et ses répugnances, que le moindre degré de vertu oblige de cacher, afin que le silence donne plus de moyen de les combattre et de les surmonter ; au lieu que cette liberté, ou plutôt hardiesse, qu'on a de se décharger de ce qui déplaît, ouvre le chemin à d'autres pour en faire de même, et les fait tomber dans une erreur si dangereuse que de croire qu'il n'y a guère de mal en une chose parce que plusieurs y tombent, contre la parole de Jésus-Christ, qui se doit aussi bien entendre des choses qui ne paraissent pas grandes que des plus importantes : « Malheur à celui qui donne scandale. »</s></p>
+<p><s xml:id="m.j1.a1662.m03.s010" corresp="#o.j1.a1662.m03.s010">Nous supplions très humblement sa divine Majesté, étant prosternées au pied de son saint autel, d'avoir agréable cette dévotion, et de nous accorder l'effet de nos prières pour la gloire de son nom et le salut de nos âmes.</s></p>
+<p><pb n="70r"/><s xml:id="m.j1.a1662.m03.s011" corresp="#o.j1.a1662.m03.s011">Nous désirons de plus faire un vœu par anticipation : au cas qu'il plaise à Dieu de nous délivrer de l'oppression où nous sommes pendant l'année de notre vœu, et de rétablir la maison dans l'état où elle était, ou en tout ou en partie, de faire un autre annuel d'action de grâces, pendant lequel on fera les prières que notre Mère ordonnera ; et, pour y joindre une chose intérieure et qui porte à Dieu, de faire toutes les semaines un jour de retraite en se privant de la conférence, ce qui se fera au même jour de la semaine qu'on aura célébré la fête de saint Joseph, sinon qu'il arrive ce jour-là une fête chômée, auquel cas on prendrait un autre jour.</s></p>
+<p><s xml:id="m.j1.a1662.m03.s012" corresp="#o.j1.a1662.m03.s012">Que si Dieu nous fait tant de miséricorde que de nous rendre la sainte conduite qu'on nous a ôtée,</s>
+<s xml:id="m.j1.a1662.m03.s013" corresp="#o.j1.a1662.m03.s013">nous nous obligeons dès à présent, et autant qu'il est en notre pouvoir, toutes les religieuses qui nous succéderont jusqu'à la fin du monde, à se souvenir de ce grand bienfait de Dieu, qui aura été obtenu par l'intercession de saint Joseph, afin qu'elles l'honorent comme le protecteur et le libérateur de la maison, et qu'en cette qualité on fasse tous les jours une prière à ce saint en commun, et une procession tous les ans le jour de sa fête.</s>
+<s xml:id="m.j1.a1662.m03.s014" corresp="#o.j1.a1662.m03.s014">Fait à Port-Royal de Paris ce 15 mars 1662.</s>
+<s xml:id="m.j1.a1662.m03.s015" corresp="#o.j1.a1662.m03.s015">Signé : sœur Madeleine de Sainte-Agnès, abbesse ; sœur Catherine-Agnès de Saint-Paul ; sœur Marie-Dorothée de l'Incarnation, prieure de Paris ; sœur Marie de Sainte-Madeleine, prieure de Port-Royal des Champs ; sœur Angélique de Saint-Jean, sous-prieure de Port-Royal de Paris.</s></p>
+<p><s xml:id="m.j1.a1662.m03.s016" corresp="#o.j1.a1662.m03.s016">Le 28 avril, notre Mère alla à Port-Royal des Champs, où elle n'avait point été depuis son élection, l'état des affaires faisant juger qu'il était plus à propos de ne pas différer davantage.</s></p>
+<head><s xml:id="m.j1.a1662.m03.s017" corresp="#o.j1.a1662.m03.s017">Achevé le 29 avril 1662.</s></head>
+      </div>
+    </body>
+  </text>
+</TEI>

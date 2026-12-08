@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1692.m03p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mars 1692 : dispositions pour l'ouverture et les stations du jubilé d'Innocent XII (fol. 321r–321v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1692.m03p">
+<pb n="321r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f689.item"/>
+<p type="piece"><s xml:id="o.j6.a1692.m03p.s001"><lb n="1"/>L'ouuerture du Jubilé se fera Lundy apres Tierces.</s>
+<s xml:id="o.j6.a1692.m03p.s002">L'on chantera le <foreign xml:lang="la" rend="underline">Veni Creator</foreign>, &amp; puis la Messe du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Esprit.</s>
+<s xml:id="o.j6.a1692.m03p.s003">L'officiant dira l'oraison du <foreign xml:lang="la" rend="underline">Veni Creator</foreign>.</s></p>
+<p type="piece"><s xml:id="o.j6.a1692.m03p.s004"><lb n="2"/>Les Stations se feront le Mecredy, Vendredy, &amp; Samedy en cette maniere.</s></p>
+<head><s xml:id="o.j6.a1692.m03p.s005"><lb n="3"/>Le Mecredy.</s></head>
+<p type="piece"><s xml:id="o.j6.a1692.m03p.s006"><lb n="4"/>L'on sonnera vne priere en commun a deux heures.</s>
+<s xml:id="o.j6.a1692.m03p.s007">L'on s'assemblera au Chapitre, &amp; lors que Notre Mere aura donné le signe la Chantre commencera le <choice><abbr>Ps.</abbr><expan>Pseaume</expan></choice> <del rend="strikethrough"><foreign xml:lang="la" rend="underline">Deus Deus meus respice</foreign></del> <add place="above">Miserere, &amp; en suite Qui regis</add> que l'on dira en allant au Choeur en Procession par le Cloistre.</s>
+<s xml:id="o.j6.a1692.m03p.s008"><del rend="strikethrough">Si ce Pseaume ne suffit pas on ajoutera le 37. Domine ne &amp;c.</del> Notre Mere marchera la premiere, et les anciennes en suite.</s>
+<s xml:id="o.j6.a1692.m03p.s009">En arriuant au Choeur l'on fera l'inclination a l'ouuerture du milieu des chaises, &amp; puis celles qui chantent se rangeront deuant la grille ou on chantera l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> <foreign xml:lang="la" rend="underline">O Pretiosum</foreign>. <choice><abbr>V.</abbr><expan>Verset</expan></choice> <foreign xml:lang="la" rend="underline">Panem</foreign>. 1.ere Oraison <foreign xml:lang="la" rend="underline">Deus qui nobis</foreign>. 2.de <foreign xml:lang="la" rend="underline">Ecclesiae</foreign>. 3.me pour le Pape. 5. <foreign xml:lang="la" rend="underline">Pater</foreign> &amp; 5. <foreign xml:lang="la" rend="underline">Aue</foreign> tout bas.</s>
+<s xml:id="o.j6.a1692.m03p.s010">None se diront en suite.</s>
+<s xml:id="o.j6.a1692.m03p.s011">L'on ne fera point la priere de la Passion.</s></p>
+<head><s xml:id="o.j6.a1692.m03p.s012"><lb n="5"/>Vendredy.</s></head>
+<p type="piece"><s xml:id="o.j6.a1692.m03p.s013"><lb n="6"/>L'on sonnera None a deux heures et <del rend="strikethrough">demie</del> <add place="above">vn quart</add> puis la priere de la Passion ou l'on chantera <del rend="strikethrough">seulement</del> l'hymne <foreign xml:lang="la" rend="underline">Vexilla</foreign> <add place="above">&amp; Stabat</add>.</s>
+<s xml:id="o.j6.a1692.m03p.s014">L'on decendra en suite au Chapitre apres que la Chantre aura commencé le <choice><abbr>Ps.</abbr><expan>Pseaume</expan></choice> <del rend="strikethrough"><foreign xml:lang="la" rend="underline">Saluum me fac Deus</foreign></del> <add place="above">Deus venerunt gentes. puis Exaudiat &amp; Letatus sum.</add> <del rend="strikethrough">l'on dira en suite</del></s>
+<s xml:id="o.j6.a1692.m03p.s015">Apres lequel l'on chantera le <choice><abbr>R.</abbr><expan>Repons</expan></choice> <foreign xml:lang="la" rend="underline">Ecce vidimus</foreign>, &amp; <del rend="strikethrough"><foreign xml:lang="la" rend="underline">Stabat</foreign></del> <add place="above">O Passionis mutuae</add>. <choice><abbr>V.</abbr><expan>Verset</expan></choice> <foreign xml:lang="la" rend="underline">Tuam ipsius</foreign> &amp;c. 1.ere Oraison <foreign xml:lang="la" rend="underline">Interueniat</foreign>. 2.de pour <choice><abbr>M. l'Arch.</abbr><expan>Monseigneur l'Archeuesque</expan></choice>. 3.e pour le Roy. 5. <foreign xml:lang="la" rend="underline">Pater</foreign> &amp; 5. <foreign xml:lang="la" rend="underline">Aue</foreign>.</s></p>
+<head><s xml:id="o.j6.a1692.m03p.s016"><lb n="7"/>Samedy.</s></head>
+<p type="piece"><s xml:id="o.j6.a1692.m03p.s017"><lb n="8"/>La Station se fera apres Tierces a la Sepulture.</s>
+<s xml:id="o.j6.a1692.m03p.s018">L'on sortira du Choeur disant le <choice><abbr>Ps.</abbr><expan>Pseaume</expan></choice> <foreign xml:lang="la" rend="underline">Cum inuocarem</foreign>, puis <foreign xml:lang="la" rend="underline">Exaltabo</foreign>, &amp; <foreign xml:lang="la" rend="underline">Notus in Judea Deus</foreign>.</s>
+<s xml:id="o.j6.a1692.m03p.s019">On y chantera les trois derniers versets de l'himne des Cinq playes. 1.ere Oraison <foreign xml:lang="la" rend="underline">Deus qui vulnera</foreign>. 2.de pour la Paix. 3.e <foreign xml:lang="la" rend="underline">Ne despicias omnipotens</foreign> &amp;c</s>
+<s xml:id="o.j6.a1692.m03p.s020">On finira par le Trait <foreign xml:lang="la" rend="underline">Domine non secundum</foreign> &amp;c &amp; les 5. <foreign xml:lang="la" rend="underline">Pater</foreign>.</s>
+<s xml:id="o.j6.a1692.m03p.s021">apres, <choice><abbr>Dne</abbr><expan>Domine</expan></choice> non secundum. <foreign xml:lang="la" rend="underline">Ineffabilem</foreign> &amp; l'oraison marquée dans le liure de <choice><abbr>M.r</abbr><expan>Monseigneur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> contre les Infidelles &amp; pour <choice><abbr>M.r</abbr><expan>Monseigneur</expan></choice> le Dauphin &amp; <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> ses enfans</s></p>
+<p type="piece"><s xml:id="o.j6.a1692.m03p.s022"><lb n="9"/>La Priere de la Passion se fera Mardy au Chapitre parce que l'on houssera l'Eglise ce jour la, et l'on y dira tout l'office a l'ordinaire.</s>
+<pb n="321v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f690.item"/></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1692.m03p">
+<pb n="321r"/>
+<p type="piece"><s xml:id="m.j6.a1692.m03p.s001" corresp="#o.j6.a1692.m03p.s001">L'ouverture du jubilé se fera lundi après tierce.</s>
+<s xml:id="m.j6.a1692.m03p.s002" corresp="#o.j6.a1692.m03p.s002">On chantera le Veni Creator, et puis la messe du Saint-Esprit.</s>
+<s xml:id="m.j6.a1692.m03p.s003" corresp="#o.j6.a1692.m03p.s003">L'officiant dira l'oraison du Veni Creator.</s></p>
+<p type="piece"><s xml:id="m.j6.a1692.m03p.s004" corresp="#o.j6.a1692.m03p.s004">Les stations se feront le mercredi, le vendredi et le samedi, en cette manière.</s></p>
+<head><s xml:id="m.j6.a1692.m03p.s005" corresp="#o.j6.a1692.m03p.s005">Le mercredi.</s></head>
+<p type="piece"><s xml:id="m.j6.a1692.m03p.s006" corresp="#o.j6.a1692.m03p.s006">On sonnera une prière en commun à deux heures.</s>
+<s xml:id="m.j6.a1692.m03p.s007" corresp="#o.j6.a1692.m03p.s007">On s'assemblera au chapitre, et lorsque notre mère aura donné le signe, la chantre commencera le psaume Miserere, et ensuite Qui regis, qu'on dira en allant au chœur en procession par le cloître.</s>
+<s xml:id="m.j6.a1692.m03p.s008" corresp="#o.j6.a1692.m03p.s008">Notre mère marchera la première, et les anciennes ensuite.</s>
+<s xml:id="m.j6.a1692.m03p.s009" corresp="#o.j6.a1692.m03p.s009">En arrivant au chœur, on fera l'inclination à l'ouverture du milieu des chaises, et puis celles qui chantent se rangeront devant la grille, où l'on chantera l'antienne O pretiosum, verset Panem ; première oraison Deus qui nobis, deuxième Ecclesiae, troisième pour le pape ; cinq Pater et cinq Ave tout bas.</s>
+<s xml:id="m.j6.a1692.m03p.s010" corresp="#o.j6.a1692.m03p.s010">None se dira ensuite.</s>
+<s xml:id="m.j6.a1692.m03p.s011" corresp="#o.j6.a1692.m03p.s011">On ne fera point la prière de la Passion.</s></p>
+<head><s xml:id="m.j6.a1692.m03p.s012" corresp="#o.j6.a1692.m03p.s012">Vendredi.</s></head>
+<p type="piece"><s xml:id="m.j6.a1692.m03p.s013" corresp="#o.j6.a1692.m03p.s013">On sonnera none à deux heures et quart, puis la prière de la Passion, où l'on chantera l'hymne Vexilla et le Stabat.</s>
+<s xml:id="m.j6.a1692.m03p.s014" corresp="#o.j6.a1692.m03p.s014">On descendra ensuite au chapitre, après que la chantre aura commencé le psaume Deus venerunt gentes, puis Exaudiat et Laetatus sum.</s>
+<s xml:id="m.j6.a1692.m03p.s015" corresp="#o.j6.a1692.m03p.s015">Après quoi on chantera le répons Ecce vidimus et O Passionis mutuae, verset Tuam ipsius, etc. ; première oraison Interveniat, deuxième pour Monseigneur l'archevêque, troisième pour le roi ; cinq Pater et cinq Ave.</s></p>
+<head><s xml:id="m.j6.a1692.m03p.s016" corresp="#o.j6.a1692.m03p.s016">Samedi.</s></head>
+<p type="piece"><s xml:id="m.j6.a1692.m03p.s017" corresp="#o.j6.a1692.m03p.s017">La station se fera après tierce, à la sépulture.</s>
+<s xml:id="m.j6.a1692.m03p.s018" corresp="#o.j6.a1692.m03p.s018">On sortira du chœur en disant le psaume Cum invocarem, puis Exaltabo et Notus in Judaea Deus.</s>
+<s xml:id="m.j6.a1692.m03p.s019" corresp="#o.j6.a1692.m03p.s019">On y chantera les trois derniers versets de l'hymne des Cinq Plaies ; première oraison Deus qui vulnera, deuxième pour la paix, troisième Ne despicias omnipotens, etc.</s>
+<s xml:id="m.j6.a1692.m03p.s020" corresp="#o.j6.a1692.m03p.s020">On finira par le trait Domine non secundum, etc., et les cinq Pater.</s>
+<s xml:id="m.j6.a1692.m03p.s021" corresp="#o.j6.a1692.m03p.s021">Après, Domine non secundum, Ineffabilem, et l'oraison marquée dans le livre de Monseigneur l'archevêque contre les infidèles et pour Monseigneur le Dauphin et Messieurs ses enfants.</s></p>
+<p type="piece"><s xml:id="m.j6.a1692.m03p.s022" corresp="#o.j6.a1692.m03p.s022">La prière de la Passion se fera mardi au chapitre, parce qu'on époussettera l'église ce jour-là, et l'on y dira tout l'office à l'ordinaire.</s>
+<pb n="321v"/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

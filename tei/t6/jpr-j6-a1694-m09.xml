@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1694.m09">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : septembre 1694 : mort de Louise ; service solennel pour M. Arnauld (fol. 357r–357v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1694.m09">
+<pb n="357r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f761.item"/>
+<fw type="folio" place="top-right">357</fw>
+<head><s xml:id="o.j6.a1694.m09.s001"><lb n="1"/>Septembre</s></head>
+<p><s xml:id="o.j6.a1694.m09.s002"><lb n="2"/>Le Jeudy 2.d du Mois <add place="above">a vne heure et demie</add> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace donna les <choice><abbr>S.S.</abbr><expan>Saints Sacremens</expan></choice> a Louise, apres None <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner n'etoit pas icy,</s>
+<s xml:id="o.j6.a1694.m09.s003">Elle étoit malade depuis plus de 3. semaines, et commencoit pourtant vn peu a marcher lors que la fieure luy auoit repris depuis 2. ou 3. jours,</s>
+<s xml:id="o.j6.a1694.m09.s004">Elle changeoit aussi beaucoup ayant fort pasle et jaune, ce qui fit juger a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Maillard qu'il y auoit abcés dans le foie et qu'elle pourroit mourir sans qu'on s'en apperceut</s>
+<s xml:id="o.j6.a1694.m09.s005">En effet le soir même a Onze heures et demie Apres s'estre bien agitée et auoir esté trois ou 4 fois au bassin <unclear>comme de l'autre bille</unclear> elle mourut durant que l'on étoit allé querir quelqu'vn pour juger si elle n'etoit pas a l'agonie.</s>
+<s xml:id="o.j6.a1694.m09.s006">Le Vitrier trauaillant alors a l'Eglise l'on prit son temps pour ne luy en point faire perdre,</s></p>
+<p><s xml:id="o.j6.a1694.m09.s007"><lb n="3"/>Le Vendredy 3. A deux heures l'on fit le Conuoy l'on dit Vespres des Morts &amp; vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> en suite, et l'on remit les 2. autres a l'heure de la lecture.</s></p>
+<p><s xml:id="o.j6.a1694.m09.s008"><lb n="4"/>On dit Vespres au <choice><abbr>Ch.r</abbr><expan>Choeur</expan></choice> encore que le Vitrier trauailla,</s>
+<s xml:id="o.j6.a1694.m09.s009">Mais on ne dit point Sexte ny None</s></p>
+<p><s xml:id="o.j6.a1694.m09.s010"><lb n="5"/>Le Samedy 4. Apres tierces, on dit Laudes des Morts sans chanter,</s>
+<s xml:id="o.j6.a1694.m09.s011">Puis la grande Messe chantée et l'Enterrement comme celuy des seculiers.</s>
+<s xml:id="o.j6.a1694.m09.s012">Elle etoit dans vne bierre</s>
+<s xml:id="o.j6.a1694.m09.s013"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace officia, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> L'hermite <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Lainé et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Matthieu temoins</s>
+<pb n="357v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f762.item"/><fw type="head" place="top-right">Septemb. 1694</fw></p>
+<p><s xml:id="o.j6.a1694.m09.s014"><lb n="1"/>Le Lundy 6.e Apres None on dit Vespres &amp; les 3. <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts <add place="above">sans chanter</add> pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamelin decedé le <gap reason="illisible"/> du Mois passé</s></p>
+<p><s xml:id="o.j6.a1694.m09.s015"><lb n="2"/>Le Mardy 7.e Apres tierces on chanta Laudes &amp; la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> &amp; le <foreign xml:lang="la" rend="underline">Libera</foreign> ensuite</s></p>
+<p><s xml:id="o.j6.a1694.m09.s016"><lb n="3"/>Le Lundy 13. Apres None on chanta Vespres &amp; deux <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts auec les <choice><abbr>R.</abbr><expan>Respons</expan></choice> pour le seruice de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld decedé le 8. d'Aoust</s>
+<s xml:id="o.j6.a1694.m09.s017">les <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> offic<supplied reason="reliure">ierent</supplied></s>
+<s xml:id="o.j6.a1694.m09.s018">A l'heure de la lecture on chanta le 3.e auec les <choice><abbr>R.</abbr><expan>Respons</expan></choice></s>
+<s xml:id="o.j6.a1694.m09.s019">Les 3. <choice><abbr>Eccl.</abbr><expan>Ecclesiastiques</expan></choice> de ceans chanterent les Lecons</s></p>
+<p><s xml:id="o.j6.a1694.m09.s020"><lb n="4"/>Le Mardy 14. Apres tierce on chanta Laudes &amp; la Messe et le <foreign xml:lang="la" rend="underline">Libera</foreign> ensuite</s>
+<s xml:id="o.j6.a1694.m09.s021"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace offic<supplied reason="reliure">ia</supplied> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Magny Diacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner Soudia<supplied reason="reliure">cre</supplied></s>
+<s xml:id="o.j6.a1694.m09.s022"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert celuy de Montigny <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Lainé &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> L'hermite assisterent &amp; le petit Matthieu</s>
+<s xml:id="o.j6.a1694.m09.s023">L'on mit les 6. cierges</s></p>
+<p><s xml:id="o.j6.a1694.m09.s024"><lb n="5"/><choice><abbr>Mad.</abbr><expan>Madame</expan></choice> de <unclear>Sainte Preuue</unclear> auoit voulu faire faire vn seruice aux Angloises Mais il ne s'est point fait.</s>
+<s xml:id="o.j6.a1694.m09.s025">On l'a voulu attribuer a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Paris Mais la chose s'est passée comme on la verra dans cette lettre</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1694.m09">
+<pb n="357r"/>
+<head><s xml:id="m.j6.a1694.m09.s001" corresp="#o.j6.a1694.m09.s001">Septembre.</s></head>
+<p><s xml:id="m.j6.a1694.m09.s002" corresp="#o.j6.a1694.m09.s002">Le jeudi 2 du mois, à une heure et demie, M. Eustace donna les sacrements à Louise, après none ; M. Marigner n'était pas ici.</s>
+<s xml:id="m.j6.a1694.m09.s003" corresp="#o.j6.a1694.m09.s003">Elle était malade depuis plus de trois semaines, et commençait pourtant un peu à marcher, lorsque la fièvre l'avait reprise depuis deux ou trois jours.</s>
+<s xml:id="m.j6.a1694.m09.s004" corresp="#o.j6.a1694.m09.s004">Elle changeait aussi beaucoup, étant [sic : ayant] fort pâle et jaune, ce qui fit juger à M. Maillard qu'il y avait un abcès dans le foie et qu'elle pourrait mourir sans qu'on s'en aperçût.</s>
+<s xml:id="m.j6.a1694.m09.s005" corresp="#o.j6.a1694.m09.s005">En effet, le soir même, à onze heures et demie, après s'être bien agitée et avoir été trois ou quatre fois au bassin [?], elle mourut pendant que l'on était allé querir quelqu'un pour juger si elle n'était pas à l'agonie.</s>
+<s xml:id="m.j6.a1694.m09.s006" corresp="#o.j6.a1694.m09.s006">Le vitrier travaillant alors à l'église, l'on prit son temps pour ne lui en point faire perdre.</s></p>
+<p><s xml:id="m.j6.a1694.m09.s007" corresp="#o.j6.a1694.m09.s007">Le vendredi 3, à deux heures, l'on fit le convoi ; l'on dit vêpres des morts et un nocturne ensuite, et l'on remit les deux autres à l'heure de la lecture.</s></p>
+<p><s xml:id="m.j6.a1694.m09.s008" corresp="#o.j6.a1694.m09.s008">On dit vêpres au chœur, encore que le vitrier travaillât.</s>
+<s xml:id="m.j6.a1694.m09.s009" corresp="#o.j6.a1694.m09.s009">Mais on ne dit point sexte ni none.</s></p>
+<p><s xml:id="m.j6.a1694.m09.s010" corresp="#o.j6.a1694.m09.s010">Le samedi 4, après tierce, on dit laudes des morts sans chanter.</s>
+<s xml:id="m.j6.a1694.m09.s011" corresp="#o.j6.a1694.m09.s011">Puis la grand-messe chantée, et l'enterrement comme celui des séculiers.</s>
+<s xml:id="m.j6.a1694.m09.s012" corresp="#o.j6.a1694.m09.s012">Elle était dans une bière.</s>
+<s xml:id="m.j6.a1694.m09.s013" corresp="#o.j6.a1694.m09.s013">M. Eustace officia ; M. L'Hermite, M. Lainé et M. Matthieu, témoins.</s>
+<pb n="357v"/></p>
+<p><s xml:id="m.j6.a1694.m09.s014" corresp="#o.j6.a1694.m09.s014">Le lundi 6, après none, on dit vêpres et les trois nocturnes des morts sans chanter pour M. Hamelin, décédé le [date en blanc] du mois passé.</s></p>
+<p><s xml:id="m.j6.a1694.m09.s015" corresp="#o.j6.a1694.m09.s015">Le mardi 7, après tierce, on chanta laudes et la messe de Requiem, et le Libera ensuite.</s></p>
+<p><s xml:id="m.j6.a1694.m09.s016" corresp="#o.j6.a1694.m09.s016">Le lundi 13, après none, on chanta vêpres et deux nocturnes des morts avec les répons pour le service de M. Arnauld, décédé le 8 d'août.</s>
+<s xml:id="m.j6.a1694.m09.s017" corresp="#o.j6.a1694.m09.s017">Ces messieurs officièrent.</s>
+<s xml:id="m.j6.a1694.m09.s018" corresp="#o.j6.a1694.m09.s018">À l'heure de la lecture, on chanta le troisième avec les répons.</s>
+<s xml:id="m.j6.a1694.m09.s019" corresp="#o.j6.a1694.m09.s019">Les trois ecclésiastiques de céans chantèrent les leçons.</s></p>
+<p><s xml:id="m.j6.a1694.m09.s020" corresp="#o.j6.a1694.m09.s020">Le mardi 14, après tierce, on chanta laudes et la messe, et le Libera ensuite.</s>
+<s xml:id="m.j6.a1694.m09.s021" corresp="#o.j6.a1694.m09.s021">M. Eustace officia, M. de Magny diacre, M. Marigner sous-diacre.</s>
+<s xml:id="m.j6.a1694.m09.s022" corresp="#o.j6.a1694.m09.s022">M. le curé de Saint-Lambert, celui de Montigny, M. Lainé et M. L'Hermite assistèrent, et le petit Matthieu.</s>
+<s xml:id="m.j6.a1694.m09.s023" corresp="#o.j6.a1694.m09.s023">L'on mit les six cierges.</s></p>
+<p><s xml:id="m.j6.a1694.m09.s024" corresp="#o.j6.a1694.m09.s024">Mme de Sainte-Preuve [?] avait voulu faire faire un service aux Anglaises, mais il ne s'est point fait.</s>
+<s xml:id="m.j6.a1694.m09.s025" corresp="#o.j6.a1694.m09.s025">On l'a voulu attribuer à M. de Paris, mais la chose s'est passée comme on le verra dans cette lettre.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

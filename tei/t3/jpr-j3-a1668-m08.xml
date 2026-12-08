@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j3.a1668.m08">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. III : août 1668 (fol. 283r–285r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17776</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b525094090</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j3.a1668.m08">
+<pb n="283r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f573.item"/>
+<fw type="folio" place="top-right">283.</fw>
+<head><s xml:id="o.j3.a1668.m08.s001"><lb n="1"/>44.e Acte Du 24 aoust 1668.</s></head>
+<p><s xml:id="o.j3.a1668.m08.s002"><lb n="2"/>Nous Soussignées Abbesse, Prieures
+<lb n="3"/>et Religieuses de l'Abbaye et Monasteres
+<lb n="4"/>de <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice> du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement nous étant
+<lb n="5"/>trouvées engagées par la fidelité que nous
+<lb n="6"/>devons à Dieu dans une occasion importante
+<lb n="7"/>d'exposer nôtre repos et toutes choses et de <choice><abbr>no.</abbr><expan>nous</expan></choice>
+<lb n="8"/>voir plutot reduites en l'état <choice><abbr>d'abandonnem.t</abbr><expan>d'abandonnement</expan></choice>
+<lb n="9"/>et de captivité où nous sommes depuis 4.
+<lb n="10"/>ans entiers que de rien faire contre notre
+<lb n="11"/>devoir pour nous procurer la liberté.</s>
+<s xml:id="o.j3.a1668.m08.s003">Nous
+<lb n="12"/>esperons avec la grace de Dieu de persister
+<lb n="13"/>jusqu'a la mort dans la meme resolution.</s>
+<s xml:id="o.j3.a1668.m08.s004"><lb n="14"/>Mais comme toute notre Sureté dans un
+<lb n="15"/>changement si extraordinaire consiste à
+<lb n="16"/>Suivre sa conduite sur nous, nous avons
+<lb n="17"/>sujet de croire que le mouvement qu'il a
+<lb n="18"/>donné a plusieurs personnes de grand
+<lb n="19"/>merite et à la plupart de nos proches de
+<lb n="20"/>travailler à nous tirer de l'opression où
+<lb n="21"/>nous sommes étoit un effet de sa providence
+<lb n="22"/>qui nous marquoit sa volonté.</s>
+<s xml:id="o.j3.a1668.m08.s005">Et ainsi
+<lb n="23"/>n'aiant pu refuser d'embrasser le moyen
+<lb n="24"/>qu'ils nous offroient en nous joignant par
+<lb n="25"/>une Requête que nous faisons presenter
+<lb n="26"/>a <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice>, à celle que <choice><abbr>Mrs</abbr><expan>Messieurs</expan></choice> nos
+<fw type="catch" place="bottom">Susd.</fw><pb n="283v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f574.item"/><lb n="1"/><choice><abbr>Susd.</abbr><expan>Susdits</expan></choice> parens lui ont deja presentée pour
+<lb n="2"/>obtenir de lui la permission de nous
+<lb n="3"/>transferer dans le Diocese de Sens, en cedant
+<lb n="4"/>a nos Sœurs de Paris une partie du bien
+<lb n="5"/>de l'abbaïe selon le partage qui en sera fait
+<lb n="6"/>par des arbitres qui auront été choisis de
+<lb n="7"/>part et d'autre.</s>
+<s xml:id="o.j3.a1668.m08.s006">Nous avons été contraintes
+<lb n="8"/>dans la Susdite Requête de suprimer les
+<lb n="9"/>qualitez ordinaires d'abbesse, Prieures et
+<lb n="10"/><choice><abbr>Soup.</abbr><expan>Souprieure</expan></choice> que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> nous defend de
+<lb n="11"/>prendre et dont nonobstant nous n'avons
+<lb n="12"/>jamais desisté et ne desistons point encore,
+<lb n="13"/>aiant apelé dés le commencement et apelans
+<lb n="14"/>encore tout de nouveau en adherant à nos
+<lb n="15"/>premieres apellations de toutes les violences
+<lb n="16"/>qu'il exerce envers nous.</s>
+<s xml:id="o.j3.a1668.m08.s007">Mais nous
+<lb n="17"/>trouvant dans la necessité de nous deporter
+<lb n="18"/>pour cette fois de prendre les qualitez qu'il
+<lb n="19"/>ne Souffriroit pas pour ne pas ruiner sur
+<lb n="20"/>cette difficulté seule une affaire aussi im<lb n="21" break="no"/>portante qu'est celle cy pour le repos de
+<lb n="22"/>notre Communauté et la paix de nos
+<lb n="23"/>consciences, nous avons voulu signer en
+<lb n="24"/>même tems cet acte de protestation, par
+<lb n="25"/>lequel nous declarons que c'est la violence
+<lb n="26"/>Seule qui nous contraint d'en user de la
+<lb n="27"/>Sorte, et qu'ainsi ce doit etre sans prejudice
+<lb n="28"/>de nos droits et pretentions a l'avenir.</s>
+<s xml:id="o.j3.a1668.m08.s008"><fw type="catch" place="bottom">Pour m</fw><pb n="284r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f575.item"/><fw type="folio" place="top-right">284.</fw><lb n="1"/>Pour marque de quoy, bien que nous n'ayons
+<lb n="2"/>pas pris ces qualitez dans la susdite requête
+<lb n="3"/>nous avons Signé neanmoins dans le
+<lb n="4"/>meme rang que nous aurions du faire si
+<lb n="5"/>elles etoient exprimées, Notre Mere Abbesse,
+<lb n="6"/>et les autres officieres ayant signé les premieres
+<lb n="7"/>Selon le rang que leur donnent leurs charges,
+<lb n="8"/>dans lequel nous pretendons les maintenir
+<lb n="9"/>et reconnoitre jusqu'a ce qu'on nous ait accordé
+<lb n="10"/>le pouvoir de faire une Election libre selon
+<lb n="11"/>le droit que nous en avons et conformement
+<lb n="12"/>aux regles de l'Eglise et aux Constitutions
+<lb n="13"/>de nôtre Monastere.</s></p>
+<p><s xml:id="o.j3.a1668.m08.s009"><lb n="14"/>Declarons en outre par ce present
+<lb n="15"/>Acte, que nonobstant tout consentement
+<lb n="16"/>que nous soyons obligées de donner au
+<lb n="17"/>partage du bien et a l'abandonnement
+<lb n="18"/>de nôtre Maison de Paris pour le bien de
+<lb n="19"/>la paix, afin d'acheter par la perte d'un
+<lb n="20"/>bien temporel la liberté de nos consciences,
+<lb n="21"/>nous n'entendons neanmoins nullement
+<lb n="22"/>revoquer ni retracter en aucune sorte tous
+<lb n="23"/>les Actes precedens que nous avons faits
+<lb n="24"/>jusqu'icy, par lesquels nous avons apelé et
+<lb n="25"/>demandé justice de toutes les procedures
+<lb n="26"/>injustes et violentes dont <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'archeveque a
+<lb n="27"/>usé envers nous, s'efforçant de fletrir notre
+<fw type="catch" place="bottom">reput.</fw><pb n="284v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f576.item"/><lb n="1"/>a usé envers nous s'eforçant de fletrir
+<lb n="2"/>notre reputation et notre innocence par des
+<lb n="3"/>traitemens et des rigueurs qui devroient nous
+<lb n="4"/>faire passer devant toute l'Eglise pour fort cri<lb n="5" break="no"/>minelles, si elles n'avoient pas été fort
+<lb n="6"/>injustes.</s>
+<s xml:id="o.j3.a1668.m08.s010">Nous n'entendons non plus en
+<lb n="7"/>aucune sorte que le delaissement necessaire que
+<lb n="8"/>nous faisons de nôtre Maison de Paris
+<lb n="9"/>soit une marque d'aprobation ou de consen<lb n="10" break="no"/>tement à l'usurpation de celle qui s'en
+<lb n="11"/>dira abbesse et a toute l'iniquité de la
+<lb n="12"/>conduite de nos Sœurs qui y demeurent
+<lb n="13"/>ont employé pour nous en exclure, afin
+<lb n="14"/>de s'y établir.</s>
+<s xml:id="o.j3.a1668.m08.s011">Nôtre dessein n'est pas de
+<lb n="15"/>participer au mal, mais plutôt de surmon<lb n="16" break="no"/>ter le mal par le bien s'il plait a Dieu de
+<lb n="17"/>donner tant de benediction a ce <choice><abbr>depouillem.t</abbr><expan>depouillement</expan></choice>
+<lb n="18"/>que nous faisons d'une grande partie de ce
+<lb n="19"/>qui nous apartient de droit, que ceux et
+<lb n="20"/>celles qui nous ont reduites a cette extremité
+<lb n="21"/>en prisent sujet de reconnoitre qu'il
+<lb n="22"/>faut bien que la verité et la justice soient
+<lb n="23"/>notre plus riche possession, puisque <choice><abbr>n̄s</abbr><expan>nous</expan></choice>
+<lb n="24"/>quittons de bon cœur pour elles tous les
+<lb n="25"/>autres avantages et meme le repos de
+<lb n="26"/>notre Stabilité qui est si cher à des
+<lb n="27"/>personnes Religieuses.</s>
+<s xml:id="o.j3.a1668.m08.s012">C'est ce seul interêt
+<lb n="28"/>qui nous a fait agir jusqu'ici et que nous
+<fw type="catch" place="bottom">considero</fw><pb n="285r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f577.item"/><fw type="folio" place="top-right">285.</fw><lb n="1"/>considerons encore dans l'affaire presente
+<lb n="2"/>esperant que la verité tirera la gloire de ce
+<lb n="3"/>que notre innocence sera justifiée et <choice><abbr>q̃</abbr><expan>que</expan></choice> nôtre
+<lb n="4"/>foy et notre soumission à l'Eglise étant <choice><abbr>recõ=</abbr><expan>recon=</expan></choice>
+<lb n="5"/>nues sinceres dans un autre Diocese, quoi<lb n="6" break="no"/>que nous n'en ayons données que les mêmes
+<lb n="7"/>marques, on n'aura plus de peine a discerner
+<lb n="8"/>que les contestations qui agitent l'Eglise ne
+<lb n="9"/>sont qu'un pretextes pour troubler sa paix,
+<lb n="10"/>et non un moyen pour y maintenir la disci<lb n="11" break="no"/>pline.</s>
+<s xml:id="o.j3.a1668.m08.s013">Fait en notre Monastere de Port Royal
+<lb n="12"/>des Champs, relu et signé de nos seings ce 24.
+<lb n="13"/>jour d'aout de la presente année 1668.</s></p>
+<list>
+<item><s xml:id="o.j3.a1668.m08.s014"><lb n="14"/>Signé de la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Abbesse et de toute la <choice><abbr>Comm.té</abbr><expan>Communauté</expan></choice></s></item>
+</list>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j3.a1668.m08">
+<pb n="283r"/>
+<head><s xml:id="m.j3.a1668.m08.s001" corresp="#o.j3.a1668.m08.s001">Quarante-quatrième acte, du 24 août 1668.</s></head>
+<p><s xml:id="m.j3.a1668.m08.s002" corresp="#o.j3.a1668.m08.s002">Nous soussignées, abbesse, prieures et religieuses de l'abbaye et des monastères de Port-Royal du Saint-Sacrement, nous étant trouvées engagées, par la fidélité que nous devons à Dieu dans une occasion importante, à exposer notre repos et toutes choses, et à nous voir plutôt réduites en l'état d'abandon et de captivité où nous sommes depuis quatre ans entiers, que de rien faire contre notre devoir pour nous procurer la liberté.</s>
+<s xml:id="m.j3.a1668.m08.s003" corresp="#o.j3.a1668.m08.s003">Nous espérons, avec la grâce de Dieu, persister jusqu'à la mort dans la même résolution.</s>
+<s xml:id="m.j3.a1668.m08.s004" corresp="#o.j3.a1668.m08.s004">Mais comme toute notre sûreté, dans un changement si extraordinaire, consiste à suivre sa conduite sur nous, nous avons sujet de croire que le mouvement qu'il a donné à plusieurs personnes de grand mérite et à la plupart de nos proches de travailler à nous tirer de l'oppression où nous sommes était un effet de sa providence, qui nous marquait sa volonté.</s>
+<pb n="283v"/><s xml:id="m.j3.a1668.m08.s005" corresp="#o.j3.a1668.m08.s005">Ainsi, n'ayant pu refuser d'embrasser le moyen qu'ils nous offraient, nous nous joignons, par une requête que nous faisons présenter à Monsieur l'Archevêque, à celle que nos susdits parents lui ont déjà présentée pour obtenir de lui la permission de nous transférer dans le diocèse de Sens, en cédant à nos sœurs de Paris une partie du bien de l'abbaye selon le partage qui en sera fait par des arbitres choisis de part et d'autre.</s>
+<s xml:id="m.j3.a1668.m08.s006" corresp="#o.j3.a1668.m08.s006">Nous avons été contraintes, dans ladite requête, de supprimer les qualités ordinaires d'abbesse, de prieures et de sous-prieure que Monsieur l'Archevêque nous défend de prendre, et dont nous ne nous sommes pourtant jamais désistées et ne nous désistons pas encore, ayant appelé dès le commencement, et appelant encore tout de nouveau, en adhérant à nos premiers appels, de toutes les violences qu'il exerce envers nous.</s>
+<s xml:id="m.j3.a1668.m08.s007" corresp="#o.j3.a1668.m08.s007">Mais, nous trouvant dans la nécessité de renoncer pour cette fois à prendre les qualités qu'il ne souffrirait pas, afin de ne pas ruiner sur cette seule difficulté une affaire aussi importante que celle-ci pour le repos de notre communauté et la paix de nos consciences, nous avons voulu signer en même temps cet acte de protestation, par lequel nous déclarons que c'est la violence seule qui nous contraint d'en user de la sorte, et qu'ainsi ce doit être sans préjudice de nos droits et prétentions à l'avenir.</s>
+<pb n="284r"/><s xml:id="m.j3.a1668.m08.s008" corresp="#o.j3.a1668.m08.s008">En marque de quoi, bien que nous n'ayons pas pris ces qualités dans ladite requête, nous avons néanmoins signé dans le même rang que nous aurions dû le faire si elles étaient exprimées, notre mère abbesse et les autres officières ayant signé les premières selon le rang que leur donnent leurs charges, dans lequel nous prétendons les maintenir et les reconnaître jusqu'à ce qu'on nous ait accordé le pouvoir de faire une élection libre, selon le droit que nous en avons et conformément aux règles de l'Église et aux constitutions de notre monastère.</s></p>
+<p><pb n="284v"/><s xml:id="m.j3.a1668.m08.s009" corresp="#o.j3.a1668.m08.s009">Déclarons en outre, par le présent acte, que, nonobstant tout consentement que nous soyons obligées de donner au partage du bien et à l'abandon de notre maison de Paris pour le bien de la paix, afin d'acheter par la perte d'un bien temporel la liberté de nos consciences, nous n'entendons néanmoins nullement révoquer ni rétracter en aucune sorte tous les actes précédents que nous avons faits jusqu'ici, par lesquels nous avons appelé et demandé justice de toutes les procédures injustes et violentes dont Monsieur l'Archevêque a usé envers nous, s'efforçant de flétrir notre réputation et notre innocence par des traitements et des rigueurs qui devraient nous faire passer devant toute l'Église pour fort criminelles, si elles n'avaient pas été fort injustes.</s>
+<s xml:id="m.j3.a1668.m08.s010" corresp="#o.j3.a1668.m08.s010">Nous n'entendons pas non plus en aucune sorte que l'abandon nécessaire que nous faisons de notre maison de Paris soit une marque d'approbation ou de consentement à l'usurpation de celle qui s'en dira abbesse, et à toute l'iniquité de la conduite que nos sœurs qui y demeurent ont employée pour nous en exclure, afin de s'y établir.</s>
+<s xml:id="m.j3.a1668.m08.s011" corresp="#o.j3.a1668.m08.s011">Notre dessein n'est pas de participer au mal, mais plutôt de surmonter le mal par le bien, s'il plaît à Dieu de donner tant de bénédiction à ce dépouillement que nous faisons d'une grande partie de ce qui nous appartient de droit, que ceux et celles qui nous ont réduites à cette extrémité en prennent sujet de reconnaître qu'il faut bien que la vérité et la justice soient notre plus riche possession, puisque nous quittons de bon cœur pour elles tous les autres avantages, et même le repos de notre stabilité, qui est si cher à des personnes religieuses.</s>
+<pb n="285r"/><s xml:id="m.j3.a1668.m08.s012" corresp="#o.j3.a1668.m08.s012">C'est ce seul intérêt qui nous a fait agir jusqu'ici et que nous considérons encore dans l'affaire présente, espérant que la vérité tirera sa gloire de ce que notre innocence sera justifiée, et que, notre foi et notre soumission à l'Église étant reconnues sincères dans un autre diocèse, quoique nous n'en ayons donné que les mêmes marques, on n'aura plus de peine à discerner que les contestations qui agitent l'Église ne sont qu'un prétexte pour troubler sa paix, et non un moyen d'y maintenir la discipline.</s>
+<s xml:id="m.j3.a1668.m08.s013" corresp="#o.j3.a1668.m08.s013">Fait en notre monastère de Port-Royal-des-Champs, relu et signé de nos seings ce 24e jour d'août de la présente année 1668.</s></p>
+<list>
+<item><s xml:id="m.j3.a1668.m08.s014" corresp="#o.j3.a1668.m08.s014">Signé de la mère abbesse et de toute la communauté.</s></item>
+</list>
+      </div>
+    </body>
+  </text>
+</TEI>

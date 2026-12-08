@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1695.m02">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : février 1695 : sacrements donnés à ma sœur Geneviève Barie (fol. 362v–362v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1695.m02">
+<pb n="362v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f772.item"/>
+<p><s xml:id="o.j6.a1695.m02.s001"><lb n="1"/>Le</s></p>
+<head><s xml:id="o.j6.a1695.m02.s002"><lb n="2"/>Feurier</s></head>
+<p><s xml:id="o.j6.a1695.m02.s003"><lb n="3"/>Le Jeudy 10.e A vne heure et demie apres Midy <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner donna les <choice><abbr>S.S.</abbr><expan>Saints Sacremens</expan></choice> a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Geneuieue Barie postulante conuerse</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1695.m02">
+<pb n="362v"/>
+<p><s xml:id="m.j6.a1695.m02.s001" corresp="#o.j6.a1695.m02.s001">Le [phrase non achevée].</s></p>
+<head><s xml:id="m.j6.a1695.m02.s002" corresp="#o.j6.a1695.m02.s002">Février.</s></head>
+<p><s xml:id="m.j6.a1695.m02.s003" corresp="#o.j6.a1695.m02.s003">Le jeudi 10, à une heure et demie après midi, M. Marigner donna les sacrements à ma sœur Geneviève Barie, postulante converse.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1695.m05">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mai 1695 : inhumation de Mlle de Pomponne ; services pour M. et Mme Le Noir et pour M. Pasquier ; mort de Chevalier ; procession de Montigny (fol. 364v–365v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1695.m05">
+<pb n="364v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f778.item"/>
+<head><s xml:id="o.j6.a1695.m05.s001"><lb n="1"/>May</s></head>
+<p><s xml:id="o.j6.a1695.m05.s002"><lb n="2"/>Le Lundy 2.e Son Corps fut apporté dans vn Carosse a 6. cheuaux et presenté a la porte de l'Eglise par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <unclear>Lameth</unclear> vn des vicaires de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Eustache &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <unclear>Gaigne</unclear> Prestre de la même paroisse.</s>
+<s xml:id="o.j6.a1695.m05.s003"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner le receut et harangua comme auoit fait l'autre prestre.</s>
+<s xml:id="o.j6.a1695.m05.s004">Puis dit comme il est marqué dans le Processionnaire <foreign xml:lang="la" rend="underline">Sit nomen</foreign> &amp;c <del rend="strikethrough">vne Oraison</del> <foreign xml:lang="la" rend="underline">Laudate pueri</foreign> vne Oraison</s>
+<s xml:id="o.j6.a1695.m05.s005">Et ensuite <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> L'hermite commença le <choice><abbr>R.</abbr><expan>Respons</expan></choice> <foreign xml:lang="la" rend="underline">Credo</foreign> que le Choeur poursuiuit en sortant du Choeur pour aller a la porte des <choice><abbr>S.S.</abbr><expan>Saints Sacremens</expan></choice> receuoir le Corps en la maniere accoutumée</s>
+<s xml:id="o.j6.a1695.m05.s006">4. <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> Conuerses porterent le cercueil qui étoit de plomb Mais deux auroient suffi.</s>
+<s xml:id="o.j6.a1695.m05.s007">Le Conuoy étant acheué l'on dit Sexte, &amp; l'on remit l'Enterrement n'ayant pas voulu faire la fosse que le corps ne fut arriué.</s>
+<s xml:id="o.j6.a1695.m05.s008">Les deux Ecclesiastiques voulant s'en retourner on le fit a vne heure et demie, et ce fut comme il est marqué dans les Processionnaires et dans les liures d'Eglise</s>
+<s xml:id="o.j6.a1695.m05.s009">On sortit du Choeur apres les Pseaumes et que l'on eut commencé le <choice><abbr>R.</abbr><expan>Respons</expan></choice></s></p>
+<p><s xml:id="o.j6.a1695.m05.s010"><lb n="3"/>Il y auoit sur le <del rend="strikethrough">Coeur</del> Cercueil de plomb vne plaque de cuiure rouge sur laquelle etoit <add place="above">en bas</add> graué les armes du pere et de la Mere, et au dessus cecy</s>
+<s xml:id="o.j6.a1695.m05.s011"><hi rend="underline">Cy gist <choice><abbr>D.lle</abbr><expan>Demoiselle</expan></choice> Anne Constance Simone Arnauld de Pomponne fille de haut et puissant Seigneur <choice><abbr>M.re</abbr><expan>Messire</expan></choice> Nicolas Simon Arnauld de Pomponne cheualier Marquis de Pomponne Brigadier General des Armées du Roy, et de haute et puissante Dame Dame Constance de Harville de Palaiseau née le 3.e Decembre 1694. et decedée le 29.e Auril 1695</hi></s>
+<pb n="365r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f779.item"/><fw type="head" place="top-right">May 1695</fw><fw type="folio" place="top-right">365</fw></p>
+<p><s xml:id="o.j6.a1695.m05.s012"><lb n="1"/>Le Samedy 7.e Apres tierces l'on chanta Laudes &amp; la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> puis le <foreign xml:lang="la" rend="underline">Libera</foreign> en suite pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> et <choice><abbr>M.e</abbr><expan>Madame</expan></choice> le Noir decedez a Paris le Mois precedent</s>
+<s xml:id="o.j6.a1695.m05.s013"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Noir Ecclesiastique <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <unclear>Billaude</unclear>, &amp; deux de leurs <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> etoient arriuez le soir pres de Neuf heures pour y assister.</s>
+<s xml:id="o.j6.a1695.m05.s014">Apres None on dit Vespres &amp; les 3. <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans chanter.</s></p>
+<p><s xml:id="o.j6.a1695.m05.s015"><lb n="2"/>Le même jour apres Complies <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner porta les <choice><abbr>S.S.</abbr><expan>Saints Sacremens</expan></choice> aux Granges a Cheualier</s>
+<s xml:id="o.j6.a1695.m05.s016"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> du Fossé et de <unclear>Bosroger</unclear> qui etoient icy y assisterent &amp; aussi <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Harville.</s>
+<s xml:id="o.j6.a1695.m05.s017">Il etoit Neuf heures quand l'on reuint.</s>
+<s xml:id="o.j6.a1695.m05.s018">Il étoit fort mal d'vne fieure maligne causée par vne cheute qu'il auoit cachée pendant <del rend="strikethrough">neuf</del> sept jours et qui apparemment auoit formé vn abces</s></p>
+<p><s xml:id="o.j6.a1695.m05.s019"><lb n="3"/>Le Lundy 9.e Apres tierces l'on chanta Laudes la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> &amp; le <foreign xml:lang="la" rend="underline">Libera</foreign> en suite pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Pasquier Neueu de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Tristan de Beauuais,</s>
+<s xml:id="o.j6.a1695.m05.s020">sa parenté étoit arriuée le soir pour y assister</s>
+<s xml:id="o.j6.a1695.m05.s021">Le même jour apres None on dit <choice><abbr>Vesp.</abbr><expan>Vespres</expan></choice> &amp; les 3. <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans chanter</s></p>
+<p><s xml:id="o.j6.a1695.m05.s022"><lb n="4"/>Le même jour a Neuf heures du soir Cheualier mourut.</s></p>
+<p><s xml:id="o.j6.a1695.m05.s023"><lb n="5"/>Le Mardy 10.e Apres tierces L'on alla querir le corps aux Granges.</s>
+<s xml:id="o.j6.a1695.m05.s024">Apres le Conuoy L'on dit Laudes des Morts sans chanter, et en suite l'on chanta la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign>.</s>
+<s xml:id="o.j6.a1695.m05.s025">L'apresdinée apres None l'on dit Vespres des Morts et deux <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> puis l'on fit vne espace pour attendre de ses parens que l'on étoit allé querir a
+<pb n="365v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f780.item"/><fw type="head" place="top-right">Juin 1695</fw><lb n="1"/>auertir a Montigny.</s>
+<s xml:id="o.j6.a1695.m05.s026">Comme ils arriuerent bien tôt apres <del rend="strikethrough">l'on</del> l'espace fut courte et on sonna pour acheuer les Vigiles.</s>
+<s xml:id="o.j6.a1695.m05.s027">Ce fut les <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> qui dirent ce <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> s'y étant offert pour soulager la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice></s>
+<s xml:id="o.j6.a1695.m05.s028">L'Enterrement se fit ensuite,</s>
+<s xml:id="o.j6.a1695.m05.s029"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner y officia <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> L'hermite assistans</s></p>
+<p><s xml:id="o.j6.a1695.m05.s030"><lb n="2"/><note place="margin">Au retour de l'Enterrement l'on dit Vespres</note></s></p>
+<p><s xml:id="o.j6.a1695.m05.s031"><lb n="3"/>Le Mecredy 11.e Veille de l'Ascension La Procession de Montigny arriua vn peu deuant six heures chantant vn <choice><abbr>R.</abbr><expan>Respons</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Laurens.</s>
+<s xml:id="o.j6.a1695.m05.s032">Apres le <choice><abbr>Vers.</abbr><expan>Verset</expan></choice> et l'Oraison l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> <foreign xml:lang="la" rend="underline">Regina</foreign> suiuie aussi du <choice><abbr>Vers.</abbr><expan>Verset</expan></choice> et de l'Oraison</s>
+<s xml:id="o.j6.a1695.m05.s033">Puis <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé dit la Messe Ensuite de laquelle il commença les Litanies.</s>
+<s xml:id="o.j6.a1695.m05.s034">Apres auoir dit <foreign xml:lang="la" rend="underline">Sancta Maria</foreign> il dit 3 fois <foreign xml:lang="la" rend="underline">Sancte Laurenti</foreign> du grand chant, et reprit en suite le chant ordinaire</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1695.m05">
+<pb n="364v"/>
+<head><s xml:id="m.j6.a1695.m05.s001" corresp="#o.j6.a1695.m05.s001">Mai.</s></head>
+<p><s xml:id="m.j6.a1695.m05.s002" corresp="#o.j6.a1695.m05.s002">Le lundi 2, son corps fut apporté dans un carrosse à six chevaux et présenté à la porte de l'église par M. Lameth [?], un des vicaires de Saint-Eustache, et M. Gaigne [?], prêtre de la même paroisse.</s>
+<s xml:id="m.j6.a1695.m05.s003" corresp="#o.j6.a1695.m05.s003">M. Marigner le reçut et harangua, comme avait fait l'autre prêtre.</s>
+<s xml:id="m.j6.a1695.m05.s004" corresp="#o.j6.a1695.m05.s004">Puis il dit, comme il est marqué dans le processionnal, Sit nomen, etc., Laudate pueri, une oraison.</s>
+<s xml:id="m.j6.a1695.m05.s005" corresp="#o.j6.a1695.m05.s005">Et ensuite M. L'Hermite commença le répons Credo, que le chœur poursuivit en sortant du chœur pour aller à la porte des sacrements recevoir le corps, en la manière accoutumée.</s>
+<s xml:id="m.j6.a1695.m05.s006" corresp="#o.j6.a1695.m05.s006">Quatre sœurs converses portèrent le cercueil, qui était de plomb, mais deux auraient suffi.</s>
+<s xml:id="m.j6.a1695.m05.s007" corresp="#o.j6.a1695.m05.s007">Le convoi étant achevé, l'on dit sexte, et l'on remit l'enterrement, n'ayant pas voulu faire la fosse avant que le corps ne fût arrivé.</s>
+<s xml:id="m.j6.a1695.m05.s008" corresp="#o.j6.a1695.m05.s008">Les deux ecclésiastiques voulant s'en retourner, on le fit à une heure et demie, et ce fut comme il est marqué dans les processionnaux et dans les livres d'église.</s>
+<s xml:id="m.j6.a1695.m05.s009" corresp="#o.j6.a1695.m05.s009">On sortit du chœur après les psaumes, et après que l'on eut commencé le répons.</s></p>
+<p><s xml:id="m.j6.a1695.m05.s010" corresp="#o.j6.a1695.m05.s010">Il y avait sur le cercueil de plomb une plaque de cuivre rouge, sur laquelle étaient gravées en bas les armes du père et de la mère, et au-dessus ceci :</s>
+<s xml:id="m.j6.a1695.m05.s011" corresp="#o.j6.a1695.m05.s011">« Ci-gît demoiselle Anne-Constance-Simone Arnauld de Pomponne, fille de haut et puissant seigneur messire Nicolas-Simon Arnauld de Pomponne, chevalier, marquis de Pomponne, brigadier général des armées du roi, et de haute et puissante dame dame Constance de Harville de Palaiseau, née le 3 décembre 1694 et décédée le 29 avril 1695. »</s>
+<pb n="365r"/></p>
+<p><s xml:id="m.j6.a1695.m05.s012" corresp="#o.j6.a1695.m05.s012">Le samedi 7, après tierce, l'on chanta laudes et la messe de Requiem, puis le Libera ensuite, pour M. et Mme Le Noir, décédés à Paris le mois précédent.</s>
+<s xml:id="m.j6.a1695.m05.s013" corresp="#o.j6.a1695.m05.s013">M. Le Noir, ecclésiastique, M. de Billaude [?] et deux de leurs sœurs étaient arrivés le soir, près de neuf heures, pour y assister.</s>
+<s xml:id="m.j6.a1695.m05.s014" corresp="#o.j6.a1695.m05.s014">Après none, on dit vêpres et les trois nocturnes des morts sans chanter.</s></p>
+<p><s xml:id="m.j6.a1695.m05.s015" corresp="#o.j6.a1695.m05.s015">Le même jour, après complies, M. Marigner porta les sacrements aux Granges à Chevalier.</s>
+<s xml:id="m.j6.a1695.m05.s016" corresp="#o.j6.a1695.m05.s016">MM. du Fossé et de Bosroger [?], qui étaient ici, y assistèrent, et aussi Mlle de Harville.</s>
+<s xml:id="m.j6.a1695.m05.s017" corresp="#o.j6.a1695.m05.s017">Il était neuf heures quand l'on revint.</s>
+<s xml:id="m.j6.a1695.m05.s018" corresp="#o.j6.a1695.m05.s018">Il était fort mal d'une fièvre maligne causée par une chute qu'il avait cachée pendant sept jours et qui apparemment avait formé un abcès.</s></p>
+<p><s xml:id="m.j6.a1695.m05.s019" corresp="#o.j6.a1695.m05.s019">Le lundi 9, après tierce, l'on chanta laudes, la messe de Requiem et le Libera ensuite pour M. Pasquier, neveu de M. Tristan, de Beauvais.</s>
+<s xml:id="m.j6.a1695.m05.s020" corresp="#o.j6.a1695.m05.s020">Sa parenté était arrivée le soir pour y assister.</s>
+<s xml:id="m.j6.a1695.m05.s021" corresp="#o.j6.a1695.m05.s021">Le même jour, après none, on dit vêpres et les trois nocturnes des morts sans chanter.</s></p>
+<p><s xml:id="m.j6.a1695.m05.s022" corresp="#o.j6.a1695.m05.s022">Le même jour, à neuf heures du soir, Chevalier mourut.</s></p>
+<p><s xml:id="m.j6.a1695.m05.s023" corresp="#o.j6.a1695.m05.s023">Le mardi 10, après tierce, l'on alla querir le corps aux Granges.</s>
+<s xml:id="m.j6.a1695.m05.s024" corresp="#o.j6.a1695.m05.s024">Après le convoi, l'on dit laudes des morts sans chanter, et ensuite l'on chanta la messe de Requiem.</s>
+<pb n="365v"/><s xml:id="m.j6.a1695.m05.s025" corresp="#o.j6.a1695.m05.s025">L'après-dînée, après none, l'on dit vêpres des morts et deux nocturnes, puis l'on fit une pause pour attendre de ses parents, que l'on était allé avertir à Montigny.</s>
+<s xml:id="m.j6.a1695.m05.s026" corresp="#o.j6.a1695.m05.s026">Comme ils arrivèrent bientôt après, la pause fut courte, et on sonna pour achever les vigiles.</s>
+<s xml:id="m.j6.a1695.m05.s027" corresp="#o.j6.a1695.m05.s027">Ce furent ces messieurs qui dirent ce nocturne, s'y étant offerts pour soulager la communauté.</s>
+<s xml:id="m.j6.a1695.m05.s028" corresp="#o.j6.a1695.m05.s028">L'enterrement se fit ensuite.</s>
+<s xml:id="m.j6.a1695.m05.s029" corresp="#o.j6.a1695.m05.s029">M. Marigner y officia, M. Eustace et M. L'Hermite assistants.</s></p>
+<p><s xml:id="m.j6.a1695.m05.s030" corresp="#o.j6.a1695.m05.s030">[En marge : Au retour de l'enterrement, l'on dit vêpres.]</s></p>
+<p><s xml:id="m.j6.a1695.m05.s031" corresp="#o.j6.a1695.m05.s031">Le mercredi 11, veille de l'Ascension, la procession de Montigny arriva un peu avant six heures, chantant un répons de saint Laurent.</s>
+<s xml:id="m.j6.a1695.m05.s032" corresp="#o.j6.a1695.m05.s032">Après le verset et l'oraison, l'antienne Regina, suivie aussi du verset et de l'oraison.</s>
+<s xml:id="m.j6.a1695.m05.s033" corresp="#o.j6.a1695.m05.s033">Puis M. le curé dit la messe, ensuite de laquelle il commença les litanies.</s>
+<s xml:id="m.j6.a1695.m05.s034" corresp="#o.j6.a1695.m05.s034">Après avoir dit Sancta Maria, il dit trois fois Sancte Laurenti en grand chant, et reprit ensuite le chant ordinaire.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

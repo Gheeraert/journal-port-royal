@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1686.m12">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : décembre 1686 : service et enterrement du cœur de M. Le Tourneux ; service pour M. le Prince (fol. 260r–260v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1686.m12">
+<pb n="260r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f563.item"/>
+<head><s xml:id="o.j6.a1686.m12.s001"><lb n="1"/>Decembre</s></head>
+<p><s xml:id="o.j6.a1686.m12.s002"><lb n="2"/>Le Lundy 2.d Apres tierces on chanta Laudes &amp; la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> suiuie de <foreign xml:lang="la" rend="underline">Libera</foreign> pendant lequel les officians entrerent.</s>
+<s xml:id="o.j6.a1686.m12.s003"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arite officia <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bocquillot Diacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson soudiacre</s></p>
+<p><s xml:id="o.j6.a1686.m12.s004"><lb n="3"/>Apres None on chanta Vespres &amp; 2. <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour le seruice de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le tourneux.</s>
+<s xml:id="o.j6.a1686.m12.s005"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arite officia</s></p>
+<p><s xml:id="o.j6.a1686.m12.s006"><lb n="4"/>A l'heure de la lecture on chanta le 3.e <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> auec les <choice><abbr>R.</abbr><expan>Repons</expan></choice></s>
+<s xml:id="o.j6.a1686.m12.s007"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arite dirent les Leçons.</s></p>
+<p><s xml:id="o.j6.a1686.m12.s008"><lb n="5"/>Le coeur demeura exposé toute l'apresdinée</s>
+<s xml:id="o.j6.a1686.m12.s009">La nuit on le porta au petit Choeur</s></p>
+<p><s xml:id="o.j6.a1686.m12.s010"><lb n="6"/>Le Mardy 3.e Apres tierces on chanta Laudes &amp; la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> suiuie de l'enterrement qui se fit comme le grand enterrement des Prestres excepté que l'on ne dit <del rend="strikethrough">pas le</del> que trois Repons &amp; l'on omit le premier.</s>
+<s xml:id="o.j6.a1686.m12.s011">L'on chanta <foreign xml:lang="la" rend="underline">In exitu</foreign> sous l'antienne <foreign xml:lang="la" rend="underline">Chorus</foreign>, Les pseaumes <foreign xml:lang="la" rend="underline">De profundis</foreign> &amp; <foreign xml:lang="la" rend="underline">Domine probasti</foreign> &amp; tout le reste.</s>
+<s xml:id="o.j6.a1686.m12.s012"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arite officia <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bocquillot Diacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson soudiacre.</s>
+<s xml:id="o.j6.a1686.m12.s013"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace porta le coeur &amp; le mit dans le petit sepulchre &amp; luy &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite le couurirent de terre</s>
+<s xml:id="o.j6.a1686.m12.s014"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thiboust y assista.</s>
+<s xml:id="o.j6.a1686.m12.s015">En allant a la sepulture les <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> <add place="margin">trauerserent le <choice><abbr>Ch.r</abbr><expan>Choeur</expan></choice> d'embas comme a l'ordinaire des Enterremens &amp; passerent par le <choice><abbr>chap.</abbr><expan>chapitre</expan></choice> des <choice><abbr>R.</abbr><expan>Religieuses</expan></choice> pour s'aller ranger dans la grande place</add>.</s>
+<s xml:id="o.j6.a1686.m12.s016">Il étoit Midy a la fin de <del rend="strikethrough">tout</del> tout.</s>
+<pb n="260v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f564.item"/><fw type="head" place="top-right">1686 Decembre</fw></p>
+<p><s xml:id="o.j6.a1686.m12.s017"><lb n="1"/>Le Mecredy des quatre temps 18.e Apres auoir chanté Vespres <del rend="strikethrough">de</del> a cause des O. &amp; sans les auancer parce que l'on auoit disné apres None l'on dit Vespres &amp; les 3 <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans chanter pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Prince mort le <gap reason="illisible"/></s></p>
+<p><s xml:id="o.j6.a1686.m12.s018"><lb n="2"/>Le Jeudy 19. Apres tierces Laudes &amp; la Messe &amp; le <foreign xml:lang="la" rend="underline">Libera</foreign> en suite.</s>
+<s xml:id="o.j6.a1686.m12.s019">La Messe de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> D'aumont fut remise au Lundy suiuant.</s></p>
+<p><s xml:id="o.j6.a1686.m12.s020"><lb n="3"/>Le Lundy 30.e Apres Vespres l'on dit Vespres &amp; vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts sans chanter pour le trentain de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le tourneux</s></p>
+<p><s xml:id="o.j6.a1686.m12.s021"><lb n="4"/>Le Mardy 31. Apres tierces Laudes &amp; la Messe &amp; le <foreign xml:lang="la" rend="underline">Libera</foreign> en suite sur la representation qui étoit au dehors &amp; l'on n'entra point.</s>
+<s xml:id="o.j6.a1686.m12.s022">On fait pour luy vn annuel</s>
+<s xml:id="o.j6.a1686.m12.s023">On a dit pendant les 30. jours le <choice><abbr>R.</abbr><expan>Repons</expan></choice> <foreign xml:lang="la" rend="underline">Credo</foreign> sur son coeur &amp; l'on a donné l'aumône au Reffectoir.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1686.m12">
+<pb n="260r"/>
+<head><s xml:id="m.j6.a1686.m12.s001" corresp="#o.j6.a1686.m12.s001">Décembre.</s></head>
+<p><s xml:id="m.j6.a1686.m12.s002" corresp="#o.j6.a1686.m12.s002">Le lundi 2, après tierce, on chanta laudes et la messe de Requiem, suivie du Libera, pendant lequel les officiants entrèrent.</s>
+<s xml:id="m.j6.a1686.m12.s003" corresp="#o.j6.a1686.m12.s003">M. Arite officia, M. Bocquillot diacre et M. Sanson sous-diacre.</s></p>
+<p><s xml:id="m.j6.a1686.m12.s004" corresp="#o.j6.a1686.m12.s004">Après none, on chanta les vêpres et deux nocturnes des morts, sans les répons, pour le service de M. Le Tourneux.</s>
+<s xml:id="m.j6.a1686.m12.s005" corresp="#o.j6.a1686.m12.s005">M. Arite officia.</s></p>
+<p><s xml:id="m.j6.a1686.m12.s006" corresp="#o.j6.a1686.m12.s006">À l'heure de la lecture, on chanta le troisième nocturne avec les répons.</s>
+<s xml:id="m.j6.a1686.m12.s007" corresp="#o.j6.a1686.m12.s007">M. Sanson, M. Eustace et M. Arite dirent les leçons.</s></p>
+<p><s xml:id="m.j6.a1686.m12.s008" corresp="#o.j6.a1686.m12.s008">Le cœur demeura exposé toute l'après-dînée.</s>
+<s xml:id="m.j6.a1686.m12.s009" corresp="#o.j6.a1686.m12.s009">La nuit, on le porta au petit chœur.</s></p>
+<p><s xml:id="m.j6.a1686.m12.s010" corresp="#o.j6.a1686.m12.s010">Le mardi 3, après tierce, on chanta laudes et la messe de Requiem, suivie de l'enterrement, qui se fit comme le grand enterrement des prêtres, sauf qu'on ne dit que trois répons et qu'on omit le premier.</s>
+<s xml:id="m.j6.a1686.m12.s011" corresp="#o.j6.a1686.m12.s011">On chanta In exitu sous l'antienne Chorus, les psaumes De profundis et Domine probasti, et tout le reste.</s>
+<s xml:id="m.j6.a1686.m12.s012" corresp="#o.j6.a1686.m12.s012">M. Arite officia, M. Bocquillot diacre, M. Sanson sous-diacre.</s>
+<s xml:id="m.j6.a1686.m12.s013" corresp="#o.j6.a1686.m12.s013">M. Eustace porta le cœur et le mit dans le petit sépulcre, et lui et M. L'Hermite le couvrirent de terre.</s>
+<s xml:id="m.j6.a1686.m12.s014" corresp="#o.j6.a1686.m12.s014">M. Thiboust y assista.</s>
+<s xml:id="m.j6.a1686.m12.s015" corresp="#o.j6.a1686.m12.s015">En allant à la sépulture, les sœurs [en marge : traversèrent le chœur d'en bas, comme à l'ordinaire des enterrements, et passèrent par le chapitre des religieuses pour aller se ranger dans la grande place].</s>
+<s xml:id="m.j6.a1686.m12.s016" corresp="#o.j6.a1686.m12.s016">Il était midi à la fin de tout.</s>
+<pb n="260v"/></p>
+<p><s xml:id="m.j6.a1686.m12.s017" corresp="#o.j6.a1686.m12.s017">Le mercredi des Quatre-Temps 18, après avoir chanté vêpres, à cause des O, et sans les avancer parce qu'on avait dîné après none, on dit les vêpres et les trois nocturnes des morts sans chanter pour M. le Prince, mort le […].</s></p>
+<p><s xml:id="m.j6.a1686.m12.s018" corresp="#o.j6.a1686.m12.s018">Le jeudi 19, après tierce, laudes et la messe, et le Libera ensuite.</s>
+<s xml:id="m.j6.a1686.m12.s019" corresp="#o.j6.a1686.m12.s019">La messe de M. d'Aumont fut remise au lundi suivant.</s></p>
+<p><s xml:id="m.j6.a1686.m12.s020" corresp="#o.j6.a1686.m12.s020">Le lundi 30, après vêpres, on dit les vêpres et un nocturne des morts sans chanter pour le trentain de M. Le Tourneux.</s></p>
+<p><s xml:id="m.j6.a1686.m12.s021" corresp="#o.j6.a1686.m12.s021">Le mardi 31, après tierce, laudes et la messe, et le Libera ensuite sur la représentation, qui était au dehors, et l'on n'entra point.</s>
+<s xml:id="m.j6.a1686.m12.s022" corresp="#o.j6.a1686.m12.s022">On fait pour lui un annuel.</s>
+<s xml:id="m.j6.a1686.m12.s023" corresp="#o.j6.a1686.m12.s023">On a dit pendant les trente jours le répons Credo sur son cœur, et l'on a donné l'aumône au réfectoire.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1679.m06p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : juin 1679, pièce insérée (fol. 29r–29v) (fol. 29r–37v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1679.m06p">
+<pb n="29r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f65.item"/>
+<fw type="folio" place="top-right">29</fw>
+<p><s xml:id="o.j6.a1679.m06p.s001"><lb n="1"/>Vn Sacristain c'est vn jeune homme de Languedoc qui auoit esté Nouice a la Trape d'ou il estoit sorty pour infirmité.</s>
+<s xml:id="o.j6.a1679.m06p.s002">Il passa icy comme on auoit besoin de Sacristin on l'y a retenu il y a enuiron deux ans</s></p>
+<p><s xml:id="o.j6.a1679.m06p.s003"><lb n="2"/>Vn nommé <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Charles fils d'vn laboureur qui fait valoir vne de nos fermes que nous tenons par nos mains, il y a quarante ans qu'il sert la maison dans cet employ &amp; l'on peut dire que nous ne subsistons en grande partie que par ses soins.</s>
+<s xml:id="o.j6.a1679.m06p.s004"><add place="above">Feu <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> l'Archeuesque l'obligea de demeurer par cette consideration quand il fit retirer d'icy les autres.</add></s></p>
+<p><s xml:id="o.j6.a1679.m06p.s005"><lb n="3"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Fontenelle qui estoit Seruiteur de feu <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Petitiere &amp; qui s'est donné au seruice de la Maison depuis trois ou quatre ans.</s>
+<s xml:id="o.j6.a1679.m06p.s006">C'est luy qui a l'intendance sur les Seruiteurs de la basse Cour, qui serre &amp; reçoit les grains, le foin &amp;c Et qui reçoit les hostes.</s></p>
+<p><s xml:id="o.j6.a1679.m06p.s007"><lb n="4"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> François qui est vn Anglois chassé de son pays pour la foy qu'il y a plus de quarante ans <del rend="strikethrough">qu'il</del> qui s'est mis a seruir la maison pour auoir vne
+<pb n="29v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f66.item"/><lb n="1"/>retraitte &amp; sa nourriture.</s>
+<s xml:id="o.j6.a1679.m06p.s008">Il a tousjours tenu depuis ce temps la la place d'vn Jardinier, Et il est presentement si vieux, &amp; si infirme, qu'il n'y a pas huit jours que l'on croyoit qu'il se mouro<supplied reason="reliure">it</supplied></s></p>
+<p><s xml:id="o.j6.a1679.m06p.s009"><lb n="2"/>Pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire il est connu c'est pourq<supplied reason="reliure">uoy</supplied> nous n'en disons rien.</s></p>
+<p><s xml:id="o.j6.a1679.m06p.s010"><lb n="3"/>On a distingué toutes ces personnes d'auec les au<supplied reason="reliure">tres</supplied> domestiques en les faisant appeller Monsieur q<gap reason="illisible"/> pour leur donner plus d'autorité sur les gens qui dependent d'eux</s></p>
+<p><s xml:id="o.j6.a1679.m06p.s011"><lb n="4"/>Il y a de plus vn Medecin &amp; vn Chirurgien dont on ne se peut passer en vn lieu aussy mal sain &amp; aussy eloigné de secours que l'est celu<supplied reason="reliure">y-cy</supplied>.</s>
+<s xml:id="o.j6.a1679.m06p.s012">On les nourrit &amp; on les entretient sans gages</s></p>
+<p><s xml:id="o.j6.a1679.m06p.s013"><lb n="5"/>Tous les autres domestiques sont Valets ou ouuriers necessaires a la Campagne &amp; qui son<supplied reason="reliure">t</supplied> tous a gage.</s>
+<pb n="33r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f73.item"/><fw type="folio" place="top-right">33</fw></p>
+<p><s xml:id="o.j6.a1679.m06p.s014"><lb n="1"/>du 7. Juin</s></p>
+<p><s xml:id="o.j6.a1679.m06p.s015"><lb n="2"/>J'ay sceu que le courroux auoit esté esmeu par vn bref fort precis.</s>
+<s xml:id="o.j6.a1679.m06p.s016">La dame de vos amies vous la mandé.</s>
+<s xml:id="o.j6.a1679.m06p.s017">On s'en prend a qui n'en peut mets.</s>
+<s xml:id="o.j6.a1679.m06p.s018">J'ay sceu aussi que la <choice><abbr>Cont.</abbr><expan>Comtesse</expan></choice> de Grandmont auoit trouué occasion de parler et dit fort qu'on s'estonnoit de ce qu'on faisoit aux <choice><abbr>R.es</abbr><expan>Religieuses</expan></choice> de <choice><abbr>P.R.</abbr><expan>Port-Royal</expan></choice> qu'on ne sçauoit pas pourquoy leur faire du mal qu'on l'auoit nourrie sept ou huit ans par charité que c'estoit des creatures admirables, A cela on respondit, tout le monde en parle ainsi, mais c'est le lieu des assemblees et des cabales, et qu'il ne parut nulle aigreur.</s></p>
+<p><s xml:id="o.j6.a1679.m06p.s019"><lb n="3"/>Je sçay que le Pape ne veut plus enuoyer de nonce qu'on ne luy ait fait satisfaction de ce qui se passa a la mort de l'autre et que sans le Cardinal Cibo il auroit poussé cette affaire plus loin.</s>
+<s xml:id="o.j6.a1679.m06p.s020">qu'il est fort aigri et resolu de ne faire nulle grace.</s>
+<s xml:id="o.j6.a1679.m06p.s021">Ce Cardinal a ce que l'on pretend fait le malade parce qu'il voit que la fermeté du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Pere est inebranlable pour le bien et <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> n'a pu le vaincre sur les dernieres propositions qui sont condamnees.</s>
+<s xml:id="o.j6.a1679.m06p.s022">Et vne personne de creance m'a dit encore ce matin que nous receurions du costé de Rome des choses extraordinaires, et que le plus facheux des affaires de ce pays la c'est qu'ils n'ont pas icy d'habi<add place="above">les</add> gens pour les informer de ce qui s'y passe, et que s'ils l'estoient <choice><abbr>c.oe</abbr><expan>comme</expan></choice> il faut ils n'auroient pas encore parlé sous le nom de l'inquisition dans cette derniere condamnation</s>
+<s xml:id="o.j6.a1679.m06p.s023">C'est que l'internonce est vne creature
+<pb n="33v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f74.item"/><lb n="1"/>du deffaut <add place="above">+</add> a laquelle il n'y a pas lieu de se fier estant fort politique, C'est ce qu'il seroit a propos de faire sçauoir au Pape quand <add place="above">on</add> voudra escrire au Cardinal de <unclear>Nosf</unclear> <gap reason="illisible"/> je feray ce qui sera necessaire.</s>
+<s xml:id="o.j6.a1679.m06p.s024">Au reste Troisvilles <del rend="strikethrough">qui</del> <add place="above">quitte</add> le faubourg, et dit fort que c'est sans ordre par des auis charitables.</s>
+<s xml:id="o.j6.a1679.m06p.s025"><choice><abbr>M.e</abbr><expan>Madame</expan></choice> N. pretend qu'il a dit des merueilles a l'<choice><abbr>archev.</abbr><expan>archeuesque</expan></choice></s>
+<s xml:id="o.j6.a1679.m06p.s026"><del rend="strikethrough"><gap reason="illisible"/></del> Le tumulte augmente et on ne voit personne qui ne se recrie sur ce que l'on vous fait et qui ne dise que c'est vne vangeance trop <del rend="strikethrough">visible</del> marquée qui vous justifie pour le passé et les couure de honte.</s>
+<s xml:id="o.j6.a1679.m06p.s027">On croit que le Pape se desclarera en vostre faueur et que du costé de la Cour on n'a pas intention de le pousser about.</s>
+<s xml:id="o.j6.a1679.m06p.s028">Ce qu'il marque dans son bref qu'on est trompé par des gens qui ne doiuent pas flatter est ce qui desplaist le plus, et ce que l'on attribue a nos amis,</s>
+<s xml:id="o.j6.a1679.m06p.s029">Je souffre <choice><abbr>estrangem.t</abbr><expan>estrangement</expan></choice> de vous voir dans la peine ou vous estes.</s>
+<s xml:id="o.j6.a1679.m06p.s030">On parle tousjours de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de fontevrault, et de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de la Rochefoucault.</s></p>
+<p><s xml:id="o.j6.a1679.m06p.s031"><lb n="2"/>Extrait d'vne lettre d'vne person<supplied reason="reliure">ne</supplied> de grande qualité de la cou<supplied reason="reliure">r</supplied></s>
+<pb n="36r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f79.item"/><fw type="folio" place="top-right">36</fw></p>
+<p><s xml:id="o.j6.a1679.m06p.s032"><lb n="1"/>16 Juin 1679</s></p>
+<p><s xml:id="o.j6.a1679.m06p.s033"><lb n="2"/>La reponse de <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de grammont aux <add place="above">demandes</add> de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Montespend touchant <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'archeuesque n'a pas esté comme on vous a dit.</s>
+<s xml:id="o.j6.a1679.m06p.s034">Il est vray que <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Montespent a demandé a la petite demoiselle si elle connoissoit <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'archeuesque et qu'elle luy a respondu qu'elle n'auoit <choice><abbr>poi.t</abbr><expan>point</expan></choice> cette honneur parceque <unclear>dit</unclear> elle il n'aist jamais venu a nostre maison que lors qu'il y est venu pour faire la belle affaire qu'il y a faitte et qu'il sortit de l'Eglise lors qu'on a voulu chanter le <del rend="strikethrough">Te deum</del> Te deum.</s>
+<s xml:id="o.j6.a1679.m06p.s035">elle luy a demendé ensuitte si elle connoissoit des Jesuits elle luy a respondu que non</s>
+<s xml:id="o.j6.a1679.m06p.s036">Madame a dit que la <del rend="strikethrough">mol</del> morale des Jesuits estoit trop seuere la petite a respondu qu'elle estoit plustost trop lasche
+<pb n="36v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f80.item"/><lb n="1"/>voila ce dit <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Montespen le Roy qui est vostre ennemi qui vient.</s>
+<s xml:id="o.j6.a1679.m06p.s037">Je ne croie pas ce dit elle que le Roy soit nostre ennemi parceque nous prions toujours dieu dans nostre maison pour sa Majesté</s>
+<s xml:id="o.j6.a1679.m06p.s038">voila comme l'affaire s'est passée et la conclusion estoit que <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Montespen dit qu'elle souhaittoit de tout son coeur de pouuoir mettre ses filles dans vostre maison</s>
+<s xml:id="o.j6.a1679.m06p.s039">elle a conté au Roy les reponses de la petite fille mais le Roy n'a <choice><abbr>nullem.t</abbr><expan>nullement</expan></choice> tesmoigné estre scandalisé</s>
+<s xml:id="o.j6.a1679.m06p.s040">il est vray que tout le monde est surpris de la modestie et de la conduite si sage et si serieuse de cette enfant</s>
+<s xml:id="o.j6.a1679.m06p.s041">elle remarque tout ce quelle voit et ne dit rien que lors qu'on l'interoge</s>
+<s xml:id="o.j6.a1679.m06p.s042">lors qu'on la poussée pour sçauoir si elle vouloit estre Religieuse elle
+<pb n="37r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f81.item"/><fw type="folio" place="top-right">37</fw><lb n="1"/>a respondu qu'elle n'estoit point encore en aage de se determiner et que si elle est Religieuse que ce ne sera jamais que dans <choice><abbr>P.R.</abbr><expan>Port-Royal</expan></choice></s>
+<s xml:id="o.j6.a1679.m06p.s043">Madame de montespen souhaitte qu'on l'enuoye a fontewrault on dit qu'il y a vne fille de qualité qui y gouuerne qui aime fort le bien</s></p>
+<p><s xml:id="o.j6.a1679.m06p.s044"><lb n="2"/>Le Roy d'angleterre a la fin a congedié le <choice><abbr>Parlem.t</abbr><expan>Parlement</expan></choice> pour deux mois</s>
+<s xml:id="o.j6.a1679.m06p.s045">nous croions qu'il mettera en liberté les seigneurs Catoliques qui sont prisonniers</s>
+<s xml:id="o.j6.a1679.m06p.s046">il a enuoye querir le Duc d'horcke mais je ne sçay s'il voudra reuenir si tost</s>
+<s xml:id="o.j6.a1679.m06p.s047">il faut pourtant qu'il retourne si le Roy luy commende</s>
+<s xml:id="o.j6.a1679.m06p.s048">tout ira bien auec le temps s'il plaist a Dieu.</s>
+<pb n="37v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f82.item"/></p>
+<p><s xml:id="o.j6.a1679.m06p.s049"><lb n="1"/>Pour Ma tres chere <unclear>Seur</unclear> Angelique Therese <choice><abbr>A. P. R. D. C.</abbr><expan>A Port-Royal des Champs</expan></choice></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1679.m06p">
+<pb n="29r"/>
+<p><s xml:id="m.j6.a1679.m06p.s001" corresp="#o.j6.a1679.m06p.s001">Un sacristain : c'est un jeune homme du Languedoc qui avait été novice à la Trappe, d'où il était sorti pour infirmité.</s>
+<s xml:id="m.j6.a1679.m06p.s002" corresp="#o.j6.a1679.m06p.s002">Il passa ici, et comme on avait besoin d'un sacristain, on l'y a retenu ; il y a environ deux ans.</s></p>
+<p><s xml:id="m.j6.a1679.m06p.s003" corresp="#o.j6.a1679.m06p.s003">Un nommé M. Charles, fils d'un laboureur qui fait valoir une de nos fermes que nous exploitons nous-mêmes ; il y a quarante ans qu'il sert la maison dans cet emploi, et l'on peut dire que nous ne subsistons en grande partie que par ses soins.</s>
+<s xml:id="m.j6.a1679.m06p.s004" corresp="#o.j6.a1679.m06p.s004">Feu Mgr l'archevêque l'obligea à demeurer pour cette raison quand il fit retirer d'ici les autres.</s></p>
+<p><s xml:id="m.j6.a1679.m06p.s005" corresp="#o.j6.a1679.m06p.s005">M. Fontenelle, qui était serviteur de feu M. de La Petitière, et qui s'est donné au service de la maison depuis trois ou quatre ans.</s>
+<s xml:id="m.j6.a1679.m06p.s006" corresp="#o.j6.a1679.m06p.s006">C'est lui qui a l'intendance sur les serviteurs de la basse-cour, qui serre et reçoit les grains, le foin, etc., et qui reçoit les hôtes.</s></p>
+<p><pb n="29v"/><s xml:id="m.j6.a1679.m06p.s007" corresp="#o.j6.a1679.m06p.s007">M. François, qui est un Anglais chassé de son pays pour la foi il y a plus de quarante ans, et qui s'est mis à servir la maison pour avoir une retraite et sa nourriture.</s>
+<s xml:id="m.j6.a1679.m06p.s008" corresp="#o.j6.a1679.m06p.s008">Il a toujours tenu depuis ce temps-là la place d'un jardinier, et il est présentement si vieux et si infirme qu'il n'y a pas huit jours que l'on croyait qu'il se mourait.</s></p>
+<p><s xml:id="m.j6.a1679.m06p.s009" corresp="#o.j6.a1679.m06p.s009">Pour M. Hilaire, il est connu ; c'est pourquoi nous n'en disons rien.</s></p>
+<p><s xml:id="m.j6.a1679.m06p.s010" corresp="#o.j6.a1679.m06p.s010">On a distingué toutes ces personnes des autres domestiques en les faisant appeler « Monsieur », pour leur donner plus d'autorité sur les gens qui dépendent d'eux.</s></p>
+<p><s xml:id="m.j6.a1679.m06p.s011" corresp="#o.j6.a1679.m06p.s011">Il y a de plus un médecin et un chirurgien, dont on ne peut se passer dans un lieu aussi malsain et aussi éloigné de secours que l'est celui-ci.</s>
+<s xml:id="m.j6.a1679.m06p.s012" corresp="#o.j6.a1679.m06p.s012">On les nourrit et on les entretient sans gages.</s></p>
+<p><s xml:id="m.j6.a1679.m06p.s013" corresp="#o.j6.a1679.m06p.s013">Tous les autres domestiques sont valets ou ouvriers nécessaires à la campagne, et ils sont tous à gages.</s>
+<pb n="33r"/></p>
+<p><s xml:id="m.j6.a1679.m06p.s014" corresp="#o.j6.a1679.m06p.s014">Du 7 juin.</s></p>
+<p><s xml:id="m.j6.a1679.m06p.s015" corresp="#o.j6.a1679.m06p.s015">J'ai su que le courroux avait été excité par un bref fort précis.</s>
+<s xml:id="m.j6.a1679.m06p.s016" corresp="#o.j6.a1679.m06p.s016">La dame de vos amies vous l'a mandé.</s>
+<s xml:id="m.j6.a1679.m06p.s017" corresp="#o.j6.a1679.m06p.s017">On s'en prend à qui n'en peut mais.</s>
+<s xml:id="m.j6.a1679.m06p.s018" corresp="#o.j6.a1679.m06p.s018">J'ai su aussi que la comtesse de Gramont avait trouvé l'occasion de parler, et avait dit hautement qu'on s'étonnait de ce qu'on faisait aux religieuses de Port-Royal, qu'on ne savait pas pourquoi leur faire du mal, qu'on l'avait nourrie sept ou huit ans par charité, que c'étaient des créatures admirables ; à cela on répondit : « Tout le monde en parle ainsi, mais c'est le lieu des assemblées et des cabales », et il ne parut nulle aigreur.</s></p>
+<p><s xml:id="m.j6.a1679.m06p.s019" corresp="#o.j6.a1679.m06p.s019">Je sais que le pape ne veut plus envoyer de nonce qu'on ne lui ait donné satisfaction de ce qui se passa à la mort de l'autre, et que sans le cardinal Cibo il aurait poussé cette affaire plus loin.</s>
+<s xml:id="m.j6.a1679.m06p.s020" corresp="#o.j6.a1679.m06p.s020">On dit qu'il est fort aigri et résolu à ne faire nulle grâce.</s>
+<s xml:id="m.j6.a1679.m06p.s021" corresp="#o.j6.a1679.m06p.s021">Ce cardinal, à ce que l'on prétend, fait le malade, parce qu'il voit que la fermeté du Saint-Père est inébranlable pour le bien, et qu'il n'a pu le vaincre sur les dernières propositions qui ont été condamnées.</s>
+<s xml:id="m.j6.a1679.m06p.s022" corresp="#o.j6.a1679.m06p.s022">Et une personne digne de foi m'a dit encore ce matin que nous recevrions du côté de Rome des choses extraordinaires, et que le plus fâcheux, dans les affaires de ce pays-là, c'est qu'ils n'ont pas ici d'habiles gens pour les informer de ce qui s'y passe ; et que, s'ils l'étaient comme il faut, ils n'auraient pas encore parlé sous le nom de l'Inquisition dans cette dernière condamnation.</s>
+<pb n="33v"/><s xml:id="m.j6.a1679.m06p.s023" corresp="#o.j6.a1679.m06p.s023">C'est que l'internonce est une créature du défunt, à laquelle il n'y a pas lieu de se fier, étant fort politique ; c'est ce qu'il serait à propos de faire savoir au pape quand on voudra écrire au cardinal de Norfolk [?] […] ; je ferai ce qui sera nécessaire.</s>
+<s xml:id="m.j6.a1679.m06p.s024" corresp="#o.j6.a1679.m06p.s024">Au reste, Troisvilles quitte le faubourg, et dit hautement que c'est sans ordre, sur des avis charitables.</s>
+<s xml:id="m.j6.a1679.m06p.s025" corresp="#o.j6.a1679.m06p.s025">Mme N. prétend qu'il a dit des merveilles à l'archevêque.</s>
+<s xml:id="m.j6.a1679.m06p.s026" corresp="#o.j6.a1679.m06p.s026">Le tumulte augmente, et on ne voit personne qui ne se récrie sur ce que l'on vous fait, et qui ne dise que c'est une vengeance trop marquée, qui vous justifie pour le passé et les couvre de honte.</s>
+<s xml:id="m.j6.a1679.m06p.s027" corresp="#o.j6.a1679.m06p.s027">On croit que le pape se déclarera en votre faveur, et que du côté de la cour on n'a pas l'intention de le pousser à bout.</s>
+<s xml:id="m.j6.a1679.m06p.s028" corresp="#o.j6.a1679.m06p.s028">Ce qu'il marque dans son bref, qu'on est trompé par des gens qui ne doivent pas flatter, est ce qui déplaît le plus, et ce que l'on attribue à nos amis.</s>
+<s xml:id="m.j6.a1679.m06p.s029" corresp="#o.j6.a1679.m06p.s029">Je souffre étrangement de vous voir dans la peine où vous êtes.</s>
+<s xml:id="m.j6.a1679.m06p.s030" corresp="#o.j6.a1679.m06p.s030">On parle toujours de Mme de Fontevrault et de Mme de La Rochefoucauld.</s></p>
+<p><s xml:id="m.j6.a1679.m06p.s031" corresp="#o.j6.a1679.m06p.s031">Extrait d'une lettre d'une personne de grande qualité de la cour.</s>
+<pb n="36r"/></p>
+<p><s xml:id="m.j6.a1679.m06p.s032" corresp="#o.j6.a1679.m06p.s032">16 juin 1679.</s></p>
+<p><s xml:id="m.j6.a1679.m06p.s033" corresp="#o.j6.a1679.m06p.s033">La réponse de Mlle de Gramont aux questions de Mme de Montespan touchant M. l'archevêque n'a pas été telle qu'on vous l'a dit.</s>
+<s xml:id="m.j6.a1679.m06p.s034" corresp="#o.j6.a1679.m06p.s034">Il est vrai que Mme de Montespan a demandé à la petite demoiselle si elle connaissait M. l'archevêque, et qu'elle lui a répondu qu'elle n'avait point cet honneur, parce que, dit-elle, il n'est jamais venu dans notre maison que lorsqu'il y est venu pour faire la belle affaire qu'il y a faite, et qu'il sortit de l'église lorsqu'on voulut chanter le Te Deum.</s>
+<s xml:id="m.j6.a1679.m06p.s035" corresp="#o.j6.a1679.m06p.s035">Elle lui a demandé ensuite si elle connaissait des jésuites ; elle lui a répondu que non.</s>
+<pb n="36v"/><s xml:id="m.j6.a1679.m06p.s036" corresp="#o.j6.a1679.m06p.s036">Madame a dit que la morale des jésuites était trop sévère ; la petite a répondu qu'elle était plutôt trop lâche. « Voilà, dit Mme de Montespan, le roi, qui est votre ennemi, qui vient. »</s>
+<s xml:id="m.j6.a1679.m06p.s037" corresp="#o.j6.a1679.m06p.s037">« Je ne crois pas, dit-elle, que le roi soit notre ennemi, parce que nous prions toujours Dieu dans notre maison pour Sa Majesté. »</s>
+<s xml:id="m.j6.a1679.m06p.s038" corresp="#o.j6.a1679.m06p.s038">Voilà comment l'affaire s'est passée ; et la conclusion fut que Mme de Montespan dit qu'elle souhaitait de tout son cœur pouvoir mettre ses filles dans votre maison.</s>
+<s xml:id="m.j6.a1679.m06p.s039" corresp="#o.j6.a1679.m06p.s039">Elle a conté au roi les réponses de la petite fille, mais le roi n'a nullement témoigné en être scandalisé.</s>
+<s xml:id="m.j6.a1679.m06p.s040" corresp="#o.j6.a1679.m06p.s040">Il est vrai que tout le monde est surpris de la modestie et de la conduite si sage et si sérieuse de cette enfant.</s>
+<s xml:id="m.j6.a1679.m06p.s041" corresp="#o.j6.a1679.m06p.s041">Elle remarque tout ce qu'elle voit et ne dit rien que lorsqu'on l'interroge.</s>
+<pb n="37r"/><s xml:id="m.j6.a1679.m06p.s042" corresp="#o.j6.a1679.m06p.s042">Lorsqu'on l'a poussée pour savoir si elle voulait être religieuse, elle a répondu qu'elle n'était point encore en âge de se déterminer, et que, si elle est religieuse, ce ne sera jamais qu'à Port-Royal.</s>
+<s xml:id="m.j6.a1679.m06p.s043" corresp="#o.j6.a1679.m06p.s043">Mme de Montespan souhaite qu'on l'envoie à Fontevrault ; on dit qu'il y a une fille de qualité qui y gouverne, qui aime fort le bien.</s></p>
+<p><s xml:id="m.j6.a1679.m06p.s044" corresp="#o.j6.a1679.m06p.s044">Le roi d'Angleterre a enfin congédié le Parlement pour deux mois.</s>
+<s xml:id="m.j6.a1679.m06p.s045" corresp="#o.j6.a1679.m06p.s045">Nous croyons qu'il mettra en liberté les seigneurs catholiques qui sont prisonniers.</s>
+<s xml:id="m.j6.a1679.m06p.s046" corresp="#o.j6.a1679.m06p.s046">Il a envoyé quérir le duc d'York, mais je ne sais s'il voudra revenir si tôt.</s>
+<s xml:id="m.j6.a1679.m06p.s047" corresp="#o.j6.a1679.m06p.s047">Il faut pourtant qu'il revienne si le roi le lui commande.</s>
+<s xml:id="m.j6.a1679.m06p.s048" corresp="#o.j6.a1679.m06p.s048">Tout ira bien avec le temps, s'il plaît à Dieu.</s>
+<pb n="37v"/></p>
+<p><s xml:id="m.j6.a1679.m06p.s049" corresp="#o.j6.a1679.m06p.s049">Pour ma très chère sœur Angélique-Thérèse, à Port-Royal des Champs.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

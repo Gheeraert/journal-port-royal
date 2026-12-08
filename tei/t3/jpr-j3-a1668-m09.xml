@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j3.a1668.m09">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. III : septembre 1668 (fol. 285r–289v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17776</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b525094090</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j3.a1668.m09">
+<pb n="285r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f577.item"/>
+<head><s xml:id="o.j3.a1668.m09.s001"><lb n="1"/>45. Acte Du 24 Sept. 1668.</s></head>
+<p><s xml:id="o.j3.a1668.m09.s002"><lb n="2"/>Aujourd'huy vint quatre <choice><abbr>septemb.</abbr><expan>septembre</expan></choice>
+<lb n="3"/>de la presente année 1668. Je Soussignée
+<lb n="4"/>Sœur Caterine Agnés de Saint Paul
+<lb n="5"/>Arnauld Religieuse Professe de l'abbaye
+<lb n="6"/>de Port Royal du Saint Sacrement et
+<lb n="7"/>cidevant Coadjutrice de feue la <choice><abbr>Reverend.e</abbr><expan>Reverende</expan></choice>
+<lb n="8"/>Mere Marie Angelique Arnauld derniere
+<lb n="9"/>Abbesse titulaire de cette Abbaye apres
+<lb n="10"/>avoir Souscrit volontairement avec toutes
+<fw type="catch" place="bottom">nos</fw><pb n="285v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f578.item"/><lb n="1"/>nos Sœurs à l'acte de procuration que nous
+<lb n="2"/>venons de passer entre nous assemblées Capitu<lb n="3" break="no"/>lairement au son de la Cloche pour n'avoir pu
+<lb n="4"/>faire aprocher aucun Notaire qui auroit reçu <choice><abbr>lad.</abbr><expan>ladite</expan></choice>
+<lb n="5"/>procuration, je me suis crûe obligée de declarer
+<lb n="6"/>devant toute notre Communauté comme je
+<lb n="7"/>fais encore par le present acte, que m'étant
+<lb n="8"/>demise il y a 38. ans de la Coadjutorerie de
+<lb n="9"/>cette abbaye en meme tems que la Susdite
+<lb n="10"/><choice><abbr>Rever.de</abbr><expan>Reverende</expan></choice> Mere Marie Angelique Arnauld
+<lb n="11"/>se demit volontairement de sa Charge
+<lb n="12"/>d'Abbesse pour la rendre Elective et triennale
+<lb n="13"/>ce que nous jugions etre tres utile pour le bien
+<lb n="14"/>Spirituel et le maintien de notre reforme
+<lb n="15"/>nouvellement etablie dans notre Monastere
+<lb n="16"/>par le zele et par les Soins de la Susdite Mere
+<lb n="17"/>Marie Angelique Arnauld. J'estimai
+<lb n="18"/>neanmoins en donnant madite demission
+<lb n="19"/>devoir protester ainsi que je fis alors pardevant
+<lb n="20"/>Notaire par un acte de procuration à raison
+<lb n="21"/>que j'etois absente en datte du 12. Juillet 1630.
+<lb n="22"/>que j'entendois en quittant et abandonnant
+<lb n="23"/>le droit que j'avois a <choice><abbr>notred.</abbr><expan>notredite</expan></choice> Abbaye me
+<lb n="24"/>reserver entiere puissance et liberté d'y rentrer
+<lb n="25"/>en cas de divertissement et que l'abbaïe eut
+<lb n="26"/>à retourner à nomination.</s>
+<s xml:id="o.j3.a1668.m09.s003">Et partant
+<lb n="27"/>étant notoire que c'est contre tout droit et
+<lb n="28"/>justice que notre Sœur Marie de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Dorothée
+<fw type="catch" place="bottom">Perd</fw><pb n="286r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f579.item"/><fw type="folio" place="top-right">286.</fw><lb n="1"/>Perdreau qui s'est intruse il y a prés de trois ans
+<lb n="2"/>en la Charge d'abbesse triennale de nôtre
+<lb n="3"/>Monastere, a de nouveau obtenu par surprise
+<lb n="4"/>un Brevet de <choice><abbr>Sa M.</abbr><expan>Sa Majesté</expan></choice> pour se faire nommer à
+<lb n="5"/><choice><abbr>notred.</abbr><expan>notredite</expan></choice> Abbaye, et qu'encore a present elle sollicite
+<lb n="6"/>ses bulles pour s'y faire confirmer, nous avons
+<lb n="7"/>toutes ensemble comme il est dit ci dessus fait
+<lb n="8"/>nos oppositions et donné nouvelle procuration
+<lb n="9"/>a <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> N. que par nous toutes ensemble nous
+<lb n="10"/>avons fait et constitué notre Procureur <choice><abbr>gñal</abbr><expan>general</expan></choice>
+<lb n="11"/>et Special pour poursuivre nos oppositions
+<lb n="12"/>tant en Cour de Rome que par tout ailleurs
+<lb n="13"/>où il sera besoin à l'effet d'empecher que la
+<lb n="14"/><choice><abbr>Susd.</abbr><expan>Susdite</expan></choice> Sœur Marie de Sainte Dorothée ne
+<lb n="15"/>puisse etre confirmée ny entrer en possession
+<lb n="16"/>du titre et Charge d'abbesse dont j'ai été
+<lb n="17"/>cidevant pourvûe attendu que ma demission
+<lb n="18"/>n'aiant été que conditionelle, elle n'a de
+<lb n="19"/>valeur qu'au cas que le droit d'Election d'une
+<lb n="20"/>abbesse triennale soit conservé à nôtre
+<lb n="21"/>Monastere, ce que je desire de tout mon cœur,
+<lb n="22"/>et dés a present renonce encore de nouveau et
+<lb n="23"/>tres librement pour le lui maintenir à tout
+<lb n="24"/>le droit que je puis pretendre avoir de rentrer
+<lb n="25"/>dans l'abbaye ne m'en voulant servir que
+<lb n="26"/>pour l'opposer à une intrusion injuste qui
+<lb n="27"/>va à la ruine de la discipline et de tout le
+<lb n="28"/>bien spirituel que nous avons travaillé
+<fw type="catch" place="bottom">depuis</fw><pb n="286v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f580.item"/><lb n="1"/>depuis soixante ans a etablir dans ce <choice><abbr>Mon.re</abbr><expan>Monastere</expan></choice>.</s>
+<s xml:id="o.j3.a1668.m09.s004"><lb n="2"/>Fait et dressé en nôtre Susdit Monastere de <choice><abbr>P.</abbr><expan>Port</expan></choice>
+<lb n="3"/><choice><abbr>R. des Ch.</abbr><expan>Royal des Champs</expan></choice> Relu et Signé en presence de
+<lb n="4"/>toute nôtre Communauté a faute de
+<lb n="5"/>Notaires et d'autres temoins, <choice><abbr>led.</abbr><expan>ledit</expan></choice> jour et an
+<lb n="6"/>que dessus</s></p>
+<list>
+<item><s xml:id="o.j3.a1668.m09.s005"><lb n="7"/>Signé <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Caterine Agnés de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Paul.</s></item>
+</list>
+<head><s xml:id="o.j3.a1668.m09.s006"><lb n="8"/>Copie de la Procuration
+<lb n="9"/>de la <choice><abbr>R. M.</abbr><expan>Reverende Mere</expan></choice> Agnés pour
+<lb n="10"/>se demettre de la Coadjutorerie</s></head>
+<p><s xml:id="o.j3.a1668.m09.s007"><lb n="11"/>Cejourdhui douziéme du mois de Juillet
+<lb n="12"/>mil six cens trente aprés midi pardevant
+<lb n="13"/>moi Alexandre Michel Notaires Royal
+<lb n="14"/>et Garde nottes hereditaire établi demeurant
+<lb n="15"/>a Dijon Paroice <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jean, presens les temoins
+<lb n="16"/>au bas nommés, étant a la Grille du Parloir
+<lb n="17"/>du Couvent des Dames Abbesse et Religieuses
+<lb n="18"/>nôtre Dame de Tard à Dijon, constituée
+<lb n="19"/>en sa personne <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Caterine Agnes Arnauld
+<lb n="20"/>Religieuse Coadjutrice en l'abbaye de <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice>
+<lb n="21"/>transferé a Paris, icelle Sœur etant de
+<lb n="22"/>present audit Dijon, laquelle ayant eu avis
+<lb n="23"/>de ses Sœurs les Religieuses en <choice><abbr>lad.</abbr><expan>ladite</expan></choice> abbaye
+<lb n="24"/>de <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice> que Suivant les articles et Statuts
+<lb n="25"/>de leur reformation de la permission en
+<lb n="26"/>octroyée par le Roy, la bonne volonté et
+<fw type="catch" place="bottom">consent</fw><pb n="287r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f581.item"/><fw type="folio" place="top-right">287.</fw><lb n="1"/>consentement des Dames Abbesse et Coadjutrice
+<lb n="2"/>on etoit sur le point de proceder au premier jour
+<lb n="3"/>a l'Election d'une Abbesse et Superieure en
+<lb n="4"/>icelle Abbaïe pour exercer ladite Superiorité
+<lb n="5"/>le tems prefini par les susdits Statuts jusqu'à
+<lb n="6"/>une nouvelle Election et ce moyennant la
+<lb n="7"/>demission de la <choice><abbr>Rev.de</abbr><expan>Reverende</expan></choice> Mere <choice><abbr>S.r</abbr><expan>Sœur</expan></choice> Marie <choice><abbr>Angeliq.</abbr><expan>Angelique</expan></choice>
+<lb n="8"/>Arnauld presentement Abbesse, et <choice><abbr>lad.</abbr><expan>ladite</expan></choice> Sœur
+<lb n="9"/>Caterine Agnés Arnauld <choice><abbr>presentem.t</abbr><expan>presentement</expan></choice> Coadjutrice
+<lb n="10"/>a quoi <choice><abbr>lad.</abbr><expan>ladite</expan></choice> <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Agnés inclinant pour cooperer
+<lb n="11"/>aux Saintes inspirations divines et contri<lb n="12" break="no"/>buer de tout son possible a <choice><abbr>lad.</abbr><expan>ladite</expan></choice> reformation
+<lb n="13"/>et attendu son absence de son Couvent
+<lb n="14"/>ne pouvant assister a <choice><abbr>lad.</abbr><expan>ladite</expan></choice> Election, icelle a de
+<lb n="15"/>bonne volonté créé, nommé, constitué et
+<lb n="16"/>constitue sa procuratrice Speciale a savoir
+<lb n="17"/><choice><abbr>lad.</abbr><expan>ladite</expan></choice> <choice><abbr>R. M.</abbr><expan>Reverende Mere</expan></choice> Marie Angelique Arnauld
+<lb n="18"/>residente à present en <choice><abbr>lad.</abbr><expan>ladite</expan></choice> abbaye de <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice>
+<lb n="19"/>pour et au nom de ladite constituante faire
+<lb n="20"/>toute demission convenable de ladite
+<lb n="21"/>Coadjutorerie en toute telle forme qu'il
+<lb n="22"/>faudra pour ne point retarder ladite nouvelle
+<lb n="23"/>Election de Superieure a faire par lesdites
+<lb n="24"/>Religieuses, a valoir neanmoins ladite
+<lb n="25"/>demission tant et si avant que durera ladite
+<lb n="26"/>reforme et non autrement, pour au cas de
+<lb n="27"/>divertissement (ce que Dieu ne veuille) rentrer
+<lb n="28"/>de nouveau par <choice><abbr>lad.</abbr><expan>ladite</expan></choice> <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Caterine Agnés
+<fw type="catch" place="bottom">dans</fw><pb n="287v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f582.item"/><lb n="1"/>dans son droit de Coadjutorerie, comme si
+<lb n="2"/>jamais elle n'en avoit fait aucune demission
+<lb n="3"/>laquelle pour le Susdit cas de nouvelle presente
+<lb n="4"/>election, icelle Sœur Constituante promet avoir
+<lb n="5"/>pour agreable tout ce <choice><abbr>q̃</abbr><expan>que</expan></choice> <choice><abbr>&amp;c.</abbr><expan>et cetera</expan></choice></s></p>
+<p><s xml:id="o.j3.a1668.m09.s008"><lb n="6"/>La demission de la Mere Angelique
+<lb n="7"/>est pure et Simple.</s></p>
+<p><s xml:id="o.j3.a1668.m09.s009"><lb n="8"/>L'arrêt du grand Conseil pour
+<lb n="9"/>l'enregistrement de Lettres patentes du
+<lb n="10"/>Roy porte que l'Election triennale aura
+<lb n="11"/>lieu tant et si long tems que <choice><abbr>lad.</abbr><expan>ladite</expan></choice> Abbaye
+<lb n="12"/>demeurera en l'état de reforme qu'elle est a
+<lb n="13"/>present; à faute de quoy le Roi pourra
+<lb n="14"/>user de son droit de nomination comme
+<lb n="15"/>auparavant.</s></p>
+<head><s xml:id="o.j3.a1668.m09.s010"><lb n="16"/>46. Acte Du 24. Sept. 1668.</s></head>
+<p><s xml:id="o.j3.a1668.m09.s011"><lb n="17"/>Aujourd'hui vint quatrieme
+<lb n="18"/>Septembre 1668. Nous Soussignées Abbesse
+<lb n="19"/>Prieures et Religieuses de l'Abbaïe et <choice><abbr>Mon.re</abbr><expan>Monastere</expan></choice>
+<lb n="20"/>de <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice> du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement assemblées capi<lb n="21" break="no"/>tulairement au Son de la Cloche en notre
+<lb n="22"/>Monastere de <choice><abbr>P. R. des Ch.</abbr><expan>Port Royal des Champs</expan></choice> declarons
+<lb n="23"/>que nous trouvant depuis trois ans dans
+<lb n="24"/>une si etroite captivité que nous n'avons
+<fw type="catch" place="bottom">encore pu</fw><pb n="288r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f583.item"/><fw type="folio" place="top-right">288.</fw><lb n="1"/>encore pu jusqu'ici trouver aucun moyen de faire
+<lb n="2"/>aprocher de nos Grilles aucun Notaire ou justicier
+<lb n="3"/>pour confirmer et ratifier devant iceux, les Actes
+<lb n="4"/>d'oppositions, appellations et procurations que
+<lb n="5"/>nous aurions passez entre nous, pour opposer et
+<lb n="6"/>apeler de toutes les violences que l'on exerce contre
+<lb n="7"/>nous et au prejudice de nos droits, lesquels on
+<lb n="8"/>usurpe injustement en s'efforçant de nous en
+<lb n="9"/>depouiller et de nous ôter même la connoissance
+<lb n="10"/>de ce que l'on entreprend contre nous par la garde
+<lb n="11"/>exacte que font jour et nuit l'Exent et les archers
+<lb n="12"/>qu'il commande ici afin que nous ne puissions
+<lb n="13"/>en aucune Sorte avoir communication ni de
+<lb n="14"/>bouche ni par ecrit avec personne de qui nous
+<lb n="15"/>puissions etre informés de l'état de nos affaires
+<lb n="16"/>ou recevoir quelque conseil.</s>
+<s xml:id="o.j3.a1668.m09.s012">Cependant la
+<lb n="17"/>providence de Dieu aiant permis que nous
+<lb n="18"/>aïons apris au mois de Juin dernier de la
+<lb n="19"/>presente année 1668 que la <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Marie de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice>
+<lb n="20"/>Dorotée Perdreau Religieuse professe de
+<lb n="21"/>nôtre Monastere laquelle avoit usurpé ci<lb n="22" break="no"/>devant la charge d'abbesse en notre Maison
+<lb n="23"/>de Paris par une election tout à fait
+<lb n="24"/>irreguliere et contraire aux Canons qui fut
+<lb n="25"/>faite de sa personne le 16. Novembre 1665.
+<lb n="26"/>par huit Seulement de nos Sœurs restées
+<lb n="27"/>dans notredit Monastere de Paris contre
+<lb n="28"/>le gré et sans la participation de <choice><abbr>soix.te</abbr><expan>soixante</expan></choice> sept
+<fw type="catch" place="bottom">Relig.</fw><pb n="288v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f584.item"/><lb n="1"/>Religieuses vocales que nous étions icy,
+<lb n="2"/>à laquelle Election nous nous Serions
+<lb n="3"/>oposées dés lors en la maniere que nous
+<lb n="4"/>pûmes le faire par un Acte du 18 Decembre
+<lb n="5"/>ensuivant que nous dressâmes entre nous
+<lb n="6"/>et que nous trouvâmes moyen de faire rendre
+<lb n="7"/>en main propre à <choice><abbr>Mgr</abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> de Paris
+<lb n="8"/>La susdite <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Marie Dorotée auroit encore
+<lb n="9"/>nouvellement obtenu par surprise un brevet
+<lb n="10"/>de <choice><abbr>Sa M.</abbr><expan>Sa Majesté</expan></choice> pour se faire nommer Abbesse
+<lb n="11"/>titulaire et perpetuelle de <choice><abbr>notred.</abbr><expan>notredite</expan></choice> abbaye
+<lb n="12"/>et Monasteres, à raison dequoy nous aurions
+<lb n="13"/>aussitôt et entre nous dressé acte de pro<lb n="14" break="no"/>testation et apellation a l'encontre de <choice><abbr>notred.</abbr><expan>notredite</expan></choice>
+<lb n="15"/><choice><abbr>S.</abbr><expan>Sœur</expan></choice> Marie Dorotée, nous oposant pour les
+<lb n="16"/>raisons y declarées à ladite nomination
+<lb n="17"/>comme derogeante à nos droits et aux
+<lb n="18"/>pouvoirs que nous avons d'elire et nômer
+<lb n="19"/>nous mêmes nôtre Abbesse.</s>
+<s xml:id="o.j3.a1668.m09.s013">Et en outre
+<lb n="20"/>avons encore protesté contre ladite nomi<lb n="21" break="no"/>nation entant qu'elle ne peut être que
+<lb n="22"/>manifestement abusive a raison du droit
+<lb n="23"/>qu'a nôtre Mere Caterine Agnés de <choice><abbr>S.t</abbr><expan>Saint</expan></choice>
+<lb n="24"/>Paul Arnauld s'est reservé pour rentrer en
+<lb n="25"/>possession du titre d'Abbesse en cas que
+<lb n="26"/>notredite abbaye cessât d'etre en élection
+<lb n="27"/>triennale comme il apert par un acte de
+<lb n="28"/>procuration Signé d'icelle pardevant Notaire
+<fw type="catch" place="bottom">le</fw><pb n="289r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f585.item"/><fw type="folio" place="top-right">289.</fw><lb n="1"/>le 12. Juillet 1630. par lequel elle ne donne sa
+<lb n="2"/>demission de la Coadjutorerie de cette abbaye
+<lb n="3"/>dont elle avoit pris possession qu'au cas et pour
+<lb n="4"/>autant de tems que l'Election triennale et la
+<lb n="5"/>reforme Subsisteront dans ce Monastere.</s>
+<s xml:id="o.j3.a1668.m09.s014">Et
+<lb n="6"/>d'autant que lorsque nous dressâmes ledit
+<lb n="7"/>Acte au mois de Juin dernier pour nous
+<lb n="8"/>oposer à ce que dessus nous ne pumes trouver
+<lb n="9"/>aucune voye d'en faire tenir copie à nôtre
+<lb n="10"/>Procureur ni autre et que nous avons demeuré
+<lb n="11"/>jusqu'a ce jour dans la meme impuissance.
+<lb n="12"/>Nous craignons cependant que notredite Sœur
+<lb n="13"/>Marie Dorotée ne continue de poursuivre
+<lb n="14"/>ses injustes entreprises et n'obtienne même
+<lb n="15"/>a notre prejudice des bulles pour se
+<lb n="16"/>confirmer dans ladite intrusion, à raison
+<lb n="17"/>de quoy nous avons resolu quoique tard, d'un
+<lb n="18"/>commun consentement, et par nous toutes
+<lb n="19"/>ensemble, assemblées capitulairement d'elire
+<lb n="20"/>creer et constituer, et dés a present elisons,
+<lb n="21"/>creons et constituons notre procureur <choice><abbr>gñal</abbr><expan>general</expan></choice>
+<lb n="22"/>et Special <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> N. auquel nous avons donné
+<lb n="23"/>et donnons pleine puissance et pouvoir
+<lb n="24"/>de pour nous et en nôtre nom poursuivre
+<lb n="25"/><choice><abbr>nosd.</abbr><expan>nosdites</expan></choice> apellations et oppositions tant en cour de
+<lb n="26"/>Rome que par tout ailleurs ou besoin sera
+<lb n="27"/>plaider, oposer, apeler, presenter Requêtes,
+<lb n="28"/>elire domicile, Substituer un ou plusieurs
+<fw type="catch" place="bottom">proc.</fw><pb n="289v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f586.item"/><lb n="1"/>procureurs et generalement faire tout ce qu'il
+<lb n="2"/>jugera necessaire pour le maintien de nos
+<lb n="3"/>droits et le retablissement de notre Monastere.</s>
+<s xml:id="o.j3.a1668.m09.s015"><lb n="4"/>Fait et dressé en notre Monastere de <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice>
+<lb n="5"/><choice><abbr>des Ch.</abbr><expan>des Champs</expan></choice> en plein Chapitre assemblées capitu<lb n="6" break="no"/>lairement au son de la Cloche pour n'avoir
+<lb n="7"/>pu trouver aucun Notaire à cause de la
+<lb n="8"/>captivité où nous sommes detenues. Relu
+<lb n="9"/>et Signé de nos Seings <choice><abbr>led.</abbr><expan>ledit</expan></choice> jour et an <choice><abbr>q.</abbr><expan>que</expan></choice> dessus</s></p>
+<list>
+<item><s xml:id="o.j3.a1668.m09.s016"><lb n="10"/>Signé de toute la Communauté.</s></item>
+</list>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j3.a1668.m09">
+<pb n="285r"/>
+<head><s xml:id="m.j3.a1668.m09.s001" corresp="#o.j3.a1668.m09.s001">Quarante-cinquième acte, du 24 septembre 1668.</s></head>
+<p><pb n="285v"/><s xml:id="m.j3.a1668.m09.s002" corresp="#o.j3.a1668.m09.s002">Aujourd'hui, vingt-quatre septembre de la présente année 1668, je soussignée, sœur Catherine-Agnès de Saint-Paul Arnauld, religieuse professe de l'abbaye de Port-Royal du Saint-Sacrement et ci-devant coadjutrice de feu la révérende mère Marie-Angélique Arnauld, dernière abbesse titulaire de cette abbaye, après avoir souscrit volontairement avec toutes nos sœurs à l'acte de procuration que nous venons de passer entre nous, assemblées capitulairement au son de la cloche, faute d'avoir pu faire approcher aucun notaire qui aurait reçu ladite procuration, je me suis crue obligée de déclarer devant toute notre communauté, comme je le fais encore par le présent acte, que, m'étant démise il y a trente-huit ans de la coadjutorerie de cette abbaye en même temps que ladite révérende mère Marie-Angélique Arnauld se démit volontairement de sa charge d'abbesse pour la rendre élective et triennale, ce que nous jugions très utile pour le bien spirituel et le maintien de notre réforme nouvellement établie dans notre monastère par le zèle et les soins de ladite mère Marie-Angélique Arnauld, j'estimai néanmoins, en donnant ma démission, devoir protester, ainsi que je le fis alors par-devant notaire, par un acte de procuration (parce que j'étais absente), daté du 12 juillet 1630, que j'entendais, en quittant et abandonnant le droit que j'avais à notre abbaye, me réserver entière puissance et liberté d'y rentrer en cas de détournement et si l'abbaye venait à retourner à la nomination.</s>
+<pb n="286r"/><pb n="286v"/><s xml:id="m.j3.a1668.m09.s003" corresp="#o.j3.a1668.m09.s003">Et partant, étant notoire que c'est contre tout droit et justice que notre sœur Marie de Sainte-Dorothée Perdreau, qui s'est intruse il y a près de trois ans dans la charge d'abbesse triennale de notre monastère, a de nouveau obtenu par surprise un brevet de Sa Majesté pour se faire nommer à notre abbaye, et qu'à présent encore elle sollicite ses bulles pour s'y faire confirmer, nous avons toutes ensemble, comme il est dit ci-dessus, fait nos oppositions et donné nouvelle procuration à Monsieur N., que nous avons toutes ensemble fait et constitué notre procureur général et spécial pour poursuivre nos oppositions, tant en cour de Rome que partout ailleurs où il sera besoin, afin d'empêcher que ladite sœur Marie de Sainte-Dorothée ne puisse être confirmée ni entrer en possession du titre et de la charge d'abbesse dont j'ai été ci-devant pourvue, attendu que ma démission, n'ayant été que conditionnelle, n'a de valeur qu'au cas où le droit d'élire une abbesse triennale est conservé à notre monastère, ce que je désire de tout mon cœur ; et dès à présent je renonce encore de nouveau, et très librement, pour le lui maintenir, à tout le droit que je puis prétendre avoir de rentrer dans l'abbaye, ne voulant m'en servir que pour l'opposer à une intrusion injuste qui va à la ruine de la discipline et de tout le bien spirituel que nous avons travaillé depuis soixante ans à établir dans ce monastère.</s>
+<s xml:id="m.j3.a1668.m09.s004" corresp="#o.j3.a1668.m09.s004">Fait et dressé en notre susdit monastère de Port-Royal-des-Champs, relu et signé en présence de toute notre communauté, faute de notaires et d'autres témoins, lesdits jour et an que dessus.</s></p>
+<list>
+<item><s xml:id="m.j3.a1668.m09.s005" corresp="#o.j3.a1668.m09.s005">Signé : sœur Catherine-Agnès de Saint-Paul.</s></item>
+</list>
+<head><s xml:id="m.j3.a1668.m09.s006" corresp="#o.j3.a1668.m09.s006">Copie de la procuration de la révérende mère Agnès pour se démettre de la coadjutorerie.</s></head>
+<p><pb n="287r"/><pb n="287v"/><s xml:id="m.j3.a1668.m09.s007" corresp="#o.j3.a1668.m09.s007">Aujourd'hui, douzième jour du mois de juillet mil six cent trente, après midi, par-devant moi, Alexandre Michel, notaire royal et garde-notes héréditaire, établi et demeurant à Dijon, paroisse Saint-Jean, en présence des témoins nommés ci-dessous, étant à la grille du parloir du couvent des dames abbesse et religieuses de Notre-Dame de Tart à Dijon, a comparu en personne sœur Catherine-Agnès Arnauld, religieuse coadjutrice en l'abbaye de Port-Royal transférée à Paris, ladite sœur étant présentement à Dijon ; laquelle, ayant été avisée par ses sœurs les religieuses de ladite abbaye de Port-Royal que, suivant les articles et statuts de leur réformation, la permission octroyée par le roi, et la bonne volonté et le consentement des dames abbesse et coadjutrice, on était sur le point de procéder prochainement à l'élection d'une abbesse et supérieure en cette abbaye, pour exercer ladite supériorité pendant le temps fixé par lesdits statuts jusqu'à une nouvelle élection, et ce moyennant la démission de la révérende mère sœur Marie-Angélique Arnauld, présentement abbesse, et de ladite sœur Catherine-Agnès Arnauld, présentement coadjutrice ; à quoi ladite sœur Agnès, inclinant à coopérer aux saintes inspirations divines et à contribuer de tout son possible à ladite réformation, et ne pouvant, en raison de son absence de son couvent, assister à ladite élection, a de bonne volonté créé, nommé et constitué, et constitue, pour sa procuratrice spéciale, ladite révérende mère Marie-Angélique Arnauld, résidant présentement en ladite abbaye de Port-Royal, pour, au nom de ladite constituante, faire toute démission convenable de ladite coadjutorerie, en telle forme qu'il faudra, pour ne point retarder la nouvelle élection de la supérieure que doivent faire lesdites religieuses ; ladite démission ne devant néanmoins valoir qu'aussi longtemps que durera ladite réforme, et non autrement, afin qu'en cas de détournement (ce que Dieu ne veuille) ladite sœur Catherine-Agnès rentre de nouveau dans son droit de coadjutorerie, comme si elle n'en avait jamais fait aucune démission ; laquelle, pour le susdit cas de la nouvelle élection présente, ladite sœur constituante promet d'avoir pour agréable, ainsi que tout ce qui sera fait, etc.</s></p>
+<p><s xml:id="m.j3.a1668.m09.s008" corresp="#o.j3.a1668.m09.s008">La démission de la mère Angélique est pure et simple.</s></p>
+<p><s xml:id="m.j3.a1668.m09.s009" corresp="#o.j3.a1668.m09.s009">L'arrêt du Grand Conseil pour l'enregistrement des lettres patentes du roi porte que l'élection triennale aura lieu tant et si longtemps que ladite abbaye demeurera dans l'état de réforme où elle est présentement ; à défaut de quoi le roi pourra user de son droit de nomination comme auparavant.</s></p>
+<head><s xml:id="m.j3.a1668.m09.s010" corresp="#o.j3.a1668.m09.s010">Quarante-sixième acte, du 24 septembre 1668.</s></head>
+<p><pb n="288r"/><s xml:id="m.j3.a1668.m09.s011" corresp="#o.j3.a1668.m09.s011">Aujourd'hui, vingt-quatre septembre 1668, nous soussignées, abbesse, prieures et religieuses de l'abbaye et monastère de Port-Royal du Saint-Sacrement, assemblées capitulairement au son de la cloche en notre monastère de Port-Royal-des-Champs, déclarons que, nous trouvant depuis trois ans dans une captivité si étroite que nous n'avons encore pu jusqu'ici trouver aucun moyen de faire approcher de nos grilles aucun notaire ou homme de justice pour confirmer et ratifier devant eux les actes d'opposition, d'appel et de procuration que nous avions passés entre nous pour nous opposer et faire appel de toutes les violences que l'on exerce contre nous et au préjudice de nos droits, que l'on usurpe injustement en s'efforçant de nous en dépouiller et de nous ôter même la connaissance de ce que l'on entreprend contre nous, par la garde exacte que font jour et nuit l'exempt et les archers qu'il commande ici, afin que nous ne puissions en aucune sorte avoir communication, ni de vive voix ni par écrit, avec personne de qui nous puissions être informées de l'état de nos affaires ou recevoir quelque conseil.</s>
+<pb n="288v"/><s xml:id="m.j3.a1668.m09.s012" corresp="#o.j3.a1668.m09.s012">Cependant, la providence de Dieu ayant permis que nous apprenions, au mois de juin dernier de la présente année 1668, que sœur Marie de Sainte-Dorothée Perdreau, religieuse professe de notre monastère, qui avait usurpé ci-devant la charge d'abbesse en notre maison de Paris par une élection tout à fait irrégulière et contraire aux canons, faite de sa personne le 16 novembre 1665 par huit seulement de nos sœurs restées dans notre monastère de Paris, contre le gré et sans la participation des soixante-sept religieuses vocales que nous étions ici (élection à laquelle nous nous étions opposées dès lors, de la manière que nous pûmes, par un acte du 18 décembre suivant, que nous dressâmes entre nous et que nous trouvâmes moyen de faire remettre en main propre à Monseigneur l'Archevêque de Paris), que ladite sœur Marie-Dorothée, disons-nous, avait encore nouvellement obtenu par surprise un brevet de Sa Majesté pour se faire nommer abbesse titulaire et perpétuelle de notre abbaye et de nos monastères, nous avons aussitôt dressé entre nous un acte de protestation et d'appel à l'encontre de ladite sœur Marie-Dorothée, nous opposant, pour les raisons qui y sont déclarées, à ladite nomination, comme dérogeant à nos droits et au pouvoir que nous avons d'élire et de nommer nous-mêmes notre abbesse.</s>
+<pb n="289r"/><s xml:id="m.j3.a1668.m09.s013" corresp="#o.j3.a1668.m09.s013">Et nous avons en outre protesté contre ladite nomination, en tant qu'elle ne peut être que manifestement abusive, en raison du droit que notre mère Catherine-Agnès de Saint-Paul Arnauld s'est réservé de rentrer en possession du titre d'abbesse au cas où notre abbaye cesserait d'être en élection triennale, comme il appert par un acte de procuration signé d'elle par-devant notaire le 12 juillet 1630, par lequel elle ne donne sa démission de la coadjutorerie de cette abbaye, dont elle avait pris possession, que dans le cas et pour autant de temps que l'élection triennale et la réforme subsisteront dans ce monastère.</s>
+<pb n="289v"/><s xml:id="m.j3.a1668.m09.s014" corresp="#o.j3.a1668.m09.s014">Et, d'autant que, lorsque nous dressâmes ledit acte au mois de juin dernier pour nous opposer à ce que dessus, nous ne pûmes trouver aucune voie d'en faire tenir copie à notre procureur ni à un autre, et que nous sommes demeurées jusqu'à ce jour dans la même impuissance, et que nous craignons cependant que notre sœur Marie-Dorothée ne continue de poursuivre ses injustes entreprises et n'obtienne même, à notre préjudice, des bulles pour se confirmer dans ladite intrusion, nous avons résolu, quoique tard, d'un commun consentement, et toutes ensemble, assemblées capitulairement, d'élire, créer et constituer, et dès à présent nous élisons, créons et constituons pour notre procureur général et spécial Monsieur N., auquel nous avons donné et donnons pleine puissance et pouvoir de poursuivre pour nous et en notre nom nosdits appels et oppositions, tant en cour de Rome que partout ailleurs où besoin sera, de plaider, s'opposer, faire appel, présenter requêtes, élire domicile, substituer un ou plusieurs procureurs, et généralement faire tout ce qu'il jugera nécessaire pour le maintien de nos droits et le rétablissement de notre monastère.</s>
+<s xml:id="m.j3.a1668.m09.s015" corresp="#o.j3.a1668.m09.s015">Fait et dressé en notre monastère de Port-Royal-des-Champs, en plein chapitre, assemblées capitulairement au son de la cloche, faute d'avoir pu trouver aucun notaire à cause de la captivité où nous sommes détenues ; relu et signé de nos seings lesdits jour et an que dessus.</s></p>
+<list>
+<item><s xml:id="m.j3.a1668.m09.s016" corresp="#o.j3.a1668.m09.s016">Signé de toute la communauté.</s></item>
+</list>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j1.annexe2">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. I : Projet de lettre de la Mère abbesse au roi (fol. 72r–73r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17774</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b9063803w</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j1.annexe2">
+<pb n="72r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f78.item"/>
+<fw type="folio" place="top-right">72.</fw>
+<head><s xml:id="o.j1.annexe2.s001"><lb n="1"/>Projet</s>
+<s xml:id="o.j1.annexe2.s002">La <choice><abbr>M.</abbr><expan>Mere</expan></choice> abbesse au Roy aprez le Mandement des Sept <choice><abbr>G. V.</abbr><expan>Grands Vicaires</expan></choice></s></head>
+<p type="piece"><s xml:id="o.j1.annexe2.s003"><lb n="2"/>Sire</s></p>
+<p><s xml:id="o.j1.annexe2.s004"><lb n="3"/>Nous nous serions contentées dans l'affliction où <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> <choice><abbr>so<hi rend="sup">es</hi></abbr><expan>sommes</expan></choice> de pleurer devant Dieu
+<lb n="4"/>qui est l'appui de ceux qui n'en ont point, si <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> ne croyons que c'est lui meme
+<lb n="5"/>qui <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> renvoye à <choice><abbr>V. M.</abbr><expan>Vostre Majesté</expan></choice> et que c'est par elle et par son extreme bonté qu'il a dessein
+<lb n="6"/>de <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> acorder la grace que <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> lui demandons depuis si long tems.</s>
+<s xml:id="o.j1.annexe2.s005">Car voyant
+<lb n="7"/>que <choice><abbr>V. M.</abbr><expan>Vostre Majesté</expan></choice> se donnant toute entiere et suffisant seule à toutes les necessitez
+<lb n="8"/>de son Estat, se rend accessible et favorable à tous ceux qui ont besoin d'elle
+<lb n="9"/>nous avons cru qu'aprez <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> estre si souvent prosternées devant Dieu pour
+<lb n="10"/>le supplier d'avoir compassion de ses servantes, nous pouvions prendre la
+<lb n="11"/>hardiesse de <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> jetter aux pieds de <choice><abbr>V. M.</abbr><expan>Vostre Majesté</expan></choice> pour trouver en elle la protection
+<lb n="12"/>qu'elle ne refuse pas au moindre de ses sujets.</s>
+<s xml:id="o.j1.annexe2.s006">Et <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> esperons, Sire, que
+<lb n="13"/><choice><abbr>V. M.</abbr><expan>Vostre Majesté</expan></choice> se portera d'elle meme à <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> accorder cette grace, s'il lui plaist
+<lb n="14"/>d'entendre en peu de mots l'estat où est reduite cette maison.</s>
+<s xml:id="o.j1.annexe2.s007">Ayant
+<lb n="15"/>receu, Sire, depuis peu un nouveau Mandement qui frappe de
+<lb n="16"/>censures Ecclesiastiques tous ceux qui ne feront pas ponctuellement
+<lb n="17"/>tout ce qui y est ordonné ;</s>
+<s xml:id="o.j1.annexe2.s008">Nous avons appris en meme tems, Sire, que le
+<lb n="18"/>pouvoir de ceux qui l'ont fait estoit contesté par les premieres puissances
+<lb n="19"/>de l'Eglise.</s>
+<s xml:id="o.j1.annexe2.s009">Et ayant fait consulter sur cette affaire les personnes pu<lb n="20" break="no"/>bliques qui sçavent les usages et les coutumes de l'Eglise, ils nous ont
+<lb n="21"/>repondu qu'outre que le pouvoir de ces <choice><abbr>pers<hi rend="sup">es</hi></abbr><expan>personnes</expan></choice> est combattu avec grand<supplied reason="reliure">e</supplied>
+<lb n="22"/>de raison, quand meme ils l'auroient, <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> ils le pretendent, il
+<lb n="23"/>est certain qu'ils en abuseroient, et qu'ils en passeroient visiblement
+<lb n="24"/>les bornes par leur <choice><abbr>Mandem<hi rend="sup">t</hi></abbr><expan>Mandement</expan></choice> en faisant ce qui est hors de leur mi<lb n="25" break="no"/>nistere, et en traittant les enfans de l'Eglise avec une rigueur in<lb n="26" break="no"/><choice><abbr>finim<hi rend="sup">t</hi></abbr><expan>finiment</expan></choice> éloignée de son esprit.</s>
+<s xml:id="o.j1.annexe2.s010">Qu'ainsi <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> devions <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> servir de la
+<lb n="27"/>voye de l'appel <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> estant un secours que l'Eglise meme a prouv<supplied reason="reliure">é</supplied>
+<lb n="28"/>à tous les fidelles, afin qu'on ne precipitast jamais la con<lb n="29" break="no"/><choice><abbr>damna<hi rend="sup">on</hi></abbr><expan>damnation</expan></choice> des accusez, et qu'elle ne veut pas pour ce sujet qu'on
+<lb n="30"/>refuse à ses plus grands ennemis.</s>
+<s xml:id="o.j1.annexe2.s011">Voila, Sire, la conduite que <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice>
+<lb n="31"/>avons cru estre obligées de tenir.</s>
+<s xml:id="o.j1.annexe2.s012">Nous serons toujours tres pres<lb n="32" break="no"/>tes à rendre compte de nos mœurs et de notre foi à nos Superieurs
+<lb n="33"/>legitimes, <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> estions deja tres disposées à le faire devant celui
+<lb n="34"/>que <choice><abbr>V. M.</abbr><expan>Vostre Majesté</expan></choice> avoit destiné notre Superieur en le nommant à l'Ar<pb n="72v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f79.item"/><lb n="1" break="no"/>chevesché de Paris, et <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> le <choice><abbr>so<hi rend="sup">es</hi></abbr><expan>sommes</expan></choice> encore à l'égard de celui qu'elle a depuis
+<lb n="2"/>peu honnoré de cette charge.</s>
+<s xml:id="o.j1.annexe2.s013">Car <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> Dieu <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> commande de le regar<lb n="3" break="no"/>der en la personne de ceux qu'il appelle nos Superieurs, et qu'il leur
+<lb n="4"/>donne aussi une charité Episcopale et une tendresse <choice><abbr>vrayem<hi rend="sup">t</hi></abbr><expan>vrayement</expan></choice> pater<lb n="5" break="no"/>nelle pour les ames qu'il leur a confiées, nous esperons que quand
+<lb n="6"/><choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> leur aurons ouvert notre Cœur, et que <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> leur ferons connoistre
+<lb n="7"/>notre attachement inviolable à la foi et au <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Siege, et notre
+<lb n="8"/>profond respect pour toutes les puissances et les <choice><abbr>ordon<hi rend="sup">ces</hi></abbr><expan>ordonnances</expan></choice> de l'Eglise,
+<lb n="9"/>ils seront eux memes satisfaits, et asseureront <choice><abbr>V. M.</abbr><expan>Vostre Majesté</expan></choice> de la sincerité de
+<lb n="10"/>notre foi et de notre soumission.</s>
+<s xml:id="o.j1.annexe2.s014">Cependant, Sire, quoique <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice>
+<lb n="11"/>n'ayons rien fait dans cet appel que ce qui est <choice><abbr>entierem<hi rend="sup">t</hi></abbr><expan>entierement</expan></choice> conforme
+<lb n="12"/>aux regles de l'Eglise, on veut faire passer cette conduite si juste et
+<lb n="13"/>si autorisée pour une hardiesse insupportable.</s>
+<s xml:id="o.j1.annexe2.s015">Et <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> <del rend="strikethrough">ceux</del> entre
+<lb n="14"/>ceux qui ont fait le <choice><abbr>mandem<hi rend="sup">t</hi></abbr><expan>mandement</expan></choice>, il y en a qui se sont declarez par
+<lb n="15"/>des livres publics, ennemis de cette maison, et qui en parlent en<lb n="16" break="no"/>core avec aigreur et une animosité qui seule les rendroit recusables,
+<lb n="17"/>On fait courir contre <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> des bruits scandaleux en disant qu'on
+<lb n="18"/>viendra bientost <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> arracher le <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> <choice><abbr>Sacrem<hi rend="sup">t</hi></abbr><expan>Sacrement</expan></choice> et qu'on nous traittera
+<lb n="19"/><choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> des personnes excommuniées et <choice><abbr>manifestem<hi rend="sup">t</hi></abbr><expan>manifestement</expan></choice> heretiques, quoi
+<lb n="20"/>qu'en meme tems ceux qui parlent ainsi <unclear>des</unclear> soient contraints
+<lb n="21"/>de reconnoitre que <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> ne le <choice><abbr>so<hi rend="sup">es</hi></abbr><expan>sommes</expan></choice> pas.</s>
+<s xml:id="o.j1.annexe2.s016">Nous n'ignorons pas, Sire,
+<lb n="22"/>combien il est aisé de donner une face odieuse à ce qui de soy<lb n="23" break="no"/>meme est tres innocent, et d'achever de ruiner de pauvres filles
+<lb n="24"/>à qui il ne reste que les larmes dans leur affliction, et qui sont
+<lb n="25"/>abandonnées de tout le monde.</s>
+<s xml:id="o.j1.annexe2.s017">Nous avons aussi oüi dire que
+<lb n="26"/>ceux qui depuis long tems ont paru opposez à cette maison, et qui
+<lb n="27"/>ont l'honneur d'approcher de <choice><abbr>V. M.</abbr><expan>Vostre Majesté</expan></choice> s'asseurent d'avoir <choice><abbr>tellem<hi rend="sup">t</hi></abbr><expan>tellement</expan></choice>
+<lb n="28"/>fermé toutes les entrées afin qu'on ne puisse l'informer de notre
+<lb n="29"/>innocence, que quand quelques uns en seroient tres persuadez,
+<lb n="30"/>ils n'oseroient neanmoins en rien temoigner devant elle, parce
+<lb n="31"/>que s'ils disoient la moindre chose en notre faveur, au lieu
+<lb n="32"/>d'empescher qu'on ne <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> tinst pour suspectes, ils le deviendroient
+<lb n="33"/>eux memes.</s>
+<s xml:id="o.j1.annexe2.s018">Mais, Sire, nonobstant tous ces obstacles <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> esperons
+<lb n="34"/>en Dieu, et aprez lui en la protection de <choice><abbr>V. M.</abbr><expan>Vostre Majesté</expan></choice> puisqu'elle prend
+<lb n="35"/>plaisir à escouter et examiner tout, et que ne se laissant prevenir
+<lb n="36"/>ni par soy meme ni par les autres, elle veut juger des choses
+<fw type="catch" place="bottom">selon</fw><pb n="73r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f79.item"/><fw type="folio" place="top-right">73.</fw><lb n="1"/>selon qu'elles sont en elles memes, Nous esperons qu'elle se conduira
+<lb n="2"/>en cette rencontre <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> ont fait les plus grands Rois, qui ont
+<lb n="3"/>toujours cru qu'ils devoient se rendre comme Dieu l'azile de
+<lb n="4"/>ceux qui se trouvent destituez de tout secours.</s>
+<s xml:id="o.j1.annexe2.s019">Elle se laissera tou<lb n="5" break="no"/>cher sans doute aux larmes d'une Communauté de six vint filles,
+<lb n="6"/>qui offrant sans cesse à Dieu leurs prieres pour attirer ses graces
+<lb n="7"/>sur <choice><abbr>V. M.</abbr><expan>Vostre Majesté</expan></choice> la suplient de ne permettre pas qu'on precipite rien
+<lb n="8"/>dans une affaire de cette importance, ni qu'on trouble l'ordre de
+<lb n="9"/>l'Eglise qui veut qu'elle soit suspendüe, jusqu'à <del rend="strikethrough"><gap reason="illisible"/></del> <add place="above">ce que celuy qu'il a plu à</add>
+<lb n="10"/>Dieu de <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> donner pour Archevesque et pour pere soit en estat
+<lb n="11"/>de prendre une connoissance entiere de tout ce qui regarde
+<lb n="12"/>notre maison.</s>
+<s xml:id="o.j1.annexe2.s020">C'est la tres humble supplication, Sire, que
+<lb n="13"/>fait à <choice><abbr>V. M.</abbr><expan>Vostre Majesté</expan></choice> au nom de toutes ses Sœurs celle qui s'estimant
+<lb n="14"/>la moindre de toutes est avec un tres profond respect.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j1.annexe2">
+<pb n="72r"/>
+<head><s xml:id="m.j1.annexe2.s001" corresp="#o.j1.annexe2.s001">Projet.</s>
+<s xml:id="m.j1.annexe2.s002" corresp="#o.j1.annexe2.s002">La Mère abbesse au roi, après le mandement des sept grands vicaires.</s></head>
+<p type="piece"><s xml:id="m.j1.annexe2.s003" corresp="#o.j1.annexe2.s003">Sire,</s></p>
+<p><s xml:id="m.j1.annexe2.s004" corresp="#o.j1.annexe2.s004">Nous nous serions contentées, dans l'affliction où nous sommes, de pleurer devant Dieu, qui est l'appui de ceux qui n'en ont point, si nous ne croyions que c'est lui-même qui nous renvoie à Votre Majesté, et que c'est par elle et par son extrême bonté qu'il a dessein de nous accorder la grâce que nous lui demandons depuis si longtemps.</s>
+<s xml:id="m.j1.annexe2.s005" corresp="#o.j1.annexe2.s005">Car, voyant que Votre Majesté, se donnant tout entière et suffisant seule à toutes les nécessités de son État, se rend accessible et favorable à tous ceux qui ont besoin d'elle, nous avons cru qu'après nous être si souvent prosternées devant Dieu pour le supplier d'avoir compassion de ses servantes, nous pouvions prendre la hardiesse de nous jeter aux pieds de Votre Majesté pour trouver en elle la protection qu'elle ne refuse pas au moindre de ses sujets.</s>
+<s xml:id="m.j1.annexe2.s006" corresp="#o.j1.annexe2.s006">Et nous espérons, Sire, que Votre Majesté se portera d'elle-même à nous accorder cette grâce, s'il lui plaît d'entendre en peu de mots l'état où est réduite cette maison.</s>
+<s xml:id="m.j1.annexe2.s007" corresp="#o.j1.annexe2.s007">Ayant reçu, Sire, depuis peu un nouveau mandement qui frappe de censures ecclésiastiques tous ceux qui ne feront pas ponctuellement tout ce qui y est ordonné,</s>
+<s xml:id="m.j1.annexe2.s008" corresp="#o.j1.annexe2.s008">nous avons appris en même temps, Sire, que le pouvoir de ceux qui l'ont fait était contesté par les premières puissances de l'Église.</s>
+<s xml:id="m.j1.annexe2.s009" corresp="#o.j1.annexe2.s009">Et ayant fait consulter sur cette affaire les personnes publiques qui savent les usages et les coutumes de l'Église, elles nous ont répondu qu'outre que le pouvoir de ces personnes est combattu avec grande raison, quand même ils l'auraient, comme ils le prétendent, il est certain qu'ils en abuseraient, et qu'ils en passeraient visiblement les bornes par leur mandement, en faisant ce qui est hors de leur ministère et en traitant les enfants de l'Église avec une rigueur infiniment éloignée de son esprit.</s>
+<s xml:id="m.j1.annexe2.s010" corresp="#o.j1.annexe2.s010">Qu'ainsi nous devions nous servir de la voie de l'appel, comme étant un secours que l'Église même a prouvé [?] à tous les fidèles, afin qu'on ne précipitât jamais la condamnation des accusés, et qu'elle ne veut pas, pour ce sujet, qu'on refuse à ses plus grands ennemis.</s>
+<s xml:id="m.j1.annexe2.s011" corresp="#o.j1.annexe2.s011">Voilà, Sire, la conduite que nous avons cru être obligées de tenir.</s>
+<pb n="72v"/><s xml:id="m.j1.annexe2.s012" corresp="#o.j1.annexe2.s012">Nous serons toujours très prêtes à rendre compte de nos mœurs et de notre foi à nos supérieurs légitimes, comme nous étions déjà très disposées à le faire devant celui que Votre Majesté avait destiné pour notre supérieur en le nommant à l'archevêché de Paris, et comme nous le sommes encore à l'égard de celui qu'elle a depuis peu honoré de cette charge.</s>
+<s xml:id="m.j1.annexe2.s013" corresp="#o.j1.annexe2.s013">Car, comme Dieu nous commande de le regarder en la personne de ceux qu'il appelle nos supérieurs, et qu'il leur donne aussi une charité épiscopale et une tendresse vraiment paternelle pour les âmes qu'il leur a confiées, nous espérons que, quand nous leur aurons ouvert notre cœur et que nous leur ferons connaître notre attachement inviolable à la foi et au Saint-Siège, et notre profond respect pour toutes les puissances et les ordonnances de l'Église, ils seront eux-mêmes satisfaits, et assureront Votre Majesté de la sincérité de notre foi et de notre soumission.</s>
+<s xml:id="m.j1.annexe2.s014" corresp="#o.j1.annexe2.s014">Cependant, Sire, quoique nous n'ayons rien fait dans cet appel que ce qui est entièrement conforme aux règles de l'Église, on veut faire passer cette conduite si juste et si autorisée pour une hardiesse insupportable.</s>
+<s xml:id="m.j1.annexe2.s015" corresp="#o.j1.annexe2.s015">Et comme, entre ceux qui ont fait le mandement, il y en a qui se sont déclarés par des livres publics ennemis de cette maison, et qui en parlent encore avec aigreur et une animosité qui seule les rendrait récusables, on fait courir contre nous des bruits scandaleux, en disant qu'on viendra bientôt nous arracher le saint sacrement, et qu'on nous traitera comme des personnes excommuniées et manifestement hérétiques, quoiqu'en même temps ceux qui parlent ainsi de nous soient contraints de reconnaître que nous ne le sommes pas.</s>
+<s xml:id="m.j1.annexe2.s016" corresp="#o.j1.annexe2.s016">Nous n'ignorons pas, Sire, combien il est aisé de donner une face odieuse à ce qui de soi-même est très innocent, et d'achever de ruiner de pauvres filles à qui il ne reste que les larmes dans leur affliction, et qui sont abandonnées de tout le monde.</s>
+<s xml:id="m.j1.annexe2.s017" corresp="#o.j1.annexe2.s017">Nous avons aussi ouï dire que ceux qui depuis longtemps ont paru opposés à cette maison, et qui ont l'honneur d'approcher de Votre Majesté, s'assurent d'avoir tellement fermé toutes les entrées, afin qu'on ne puisse l'informer de notre innocence, que, quand quelques-uns en seraient très persuadés, ils n'oseraient néanmoins en rien témoigner devant elle, parce que, s'ils disaient la moindre chose en notre faveur, au lieu d'empêcher qu'on ne nous tînt pour suspectes, ils le deviendraient eux-mêmes.</s>
+<pb n="73r"/><s xml:id="m.j1.annexe2.s018" corresp="#o.j1.annexe2.s018">Mais, Sire, nonobstant tous ces obstacles, nous espérons en Dieu, et après lui en la protection de Votre Majesté, puisqu'elle prend plaisir à écouter et à examiner tout, et que, ne se laissant prévenir ni par soi-même ni par les autres, elle veut juger des choses selon qu'elles sont en elles-mêmes ; nous espérons qu'elle se conduira en cette rencontre comme ont fait les plus grands rois, qui ont toujours cru qu'ils devaient se rendre, comme Dieu, l'asile de ceux qui se trouvent destitués de tout secours.</s>
+<s xml:id="m.j1.annexe2.s019" corresp="#o.j1.annexe2.s019">Elle se laissera toucher sans doute aux larmes d'une communauté de six-vingts filles qui, offrant sans cesse à Dieu leurs prières pour attirer ses grâces sur Votre Majesté, la supplient de ne permettre pas qu'on précipite rien dans une affaire de cette importance, ni qu'on trouble l'ordre de l'Église, qui veut qu'elle soit suspendue jusqu'à ce que celui qu'il a plu à Dieu de nous donner pour archevêque et pour père soit en état de prendre une connaissance entière de tout ce qui regarde notre maison.</s>
+<s xml:id="m.j1.annexe2.s020" corresp="#o.j1.annexe2.s020">C'est la très humble supplication, Sire, que fait à Votre Majesté, au nom de toutes ses sœurs, celle qui, s'estimant la moindre de toutes, est avec un très profond respect, [etc.]</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

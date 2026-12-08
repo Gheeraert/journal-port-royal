@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1679.m04p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : avril 1679, pièce insérée (fol. 254r–254v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1679.m04p">
+<pb n="254r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f509.item"/>
+<fw type="folio" place="top-right">254</fw>
+<head><s xml:id="o.j5.a1679.m04p.s001"><lb n="1"/>Par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Chaudon Vicaire <add place="above">de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jacques</add> du haut pas a <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> l'Evesque d'Autun.</s></head>
+<head><s xml:id="o.j5.a1679.m04p.s002"><lb n="2"/>Le 20. Avril au soir 1679. Aux Carmelites</s></head>
+<p><s xml:id="o.j5.a1679.m04p.s003"><lb n="3"/>Monseigneur Nous vous apportons le corps de tres haute &amp; tres puissante Princesse Madame Anne Genevieve <supplied reason="reliure">de</supplied> Bourbon Princesse du sang Duchesse Douairiere de <supplied reason="reliure">L</supplied>ongueville.</s>
+<s xml:id="o.j5.a1679.m04p.s004">Nous venons vous demander pour elle dans <supplied reason="reliure">c</supplied>e lieu si saint &amp; si venerable la sepulture Ecclesiastique.</s>
+<s xml:id="o.j5.a1679.m04p.s005"><supplied reason="reliure">I</supplied>l est de l'usage de l'Eglise, Monseigneur &amp; de la pieté méme <supplied reason="reliure">d</supplied>e vous rendre témoignage de sa foy.</s>
+<s xml:id="o.j5.a1679.m04p.s006">Mais que pouvons nous <supplied reason="reliure">v</supplied>ous en dire a vous Monseigneur, qui la connoissiez tres parfaitement.</s>
+<s xml:id="o.j5.a1679.m04p.s007">Il suffit de vous avoir nommé son nom auguste, <supplied reason="reliure">&amp;</supplied> apres cela il faudroit demeurer dans un respectueux silence, <supplied reason="reliure">q</supplied>ui en diroit assez, &amp; qui conviendroit méme beaucoup mieux <supplied reason="reliure">a</supplied> la douleur que nous avons de l'avoir perduë.</s>
+<s xml:id="o.j5.a1679.m04p.s008">Mais si nous prenons la resolution de nous taire, écoutons tout ce qui nous parle <supplied reason="reliure">e</supplied>n faveur de cette incomparable Princesse.</s>
+<s xml:id="o.j5.a1679.m04p.s009">Les pierres des Temples <supplied reason="reliure">q</supplied>u'elle a bastis en l'honneur du Dieu vivant parlent; Les pau<supplied reason="reliure">v</supplied>res qu'elle a nourris, visitez &amp; consolez, parlent; Les peuples
+<pb n="254v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f510.item"/><lb n="1"/>de cette grande Ville &amp; des Provinces a qui elle a donné de si grands exemples, parlent aussy.</s>
+<s xml:id="o.j5.a1679.m04p.s010">Ce Monastere ou elle a passé tant de temps dans la pratique des exercices les plus saints &amp; les plus reguliers parlent; L'Eglise méme dont les interests luy ont esté toûjours si cheres parle pour cette pieuse Princesse.</s>
+<s xml:id="o.j5.a1679.m04p.s011">Enfin Monseigneur, sa mort precieuse que vous avez veuë aussy bien que sa vie &amp; qui en a esté la couronne &amp; la perfection parle si affirmativement.</s>
+<s xml:id="o.j5.a1679.m04p.s012">Et c'est sur ces témoignages avantageux que tout le monde est prevenu pour Madame de Longueville, d'une opinion &amp; d'une veneration toute particuliere, &amp; que nous vous demandons Monseigneur, pour cette grande &amp; Sainte Princesse, l'honneur de la sepulture &amp; les prieres Ecclesiasti<supplied reason="reliure">ques</supplied>.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1679.m04p">
+<pb n="254r"/>
+<head><s xml:id="m.j5.a1679.m04p.s001" corresp="#o.j5.a1679.m04p.s001">DE M. CHAUDON, VICAIRE DE SAINT-JACQUES-DU-HAUT-PAS, À MONSEIGNEUR L'ÉVÊQUE D'AUTUN.</s></head>
+<head><s xml:id="m.j5.a1679.m04p.s002" corresp="#o.j5.a1679.m04p.s002">Le 20 avril 1679, au soir, aux Carmélites.</s></head>
+<p><s xml:id="m.j5.a1679.m04p.s003" corresp="#o.j5.a1679.m04p.s003">« Monseigneur, nous vous apportons le corps de très haute et très puissante princesse Madame Anne-Geneviève de Bourbon, princesse du sang, duchesse douairière de Longueville.</s>
+<s xml:id="m.j5.a1679.m04p.s004" corresp="#o.j5.a1679.m04p.s004">Nous venons vous demander pour elle, en ce lieu si saint et si vénérable, la sépulture ecclésiastique.</s>
+<s xml:id="m.j5.a1679.m04p.s005" corresp="#o.j5.a1679.m04p.s005">Il est de l'usage de l'Église, Monseigneur, et de la piété même, de vous rendre témoignage de sa foi.</s>
+<s xml:id="m.j5.a1679.m04p.s006" corresp="#o.j5.a1679.m04p.s006">Mais que pouvons-nous vous en dire, à vous, Monseigneur, qui la connaissiez très parfaitement ?</s>
+<s xml:id="m.j5.a1679.m04p.s007" corresp="#o.j5.a1679.m04p.s007">Il suffit de vous avoir dit son nom auguste, et après cela il faudrait demeurer dans un respectueux silence, qui en dirait assez, et qui conviendrait même beaucoup mieux à la douleur que nous avons de l'avoir perdue.</s>
+<s xml:id="m.j5.a1679.m04p.s008" corresp="#o.j5.a1679.m04p.s008">Mais si nous prenons la résolution de nous taire, écoutons tout ce qui nous parle en faveur de cette incomparable princesse.</s>
+<pb n="254v"/><s xml:id="m.j5.a1679.m04p.s009" corresp="#o.j5.a1679.m04p.s009">Les pierres des temples qu'elle a bâtis en l'honneur du Dieu vivant parlent ; les pauvres qu'elle a nourris, visités et consolés parlent ; les peuples de cette grande ville et des provinces, à qui elle a donné de si grands exemples, parlent aussi.</s>
+<s xml:id="m.j5.a1679.m04p.s010" corresp="#o.j5.a1679.m04p.s010">Ce monastère, où elle a passé tant de temps dans la pratique des exercices les plus saints et les plus réguliers, parle ; l'Église même, dont les intérêts lui ont toujours été si chers, parle pour cette pieuse princesse.</s>
+<s xml:id="m.j5.a1679.m04p.s011" corresp="#o.j5.a1679.m04p.s011">Enfin, Monseigneur, sa mort précieuse, que vous avez vue aussi bien que sa vie, et qui en a été la couronne et la perfection, parle si affirmativement.</s>
+<s xml:id="m.j5.a1679.m04p.s012" corresp="#o.j5.a1679.m04p.s012">Et c'est sur ces témoignages avantageux que tout le monde a conçu pour Madame de Longueville une opinion et une vénération toute particulières, et que nous vous demandons, Monseigneur, pour cette grande et sainte princesse, l'honneur de la sépulture et les prières ecclésiastiques. »</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

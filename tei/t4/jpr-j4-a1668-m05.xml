@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j4.a1668.m05">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. IV : mai 1668 (fol. 19v–21r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17777</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509428c</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j4.a1668.m05">
+<pb n="19v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f44.item"/>
+<fw type="head" place="top-right">May 3. 4. 10. 12. 17.</fw>
+<head><s xml:id="o.j4.a1668.m05.s001"><lb n="1"/>May</s></head>
+<p><s xml:id="o.j4.a1668.m05.s002"><lb n="2"/><del rend="strikethrough">Le Jeudy <choice><abbr>3.me</abbr><expan>troisiesme</expan></choice></del> le frere de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> des Landres arriva le soir aux
+<lb n="3"/>Granges.</s>
+<s xml:id="o.j4.a1668.m05.s003">Le Vendredy <choice><abbr>4.e</abbr><expan>quatriesme</expan></choice> il s'en retourna sans avoir vu sa
+<lb n="4"/>Sœur ni estre seulement descendu ici bas, à cause qu'il n'avoit
+<lb n="5"/>point d'ordre de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> L'Archevesque.</s></p>
+<p><s xml:id="o.j4.a1668.m05.s004"><lb n="6"/><add place="above">le jeudi <choice><abbr>3.em</abbr><expan>troisiesme</expan></choice></add>
+<lb n="7"/><del rend="strikethrough">Ce mesme jour</del> un des Gardes apprit <del rend="strikethrough">à Louis le jardinier</del> que
+<lb n="8"/>ma Sœur Dorothée estoit abesse titulaire que le Roy luy
+<lb n="9"/>avoit donné le brevet et que l'on attendoit ses bulles. <del rend="strikethrough"><unclear>Cela</unclear></del>
+<lb n="10"/><del rend="strikethrough"><unclear>ayant redit cette nouvelle ici dedans on la dit ensuitte à la</unclear></del>
+<lb n="11"/><del rend="strikethrough">communauté</del> ....</s></p>
+<p><s xml:id="o.j4.a1668.m05.s005"><lb n="12"/>Le Jeudy 10. jour de <del rend="strikethrough">l'Ascension apres la premiere messe</del>
+<lb n="13"/><supplied reason="reliure">{M.r|Monsieur} {?Laurelut} prestre venu le soir de Paris</supplied> porta le Viatique à
+<lb n="14"/>Charles Doucet un de nos jardiniers qui estoit malade depuis le
+<lb n="15"/>Samedy d'auparavant d'une grosse fievre avec des redouble<lb n="16" break="no"/>mens de tierce et oppression.</s>
+<s xml:id="o.j4.a1668.m05.s006">Il luy avoit pris la nuit un
+<lb n="17"/>grand estouffement qui l'avoit obligé de demander avec
+<lb n="18"/>instance un prestre pour se confesser et croyant qu'il alloit
+<lb n="19"/>mourir, De sorte que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Rey n'estant pas en estat de se lever on fut
+<lb n="20"/>contraint de le faire confesser promptement par cet Ecclesiastique
+<lb n="21"/>qui n'estoit arrivé que la veille.</s>
+<s xml:id="o.j4.a1668.m05.s007">Cet accident diminua neanmoins
+<lb n="22"/>ensuitte d'une seignée que l'on lui fit à l'heure mesme et ainsi on
+<lb n="23"/>differa jusqu'au lendemain matin à luy donner les sacremens.</s></p>
+<p><s xml:id="o.j4.a1668.m05.s008"><lb n="24"/>Le Samedy <choice><abbr>12.e</abbr><expan>douziesme</expan></choice> <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Hamon le trouva fort empiré et craignant
+<lb n="25"/>qu'il ne pust passer la nuit lui fit donner l'extreme onction entre
+<lb n="26"/>8. et 9. heures du soir par l'Ecclesiastique dont nous avons parlé,
+<lb n="27"/><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Rey n'estant pas en estat de le faire comme il l'auroit bien
+<lb n="28"/>voulu.</s></p>
+<p><s xml:id="o.j4.a1668.m05.s009"><lb n="29"/>Le Jeudy <choice><abbr>17.e</abbr><expan>dixseptiesme</expan></choice> il mourut durant que l'on chantoit Vespres de
+<lb n="30"/>l'octave apres l'adoration.</s>
+<s xml:id="o.j4.a1668.m05.s010">On sonna son glais à la grosse cloche
+<lb n="31"/>pendant quoi nous dismes Vespres des morts pour luy, et le soir
+<lb n="32"/>à l'heure de la lecture de Complies le premier nocturne de Vi<lb n="33" break="no"/>giles, l'un et l'autre en psalmodiant ....</s></p>
+<p><s xml:id="o.j4.a1668.m05.s011"><lb n="34"/>Il faut ici remarquer en passant le peu <add place="above">de raison et</add> d'uniformité des
+<fw type="catch" place="bottom">qu'il y a dans</fw><pb n="20r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f45.item"/><fw type="folio" place="top-right">20.</fw><fw type="head" place="top-right">May 18. 22.</fw><lb n="1"/>qu'il y a dans la conduite des personnes qui agissent ceans,</s>
+<s xml:id="o.j4.a1668.m05.s012">Sans qu'il soit
+<lb n="2"/>arrivé aucun changement dans nos affaires, sans que nous soyons
+<lb n="3"/>devenües aujourdhuy plus innocentes que nous ne l'estions il y a deux
+<lb n="4"/>ans;</s>
+<s xml:id="o.j4.a1668.m05.s013"><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Rey ne fait aujourdhuy aucune difficulté de faire un enter<lb n="5" break="no"/>rement solennel à Charles avec chant et grande sonnerie.</s>
+<s xml:id="o.j4.a1668.m05.s014">Et en ce
+<lb n="6"/>tems là <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> du Saugey en prive le pauvre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Chartier refuse de
+<lb n="7"/>sonner les cloches et l'enterre en disant des prieres à voix basse.</s>
+<s xml:id="o.j4.a1668.m05.s015">Et
+<lb n="8"/>tout cela se conduit par l'humeur de l'un et de l'autre, <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> L'Arche<lb n="9" break="no"/>vesque ayant laissé à la liberté de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Saugey (comme on le peut
+<lb n="10"/>voir dans ce mesme journal) d'en user en la mesme maniere que celui ci
+<lb n="11"/>qui ne demande aucun ordre pour faire autrement ...</s></p>
+<p><s xml:id="o.j4.a1668.m05.s016"><lb n="12"/>Le Mardy <choice><abbr>22.me</abbr><expan>vingt-deuxiesme</expan></choice> <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Collard arriva ici à sept heures du matin et
+<lb n="13"/>demanda sa fille au parloir.</s>
+<s xml:id="o.j4.a1668.m05.s017">La <choice><abbr>M.</abbr><expan>Mere</expan></choice> Prieure l'y ayant accompagnée
+<lb n="14"/><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Colard lui dit qu'il la vouloit voir seule et qu'il en avoit ordre de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<lb n="15"/>l'Archevesque.</s>
+<s xml:id="o.j4.a1668.m05.s018">La mere y fit quelque difficulté, mais comme il insista
+<lb n="16"/>avec beaucoup de hauteur disant qu'il sçavoit bien ce qu'il avoit à faire
+<lb n="17"/>si on ne luy vouloit pas accorder ce qu'il demandoit, elle crut qu'il
+<lb n="18"/>estoit inutile de resister puisqu'il estoit aisé de voir à quelle fin se
+<lb n="19"/>faisoit cette visitte et qu'il n'y avoit rien à faire pour cette fille
+<lb n="20"/>qui se rendoit incapable qu'on la servist.</s>
+<s xml:id="o.j4.a1668.m05.s019">Il fut tres peu avec elle
+<lb n="21"/>et s'en retourna à l'heure mesme sans avoir voulu rien prendre.</s>
+<s xml:id="o.j4.a1668.m05.s020"><lb n="22"/>Elle voulut faire croire qu'il avoit voulu tascher de la persuader
+<lb n="23"/>de signer, mais le dessein que nous sçavions qu'elle avoit depuis
+<lb n="24"/>long tems nous fit bien juger qu'elle n'avoit pas besoin d'exhor<lb n="25" break="no"/>tation sur ce sujet puisque l'on ne peut pas se vouloir separer
+<lb n="26"/>de nous pour aller à Paris sans estre resolüe sur ce point ...</s></p>
+<p><s xml:id="o.j4.a1668.m05.s021"><lb n="27"/>Le Mardy <choice><abbr>29.me</abbr><expan>vingt-neufviesme</expan></choice> <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Buzanval arriva ici qui demanda à voir
+<lb n="28"/>sa fille ayant un ordre de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>L'Archev.</abbr><expan>l'Archevesque</expan></choice> pour cela.</s>
+<s xml:id="o.j4.a1668.m05.s022">l'Exempt le lui
+<lb n="29"/>refusa disant que l'ordre de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>L'Archev.</abbr><expan>l'Archevesque</expan></choice> ne suffisoit pas qu'il
+<lb n="30"/>en falloit un du Roy.</s>
+<s xml:id="o.j4.a1668.m05.s023">Cela parut fort extraordinaire, et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de
+<lb n="31"/>Buzanval en fut étonné luy mesme n'ayant pas esté traitté de la
+<lb n="32"/>sorte par les gardes du corps qui lui ont permis deux fois de voir
+<lb n="33"/>sa fille en leur presence sur un ordre semblable.</s>
+<s xml:id="o.j4.a1668.m05.s024">Il se dispo<lb n="34" break="no"/>soit neanmoins à s'en aller comme il estoit venu lorsque l'ex<lb n="35" break="no"/>empt luy offrit de la voir un moment par la grille du chœur,
+<lb n="36"/><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Buzanval l'ayant accepté nos meres ne crurent pas
+<pb n="20v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f46.item"/><fw type="head" place="top-right">May 29. 31.</fw><lb n="1"/>le devoir refuser, mais elles jugerent qu'il estoit plus à propos et
+<lb n="2"/>plus decent que ce fust à celle de la Chappelle de l'Eglise.</s>
+<s xml:id="o.j4.a1668.m05.s025"><lb n="3"/>Ma Sœur Madeleine Agathe y fut donc et <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> son pere s'y trouva
+<lb n="4"/>aussi estant accompagné de l'Exempt et d'un des Gardes.</s>
+<s xml:id="o.j4.a1668.m05.s026">Elle dit à
+<lb n="5"/>l'Exempt qu'il estoit bien estrange qu'il refusast à <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> son pere ce qu'il
+<lb n="6"/>avoit accordé il n'y avoit que huit jours à <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Collard à qui il avoit
+<lb n="7"/>fait voir sa fille et mesme en particulier.</s>
+<s xml:id="o.j4.a1668.m05.s027">Il prit aussitost la pa<lb n="8" break="no"/>role pour s'en excuser sur ce qu'il n'estoit pas ici et ne l'auroit jamais
+<lb n="9"/>souffert s'il y avoit esté en ayant mesme fait la reprimande au
+<lb n="10"/>Brigadier (il vouloit dire <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de la Ferté) et ayant escrit aussi tost
+<lb n="11"/>à <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <choice><abbr>L'Archev.</abbr><expan>l'Archevesque</expan></choice> pour lui rendre compte de ce qui s'estoit passé.</s>
+<s xml:id="o.j4.a1668.m05.s028">Il
+<lb n="12"/>repeta là dessus ce qu'il avoit deja dit qu'il ne pouvoit accorder
+<lb n="13"/>cette permission à qui que ce soit à moins qu'il ne vit un ordre du
+<lb n="14"/>Roy ayant des deffenses encore plus expresses et plus precises qu'en
+<lb n="15"/>avoient eu tous ceux qui l'avoient precedé pour empescher que
+<lb n="16"/>personne n'approchast des parloirs quand mesme on auroit un
+<lb n="17"/>ordre de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> L'Archevesque.</s></p>
+<p><s xml:id="o.j4.a1668.m05.s029"><lb n="18"/>Il est vrai qu'il n'estoit pas ici quand <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Collard arriva, mais
+<lb n="19"/>nous avons appris qu'il s'estoit absenté à dessein ayant esté aver<lb n="20" break="no"/>ti qu'il devoit venir, et que peu apres l'on seroit obligé de donner
+<lb n="21"/>la mesme permission à <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Buzanval qui la demandoit, à
+<lb n="22"/>qui l'on vouloit qu'il refusast ce que l'on accordoit à l'autre.</s>
+<s xml:id="o.j4.a1668.m05.s030">Et
+<lb n="23"/>afin que cette preference ne parût point et ne retombast sur per<lb n="24" break="no"/>sonne il estoit necessaire de disposer les choses de telle maniere que
+<lb n="25"/><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Collard ne trouvast ici que ceux qui n'avoient pas receu cet
+<lb n="26"/>ordre et cet avis et qui naturellement ne lui pouvoient refuser de
+<lb n="27"/>voir sa fille en voyant une permission de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> L'Archevesque,
+<lb n="28"/>puisque jusques là on ne s'estoit point encore avisé de dire qu'elle
+<lb n="29"/>ne suffisoit pas et qu'il falloit un ordre du Roy:</s>
+<s xml:id="o.j4.a1668.m05.s031">Et on ne devoit se
+<lb n="30"/>servir de ce pretexte que quand il seroit favorable au dessein
+<lb n="31"/>de ceux qui pretendoient refuser la mesme satisfaction à <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Bu<lb n="32" break="no"/>zanval quoiqu'ils l'eussent amusé d'une permission qu'ils faisoient
+<lb n="33"/>passer ensuitte pour n'estre pas valable, estant necessaire d'une
+<lb n="34"/>plus grande autorité et d'une plus grande puissance que celle à
+<lb n="35"/>quoy on avoit eu recours jusques là pour de semblables choses.</s></p>
+<p><s xml:id="o.j4.a1668.m05.s032"><lb n="36"/>Le Jeudy 31. jour du <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Sacrement <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Rey exposa le
+<lb n="37"/><fw type="catch" place="bottom"><choice><abbr>S.t</abbr><expan>Saint</expan></choice> Sacrement</fw>
+<pb n="21r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f47.item"/><fw type="folio" place="top-right">21.</fw><fw type="head" place="top-right">May 31.</fw><lb n="1"/><choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement sans en faire aucunne difficulté.</s>
+<s xml:id="o.j4.a1668.m05.s033">Apres que la messe
+<lb n="2"/>fut achevée et que l'on eut chanté une Antienne et le Verset ainsi que
+<lb n="3"/>l'on a accoustumé, il dit les oraisons ordinaires sans chant et sans dire
+<lb n="4"/>auparavant <foreign xml:lang="la" rend="underline">Dominus vobiscum</foreign>.</s>
+<s xml:id="o.j4.a1668.m05.s034">Ensuite dequoi il donna la be<lb n="5" break="no"/>nediction pendant que l'on chanta <foreign xml:lang="la" rend="underline">Benedicat nos</foreign>, et puis l'on fit la
+<lb n="6"/>procession avec la mesme solemnité que si on eut porté le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement
+<lb n="7"/>selon nostre coutume ....</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j4.a1668.m05">
+<pb n="19v"/>
+<head><s xml:id="m.j4.a1668.m05.s001" corresp="#o.j4.a1668.m05.s001">Mai.</s></head>
+<p><s xml:id="m.j4.a1668.m05.s002" corresp="#o.j4.a1668.m05.s002">Le frère de Monsieur Deslandres arriva le soir aux Granges.</s>
+<s xml:id="m.j4.a1668.m05.s003" corresp="#o.j4.a1668.m05.s003">Le vendredi quatre, il s'en retourna sans avoir vu sa sœur ni même être descendu ici en bas, parce qu'il n'avait point d'ordre de Monsieur l'Archevêque.</s></p>
+<p><s xml:id="m.j4.a1668.m05.s004" corresp="#o.j4.a1668.m05.s004">Le jeudi trois, un des gardes apprit que ma sœur Dorothée était abbesse titulaire, que le roi lui avait donné le brevet et qu'on attendait ses bulles.</s></p>
+<p><s xml:id="m.j4.a1668.m05.s005" corresp="#o.j4.a1668.m05.s005">Le jeudi dix, jour de l'Ascension, Monsieur Laurelut, prêtre venu de Paris le soir, porta le viatique à Charles Doucet, un de nos jardiniers, qui était malade depuis le samedi précédent d'une grosse fièvre avec des redoublements de tierce et de l'oppression.</s>
+<s xml:id="m.j4.a1668.m05.s006" corresp="#o.j4.a1668.m05.s006">Il avait été pris dans la nuit d'un grand étouffement qui l'avait obligé à demander avec instance un prêtre pour se confesser, croyant qu'il allait mourir ; de sorte que, Monsieur Rey n'étant pas en état de se lever, on fut contraint de le faire confesser promptement par cet ecclésiastique, qui n'était arrivé que la veille.</s>
+<s xml:id="m.j4.a1668.m05.s007" corresp="#o.j4.a1668.m05.s007">Cet accident diminua néanmoins après une saignée qu'on lui fit à l'heure même, et ainsi on différa jusqu'au lendemain matin de lui donner les sacrements.</s></p>
+<p><s xml:id="m.j4.a1668.m05.s008" corresp="#o.j4.a1668.m05.s008">Le samedi douze, Monsieur Hamon le trouva fort empiré et, craignant qu'il ne pût passer la nuit, lui fit donner l'extrême-onction entre huit et neuf heures du soir par l'ecclésiastique dont nous avons parlé, Monsieur Rey n'étant pas en état de le faire comme il l'aurait bien voulu.</s></p>
+<p><s xml:id="m.j4.a1668.m05.s009" corresp="#o.j4.a1668.m05.s009">Le jeudi dix-sept, il mourut pendant qu'on chantait les vêpres de l'octave après l'adoration.</s>
+<s xml:id="m.j4.a1668.m05.s010" corresp="#o.j4.a1668.m05.s010">On sonna son glas à la grosse cloche, pendant quoi nous dîmes pour lui les vêpres des morts, et le soir, à l'heure de la lecture de complies, le premier nocturne des vigiles, l'un et l'autre en psalmodiant.</s></p>
+<p><pb n="20r"/><s xml:id="m.j4.a1668.m05.s011" corresp="#o.j4.a1668.m05.s011">Il faut ici remarquer en passant le peu de raison et d'uniformité qu'il y a dans la conduite des personnes qui agissent céans.</s>
+<s xml:id="m.j4.a1668.m05.s012" corresp="#o.j4.a1668.m05.s012">Sans qu'il soit arrivé aucun changement dans nos affaires, et sans que nous soyons devenues aujourd'hui plus innocentes que nous ne l'étions il y a deux ans,</s>
+<s xml:id="m.j4.a1668.m05.s013" corresp="#o.j4.a1668.m05.s013">Monsieur Rey ne fait aujourd'hui aucune difficulté de faire à Charles un enterrement solennel, avec chant et grande sonnerie.</s>
+<s xml:id="m.j4.a1668.m05.s014" corresp="#o.j4.a1668.m05.s014">Et en ce temps-là Monsieur du Sauget en privait le pauvre Monsieur Chartier, refusait de sonner les cloches et l'enterrait en disant des prières à voix basse.</s>
+<s xml:id="m.j4.a1668.m05.s015" corresp="#o.j4.a1668.m05.s015">Et tout cela se règle sur l'humeur de l'un et de l'autre, Monsieur l'Archevêque ayant laissé Monsieur du Sauget libre (comme on peut le voir dans ce même journal) d'en user de la même manière que celui-ci, qui ne demande aucun ordre pour faire autrement.</s></p>
+<p><s xml:id="m.j4.a1668.m05.s016" corresp="#o.j4.a1668.m05.s016">Le mardi vingt-deux, Monsieur Collard arriva ici à sept heures du matin et demanda sa fille au parloir.</s>
+<s xml:id="m.j4.a1668.m05.s017" corresp="#o.j4.a1668.m05.s017">La mère prieure l'y ayant accompagnée, Monsieur Collard lui dit qu'il voulait la voir seule et qu'il en avait l'ordre de Monsieur l'Archevêque.</s>
+<s xml:id="m.j4.a1668.m05.s018" corresp="#o.j4.a1668.m05.s018">La mère y fit quelque difficulté ; mais comme il insista avec beaucoup de hauteur, disant qu'il savait bien ce qu'il avait à faire si on ne voulait pas lui accorder ce qu'il demandait, elle crut qu'il était inutile de résister, puisqu'il était aisé de voir à quelle fin se faisait cette visite, et qu'il n'y avait rien à faire pour cette fille, qui se rendait incapable d'être aidée.</s>
+<s xml:id="m.j4.a1668.m05.s019" corresp="#o.j4.a1668.m05.s019">Il resta très peu avec elle et s'en retourna à l'heure même, sans avoir voulu rien prendre.</s>
+<s xml:id="m.j4.a1668.m05.s020" corresp="#o.j4.a1668.m05.s020">Elle voulut faire croire qu'il avait tâché de la persuader de signer, mais le dessein que nous savions qu'elle avait depuis longtemps nous fit bien juger qu'elle n'avait pas besoin d'exhortation à ce sujet, puisqu'on ne peut vouloir se séparer de nous pour aller à Paris sans être résolue sur ce point.</s></p>
+<p><s xml:id="m.j4.a1668.m05.s021" corresp="#o.j4.a1668.m05.s021">Le mardi vingt-neuf, Monsieur de Buzanval arriva ici et demanda à voir sa fille, ayant un ordre de Monsieur l'Archevêque pour cela.</s>
+<s xml:id="m.j4.a1668.m05.s022" corresp="#o.j4.a1668.m05.s022">L'exempt le lui refusa, disant que l'ordre de Monsieur l'Archevêque ne suffisait pas, qu'il en fallait un du roi.</s>
+<s xml:id="m.j4.a1668.m05.s023" corresp="#o.j4.a1668.m05.s023">Cela parut fort extraordinaire, et Monsieur de Buzanval en fut étonné lui-même, n'ayant pas été traité de la sorte par les gardes du corps, qui lui ont permis deux fois de voir sa fille en leur présence sur un ordre semblable.</s>
+<pb n="20v"/><s xml:id="m.j4.a1668.m05.s024" corresp="#o.j4.a1668.m05.s024">Il se disposait néanmoins à s'en aller comme il était venu, lorsque l'exempt lui offrit de la voir un moment par la grille du chœur ; Monsieur de Buzanval l'ayant accepté, nos mères ne crurent pas devoir le refuser, mais elles jugèrent qu'il était plus à propos et plus décent que ce fût à celle de la chapelle de l'église.</s>
+<s xml:id="m.j4.a1668.m05.s025" corresp="#o.j4.a1668.m05.s025">Ma sœur Madeleine-Agathe y alla donc, et Monsieur son père s'y trouva aussi, accompagné de l'exempt et d'un des gardes.</s>
+<s xml:id="m.j4.a1668.m05.s026" corresp="#o.j4.a1668.m05.s026">Elle dit à l'exempt qu'il était bien étrange qu'il refusât à Monsieur son père ce qu'il avait accordé, il n'y avait que huit jours, à Monsieur Collard, à qui il avait fait voir sa fille, et même en particulier.</s>
+<s xml:id="m.j4.a1668.m05.s027" corresp="#o.j4.a1668.m05.s027">Il prit aussitôt la parole pour s'en excuser, sur ce qu'il n'était pas ici et ne l'aurait jamais souffert s'il y avait été ; il en avait même fait la réprimande au brigadier (il voulait dire Monsieur de La Ferté), et avait aussitôt écrit à Monsieur l'Archevêque pour lui rendre compte de ce qui s'était passé.</s>
+<s xml:id="m.j4.a1668.m05.s028" corresp="#o.j4.a1668.m05.s028">Il répéta là-dessus ce qu'il avait déjà dit, qu'il ne pouvait accorder cette permission à qui que ce soit à moins de voir un ordre du roi, ayant des défenses encore plus expresses et plus précises qu'en avaient eu tous ceux qui l'avaient précédé, pour empêcher que personne n'approchât des parloirs, quand même on aurait un ordre de Monsieur l'Archevêque.</s></p>
+<p><s xml:id="m.j4.a1668.m05.s029" corresp="#o.j4.a1668.m05.s029">Il est vrai qu'il n'était pas ici quand Monsieur Collard arriva, mais nous avons appris qu'il s'était absenté à dessein, ayant été averti qu'il devait venir et que peu après on serait obligé de donner la même permission à Monsieur de Buzanval, qui la demandait, et à qui l'on voulait qu'il refusât ce qu'on accordait à l'autre.</s>
+<s xml:id="m.j4.a1668.m05.s030" corresp="#o.j4.a1668.m05.s030">Et afin que cette préférence ne parût point et ne retombât sur personne, il était nécessaire de disposer les choses de telle manière que Monsieur Collard ne trouvât ici que ceux qui n'avaient pas reçu cet ordre et cet avis, et qui naturellement ne pouvaient lui refuser de voir sa fille en voyant une permission de Monsieur l'Archevêque, puisque jusque-là on ne s'était point encore avisé de dire qu'elle ne suffisait pas et qu'il fallait un ordre du roi.</s>
+<s xml:id="m.j4.a1668.m05.s031" corresp="#o.j4.a1668.m05.s031">Et on ne devait se servir de ce prétexte que lorsqu'il serait favorable au dessein de ceux qui prétendaient refuser la même satisfaction à Monsieur de Buzanval, quoiqu'ils l'eussent amusé d'une permission qu'ils faisaient passer ensuite pour non valable, puisqu'il fallait une plus grande autorité et une plus grande puissance que celle à laquelle on avait eu recours jusque-là pour de semblables choses.</s></p>
+<p><pb n="21r"/><s xml:id="m.j4.a1668.m05.s032" corresp="#o.j4.a1668.m05.s032">Le jeudi trente et un, jour du Saint-Sacrement, Monsieur Rey exposa le Saint-Sacrement sans en faire aucune difficulté.</s>
+<s xml:id="m.j4.a1668.m05.s033" corresp="#o.j4.a1668.m05.s033">Après que la messe fut achevée et qu'on eut chanté une antienne et le verset, comme on en a coutume, il dit les oraisons ordinaires sans chant et sans dire auparavant Dominus vobiscum.</s>
+<s xml:id="m.j4.a1668.m05.s034" corresp="#o.j4.a1668.m05.s034">Ensuite de quoi il donna la bénédiction pendant qu'on chantait Benedicat nos, et puis l'on fit la procession avec la même solennité que si l'on avait porté le Saint-Sacrement selon notre coutume.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

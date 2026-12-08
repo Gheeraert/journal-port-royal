@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1684.m03">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mars 1684 : trentains de la Mère Angélique de Saint-Jean et de M. de Luzancy ; Rameaux et Semaine sainte (fol. 221v–222v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1684.m03">
+<pb n="221v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f486.item"/>
+<head><s xml:id="o.j6.a1684.m03.s001"><lb n="1"/>Mars.</s></head>
+<p><s xml:id="o.j6.a1684.m03.s002"><lb n="2"/>Le Vendredy 3.e <add place="above">de la <choice><abbr>2.de</abbr><expan>seconde</expan></choice> semaine de Caresme</add> Apres Vespres que l'on sonna a 3. heures &amp; demie l'on chanta Vespres des Morts pour le trentin de Nostre Mere.</s>
+<s xml:id="o.j6.a1684.m03.s003">A six heures &amp; demie le <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> auec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> au lieu de la lecture de Complies.</s></p>
+<p><s xml:id="o.j6.a1684.m03.s004"><lb n="3"/>Le Samedy 4.e Apres tierces Laudes &amp; la Messe</s>
+<s xml:id="o.j6.a1684.m03.s005">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite qui la dit</s>
+<s xml:id="o.j6.a1684.m03.s006"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert seruit de Diacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson <del rend="strikethrough">de Soudiacre</del> d'Acolite</s>
+<s xml:id="o.j6.a1684.m03.s007">Il n'y eut point d'autres Ecclesiastiques</s>
+<s xml:id="o.j6.a1684.m03.s008">Ils entrerent pendant le <foreign xml:lang="la" rend="underline">Libera</foreign> pour venir a la Sepulture &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thiboust auec eux tenant vn Cierge</s>
+<s xml:id="o.j6.a1684.m03.s009">Il y auoit quatre Cierges sur quatre chandeliers aux quatre coins de la fosse</s>
+<pb n="222r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f487.item"/><fw type="head" place="top-right">1684. Mars</fw><fw type="folio" place="top-right">222</fw></p>
+<p><s xml:id="o.j6.a1684.m03.s010"><lb n="1"/>Le Lundy de la 4.e Semaine de Caresme 13.e du Mois l'on chanta apres <del rend="strikethrough">Vespres &amp; vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts</del> Vespres du jour Vespres des Morts pour le trentin de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Luzancy.</s>
+<s xml:id="o.j6.a1684.m03.s011">On l'auoit sonné a trois heures &amp; demie comme a <choice><abbr>N.M.</abbr><expan>Nostre Mere</expan></choice></s>
+<s xml:id="o.j6.a1684.m03.s012">Et l'on dit de mesme le <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> a l'heure de la lecture</s></p>
+<p><s xml:id="o.j6.a1684.m03.s013"><lb n="2"/>Le Mardy 14.e On chanta Laudes &amp; la Messe &amp; le <foreign xml:lang="la" rend="underline">Libera</foreign> pendant lequel les Ecclesiastiques entrerent.</s>
+<s xml:id="o.j6.a1684.m03.s014">Il y auoit la representation auec les herses</s></p>
+<p><s xml:id="o.j6.a1684.m03.s015"><lb n="3"/><note place="margin">Le Lundy de la <supplied reason="reliure">se</supplied>maine de la Passion <supplied reason="reliure">2</supplied>0.e du Mois <choice><abbr>N.M.</abbr><expan>Nostre Mere</expan></choice> <supplied reason="reliure">é</supplied>tablit <choice><abbr>Ma S.r</abbr><expan>ma Soeur</expan></choice> <choice><abbr>M.</abbr><expan>Madeleine</expan></choice> <supplied reason="reliure">Ch</supplied>ristine <choice><abbr>Sousp.</abbr><expan>Souprieure</expan></choice> en <supplied reason="reliure">la</supplied> place de <choice><abbr>Ma S.r</abbr><expan>ma Soeur</expan></choice> <supplied reason="reliure">Syn</supplied>cletique</note></s></p>
+<p><s xml:id="o.j6.a1684.m03.s016"><lb n="4"/>Le Jeudy de la Passion 23.e du Mois, Notre Mere osta <del rend="strikethrough">du Nouiciat</del> toutes les jeunes professes tant Conuerses que du Choeur &amp; elle n'y laissa que les 6. <del rend="strikethrough">professes</del> postulantes Conuerses a qui elle donna la Mere Prieure pour Maistresse qu'elle <del rend="strikethrough">n'establit</del> <add place="above">ne leur nomma</add> neantmoins que le lendemain Vendredy veille de l'Annonciation de la <choice><abbr>S.te</abbr><expan>sainte</expan></choice> Vierge</s>
+<s xml:id="o.j6.a1684.m03.s017"><choice><abbr>Ma S.r</abbr><expan>ma Soeur</expan></choice> Madelene Christine fut dechargée de cet office.</s>
+<s xml:id="o.j6.a1684.m03.s018"><del rend="strikethrough">Notre Mere l'auoit établie Souprieure</del></s></p>
+<p><s xml:id="o.j6.a1684.m03.s019"><lb n="5"/>Le Dimanche des Rameaux 26.e du Mois Les Ecclesiastiques &amp; les domestiques firent la Procession &amp; l'on changea la Ceremonie de la nostre.</s>
+<s xml:id="o.j6.a1684.m03.s020">Les jeunes professes qui chantoient <foreign xml:lang="la" rend="underline">Gloria laus</foreign> <del rend="strikethrough">furent</del> <add place="above">demeurerent</add> dans le Choeur a la porte du côté de <choice><abbr>S.</abbr><expan>saint</expan></choice> Laurens au lieu de celle du bas du Choeur <add place="above">ou elles auoient accoutumé de se tenir</add> <del rend="strikethrough">&amp;</del> le Choeur demeura dans cet aisle pour <add place="margin">leur repondre</add> <del rend="strikethrough">tout le monde du dehors étoit</del></s>
+<s xml:id="o.j6.a1684.m03.s021">Les Ecclesiastiques pendant cela <del rend="strikethrough">des</del> étoient de leur costé a la porte de l'Eglise de dehors auec tous les assistans &amp; ils repondoient a <foreign xml:lang="la" rend="underline">Gloria laus</foreign> auec le Choeur</s>
+<s xml:id="o.j6.a1684.m03.s022">Quand il fut acheué <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Celebrant chanta <foreign xml:lang="la" rend="underline">Attollite portas</foreign></s>
+<s xml:id="o.j6.a1684.m03.s023">Celles qui <del rend="strikethrough">chantoient</del> <add place="above">auoient chanté</add> <foreign xml:lang="la" rend="underline">Gloria laus</foreign> repondirent <foreign xml:lang="la" rend="underline">Quis est iste</foreign> ce qui se fit par trois fois de la même maniere.</s>
+<s xml:id="o.j6.a1684.m03.s024">Puis le Celebrant ayant commencé <foreign xml:lang="la" rend="underline">Ingrediente</foreign> on ouurit les portes de l'Eglise dehors &amp; dedans,</s>
+<s xml:id="o.j6.a1684.m03.s025">Les Soeurs qui chantoient <del rend="strikethrough">rentrerent</del> <add place="above">entrerent</add> par la porte de
+<pb n="222v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f488.item"/><fw type="head" place="top-right">1684 Mars</fw><lb n="1"/><choice><abbr>S.</abbr><expan>saint</expan></choice> Laurens &amp; les autres par la porte du <del rend="strikethrough">derrier</del> bas du Choeur pour abreger.</s>
+<s xml:id="o.j6.a1684.m03.s026">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace qui officia</s>
+<s xml:id="o.j6.a1684.m03.s027"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson fut Diacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Treuué Sousdiacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Brun Acolite</s>
+<s xml:id="o.j6.a1684.m03.s028">Il étoit venu de Paris pour la feste</s>
+<s xml:id="o.j6.a1684.m03.s029"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite n'y étoit pas, Il étoit allé en son pays.</s></p>
+<p><s xml:id="o.j6.a1684.m03.s030"><lb n="2"/>Le Jeudy saint 30.e du Mois <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Treuué officia,</s>
+<s xml:id="o.j6.a1684.m03.s031">Il étoit venu pour supleer a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace qui auoit esté obligé de partir la veille <del rend="strikethrough">de partir</del> pour aller a sa cure ou il n'auoit encore pû placer personne &amp; il ne pouuoit pas en estre absent a la feste de Pasques, sur tout étant jointe a l'occasion presente du Jubilé.</s>
+<s xml:id="o.j6.a1684.m03.s032"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Noir Neueu de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <del rend="strikethrough">l'Arch</del> l'Archidiacre seruit de Diacre Et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson de Sousdiacre</s></p>
+<p><s xml:id="o.j6.a1684.m03.s033"><lb n="3"/>Le Vendredy saint 31. A vne heure apres Minuit deuant que d'aller a Matines <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Treuué communia <choice><abbr>Ma S.r</abbr><expan>ma Soeur</expan></choice> Eustoquie qui étoit fort empirée depuis quelques jours.</s>
+<s xml:id="o.j6.a1684.m03.s034">On auoit <add place="above">eu</add> même quelques pensée de luy faire donner les <choice><abbr>S.S.</abbr><expan>saints Sacremens</expan></choice> deuant que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace s'absenta,</s>
+<s xml:id="o.j6.a1684.m03.s035">Mais <del rend="strikethrough">comme elle</del> <add place="above">on fut obligé de differer parce qu'elle</add> ne se croyoit pas <del rend="strikethrough">encore</del> si pressée <del rend="strikethrough">et en estat de cela ayant même</del> <add place="above">qu'elle auoit même fait</add> grandes instances pour estre portée a la Messe le Jeudy <choice><abbr>S.t</abbr><expan>saint</expan></choice> &amp; y communier,</s>
+<s xml:id="o.j6.a1684.m03.s036">Ce que l'on luy auoit refusé.</s>
+<s xml:id="o.j6.a1684.m03.s037">Toute la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> assista <add place="above">a sa communion ou <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Treuué luy fit vne petite exhortation</add> &amp; l'on ne chanta point les <choice><abbr>R.</abbr><expan>Repons</expan></choice> de Matines pour ce sujet.</s></p>
+<p><s xml:id="o.j6.a1684.m03.s038"><lb n="4"/>Le même jour <add place="above">Vendredy Saint</add> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Treuué officia a tout le seruice</s>
+<s xml:id="o.j6.a1684.m03.s039"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson chanta la Passion</s>
+<s xml:id="o.j6.a1684.m03.s040">Ils dirent ensemble les reproches &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Priual &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Brun les <foreign xml:lang="la" rend="underline">Agios</foreign></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1684.m03">
+<pb n="221v"/>
+<head><s xml:id="m.j6.a1684.m03.s001" corresp="#o.j6.a1684.m03.s001">Mars.</s></head>
+<p><s xml:id="m.j6.a1684.m03.s002" corresp="#o.j6.a1684.m03.s002">Le vendredi 3, de la deuxième semaine de carême, après vêpres, que l'on sonna à trois heures et demie, on chanta les vêpres des morts pour le trentain de notre Mère.</s>
+<s xml:id="m.j6.a1684.m03.s003" corresp="#o.j6.a1684.m03.s003">À six heures et demie, le nocturne avec les répons, au lieu de la lecture de complies.</s></p>
+<p><s xml:id="m.j6.a1684.m03.s004" corresp="#o.j6.a1684.m03.s004">Le samedi 4, après tierce, laudes et la messe.</s>
+<s xml:id="m.j6.a1684.m03.s005" corresp="#o.j6.a1684.m03.s005">Ce fut M. L'Hermite qui la dit.</s>
+<s xml:id="m.j6.a1684.m03.s006" corresp="#o.j6.a1684.m03.s006">M. de Saint-Lambert servit de diacre et M. Sanson d'acolyte.</s>
+<s xml:id="m.j6.a1684.m03.s007" corresp="#o.j6.a1684.m03.s007">Il n'y eut point d'autres ecclésiastiques.</s>
+<s xml:id="m.j6.a1684.m03.s008" corresp="#o.j6.a1684.m03.s008">Ils entrèrent pendant le Libera pour venir à la sépulture, et M. Thiboust avec eux, tenant un cierge.</s>
+<s xml:id="m.j6.a1684.m03.s009" corresp="#o.j6.a1684.m03.s009">Il y avait quatre cierges sur quatre chandeliers aux quatre coins de la fosse.</s>
+<pb n="222r"/></p>
+<p><s xml:id="m.j6.a1684.m03.s010" corresp="#o.j6.a1684.m03.s010">Le lundi de la quatrième semaine de carême, 13 du mois, on chanta après les vêpres du jour les vêpres des morts pour le trentain de M. de Luzancy.</s>
+<s xml:id="m.j6.a1684.m03.s011" corresp="#o.j6.a1684.m03.s011">On les avait sonnées à trois heures et demie, comme pour notre Mère.</s>
+<s xml:id="m.j6.a1684.m03.s012" corresp="#o.j6.a1684.m03.s012">Et l'on dit de même le nocturne à l'heure de la lecture.</s></p>
+<p><s xml:id="m.j6.a1684.m03.s013" corresp="#o.j6.a1684.m03.s013">Le mardi 14, on chanta laudes, la messe et le Libera, pendant lequel les ecclésiastiques entrèrent.</s>
+<s xml:id="m.j6.a1684.m03.s014" corresp="#o.j6.a1684.m03.s014">Il y avait la représentation avec les herses.</s></p>
+<p><s xml:id="m.j6.a1684.m03.s015" corresp="#o.j6.a1684.m03.s015">[En marge : Le lundi de la semaine de la Passion, 20 du mois, notre Mère établit ma sœur Madeleine-Christine sous-prieure à la place de ma sœur Synclétique.]</s></p>
+<p><s xml:id="m.j6.a1684.m03.s016" corresp="#o.j6.a1684.m03.s016">Le jeudi de la Passion, 23 du mois, notre Mère retira toutes les jeunes professes, tant converses que du chœur, et n'y laissa que les six postulantes converses, à qui elle donna la Mère prieure pour maîtresse ; elle ne la leur nomma néanmoins que le lendemain vendredi, veille de l'Annonciation de la sainte Vierge.</s>
+<s xml:id="m.j6.a1684.m03.s017" corresp="#o.j6.a1684.m03.s017">Ma sœur Madeleine-Christine fut déchargée de cet office.</s>
+<s xml:id="m.j6.a1684.m03.s018" corresp="#o.j6.a1684.m03.s018">[Biffé : Notre Mère l'avait établie sous-prieure.]</s></p>
+<p><s xml:id="m.j6.a1684.m03.s019" corresp="#o.j6.a1684.m03.s019">Le dimanche des Rameaux, 26 du mois, les ecclésiastiques et les domestiques firent la procession, et l'on changea la cérémonie de la nôtre.</s>
+<s xml:id="m.j6.a1684.m03.s020" corresp="#o.j6.a1684.m03.s020">Les jeunes professes qui chantaient le Gloria laus demeurèrent dans le chœur, à la porte du côté de saint Laurent, au lieu de celle du bas du chœur où elles avaient coutume de se tenir, et le chœur demeura dans cette aile pour leur répondre.</s>
+<s xml:id="m.j6.a1684.m03.s021" corresp="#o.j6.a1684.m03.s021">Les ecclésiastiques, pendant ce temps, étaient de leur côté à la porte de l'église du dehors avec tous les assistants, et ils répondaient au Gloria laus avec le chœur.</s>
+<s xml:id="m.j6.a1684.m03.s022" corresp="#o.j6.a1684.m03.s022">Quand il fut achevé, M. le célébrant chanta Attollite portas.</s>
+<s xml:id="m.j6.a1684.m03.s023" corresp="#o.j6.a1684.m03.s023">Celles qui avaient chanté le Gloria laus répondirent Quis est iste, ce qui se fit trois fois de la même manière.</s>
+<s xml:id="m.j6.a1684.m03.s024" corresp="#o.j6.a1684.m03.s024">Puis le célébrant ayant commencé Ingrediente, on ouvrit les portes de l'église, dehors et dedans.</s>
+<pb n="222v"/><s xml:id="m.j6.a1684.m03.s025" corresp="#o.j6.a1684.m03.s025">Les sœurs qui chantaient entrèrent par la porte de saint Laurent, et les autres par la porte du bas du chœur, pour abréger.</s>
+<s xml:id="m.j6.a1684.m03.s026" corresp="#o.j6.a1684.m03.s026">Ce fut M. Eustace qui officia.</s>
+<s xml:id="m.j6.a1684.m03.s027" corresp="#o.j6.a1684.m03.s027">M. Sanson fut diacre, M. Tréuvé sous-diacre, M. Le Brun acolyte.</s>
+<s xml:id="m.j6.a1684.m03.s028" corresp="#o.j6.a1684.m03.s028">Il était venu de Paris pour la fête.</s>
+<s xml:id="m.j6.a1684.m03.s029" corresp="#o.j6.a1684.m03.s029">M. L'Hermite n'y était pas : il était allé dans son pays.</s></p>
+<p><s xml:id="m.j6.a1684.m03.s030" corresp="#o.j6.a1684.m03.s030">Le Jeudi saint, 30 du mois, M. Tréuvé officia.</s>
+<s xml:id="m.j6.a1684.m03.s031" corresp="#o.j6.a1684.m03.s031">Il était venu pour suppléer M. Eustace, qui avait été obligé de partir la veille pour aller à sa cure, où il n'avait encore pu placer personne, et il ne pouvait pas en être absent à la fête de Pâques, surtout quand elle était jointe à l'occasion présente du jubilé.</s>
+<s xml:id="m.j6.a1684.m03.s032" corresp="#o.j6.a1684.m03.s032">M. Le Noir, neveu de M. l'archidiacre, servit de diacre, et M. Sanson de sous-diacre.</s></p>
+<p><s xml:id="m.j6.a1684.m03.s033" corresp="#o.j6.a1684.m03.s033">Le Vendredi saint, 31, à une heure après minuit, avant d'aller à matines, M. Tréuvé donna la communion à ma sœur Eustoquie, qui avait fort empiré depuis quelques jours.</s>
+<s xml:id="m.j6.a1684.m03.s034" corresp="#o.j6.a1684.m03.s034">On avait même eu quelque pensée de lui faire donner les sacrements avant que M. Eustace ne s'absentât.</s>
+<s xml:id="m.j6.a1684.m03.s035" corresp="#o.j6.a1684.m03.s035">Mais on fut obligé de différer, parce qu'elle ne se croyait pas si pressée qu'elle n'eût même fait de grandes instances pour être portée à la messe le Jeudi saint et y communier.</s>
+<s xml:id="m.j6.a1684.m03.s036" corresp="#o.j6.a1684.m03.s036">Ce que l'on lui avait refusé.</s>
+<s xml:id="m.j6.a1684.m03.s037" corresp="#o.j6.a1684.m03.s037">Toute la communauté assista à sa communion, où M. Tréuvé lui fit une petite exhortation, et l'on ne chanta point les répons de matines pour ce sujet.</s></p>
+<p><s xml:id="m.j6.a1684.m03.s038" corresp="#o.j6.a1684.m03.s038">Le même jour, Vendredi saint, M. Tréuvé officia à tout le service.</s>
+<s xml:id="m.j6.a1684.m03.s039" corresp="#o.j6.a1684.m03.s039">M. Sanson chanta la Passion.</s>
+<s xml:id="m.j6.a1684.m03.s040" corresp="#o.j6.a1684.m03.s040">Ils dirent ensemble les reproches, et M. Prival et M. Le Brun les Agios.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

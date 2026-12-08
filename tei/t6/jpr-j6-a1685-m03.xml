@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1685.m03">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mars 1685 : service pour la princesse de Guéméné (fol. 237v–237v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1685.m03">
+<pb n="237v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f518.item"/>
+<head><s xml:id="o.j6.a1685.m03.s001"><lb n="1"/>Mars</s></head>
+<p><s xml:id="o.j6.a1685.m03.s002"><lb n="2"/>Le Jeudy 15. Apres None on dit Vespres &amp; 2. <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans chanter pour <choice><abbr>M.e</abbr><expan>Madame</expan></choice> la Princesse de Guemené dont on auoit appris <del rend="strikethrough">la mort</del> <add place="above">du</add> Mardy precedent la mort arriuée la nuit</s></p>
+<p><s xml:id="o.j6.a1685.m03.s003"><lb n="3"/>A l'heure de la lecture on dit le 3.e <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice></s></p>
+<p><s xml:id="o.j6.a1685.m03.s004"><lb n="4"/>Le Vendredy 16. Apres tierces on chanta Laudes la Messe <supplied reason="reliure">&amp;</supplied> le <foreign xml:lang="la" rend="underline">Libera</foreign></s>
+<s xml:id="o.j6.a1685.m03.s005">Les 3. <choice><abbr>Eccles.</abbr><expan>Ecclesiastiques</expan></choice> de la maison officierent</s>
+<s xml:id="o.j6.a1685.m03.s006">On a fait</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1685.m03">
+<pb n="237v"/>
+<head><s xml:id="m.j6.a1685.m03.s001" corresp="#o.j6.a1685.m03.s001">Mars.</s></head>
+<p><s xml:id="m.j6.a1685.m03.s002" corresp="#o.j6.a1685.m03.s002">Le jeudi 15, après none, on dit sans chanter les vêpres et deux nocturnes des morts pour Mme la princesse de Guéméné, dont on avait appris la mort, arrivée la nuit du mardi précédent.</s></p>
+<p><s xml:id="m.j6.a1685.m03.s003" corresp="#o.j6.a1685.m03.s003">À l'heure de la lecture, on dit le troisième nocturne.</s></p>
+<p><s xml:id="m.j6.a1685.m03.s004" corresp="#o.j6.a1685.m03.s004">Le vendredi 16, après tierce, on chanta laudes, la messe et le Libera.</s>
+<s xml:id="m.j6.a1685.m03.s005" corresp="#o.j6.a1685.m03.s005">Les trois ecclésiastiques de la maison officièrent.</s>
+<s xml:id="m.j6.a1685.m03.s006" corresp="#o.j6.a1685.m03.s006">On a fait […]</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

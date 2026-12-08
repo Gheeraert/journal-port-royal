@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j3.a1665.m05">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. III : mai 1665 (fol. 66r–69v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17776</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b525094090</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j3.a1665.m05">
+<head><s xml:id="o.j3.a1665.m05.s001"><lb n="1"/>21. Acte Du 19 May 1665.</s></head>
+<p><s xml:id="o.j3.a1665.m05.s002"><lb n="2"/>Aujourd'hui dixneuf May 1665.
+<lb n="3"/>Nous Religieuses de l'abbaïe et Monastere de
+<lb n="4"/><choice><abbr>P. R.</abbr><expan>Port-Royal</expan></choice> du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement de Paris aiant été tou<lb n="5" break="no"/>chées de la plus sensible douleur que l'on se
+<lb n="6"/>puisse imaginer de ce que nôtre Sœur Françoise
+<lb n="7"/>de <choice><abbr>S<hi rend="sup">te.</hi></abbr><expan>Sainte</expan></choice> Claire qui est une de celles qui ont été
+<lb n="8"/>enlevées et qui est morte le 14. du mois passé au
+<lb n="9"/>Couvent des Ursulines de ce fauxbourg, s'est enfin
+<lb n="10"/>rendue dans cette derniere heure à une signature
+<lb n="11"/>dont elle auroit eu <choice><abbr>assurem<hi rend="sup">t.</hi></abbr><expan>assurement</expan></choice> la même horreur
+<lb n="12"/>qu'elle a toujours temoigné, s'il n'y avoit lieu
+<lb n="13"/>de croire qu'elle a été ou accablée de la violence
+<fw type="catch" place="bottom">du mal</fw><pb n="66r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f137.item"/><fw type="folio" place="top-right">66.</fw><lb n="1"/>du mal, ou surprise et éblouie des raisons qui lui ont
+<lb n="2"/>été representées par une personne en qui elle pou<lb n="3" break="no"/>voit avoir quelque confiance, et n'étant plus capa<lb n="4" break="no"/>ble de <add place="above">faire le</add> discernement qui etoit necessaire pour décou<lb n="5" break="no"/>vrir l'artifice et les termes equivoques et ambigus
+<lb n="6"/>qui etoient cachez dans la signature qu'on exigeoit
+<lb n="7"/>d'elle sous pretexte d'une déférence qu'elle se
+<lb n="8"/>persuadoit ne l'engager qu'à une soumission
+<lb n="9"/>générale à l'Eglise.</s>
+<s xml:id="o.j3.a1665.m05.s003">Et c'est ce qui nous donne tout
+<lb n="10"/>sujet de croire qu'elle n'a nullement pretendu
+<lb n="11"/>s'obliger par là à la créance du fait, puisqu'elle
+<lb n="12"/>a temoigné jusqu'au dernier soupir de sa vie
+<lb n="13"/>un entier eloignement et une grande horreur
+<lb n="14"/>pour la signature simple du formulaire.</s>
+<s xml:id="o.j3.a1665.m05.s004">Cette
+<lb n="15"/>chute que Dieu ne lui aura peut être pas
+<lb n="16"/>imputée, mais qui ne laisse pas de nous être
+<lb n="17"/>un sujet de gemir pour elle, nous engage,
+<lb n="18"/>dans le desir d'eviter un malheur si grand et
+<lb n="19"/>si funeste, de declarer nos sentimens par ce
+<lb n="20"/>present acte que nous faisons par un mouve<lb n="21" break="no"/>ment libre et volontaire, et sans aucune induc<lb n="22" break="no"/>tion de personne, après nous etre mises en la
+<lb n="23"/>presence de Dieu, en la même maniere que
+<lb n="24"/>si nous étions prêtes de paroître devant lui,
+<lb n="25"/>et auquel nous voulons que l'on ait égard, com<lb n="26" break="no"/>me à nos dernieres volontez, et à la veritable
+<lb n="27"/>disposition dans laquelle nous souhaitons de
+<lb n="28"/>vivre et de mourir, et que nous protestons être
+<fw type="catch" place="bottom">très</fw><pb n="66v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f138.item"/><lb n="1"/>très sincere, quoique nous reconnoissions en même
+<lb n="2"/>tems, qu'il peut arriver par un effet de la misere
+<lb n="3"/>et de la foiblesse humaine, et par une suite de
+<lb n="4"/>l'horrible violence que l'on exerce à nôtre égard,
+<lb n="5"/>que l'on poura extorquer de nous quelque acte
+<lb n="6"/>contraire dans un état semblable à celui dans
+<lb n="7"/>lequel on a surpris nôtre pauvre Sœur.</s>
+<s xml:id="o.j3.a1665.m05.s005">Et c'est
+<lb n="8"/>pour prevenir toutes les tentations et les differens
+<lb n="9"/>pieges que l'on nous peut tendre (soit par les
+<lb n="10"/>caresses, soit par les menaces, ou par l'horreur
+<lb n="11"/>que l'on nous voudroit inspirer d'un état aussi
+<lb n="12"/>humiliant qu'est celui de mourir sans <choice><abbr>sacrem<hi rend="sup">s.</hi></abbr><expan>sacremens</expan></choice>
+<lb n="13"/>et n'etre point enterrées en terre sainte) que
+<lb n="14"/>nous faisons cette presente declaration que
+<lb n="15"/>nous voulons qui soit un temoignage assuré
+<lb n="16"/>et autentique de la disposition dans laquelle
+<lb n="17"/>nous refusons la signature qui ne vient ni
+<lb n="18"/>d'opiniâtreté, ni d'entêtement, ni d'aucune
+<lb n="19"/>attache ou consideration humaine, mais de
+<lb n="20"/>la seule crainte d'offenser et de blesser nôtre
+<lb n="21"/>conscience et la verité.</s>
+<s xml:id="o.j3.a1665.m05.s006">Nous protestons sincere<lb n="22" break="no"/>ment et à la face de l'Eglise qu'il n'y a que
+<lb n="23"/>cette seule raison qui nous empêche d'obeïr
+<lb n="24"/>à <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> l'Archevêque, et que nous avons une
+<lb n="25"/>telle idée de la signature que nous croions
+<lb n="26"/>ce peché capable d'eteindre en nous la charité
+<lb n="27"/>et la vie de la grace, sans laquelle il n'y a point
+<lb n="28"/>de salut à esperer, et c'est dans la juste crainte
+<fw type="catch" place="bottom">que</fw><pb n="67r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f139.item"/><fw type="folio" place="top-right">67.</fw><lb n="1"/>que nous avons de tomber dans ce malheur, que
+<lb n="2"/>nous pensons nous devoir exposer à tout et aux
+<lb n="3"/>dernieres extremitez plutôt que de manquer à la
+<lb n="4"/>fidelité inviolable que nous demande une cause
+<lb n="5"/>si sainte et si fort au dessus de nos forces et
+<lb n="6"/>de nos merites, dans laquelle nous nous <choice><abbr>trouvõs</abbr><expan>trouvons</expan></choice>
+<lb n="7"/>si heureusement engagées, et qui nous devroit
+<lb n="8"/>tenir dans une continuelle action de grace de
+<lb n="9"/>la misericorde qu'il nous fait de souffrir quel<lb n="10" break="no"/>que chose pour la verité et pour la justice.</s>
+<s xml:id="o.j3.a1665.m05.s007"><lb n="11"/>Cette pensée nous devroit ravir de joie et
+<lb n="12"/>être seule capable d'adoucir toutes les peines
+<lb n="13"/>et l'ennui que peut causer une affliction
+<lb n="14"/>aussi longue et aussi penible qu'est la notre.
+<lb n="15"/>n'y aiant personne qui ait plus d'obligation
+<lb n="16"/>de dire avec le Prophete: « Nous avons été
+<lb n="17"/>remplies, Seigneur, des efets de vôtre mise<lb n="18" break="no"/>ricorde dès le matin, et nous avons été dans
+<lb n="19"/>la joie et dans l'alegresse tous les jours de
+<lb n="20"/>nôtre vie »; puisque nous avons eprouvé en
+<lb n="21"/>tout tems et dès celui même de notre jeunesse
+<lb n="22"/>des efets si particuliers de la benediction qu'il
+<lb n="23"/>a repandue avec tant d'abondance et de pro<lb n="24" break="no"/>fusion sur ce Monastere, et dont nous pou<lb n="25" break="no"/>vons dire même qu'il ne nous prive pas dans
+<lb n="26"/>l'état de souffrance où il nous reduit, qui
+<lb n="27"/>nous oblige d'ajouter encore avec le même
+<lb n="28"/>Prophete: Nous nous sommes rejouies des
+<fw type="catch" place="bottom">jours</fw><pb n="67v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f140.item"/><lb n="1"/>« des jours mêmes où vous nous avez humiliées et des
+<lb n="2"/>années où nous nous sommes vûes accablées de maux. »</s>
+<s xml:id="o.j3.a1665.m05.s008"><lb n="3"/>C'est la disposition que Dieu a mise par sa
+<lb n="4"/>misericorde dans notre cœur et que nous espe<lb n="5" break="no"/>rons qu'il y conservera toujours.</s>
+<s xml:id="o.j3.a1665.m05.s009">Que si nean<lb n="6" break="no"/>moins il arrivoit (ce que Dieu ne veuille per<lb n="7" break="no"/>mettre) que la longueur de nôtre captivité,
+<lb n="8"/>les mauvais traittemens et l'accablement où
+<lb n="9"/>l'on se peut trouver dans les Maisons étrangeres
+<lb n="10"/>(où l'on est assiegé de personnes qui ne parlent
+<lb n="11"/>que pour insulter à nôtre malheur et à notre
+<lb n="12"/>affliction) nous portoit à quelque affoiblisse<lb n="13" break="no"/>ment, et même à nous rendre à quelque signa<lb n="14" break="no"/>ture soit dans la santé, et dans la maladie, <choice><abbr>nõ</abbr><expan>nous</expan></choice>
+<lb n="15"/>voulons qu'on n'y ait aucun egard, et nous
+<lb n="16"/>declarons qu'elles sont nulles invalides et sans
+<lb n="17"/>aucun efet comme aiant été extorquées et arra<lb n="18" break="no"/>chées par la violence qu'on auroit exercée
+<lb n="19"/>sur nous;</s>
+<s xml:id="o.j3.a1665.m05.s010">C'est pourquoi les personnes qui
+<lb n="20"/>se seront emploiées pour nous affoiblir
+<lb n="21"/>seront veritablement coupables devant Dieu,
+<lb n="22"/>de la faute où ils nous auroient fait tomber.</s>
+<s xml:id="o.j3.a1665.m05.s011"><lb n="23"/>Et s'il nous est permis de le dire, nous <choice><abbr>declarõs</abbr><expan>declarons</expan></choice>
+<lb n="24"/>que nous nous souleverons contre eux au
+<lb n="25"/>jugement de Dieu pour leur reprocher
+<lb n="26"/>cette action, qui n'aiant eu rien de libre et
+<lb n="27"/>de volontaire de nôtre part devroit necessai<lb n="28" break="no"/>rement retomber sur ceux qui n'auroient
+<fw type="catch" place="bottom">point</fw><pb n="68r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f141.item"/><fw type="folio" place="top-right">68.</fw><lb n="1"/>point aprehendé de contribuer à éteindre en <choice><abbr>nõ</abbr><expan>nous</expan></choice>
+<lb n="2"/>l'esprit de verité et de charité que nous osons
+<lb n="3"/>esperer que Dieu y a mis par sa grace.</s>
+<s xml:id="o.j3.a1665.m05.s012">Que si
+<lb n="4"/>Dieu par un secret jugement nous <choice><abbr>abandõnoit</abbr><expan>abandonnoit</expan></choice>
+<lb n="5"/>à nous mêmes en quelque sorte en nous faisant
+<lb n="6"/>eprouver la profondeur de nôtre misere, par
+<lb n="7"/>une chute si deplorable, nous prions et nous
+<lb n="8"/>conjurons tous ceux qui en seront informez,
+<lb n="9"/>d'etre touchez de compassion de nôtre état,
+<lb n="10"/>de gemir pour nous, et de demander à Dieu
+<lb n="11"/>qu'il n'entre point en jugement avec nous
+<lb n="12"/>et qu'il ne nous traite point selon la grandeur
+<lb n="13"/>de nôtre peché, mais qu'il exerce sur nous
+<lb n="14"/>la misericorde qui lui est propre en nous
+<lb n="15"/>pardonnant par un éfet singulier de sa bonté
+<lb n="16"/>un affoiblissement où l'infirmité pourroit
+<lb n="17"/>avoir plus de part que la volonté.</s>
+<s xml:id="o.j3.a1665.m05.s013">Nous
+<lb n="18"/>declarons encore que nous desirons et enten<lb n="19" break="no"/>dons que cet acte soit rendu public, au cas que
+<lb n="20"/>quelqu'une vienne à changer de sentiment
+<lb n="21"/>et à faire quelque chose contraire à la dispo<lb n="22" break="no"/>sition où nous nous trouvons, ou s'il arrive
+<lb n="23"/>que Dieu retire quelqu'une de nous dans
+<lb n="24"/>la privation où nous sommes des sacremens.</s>
+<s xml:id="o.j3.a1665.m05.s014"><lb n="25"/>Et c'est ce que nous souhaiterions qui se put
+<lb n="26"/>faire dès à present, si l'étrange captivité où
+<lb n="27"/>l'on nous reduit, et d'autres considerations
+<lb n="28"/>nous le pouvoient permettre.</s>
+<s xml:id="o.j3.a1665.m05.s015">Nous voulons
+<fw type="catch" place="bottom">de</fw><pb n="68v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f142.item"/><lb n="1"/>de plus que <choice><abbr>ced.</abbr><expan>cedit</expan></choice> acte soit signé de nos seings, afin
+<lb n="2"/>de nous rendre un temoignage reciproque les
+<lb n="3"/>unes aux autres de nôtre veritable disposition,
+<lb n="4"/>et dans laquelle nous suplions tous ceux qui
+<lb n="5"/>le verront de prier Dieu qu'il nous conserve,
+<lb n="6"/>et qu'il nous rende dignes d'etre du nombre
+<lb n="7"/>de ceux qui souffrent non pour leurs pechez
+<lb n="8"/>mais pour la justice et la verité.</s>
+<s xml:id="o.j3.a1665.m05.s016">Fait en
+<lb n="9"/>nôtre Monastere de <choice><abbr>P. R.</abbr><expan>Port-Royal</expan></choice> du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement
+<lb n="10"/>à Paris ledit jour et an que dessus et signé
+<lb n="11"/>de nos seings le Mardy dans l'octave du <choice><abbr>S.</abbr><expan>Saint</expan></choice>
+<lb n="12"/>Sacrement neuvieme Juin 1665.</s></p>
+<p><s xml:id="o.j3.a1665.m05.s017"><lb n="13"/>Signé par quarante Religieuses.</s></p>
+<head><s xml:id="o.j3.a1665.m05.s018"><lb n="14"/>Retractation de la Sœur <add place="above">+</add> Catherine de <choice><abbr>S<hi rend="sup">t.</hi></abbr><expan>Saint</expan></choice> Paul.</s></head>
+<p><s xml:id="o.j3.a1665.m05.s019"><lb n="15"/>Moy Sœur Caterine de Saint Paul
+<lb n="16"/>Religieuse de <choice><abbr>P. R.</abbr><expan>Port-Royal</expan></choice> aiant apris que la signa<lb n="17" break="no"/>ture que j'ai faite du formulaire est prise pour
+<lb n="18"/>une abjuration d'heresie, et cela me faisant
+<lb n="19"/>connoitre qu'elle est un faux temoignage
+<lb n="20"/>contre <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Jansenius et ses defenseurs que
+<lb n="21"/>je ne tiens point pour heretiques et contre
+<lb n="22"/>moi même qui n'ai jamais eu d'autres senti<lb n="23" break="no"/>mens touchant la foi que ceux de nôtre
+<lb n="24"/>Mere la Sainte Eglise Catholique, je proteste
+<fw type="catch" place="bottom">devant</fw><pb n="69r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f143.item"/><fw type="folio" place="top-right">69.</fw><lb n="1"/>devant Dieu que je retracte de tout mon cœur
+<lb n="2"/>cette signature que j'ai faite du formulaire
+<lb n="3"/>par la crainte des menaces qu'on nous faisoit
+<lb n="4"/>de nous excommunier, et parceque je me suis
+<lb n="5"/>laissée persuader qu'elle ne seroit prise que
+<lb n="6"/>pour une action d'obeïssance, et non pas
+<lb n="7"/>pour une attestation du fait contesté, car
+<lb n="8"/>n'en pouvant avoir aucune connoissance par
+<lb n="9"/>moi même, et aiant au contraire beaucoup
+<lb n="10"/>de sujet d'en douter par la connoissance que
+<lb n="11"/>j'ai de la pieté et de la sincerité des <choice><abbr>persõnes</abbr><expan>personnes</expan></choice>
+<lb n="12"/>qui le contestent et de leur soumission
+<lb n="13"/>au <choice><abbr>S.</abbr><expan>Saint</expan></choice> Siege pour tout ce qui est de la foy;
+<lb n="14"/>et la creance que j'en pourrois prendre seroit
+<lb n="15"/>fondée sur un jugement temeraire, qui est
+<lb n="16"/>defendu dans l'Evangile et lequel pour cela
+<lb n="17"/>je ne veux point faire, ni aussi trahir ma
+<lb n="18"/>conscience par un mensonge qui seroit cri<lb n="19" break="no"/>minel, puisque c'est mentir au <choice><abbr>S.</abbr><expan>Saint</expan></choice> Esprit
+<lb n="20"/>que de mentir à l'Eglise.</s>
+<s xml:id="o.j3.a1665.m05.s020">C'est pourquoi je
+<lb n="21"/>veux lui rendre ce temoignage sincere
+<lb n="22"/>de ma disposition, que pour ce qui est de la
+<lb n="23"/>foy je lui promets une soumission entiere
+<lb n="24"/>à tout ce qui en a été defini, et sur le fait
+<lb n="25"/>je n'en forme aucun jugement demeurant
+<lb n="26"/>dans le respect du silence qui est conforme
+<lb n="27"/>à ma condition et à mon etat.</s>
+<s xml:id="o.j3.a1665.m05.s021">J'ai ecrit
+<lb n="28"/>ceci de ma main après la Sainte <choice><abbr>Cõmunion</abbr><expan>Communion</expan></choice>
+<fw type="catch" place="bottom">et</fw><pb n="69v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f144.item"/><lb n="1"/>et je declare que je l'ai fait par le mouvement que
+<lb n="2"/>Dieu m'en a donné pour satisfaire à ce que je
+<lb n="3"/>crois devoir à ma conscience et que c'est avec un
+<lb n="4"/>sain et entier jugement, mon grand âge ne
+<lb n="5"/>m'aiant point affoibli l'esprit.</s>
+<s xml:id="o.j3.a1665.m05.s022">Fait à <choice><abbr>P. R.</abbr><expan>Port-Royal</expan></choice>
+<lb n="6"/>le jour de la fête de notre <choice><abbr>P.</abbr><expan>Pere</expan></choice> <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoit 1665.</s>
+<s xml:id="o.j3.a1665.m05.s023"><lb n="7"/>Signé <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Caterine de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Paul âgée de 80 ans.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j3.a1665.m05">
+<head><s xml:id="m.j3.a1665.m05.s001" corresp="#o.j3.a1665.m05.s001">Vingt et unième acte, du 19 mai 1665.</s></head>
+<p><pb n="66r"/><s xml:id="m.j3.a1665.m05.s002" corresp="#o.j3.a1665.m05.s002">Aujourd'hui, dix-neuf mai 1665, nous, religieuses de l'abbaye et monastère de Port-Royal du Saint-Sacrement de Paris, avons été touchées de la plus vive douleur que l'on puisse imaginer de ce que notre sœur Françoise de Sainte-Claire, qui est l'une de celles qui ont été enlevées, et qui est morte le 14 du mois passé au couvent des Ursulines de ce faubourg, s'est enfin rendue, à cette dernière heure, à une signature dont elle aurait assurément eu la même horreur qu'elle a toujours témoignée, s'il n'y avait lieu de croire qu'elle a été ou accablée par la violence du mal, ou surprise et éblouie par les raisons que lui a représentées une personne en qui elle pouvait avoir quelque confiance, n'étant plus capable de faire le discernement nécessaire pour découvrir l'artifice et les termes équivoques et ambigus qui étaient cachés dans la signature qu'on exigeait d'elle, sous prétexte d'une déférence dont elle se persuadait qu'elle ne l'engageait qu'à une soumission générale à l'Église.</s>
+<s xml:id="m.j3.a1665.m05.s003" corresp="#o.j3.a1665.m05.s003">Et c'est ce qui nous donne tout sujet de croire qu'elle n'a nullement prétendu s'obliger par là à la croyance du fait, puisqu'elle a témoigné jusqu'au dernier soupir de sa vie un entier éloignement et une grande horreur pour la signature simple du formulaire.</s>
+<pb n="66v"/><s xml:id="m.j3.a1665.m05.s004" corresp="#o.j3.a1665.m05.s004">Cette chute, que Dieu ne lui aura peut-être pas imputée, mais qui ne laisse pas d'être pour nous un sujet de gémir sur elle, nous engage, dans le désir d'éviter un malheur si grand et si funeste, à déclarer nos sentiments par le présent acte, que nous faisons d'un mouvement libre et volontaire et sans y être poussées par personne, après nous être mises en la présence de Dieu de la même manière que si nous étions prêtes à paraître devant lui ; acte auquel nous voulons que l'on ait égard comme à nos dernières volontés et à la véritable disposition dans laquelle nous souhaitons vivre et mourir, et que nous protestons être très sincère, quoique nous reconnaissions en même temps qu'il peut arriver, par un effet de la misère et de la faiblesse humaines, et par une suite de l'horrible violence que l'on exerce à notre égard, que l'on parvienne à extorquer de nous quelque acte contraire dans un état semblable à celui dans lequel on a surpris notre pauvre sœur.</s>
+<s xml:id="m.j3.a1665.m05.s005" corresp="#o.j3.a1665.m05.s005">Et c'est pour prévenir toutes les tentations et les différents pièges que l'on peut nous tendre (soit par les caresses, soit par les menaces, ou par l'horreur que l'on voudrait nous inspirer d'un état aussi humiliant que celui de mourir sans sacrements et de n'être point enterrées en terre sainte) que nous faisons la présente déclaration, que nous voulons être un témoignage assuré et authentique de la disposition dans laquelle nous refusons la signature, refus qui ne vient ni d'opiniâtreté, ni d'entêtement, ni d'aucune attache ou considération humaine, mais de la seule crainte d'offenser Dieu et de blesser notre conscience et la vérité.</s>
+<pb n="67r"/><s xml:id="m.j3.a1665.m05.s006" corresp="#o.j3.a1665.m05.s006">Nous protestons sincèrement, et à la face de l'Église, qu'il n'y a que cette seule raison qui nous empêche d'obéir à Monseigneur l'archevêque, et que nous avons une telle idée de la signature que nous croyons ce péché capable d'éteindre en nous la charité et la vie de la grâce, sans laquelle il n'y a point de salut à espérer ; et c'est dans la juste crainte que nous avons de tomber dans ce malheur que nous pensons devoir nous exposer à tout, et aux dernières extrémités, plutôt que de manquer à la fidélité inviolable que nous demande une cause si sainte et si fort au-dessus de nos forces et de nos mérites, dans laquelle nous nous trouvons si heureusement engagées, et qui devrait nous tenir dans une continuelle action de grâces pour la miséricorde qu'il nous fait de souffrir quelque chose pour la vérité et pour la justice.</s>
+<pb n="67v"/><s xml:id="m.j3.a1665.m05.s007" corresp="#o.j3.a1665.m05.s007">Cette pensée devrait nous ravir de joie et être seule capable d'adoucir toutes les peines et l'ennui que peut causer une affliction aussi longue et aussi pénible que la nôtre, personne n'étant plus obligé que nous de dire avec le prophète : « Nous avons été remplies, Seigneur, des effets de votre miséricorde dès le matin, et nous avons été dans la joie et dans l'allégresse tous les jours de notre vie » ; puisque nous avons éprouvé en tout temps, et dès celui même de notre jeunesse, des effets si particuliers de la bénédiction qu'il a répandue avec tant d'abondance et de profusion sur ce monastère, et dont nous pouvons même dire qu'il ne nous prive pas dans l'état de souffrance où il nous réduit, ce qui nous oblige à ajouter encore avec le même prophète : « Nous nous sommes réjouies des jours mêmes où vous nous avez humiliées, et des années où nous nous sommes vues accablées de maux. »</s>
+<s xml:id="m.j3.a1665.m05.s008" corresp="#o.j3.a1665.m05.s008">C'est la disposition que Dieu a mise par sa miséricorde dans notre cœur, et que nous espérons qu'il y conservera toujours.</s>
+<s xml:id="m.j3.a1665.m05.s009" corresp="#o.j3.a1665.m05.s009">Que si néanmoins il arrivait (ce que Dieu ne veuille permettre) que la longueur de notre captivité, les mauvais traitements et l'accablement où l'on peut se trouver dans les maisons étrangères (où l'on est assiégé de personnes qui ne parlent que pour insulter à notre malheur et à notre affliction) nous portent à quelque affaiblissement, et même à nous rendre à quelque signature, soit en santé, soit en maladie, nous voulons qu'on n'y ait aucun égard, et nous déclarons qu'elles sont nulles, invalides et sans aucun effet, comme ayant été extorquées et arrachées par la violence qu'on aurait exercée sur nous.</s>
+<s xml:id="m.j3.a1665.m05.s010" corresp="#o.j3.a1665.m05.s010">C'est pourquoi les personnes qui se seront employées à nous affaiblir seront véritablement coupables devant Dieu de la faute où elles nous auraient fait tomber.</s>
+<pb n="68r"/><s xml:id="m.j3.a1665.m05.s011" corresp="#o.j3.a1665.m05.s011">Et, s'il nous est permis de le dire, nous déclarons que nous nous élèverons contre eux au jugement de Dieu pour leur reprocher cette action, qui, n'ayant rien eu de libre ni de volontaire de notre part, devrait nécessairement retomber sur ceux qui n'auraient pas craint de contribuer à éteindre en nous l'esprit de vérité et de charité que nous osons espérer que Dieu y a mis par sa grâce.</s>
+<s xml:id="m.j3.a1665.m05.s012" corresp="#o.j3.a1665.m05.s012">Que si Dieu, par un secret jugement, nous abandonnait en quelque sorte à nous-mêmes, en nous faisant éprouver la profondeur de notre misère par une chute si déplorable, nous prions et nous conjurons tous ceux qui en seront informés d'être touchés de compassion pour notre état, de gémir pour nous, et de demander à Dieu qu'il n'entre point en jugement avec nous et qu'il ne nous traite point selon la grandeur de notre péché, mais qu'il exerce sur nous la miséricorde qui lui est propre, en nous pardonnant, par un effet singulier de sa bonté, une faiblesse où l'infirmité pourrait avoir plus de part que la volonté.</s>
+<s xml:id="m.j3.a1665.m05.s013" corresp="#o.j3.a1665.m05.s013">Nous déclarons encore que nous désirons et entendons que cet acte soit rendu public au cas où quelqu'une viendrait à changer de sentiment et à faire quelque chose de contraire à la disposition où nous nous trouvons, ou s'il arrivait que Dieu rappelle à lui quelqu'une de nous dans la privation de sacrements où nous sommes.</s>
+<s xml:id="m.j3.a1665.m05.s014" corresp="#o.j3.a1665.m05.s014">Et c'est ce que nous souhaiterions qui pût se faire dès à présent, si l'étrange captivité où l'on nous réduit et d'autres considérations pouvaient nous le permettre.</s>
+<pb n="68v"/><s xml:id="m.j3.a1665.m05.s015" corresp="#o.j3.a1665.m05.s015">Nous voulons de plus que cedit acte soit signé de nos seings, afin de nous rendre les unes aux autres un témoignage réciproque de notre véritable disposition, dans laquelle nous supplions tous ceux qui le verront de prier Dieu qu'il nous conserve, et qu'il nous rende dignes d'être du nombre de ceux qui souffrent non pour leurs péchés, mais pour la justice et la vérité.</s>
+<s xml:id="m.j3.a1665.m05.s016" corresp="#o.j3.a1665.m05.s016">Fait en notre monastère de Port-Royal du Saint-Sacrement à Paris, lesdits jour et an que dessus, et signé de nos seings le mardi dans l'octave du Saint-Sacrement, neuvième de juin 1665.</s></p>
+<p><s xml:id="m.j3.a1665.m05.s017" corresp="#o.j3.a1665.m05.s017">Signé par quarante religieuses.</s></p>
+<head><s xml:id="m.j3.a1665.m05.s018" corresp="#o.j3.a1665.m05.s018">Rétractation de la sœur Catherine de Saint-Paul.</s></head>
+<p><pb n="69r"/><s xml:id="m.j3.a1665.m05.s019" corresp="#o.j3.a1665.m05.s019">Moi, sœur Catherine de Saint-Paul, religieuse de Port-Royal, ayant appris que la signature que j'ai donnée au formulaire est prise pour une abjuration d'hérésie, et cela me faisant connaître qu'elle est un faux témoignage contre M. Jansénius et ses défenseurs, que je ne tiens point pour hérétiques, et contre moi-même, qui n'ai jamais eu d'autres sentiments touchant la foi que ceux de notre mère la sainte Église catholique, je proteste devant Dieu que je rétracte de tout mon cœur cette signature, que j'ai donnée au formulaire par crainte des menaces qu'on nous faisait de nous excommunier, et parce que je me suis laissé persuader qu'elle ne serait prise que pour un acte d'obéissance, et non pour une attestation du fait contesté ; car je ne puis en avoir aucune connaissance par moi-même, et j'ai au contraire beaucoup de raisons d'en douter par la connaissance que j'ai de la piété et de la sincérité des personnes qui le contestent, et de leur soumission au Saint-Siège pour tout ce qui est de la foi ; et la croyance que j'en pourrais prendre serait fondée sur un jugement téméraire, qui est défendu dans l'Évangile et que pour cette raison je ne veux point faire, pas plus que je ne veux trahir ma conscience par un mensonge qui serait criminel, puisque c'est mentir au Saint-Esprit que de mentir à l'Église.</s>
+<s xml:id="m.j3.a1665.m05.s020" corresp="#o.j3.a1665.m05.s020">C'est pourquoi je veux lui rendre ce témoignage sincère de ma disposition : pour ce qui est de la foi, je lui promets une soumission entière à tout ce qui en a été défini, et sur le fait, je n'en forme aucun jugement, demeurant dans le respect du silence, qui est conforme à ma condition et à mon état.</s>
+<pb n="69v"/><s xml:id="m.j3.a1665.m05.s021" corresp="#o.j3.a1665.m05.s021">J'ai écrit ceci de ma main après la sainte communion, et je déclare que je l'ai fait par le mouvement que Dieu m'en a donné, pour satisfaire à ce que je crois devoir à ma conscience, et que c'est avec un jugement sain et entier, mon grand âge ne m'ayant point affaibli l'esprit.</s>
+<s xml:id="m.j3.a1665.m05.s022" corresp="#o.j3.a1665.m05.s022">Fait à Port-Royal le jour de la fête de notre père saint Benoît, 1665.</s>
+<s xml:id="m.j3.a1665.m05.s023" corresp="#o.j3.a1665.m05.s023">Signé : sœur Catherine de Saint-Paul, âgée de quatre-vingts ans.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

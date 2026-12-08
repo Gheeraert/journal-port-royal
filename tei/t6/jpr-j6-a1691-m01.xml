@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1691.m01">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : janvier 1691 : mort de Madame Hippolyte et son inhumation à Port-Royal ; mort de Madame Miraumont (fol. 310r–311v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1691.m01">
+<pb n="310r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f667.item"/>
+<fw type="folio" place="top-right">310</fw>
+<head><s xml:id="o.j6.a1691.m01.s001"><lb n="1"/>1691.</s></head>
+<head><s xml:id="o.j6.a1691.m01.s002"><lb n="2"/>Janvier</s></head>
+<p><s xml:id="o.j6.a1691.m01.s003"><lb n="3"/>Le Lundy 8.e Apres diner l'on apprit la mort de Madame Hippolite par vn homme expres, c'est Pierrot le lacquais de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Luzancy filleul de <choice><abbr>lad.</abbr><expan>ladite</expan></choice> Dame.</s>
+<s xml:id="o.j6.a1691.m01.s004">Il y auoit quelques jours que l'on l'auoit mandée fort malade, Mais les dernieres nouuelles que l'on en auoit apportées estoient que l'on esperoit qu'elle s'en tireroit &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Framery qui ecriuoit de cette sorte mandoit qu'il l'auoit trouuée presque sans fieure.</s>
+<s xml:id="o.j6.a1691.m01.s005">Mais elle empira beaucoup depuis &amp; la nuit du <del rend="strikethrough">Lundy</del> Dimanche 7.e du Mois a Minuit elle tourna tout a fait et entra a l'Agonie.</s>
+<s xml:id="o.j6.a1691.m01.s006">Elle demanda l'extreme onction elle même &amp; la receut a vne heure apres Minuit.</s>
+<s xml:id="o.j6.a1691.m01.s007">Elle vecut encore jusques au soir sur les huit heures auec vne entiere connoissance et presence d'esprit.</s></p>
+<p><s xml:id="o.j6.a1691.m01.s008"><lb n="4"/>Le Mardy 9.e L'on attendit le Corps toute la matinée <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Abbé de Pomponne ayant écrit que l'on deuoit l'amener et que l'on s'attendoit de retourner le même jour.</s>
+<s xml:id="o.j6.a1691.m01.s009">Il n'arriua neantmoins qu'a quatre heures Vespres etoient dittes les ayant sonnées a trois heures et demy.</s>
+<s xml:id="o.j6.a1691.m01.s010">Il fut presenté par <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Raveché precepteur de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Abbé de Pomponne et receu par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace</s>
+<s xml:id="o.j6.a1691.m01.s011">Apres le Conuoy l'on dit Vespres et les trois Nocturnes
+<pb n="310v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f668.item"/><fw type="head" place="top-right">Janvier 1691.</fw><lb n="1"/>des Morts.</s>
+<s xml:id="o.j6.a1691.m01.s012">Les <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> y officierent.</s>
+<s xml:id="o.j6.a1691.m01.s013">Le Corps demeura la nuit dans l'Eglise de dehors on luy mit les six Chandeliers &amp; sur le cercueil le poisle de la paroisse qui est vn poile blanc auec vne Croix couleur de feu.</s></p>
+<p><s xml:id="o.j6.a1691.m01.s014"><lb n="2"/>Le Mecredy 10.e L'on joignit Laudes a Matines</s>
+<s xml:id="o.j6.a1691.m01.s015">Et a huit heures l'on sonna Tierces suiuies de Laudes des Morts de la Messe et de l'Enterrement ou l'on fit vn Encensement et le reste comme au grand enterrement des seculiers.</s>
+<s xml:id="o.j6.a1691.m01.s016"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Raveché qui l'auoit assistée a la mort &amp; conduite icy chanta la Messe et officia a l'enterrement, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner fut Diacre &amp; vn Cousin de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> Hippolite qui est <del rend="strikethrough">soudiacre</del> diacre seruit de soudiacre</s>
+<s xml:id="o.j6.a1691.m01.s017"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson assistoient.</s>
+<s xml:id="o.j6.a1691.m01.s018">Monsieur Dessaux <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Fero Joseph le Jardinier &amp; Louis le Cordonnier portoient le corps qui fut mis dans le bas côté de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Vierge aux pieds de <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> Bourneau.</s>
+<s xml:id="o.j6.a1691.m01.s019">Les deux Carosses s'en retournerent apres Midy par la neige et a peu pres vn temps comme il faisoit quand on amena <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy.</s>
+<s xml:id="o.j6.a1691.m01.s020">Il y auoit dans les Carosse <choice><abbr>Mad.e</abbr><expan>Madame</expan></choice> Clement sa Niece, les deux Ecclesiastiques cy dessus nommez <choice><abbr>M.e</abbr><expan>Madame</expan></choice> <unclear>le Boc</unclear> Concierge de Pomponne, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Bois</s>
+<pb n="311r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f669.item"/><fw type="head" place="top-right">Janvier 1691.</fw><fw type="folio" place="top-right">311</fw></p>
+<p><s xml:id="o.j6.a1691.m01.s021"><lb n="1"/>Le Lundy 22.e A neuf heures du soir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner donna les Sacremens a Madame Miraumont qui n'estoit malade que du Samedy, et allictée de la veille Dimanche qu'elle le fut si violemment que dés apres Midy elle estoit sans connoissance et sans raison qui ne luy reuint point.</s>
+<s xml:id="o.j6.a1691.m01.s022">De sorte que l'on s'attendoit ce jour cy Lundy ne luy donner que l'extreme Onction, Mais comme <del rend="strikethrough">elle</del> <add place="above">on</add> luy donnant elle parut reuenir vn peu ayant repondu quelques Mots on retourna a l'Eglise querir le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Viatique qu'elle receut auec pieté.</s>
+<s xml:id="o.j6.a1691.m01.s023">Depuis cela elle auoit quelque interuale qu'elle connoissoit et parloit <del rend="strikethrough">et</del> le Mecredy <del rend="strikethrough">elle</del> elle parut même mieux Mais elle empira le soir &amp; entra en l'agonie a onze heures qu'elle demeura sans connoissance et sans ouurir les yeux jusqu'a 5. heures du matin qu'elle expira <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner <unclear>l'assistant</unclear>.</s>
+<s xml:id="o.j6.a1691.m01.s024">Ce jour Jeudy 25.e Apres Vespres chantées que l'on sonna a trois heures et demie &amp; l'Adoration l'on fit le Conuoy suiui de Vespres et des 3. <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans chanter.</s></p>
+<p><s xml:id="o.j6.a1691.m01.s025"><lb n="2"/>Le Vendredy 26.e L'on sonna Laudes a 5. heures 3. quarts, et le reste <add place="above">ensuite</add> comme a l'ordinaire</s>
+<s xml:id="o.j6.a1691.m01.s026">Tierces a huit heures et demie suiuies de Laudes des Morts <add place="above">de la Messe et</add> de l'enterrement qui fut fait comme celuy de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> Hipolite et la defunte mise a ses pieds,</s>
+<s xml:id="o.j6.a1691.m01.s027"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner officia,
+<pb n="311v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f670.item"/><fw type="head" place="top-right">Feurier 1691</fw><lb n="1"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace Diacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson Soudiacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite Acolite</s></p>
+<p><s xml:id="o.j6.a1691.m01.s028"><lb n="2"/>L'on a fait pour <choice><abbr>M.e</abbr><expan>Madame</expan></choice> Miraumont comme pour <choice><abbr>M.e</abbr><expan>Madame</expan></choice> Hipolite vn trentin a la Messe a Pretiosa et au Reffectoir.</s></p>
+<p><s xml:id="o.j6.a1691.m01.s029"><lb n="3"/>L'enterrement de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> Miraumont doit estre sans consequence a l'auenir, Car c'est le mauuais temps qui a obligé de la mettre dans l'Eglise, le Cimetiere étant encore plein de nege comme a <choice><abbr>M.e</abbr><expan>Madame</expan></choice> Hippolite</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1691.m01">
+<pb n="310r"/>
+<head><s xml:id="m.j6.a1691.m01.s001" corresp="#o.j6.a1691.m01.s001">1691.</s></head>
+<head><s xml:id="m.j6.a1691.m01.s002" corresp="#o.j6.a1691.m01.s002">Janvier.</s></head>
+<p><s xml:id="m.j6.a1691.m01.s003" corresp="#o.j6.a1691.m01.s003">Le lundi 8, après dîner, on apprit la mort de Madame Hippolyte par un homme exprès : c'est Pierrot, le laquais de M. de Luzancy, filleul de ladite dame.</s>
+<s xml:id="m.j6.a1691.m01.s004" corresp="#o.j6.a1691.m01.s004">Il y avait quelques jours qu'on l'avait mandée fort malade, mais les dernières nouvelles qu'on en avait apportées étaient qu'on espérait qu'elle s'en tirerait, et M. Framery, qui écrivait en ce sens, mandait qu'il l'avait trouvée presque sans fièvre.</s>
+<s xml:id="m.j6.a1691.m01.s005" corresp="#o.j6.a1691.m01.s005">Mais elle empira beaucoup depuis, et la nuit du dimanche 7 du mois, à minuit, elle tourna tout à fait et entra à l'agonie.</s>
+<s xml:id="m.j6.a1691.m01.s006" corresp="#o.j6.a1691.m01.s006">Elle demanda elle-même l'extrême-onction et la reçut à une heure après minuit.</s>
+<s xml:id="m.j6.a1691.m01.s007" corresp="#o.j6.a1691.m01.s007">Elle vécut encore jusqu'au soir, sur les huit heures, avec une entière connaissance et présence d'esprit.</s></p>
+<p><s xml:id="m.j6.a1691.m01.s008" corresp="#o.j6.a1691.m01.s008">Le mardi 9, on attendit le corps toute la matinée, M. l'abbé de Pomponne ayant écrit qu'on devait l'amener et qu'on comptait s'en retourner le même jour.</s>
+<s xml:id="m.j6.a1691.m01.s009" corresp="#o.j6.a1691.m01.s009">Il n'arriva néanmoins qu'à quatre heures ; vêpres étaient dites, ayant été sonnées à trois heures et demie.</s>
+<s xml:id="m.j6.a1691.m01.s010" corresp="#o.j6.a1691.m01.s010">Il fut présenté par M. Ravechet, précepteur de M. l'abbé de Pomponne, et reçu par M. Eustace.</s>
+<pb n="310v"/><s xml:id="m.j6.a1691.m01.s011" corresp="#o.j6.a1691.m01.s011">Après le convoi, on dit les vêpres et les trois nocturnes des morts.</s>
+<s xml:id="m.j6.a1691.m01.s012" corresp="#o.j6.a1691.m01.s012">Ces messieurs y officièrent.</s>
+<s xml:id="m.j6.a1691.m01.s013" corresp="#o.j6.a1691.m01.s013">Le corps demeura la nuit dans l'église du dehors ; on lui mit les six chandeliers et, sur le cercueil, le poêle de la paroisse, qui est un poêle blanc avec une croix couleur de feu.</s></p>
+<p><s xml:id="m.j6.a1691.m01.s014" corresp="#o.j6.a1691.m01.s014">Le mercredi 10, on joignit laudes à matines.</s>
+<s xml:id="m.j6.a1691.m01.s015" corresp="#o.j6.a1691.m01.s015">Et à huit heures on sonna tierce, suivie des laudes des morts, de la messe et de l'enterrement, où l'on fit un encensement et le reste comme au grand enterrement des séculiers.</s>
+<s xml:id="m.j6.a1691.m01.s016" corresp="#o.j6.a1691.m01.s016">M. Ravechet, qui l'avait assistée à la mort et conduite ici, chanta la messe et officia à l'enterrement ; M. Marignier fut diacre, et un cousin de Madame Hippolyte, qui est diacre, servit de sous-diacre.</s>
+<s xml:id="m.j6.a1691.m01.s017" corresp="#o.j6.a1691.m01.s017">M. Eustace, M. L'Hermite et M. Sanson assistaient.</s>
+<s xml:id="m.j6.a1691.m01.s018" corresp="#o.j6.a1691.m01.s018">M. Dessaux, M. Fero, Joseph le jardinier et Louis le cordonnier portaient le corps, qui fut mis dans le bas-côté de la Sainte-Vierge, aux pieds de Mlle Bourneau.</s>
+<s xml:id="m.j6.a1691.m01.s019" corresp="#o.j6.a1691.m01.s019">Les deux carrosses s'en retournèrent après midi par la neige, et à peu près par un temps comme celui qu'il faisait quand on amena M. de Sacy.</s>
+<s xml:id="m.j6.a1691.m01.s020" corresp="#o.j6.a1691.m01.s020">Il y avait dans les carrosses Madame Clément, sa nièce, les deux ecclésiastiques ci-dessus nommés, Madame Le Boc [?], concierge de Pomponne, M. du Bois […].</s>
+<pb n="311r"/></p>
+<p><s xml:id="m.j6.a1691.m01.s021" corresp="#o.j6.a1691.m01.s021">Le lundi 22, à neuf heures du soir, M. Marignier donna les sacrements à Madame Miraumont, qui n'était malade que depuis le samedi, et alitée depuis la veille, dimanche, où elle le fut si violemment que dès l'après-midi elle était sans connaissance et sans raison, qui ne lui revint point.</s>
+<s xml:id="m.j6.a1691.m01.s022" corresp="#o.j6.a1691.m01.s022">De sorte qu'on comptait ce jour-là, lundi, ne lui donner que l'extrême-onction ; mais comme, en la lui donnant, elle parut revenir un peu, ayant répondu quelques mots, on retourna à l'église quérir le saint viatique, qu'elle reçut avec piété.</s>
+<s xml:id="m.j6.a1691.m01.s023" corresp="#o.j6.a1691.m01.s023">Depuis cela, elle avait quelques intervalles où elle connaissait et parlait ; le mercredi, elle parut même mieux, mais elle empira le soir et entra en agonie à onze heures ; elle demeura sans connaissance et sans ouvrir les yeux jusqu'à cinq heures du matin, qu'elle expira, M. Marignier l'assistant.</s>
+<s xml:id="m.j6.a1691.m01.s024" corresp="#o.j6.a1691.m01.s024">Ce jour, jeudi 25, après vêpres chantées, qu'on sonna à trois heures et demie, et l'adoration, on fit le convoi, suivi des vêpres et des trois nocturnes des morts sans chanter.</s></p>
+<p><s xml:id="m.j6.a1691.m01.s025" corresp="#o.j6.a1691.m01.s025">Le vendredi 26, on sonna laudes à cinq heures trois quarts, et le reste ensuite comme à l'ordinaire.</s>
+<s xml:id="m.j6.a1691.m01.s026" corresp="#o.j6.a1691.m01.s026">Tierce à huit heures et demie, suivie des laudes des morts, de la messe et de l'enterrement, qui fut fait comme celui de Madame Hippolyte, et la défunte fut mise à ses pieds.</s>
+<pb n="311v"/><s xml:id="m.j6.a1691.m01.s027" corresp="#o.j6.a1691.m01.s027">M. Marignier officia, M. Eustace diacre, M. Sanson sous-diacre, M. L'Hermite acolyte.</s></p>
+<p><s xml:id="m.j6.a1691.m01.s028" corresp="#o.j6.a1691.m01.s028">On a fait pour Madame Miraumont, comme pour Madame Hippolyte, un trentain à la messe, à Pretiosa et au réfectoire.</s></p>
+<p><s xml:id="m.j6.a1691.m01.s029" corresp="#o.j6.a1691.m01.s029">L'enterrement de Madame Miraumont doit être sans conséquence pour l'avenir, car c'est le mauvais temps qui a obligé de la mettre dans l'église, le cimetière étant encore plein de neige, comme pour Madame Hippolyte.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

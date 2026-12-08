@@ -1,0 +1,530 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j1.a1662.m01">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. I : janvier 1662 (fol. 60v–66r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17774</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b9063803w</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j1.a1662.m01">
+<pb n="60v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f67.item"/>
+<p><s xml:id="o.j1.a1662.m01.s001"><lb n="1"/>Comme <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Doyen desiroit d'estre informé de notre derniere reso<lb n="2" break="no"/>lution au plustost, on ne put pas envoyer la lettre à nos Sœurs de <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> d<supplied reason="reliure">es</supplied>
+<lb n="3"/><choice><abbr>Ch.</abbr><expan>Champs</expan></choice> pour la signer, mais on se contenta de leur en envoyer une copie.</s>
+<s xml:id="o.j1.a1662.m01.s002"><lb n="4"/>Elles en firent la lecture, elles l'approuverent, et les sentimens que Dieu leur
+<lb n="5"/>avoit donnez se trouverent si conformes à ceux qu'il <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> avoit inspirez par
+<lb n="6"/>sa bonté qu'elles firent un petit billet par lequel elles nous asseuroient que
+<lb n="7"/>n'estant avec <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> qu'un meme cors et un meme cœur, elles n'avoient aussi <supplied reason="reliure">que</supplied>
+<lb n="8"/>les memes mouvemens et les memes paroles, <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> suppliant d'asseurer <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>
+<lb n="9"/>le Doyen que leur <choice><abbr>dispo<hi rend="sup">on</hi></abbr><expan>disposition</expan></choice> estoit la même sur ce sujet que la nostre que
+<lb n="10"/><choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> lui avions exprimée dans notre lettre.</s>
+<s xml:id="o.j1.a1662.m01.s003">Elles signerent ce billet cha<lb n="11" break="no"/>cunne de leur son propre seing, pour rendre leur temoignage plus in<lb n="12" break="no"/>dubitable.</s>
+<s xml:id="o.j1.a1662.m01.s004">Et <choice><abbr>generalem<hi rend="sup">t</hi></abbr><expan>generalement</expan></choice> dans tout ce qui s'est passé et qui se passe sur
+<lb n="13"/>ce sujet, elles sont si unies avec les <choice><abbr>R<hi rend="sup">ses</hi></abbr><expan>Religieuses</expan></choice> de Paris que je ne les puis distin<lb n="14" break="no"/>guer, ni exposer leurs sentimens particuliers, parcequ'en effet les leurs
+<lb n="15"/>et les notres sont si uniformes qu'on ne <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> peut separer les unes des autres
+<lb n="16"/>sans faire violence à l'union si parfaite que Dieu a faite de ces deux
+<lb n="17"/>maisons et des personnes qui les composent.</s></p>
+<p><s xml:id="o.j1.a1662.m01.s005"><lb n="18"/><choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> accompagna nostre lettre d'un petit mot par lequel elle fai<lb n="19" break="no"/>soit sçavoir à <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Doyen <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> quoi elle s'estoit acquitée de ce qu'il luy
+<lb n="20"/>avoit ordonné en donnant avis à la <choice><abbr>Comm<hi rend="sup">te</hi></abbr><expan>Communauté</expan></choice> de tout ce qu'il avoit eu la
+<lb n="21"/>bonté de lui representer dans sa derniere visite, et lui temoignant que
+<lb n="22"/>dans l'asseurance qu'elle avoit que nous trouverions une protection tres
+<lb n="23"/>ferme dans son equité, ce <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> seroit une <choice><abbr>consola<hi rend="sup">on</hi></abbr><expan>consolation</expan></choice> bien grande dans les af<lb n="24" break="no"/>flictions dont on <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> menaçoit de voir que la Cour entreprit par une vi<lb n="25" break="no"/>olence toute visible et contre toute raison ce qu'elle ne nous auroit pu fai<lb n="26" break="no"/>re par une voye plus juste et par la puissance Ecclesiastique, parce<choice><abbr>q<hi rend="sup">e</hi></abbr><expan>que</expan></choice>
+<lb n="27"/>ce seroit une preuve certaine et tres claire de notre innocence.</s></p>
+<p><s xml:id="o.j1.a1662.m01.s006"><lb n="28"/>Le meme jour <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> envoya voir <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Severin pour lui faire sçavoir
+<lb n="29"/>que notre signature n'avoit pas esté bien receüe à la Cour, et comme <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>
+<lb n="30"/>le Doyen <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> menaçoit <add place="above">de</add> beaucoup de maux qu'il jugeoit estre inevitables
+<lb n="31"/>par la maniere dont <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Tellier lui avoit parlé à moins de
+<lb n="32"/>changer notre signature, ce que <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> estions tres asseurées ne pouvoir <choice><abbr>f.</abbr><expan>faire</expan></choice>
+<lb n="33"/>en conscience.</s>
+<s xml:id="o.j1.a1662.m01.s007"><choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Severin temoigna que c'estoit la plus grande
+<lb n="34"/>injustice du monde que cela, que <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> ne pouvions pas mieux faire
+<lb n="35"/>que ce que nous avions fait et que sans blesser notre conscience nous ne
+<lb n="36"/>pouvions aller plus avant, et il dit que pour lui il estoit resolu
+<lb n="37"/>avec la grace de Dieu de nous deffendre et de nous proteger au peril
+<lb n="38"/>de sa vie.</s>
+<fw type="catch" place="bottom">Le 2. jour</fw><pb n="61r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f67.item"/><fw type="folio" place="top-right">61.</fw></p>
+<p><s xml:id="o.j1.a1662.m01.s008"><lb n="1"/>Le 2. jour de l'an <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Evesq.</abbr><expan>l'Evesque</expan></choice> de Chaalons (Vialart) vint voir <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> qui
+<lb n="2"/>est sa proche parente, pour lui persuader que <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> estions obligées en
+<lb n="3"/>conscience de signer, ce qu'il voulut faire par un grand nombre de
+<lb n="4"/>raisons tres fortes et d'autant plus persuasives qu'elles n'estoient point de
+<lb n="5"/>politique, <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> celles des autres, mais de conscience.</s>
+<s xml:id="o.j1.a1662.m01.s009">Car non <choice><abbr>seulem<hi rend="sup">t</hi></abbr><expan>seulement</expan></choice> il ne lui repre<lb n="6" break="no"/>senta pas les maux qui pouvoient nous arriver en ne le faisant pas, <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> une rai<lb n="7" break="no"/>son valable pour <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> y porter, mais au contraire il lui dit qu'il ne falloit pas con<lb n="8" break="no"/>siderer cela, mais qu'il falloit mettre Dieu et ce qu'on luy doit au dessus de
+<lb n="9"/>tout.</s>
+<s xml:id="o.j1.a1662.m01.s010">Sa plus forte raison estoit que la distinction du droit et du fait se fai<lb n="10" break="no"/>sant si <choice><abbr>naturellem<hi rend="sup">t</hi></abbr><expan>naturellement</expan></choice> qu'il n'y a personne pour peu éclairé qu'il soit qui ne
+<lb n="11"/>la fasse, la signature ne tomboit <del rend="strikethrough">point</del> que sur le point de droit ; et
+<lb n="12"/>qu'ainsi ne <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> engageant à rien en ce qui est de la creance, nous ne pou<lb n="13" break="no"/>vions refuser d'obeir à nos superieurs en cela sans orgueil, et sans faire
+<lb n="14"/>une faute plus desagreable à Dieu que celle que nous voulions eviter.</s>
+<s xml:id="o.j1.a1662.m01.s011"><lb n="15"/>Quoique d'ailleurs il condamnast la signature <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> une entreprise que
+<lb n="16"/>les Evesques de l'assemblée ont voulu faire contre l'ordre de la discipli<lb n="17" break="no"/>ne Ecclesiastique, et contre toute justice, ce qu'il avoit mesme repre<lb n="18" break="no"/>senté au Pape <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> un desordre digne de censure et qui pouvoit beau<lb n="19" break="no"/>coup nuire à l'Eglise.</s>
+<s xml:id="o.j1.a1662.m01.s012">Mais il est clair que cette raison quoique tres
+<lb n="20"/>plausible et tres specieuse, n'est pas neanmoins recevable en ce rencontre
+<lb n="21"/>parcequ'il est tout visible que si les personnes sages et pieuses <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de
+<lb n="22"/>Chaalons prennent la signature ainsi ; les personnes passionnées et mal
+<lb n="23"/>affectionnées à <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> d'Ypre ne le font pas, puisqu'en effet s'ils n'avoient
+<lb n="24"/>pas quelque mauvais dessein caché, ils se seroient contentez du <choice><abbr>p<hi rend="sup">r</hi></abbr><expan>premier</expan></choice> Mande<lb n="25" break="no"/>ment où ces 2. choses estoient distinguées, au lieu que la violence dont
+<lb n="26"/>ils ont usé pour venir à bout de <add place="above">le</add> faire <del rend="strikethrough"><gap reason="illisible"/></del> revoquer et d'en faire
+<lb n="27"/>faire un autre à leur mode, montre assez la malice de leur cœur, et
+<lb n="28"/>le dessein qu'ils ont qui est de rendre la memoire de <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> d'Ypre odieuse
+<lb n="29"/>dans tous les siecles <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> ayant esté condamnée <choice><abbr>generalem<hi rend="sup">t</hi></abbr><expan>generalement</expan></choice> de toute l'Egli<lb n="30" break="no"/>se <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> heretique.</s></p>
+<p><s xml:id="o.j1.a1662.m01.s013"><lb n="31"/>Cette raison ne fut pas la seule que <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de Chaalons dit à <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> il
+<lb n="32"/>lui en representa plusieurs autres de conscience quoique moins consi<lb n="33" break="no"/>derables, et il est certain que si <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> n'eut esté fortifiée de l'esprit de
+<lb n="34"/>Dieu et d'une maniere toute particuliere, et si elle n'eut esté tres persua<lb n="35" break="no"/>dée <choice><abbr>interieurem<hi rend="sup">t</hi></abbr><expan>interieurement</expan></choice> de ce qu'elle estoit obligée de faire par une parole plus
+<lb n="36"/>puissante et plus infaillible, elle se seroit rendue aux raisons d'un prelat
+<lb n="37"/>que tout le monde reconnoit pour tres pieux et tres instruit dans la
+<pb n="61v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f68.item"/><lb n="1"/>science Ecclesiastique, et qui par lui mesme s'est fait paroistre dans le commen<lb n="2" break="no"/><choice><abbr>cem<hi rend="sup">t</hi></abbr><expan>cement</expan></choice> tres opposé à ces sortes de signatures.</s>
+<s xml:id="o.j1.a1662.m01.s014">Il fut une heure et demie avec
+<lb n="3"/>elle, et quoi qu'il l'eut quittée sans la persuader aucunnement, parceque <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice>
+<lb n="4"/>j'ai deja dit, Dieu lui parloit encore plus <choice><abbr>fortem<hi rend="sup">t</hi></abbr><expan>fortement</expan></choice> dans le cœur.</s>
+<s xml:id="o.j1.a1662.m01.s015">Neanmoins
+<lb n="5"/>il en fut satisfait, ce qu'il temoigna à une dame de ses amies, et qui l'est
+<lb n="6"/>aussi de la maison ; à qui il dit qu'il avoit esté prés de 2. heures avec l'ab<lb n="7" break="no"/>besse de <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> pour la persuader de signer, qu'il s'y estoit bien <unclear>lassé</unclear> sans
+<lb n="8"/>avoir rien gagné, <del rend="strikethrough"><gap reason="illisible"/></del> et lui faisant paroitre neanmoins qu'il estoit
+<lb n="9"/>satisfait et qu'il entroit dans les raisons qu'elle lui avoit dites.</s></p>
+<p><s xml:id="o.j1.a1662.m01.s016"><lb n="10"/>Il me semble qu'en considerant ce qui se passe maintenant sur ce sujet
+<lb n="11"/>On peut faire une allusion qui n'est pas desagreable à l'histoire de
+<lb n="12"/>l'anesse de Balaam, qui ne se remuoit pas pour les coups <del rend="strikethrough">que</del> <add place="above">dont</add> ce pro<lb n="13" break="no"/>phete la chargeoit, parceque l'ange du <choice><abbr>Seig<hi rend="sup">r</hi></abbr><expan>Seigneur</expan></choice> lui paroissoit l'epée
+<lb n="14"/>en la main pour l'empescher de passer, et par son regard tout bril<lb n="15" break="no"/>lant de lumiere et de feu la rendoit capable de suivre la volonté de Dieu,
+<lb n="16"/>quoi que son maistre ne la pût connoistre, encore qu'elle soit de sa na<lb n="17" break="no"/>ture la plus stupide de toutes les bestes, <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> les filles sont du sexe le plus
+<lb n="18"/>foible et le plus fragile.</s>
+<s xml:id="o.j1.a1662.m01.s017">Car en effet quoique plusieurs personnes des
+<lb n="19"/>parens et des amis non <choice><abbr>seulem<hi rend="sup">t</hi></abbr><expan>seulement</expan></choice> seculiers, mais plusieurs <choice><abbr>Ecclesiastiq<hi rend="sup">s</hi></abbr><expan>Ecclesiastiques</expan></choice>
+<lb n="20"/>et personnes de pieté <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> viennent accabler de raisons auxquelles sans doute
+<lb n="21"/>par <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> mémes <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> serions tres incapables de repliquer, et que d'autres nous
+<lb n="22"/>condamnent si <choice><abbr>hautem<hi rend="sup">t</hi></abbr><expan>hautement</expan></choice> et <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> fassent des menaces qui seroient <del rend="strikethrough">capables</del>
+<lb n="23"/>plus que suffisantes <choice><abbr>p<hi rend="sup">r</hi></abbr><expan>pour</expan></choice> étonner des courages <choice><abbr>naturellem<hi rend="sup">t</hi></abbr><expan>naturellement</expan></choice> plus gene<lb n="24" break="no"/>reux que celui des filles, jusqu'à nous dire qu'on <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> pourroit faire mou<lb n="25" break="no"/>rir <choice><abbr>justem<hi rend="sup">t</hi></abbr><expan>justement</expan></choice> <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> des rebelles ; Neanmoins tout cela ne <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> ébranle <choice><abbr>p<hi rend="sup">t</hi></abbr><expan>point</expan></choice>, et <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice>
+<lb n="26"/>pouvons <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> appliquer la parole de David, les puissans et les grands de la
+<lb n="27"/>terre veulent me persecuter <choice><abbr>injustem<hi rend="sup">t</hi></abbr><expan>injustement</expan></choice> et les autres tiennent des conseils
+<lb n="28"/>pour me surprendre, mais mon cœur est tout rempli de crainte et de
+<lb n="29"/>respect pour les paroles de votre bouche.</s>
+<s xml:id="o.j1.a1662.m01.s018">Car c'est une parole de Dieu
+<lb n="30"/>même que ce <choice><abbr>commandem<hi rend="sup">t</hi></abbr><expan>commandement</expan></choice> Vous ne mentirez <choice><abbr>p<hi rend="sup">t</hi></abbr><expan>point</expan></choice>, aussi bien que cette
+<lb n="31"/>autre, fuyez tout peché et toute apparence de mal, et l'apprehen<lb n="32" break="no"/>sion si juste de tomber entre les mains du Dieu vivant, qui selon le
+<lb n="33"/>prophete perdra tous ceux qui mentent, ne <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> peut permettre de <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice>
+<lb n="34"/>rendre aux menaces des <choice><abbr>ho<hi rend="sup">es</hi></abbr><expan>hommes</expan></choice> ; quoi qu'en effet elles <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> soyent sensibles,
+<lb n="35"/>ni aux commandements et aux conseils de ceux qui sont à notre égard
+<lb n="36"/>ce que Balaam estoit à son anesse, et pour lesquels <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> avons un pro<lb n="37" break="no"/>fond respect et une soumission veritable.</s>
+<s xml:id="o.j1.a1662.m01.s019"><fw type="catch" place="bottom">Mais quoi</fw><pb n="62r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f68.item"/><fw type="folio" place="top-right">62.</fw><lb n="1"/>Mais quoi qu'il soit vrai que la foi nous fait trouver un sujet de gloire
+<lb n="2"/>et de <choice><abbr>consola<hi rend="sup">on</hi></abbr><expan>consolation</expan></choice> dans la haine et dans la persecution du monde, parcequ'en
+<lb n="3"/>cela <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> <choice><abbr>so<hi rend="sup">es</hi></abbr><expan>sommes</expan></choice> semblables à <choice><abbr>J.C.</abbr><expan>Jesus Christ</expan></choice> neanmoins il faut avoüer que les reproches
+<lb n="4"/>et les Censures des <choice><abbr>pers<hi rend="sup">es</hi></abbr><expan>personnes</expan></choice> de pieté, dont <choice><abbr>plus<hi rend="sup">rs</hi></abbr><expan>plusieurs</expan></choice> <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> condamnent comme des
+<lb n="5"/>superbes et des rebelles <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> est tout à fait sensible :</s>
+<s xml:id="o.j1.a1662.m01.s020">Et comment ne serions
+<lb n="6"/><choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> pas touchées de voir qu'on nous fait passer pour des <choice><abbr>pers<hi rend="sup">es</hi></abbr><expan>personnes</expan></choice> refractai<lb n="7" break="no"/>res et Schismatiques, nous qui mettons notre bonheur et notre felicité
+<lb n="8"/>à estre soumises à l'Eglise, qui faisons notre souveraine gloire d'estre
+<lb n="9"/>ses plus humbles filles, et qui n'avons des plus cheres et de plus saintes
+<lb n="10"/>delices que d'estre unies à tous les membres de ce divin corps dont <choice><abbr>J.C.</abbr><expan>Jesus Christ</expan></choice>
+<lb n="11"/>est le chef ; et qu'on nous fasse ces reproches lorsque nous n'avons point
+<lb n="12"/>d'autre dessein que de <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> unir davantage à Dieu et à l'Eglise, en ne
+<lb n="13"/><choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> separant point de sa verité qui est la loi immuable sur laquelle
+<lb n="14"/>est fondée.</s></p>
+<p><s xml:id="o.j1.a1662.m01.s021"><lb n="15"/>Il plut à Dieu en ce tems d'affliction et de persecution de jetter les
+<lb n="16"/>yeux de sa misericorde sur nous et de nous faire voir par une preuve e<lb n="17" break="no"/>vidente et merveilleuse de sa bonté qu'il ne meprise jamais les pauvres
+<lb n="18"/>et les affligez, et qu'il fait la volonté de ceux qui le craignent et qui
+<lb n="19"/>mettent leur souverain bonheur à accomplir la sienne, et de fortifier
+<lb n="20"/>par ce moyen notre confiance en <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> faisant voir que <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> <choice><abbr>so<hi rend="sup">es</hi></abbr><expan>sommes</expan></choice> dans la
+<lb n="21"/>vraye foi, et du nombre de ses enfans, puisqu'il <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> faisoit paroitre
+<lb n="22"/>ses merveilles.</s>
+<s xml:id="o.j1.a1662.m01.s022">La chose est telle.</s></p>
+<p><s xml:id="o.j1.a1662.m01.s023"><lb n="23"/>Il y avoit une de nos Sœurs [ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Catherine Susanne Champagne]
+<lb n="24"/>qui depuis le 22. octobre 1660. jusqu'au <choice><abbr>commencem<hi rend="sup">t</hi></abbr><expan>commencement</expan></choice> de cette année
+<lb n="25"/>1662. avoit esté sans pouvoir marcher en façon du monde, et estoit con<lb n="26" break="no"/>trainte de passer les jours et les nuits ou dans un lit ou dans une chaire.</s>
+<s xml:id="o.j1.a1662.m01.s024"><lb n="27"/>D'abord cette maladie lui prit par des douleurs tres grandes par tout le
+<lb n="28"/>corps qui obligerent à la seigner et à la purger plusieurs fois, mais
+<lb n="29"/>tout cela fut inutile, et elle demeura dans cet estat jusqu'au treize
+<lb n="30"/>Novembre en suivant, que le mal changea tout d'un coup et se jetta
+<lb n="31"/>tout à fait sur le costé droit, et <choice><abbr>particulierem<hi rend="sup">t</hi></abbr><expan>particulierement</expan></choice> sur la jambe, <unclear>en sorte que</unclear> non
+<lb n="32"/><choice><abbr>seulem<hi rend="sup">t</hi></abbr><expan>seulement</expan></choice> elle sentoit des douleurs extremes, mais qui n'avoit plus
+<lb n="33"/>aucunne force et qui lui manquoit <choice><abbr>entierem<hi rend="sup">t</hi></abbr><expan>entierement</expan></choice>.</s>
+<s xml:id="o.j1.a1662.m01.s025">Elle se mit au lit à
+<lb n="34"/>l'heure même croyant que le repos la pourroit soulager, mais aussitost il
+<lb n="35"/>lui prit un frissonement, et son poux changea si fort que cela lui
+<lb n="36"/>fit craindre l'<choice><abbr>evenem<hi rend="sup">t</hi></abbr><expan>evenement</expan></choice> de son mal.</s>
+<s xml:id="o.j1.a1662.m01.s026">La fievre lui prit ensuite, et elle
+<lb n="37"/>fut un mois si entreprise de tout le costé droit qu'elle ne pouvoit pas
+<lb n="38"/><choice><abbr>seulem<hi rend="sup">t</hi></abbr><expan>seulement</expan></choice> porter sa main jusqu'à sa bouche qu'il ne luy prit un
+<pb n="62v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f69.item"/><lb n="1"/>tremblement tout à fait extraordinaire.</s>
+<s xml:id="o.j1.a1662.m01.s027">On lui fit <choice><abbr>plus<hi rend="sup">rs</hi></abbr><expan>plusieurs</expan></choice> sortes de Reme<lb n="2" break="no"/>des et des seignées dont elle a compté jusqu'au nombre de 30. pendant ces
+<lb n="3"/>14. mois, des Medecines sans nombre, des <choice><abbr>fomenta<hi rend="sup">ons</hi></abbr><expan>fomentations</expan></choice>, des bains, des onc<lb n="4" break="no"/>tions de diverses sortes, mais tout cela lui estoit <choice><abbr>egalem<hi rend="sup">t</hi></abbr><expan>egalement</expan></choice> inutile, et n'av<supplied reason="reliure">oit</supplied>
+<lb n="5"/>point d'autre effet sinon que le mal diminua peu à peu dans les au<lb n="6" break="no"/>tres parties et se fixa sur la cuisse et la jambe droite, toutes le<supplied reason="reliure">s</supplied>
+<lb n="7"/>saisons qui semblent plus favorables pour le <choice><abbr>soulagem<hi rend="sup">t</hi></abbr><expan>soulagement</expan></choice> de sem<lb n="8" break="no"/>blables maux n'avoient rien de meilleur pour elle.</s>
+<s xml:id="o.j1.a1662.m01.s028">Les Medecins
+<lb n="9"/>avoient épuisé leur art, et ne trouvant point de meilleur remed<supplied reason="reliure">e</supplied>
+<lb n="10"/>à un mal si opiniatre que de les cesser, ils l'avoient laissé depuis
+<lb n="11"/>4. ou 5. mois sans lui rien faire, excepté qu'au mois d'<choice><abbr>Octob.</abbr><expan>Octobre</expan></choice> dernier
+<lb n="12"/>ils voulurent encore essayer de certains remedes nouveaux aprés
+<lb n="13"/>avoir usé de quelques purgatifs <choice><abbr>p<hi rend="sup">r</hi></abbr><expan>pour</expan></choice> l'y preparer, mais cela luy
+<lb n="14"/>ayant redoublé la fievre il lui prit un mal de costé si pressant
+<lb n="15"/>qu'elle crut qu'elle seroit reduite à ne pouvoir pas seulement se
+<lb n="16"/>tourner dans le lit, neanmoins aprés quelques seignées et du
+<lb n="17"/>repos ce mal devint moins grand et moins continuel.</s>
+<s xml:id="o.j1.a1662.m01.s029">Pendant
+<lb n="18"/>ces 14. mois la fievre ne l'a <choice><abbr>p<hi rend="sup">t</hi></abbr><expan>point</expan></choice> quittée ni jour ni nuit excepté 2.
+<lb n="19"/>mois <unclear>de cet</unclear> esté qu'elle ne l'avoit pas le jour, quoiqu'elle l'eut
+<lb n="20"/>toujours la nuit.</s>
+<s xml:id="o.j1.a1662.m01.s030">Elle avoit un feu si extreme dans la jambe
+<lb n="21"/>et des inquietudes si grandes que tout cela lui avoit quasi
+<lb n="22"/>osté le sommeil.</s>
+<s xml:id="o.j1.a1662.m01.s031">Outre les remedes naturels on avoit fait dans
+<lb n="23"/>la maison plusieurs neuvaines et prieres <choice><abbr>p<hi rend="sup">r</hi></abbr><expan>pour</expan></choice> obtenir sa gue<lb n="24" break="no"/>rison, mais Dieu differa d'exaucer nos prieres reservant à
+<lb n="25"/>faire paroitre sa bonté dans un tems où <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> en aurions plus de
+<lb n="26"/>besoin.</s>
+<s xml:id="o.j1.a1662.m01.s032">Mais enfin sur la fin du mois de decembre dernier
+<lb n="27"/>la Sœur qui avoit soin de cette pauvre malade estant tou<lb n="28" break="no"/>chée de compassion pria la Mere Agnes de faire une neu<lb n="29" break="no"/>vaine pour elle, ce qu'elle eut assez de peine à obtenir, la
+<lb n="30"/>Mere croyant que Dieu la vouloit dans cet estat de souffran<lb n="31" break="no"/>ce puisqu'il ostoit le pouvoir aux remedes humains de
+<lb n="32"/>la guerir.</s>
+<s xml:id="o.j1.a1662.m01.s033">Neanmoins elle s'y accorda à condition que ce
+<lb n="33"/>seroit plus pour luy obtenir la grace de bien souffrir son
+<lb n="34"/>mal que celle de sa guerison.</s>
+<s xml:id="o.j1.a1662.m01.s034">Cette neuvaine commen<lb n="35" break="no"/>ça le 29. decembre, et tant qu'elle dura elle ne sentit nul
+<lb n="36"/><choice><abbr>soulagem<hi rend="sup">t</hi></abbr><expan>soulagement</expan></choice>.</s>
+<s xml:id="o.j1.a1662.m01.s035">Le jour des Rois que la neuvaine devoit finir
+<lb n="37"/>on l'avoit portée à l'Eglise sur les bras <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> un enfant [ce
+<fw type="catch" place="bottom">qu'on</fw><pb n="63r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f69.item"/><fw type="folio" place="top-right">63.</fw><lb n="1"/>qu'on faisoit toujours] pour communier, et on la mena pendant Vespres
+<lb n="2"/>dans une tribune qui est tout proche de la chambre où elle demeuroit.</s>
+<s xml:id="o.j1.a1662.m01.s036">A
+<lb n="3"/>l'issüe de Vespres la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Agnes s'approcha d'elle <choice><abbr>p<hi rend="sup">r</hi></abbr><expan>pour</expan></choice> faire sa priere, pendant
+<lb n="4"/>laquelle il lui vint un <choice><abbr>mouvem<hi rend="sup">t</hi></abbr><expan>mouvement</expan></choice> de confiance que cette pauvre fille seroit guerie
+<lb n="5"/>quoi qu'elle ne l'eut point esperé les jours precedens, et que même elle ne le deman<lb n="6" break="no"/>doit pas à Dieu <choice><abbr>precisem<hi rend="sup">t</hi></abbr><expan>precisement</expan></choice>.</s>
+<s xml:id="o.j1.a1662.m01.s037">Aprés la priere la malade ne se sentit <choice><abbr>p<hi rend="sup">t</hi></abbr><expan>point</expan></choice> soulagée et
+<lb n="7"/>elle eut meme la nuit bien plus mauvaise qu'à l'ordinaire, et elle fut ainsi
+<lb n="8"/>jusque sur les 9. h. qu'on la leva dans une chaire ; mais à la preface de la
+<lb n="9"/>messe qu'elle entendoit chanter de sa chambre, il lui vint une pensée d'essay<lb n="10" break="no"/>er à marcher, s'appuyant d'abord aux meubles et aux murailles :</s>
+<s xml:id="o.j1.a1662.m01.s038">Mais voy<lb n="11" break="no"/>ant qu'elle marchoit avec liberté, elle fut jusqu'au bout de la chambre sans
+<lb n="12"/>oser en sortir, parceque l'<choice><abbr>étonnem<hi rend="sup">t</hi></abbr><expan>étonnement</expan></choice> où elle estoit d'un <choice><abbr>changem<hi rend="sup">t</hi></abbr><expan>changement</expan></choice> si merveilleux
+<lb n="13"/>lui causa un si grand <choice><abbr>abatem<hi rend="sup">t</hi></abbr><expan>abatement</expan></choice> de cœur, et un si grand froid par tout le corps
+<lb n="14"/>qu'elle ne sçavoit ce qu'elle alloit devenir.</s>
+<s xml:id="o.j1.a1662.m01.s039">Elle se mit à genoux <choice><abbr>p<hi rend="sup">r</hi></abbr><expan>pour</expan></choice> rendre gra<lb n="15" break="no"/>ces à Dieu et pour adorer le <choice><abbr>S.</abbr><expan>Saint</expan></choice> <choice><abbr>Sacrem<hi rend="sup">t</hi></abbr><expan>Sacrement</expan></choice> à l'<choice><abbr>éleva<hi rend="sup">on</hi></abbr><expan>élevation</expan></choice> de la Messe sans aucunne peine,
+<lb n="16"/>et elle se releva sans difficulté, et quelque tems aprés la Sœur qui avoit soin d'elle
+<lb n="17"/>estant revenüe, elle se leva et fut de son pied trouver la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Agnes à sa chambre
+<lb n="18"/>pour l'asseurer de cette merveille par sa propre veüe devant qu'elle en fust
+<lb n="19"/>avertie par le rapport des autres.</s>
+<s xml:id="o.j1.a1662.m01.s040">Elle entendit ensuite une messe pendant laquelle
+<lb n="20"/>elle fut presque toujours à genoux, et de là elle descendit un degré de 40. marches pour
+<lb n="21"/>aller devant le <choice><abbr>S.</abbr><expan>Saint</expan></choice> <choice><abbr>Sacrem<hi rend="sup">t</hi></abbr><expan>Sacrement</expan></choice> et la creche rendre graces à <choice><abbr>J.C.</abbr><expan>Jesus Christ</expan></choice></s>
+<s xml:id="o.j1.a1662.m01.s041">Toute la <choice><abbr>Comm<hi rend="sup">te</hi></abbr><expan>Communauté</expan></choice> s'y
+<lb n="22"/>trouva parceque c'estoit au sortir de graces, et aprés avoir chanté une antienne
+<lb n="23"/>pour remercier Dieu de cette insigne faveur, <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> la vimes avec <choice><abbr>etonnem<hi rend="sup">t</hi></abbr><expan>etonnement</expan></choice> mar<lb n="24" break="no"/>cher avec une entiere liberté, et avec une facilité si grande qu'elle aida
+<lb n="25"/>meme la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Agnes à remonter ces 40. degrez.</s>
+<s xml:id="o.j1.a1662.m01.s042">Et depuis cette heure elle con<lb n="26" break="no"/>tinüe à marcher fort <choice><abbr>librem<hi rend="sup">t</hi></abbr><expan>librement</expan></choice> et sa santé se confirme de jour en jour.</s>
+<s xml:id="o.j1.a1662.m01.s043"><lb n="27"/><choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> Champagne son Pere par reconnoissance de cette guerison extraor<lb n="28" break="no"/>dinaire et pour en conserver la memoire, a donné à la maison le grand
+<lb n="29"/>tableau qui est <choice><abbr>presentem<hi rend="sup">t</hi></abbr><expan>presentement</expan></choice> au chapitre, où il a peint lui mesme la <choice><abbr>M.</abbr><expan>Mere</expan></choice>
+<lb n="30"/>Agnes et sa fille en la mesme posture qu'elles estoient l'une et l'autre
+<lb n="31"/>en faisant la neuvaine, ensuite de laquelle ce miracle arriva.</s></p>
+<p><s xml:id="o.j1.a1662.m01.s044"><lb n="32"/>Mais ce n'est pas <choice><abbr>seulem<hi rend="sup">t</hi></abbr><expan>seulement</expan></choice> par cette merveille qu'il a plu à Dieu de <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice>
+<lb n="33"/>consoler, et de fortifier notre foi et notre confiance en sa bonté, il en a
+<lb n="34"/>encore operé <choice><abbr>plus<hi rend="sup">rs</hi></abbr><expan>plusieurs</expan></choice> autres sur des personnes de dehors, non <choice><abbr>seulem<hi rend="sup">t</hi></abbr><expan>seulement</expan></choice> par la
+<lb n="35"/>vertu de la <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Epine, mais aussi par le merite et l'intercession de notre
+<lb n="36"/>chere et digne Mere Marie Angelique, dont il lui plait de faire con<lb n="37" break="no"/>noitre la sainteté par des miracles tout à fait merveilleux que nous
+<pb n="63v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f70.item"/><lb n="1"/>ne pouvons inserer ici, parceque cela n'est pas de notre sujet et que leur
+<lb n="2"/>recit rendroit cette relation trop étendue.</s></p>
+<p><s xml:id="o.j1.a1662.m01.s045"><lb n="3"/>Il plut aussi à Dieu de <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> donner encore une autre preuve de son amour
+<lb n="4"/>qui n'est pas moins considerable que celle là, quoiqu'elle frappe moins les sens
+<lb n="5"/>qui est la charité qu'il a repandu dans le cœur des gens de bien pour cett<supplied reason="reliure">e</supplied>
+<lb n="6"/>maison, qui semble s'estre fortifiée et augmentée depuis que nous sommes
+<lb n="7"/>dans la persecution, et que la haine du monde contre nous s'est plus ouvertem^t
+<lb n="8"/>declarée, et <choice><abbr>plus<hi rend="sup">rs</hi></abbr><expan>plusieurs</expan></choice> personnes de <add place="above">grand</add> merite et que leur amour pour Dieu et pou<supplied reason="reliure">r</supplied>
+<lb n="9"/>l'Eglise rendent encore plus recommandables que leur science et leur capa<lb n="10" break="no"/>cité <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> ont rendu des temoignages d'affection, écrivant des lettres pour <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice>
+<lb n="11"/>enflammer dans l'amour de la souffrance et pour <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> temoigner qu'ils
+<lb n="12"/>souhaitoient ardamment d'estre unis à la <choice><abbr>Comm<hi rend="sup">te</hi></abbr><expan>Communauté</expan></choice> dans ses persecutions,
+<lb n="13"/>et que les maux dont on la menaçoit bien loin de diminuer leur charité
+<lb n="14"/>ne servoient qu'à la faire croistre.</s>
+<s xml:id="o.j1.a1662.m01.s046">Quelques uns mesme par un <choice><abbr>mouvem<hi rend="sup">t</hi></abbr><expan>mouvement</expan></choice>
+<lb n="15"/>d'une jalousie de Dieu et dont la seule foi est capable, ne desiroient pa<supplied reason="reliure">s</supplied>
+<lb n="16"/>notre delivrance, souhaitant pour notre bien que <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> fussions immolée<supplied reason="reliure">s</supplied>
+<lb n="17"/>en sacrifice pour la deffense de la verité, et n'ayant de la tristesse et de la
+<lb n="18"/>compassion que pour eux mesmes, dans la crainte qu'ils avoient de
+<lb n="19"/>ne <choice><abbr>p<hi rend="sup">t</hi></abbr><expan>point</expan></choice> souffrir pour la verité, et de demeurer dans un repos honteux à
+<lb n="20"/>leur zele et à leur pieté.</s></p>
+<p><s xml:id="o.j1.a1662.m01.s047"><lb n="21"/>Le 22. Janvier <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Doyen vint voir <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> pour s'informer plus en
+<lb n="22"/>detail du miracle arrivé en la personne de cette Sœur dont nous venons de
+<lb n="23"/>parler, qu'on lui avoit porté au parloir à la visite ; <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> aussi pour lui
+<lb n="24"/>apporter une adjonction qu'il avoit receüe de la Cour pour mettre à notre
+<lb n="25"/>signature, dont on estoit convenu pourveu que <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> voulussions signer en
+<lb n="26"/>ajoutant ces paroles dont voici la teneur.</s>
+<s xml:id="o.j1.a1662.m01.s048">Considerant que dans l'igno<lb n="27" break="no"/>rance où <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> <choice><abbr>so<hi rend="sup">es</hi></abbr><expan>sommes</expan></choice> de toutes les choses qui sont au dessus de notre profession
+<lb n="28"/>et de notre sexe, tout ce que <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> pouvons faire est de rendre temoignage de notr<supplied reason="reliure">e</supplied>
+<lb n="29"/>foy.</s>
+<s xml:id="o.j1.a1662.m01.s049">Nous declarons tres volontiers par notre signature, qu'estant soumi<lb n="30" break="no"/>ses avec un tres profond respect à notre <choice><abbr>S.</abbr><expan>Saint</expan></choice> Pere le Pape, et n'ayant rien
+<lb n="31"/>de si precieux que la foy, nous embrassons <choice><abbr>sincerem<hi rend="sup">t</hi></abbr><expan>sincerement</expan></choice> et de cœur tout
+<lb n="32"/>ce que <choice><abbr>S.S.</abbr><expan>Sa Sainteté</expan></choice> et le Pape Innocent X. en ont decidé, et rejettons toutes les erreurs
+<lb n="33"/>qu'ils ont jugé y estre contraires.</s>
+<s xml:id="o.j1.a1662.m01.s050"><hi rend="underline">Et puis qu'ils ont decidé que ces erreurs</hi>
+<lb n="34"/><hi rend="underline">se trouvent dans les 5. <choice><abbr>propo<hi rend="sup">ons</hi></abbr><expan>propositions</expan></choice> au sens qu'elles ont dans la doctrine de</hi>
+<lb n="35"/><hi rend="underline">Jansenius, nous nous soumettons <choice><abbr>sincerem<hi rend="sup">t</hi></abbr><expan>sincerement</expan></choice> à cette decision, et rejettons</hi>
+<lb n="36"/><hi rend="underline">de cœur et de bouche lesdites <choice><abbr>p<hi rend="sup">po^ons</hi></abbr><expan>propositions</expan></choice>, et le sens qu'elles ont dans la dite</hi>
+<lb n="37"/><hi rend="underline">doctrine de Jansenius.</hi></s>
+<s xml:id="o.j1.a1662.m01.s051"><hi rend="underline">Ainsi signé.</hi></s>
+<s xml:id="o.j1.a1662.m01.s052">Il n'est pas besoin de marquer
+<fw type="catch" place="bottom">en particulier</fw><pb n="64r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f70.item"/><fw type="folio" place="top-right">64.</fw><lb n="1"/>en particulier tout ce que <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> dit à <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de Contes pour refuser d'admet<lb n="2" break="no"/>tre cette <del rend="strikethrough">addition</del> adjonction.</s>
+<s xml:id="o.j1.a1662.m01.s053">Elle est si horrible et si contraire à la doctrine
+<lb n="3"/>et à la creance de l'Eglise, qu'une personne qui auroit beaucoup moins de
+<lb n="4"/>pieté et de zele que <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> la rejetteroit sans peine.</s>
+<s xml:id="o.j1.a1662.m01.s054">En effet toutes les per<lb n="5" break="no"/>sonnes qui en ont eu connoissance en ont eu horreur, et <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Doyen non
+<lb n="6"/><choice><abbr>seulem<hi rend="sup">t</hi></abbr><expan>seulement</expan></choice> ne nous porta pas à le signer, mais mesme il avoit refusé
+<lb n="7"/>d'abord à la personne qui lui avoit apporté, de nous le faire tenir l'as<lb n="8" break="no"/>surant que <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> ne pourrions pas signer cela, et que c'estoit faire un nou<lb n="9" break="no"/>veau Formulaire pour <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> pire que le premier.</s>
+<s xml:id="o.j1.a1662.m01.s055"><choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Doyen ne dit donc
+<lb n="10"/>rien à <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> pour la faire rendre à signer cette adjonction, mais il voulut ne<lb n="11" break="no"/>anmoins qu'elle en fit lecture à la <choice><abbr>Comm<hi rend="sup">te</hi></abbr><expan>Communauté</expan></choice> et l'exhorta encore de nous porter
+<lb n="12"/>à faire quelque chose de plus que <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> n'avions fait, pour prevenir et detour<lb n="13" break="no"/>ner l'orage qu'il prevoyoit <choice><abbr>certainem<hi rend="sup">t</hi></abbr><expan>certainement</expan></choice> aller fondre sur <del rend="strikethrough">nos testes</del> <add place="above">nous</add>.</s>
+<s xml:id="o.j1.a1662.m01.s056"><choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice>
+<lb n="14"/>qui connoit <choice><abbr>parfaitem<hi rend="sup">t</hi></abbr><expan>parfaitement</expan></choice> la <choice><abbr>dispo<hi rend="sup">on</hi></abbr><expan>disposition</expan></choice> où il a plu à Dieu de mettre toute la
+<lb n="15"/><choice><abbr>Comm<hi rend="sup">te</hi></abbr><expan>Communauté</expan></choice> sur ce sujet, sçavoit bien qu'il estoit <choice><abbr>entierem<hi rend="sup">t</hi></abbr><expan>entierement</expan></choice> inutile de <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> parler de
+<lb n="16"/>nouveau de cela ;</s>
+<s xml:id="o.j1.a1662.m01.s057">Neanmoins par respect et <choice><abbr>p<hi rend="sup">r</hi></abbr><expan>pour</expan></choice> ne point offenser <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Doyen
+<lb n="17"/>qui estoit agir en cela en veritable ami, elle lui dit qu'elle le diroit aux <choice><abbr>S<hi rend="sup">rs</hi></abbr><expan>Sœurs</expan></choice>
+<lb n="18"/>et ainsi le meme jour sur les 3. h. elle fit assembler la Communauté pour
+<lb n="19"/><choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> faire la lecture de l'adjonction que <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Doyen lui avoit apportée par
+<lb n="20"/>ordre de la Cour.</s>
+<s xml:id="o.j1.a1662.m01.s058">Elle fut detestée de toutes et chacune en particulier, <del rend="strikethrough">et</del>
+<lb n="21"/>fut bien tout ce que la modestie et le respect purent faire que de <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> donner
+<lb n="22"/>la patience d'ecouter tout du long une chose si indigne de la pieté et de la sin<lb n="23" break="no"/>cerité Chretienne.</s>
+<s xml:id="o.j1.a1662.m01.s059">Et cette clause si pernicieuse ne fit <choice><abbr>p<hi rend="sup">t</hi></abbr><expan>point</expan></choice> d'autre effet dans
+<lb n="24"/>nos esprits que de <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> confirmer dans la resolution de ne jamais faire
+<lb n="25"/>autre chose que ce que nous avions fait.</s>
+<s xml:id="o.j1.a1662.m01.s060">La maniere dont ces paroles
+<lb n="26"/>sont conceües faisant voir <choice><abbr>clairem<hi rend="sup">t</hi></abbr><expan>clairement</expan></choice> le dessein des personnes qui les ont
+<lb n="27"/>dictées, et qu'à moins d'une <choice><abbr>explica<hi rend="sup">on</hi></abbr><expan>explication</expan></choice> aussi claire et aussi nette que celle
+<lb n="28"/>que <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> avons donnée de notre foy, <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> serions tombées dans un piege, plus
+<lb n="29"/>à craindre que les maux qui nous peuvent arriver de notre refus.</s>
+<s xml:id="o.j1.a1662.m01.s061"><lb n="30"/>Mais <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> <choice><abbr>p<hi rend="sup">r</hi></abbr><expan>pour</expan></choice> <choice><abbr>satisf.</abbr><expan>satisfaire</expan></choice> à l'ordre de <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Doyen lui escrivit la lettre
+<lb n="31"/>suivante le 25. Janvier pour l'asseurer de la resolution où toute
+<lb n="32"/>la Communauté estoit de ne jamais rien ajouter à notre signature.</s></p>
+<p type="piece"><s xml:id="o.j1.a1662.m01.s062"><lb n="33"/>Monsieur,</s>
+<s xml:id="o.j1.a1662.m01.s063">Si <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> temoignâmes hier notre surprise de ce que vous <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> dites, que
+<lb n="34"/>vous aviez esté chargé de <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> proposer, je suis obligée de vous dire que
+<lb n="35"/>nos Sœurs à qui j'en ay parlé par votre ordre l'ont bien encore esté d'a<lb n="36" break="no"/>vantage ; Car estant persuadées <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> elles le sont d'avoir rendu un
+<pb n="64v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f71.item"/><lb n="1"/>temoignage tres entier de leur soumission et de leur foi, elles n'ont pu appren<lb n="2" break="no"/>dre sans un extreme <choice><abbr>étonnem<hi rend="sup">t</hi></abbr><expan>étonnement</expan></choice> qu'on desirast d'elles quelque chose d'a<lb n="3" break="no"/>vantage, et qu'on les portast d'ajouter à leur signature des paroles qui
+<lb n="4"/>pouvant estre claires à ceux qui les ont composées leur paroissent si obs<lb n="5" break="no"/>cures qu'elles n'y ont du tout rien compris.</s>
+<s xml:id="o.j1.a1662.m01.s064">En effet, <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>, vous pouvez <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice>
+<lb n="6"/>imaginer ce que c'est de proposer à des filles qu'il faut qu'elles ajou<lb n="7" break="no"/>tent au témoignage qu'elles ont rendu de leur creance qu'elles con<lb n="8" break="no"/>damnent des erreurs qui se trouvent dans des propositions au sens
+<lb n="9"/>qu'elles ont dans la doctrine d'un livre latin qu'elles sont incapables
+<lb n="10"/>de lire et d'entendre :</s>
+<s xml:id="o.j1.a1662.m01.s065">Elles ne sçavent, <choice><abbr>Mons<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>, ni ce que contient ce
+<lb n="11"/>livre, ni qu'elle est cette doctrine, ou ce sens :</s>
+<s xml:id="o.j1.a1662.m01.s066">Mais elles sçavent, <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>,
+<lb n="12"/>que par la grace de Dieu elles sont tres bonnes catholiques, et qu'en
+<lb n="13"/>cette qualité elles doivent n'avoir point d'autre foi que celle de
+<lb n="14"/>l'Eglise, et tenir pour bien condamné toutes les erreurs qu'elle con<lb n="15" break="no"/>damne.</s>
+<s xml:id="o.j1.a1662.m01.s067">C'est aussi ce qu'elles croyent avoir fait d'une maniere qui
+<lb n="16"/>ne laisse aucun lieu au soupçon, puisqu'ayant rejetté toutes
+<lb n="17"/>les erreurs contraires à la foy, elles ont rejetté tous les sens, toutes
+<lb n="18"/>les <choice><abbr>propo<hi rend="sup">ons</hi></abbr><expan>propositions</expan></choice>, et toutes les doctrines qui sont enfermées dans cette
+<lb n="19"/>condamnation.</s>
+<s xml:id="o.j1.a1662.m01.s068">Mais elles sçavent encore, <choice><abbr>Mons<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>, qu'estant filles
+<lb n="20"/>et ignorantes, leur condition les exempte de prendre part à des
+<lb n="21"/><choice><abbr>contesta<hi rend="sup">ons</hi></abbr><expan>contestations</expan></choice> qui passent leur intelligence :</s>
+<s xml:id="o.j1.a1662.m01.s069">Et la sincerité à laquelle
+<lb n="22"/>elles croyent que Dieu les oblige, leur fait avoir du scrupule de s'expli<lb n="23" break="no"/>quer en des paroles qui semblent marquer qu'on les y veut faire pren<lb n="24" break="no"/>dre part.</s>
+<s xml:id="o.j1.a1662.m01.s070">Voila, <choice><abbr>Mons<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>, quelle est la <choice><abbr>dispo<hi rend="sup">on</hi></abbr><expan>disposition</expan></choice> de toute nostre <choice><abbr>comm<hi rend="sup">te</hi></abbr><expan>communauté</expan></choice>
+<lb n="25"/>et <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> avons <choice><abbr>g<hi rend="sup">d</hi></abbr><expan>grand</expan></choice> sujet de croire que toutes les <choice><abbr>pers<hi rend="sup">es</hi></abbr><expan>personnes</expan></choice> équitables l'approuve<lb n="26" break="no"/>ront, ou que quand même ils y trouveroient quelque chose à redire, ils imi<lb n="27" break="no"/>teroient la charité et la condescendance de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Paul dont l'Eglise honnore
+<lb n="28"/>aujourdhuy la conversion, qui desaprouvant le scrupule de ceux qui
+<lb n="29"/>faisoient difficulté de manger de certaines viandes qu'ils croyoient
+<lb n="30"/>impures ne les forçoit pas de passer pardessus leur scrupule en defe<lb n="31" break="no"/>rant à son autorité, mais au lieu de les condamner dans leur foiblesse
+<lb n="32"/>il condamnoit <choice><abbr>seulem<hi rend="sup">t</hi></abbr><expan>seulement</expan></choice> ceux qui ne les toleroient pas.</s>
+<s xml:id="o.j1.a1662.m01.s071">Nous ne doutons
+<lb n="33"/>point, <choice><abbr>Mons<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>, qu'estant dans cet esprit de bonté, vous n'inspiriez le
+<lb n="34"/>même sentiment à ceux à qui on auroit pu donner des impressions de<lb n="35" break="no"/>savantageuses de nous, et que vous ne representiez au Roy les preuves
+<lb n="36"/>que vous avez eu de notre innocence et de la pureté de notre foi dans
+<lb n="37"/>la visite que <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> avez faite de ce monastere avec <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> Bail, et de quelle
+<fw type="catch" place="bottom">sorte</fw><pb n="65r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f71.item"/><fw type="folio" place="top-right">65.</fw><lb n="1"/>sorte <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> avez toutes trouvées, ainsi que <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> l'avez <add place="above">vous deux</add> declaré à <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> memes
+<lb n="2"/>par l'acte de la visite, dans une ignorance et un <choice><abbr>éloignem<hi rend="sup">t</hi></abbr><expan>éloignement</expan></choice> entier de
+<lb n="3"/>toutes ces disputes, et inseparablement attachées à la foi de l'Eglise Catholique.</s>
+<s xml:id="o.j1.a1662.m01.s072"><lb n="4"/>Et <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> avons, <choice><abbr>Mons<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>, tout sujet d'esperer qu'aprés avoir informé <choice><abbr>S. M<hi rend="sup">té</hi></abbr><expan>Sa Majesté</expan></choice> de tou<lb n="5" break="no"/>tes ces choses, non <choice><abbr>seulem<hi rend="sup">t</hi></abbr><expan>seulement</expan></choice> on ne <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> causera plus de nouvelles peines, mais que
+<lb n="6"/>sa pieté sera touchée des larmes de tant de filles qui attendent toujours
+<lb n="7"/>l'execution de la parole qu'elle a eu la bonté de nous donner, qu'aprés le
+<lb n="8"/><choice><abbr>changem<hi rend="sup">t</hi></abbr><expan>changement</expan></choice> de notre Superieur, <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> aurions toute liberté de reprendre
+<lb n="9"/>par votre ordre nos pensionnaires et nos novices.</s>
+<s xml:id="o.j1.a1662.m01.s073">Ce sera, Monsieur,
+<lb n="10"/>une action digne de la bonté du Roy de faire cesser enfin l'affliction
+<lb n="11"/>d'un monastere de plus de 120. filles, abandonné de tout secours humain, et
+<lb n="12"/>reduit à se ruiner peu à peu, estant privé dans une si grande charge de ce
+<lb n="13"/>qui l'aidoit à subsister, comme s'en sera une digne de votre charité de
+<lb n="14"/>vous entremettre pour elle envers un prince si pieux et si capable par
+<lb n="15"/>la lumiere de son esprit et par sa douceur naturelle, d'estre touché de vos
+<lb n="16"/>remontrances.</s>
+<s xml:id="o.j1.a1662.m01.s074">C'est la tres humble priere, <choice><abbr>Mons<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>, que vous fait cette com<lb n="17" break="no"/>munauté, et en particulier celle qui est avec un profond respect.</s></p>
+<p><s xml:id="o.j1.a1662.m01.s075"><lb n="18"/>Le 27. Janvier <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> Bail vint voir <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> pour la disposer à recevoir un con<lb n="19" break="no"/>fesseur extraordinaire devant le Carême, suivant ce qu'ils avoient ordonné
+<lb n="20"/>dans la visite, à quoi elle lui repondit qu'elle croyoit que <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Doyen
+<lb n="21"/>auroit assez de bonté pour en prendre soin et que c'estoit à lui à qui
+<lb n="22"/>cela apartenoit.</s>
+<s xml:id="o.j1.a1662.m01.s076">Mais <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> Bail qui a tres grande envie de <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> en don<lb n="23" break="no"/>ner un à sa mode croyant que <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> avons besoin d'estre detrompées, et
+<lb n="24"/>qu'on <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> enseigne des choses toutes opposées à celles que <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> avons ap<lb n="25" break="no"/>prises lui repliqua, qu'il ne vouloit pas disputer avec <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le doyen,
+<lb n="26"/>mais que c'estoit à lui à songer à cela puisqu'il estoit chargé de <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice>,
+<lb n="27"/>et que <choice><abbr>M<hi rend="sup">rs</hi></abbr><expan>Messieurs</expan></choice> les <choice><abbr>Gr.</abbr><expan>Grands</expan></choice> Vicaires s'en reposoient sur lui.</s>
+<s xml:id="o.j1.a1662.m01.s077">Ensuite il temoi<lb n="28" break="no"/>gna quelque peine de ce que personne ne lui venoit parler, qu'il
+<lb n="29"/>estoit impossible qu'il n'y eut quelques esprits peinez, et qu'autrefois
+<lb n="30"/>quand il venoit ceans, il y en avoit <choice><abbr>plus<hi rend="sup">rs</hi></abbr><expan>plusieurs</expan></choice> qui lui venoient dire
+<lb n="31"/>leurs peines, et qu'à <choice><abbr>p<hi rend="sup">nt</hi></abbr><expan>present</expan></choice> on ne lui disoit plus rien que cela lui
+<lb n="32"/>donnoit quelque soupçon, et lui faisoit craindre qu'il n'y eut quel<lb n="33" break="no"/>que chose de caché.</s>
+<s xml:id="o.j1.a1662.m01.s078"><choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> repondit à cela qu'elle ne croyoit pas
+<lb n="34"/>que jamais aucunne <choice><abbr>R<hi rend="sup">se</hi></abbr><expan>Religieuse</expan></choice> de ceans eut eu des peines d'esprit à lui dire,
+<lb n="35"/>[excepté deux bonnes Sœurs qui avoient plus besoin de force d'esprit
+<lb n="36"/>que de conseil] et que lors qu'une <choice><abbr>Comm<hi rend="sup">te</hi></abbr><expan>Communauté</expan></choice> estoit aussi unie que celle
+<lb n="37"/>cy, il estoit difficile qu'on eut tant de choses à dire.</s>
+<s xml:id="o.j1.a1662.m01.s079">Il avoüa que
+<pb n="65v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f72.item"/><lb n="1"/>l'union y estoit tres grande, et meme qu'elle l'estoit trop.</s>
+<s xml:id="o.j1.a1662.m01.s080">Ensuite l'exhortant à
+<lb n="2"/><choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> faire signer et à <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> bien faire sortir des mauvaises maximes qu'on <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> avoit
+<lb n="3"/>pu apprendre, afin de conserver la maison et de <choice><abbr>f.</abbr><expan>faire</expan></choice> cesser les afflictions où
+<lb n="4"/><choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> sommes maintenant reduites, il lui dit, qu'il n'avoit jamais connu de
+<lb n="5"/>maison <choice><abbr>Reliq<hi rend="sup">se</hi></abbr><expan>Religieuse</expan></choice> si bien reglée et si fort dans la pieté que celle cy.</s></p>
+<p><s xml:id="o.j1.a1662.m01.s081"><lb n="6"/>En ce tems on renouvella les menaces, et plusieurs <choice><abbr>pers<hi rend="sup">es</hi></abbr><expan>personnes</expan></choice> qui croyoient bien
+<lb n="7"/>le sçavoir <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> asseuroient que ceux qui conduisoient ces affaires disoient qu'
+<lb n="8"/>on nous pousseroit à bout, et ainsi <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> estions toujours dans l'attente de notre
+<lb n="9"/>Arrest, et suspendües entre l'esperance et la crainte du succez de nos affaires
+<lb n="10"/>quoique notre innocence et le temoignage de notre conscience nous don<lb n="11" break="no"/>nast sujet d'esperer que tout reüssiroit bien, parceque la justice et l'e<lb n="12" break="no"/>quité sembloient nous le promettre.</s></p>
+<p><s xml:id="o.j1.a1662.m01.s082"><lb n="13"/>Je ne puis m'empescher de rapporter un songe que fit une de nos Sœurs
+<lb n="14"/>[ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Genevieve de l'Incarnation, ce fut avant la mort de la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Ange<lb n="15" break="no"/>lique dés le <choice><abbr>commencem<hi rend="sup">t</hi></abbr><expan>commencement</expan></choice> de 1661.] Avant tout ceci qui est tres agrea<lb n="16" break="no"/>ble et qui passe pour sa <choice><abbr>significa<hi rend="sup">on</hi></abbr><expan>signification</expan></choice> les songes <choice><abbr>ord<hi rend="sup">res</hi></abbr><expan>ordinaires</expan></choice>.</s>
+<s xml:id="o.j1.a1662.m01.s083">Il luy sembloit
+<lb n="17"/>qu'elle ouvroit la porte de la Clôture pour <choice><abbr>f.</abbr><expan>faire</expan></choice> entrer le cœur de <choice><abbr>Mons<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>
+<lb n="18"/>d'Ypres qu'on nous apportoit ceans.</s>
+<s xml:id="o.j1.a1662.m01.s084">La <choice><abbr>M.</abbr><expan>Mere</expan></choice> Angelique le receut et <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> elle
+<lb n="19"/>le consideroit avec attention, elle aperçut une incision pareille à celles
+<lb n="20"/>qu'on fait pour les embaumer.</s>
+<s xml:id="o.j1.a1662.m01.s085">La Mere commanda aussitost de l'ouvrir
+<lb n="21"/>en cet endroit et l'on trouva dedans un grain de blé <choice><abbr>admirablem<hi rend="sup">t</hi></abbr><expan>admirablement</expan></choice> beau,
+<lb n="22"/>et qui retenant sa forme naturelle excedoit la grosseur d'un gros poix.</s>
+<s xml:id="o.j1.a1662.m01.s086"><lb n="23"/>La <choice><abbr>M.</abbr><expan>Mere</expan></choice> Angelique fit porter sur l'heure ce grain au moulin, qui pro<lb n="24" break="no"/>duisit une si extreme quantité de fleur d'excellente farine qu'on en
+<lb n="25"/>apportoit <choice><abbr>continuellem<hi rend="sup">t</hi></abbr><expan>continuellement</expan></choice> de grands sacs au monastere, en sorte que non
+<lb n="26"/>seulement toute la maison estoit nourrie du pain merveilleux qu'on en faisoit,
+<lb n="27"/>mais aussi on en distribuoit à une infinité de personnes de dehors qui ve<lb n="28" break="no"/>noient en foule au monastere, comme on venoit autre fois à la <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Epine
+<lb n="29"/>pour en demander.</s>
+<s xml:id="o.j1.a1662.m01.s087">Et elle entendit dans son songe qu'on lui disoit.
+<lb n="30"/>C'est ici le symbole de la <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> doctrine.</s>
+<s xml:id="o.j1.a1662.m01.s088">Quelques jours aprés elle en fit
+<lb n="31"/>encore un autre ;</s>
+<s xml:id="o.j1.a1662.m01.s089">Il luy sembloit que nous estions toutes ensemble dans
+<lb n="32"/>le fond d'une allée, et que des 2. costez aussi bien que devant nous, nous
+<lb n="33"/>estions environnées de hautes montagnes, mais par derriere on ne
+<lb n="34"/>sçait ce qui y estoit.</s>
+<s xml:id="o.j1.a1662.m01.s090">Et <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> estions assez tremblantes par la veüe de
+<lb n="35"/>ces montagnes qui sembloient aller tomber sur nous, elle entendit
+<lb n="36"/>une voix semblable à celle de la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Angelique qui cria fortement,
+<lb n="37"/>Ce sont là les montagnes que la foi transporte (et cette Sœur comprit
+<fw type="catch" place="bottom">que les deux</fw><pb n="66r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f72.item"/><fw type="folio" place="top-right">66.</fw><lb n="1"/>que les 2. montagnes qui estoient aux costez <unclear>signifioient</unclear> la malice des <choice><abbr>ho<hi rend="sup">es</hi></abbr><expan>hommes</expan></choice>) mais
+<lb n="2"/>si elle est parfaite vous surmonterez celle des demons et vos propres foi<lb n="3" break="no"/>blesses et vous joüirez de Dieu.</s>
+<s xml:id="o.j1.a1662.m01.s091">Cette <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> pensant en elle méme, et si nous
+<lb n="4"/>n'en avons point du tout que ferons nous ?</s>
+<s xml:id="o.j1.a1662.m01.s092">alors cette même voix repon<lb n="5" break="no"/>dant à sa pensée dit, si vous n'avez point de foi les montagnes vous écra<lb n="6" break="no"/>seront.</s>
+<s xml:id="o.j1.a1662.m01.s093">Plusieurs d'entre nous firent encore plusieurs songes tout à
+<lb n="7"/>fait mysterieux, mais il n'est pas <choice><abbr>n<hi rend="sup">aire</hi></abbr><expan>necessaire</expan></choice> d'en raporter ici d'avantage.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j1.a1662.m01">
+<pb n="60v"/>
+<p><s xml:id="m.j1.a1662.m01.s001" corresp="#o.j1.a1662.m01.s001">Comme M. le doyen désirait d'être informé de notre dernière résolution au plus tôt, on ne put pas envoyer la lettre à nos sœurs de Port-Royal des Champs pour la signer, mais on se contenta de leur en envoyer une copie.</s>
+<s xml:id="m.j1.a1662.m01.s002" corresp="#o.j1.a1662.m01.s002">Elles en firent la lecture, elles l'approuvèrent, et les sentiments que Dieu leur avait donnés se trouvèrent si conformes à ceux qu'il nous avait inspirés par sa bonté qu'elles firent un petit billet par lequel elles nous assuraient que, n'étant avec nous qu'un même corps et un même cœur, elles n'avaient aussi que les mêmes mouvements et les mêmes paroles, nous suppliant d'assurer M. le doyen que leur disposition était la même sur ce sujet que la nôtre, que nous lui avions exprimée dans notre lettre.</s>
+<s xml:id="m.j1.a1662.m01.s003" corresp="#o.j1.a1662.m01.s003">Elles signèrent ce billet, chacune de son propre seing, pour rendre leur témoignage plus indubitable.</s>
+<s xml:id="m.j1.a1662.m01.s004" corresp="#o.j1.a1662.m01.s004">Et généralement, dans tout ce qui s'est passé et qui se passe sur ce sujet, elles sont si unies avec les religieuses de Paris que je ne les puis distinguer ni exposer leurs sentiments particuliers, parce qu'en effet les leurs et les nôtres sont si uniformes qu'on ne nous peut séparer les unes des autres sans faire violence à l'union si parfaite que Dieu a faite de ces deux maisons et des personnes qui les composent.</s></p>
+<p><s xml:id="m.j1.a1662.m01.s005" corresp="#o.j1.a1662.m01.s005">Notre Mère accompagna notre lettre d'un petit mot par lequel elle faisait savoir à M. le doyen comment elle s'était acquittée de ce qu'il lui avait ordonné, en donnant avis à la communauté de tout ce qu'il avait eu la bonté de lui représenter dans sa dernière visite ; et lui témoignant que, dans l'assurance qu'elle avait que nous trouverions une protection très ferme dans son équité, ce nous serait une consolation bien grande, dans les afflictions dont on nous menaçait, de voir que la cour entreprît, par une violence toute visible et contre toute raison, ce qu'elle n'aurait pu nous faire par une voie plus juste et par la puissance ecclésiastique, parce que ce serait une preuve certaine et très claire de notre innocence.</s></p>
+<p><s xml:id="m.j1.a1662.m01.s006" corresp="#o.j1.a1662.m01.s006">Le même jour, notre Mère envoya voir M. de Saint-Séverin pour lui faire savoir que notre signature n'avait pas été bien reçue à la cour, et comme M. le doyen nous menaçait de beaucoup de maux qu'il jugeait être inévitables, par la manière dont M. Le Tellier lui avait parlé, à moins de changer notre signature, ce que nous étions très assurées ne pouvoir faire en conscience.</s>
+<s xml:id="m.j1.a1662.m01.s007" corresp="#o.j1.a1662.m01.s007">M. de Saint-Séverin témoigna que c'était la plus grande injustice du monde, que nous ne pouvions pas mieux faire que ce que nous avions fait, et que sans blesser notre conscience nous ne pouvions aller plus avant ; et il dit que pour lui, il était résolu, avec la grâce de Dieu, de nous défendre et de nous protéger au péril de sa vie.</s>
+<pb n="61r"/></p>
+<p><s xml:id="m.j1.a1662.m01.s008" corresp="#o.j1.a1662.m01.s008">Le 2 de l'an, M. l'évêque de Châlons (Vialart) vint voir notre Mère, qui est sa proche parente, pour lui persuader que nous étions obligées en conscience de signer ; ce qu'il voulut faire par un grand nombre de raisons très fortes, et d'autant plus persuasives qu'elles n'étaient point de politique, comme celles des autres, mais de conscience.</s>
+<s xml:id="m.j1.a1662.m01.s009" corresp="#o.j1.a1662.m01.s009">Car non seulement il ne lui représenta pas les maux qui pouvaient nous arriver en ne le faisant pas comme une raison valable pour nous y porter, mais au contraire il lui dit qu'il ne fallait pas considérer cela, mais qu'il fallait mettre Dieu et ce qu'on lui doit au-dessus de tout.</s>
+<s xml:id="m.j1.a1662.m01.s010" corresp="#o.j1.a1662.m01.s010">Sa plus forte raison était que, la distinction du droit et du fait se faisant si naturellement qu'il n'y a personne, pour peu éclairé qu'il soit, qui ne la fasse, la signature ne tombait que sur le point de droit ; et qu'ainsi, ne nous engageant à rien en ce qui est de la créance, nous ne pouvions refuser d'obéir à nos supérieurs en cela sans orgueil, et sans faire une faute plus désagréable à Dieu que celle que nous voulions éviter.</s>
+<s xml:id="m.j1.a1662.m01.s011" corresp="#o.j1.a1662.m01.s011">Quoique d'ailleurs il condamnât la signature comme une entreprise que les évêques de l'Assemblée ont voulu faire contre l'ordre de la discipline ecclésiastique et contre toute justice, ce qu'il avait même représenté au pape comme un désordre digne de censure et qui pouvait beaucoup nuire à l'Église.</s>
+<s xml:id="m.j1.a1662.m01.s012" corresp="#o.j1.a1662.m01.s012">Mais il est clair que cette raison, quoique très plausible et très spécieuse, n'est pas néanmoins recevable en cette rencontre, parce qu'il est tout visible que, si les personnes sages et pieuses comme M. de Châlons prennent la signature ainsi, les personnes passionnées et mal affectionnées à M. d'Ypres ne le font pas ; puisqu'en effet, s'ils n'avaient pas quelque mauvais dessein caché, ils se seraient contentés du premier mandement, où ces deux choses étaient distinguées ; au lieu que la violence dont ils ont usé pour venir à bout de le faire révoquer et d'en faire faire un autre à leur mode montre assez la malice de leur cœur, et le dessein qu'ils ont, qui est de rendre la mémoire de M. d'Ypres odieuse dans tous les siècles, comme ayant été condamnée généralement de toute l'Église comme hérétique.</s></p>
+<p><pb n="61v"/><s xml:id="m.j1.a1662.m01.s013" corresp="#o.j1.a1662.m01.s013">Cette raison ne fut pas la seule que M. de Châlons dit à notre Mère ; il lui en représenta plusieurs autres de conscience, quoique moins considérables ; et il est certain que, si notre Mère n'eût été fortifiée de l'esprit de Dieu, et d'une manière toute particulière, et si elle n'eût été très persuadée intérieurement de ce qu'elle était obligée de faire par une parole plus puissante et plus infaillible, elle se serait rendue aux raisons d'un prélat que tout le monde reconnaît pour très pieux et très instruit dans la science ecclésiastique, et qui par lui-même s'est fait paraître, dans le commencement, très opposé à ces sortes de signatures.</s>
+<s xml:id="m.j1.a1662.m01.s014" corresp="#o.j1.a1662.m01.s014">Il fut une heure et demie avec elle, et quoiqu'il l'eût quittée sans la persuader aucunement, parce que, comme j'ai déjà dit, Dieu lui parlait encore plus fortement dans le cœur.</s>
+<s xml:id="m.j1.a1662.m01.s015" corresp="#o.j1.a1662.m01.s015">Néanmoins il en fut satisfait, ce qu'il témoigna à une dame de ses amies, qui l'est aussi de la maison, à qui il dit qu'il avait été près de deux heures avec l'abbesse de Port-Royal pour la persuader de signer, qu'il s'y était bien lassé [?] sans avoir rien gagné, lui faisant paraître néanmoins qu'il était satisfait et qu'il entrait dans les raisons qu'elle lui avait dites.</s></p>
+<p><s xml:id="m.j1.a1662.m01.s016" corresp="#o.j1.a1662.m01.s016">Il me semble qu'en considérant ce qui se passe maintenant sur ce sujet, on peut faire une allusion qui n'est pas désagréable à l'histoire de l'ânesse de Balaam, qui ne se remuait pas pour les coups dont ce prophète la chargeait, parce que l'ange du Seigneur lui paraissait l'épée à la main pour l'empêcher de passer, et par son regard tout brillant de lumière et de feu la rendait capable de suivre la volonté de Dieu, quoique son maître ne la pût connaître, encore qu'elle soit de sa nature la plus stupide de toutes les bêtes, comme les filles sont du sexe le plus faible et le plus fragile.</s>
+<s xml:id="m.j1.a1662.m01.s017" corresp="#o.j1.a1662.m01.s017">Car en effet, quoique plusieurs personnes, des parents et des amis, non seulement séculiers, mais plusieurs ecclésiastiques et personnes de piété, nous viennent accabler de raisons auxquelles sans doute, par nous-mêmes, nous serions très incapables de répliquer, et que d'autres nous condamnent si hautement et nous fassent des menaces qui seraient plus que suffisantes pour étonner des courages naturellement plus généreux que celui des filles, jusqu'à nous dire qu'on nous pourrait faire mourir justement comme des rebelles, néanmoins tout cela ne nous ébranle point, et nous pouvons nous appliquer la parole de David : « Les puissants et les grands de la terre veulent me persécuter injustement, et les autres tiennent des conseils pour me surprendre, mais mon cœur est tout rempli de crainte et de respect pour les paroles de votre bouche. »</s>
+<s xml:id="m.j1.a1662.m01.s018" corresp="#o.j1.a1662.m01.s018">Car c'est une parole de Dieu même que ce commandement : « Vous ne mentirez point », aussi bien que cette autre : « Fuyez tout péché et toute apparence de mal » ; et l'appréhension si juste de tomber entre les mains du Dieu vivant, qui, selon le prophète, perdra tous ceux qui mentent, ne nous peut permettre de nous rendre aux menaces des hommes, quoiqu'en effet elles nous soient sensibles, ni aux commandements et aux conseils de ceux qui sont à notre égard ce que Balaam était à son ânesse, et pour lesquels nous avons un profond respect et une soumission véritable.</s>
+<pb n="62r"/><s xml:id="m.j1.a1662.m01.s019" corresp="#o.j1.a1662.m01.s019">Mais quoiqu'il soit vrai que la foi nous fait trouver un sujet de gloire et de consolation dans la haine et dans la persécution du monde, parce qu'en cela nous sommes semblables à Jésus-Christ, néanmoins il faut avouer que les reproches et les censures des personnes de piété, dont plusieurs nous condamnent comme des superbes et des rebelles, nous sont tout à fait sensibles.</s>
+<s xml:id="m.j1.a1662.m01.s020" corresp="#o.j1.a1662.m01.s020">Et comment ne serions-nous pas touchées de voir qu'on nous fait passer pour des personnes réfractaires et schismatiques, nous qui mettons notre bonheur et notre félicité à être soumises à l'Église, qui faisons notre souveraine gloire d'être ses plus humbles filles, et qui n'avons de plus chères et de plus saintes délices que d'être unies à tous les membres de ce divin corps dont Jésus-Christ est le chef ; et qu'on nous fasse ces reproches lorsque nous n'avons point d'autre dessein que de nous unir davantage à Dieu et à l'Église, en ne nous séparant point de sa vérité, qui est la loi immuable sur laquelle elle est fondée ?</s></p>
+<p><s xml:id="m.j1.a1662.m01.s021" corresp="#o.j1.a1662.m01.s021">Il plut à Dieu, en ce temps d'affliction et de persécution, de jeter les yeux de sa miséricorde sur nous, et de nous faire voir par une preuve évidente et merveilleuse de sa bonté qu'il ne méprise jamais les pauvres et les affligés, et qu'il fait la volonté de ceux qui le craignent et qui mettent leur souverain bonheur à accomplir la sienne ; et de fortifier par ce moyen notre confiance, en nous faisant voir que nous sommes dans la vraie foi et du nombre de ses enfants, puisqu'il nous faisait paraître ses merveilles.</s>
+<s xml:id="m.j1.a1662.m01.s022" corresp="#o.j1.a1662.m01.s022">La chose est telle.</s></p>
+<p><s xml:id="m.j1.a1662.m01.s023" corresp="#o.j1.a1662.m01.s023">Il y avait une de nos sœurs [ma sœur Catherine-Suzanne Champaigne] qui, depuis le 22 octobre 1660 jusqu'au commencement de cette année 1662, avait été sans pouvoir marcher en façon du monde, et était contrainte de passer les jours et les nuits ou dans un lit ou dans une chaise.</s>
+<s xml:id="m.j1.a1662.m01.s024" corresp="#o.j1.a1662.m01.s024">D'abord cette maladie lui prit par des douleurs très grandes par tout le corps, qui obligèrent à la saigner et à la purger plusieurs fois ; mais tout cela fut inutile, et elle demeura dans cet état jusqu'au treize novembre ensuivant, que le mal changea tout d'un coup et se jeta tout à fait sur le côté droit, et particulièrement sur la jambe, en sorte que [?] non seulement elle sentait des douleurs extrêmes, mais qu'elle n'avait plus aucune force, et qu'elle lui manquait entièrement.</s>
+<s xml:id="m.j1.a1662.m01.s025" corresp="#o.j1.a1662.m01.s025">Elle se mit au lit à l'heure même, croyant que le repos la pourrait soulager ; mais aussitôt il lui prit un frissonnement, et son pouls changea si fort que cela lui fit craindre l'événement de son mal.</s>
+<pb n="62v"/><s xml:id="m.j1.a1662.m01.s026" corresp="#o.j1.a1662.m01.s026">La fièvre lui prit ensuite, et elle fut un mois si entreprise de tout le côté droit qu'elle ne pouvait pas seulement porter sa main jusqu'à sa bouche qu'il ne lui prît un tremblement tout à fait extraordinaire.</s>
+<s xml:id="m.j1.a1662.m01.s027" corresp="#o.j1.a1662.m01.s027">On lui fit plusieurs sortes de remèdes, et des saignées dont elle a compté jusqu'au nombre de trente pendant ces quatorze mois, des médecines sans nombre, des fomentations, des bains, des onctions de diverses sortes ; mais tout cela lui était également inutile, et n'avait point d'autre effet sinon que le mal diminua peu à peu dans les autres parties et se fixa sur la cuisse et la jambe droites ; toutes les saisons qui semblent plus favorables pour le soulagement de semblables maux n'avaient rien de meilleur pour elle.</s>
+<s xml:id="m.j1.a1662.m01.s028" corresp="#o.j1.a1662.m01.s028">Les médecins avaient épuisé leur art, et ne trouvant point de meilleur remède à un mal si opiniâtre que de les cesser, ils l'avaient laissée depuis quatre ou cinq mois sans lui rien faire, excepté qu'au mois d'octobre dernier ils voulurent encore essayer de certains remèdes nouveaux, après avoir usé de quelques purgatifs pour l'y préparer ; mais cela lui ayant redoublé la fièvre, il lui prit un mal de côté si pressant qu'elle crut qu'elle serait réduite à ne pouvoir pas seulement se tourner dans le lit ; néanmoins, après quelques saignées et du repos, ce mal devint moins grand et moins continuel.</s>
+<s xml:id="m.j1.a1662.m01.s029" corresp="#o.j1.a1662.m01.s029">Pendant ces quatorze mois, la fièvre ne l'a point quittée ni jour ni nuit, excepté deux mois de cet été [?] qu'elle ne l'avait pas le jour, quoiqu'elle l'eût toujours la nuit.</s>
+<s xml:id="m.j1.a1662.m01.s030" corresp="#o.j1.a1662.m01.s030">Elle avait un feu si extrême dans la jambe et des inquiétudes si grandes que tout cela lui avait quasi ôté le sommeil.</s>
+<s xml:id="m.j1.a1662.m01.s031" corresp="#o.j1.a1662.m01.s031">Outre les remèdes naturels, on avait fait dans la maison plusieurs neuvaines et prières pour obtenir sa guérison ; mais Dieu différa d'exaucer nos prières, se réservant à faire paraître sa bonté dans un temps où nous en aurions plus de besoin.</s>
+<s xml:id="m.j1.a1662.m01.s032" corresp="#o.j1.a1662.m01.s032">Mais enfin, sur la fin du mois de décembre dernier, la sœur qui avait soin de cette pauvre malade, étant touchée de compassion, pria la Mère Agnès de faire une neuvaine pour elle, ce qu'elle eut assez de peine à obtenir, la Mère croyant que Dieu la voulait dans cet état de souffrance, puisqu'il ôtait le pouvoir aux remèdes humains de la guérir.</s>
+<s xml:id="m.j1.a1662.m01.s033" corresp="#o.j1.a1662.m01.s033">Néanmoins elle s'y accorda, à condition que ce serait plus pour lui obtenir la grâce de bien souffrir son mal que celle de sa guérison.</s>
+<s xml:id="m.j1.a1662.m01.s034" corresp="#o.j1.a1662.m01.s034">Cette neuvaine commença le 29 décembre, et tant qu'elle dura, elle ne sentit nul soulagement.</s>
+<pb n="63r"/><s xml:id="m.j1.a1662.m01.s035" corresp="#o.j1.a1662.m01.s035">Le jour des Rois, où la neuvaine devait finir, on l'avait portée à l'église sur les bras comme un enfant [ce qu'on faisait toujours] pour communier, et on la mena pendant vêpres dans une tribune qui est tout proche de la chambre où elle demeurait.</s>
+<s xml:id="m.j1.a1662.m01.s036" corresp="#o.j1.a1662.m01.s036">À l'issue de vêpres, la Mère Agnès s'approcha d'elle pour faire sa prière, pendant laquelle il lui vint un mouvement de confiance que cette pauvre fille serait guérie, quoiqu'elle ne l'eût point espéré les jours précédents, et que même elle ne le demandât pas à Dieu précisément.</s>
+<s xml:id="m.j1.a1662.m01.s037" corresp="#o.j1.a1662.m01.s037">Après la prière, la malade ne se sentit point soulagée, et elle eut même la nuit bien plus mauvaise qu'à l'ordinaire ; et elle fut ainsi jusque sur les neuf heures, qu'on la leva dans une chaise ; mais à la préface de la messe, qu'elle entendait chanter de sa chambre, il lui vint une pensée d'essayer de marcher, s'appuyant d'abord aux meubles et aux murailles.</s>
+<s xml:id="m.j1.a1662.m01.s038" corresp="#o.j1.a1662.m01.s038">Mais voyant qu'elle marchait avec liberté, elle alla jusqu'au bout de la chambre sans oser en sortir, parce que l'étonnement où elle était d'un changement si merveilleux lui causa un si grand abattement de cœur et un si grand froid par tout le corps qu'elle ne savait ce qu'elle allait devenir.</s>
+<s xml:id="m.j1.a1662.m01.s039" corresp="#o.j1.a1662.m01.s039">Elle se mit à genoux pour rendre grâces à Dieu et pour adorer le saint sacrement à l'élévation de la messe, sans aucune peine, et elle se releva sans difficulté ; et quelque temps après, la sœur qui avait soin d'elle étant revenue, elle se leva et alla de son pied trouver la Mère Agnès à sa chambre, pour l'assurer de cette merveille par sa propre vue avant qu'elle en fût avertie par le rapport des autres.</s>
+<s xml:id="m.j1.a1662.m01.s040" corresp="#o.j1.a1662.m01.s040">Elle entendit ensuite une messe pendant laquelle elle fut presque toujours à genoux, et de là elle descendit un degré de quarante marches pour aller devant le saint sacrement et la crèche rendre grâces à Jésus-Christ.</s>
+<s xml:id="m.j1.a1662.m01.s041" corresp="#o.j1.a1662.m01.s041">Toute la communauté s'y trouva, parce que c'était au sortir des grâces ; et après avoir chanté une antienne pour remercier Dieu de cette insigne faveur, nous la vîmes avec étonnement marcher avec une entière liberté, et avec une facilité si grande qu'elle aida même la Mère Agnès à remonter ces quarante degrés.</s>
+<s xml:id="m.j1.a1662.m01.s042" corresp="#o.j1.a1662.m01.s042">Et depuis cette heure, elle continue à marcher fort librement, et sa santé se confirme de jour en jour.</s>
+<s xml:id="m.j1.a1662.m01.s043" corresp="#o.j1.a1662.m01.s043">M. Champaigne, son père, par reconnaissance de cette guérison extraordinaire et pour en conserver la mémoire, a donné à la maison le grand tableau qui est présentement au chapitre, où il a peint lui-même la Mère Agnès et sa fille en la même posture qu'elles étaient l'une et l'autre en faisant la neuvaine, ensuite de laquelle ce miracle arriva.</s></p>
+<p><pb n="63v"/><s xml:id="m.j1.a1662.m01.s044" corresp="#o.j1.a1662.m01.s044">Mais ce n'est pas seulement par cette merveille qu'il a plu à Dieu de nous consoler et de fortifier notre foi et notre confiance en sa bonté : il en a encore opéré plusieurs autres sur des personnes de dehors, non seulement par la vertu de la sainte Épine, mais aussi par le mérite et l'intercession de notre chère et digne Mère Marie-Angélique, dont il lui plaît de faire connaître la sainteté par des miracles tout à fait merveilleux, que nous ne pouvons insérer ici, parce que cela n'est pas de notre sujet et que leur récit rendrait cette relation trop étendue.</s></p>
+<p><s xml:id="m.j1.a1662.m01.s045" corresp="#o.j1.a1662.m01.s045">Il plut aussi à Dieu de nous donner encore une autre preuve de son amour, qui n'est pas moins considérable que celle-là, quoiqu'elle frappe moins les sens, qui est la charité qu'il a répandue dans le cœur des gens de bien pour cette maison, qui semble s'être fortifiée et augmentée depuis que nous sommes dans la persécution et que la haine du monde contre nous s'est plus ouvertement déclarée ; et plusieurs personnes de grand mérite, et que leur amour pour Dieu et pour l'Église rend encore plus recommandables que leur science et leur capacité, nous ont rendu des témoignages d'affection, écrivant des lettres pour nous enflammer dans l'amour de la souffrance et pour nous témoigner qu'elles souhaitaient ardemment d'être unies à la communauté dans ses persécutions, et que les maux dont on la menaçait, bien loin de diminuer leur charité, ne servaient qu'à la faire croître.</s>
+<s xml:id="m.j1.a1662.m01.s046" corresp="#o.j1.a1662.m01.s046">Quelques-uns même, par un mouvement d'une jalousie de Dieu dont la seule foi est capable, ne désiraient pas notre délivrance, souhaitant pour notre bien que nous fussions immolées en sacrifice pour la défense de la vérité, et n'ayant de la tristesse et de la compassion que pour eux-mêmes, dans la crainte qu'ils avaient de ne point souffrir pour la vérité et de demeurer dans un repos honteux à leur zèle et à leur piété.</s></p>
+<p><s xml:id="m.j1.a1662.m01.s047" corresp="#o.j1.a1662.m01.s047">Le 22 janvier, M. le doyen vint voir notre Mère pour s'informer plus en détail du miracle arrivé en la personne de cette sœur dont nous venons de parler, qu'on lui avait porté au parloir à la visite ; comme aussi pour lui apporter une adjonction qu'il avait reçue de la cour pour mettre à notre signature, dont on était convenu pourvu que nous voulussions signer en ajoutant ces paroles, dont voici la teneur.</s>
+<s xml:id="m.j1.a1662.m01.s048" corresp="#o.j1.a1662.m01.s048">« Considérant que, dans l'ignorance où nous sommes de toutes les choses qui sont au-dessus de notre profession et de notre sexe, tout ce que nous pouvons faire est de rendre témoignage de notre foi.</s>
+<s xml:id="m.j1.a1662.m01.s049" corresp="#o.j1.a1662.m01.s049">Nous déclarons très volontiers par notre signature qu'étant soumises avec un très profond respect à notre Saint-Père le pape, et n'ayant rien de si précieux que la foi, nous embrassons sincèrement et de cœur tout ce que Sa Sainteté et le pape Innocent X en ont décidé, et rejetons toutes les erreurs qu'ils ont jugé y être contraires.</s>
+<s xml:id="m.j1.a1662.m01.s050" corresp="#o.j1.a1662.m01.s050">Et puisqu'ils ont décidé que ces erreurs se trouvent dans les cinq propositions, au sens qu'elles ont dans la doctrine de Jansénius, nous nous soumettons sincèrement à cette décision, et rejetons de cœur et de bouche lesdites propositions, et le sens qu'elles ont dans ladite doctrine de Jansénius.</s>
+<s xml:id="m.j1.a1662.m01.s051" corresp="#o.j1.a1662.m01.s051">Ainsi signé. »</s>
+<pb n="64r"/><s xml:id="m.j1.a1662.m01.s052" corresp="#o.j1.a1662.m01.s052">Il n'est pas besoin de marquer en particulier tout ce que notre Mère dit à M. de Contes pour refuser d'admettre cette adjonction.</s>
+<s xml:id="m.j1.a1662.m01.s053" corresp="#o.j1.a1662.m01.s053">Elle est si horrible et si contraire à la doctrine et à la créance de l'Église qu'une personne qui aurait beaucoup moins de piété et de zèle que notre Mère la rejetterait sans peine.</s>
+<s xml:id="m.j1.a1662.m01.s054" corresp="#o.j1.a1662.m01.s054">En effet, toutes les personnes qui en ont eu connaissance en ont eu horreur, et M. le doyen non seulement ne nous porta pas à la signer, mais même il avait refusé d'abord à la personne qui la lui avait apportée de nous la faire tenir, l'assurant que nous ne pourrions pas signer cela, et que c'était faire pour nous un nouveau formulaire pire que le premier.</s>
+<s xml:id="m.j1.a1662.m01.s055" corresp="#o.j1.a1662.m01.s055">M. le doyen ne dit donc rien à notre Mère pour la faire résoudre à signer cette adjonction ; mais il voulut néanmoins qu'elle en fît lecture à la communauté, et l'exhorta encore à nous porter à faire quelque chose de plus que nous n'avions fait, pour prévenir et détourner l'orage qu'il prévoyait certainement aller fondre sur nous.</s>
+<s xml:id="m.j1.a1662.m01.s056" corresp="#o.j1.a1662.m01.s056">Notre Mère, qui connaît parfaitement la disposition où il a plu à Dieu de mettre toute la communauté sur ce sujet, savait bien qu'il était entièrement inutile de nous parler de nouveau de cela.</s>
+<s xml:id="m.j1.a1662.m01.s057" corresp="#o.j1.a1662.m01.s057">Néanmoins, par respect et pour ne point offenser M. le doyen, qui agissait en cela en véritable ami, elle lui dit qu'elle le dirait aux sœurs ; et ainsi le même jour, sur les trois heures, elle fit assembler la communauté pour nous faire la lecture de l'adjonction que M. le doyen lui avait apportée par ordre de la cour.</s>
+<s xml:id="m.j1.a1662.m01.s058" corresp="#o.j1.a1662.m01.s058">Elle fut détestée de toutes et de chacune en particulier, et ce fut bien tout ce que la modestie et le respect purent faire que de nous donner la patience d'écouter tout du long une chose si indigne de la piété et de la sincérité chrétienne.</s>
+<s xml:id="m.j1.a1662.m01.s059" corresp="#o.j1.a1662.m01.s059">Et cette clause si pernicieuse ne fit point d'autre effet dans nos esprits que de nous confirmer dans la résolution de ne jamais faire autre chose que ce que nous avions fait.</s>
+<s xml:id="m.j1.a1662.m01.s060" corresp="#o.j1.a1662.m01.s060">La manière dont ces paroles sont conçues fait voir clairement le dessein des personnes qui les ont dictées, et qu'à moins d'une explication aussi claire et aussi nette que celle que nous avons donnée de notre foi, nous serions tombées dans un piège plus à craindre que les maux qui nous peuvent arriver de notre refus.</s>
+<s xml:id="m.j1.a1662.m01.s061" corresp="#o.j1.a1662.m01.s061">Mais notre Mère, pour satisfaire à l'ordre de M. le doyen, lui écrivit la lettre suivante le 25 janvier, pour l'assurer de la résolution où toute la communauté était de ne jamais rien ajouter à notre signature.</s></p>
+<p type="piece"><s xml:id="m.j1.a1662.m01.s062" corresp="#o.j1.a1662.m01.s062">Monsieur,</s>
+<pb n="64v"/><s xml:id="m.j1.a1662.m01.s063" corresp="#o.j1.a1662.m01.s063">Si nous vous témoignâmes hier notre surprise de ce que vous nous dites que vous aviez été chargé de nous proposer, je suis obligée de vous dire que nos sœurs, à qui j'en ai parlé par votre ordre, l'ont bien encore été davantage ; car, étant persuadées comme elles le sont d'avoir rendu un témoignage très entier de leur soumission et de leur foi, elles n'ont pu apprendre sans un extrême étonnement qu'on désirât d'elles quelque chose davantage, et qu'on les portât à ajouter à leur signature des paroles qui, pouvant être claires à ceux qui les ont composées, leur paraissent si obscures qu'elles n'y ont du tout rien compris.</s>
+<s xml:id="m.j1.a1662.m01.s064" corresp="#o.j1.a1662.m01.s064">En effet, Monsieur, vous pouvez vous imaginer ce que c'est de proposer à des filles qu'il faut qu'elles ajoutent au témoignage qu'elles ont rendu de leur créance qu'elles condamnent des erreurs qui se trouvent dans des propositions, au sens qu'elles ont dans la doctrine d'un livre latin qu'elles sont incapables de lire et d'entendre.</s>
+<s xml:id="m.j1.a1662.m01.s065" corresp="#o.j1.a1662.m01.s065">Elles ne savent, Monsieur, ni ce que contient ce livre, ni quelle est cette doctrine ou ce sens.</s>
+<s xml:id="m.j1.a1662.m01.s066" corresp="#o.j1.a1662.m01.s066">Mais elles savent, Monsieur, que, par la grâce de Dieu, elles sont très bonnes catholiques, et qu'en cette qualité elles doivent n'avoir point d'autre foi que celle de l'Église, et tenir pour bien condamnées toutes les erreurs qu'elle condamne.</s>
+<s xml:id="m.j1.a1662.m01.s067" corresp="#o.j1.a1662.m01.s067">C'est aussi ce qu'elles croient avoir fait d'une manière qui ne laisse aucun lieu au soupçon, puisqu'ayant rejeté toutes les erreurs contraires à la foi, elles ont rejeté tous les sens, toutes les propositions et toutes les doctrines qui sont enfermées dans cette condamnation.</s>
+<s xml:id="m.j1.a1662.m01.s068" corresp="#o.j1.a1662.m01.s068">Mais elles savent encore, Monsieur, qu'étant filles et ignorantes, leur condition les exempte de prendre part à des contestations qui passent leur intelligence.</s>
+<s xml:id="m.j1.a1662.m01.s069" corresp="#o.j1.a1662.m01.s069">Et la sincérité à laquelle elles croient que Dieu les oblige leur fait avoir du scrupule de s'expliquer en des paroles qui semblent marquer qu'on les y veut faire prendre part.</s>
+<s xml:id="m.j1.a1662.m01.s070" corresp="#o.j1.a1662.m01.s070">Voilà, Monsieur, quelle est la disposition de toute notre communauté ; et nous avons grand sujet de croire que toutes les personnes équitables l'approuveront, ou que, quand même elles y trouveraient quelque chose à redire, elles imiteraient la charité et la condescendance de saint Paul, dont l'Église honore aujourd'hui la conversion, qui, désapprouvant le scrupule de ceux qui faisaient difficulté de manger de certaines viandes qu'ils croyaient impures, ne les forçait pas de passer par-dessus leur scrupule en déférant à son autorité, mais, au lieu de les condamner dans leur faiblesse, condamnait seulement ceux qui ne les toléraient pas.</s>
+<pb n="65r"/><s xml:id="m.j1.a1662.m01.s071" corresp="#o.j1.a1662.m01.s071">Nous ne doutons point, Monsieur, qu'étant dans cet esprit de bonté vous n'inspiriez le même sentiment à ceux à qui on aurait pu donner des impressions désavantageuses de nous, et que vous ne représentiez au roi les preuves que vous avez eues de notre innocence et de la pureté de notre foi dans la visite que vous avez faite de ce monastère avec M. Bail, et de quelle sorte vous nous avez toutes trouvées, ainsi que vous l'avez déclaré, vous deux, à nous-mêmes par l'acte de la visite : dans une ignorance et un éloignement entier de toutes ces disputes, et inséparablement attachées à la foi de l'Église catholique.</s>
+<s xml:id="m.j1.a1662.m01.s072" corresp="#o.j1.a1662.m01.s072">Et nous avons, Monsieur, tout sujet d'espérer qu'après avoir informé Sa Majesté de toutes ces choses, non seulement on ne nous causera plus de nouvelles peines, mais que sa piété sera touchée des larmes de tant de filles qui attendent toujours l'exécution de la parole qu'elle a eu la bonté de nous donner, qu'après le changement de notre supérieur nous aurions toute liberté de reprendre, par votre ordre, nos pensionnaires et nos novices.</s>
+<s xml:id="m.j1.a1662.m01.s073" corresp="#o.j1.a1662.m01.s073">Ce sera, Monsieur, une action digne de la bonté du roi de faire cesser enfin l'affliction d'un monastère de plus de cent vingt filles, abandonné de tout secours humain, et réduit à se ruiner peu à peu, étant privé, dans une si grande charge, de ce qui l'aidait à subsister ; comme ce en sera une digne de votre charité de vous entremettre pour elle envers un prince si pieux et si capable, par la lumière de son esprit et par sa douceur naturelle, d'être touché de vos remontrances.</s>
+<s xml:id="m.j1.a1662.m01.s074" corresp="#o.j1.a1662.m01.s074">C'est la très humble prière, Monsieur, que vous fait cette communauté, et en particulier celle qui est, avec un profond respect, [etc.]</s></p>
+<p><s xml:id="m.j1.a1662.m01.s075" corresp="#o.j1.a1662.m01.s075">Le 27 janvier, M. Bail vint voir notre Mère pour la disposer à recevoir un confesseur extraordinaire avant le carême, suivant ce qu'ils avaient ordonné dans la visite ; à quoi elle lui répondit qu'elle croyait que M. le doyen aurait assez de bonté pour en prendre soin, et que c'était à lui que cela appartenait.</s>
+<s xml:id="m.j1.a1662.m01.s076" corresp="#o.j1.a1662.m01.s076">Mais M. Bail, qui a très grande envie de nous en donner un à sa mode, croyant que nous avons besoin d'être détrompées et qu'on nous enseigne des choses toutes opposées à celles que nous avons apprises, lui répliqua qu'il ne voulait pas disputer avec M. le doyen, mais que c'était à lui à songer à cela, puisqu'il était chargé de nous, et que MM. les grands vicaires s'en reposaient sur lui.</s>
+<s xml:id="m.j1.a1662.m01.s077" corresp="#o.j1.a1662.m01.s077">Ensuite il témoigna quelque peine de ce que personne ne lui venait parler : qu'il était impossible qu'il n'y eût quelques esprits peinés, et qu'autrefois, quand il venait céans, il y en avait plusieurs qui lui venaient dire leurs peines, et qu'à présent on ne lui disait plus rien ; que cela lui donnait quelque soupçon, et lui faisait craindre qu'il n'y eût quelque chose de caché.</s>
+<s xml:id="m.j1.a1662.m01.s078" corresp="#o.j1.a1662.m01.s078">Notre Mère répondit à cela qu'elle ne croyait pas que jamais aucune religieuse de céans eût eu des peines d'esprit à lui dire [excepté deux bonnes sœurs qui avaient plus besoin de force d'esprit que de conseil], et que, lorsqu'une communauté était aussi unie que celle-ci, il était difficile qu'on eût tant de choses à dire.</s>
+<pb n="65v"/><s xml:id="m.j1.a1662.m01.s079" corresp="#o.j1.a1662.m01.s079">Il avoua que l'union y était très grande, et même qu'elle l'était trop.</s>
+<s xml:id="m.j1.a1662.m01.s080" corresp="#o.j1.a1662.m01.s080">Ensuite, l'exhortant à nous faire signer et à nous bien faire sortir des mauvaises maximes qu'on nous avait pu apprendre, afin de conserver la maison et de faire cesser les afflictions où nous sommes maintenant réduites, il lui dit qu'il n'avait jamais connu de maison religieuse si bien réglée et si fort dans la piété que celle-ci.</s></p>
+<p><s xml:id="m.j1.a1662.m01.s081" corresp="#o.j1.a1662.m01.s081">En ce temps on renouvela les menaces, et plusieurs personnes qui croyaient bien le savoir nous assuraient que ceux qui conduisaient ces affaires disaient qu'on nous pousserait à bout ; et ainsi nous étions toujours dans l'attente de notre arrêt, et suspendues entre l'espérance et la crainte du succès de nos affaires, quoique notre innocence et le témoignage de notre conscience nous donnassent sujet d'espérer que tout réussirait bien, parce que la justice et l'équité semblaient nous le promettre.</s></p>
+<p><s xml:id="m.j1.a1662.m01.s082" corresp="#o.j1.a1662.m01.s082">Je ne puis m'empêcher de rapporter un songe que fit une de nos sœurs [ma sœur Geneviève de l'Incarnation ; ce fut avant la mort de la Mère Angélique, dès le commencement de 1661], avant tout ceci, qui est très agréable, et qui passe pour sa signification les songes ordinaires.</s>
+<s xml:id="m.j1.a1662.m01.s083" corresp="#o.j1.a1662.m01.s083">Il lui semblait qu'elle ouvrait la porte de la clôture pour faire entrer le cœur de M. d'Ypres, qu'on nous apportait céans.</s>
+<s xml:id="m.j1.a1662.m01.s084" corresp="#o.j1.a1662.m01.s084">La Mère Angélique le reçut, et comme elle le considérait avec attention, elle aperçut une incision pareille à celles qu'on fait pour les embaumer.</s>
+<s xml:id="m.j1.a1662.m01.s085" corresp="#o.j1.a1662.m01.s085">La Mère commanda aussitôt de l'ouvrir en cet endroit, et l'on trouva dedans un grain de blé admirablement beau, et qui, retenant sa forme naturelle, excédait la grosseur d'un gros pois.</s>
+<s xml:id="m.j1.a1662.m01.s086" corresp="#o.j1.a1662.m01.s086">La Mère Angélique fit porter sur l'heure ce grain au moulin, qui produisit une si extrême quantité de fleur d'excellente farine qu'on en apportait continuellement de grands sacs au monastère, en sorte que non seulement toute la maison était nourrie du pain merveilleux qu'on en faisait, mais aussi on en distribuait à une infinité de personnes de dehors qui venaient en foule au monastère, comme on venait autrefois à la sainte Épine, pour en demander.</s>
+<s xml:id="m.j1.a1662.m01.s087" corresp="#o.j1.a1662.m01.s087">Et elle entendit dans son songe qu'on lui disait : « C'est ici le symbole de la sainte doctrine. »</s>
+<s xml:id="m.j1.a1662.m01.s088" corresp="#o.j1.a1662.m01.s088">Quelques jours après, elle en fit encore un autre.</s>
+<s xml:id="m.j1.a1662.m01.s089" corresp="#o.j1.a1662.m01.s089">Il lui semblait que nous étions toutes ensemble dans le fond d'une allée, et que des deux côtés, aussi bien que devant nous, nous étions environnées de hautes montagnes ; mais par derrière, on ne sait ce qui y était.</s>
+<pb n="66r"/><s xml:id="m.j1.a1662.m01.s090" corresp="#o.j1.a1662.m01.s090">Et comme nous étions assez tremblantes à la vue de ces montagnes, qui semblaient aller tomber sur nous, elle entendit une voix semblable à celle de la Mère Angélique, qui cria fortement : « Ce sont là les montagnes que la foi transporte (et cette sœur comprit que les deux montagnes qui étaient aux côtés signifiaient [?] la malice des hommes) ; mais si elle est parfaite, vous surmonterez celle des démons et vos propres faiblesses, et vous jouirez de Dieu. »</s>
+<s xml:id="m.j1.a1662.m01.s091" corresp="#o.j1.a1662.m01.s091">Cette sœur pensant en elle-même : « Et si nous n'en avons point du tout, que ferons-nous ? »</s>
+<s xml:id="m.j1.a1662.m01.s092" corresp="#o.j1.a1662.m01.s092">Alors cette même voix, répondant à sa pensée, dit : « Si vous n'avez point de foi, les montagnes vous écraseront. »</s>
+<s xml:id="m.j1.a1662.m01.s093" corresp="#o.j1.a1662.m01.s093">Plusieurs d'entre nous firent encore plusieurs songes tout à fait mystérieux, mais il n'est pas nécessaire d'en rapporter ici davantage.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

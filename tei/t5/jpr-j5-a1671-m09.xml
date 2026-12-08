@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1671.m09">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : septembre 1671 (fol. 123r–123r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1671.m09">
+<pb n="123r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f247.item"/>
+<fw type="head" place="top-right">1671. Septembre</fw>
+<fw type="folio" place="top-right">123</fw>
+<head><s xml:id="o.j5.a1671.m09.s001"><lb n="1"/>Septembre</s></head>
+<p><s xml:id="o.j5.a1671.m09.s002"><lb n="2"/>Le Lundy 7.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson les donna a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> <choice><abbr>Anth.</abbr><expan>Antoinette</expan></choice> Couturier que l'on croyoit aussy en peril</s></p>
+<p><s xml:id="o.j5.a1671.m09.s003"><lb n="3"/>Le Mardy 8 Jour de la Nativité de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Vierge Nous fismes la Procession au Cloistre,</s>
+<s xml:id="o.j5.a1671.m09.s004">On y travailloit encore neantmoins &amp; la closture n'estoit pas mise restant beaucoup de choses a <del rend="strikethrough">faire</del><add place="above">achever</add>, Mais il estoit en estat de l'y pouvoir faire.</s></p>
+<p><s xml:id="o.j5.a1671.m09.s005"><lb n="4"/>Le Mercredy des quatre temps 16 du Mois La petite Retart fut confirmée par <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> l'Evesque de Grenoble qui estoit venu expres en ayant esté prié parce qu'elle continuoit tousjours a estre tres mal &amp; qu'estant en age de recevoir cette grace on ne l'en vouloit pas priver dans le peril de mort ou on la croyoit quoy qu'elle eut deja communié dans cette maladie</s></p>
+<p><s xml:id="o.j5.a1671.m09.s006"><lb n="5"/>Le Jeudy 24 <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> Charlote de Pomponne qui estoit tombée malade du jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Augustin d'une fievre double tierce qui la mettoit aussy en peril fut confirmée de mesme dans son lit par <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> l'Evesque d'Angoulesme</s>
+<s xml:id="o.j5.a1671.m09.s007"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> d'Andilly <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Luzancy &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Pomponne qui se trouverent icy alors entrerent avec Monseigneur &amp; assisterent a la ceremonie</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1671.m09">
+<pb n="123r"/>
+<head><s xml:id="m.j5.a1671.m09.s001" corresp="#o.j5.a1671.m09.s001">Septembre</s></head>
+<p><s xml:id="m.j5.a1671.m09.s002" corresp="#o.j5.a1671.m09.s002">Le lundi 7, M. de Boisbuisson les donna à ma sœur Antoinette Couturier, que l'on croyait aussi en péril.</s></p>
+<p><s xml:id="m.j5.a1671.m09.s003" corresp="#o.j5.a1671.m09.s003">Le mardi 8, jour de la Nativité de la Sainte Vierge, nous fîmes la procession au cloître.</s>
+<s xml:id="m.j5.a1671.m09.s004" corresp="#o.j5.a1671.m09.s004">On y travaillait encore néanmoins, et la clôture n'était pas mise, beaucoup de choses restant à achever ; mais il était en état de pouvoir l'y faire.</s></p>
+<p><s xml:id="m.j5.a1671.m09.s005" corresp="#o.j5.a1671.m09.s005">Le mercredi des Quatre-Temps, 16 du mois, la petite Retart fut confirmée par Monseigneur l'évêque de Grenoble, venu exprès à notre prière, parce qu'elle était toujours très mal et que, étant en âge de recevoir cette grâce, on ne voulait pas l'en priver dans le péril de mort où on la croyait, bien qu'elle eût déjà communié pendant cette maladie.</s></p>
+<p><s xml:id="m.j5.a1671.m09.s006" corresp="#o.j5.a1671.m09.s006">Le jeudi 24, Mlle Charlotte de Pomponne, tombée malade le jour de la Saint-Augustin d'une fièvre double tierce qui la mettait aussi en péril, fut confirmée de même dans son lit par Monseigneur l'évêque d'Angoulême.</s>
+<s xml:id="m.j5.a1671.m09.s007" corresp="#o.j5.a1671.m09.s007">M. d'Andilly, M. de Luzancy et M. de Pomponne, qui se trouvaient ici alors, entrèrent avec Monseigneur et assistèrent à la cérémonie.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

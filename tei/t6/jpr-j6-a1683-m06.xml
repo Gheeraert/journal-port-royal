@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1683.m06">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : juin 1683 : Fête-Dieu et son octave ; prédications de M. d'Arnaudin (fol. 198r–198v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1683.m06">
+<pb n="198r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f439.item"/>
+<fw type="head" place="top-right">1683.</fw>
+<fw type="folio" place="top-right">198</fw>
+<head><s xml:id="o.j6.a1683.m06.s001"><lb n="1"/>Juin</s></head>
+<p><s xml:id="o.j6.a1683.m06.s002"><lb n="2"/>Le Dimanche 6.e Jour de la Pentecoste <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> D'Arnaudin chanta la Messe &amp; precha a l'Euangile <del rend="strikethrough">Au lieu du pr</del></s>
+<s xml:id="o.j6.a1683.m06.s003">A la fin du sermon il annonça les festes suiuantes sans faire de prône comme ce n'est pas la coutume de ce jour.</s></p>
+<p><s xml:id="o.j6.a1683.m06.s004"><lb n="3"/>Le Mardy 8.e A Midy la Procession de Poissy vint ceans selon la coutume</s>
+<s xml:id="o.j6.a1683.m06.s005">Je ne scay ce qu'elle disoit en arriuant</s>
+<s xml:id="o.j6.a1683.m06.s006">Mais ils s'en retournerent chantant les Litanies</s></p>
+<p><s xml:id="o.j6.a1683.m06.s007"><lb n="4"/>Le Dimanche 13. Jour de la Trinité <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> D'Arnaudin precha a l'Euangile de la Messe comme le Jour de la Pentecoste</s>
+<s xml:id="o.j6.a1683.m06.s008">A la fin il annonça la feste du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement &amp; dit vn mot sur ce mystere.</s></p>
+<p><s xml:id="o.j6.a1683.m06.s009"><lb n="5"/>Le Jeudy 17.e Jour du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Lhermite officia &amp; porta le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement a la procession accompagné du Diacre &amp; du Soudiacre <add place="above">qui estoient <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marsollier</add></s>
+<s xml:id="o.j6.a1683.m06.s010"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Beaupuis encensoit</s>
+<s xml:id="o.j6.a1683.m06.s011"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> D'Arnaudin <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Januier, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Brun &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <gap reason="illisible"/> portoient le daix</s>
+<s xml:id="o.j6.a1683.m06.s012"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Montguibert la Nauette,</s>
+<s xml:id="o.j6.a1683.m06.s013"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thiboust &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <unclear>Goscour</unclear> des flambeaux</s></p>
+<p><s xml:id="o.j6.a1683.m06.s014"><lb n="6"/>Le Dimanche 20.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> D'Arnaudin precha a l'Euangile de la Messe comme les jours precedens.</s></p>
+<p><s xml:id="o.j6.a1683.m06.s015"><lb n="7"/>Le Jeudy 24.e Jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jean Baptiste &amp; l'octaue du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement l'on chanta apres Prime la Messe solemnelle du Saint dont on fit l'office tout le jour</s>
+<s xml:id="o.j6.a1683.m06.s016">Et apres tierces l'on chanta celle du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement suiuie de la Procession,</s>
+<s xml:id="o.j6.a1683.m06.s017"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Beaupuits officia a l'vn et a l'autre</s>
+<s xml:id="o.j6.a1683.m06.s018"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marsolier fit office de Diacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Santeuil Soudiacre</s>
+<s xml:id="o.j6.a1683.m06.s019">Ils marchoient l'vn &amp; l'autre les premiers a la Procession le Diacre <add place="above">tenant</add> <del rend="strikethrough">deuant</del> <add place="above">les</add> Euangiles,</s>
+<s xml:id="o.j6.a1683.m06.s020"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<pb n="198v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f440.item"/><fw type="head" place="top-right">1683.</fw><lb n="1"/>Thiboust &amp; vn Prestre de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jacques du haut pas tenoient des flambeaux</s>
+<s xml:id="o.j6.a1683.m06.s021">le Celebrant estoit assisté de deux Prestres reuestus de chasubles qui estoient <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> D'Arnaudin &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Lhermite,</s>
+<s xml:id="o.j6.a1683.m06.s022"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Brun &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Courcelles portoient les bastons de deuant du Daix &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Lienard ceux de derriere</s>
+<s xml:id="o.j6.a1683.m06.s023"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Montguibert la Nauette</s>
+<s xml:id="o.j6.a1683.m06.s024"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Prieur de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Paul, <choice><abbr>R.x</abbr><expan>Religieux</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Victor encensoit</s></p>
+<p><s xml:id="o.j6.a1683.m06.s025"><lb n="2"/>L'apres disnée <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> D'Arnaudin precha.</s></p>
+<p><s xml:id="o.j6.a1683.m06.s026"><lb n="3"/>Il le fit encore le Dimanche suiuant 27.e du Mois &amp; a l'Euangile de la Messe au lieu de prosne <add place="above">et apres</add> <add place="margin">l'offertoire</add> il annonça la feste de la Dedicace &amp; de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Pierre &amp; <choice><abbr>S.</abbr><expan>Saint</expan></choice> Paul l'ayant oublié apres son sermon.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1683.m06">
+<pb n="198r"/>
+<head><s xml:id="m.j6.a1683.m06.s001" corresp="#o.j6.a1683.m06.s001">Juin.</s></head>
+<p><s xml:id="m.j6.a1683.m06.s002" corresp="#o.j6.a1683.m06.s002">Le dimanche 6, jour de la Pentecôte, M. d'Arnaudin chanta la messe et prêcha à l'évangile.</s>
+<s xml:id="m.j6.a1683.m06.s003" corresp="#o.j6.a1683.m06.s003">À la fin du sermon, il annonça les fêtes suivantes, sans faire de prône, comme ce n'est pas la coutume ce jour-là.</s></p>
+<p><s xml:id="m.j6.a1683.m06.s004" corresp="#o.j6.a1683.m06.s004">Le mardi 8, à midi, la procession de Poissy vint céans selon la coutume.</s>
+<s xml:id="m.j6.a1683.m06.s005" corresp="#o.j6.a1683.m06.s005">Je ne sais ce qu'elle disait en arrivant.</s>
+<s xml:id="m.j6.a1683.m06.s006" corresp="#o.j6.a1683.m06.s006">Mais ils s'en retournèrent en chantant les litanies.</s></p>
+<p><s xml:id="m.j6.a1683.m06.s007" corresp="#o.j6.a1683.m06.s007">Le dimanche 13, jour de la Trinité, M. d'Arnaudin prêcha à l'évangile de la messe, comme le jour de la Pentecôte.</s>
+<s xml:id="m.j6.a1683.m06.s008" corresp="#o.j6.a1683.m06.s008">À la fin, il annonça la fête du Saint-Sacrement et dit un mot sur ce mystère.</s></p>
+<p><s xml:id="m.j6.a1683.m06.s009" corresp="#o.j6.a1683.m06.s009">Le jeudi 17, jour du Saint-Sacrement, M. Lhermite officia et porta le Saint-Sacrement à la procession, accompagné du diacre et du sous-diacre, qui étaient M. Sanson et M. Marsollier.</s>
+<s xml:id="m.j6.a1683.m06.s010" corresp="#o.j6.a1683.m06.s010">M. de Beaupuis encensait.</s>
+<s xml:id="m.j6.a1683.m06.s011" corresp="#o.j6.a1683.m06.s011">M. d'Arnaudin, M. Janvier, M. Le Brun et M. […] portaient le dais.</s>
+<s xml:id="m.j6.a1683.m06.s012" corresp="#o.j6.a1683.m06.s012">M. de Montguibert la navette.</s>
+<s xml:id="m.j6.a1683.m06.s013" corresp="#o.j6.a1683.m06.s013">M. Thiboust et M. de Goscour [?] des flambeaux.</s></p>
+<p><s xml:id="m.j6.a1683.m06.s014" corresp="#o.j6.a1683.m06.s014">Le dimanche 20, M. d'Arnaudin prêcha à l'évangile de la messe, comme les jours précédents.</s></p>
+<p><s xml:id="m.j6.a1683.m06.s015" corresp="#o.j6.a1683.m06.s015">Le jeudi 24, jour de saint Jean-Baptiste et octave du Saint-Sacrement, on chanta après prime la messe solennelle du saint, dont on fit l'office tout le jour.</s>
+<s xml:id="m.j6.a1683.m06.s016" corresp="#o.j6.a1683.m06.s016">Et après tierce, on chanta celle du Saint-Sacrement, suivie de la procession.</s>
+<s xml:id="m.j6.a1683.m06.s017" corresp="#o.j6.a1683.m06.s017">M. de Beaupuis officia à l'une et à l'autre.</s>
+<s xml:id="m.j6.a1683.m06.s018" corresp="#o.j6.a1683.m06.s018">M. Marsollier fit l'office de diacre et M. de Santeul celui de sous-diacre.</s>
+<s xml:id="m.j6.a1683.m06.s019" corresp="#o.j6.a1683.m06.s019">Ils marchaient l'un et l'autre en tête de la procession, le diacre tenant les Évangiles.</s>
+<pb n="198v"/><s xml:id="m.j6.a1683.m06.s020" corresp="#o.j6.a1683.m06.s020">M. Thiboust et un prêtre de Saint-Jacques-du-Haut-Pas tenaient des flambeaux.</s>
+<s xml:id="m.j6.a1683.m06.s021" corresp="#o.j6.a1683.m06.s021">Le célébrant était assisté de deux prêtres revêtus de chasubles, qui étaient M. d'Arnaudin et M. Lhermite.</s>
+<s xml:id="m.j6.a1683.m06.s022" corresp="#o.j6.a1683.m06.s022">M. Le Brun et M. de Courcelles portaient les bâtons de devant du dais, et M. Sanson et M. Liénard ceux de derrière.</s>
+<s xml:id="m.j6.a1683.m06.s023" corresp="#o.j6.a1683.m06.s023">M. de Montguibert la navette.</s>
+<s xml:id="m.j6.a1683.m06.s024" corresp="#o.j6.a1683.m06.s024">M. le prieur de Saint-Paul, religieux de Saint-Victor, encensait.</s></p>
+<p><s xml:id="m.j6.a1683.m06.s025" corresp="#o.j6.a1683.m06.s025">L'après-dînée, M. d'Arnaudin prêcha.</s></p>
+<p><s xml:id="m.j6.a1683.m06.s026" corresp="#o.j6.a1683.m06.s026">Il le fit encore le dimanche suivant, 27 du mois, et à l'évangile de la messe, au lieu du prône, et après l'offertoire, il annonça la fête de la Dédicace et de saint Pierre et saint Paul, l'ayant oubliée après son sermon.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

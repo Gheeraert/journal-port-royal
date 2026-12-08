@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1672.m05p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : mai 1672, pièces insérées (fol. 128r–139v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1672.m05p">
+<pb n="128r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f257.item"/>
+<fw type="folio" place="top-right">128</fw>
+<p><s xml:id="o.j5.a1672.m05p.s001"><lb n="1"/>A Rome le 18.e febvrier 1672.</s></p>
+<p><s xml:id="o.j5.a1672.m05p.s002"><lb n="2"/>J'ay receu la vostre du 22.e du passé avec le billet de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld que je portay hier a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Cardinal Bona qui ne me temoigna point la joye qu'il avoit de l'honneur que luy font ces <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> et me la laissoit a conjecturer par <add place="above">la</add> longueur de son entretien dont la meilleure partie se passat a parler de leurs hauts merites et des Esperances que l'Eglise de Rome a conceu de l'Elevation de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Pompone <del rend="strikethrough">frere</del><add place="above">Neveu</add> de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld.</s>
+<s xml:id="o.j5.a1672.m05p.s003">J'ay dit aussy apres vous a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Cardinal Bona que ces <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> luy envoyoient la seconde partie de la <del rend="strikethrough">per</del>perpetuité de la foy &amp; Il ne manquera point de leur en temoigner sa reconnoissance.</s></p>
+<p><s xml:id="o.j5.a1672.m05p.s004"><lb n="3"/>Un Religieux Augustin habile homme fait imprimer nonobstant la resistance des Jesuistes 1. l'histoire de Pelage 2. <choice><abbr>S.</abbr><expan>Saint</expan></choice> Augustin defendu des Calomnies qu'on luy a imposé 3.o l'histoire des trois chapitres:</s>
+<s xml:id="o.j5.a1672.m05p.s005">Le <choice><abbr>Card.al</abbr><expan>Cardinal</expan></choice> Bona qui fait estime de cet auteur asseure qu'il dira beaucoup de choses qui n'ont point encore esté escrites.</s></p>
+<p><s xml:id="o.j5.a1672.m05p.s006"><lb n="4"/>Le <choice><abbr>P.</abbr><expan>Pere</expan></choice> Fabry a toujours la penitencerie pour prison,</s>
+<s xml:id="o.j5.a1672.m05p.s007">jamais on ne parla plus a Rome de la penitence publique,</s>
+<s xml:id="o.j5.a1672.m05p.s008">On dit que les trois prelats nommez pour examiner son affaire ne se pressent point, que s'ils ne se hastent davantage
+<pb n="128v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f258.item"/><lb n="1"/>Ils en feront une affaire et une cause de Mardy gras</s>
+<s xml:id="o.j5.a1672.m05p.s009">Le General fait bien du bruit de cet emprisonnemen<supplied reason="reliure">t</supplied></s>
+<s xml:id="o.j5.a1672.m05p.s010">Mais enfin il est fait on le scait par tout et si on ne <del rend="strikethrough">d</del>isconvient point qu'il ne fallut le faire</s>
+<s xml:id="o.j5.a1672.m05p.s011">Vous scaur<supplied reason="reliure">ez</supplied> apres nous ou tout cela aboutira <del rend="strikethrough">Il reste a vous contenter sur quelques petites demandes</del> &amp;c</s></p>
+<p><s xml:id="o.j5.a1672.m05p.s012"><lb n="2"/>Je me suis oublié de vous dire que le <choice><abbr>Card.al</abbr><expan>Cardinal</expan></choice> Bona vous remercieroit d'avoir presenté en son nom son livre a <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Arnauld et Nicole et de vous porter a le faire si vous ne l'aviez point encore fait. &amp;c</s></p>
+<p><s xml:id="o.j5.a1672.m05p.s013"><lb n="3"/>Vous aurez sceu comme par ordre du Roy ou du Conseil Le Port Royal des champs recevoit des pensions de celuy de Paris</s>
+<s xml:id="o.j5.a1672.m05p.s014">par le mesme ordre Port Royal de Paris ayant divisé meubles &amp; immeubles Ils ont esté separez tant de biens que de tout autre commerce</s>
+<s xml:id="o.j5.a1672.m05p.s015">et cette desunion ayant esté faite par la datterie, le Port Royal des champs y a trouvé <del rend="strikethrough">la partie</del> gratis quoy qu'il soit si peu liberal a accorder la grace a tout le monde,</s>
+<s xml:id="o.j5.a1672.m05p.s016">je ne croyois point que nostre datterie fut de<add place="above">venue</add> <unclear>Jansemiste</unclear></s>
+<s xml:id="o.j5.a1672.m05p.s017">Mais enfin on a trouvé un <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Mathieu a la banque.</s>
+<pb n="132r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f265.item"/><fw type="folio" place="top-right">132</fw></p>
+<p><s xml:id="o.j5.a1672.m05p.s018"><lb n="1"/><gap reason="illisible"/> de conferer avec vous sur vos affaires de consequence.</s></p>
+<p><s xml:id="o.j5.a1672.m05p.s019"><lb n="2"/>La bulle du Port Royal est justement faite d'une maniere a revenir contre tout ce qu'on a fait.</s>
+<s xml:id="o.j5.a1672.m05p.s020">1.o elle est donnée sur un faux exposé car il est dit que c'est sur la demande des deux <choice><abbr>mon.res</abbr><expan>monasteres</expan></choice> &amp; sur une transaction faite entr'elles pour le bien commun des deux maisons et le pape omologue cette transaction et cela n'est pas vray</s>
+<s xml:id="o.j5.a1672.m05p.s021">or selon le droit toute bulle donnée sur un faux exposé est nulle.</s>
+<s xml:id="o.j5.a1672.m05p.s022">2.o Il est ordonné a M. de Paris ou a son official de faire une <choice><abbr>enq.te</abbr><expan>enqueste</expan></choice> de la commodité et incommodité de cette separation et s'il trouve que cette separation est pour le bien de l'une et de l'autre <choice><abbr>mon.re</abbr><expan>monastere</expan></choice> qu'il fasse cette separation.</s>
+<s xml:id="o.j5.a1672.m05p.s023">M. de Paris n'a point fait cette <choice><abbr>enq.te</abbr><expan>enqueste</expan></choice> et n'a point fait appeller ny n'a point entendu les filles du Port Royal des champs le tout a la sollicitation de M. Chamillard et il a voulu que cette bulle ayt esté fulminée sans observer les formalitez requises</s>
+<s xml:id="o.j5.a1672.m05p.s024">par consequen<supplied reason="reliure">t</supplied> <add place="above">ladicte Bulle est nulle.</add></s>
+<pb n="132v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f266.item"/></p>
+<p><s xml:id="o.j5.a1672.m05p.s025"><lb n="1"/><add place="above">+ Ce papier peut servir a <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> des champs touchant la Bulle de Separation des deux Maisons</add></s>
+<pb n="133r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f267.item"/><fw type="folio" place="top-right">133</fw></p>
+<p><s xml:id="o.j5.a1672.m05p.s026"><lb n="1"/>De Rome ce vingt trois octobre 1668</s></p>
+<p><s xml:id="o.j5.a1672.m05p.s027"><lb n="2"/><foreign xml:lang="la" rend="underline">Pro <choice><abbr>RR. DD.</abbr><expan>Reverendis Dominabus</expan></choice> Abbatissa et Monialibus Monasterii <choice><abbr>P.R.</abbr><expan>Portus Regii</expan></choice></foreign></s></p>
+<p><s xml:id="o.j5.a1672.m05p.s028"><lb n="3"/><gap reason="illisible"/> L'article <unclear>cy mis en ma lettre prochaine</unclear> vous fera connoistre qu'il y a esté ainsy satisfait a vostre ordre au Registre de Datarie</s>
+<s xml:id="o.j5.a1672.m05p.s029">dont si vous desirez extrait authentique significatif il sera aisé d'y satisfaire a vostre premier mandement y ayant donné tout bon ordre necessaire ne l'ayant pas autrement trouvé necessaire si vous ne le prevenez dans la suitte</s></p>
+<p><s xml:id="o.j5.a1672.m05p.s030"><lb n="4"/>Et a l'esgard de l'opposition tant en Chambre que Chancellerie il y a esté aussy ponctuellement satisfait ce mesme jour que l'expedition des provisions et les actes authentiques <unclear>veue</unclear> d'y seront envoyez a <unclear>Guictanne</unclear>.</s></p>
+<p><s xml:id="o.j5.a1672.m05p.s031"><lb n="5"/>Si l'on veut le <foreign xml:lang="la" rend="underline">perquiratur</foreign> a Rome touchant les bulles que l'on dit estre venues pour la <choice><abbr>S. D.</abbr><expan>Soeur Dorothée</expan></choice>, on le dira, et <del rend="strikethrough"><gap reason="illisible"/></del><add place="above">aussy</add> le temps a peu pres que l'on croit qu'elles sont expediées, si elles le sont,</s>
+<s xml:id="o.j5.a1672.m05p.s032">il couste 20 sols pour chaque mois du <foreign xml:lang="la" rend="underline">perquiratur</foreign></s>
+<pb n="139r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f279.item"/><fw type="folio" place="top-right">139</fw></p>
+<p><s xml:id="o.j5.a1672.m05p.s033"><lb n="1"/><add place="above">Cette <choice><abbr>R.on</abbr><expan>Relation</expan></choice> que j'ay trouvée depuis avoir ecrit cecy a esté veue par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Dessaux qui l'a trouvée veritable jusqu'a l'endroit que j'ay barré, qu'il faut supprimer, la lettre n'ayant point esté portée par luy a <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice></add></s></p>
+<p><s xml:id="o.j5.a1672.m05p.s034"><lb n="2"/>M. Dessaux Neveu de la Soeur Flavie qui demeure depuis long temps en une des fermes de <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> des champs, aiant sceu que sa tante estoit fort malade vint a <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> de Paris pour en apprendre des nouvelles plus particulieres.</s>
+<s xml:id="o.j5.a1672.m05p.s035">y estant arrivé il y apprit l'extremité ou elle estoit,</s>
+<s xml:id="o.j5.a1672.m05p.s036">et aiant prié la Religieuse qui estoit au tour qui est sa cousine, de l'aller trouver de sa part et de luy dire qu'il n'estoit venu a Paris que pour s'informer de ses nouvelles, et pour en rapporter aux Religieuses de <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> des champs qui en estoient en grande peine, elle revint luy temoigner de la part de la <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Flavie qu'elle luy estoit bien obligée de la peine qu'il avoit prise, et qu'elle se recommandoit a ses prieres et a celles des Religieuses de <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> des champs.</s>
+<s xml:id="o.j5.a1672.m05p.s037">Ensuite de quoy M. Dessaux estant desja monté a cheval pour s'en retourner on le fit rappeller par une des tourieres et on luy dit qu'on avoit encore un mot a luy dire.</s>
+<s xml:id="o.j5.a1672.m05p.s038">Estant donc rentré au parloir la même Religieuse sa cousine luy demanda s'il estoit seul,</s>
+<s xml:id="o.j5.a1672.m05p.s039">et l'aiant asseuré que ouy, elle fit approcher une autre Religieuse qui luy dit qu'elle avoit ordre de la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Flavie de luy témoigner beaucoup de reconnoissance de la charité des Meres de <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> des champs, et adjouta en propres termes que la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Flavie l'avoit chargée de luy dire de sa part, qu'en l'estat ou elle estoit, elle se jettoit en esprit a leurs pieds pour leur demander pardon et qu'elle les supplioit d'oublier tout le passé.</s>
+<s xml:id="o.j5.a1672.m05p.s040">Mais ces deux religieuses exigerent de luy sur cela un tres grand secret.</s>
+<s xml:id="o.j5.a1672.m05p.s041">M. Dessaux retourna a <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> des champs et s'acquitta de sa commission,</s>
+<s xml:id="o.j5.a1672.m05p.s042">et les Meres estant sensiblement touchées de l'estat ou elle estoit et de ce qu'elle leur avoit fait dire elles se mirent en peine de chercher par quelle voye elles pourroient luy témoigner qu'elles recevoient ses excuses de tres bon coeur et qu'elles luy pardonnoient tout ce qui pouvoit luy donner du remords a leur sujet, dans le desir que Dieu luy pardonnast de même, afin que cette asseurance adoucist le trouble ou elle pourroit estre a l'approche de la mort.</s>
+<s xml:id="o.j5.a1672.m05p.s043">C'est ce qui porta la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Agnez a luy écrire dans la pensée que rien ne la pourroit consoler davantage a cause de l'union si estroite qui avoit esté autrefois entre elles.</s>
+<s xml:id="o.j5.a1672.m05p.s044">Elle le fit avec grande precipitation parce que M. Dessaux avoit rapporté que le medecin avoit asseuré qu'elle ne passeroit pas le lendemain.</s>
+<s xml:id="o.j5.a1672.m05p.s045">Cette lettre avoit rapport aux excuses que la <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Flavie avoit fait faire sur ce qui s'estoit passé
+<pb n="139v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f280.item"/><lb n="1"/>a leur égard, et au pardon qu'elle en avoit demandé.</s>
+<s xml:id="o.j5.a1672.m05p.s046">Mais la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Agnez ne crut pas en pouvoir rien marquer a cause du secret que les deux Religieuses de Paris qui avoient parlé a M. Dessaux de la part de la <supplied reason="reliure">{S.r|Soeur}</supplied> Flavie avoient exigé de luy.</s>
+<s xml:id="o.j5.a1672.m05p.s047">Et ainsy elle fut obligée de tourne<supplied reason="reliure">r</supplied> tellement sa lettre, qu'en luy temoignant une extreme affection de la <supplied reason="reliure">part</supplied> des Religieuses de <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> des champs, et un entier oubly de tout le passé, <supplied reason="reliure">elle</supplied> l'exhortoit seulement de faire a l'égard de Dieu ce qu'elle avoit dé<supplied reason="reliure">ja fait</supplied> a leur egard, quoy qu'elle ne voulust pas le decouvrir.</s>
+<s xml:id="o.j5.a1672.m05p.s048"><del rend="strikethrough">M. Dessaux estant retourné a Paris sur ses pas pour y porter cette lettre il d<supplied reason="reliure">emanda</supplied> a sa cousine si elle la pourroit donner a sa tante.</del></s>
+<s xml:id="o.j5.a1672.m05p.s049"><del rend="strikethrough">Et la Religieuse <supplied reason="reliure">ayant</supplied> esté consulter la malade elle revint dire a M. Dessaux de sa part <supplied reason="reliure">qu'elle</supplied> en avoit la plus grande joye du monde, et qu'elle luy promettoit que <supplied reason="reliure">personne</supplied> n'en sauroit jamais rien.</del></s>
+<s xml:id="o.j5.a1672.m05p.s050"><del rend="strikethrough">Et cependant aussy tost qu'elle l'eut re<supplied reason="reliure">ceue</supplied> elle l'envoya a la Mere Dorothée en luy dissimulant apparemment <supplied reason="reliure">ce</supplied> qui avoit donné occasion a la M. Agnez de luy ecrire cette lettr<supplied reason="reliure">e</supplied>.</del></s>
+<s xml:id="o.j5.a1672.m05p.s051"><del rend="strikethrough">Et ensuite de quoy la M. Dorothée envoya la même Religieuse dir<supplied reason="reliure">e a</supplied> Mr Dessaux de sa part, qu'elle le prioit de garder sur cela un gr<supplied reason="reliure">and</supplied> secret, et de prendre garde qu'on ne s'apperceust de rien au dehors <supplied reason="reliure">et</supplied> qu'elle luy promettoit de son costé qu'elle n'en diroit jamais rien <supplied reason="reliure">a</supplied> personne.</del></s>
+<s xml:id="o.j5.a1672.m05p.s052"><del rend="strikethrough">Quinze jours aprés cette religieuse qui est parente de la Sr Flavie et de Mr Dessaux luy écrivit que la Sr Flavie es<supplied reason="reliure">toit</supplied> un peu mieux et qu'aussi tost que sa santé le luy pourroit perme<supplied reason="reliure">ttre</supplied> elle se donneroit l'honneur d'écrire a la M. Agnez pour la reme<supplied reason="reliure">rcier</supplied> de la charité qu'elle luy avoit faite.</del></s>
+<s xml:id="o.j5.a1672.m05p.s053"><del rend="strikethrough">Et autres 15 jours aprés e<supplied reason="reliure">lle</supplied> écrivit une grande lettre a la M. Agnez qui estoit bien éloignée <supplied reason="reliure">des</supplied> sentimens de reconnoissance qu'elle avoit témoignez, et ou elle tournoit la lettre de cette Mere en un sens tout opposé a celuy qu<supplied reason="reliure">'elle</supplied> a veritablement et qu'elle devoit mieux entendre que personne a cause de l'occasion qu'elle luy avoit donnée de luy écrire.</del></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1672.m05p">
+<pb n="128r"/>
+<p><s xml:id="m.j5.a1672.m05p.s001" corresp="#o.j5.a1672.m05p.s001">À Rome, le 18 février 1672.</s></p>
+<p><s xml:id="m.j5.a1672.m05p.s002" corresp="#o.j5.a1672.m05p.s002">J'ai reçu la vôtre du 22 du mois passé, avec le billet de M. Arnauld, que je portai hier à M. le cardinal Bona ; il ne me témoigna pas en paroles la joie que lui causait l'honneur que lui font ces Messieurs, mais me la laissa conjecturer par la longueur de son entretien, dont la meilleure partie se passa à parler de leurs grands mérites et des espérances que l'Église de Rome a conçues de l'élévation de M. de Pomponne, neveu de M. Arnauld.</s>
+<s xml:id="m.j5.a1672.m05p.s003" corresp="#o.j5.a1672.m05p.s003">J'ai dit aussi, après vous, à M. le cardinal Bona que ces Messieurs lui envoyaient la seconde partie de la Perpétuité de la foi, et il ne manquera pas de leur en témoigner sa reconnaissance.</s></p>
+<p><s xml:id="m.j5.a1672.m05p.s004" corresp="#o.j5.a1672.m05p.s004">Un religieux augustin, homme habile, fait imprimer malgré la résistance des jésuites : 1. l'Histoire de Pélage ; 2. Saint Augustin défendu des calomnies qu'on lui a imposées ; 3. l'Histoire des trois chapitres.</s>
+<s xml:id="m.j5.a1672.m05p.s005" corresp="#o.j5.a1672.m05p.s005">Le cardinal Bona, qui estime cet auteur, assure qu'il dira beaucoup de choses qui n'ont pas encore été écrites.</s></p>
+<p><s xml:id="m.j5.a1672.m05p.s006" corresp="#o.j5.a1672.m05p.s006">Le P. Fabry a toujours la Pénitencerie pour prison.</s>
+<s xml:id="m.j5.a1672.m05p.s007" corresp="#o.j5.a1672.m05p.s007">Jamais on ne parla plus à Rome de la pénitence publique.</s>
+<pb n="128v"/><s xml:id="m.j5.a1672.m05p.s008" corresp="#o.j5.a1672.m05p.s008">On dit que les trois prélats nommés pour examiner son affaire ne se pressent pas, et que, s'ils ne se hâtent pas davantage, ils en feront une affaire et une cause de mardi gras.</s>
+<s xml:id="m.j5.a1672.m05p.s009" corresp="#o.j5.a1672.m05p.s009">Le Général fait grand bruit de cet emprisonnement.</s>
+<s xml:id="m.j5.a1672.m05p.s010" corresp="#o.j5.a1672.m05p.s010">Mais enfin il est fait, on le sait partout, et l'on ne disconvient pas qu'il fallait le faire.</s>
+<s xml:id="m.j5.a1672.m05p.s011" corresp="#o.j5.a1672.m05p.s011">Vous saurez après nous où tout cela aboutira, etc.</s></p>
+<p><s xml:id="m.j5.a1672.m05p.s012" corresp="#o.j5.a1672.m05p.s012">J'ai oublié de vous dire que le cardinal Bona vous remercierait d'avoir présenté en son nom son livre à MM. Arnauld et Nicole, et vous engagerait à le faire si vous ne l'aviez pas encore fait, etc.</s></p>
+<p><s xml:id="m.j5.a1672.m05p.s013" corresp="#o.j5.a1672.m05p.s013">Vous aurez su comment, par ordre du roi ou du Conseil, Port-Royal des Champs recevait des pensions de celui de Paris.</s>
+<s xml:id="m.j5.a1672.m05p.s014" corresp="#o.j5.a1672.m05p.s014">Par le même ordre, Port-Royal de Paris ayant partagé meubles et immeubles, elles ont été séparées tant pour les biens que pour tout autre commerce.</s>
+<s xml:id="m.j5.a1672.m05p.s015" corresp="#o.j5.a1672.m05p.s015">Et cette désunion ayant été faite par la Daterie, Port-Royal des Champs l'a obtenue gratis, quoique la Daterie soit si peu libérale à accorder cette grâce à tout le monde.</s>
+<s xml:id="m.j5.a1672.m05p.s016" corresp="#o.j5.a1672.m05p.s016">Je ne croyais pas que notre Daterie fût devenue janséniste.</s>
+<s xml:id="m.j5.a1672.m05p.s017" corresp="#o.j5.a1672.m05p.s017">Mais enfin on a trouvé un saint Matthieu à la banque.</s>
+<pb n="132r"/></p>
+<p><s xml:id="m.j5.a1672.m05p.s018" corresp="#o.j5.a1672.m05p.s018">[…] de conférer avec vous sur vos affaires d'importance.</s></p>
+<p><s xml:id="m.j5.a1672.m05p.s019" corresp="#o.j5.a1672.m05p.s019">La bulle de Port-Royal est justement faite d'une manière qui permet de revenir sur tout ce qu'on a fait.</s>
+<s xml:id="m.j5.a1672.m05p.s020" corresp="#o.j5.a1672.m05p.s020">1° Elle est donnée sur un faux exposé, car il y est dit que c'est à la demande des deux monastères et sur une transaction faite entre eux pour le bien commun des deux maisons, et que le pape homologue cette transaction : cela n'est pas vrai.</s>
+<s xml:id="m.j5.a1672.m05p.s021" corresp="#o.j5.a1672.m05p.s021">Or, selon le droit, toute bulle donnée sur un faux exposé est nulle.</s>
+<s xml:id="m.j5.a1672.m05p.s022" corresp="#o.j5.a1672.m05p.s022">2° Il est ordonné à M. de Paris ou à son official de faire une enquête sur la commodité et l'incommodité de cette séparation, et, s'il trouve qu'elle est pour le bien de l'un et de l'autre monastère, de faire cette séparation.</s>
+<s xml:id="m.j5.a1672.m05p.s023" corresp="#o.j5.a1672.m05p.s023">M. de Paris n'a pas fait cette enquête, n'a pas fait appeler ni entendu les filles de Port-Royal des Champs, le tout à la sollicitation de M. Chamillard, et il a voulu que cette bulle fût fulminée sans observer les formalités requises.</s>
+<s xml:id="m.j5.a1672.m05p.s024" corresp="#o.j5.a1672.m05p.s024">Par conséquent, ladite bulle est nulle.</s>
+<pb n="132v"/></p>
+<p><s xml:id="m.j5.a1672.m05p.s025" corresp="#o.j5.a1672.m05p.s025">[Au verso :] Ce papier peut servir à Port-Royal des Champs touchant la bulle de séparation des deux maisons.</s>
+<pb n="133r"/></p>
+<p><s xml:id="m.j5.a1672.m05p.s026" corresp="#o.j5.a1672.m05p.s026">De Rome, ce 23 octobre 1668.</s></p>
+<p><s xml:id="m.j5.a1672.m05p.s027" corresp="#o.j5.a1672.m05p.s027">Pour les Révérendes Dames abbesse et moniales du monastère de Port-Royal.</s></p>
+<p><s xml:id="m.j5.a1672.m05p.s028" corresp="#o.j5.a1672.m05p.s028">[…] L'article [que je mettrai dans ma prochaine lettre] vous fera connaître qu'il a été ainsi satisfait à votre ordre au registre de la Daterie.</s>
+<s xml:id="m.j5.a1672.m05p.s029" corresp="#o.j5.a1672.m05p.s029">Si vous en désirez un extrait authentique et probant, il sera aisé de vous satisfaire à votre premier mandement, puisque j'y ai donné tout bon ordre ; je ne l'ai pas jugé autrement nécessaire, à moins que vous ne me préveniez par la suite.</s></p>
+<p><s xml:id="m.j5.a1672.m05p.s030" corresp="#o.j5.a1672.m05p.s030">Et à l'égard de l'opposition, tant à la Chambre qu'à la Chancellerie, il y a été aussi ponctuellement satisfait le même jour que l'expédition des provisions, et les actes authentiques en seront envoyés à Guictanne [lecture incertaine].</s></p>
+<p><s xml:id="m.j5.a1672.m05p.s031" corresp="#o.j5.a1672.m05p.s031">Si l'on veut le « perquiratur » à Rome touchant les bulles que l'on dit être venues pour la sœur Dorothée, on le dira, ainsi qu'à peu près le moment où l'on croit qu'elles ont été expédiées, si elles le sont.</s>
+<s xml:id="m.j5.a1672.m05p.s032" corresp="#o.j5.a1672.m05p.s032">Il en coûte 20 sous pour chaque mois du « perquiratur ».</s>
+<pb n="139r"/></p>
+<p><s xml:id="m.j5.a1672.m05p.s033" corresp="#o.j5.a1672.m05p.s033">Cette relation, que j'ai trouvée après avoir écrit ceci, a été vue par M. Dessaux, qui l'a trouvée véritable jusqu'à l'endroit que j'ai barré, qu'il faut supprimer, la lettre n'ayant pas été portée par lui à Port-Royal.</s></p>
+<p><s xml:id="m.j5.a1672.m05p.s034" corresp="#o.j5.a1672.m05p.s034">M. Dessaux, neveu de la sœur Flavie, qui demeure depuis longtemps dans une des fermes de Port-Royal des Champs, ayant su que sa tante était fort malade, vint à Port-Royal de Paris pour en apprendre des nouvelles plus précises.</s>
+<s xml:id="m.j5.a1672.m05p.s035" corresp="#o.j5.a1672.m05p.s035">Arrivé là, il apprit l'extrémité où elle était.</s>
+<s xml:id="m.j5.a1672.m05p.s036" corresp="#o.j5.a1672.m05p.s036">Il pria la religieuse qui était au tour, sa cousine, d'aller la trouver de sa part et de lui dire qu'il n'était venu à Paris que pour s'informer de ses nouvelles et en rapporter aux religieuses de Port-Royal des Champs, qui en étaient fort en peine ; elle revint lui témoigner, de la part de la sœur Flavie, qu'elle lui était bien obligée de la peine qu'il avait prise et qu'elle se recommandait à ses prières et à celles des religieuses de Port-Royal des Champs.</s>
+<s xml:id="m.j5.a1672.m05p.s037" corresp="#o.j5.a1672.m05p.s037">Après quoi, M. Dessaux étant déjà monté à cheval pour s'en retourner, on le fit rappeler par une des tourières, et on lui dit qu'on avait encore un mot à lui dire.</s>
+<s xml:id="m.j5.a1672.m05p.s038" corresp="#o.j5.a1672.m05p.s038">Rentré au parloir, la même religieuse, sa cousine, lui demanda s'il était seul.</s>
+<s xml:id="m.j5.a1672.m05p.s039" corresp="#o.j5.a1672.m05p.s039">Comme il l'en assura, elle fit approcher une autre religieuse, qui lui dit qu'elle avait ordre de la Mère Flavie de lui témoigner beaucoup de reconnaissance pour la charité des Mères de Port-Royal des Champs, et ajouta en propres termes que la Mère Flavie l'avait chargée de leur dire de sa part qu'en l'état où elle était, elle se jetait en esprit à leurs pieds pour leur demander pardon, et qu'elle les suppliait d'oublier tout le passé.</s>
+<s xml:id="m.j5.a1672.m05p.s040" corresp="#o.j5.a1672.m05p.s040">Mais ces deux religieuses exigèrent de lui là-dessus un très grand secret.</s>
+<s xml:id="m.j5.a1672.m05p.s041" corresp="#o.j5.a1672.m05p.s041">M. Dessaux retourna à Port-Royal des Champs et s'acquitta de sa commission.</s>
+<s xml:id="m.j5.a1672.m05p.s042" corresp="#o.j5.a1672.m05p.s042">Les Mères, sensiblement touchées de l'état où elle était et de ce qu'elle leur avait fait dire, cherchèrent par quelle voie elles pourraient lui témoigner qu'elles recevaient ses excuses de très bon cœur et lui pardonnaient tout ce qui pouvait lui donner du remords à leur sujet, désirant que Dieu lui pardonnât de même, afin que cette assurance adoucît le trouble où elle pourrait être à l'approche de la mort.</s>
+<s xml:id="m.j5.a1672.m05p.s043" corresp="#o.j5.a1672.m05p.s043">C'est ce qui porta la Mère Agnès à lui écrire, pensant que rien ne pourrait la consoler davantage, à cause de l'union si étroite qui avait autrefois existé entre elles.</s>
+<s xml:id="m.j5.a1672.m05p.s044" corresp="#o.j5.a1672.m05p.s044">Elle le fit avec grande précipitation, parce que M. Dessaux avait rapporté que le médecin avait assuré qu'elle ne passerait pas le lendemain.</s>
+<pb n="139v"/><s xml:id="m.j5.a1672.m05p.s045" corresp="#o.j5.a1672.m05p.s045">Cette lettre se rapportait aux excuses que la sœur Flavie avait fait faire sur ce qui s'était passé à leur égard, et au pardon qu'elle en avait demandé.</s>
+<s xml:id="m.j5.a1672.m05p.s046" corresp="#o.j5.a1672.m05p.s046">Mais la Mère Agnès ne crut pas pouvoir en rien marquer, à cause du secret que les deux religieuses de Paris qui avaient parlé à M. Dessaux de la part de la sœur Flavie avaient exigé de lui.</s>
+<s xml:id="m.j5.a1672.m05p.s047" corresp="#o.j5.a1672.m05p.s047">Ainsi elle fut obligée de tourner sa lettre de telle sorte qu'en lui témoignant une extrême affection de la part des religieuses de Port-Royal des Champs et un entier oubli de tout le passé, elle l'exhortait seulement à faire à l'égard de Dieu ce qu'elle avait déjà fait à leur égard, bien qu'elle ne voulût pas le découvrir.</s>
+<s xml:id="m.j5.a1672.m05p.s048" corresp="#o.j5.a1672.m05p.s048">[Passage barré :] M. Dessaux, étant retourné à Paris pour y porter cette lettre, demanda à sa cousine si elle pourrait la donner à sa tante.</s>
+<s xml:id="m.j5.a1672.m05p.s049" corresp="#o.j5.a1672.m05p.s049">[Passage barré :] La religieuse, étant allée consulter la malade, revint dire à M. Dessaux de sa part qu'elle en avait la plus grande joie du monde et qu'elle lui promettait que personne n'en saurait jamais rien.</s>
+<s xml:id="m.j5.a1672.m05p.s050" corresp="#o.j5.a1672.m05p.s050">[Passage barré :] Et cependant, aussitôt qu'elle l'eut reçue, elle l'envoya à la Mère Dorothée, en lui dissimulant apparemment ce qui avait donné occasion à la Mère Agnès de lui écrire cette lettre.</s>
+<s xml:id="m.j5.a1672.m05p.s051" corresp="#o.j5.a1672.m05p.s051">[Passage barré :] Après quoi la Mère Dorothée envoya la même religieuse dire à M. Dessaux de sa part qu'elle le priait de garder là-dessus un grand secret et de prendre garde qu'on ne s'aperçût de rien au dehors, et qu'elle lui promettait de son côté de n'en jamais rien dire à personne.</s>
+<s xml:id="m.j5.a1672.m05p.s052" corresp="#o.j5.a1672.m05p.s052">[Passage barré :] Quinze jours après, cette religieuse, parente de la sœur Flavie et de M. Dessaux, lui écrivit que la sœur Flavie allait un peu mieux et que, dès que sa santé le lui permettrait, elle se donnerait l'honneur d'écrire à la Mère Agnès pour la remercier de la charité qu'elle lui avait faite.</s>
+<s xml:id="m.j5.a1672.m05p.s053" corresp="#o.j5.a1672.m05p.s053">[Passage barré :] Et quinze autres jours après, elle écrivit à la Mère Agnès une grande lettre, bien éloignée des sentiments de reconnaissance qu'elle avait témoignés, où elle tournait la lettre de cette Mère dans un sens tout opposé à celui qu'elle a véritablement, et qu'elle devait mieux entendre que personne, à cause de l'occasion qu'elle lui avait donnée de lui écrire.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1685.m01l">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : 5 janvier 1685 : lettre de M. de La Grange, chanoine de Saint-Victor, à l'abbesse sur la mort de la sœur Dorothée (fol. 235r–236v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1685.m01l">
+<pb n="235r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f513.item"/>
+<fw type="folio" place="top-right">235</fw>
+<p><s xml:id="o.j6.a1685.m01l.s001"><lb n="1"/>Gloire a Jesus au tres <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement.</s></p>
+<p><s xml:id="o.j6.a1685.m01l.s002"><lb n="2"/>Ma tres Reuerende Mere.</s></p>
+<p><s xml:id="o.j6.a1685.m01l.s003"><lb n="3"/>Je prie Nostre Seigneur au commencement de cette année de se donner tout entier a nous auec l'abondance de ses misericordes.</s>
+<s xml:id="o.j6.a1685.m01l.s004">je ressens de la peine quand je suis long temps sans apprendre de vos nouuelles parceque vous presentant tous les jours a Dieu au saint Sacrifice quelque jndigne que je sois de l'offrir, il me semble que je suis en droit que vous pensiez aussi vn peu a moy dans vos prieres ce que j'apprehende
+<pb n="236r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f515.item"/><fw type="folio" place="top-right">236</fw><lb n="1"/>que vous n'oubliez ayant tant d'autres affaires a luy representer.</s>
+<s xml:id="o.j6.a1685.m01l.s005">Je viens d'apprendre la mort de la Soeur Dorothée a qui Dieu face misericorde</s>
+<s xml:id="o.j6.a1685.m01l.s006">peu de jours deuant son decez elle enuoya a <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Victor nous prier de vouloir luy porter l'habit de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Bernard auquel on nous disoit de sa part qu'elle auoit grande deuotion.</s>
+<s xml:id="o.j6.a1685.m01l.s007">Nous le refusames d'abord absolument</s>
+<s xml:id="o.j6.a1685.m01l.s008">mais apres plusieurs jnstances en ayant parlé a Monsieur l'Archeuesque.</s>
+<s xml:id="o.j6.a1685.m01l.s009">Il tesmoigna que l'ayant presté a Port Royal des Champs on ne pouuoit pas le refuser a celuy de Paris, quelque ordre que nous eussions establi de ne le plus transporter</s>
+<s xml:id="o.j6.a1685.m01l.s010">et Monsieur le Prieur me dit qu'en mesme temps il m'auoit nommé pour faire cette ceremonie. comme j'ay fait.</s>
+<s xml:id="o.j6.a1685.m01l.s011">j'ay donc pris <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Santeul et deux autres de mes confreres et nous auons porté la
+<pb n="235v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f514.item"/><lb n="1"/>Chasse en ceremonie jusque dans la Chambre de la Malade moy portant l'Etolle et la Parolle</s>
+<s xml:id="o.j6.a1685.m01l.s012">je l'exhortay en peu de mots a faire bon vsage de l'Estat ou elle estoit,</s>
+<s xml:id="o.j6.a1685.m01l.s013">elle ne me paroissoit pas fort pressée et il y auoit mesme vn peu d'amandement.</s>
+<s xml:id="o.j6.a1685.m01l.s014">Je luy presentay l'habit de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Bernard et le mis sur elle et elle receut auec respect mais elle ne me repondit pas vne parolle quoy que j'aprochasse deux fois de son lit.</s>
+<s xml:id="o.j6.a1685.m01l.s015">Il est vray que l'on alloit la saigner et que les Medecins entrant incontinent nous fusmes obligez de nous Retirer pour aller dans le <del rend="strikethrough">Ch</del> Choeur <add place="above">où la Communauté</add> fit paroistre beaucoup de Deuotion et d'empressement;</s>
+<s xml:id="o.j6.a1685.m01l.s016">nous gardames vne seuerité inflexible a le conseruer dans son entier et il n'y en eut rien de donné que quelques petits fils.</s>
+<s xml:id="o.j6.a1685.m01l.s017">Je vous supplie Ma tres Reuerende Mere de faire Prier Dieu pour elle.</s>
+<s xml:id="o.j6.a1685.m01l.s018">Il me souuient qu'vn jour elle me dit que ce seroit vne grande joye pour elle si vos deux maisons pouuoient se rejoindre.</s>
+<s xml:id="o.j6.a1685.m01l.s019">je le souhaitterois <unclear>non</unclear> bien
+<pb n="236v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f516.item"/><lb n="1"/>plus qu'elle mais Dieu a ses temps et ses moments qu'il faut adorer et <unclear>attendre</unclear>.</s>
+<s xml:id="o.j6.a1685.m01l.s020">Cependant la Charité doit vnir au moins les prieres des Deux maisons, pour vne fille qui apartenoit a l'vne et a l'autre en differentes manieres que Dieu sçait.</s>
+<s xml:id="o.j6.a1685.m01l.s021">J'ay apris qu'il estoit arriué aux Granges vn accident deplorable en la personne de Monsieur Baptiste</s>
+<s xml:id="o.j6.a1685.m01l.s022">je vous supplie de luy faire sçauoir la part que j'y prend et que je prie Dieu de luy donner la patience et la guerison.</s>
+<s xml:id="o.j6.a1685.m01l.s023">Je souhaitte a toutte vostre sainte maison vn nouuel accroissement de Grace et de fidelité et me recommande tres humblement a vos Prieres.</s>
+<s xml:id="o.j6.a1685.m01l.s024">Je vous prie aussi de presenter mes Respects a Mademoiselle de Vertu, et d'estre persuadée qu'il n'y en a point qui puisse surpasser celuy auec lequel je me dis</s></p>
+<p><s xml:id="o.j6.a1685.m01l.s025"><lb n="2"/>Ma tres Reuerende Mere</s></p>
+<p><s xml:id="o.j6.a1685.m01l.s026"><lb n="3"/>Vostre tres humble et tres obeissant seruiteur</s></p>
+<p><s xml:id="o.j6.a1685.m01l.s027"><lb n="4"/>De la Grange de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Victor.</s></p>
+<p><s xml:id="o.j6.a1685.m01l.s028"><lb n="5"/>Ce 5 Januier</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1685.m01l">
+<pb n="235r"/>
+<p><s xml:id="m.j6.a1685.m01l.s001" corresp="#o.j6.a1685.m01l.s001">Gloire à Jésus au très saint Sacrement.</s></p>
+<p><s xml:id="m.j6.a1685.m01l.s002" corresp="#o.j6.a1685.m01l.s002">Ma très révérende Mère,</s></p>
+<p><s xml:id="m.j6.a1685.m01l.s003" corresp="#o.j6.a1685.m01l.s003">Je prie Notre-Seigneur, au commencement de cette année, de se donner tout entier à nous avec l'abondance de ses miséricordes.</s>
+<pb n="236r"/><s xml:id="m.j6.a1685.m01l.s004" corresp="#o.j6.a1685.m01l.s004">Je ressens de la peine quand je suis longtemps sans apprendre de vos nouvelles, parce que, vous présentant tous les jours à Dieu au saint sacrifice, quelque indigne que je sois de l'offrir, il me semble que je suis en droit que vous pensiez aussi un peu à moi dans vos prières ; ce que j'appréhende que vous n'oubliiez, ayant tant d'autres affaires à lui représenter.</s>
+<s xml:id="m.j6.a1685.m01l.s005" corresp="#o.j6.a1685.m01l.s005">Je viens d'apprendre la mort de la sœur Dorothée, à qui Dieu fasse miséricorde.</s>
+<s xml:id="m.j6.a1685.m01l.s006" corresp="#o.j6.a1685.m01l.s006">Peu de jours avant son décès, elle envoya à Saint-Victor nous prier de vouloir lui porter l'habit de saint Bernard, pour lequel, nous disait-on de sa part, elle avait une grande dévotion.</s>
+<s xml:id="m.j6.a1685.m01l.s007" corresp="#o.j6.a1685.m01l.s007">Nous le refusâmes d'abord absolument.</s>
+<s xml:id="m.j6.a1685.m01l.s008" corresp="#o.j6.a1685.m01l.s008">Mais après plusieurs instances, nous en avons parlé à Monseigneur l'Archevêque.</s>
+<s xml:id="m.j6.a1685.m01l.s009" corresp="#o.j6.a1685.m01l.s009">Il témoigna que, l'ayant prêté à Port-Royal des Champs, on ne pouvait pas le refuser à celui de Paris, quelque règle que nous eussions établie de ne plus le transporter.</s>
+<s xml:id="m.j6.a1685.m01l.s010" corresp="#o.j6.a1685.m01l.s010">Et M. le Prieur me dit qu'en même temps il m'avait nommé pour faire cette cérémonie, comme je l'ai fait.</s>
+<pb n="235v"/><s xml:id="m.j6.a1685.m01l.s011" corresp="#o.j6.a1685.m01l.s011">J'ai donc pris M. de Santeul et deux autres de mes confrères, et nous avons porté la châsse en cérémonie jusque dans la chambre de la malade, moi portant l'étole et la parole.</s>
+<s xml:id="m.j6.a1685.m01l.s012" corresp="#o.j6.a1685.m01l.s012">Je l'exhortai en peu de mots à faire bon usage de l'état où elle était.</s>
+<s xml:id="m.j6.a1685.m01l.s013" corresp="#o.j6.a1685.m01l.s013">Elle ne me paraissait pas fort pressée, et il y avait même un peu de mieux.</s>
+<s xml:id="m.j6.a1685.m01l.s014" corresp="#o.j6.a1685.m01l.s014">Je lui présentai l'habit de saint Bernard et le mis sur elle ; elle le reçut avec respect, mais elle ne me répondit pas une parole, quoique je me fusse approché deux fois de son lit.</s>
+<s xml:id="m.j6.a1685.m01l.s015" corresp="#o.j6.a1685.m01l.s015">Il est vrai qu'on allait la saigner, et que, les médecins entrant aussitôt, nous fûmes obligés de nous retirer pour aller au chœur, où la communauté fit paraître beaucoup de dévotion et d'empressement.</s>
+<s xml:id="m.j6.a1685.m01l.s016" corresp="#o.j6.a1685.m01l.s016">Nous gardâmes une sévérité inflexible pour le conserver dans son entier, et il n'en fut rien donné que quelques petits fils.</s>
+<s xml:id="m.j6.a1685.m01l.s017" corresp="#o.j6.a1685.m01l.s017">Je vous supplie, ma très révérende Mère, de faire prier Dieu pour elle.</s>
+<s xml:id="m.j6.a1685.m01l.s018" corresp="#o.j6.a1685.m01l.s018">Il me souvient qu'un jour elle me dit que ce serait une grande joie pour elle si vos deux maisons pouvaient se rejoindre.</s>
+<pb n="236v"/><s xml:id="m.j6.a1685.m01l.s019" corresp="#o.j6.a1685.m01l.s019">Je le souhaiterais [?] bien plus qu'elle, mais Dieu a ses temps et ses moments qu'il faut adorer et attendre [?].</s>
+<s xml:id="m.j6.a1685.m01l.s020" corresp="#o.j6.a1685.m01l.s020">Cependant la charité doit unir au moins les prières des deux maisons pour une fille qui appartenait à l'une et à l'autre en différentes manières que Dieu sait.</s>
+<s xml:id="m.j6.a1685.m01l.s021" corresp="#o.j6.a1685.m01l.s021">J'ai appris qu'il était arrivé aux Granges un accident déplorable en la personne de M. Baptiste.</s>
+<s xml:id="m.j6.a1685.m01l.s022" corresp="#o.j6.a1685.m01l.s022">Je vous supplie de lui faire savoir la part que j'y prends, et que je prie Dieu de lui donner la patience et la guérison.</s>
+<s xml:id="m.j6.a1685.m01l.s023" corresp="#o.j6.a1685.m01l.s023">Je souhaite à toute votre sainte maison un nouvel accroissement de grâce et de fidélité, et me recommande très humblement à vos prières.</s>
+<s xml:id="m.j6.a1685.m01l.s024" corresp="#o.j6.a1685.m01l.s024">Je vous prie aussi de présenter mes respects à Mademoiselle de Vertus, et d'être persuadée qu'il n'y en a point qui puisse surpasser celui avec lequel je me dis,</s></p>
+<p><s xml:id="m.j6.a1685.m01l.s025" corresp="#o.j6.a1685.m01l.s025">Ma très révérende Mère,</s></p>
+<p><s xml:id="m.j6.a1685.m01l.s026" corresp="#o.j6.a1685.m01l.s026">Votre très humble et très obéissant serviteur,</s></p>
+<p><s xml:id="m.j6.a1685.m01l.s027" corresp="#o.j6.a1685.m01l.s027">De La Grange, de Saint-Victor.</s></p>
+<p><s xml:id="m.j6.a1685.m01l.s028" corresp="#o.j6.a1685.m01l.s028">Ce 5 janvier.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

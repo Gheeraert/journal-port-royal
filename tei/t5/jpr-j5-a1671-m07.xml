@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1671.m07">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : juillet 1671 (fol. 120v–121v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1671.m07">
+<pb n="120v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f242.item"/>
+<head><s xml:id="o.j5.a1671.m07.s001"><lb n="1"/>Juillet</s></head>
+<p><s xml:id="o.j5.a1671.m07.s002"><lb n="2"/><note place="margin">Service pour Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marie de la Croix</note>Le Mecredy 1.er Apres Tierces on chanta Laudes &amp; la Messe d<supplied reason="reliure">e</supplied>
+<lb n="3"/><foreign xml:lang="la" rend="underline">Requiem</foreign> pour achever son service qui avoit esté commencé le L<supplied reason="reliure">undy</supplied></s>
+<s xml:id="o.j5.a1671.m07.s003"><lb n="4"/>Mais comme il estoit le lendemain la Commemoration de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Paul <supplied reason="reliure">{gap}</supplied>
+<lb n="5"/>et que le corps n'estoit plus present on differa la Messe a ce jour <supplied reason="reliure">de</supplied>
+<lb n="6"/>Mecredy.</s></p>
+<p><s xml:id="o.j5.a1671.m07.s004"><lb n="7"/>Le Vendredy 3.e Apres la grande Messe on chanta <hi rend="underline"><foreign xml:lang="la" rend="underline">Congregavit</foreign></hi>
+<lb n="8"/>selon la coutume en s'embrassant, et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld qui estoit alors <supplied reason="reliure">icy</supplied>
+<lb n="9"/>dit en suitte le verset &amp; l'oraison d'action de graces &amp; une autre q<supplied reason="reliure">ui</supplied>
+<lb n="10"/>est a la ferie 5.e de la 2.de Semaine de Caresme &amp; commence <hi rend="underline"><foreign xml:lang="la" rend="underline">Adesto</foreign></hi>
+<lb n="11"/><hi rend="underline"><foreign xml:lang="la" rend="underline">Domine famulis tuis</foreign></hi></s></p>
+<p><s xml:id="o.j5.a1671.m07.s005"><lb n="12"/>Le Dimanche 26.e Apres la 1.ere Messe <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe
+<lb n="13"/>donna les Sacremens a <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Buzanval qui n'estoit alictée
+<lb n="14"/>que depuis le Jeudy precedent d'une grande fievre avec de fl<supplied reason="reliure">uxion</supplied>
+<lb n="15"/>&amp; oppression</s></p>
+<p><s xml:id="o.j5.a1671.m07.s006"><lb n="16"/>Le Lundy 27.e Nostre Mere avertit les <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> de la Communauté qu'el<supplied reason="reliure">le</supplied>
+<lb n="17"/>feroit venir dans peu de jours au Chapitre les trois Novices sçav<supplied reason="reliure">oir</supplied>
+<lb n="18"/>Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Anthoinette Couturier, Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Françoise Paule &amp; Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> <supplied reason="reliure">du</supplied>
+<lb n="19"/>Tronchoy pour estre interrogées selon la coutume &amp; <del rend="strikethrough"><gap reason="illisible"/></del> que si q<supplied reason="reliure">uel</supplied><lb n="20" break="no"/>qu'une avoit quelque chose a dire d'elles que l'on le fit entre cy &amp; ce
+<lb n="21"/>temps la,</s>
+<s xml:id="o.j5.a1671.m07.s007">Comme aussy de Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Madeleine Victoire qu'elle prop<supplied reason="reliure">osoit</supplied>
+<lb n="22"/>en mesme temps pour estre Novice a la premiere occasion.</s></p>
+<p><s xml:id="o.j5.a1671.m07.s008"><lb n="23"/>Le Jeudy 30.e Madame de Buzanval mourut a trois heures du
+<pb n="121r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f243.item"/><fw type="head" place="top-right">1671. Juillet</fw><fw type="folio" place="top-right">121</fw><lb n="1"/>matin,</s>
+<s xml:id="o.j5.a1671.m07.s009">Elle avoit passé tout le jour avec une pleine connoissance
+<lb n="2"/>et liberté de son esprit estant tres bien disposée,</s>
+<s xml:id="o.j5.a1671.m07.s010">Mais avec beaucoup
+<lb n="3"/>de difficulté a parler, et cette nuit de sa mort elle ne pouvoit plus
+<lb n="4"/>faire et ne donnoit plus <del rend="strikethrough">non plus</del> aucune marque qu'elle entendit</s>
+<s xml:id="o.j5.a1671.m07.s011"><lb n="5"/>Depuis Minuit elle ne pouvoit plus rien avaler,</s>
+<s xml:id="o.j5.a1671.m07.s012">Toute la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice>
+<lb n="6"/>y estoit depuis les trois quarts de devant deux heures et comme on
+<lb n="7"/>crût qu'elle pouvoit encore durer les Soeurs qui chantoient allerent
+<lb n="8"/>au Choeur dire Matines &amp; cependant nous les commencasmes dans
+<lb n="9"/>sa Chambre,</s>
+<s xml:id="o.j5.a1671.m07.s013">Comme nous en fusmes au 3.e pseaume de Laudes
+<lb n="10"/>elle rendit l'esprit lors que l'on disoit au Choeur le <hi rend="underline"><foreign xml:lang="la" rend="underline">Te Deum</foreign></hi>.</s></p>
+<p><s xml:id="o.j5.a1671.m07.s014"><lb n="11"/>On envoya aussy tost a Buzanval pour donner avis de sa mort,
+<lb n="12"/>&amp; sçavoir la resolution qui avoit esté prise pour la sepulture de la
+<lb n="13"/>defunte qui avoit temoigné dans sa derniere maladie qu'elle desiroit
+<lb n="14"/>d'estre enterrée a Buzanval avec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> son mary,</s>
+<s xml:id="o.j5.a1671.m07.s015">Et depuis avoit
+<lb n="15"/>dit qu'elle s'en remettoit a <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> de Beauvais <choice><abbr>q.e</abbr><expan>que</expan></choice> <del rend="strikethrough">l'on</del> attendoit
+<lb n="16"/>Mais qui ne pût estre arrivé assez tost pour la voir &amp; sçavoir
+<lb n="17"/>son intention plus particulierement,</s>
+<s xml:id="o.j5.a1671.m07.s016"><choice><abbr>Mons.r</abbr><expan>Monsieur</expan></choice> de Buzanval a qui
+<lb n="18"/>on s'adressa manda que le sentiment de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Beauvais qui venoit
+<lb n="19"/>d'arriver &amp; le sien estoit de suivre en cela la derniere volonté <add place="above">de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> sa Mere</add> <del rend="strikethrough">qu'elle</del>
+<lb n="20"/>qui leur avoit temoigné plusieurs fois qu'elle vouloit estre enterrée a
+<lb n="21"/>Buzanval,</s>
+<s xml:id="o.j5.a1671.m07.s017">Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> <choice><abbr>Mad.</abbr><expan>Madeleine</expan></choice> Agathe sa fille receut cette lettre sur
+<lb n="22"/>les trois heures apres Midy, a quoy elle repondit par une autre <choice><abbr>q.le</abbr><expan>qu'elle</expan></choice>
+<lb n="23"/>adressa a <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> de Beauvais ou elle luy demandoit <choice><abbr>tr.h.</abbr><expan>tres humblement</expan></choice> &amp;
+<lb n="24"/>avec instance le coeur de Madame sa grande Mere puisqu'elle
+<lb n="25"/><del rend="strikethrough">ne</del> ne pouvoit <del rend="strikethrough">pas</del> avoir la consolation d'avoir son corps.</s></p>
+<p><s xml:id="o.j5.a1671.m07.s018"><lb n="26"/>Le Vendredy 31.e A six heures du Matin <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Beauvais renvoya
+<lb n="27"/>l'homme que l'on avoit envoyé de ceans &amp; manda a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> <choice><abbr>Mad.</abbr><expan>Madeleine</expan></choice>
+<lb n="28"/>par une lettre fort obligeante qu'ils luy accordoient luy &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de
+<lb n="29"/>Buzanval ce qu'elle desiroit touchant le coeur de <choice><abbr>Mad.</abbr><expan>Madame</expan></choice> sa Mere</s>
+<s xml:id="o.j5.a1671.m07.s019"><pb n="121v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f244.item"/><fw type="head" place="top-right">1671 Aoust</fw><lb n="1"/>Comme on avoit fait venir un Chirurgien au hazard afin de n<supplied reason="reliure">e</supplied>
+<lb n="2"/>point perdre de temps si on prenoit cette resolution aussy tost <supplied reason="reliure">que</supplied>
+<lb n="3"/>l'on la sceust on ouvrit la defunte pour prendre simplement son <supplied reason="reliure">coeur</supplied></s>
+<s xml:id="o.j5.a1671.m07.s020"><lb n="4"/>Apres quoy on laissa le corps sur la table avec le poisle de velou<supplied reason="reliure">rs</supplied>
+<lb n="5"/>noir en attendant le cercueil qui n'arriva qu'a cinq heures a<supplied reason="reliure">u</supplied>
+<lb n="6"/>soir avec le coeur de plomb,</s>
+<s xml:id="o.j5.a1671.m07.s021">&amp; comme tout cela fut fort lon<supplied reason="reliure">g</supplied>
+<lb n="7"/>a souder et qu'il estoit par trop tard <del rend="strikethrough">cela fut cause qu'on</del> <add place="above">on</add> ne
+<lb n="8"/>put faire le Convoy le soir comme on en avoit le dessein &amp; il fa<supplied reason="reliure">llut</supplied>
+<lb n="9"/>encore veiller le corps dans la Chambre la nuit suivante.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1671.m07">
+<pb n="120v"/>
+<head><s xml:id="m.j5.a1671.m07.s001" corresp="#o.j5.a1671.m07.s001">Juillet.</s></head>
+<p><s xml:id="m.j5.a1671.m07.s002" corresp="#o.j5.a1671.m07.s002">[Note marginale : Service pour ma sœur Marie de la Croix.] Le mercredi 1er, après Tierce, on chanta Laudes et la messe de Requiem pour achever son service, qui avait été commencé le lundi.</s>
+<s xml:id="m.j5.a1671.m07.s003" corresp="#o.j5.a1671.m07.s003">Mais comme le lendemain était la commémoration de saint Paul […], et que le corps n'était plus présent, on remit la messe à ce mercredi.</s></p>
+<p><s xml:id="m.j5.a1671.m07.s004" corresp="#o.j5.a1671.m07.s004">Le vendredi 3, après la grand-messe, on chanta le Congregavit selon la coutume, en s'embrassant, et M. Arnauld, qui était alors ici, dit ensuite le verset et l'oraison d'action de grâces, ainsi qu'une autre qui se trouve à la férie cinquième de la deuxième semaine de carême et commence Adesto Domine famulis tuis.</s></p>
+<p><s xml:id="m.j5.a1671.m07.s005" corresp="#o.j5.a1671.m07.s005">Le dimanche 26, après la première messe, M. de Sainte-Marthe donna les sacrements à Madame de Buzanval, qui n'était alitée que depuis le jeudi précédent, d'une forte fièvre avec fluxion et oppression.</s></p>
+<p><s xml:id="m.j5.a1671.m07.s006" corresp="#o.j5.a1671.m07.s006">Le lundi 27, notre Mère avertit les sœurs de la communauté qu'elle ferait venir dans peu de jours au chapitre les trois novices, à savoir ma sœur Antoinette Couturier, ma sœur Françoise-Paule et ma sœur du Tronchoy, pour être interrogées selon la coutume, et que si quelqu'une avait quelque chose à dire d'elles, elle le fît d'ici là.</s>
+<s xml:id="m.j5.a1671.m07.s007" corresp="#o.j5.a1671.m07.s007">De même pour ma sœur Madeleine-Victoire, qu'elle proposait en même temps pour être novice à la première occasion.</s></p>
+<p><pb n="121r"/><s xml:id="m.j5.a1671.m07.s008" corresp="#o.j5.a1671.m07.s008">Le jeudi 30, Madame de Buzanval mourut à trois heures du matin.</s>
+<s xml:id="m.j5.a1671.m07.s009" corresp="#o.j5.a1671.m07.s009">Elle avait passé toute la journée en pleine connaissance et en pleine liberté d'esprit, étant très bien disposée.</s>
+<s xml:id="m.j5.a1671.m07.s010" corresp="#o.j5.a1671.m07.s010">Mais elle avait beaucoup de difficulté à parler, et dans la nuit de sa mort elle ne pouvait plus le faire et ne donnait plus aucune marque qu'elle entendait.</s>
+<s xml:id="m.j5.a1671.m07.s011" corresp="#o.j5.a1671.m07.s011">Depuis minuit, elle ne pouvait plus rien avaler.</s>
+<s xml:id="m.j5.a1671.m07.s012" corresp="#o.j5.a1671.m07.s012">Toute la communauté était là depuis deux heures moins le quart, et comme on crut qu'elle pouvait encore durer, les sœurs qui chantaient allèrent au chœur dire Matines, et pendant ce temps nous les commençâmes dans sa chambre.</s>
+<s xml:id="m.j5.a1671.m07.s013" corresp="#o.j5.a1671.m07.s013">Comme nous en étions au troisième psaume de Laudes, elle rendit l'esprit, au moment où l'on disait au chœur le Te Deum.</s></p>
+<p><s xml:id="m.j5.a1671.m07.s014" corresp="#o.j5.a1671.m07.s014">On envoya aussitôt à Buzanval pour donner avis de sa mort et savoir la résolution qui avait été prise pour la sépulture de la défunte, qui avait témoigné dans sa dernière maladie qu'elle désirait être enterrée à Buzanval avec M. son mari.</s>
+<s xml:id="m.j5.a1671.m07.s015" corresp="#o.j5.a1671.m07.s015">Et depuis elle avait dit qu'elle s'en remettait à Monseigneur de Beauvais, qu'on attendait, mais qui ne put arriver assez tôt pour la voir et connaître plus particulièrement son intention.</s>
+<s xml:id="m.j5.a1671.m07.s016" corresp="#o.j5.a1671.m07.s016">M. de Buzanval, à qui l'on s'adressa, fit savoir que le sentiment de M. de Beauvais, qui venait d'arriver, et le sien étaient de suivre en cela la dernière volonté de Madame sa mère, qui leur avait témoigné plusieurs fois qu'elle voulait être enterrée à Buzanval.</s>
+<s xml:id="m.j5.a1671.m07.s017" corresp="#o.j5.a1671.m07.s017">Ma sœur Madeleine-Agathe, sa fille, reçut cette lettre vers trois heures de l'après-midi ; elle y répondit par une autre, qu'elle adressa à Monseigneur de Beauvais, dans laquelle elle lui demandait très humblement et avec instance le cœur de Madame sa grand-mère, puisqu'elle ne pouvait avoir la consolation d'avoir son corps.</s></p>
+<p><s xml:id="m.j5.a1671.m07.s018" corresp="#o.j5.a1671.m07.s018">Le vendredi 31, à six heures du matin, M. de Beauvais renvoya l'homme qu'on avait envoyé d'ici, et fit savoir à ma sœur Madeleine, par une lettre fort obligeante, que lui et M. de Buzanval lui accordaient ce qu'elle désirait touchant le cœur de Madame sa mère.</s>
+<pb n="121v"/><s xml:id="m.j5.a1671.m07.s019" corresp="#o.j5.a1671.m07.s019">Comme on avait fait venir un chirurgien à tout hasard, afin de ne point perdre de temps si l'on prenait cette résolution, dès qu'on la sut on ouvrit la défunte pour prendre seulement son cœur.</s>
+<s xml:id="m.j5.a1671.m07.s020" corresp="#o.j5.a1671.m07.s020">Après quoi on laissa le corps sur la table, sous le poêle de velours noir, en attendant le cercueil, qui n'arriva qu'à cinq heures du soir avec le cœur de plomb.</s>
+<s xml:id="m.j5.a1671.m07.s021" corresp="#o.j5.a1671.m07.s021">Et comme tout cela fut fort long à souder et qu'il était beaucoup trop tard, on ne put faire le convoi le soir comme on en avait le dessein, et il fallut encore veiller le corps dans la chambre la nuit suivante.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

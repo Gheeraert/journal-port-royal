@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j1.annexe4">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. I : Lettre de Mme de Longueville (15 mai 1661) (fol. 74r–74r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17774</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b9063803w</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j1.annexe4">
+<pb n="74r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f80.item"/>
+<fw type="folio" place="top-right">74</fw>
+<head><s xml:id="o.j1.annexe4.s001"><lb n="1"/>15. May 1661. Lettre de Madame de
+<lb n="2"/>Longueville.</s></head>
+<p><s xml:id="o.j1.annexe4.s002"><lb n="3"/><choice><abbr>M<hi rend="sup">lle</hi></abbr><expan>Mademoiselle</expan></choice> de Vertus m'avoit envoyé une autre relation que
+<lb n="4"/>celle que j'ay receüe de vous.</s>
+<s xml:id="o.j1.annexe4.s003">J'y ay adjousté en la transcri<lb n="5" break="no"/>vant quelque chose qu'il me paroist que <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> ne sçavez
+<lb n="6"/>pas, qui est que le jour qu'on a fait sortir les novices du
+<lb n="7"/><choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> ces <choice><abbr>Mess<hi rend="sup">rs</hi></abbr><expan>Messieurs</expan></choice> de la Justice voyant qu'on ne leur vouloit
+<lb n="8"/>pas rendre les novices, s'en allerent trouver <choice><abbr>M<hi rend="sup">rs</hi></abbr><expan>Messieurs</expan></choice> les grands
+<lb n="9"/>Vicaires pour les prier de commander à ces <choice><abbr>R<hi rend="sup">ses</hi></abbr><expan>Religieuses</expan></choice> de devoi<lb n="10" break="no"/>ler les Novices.</s>
+<s xml:id="o.j1.annexe4.s004"><choice><abbr>M<hi rend="sup">rs</hi></abbr><expan>Messieurs</expan></choice> les <choice><abbr>G.</abbr><expan>Grands</expan></choice> Vicaires repondirent qu'ils ne
+<lb n="11"/>pouvoient leur faire ce commandement de sorte que
+<lb n="12"/>c'a esté malgré l'Evesque qu'on a mis ces filles hors de
+<lb n="13"/>ce Monastere.</s>
+<s xml:id="o.j1.annexe4.s005">J'y ay mis aussi quelques autres circons<lb n="14" break="no"/>tances plus legeres mais considerables.</s>
+<s xml:id="o.j1.annexe4.s006">Mais voici un
+<lb n="15"/>mechant rencontre.</s>
+<s xml:id="o.j1.annexe4.s007">Celui par qui je pensois <choice><abbr>f.</abbr><expan>faire</expan></choice> tenir
+<lb n="16"/>cette lettre à <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de Ciron n'est point à Paris et n'y revi<lb n="17" break="no"/>endra pas si tost, de sorte qu'il faut que je l'envoye par
+<lb n="18"/>une autre voye qui n'est pas si seure.</s>
+<s xml:id="o.j1.annexe4.s008">Elle l'est pour<lb n="19" break="no"/>tant assez, pour envoyer cette premiere lettre, car elle
+<lb n="20"/>ne fait que conter sans montrer le sentiment de ce<lb n="21" break="no"/>luy qui Narre.</s>
+<s xml:id="o.j1.annexe4.s009">Ainsi je l'envoiray ; mais pour la
+<lb n="22"/>seconde il faut attendre que mon <choice><abbr>ho<hi rend="sup">e</hi></abbr><expan>homme</expan></choice> soit revenu,
+<lb n="23"/>et en attendant vous la grossirez de ce qui arrivera, et
+<lb n="24"/>quoique je soye aux champs, quand il sera tems je <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice>
+<lb n="25"/>la demanderay et je l'envoirai.</s>
+<s xml:id="o.j1.annexe4.s010">Voila la vie de Saint
+<lb n="26"/>Bernard et le papier de la comedie que je <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> renvoye
+<lb n="27"/>que <choice><abbr>M<hi rend="sup">lle</hi></abbr><expan>Mademoiselle</expan></choice> de Vertu m'a dit que <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> redemandiez.</s>
+<s xml:id="o.j1.annexe4.s011">Je n'ay
+<lb n="28"/>point la vie de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Bernard en 4. tomes, je n'ai que
+<lb n="29"/>celle là.</s>
+<s xml:id="o.j1.annexe4.s012">Vous m'obligerez fort de m'en renvoyer une
+<lb n="30"/>autre, et plus encore de <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> souvenir de moi devant <del rend="strikethrough">Dieu</del>
+<lb n="31"/>Notre Seigneur que je suplie du fonds de mon cœur
+<lb n="32"/>de benir vos souffrances et d'avoir pitié de son Egli<lb n="33" break="no"/>se.</s>
+<s xml:id="o.j1.annexe4.s013">Je serois bien aise d'avoir un escrit de la comedie.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j1.annexe4">
+<pb n="74r"/>
+<head><s xml:id="m.j1.annexe4.s001" corresp="#o.j1.annexe4.s001">15 mai 1661. Lettre de Madame de Longueville.</s></head>
+<p><s xml:id="m.j1.annexe4.s002" corresp="#o.j1.annexe4.s002">Mlle de Vertus m'avait envoyé une autre relation que celle que j'ai reçue de vous.</s>
+<s xml:id="m.j1.annexe4.s003" corresp="#o.j1.annexe4.s003">J'y ai ajouté, en la transcrivant, quelque chose qu'il me paraît que vous ne savez pas, qui est que, le jour qu'on a fait sortir les novices de Port-Royal, ces messieurs de la justice, voyant qu'on ne leur voulait pas rendre les novices, s'en allèrent trouver MM. les grands vicaires pour les prier de commander à ces religieuses de dévoiler les novices.</s>
+<s xml:id="m.j1.annexe4.s004" corresp="#o.j1.annexe4.s004">MM. les grands vicaires répondirent qu'ils ne pouvaient leur faire ce commandement ; de sorte que c'a été malgré l'évêque qu'on a mis ces filles hors de ce monastère.</s>
+<s xml:id="m.j1.annexe4.s005" corresp="#o.j1.annexe4.s005">J'y ai mis aussi quelques autres circonstances plus légères, mais considérables.</s>
+<s xml:id="m.j1.annexe4.s006" corresp="#o.j1.annexe4.s006">Mais voici une méchante rencontre.</s>
+<s xml:id="m.j1.annexe4.s007" corresp="#o.j1.annexe4.s007">Celui par qui je pensais faire tenir cette lettre à M. de Ciron n'est point à Paris et n'y reviendra pas sitôt, de sorte qu'il faut que je l'envoie par une autre voie, qui n'est pas si sûre.</s>
+<s xml:id="m.j1.annexe4.s008" corresp="#o.j1.annexe4.s008">Elle l'est pourtant assez pour envoyer cette première lettre, car elle ne fait que conter, sans montrer le sentiment de celui qui narre.</s>
+<s xml:id="m.j1.annexe4.s009" corresp="#o.j1.annexe4.s009">Ainsi je l'enverrai ; mais pour la seconde, il faut attendre que mon homme soit revenu ; et en attendant vous la grossirez de ce qui arrivera ; et quoique je sois aux champs, quand il sera temps je vous la demanderai et je l'enverrai.</s>
+<s xml:id="m.j1.annexe4.s010" corresp="#o.j1.annexe4.s010">Voilà la vie de saint Bernard et le papier de la comédie, que je vous renvoie, que Mlle de Vertus m'a dit que vous redemandiez.</s>
+<s xml:id="m.j1.annexe4.s011" corresp="#o.j1.annexe4.s011">Je n'ai point la vie de saint Bernard en quatre tomes, je n'ai que celle-là.</s>
+<s xml:id="m.j1.annexe4.s012" corresp="#o.j1.annexe4.s012">Vous m'obligerez fort de m'en renvoyer une autre, et plus encore de vous souvenir de moi devant Notre-Seigneur, que je supplie du fond de mon cœur de bénir vos souffrances et d'avoir pitié de son Église.</s>
+<s xml:id="m.j1.annexe4.s013" corresp="#o.j1.annexe4.s013">Je serais bien aise d'avoir un écrit de la comédie.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

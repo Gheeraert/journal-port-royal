@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1693.m02">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : février 1693 : élection du 2 février, la Mère Agnès de Sainte-Thècle continuée ; levée des scellés chez Mlle de Vertus (fol. 338v–339r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1693.m02">
+<pb n="338v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f724.item"/>
+<head><s xml:id="o.j6.a1693.m02.s001"><lb n="1"/>Feurier</s></head>
+<p><s xml:id="o.j6.a1693.m02.s002"><lb n="2"/>Le Dimanche 1.er On dit Pretiosa au Choeur en suite de la 1.ere Messe puis l'on fit le Salut aux <choice><abbr>S.tes</abbr><expan>Saintes</expan></choice> Reliques &amp; en suite l'on fut au <choice><abbr>Chap.</abbr><expan>Chapitre</expan></choice> lire le <choice><abbr>Chap.</abbr><expan>Chapitre</expan></choice> de l'Election sans faire l'assemblée.</s>
+<s xml:id="o.j6.a1693.m02.s003">Le soir a l'heure de la lecture on fit le Salut aux Reliques qui demeurerent exposées toute la nuit. <del rend="strikethrough">&amp; le</del></s></p>
+<p><s xml:id="o.j6.a1693.m02.s004"><lb n="3"/>Le Lundy 2.d L'on chanta Prime Pretiosa, puis la Messe basse du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Esprit apres la demission a l'ordinaire</s>
+<s xml:id="o.j6.a1693.m02.s005">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange qui la dit.</s>
+<s xml:id="o.j6.a1693.m02.s006">Il etoit venu icy dés le Mecredy precedent et le Secretaire de l'Archeueché la veille Dimanche.</s>
+<s xml:id="o.j6.a1693.m02.s007">C'estoit le frere de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <unclear>Uilbaut</unclear> qui est presentement a la place de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Morange qui est mort depuis quelques Mois</s>
+<s xml:id="o.j6.a1693.m02.s008">le frere de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <unclear>Uilbaut</unclear> est Ecclesiastique.</s></p>
+<p><s xml:id="o.j6.a1693.m02.s009"><lb n="4"/><note place="margin"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Eustace et Marigner étoient aussi temoins</note></s></p>
+<p><s xml:id="o.j6.a1693.m02.s010"><lb n="5"/>La Mere Agnes de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Thecle fut continuée.</s>
+<s xml:id="o.j6.a1693.m02.s011">Il y auoit 43. vocales</s></p>
+<p><s xml:id="o.j6.a1693.m02.s012"><lb n="6"/>Les Reliques demeurerent exposées tout le jour de l'Election, &amp; la nuit suiuante &amp; le
+<pb n="339r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f725.item"/><fw type="head" place="top-right">May 1693.</fw><fw type="folio" place="top-right">339</fw><lb n="1"/>lendemain Mardy jusqu'a l'heure de la lecture que l'on finit les prieres.</s></p>
+<p><s xml:id="o.j6.a1693.m02.s013"><lb n="2"/>Le Jeudy 5.e Notre Mere fit son premier <choice><abbr>Chap.</abbr><expan>Chapitre</expan></choice></s>
+<s xml:id="o.j6.a1693.m02.s014">Elle continua la Mere Prieure dans sa charge Etablit <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Francoise Therese 1.ere Souprieure <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Anastasie 2.de</s></p>
+<p><s xml:id="o.j6.a1693.m02.s015"><lb n="3"/>Le Lundy 23.e La Justice leua le scelé chez <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertu</s>
+<s xml:id="o.j6.a1693.m02.s016">Il y auoit les trois mêmes personnes, et de plus le Sergent.</s>
+<s xml:id="o.j6.a1693.m02.s017"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Dodart y etoit comme Executeur, &amp; pour temoin <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Fero <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Rouuiers homme d'affaires des <choice><abbr>B.lles</abbr><expan>Belles</expan></choice> Soeurs de <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertus et vn Ecclesiastique de la part de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> d'Auaugour</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1693.m02">
+<pb n="338v"/>
+<head><s xml:id="m.j6.a1693.m02.s001" corresp="#o.j6.a1693.m02.s001">Février.</s></head>
+<p><s xml:id="m.j6.a1693.m02.s002" corresp="#o.j6.a1693.m02.s002">Le dimanche 1er, on dit Pretiosa au chœur à la suite de la première messe, puis on fit le salut aux saintes reliques, et ensuite on alla au chapitre lire le chapitre de l'élection, sans faire l'assemblée.</s>
+<s xml:id="m.j6.a1693.m02.s003" corresp="#o.j6.a1693.m02.s003">Le soir, à l'heure de la lecture, on fit le salut aux reliques, qui demeurèrent exposées toute la nuit.</s></p>
+<p><s xml:id="m.j6.a1693.m02.s004" corresp="#o.j6.a1693.m02.s004">Le lundi 2, on chanta prime, Pretiosa, puis la messe basse du Saint-Esprit, après la démission, à l'ordinaire.</s>
+<s xml:id="m.j6.a1693.m02.s005" corresp="#o.j6.a1693.m02.s005">Ce fut M. de La Grange qui la dit.</s>
+<s xml:id="m.j6.a1693.m02.s006" corresp="#o.j6.a1693.m02.s006">Il était venu ici dès le mercredi précédent, et le secrétaire de l'archevêché la veille, dimanche.</s>
+<s xml:id="m.j6.a1693.m02.s007" corresp="#o.j6.a1693.m02.s007">C'était le frère de M. Uilbaut [?], qui est présentement à la place de M. Morange, mort depuis quelques mois.</s>
+<s xml:id="m.j6.a1693.m02.s008" corresp="#o.j6.a1693.m02.s008">Le frère de M. Uilbaut [?] est ecclésiastique.</s></p>
+<p><s xml:id="m.j6.a1693.m02.s009" corresp="#o.j6.a1693.m02.s009">[En marge : MM. Eustace et Marignier étaient aussi témoins.]</s></p>
+<p><s xml:id="m.j6.a1693.m02.s010" corresp="#o.j6.a1693.m02.s010">La Mère Agnès de Sainte-Thècle fut continuée.</s>
+<s xml:id="m.j6.a1693.m02.s011" corresp="#o.j6.a1693.m02.s011">Il y avait quarante-trois vocales.</s></p>
+<p><pb n="339r"/><s xml:id="m.j6.a1693.m02.s012" corresp="#o.j6.a1693.m02.s012">Les reliques demeurèrent exposées tout le jour de l'élection, et la nuit suivante, et le lendemain mardi jusqu'à l'heure de la lecture, qu'on finit les prières.</s></p>
+<p><s xml:id="m.j6.a1693.m02.s013" corresp="#o.j6.a1693.m02.s013">Le jeudi 5, notre mère fit son premier chapitre.</s>
+<s xml:id="m.j6.a1693.m02.s014" corresp="#o.j6.a1693.m02.s014">Elle continua la mère prieure dans sa charge, établit ma sœur Françoise-Thérèse première sous-prieure, ma sœur Anastasie seconde.</s></p>
+<p><s xml:id="m.j6.a1693.m02.s015" corresp="#o.j6.a1693.m02.s015">Le lundi 23, la justice leva le scellé chez Mlle de Vertus.</s>
+<s xml:id="m.j6.a1693.m02.s016" corresp="#o.j6.a1693.m02.s016">Il y avait les trois mêmes personnes, et de plus le sergent.</s>
+<s xml:id="m.j6.a1693.m02.s017" corresp="#o.j6.a1693.m02.s017">M. Dodart y était comme exécuteur, et pour témoins M. Fero, M. Rouviers, homme d'affaires des belles-sœurs de Mlle de Vertus, et un ecclésiastique de la part de M. d'Avaugour.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1693.m01">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : janvier 1693 : messe de {la:Requiem} pour la sœur de M. Le Noir ; éclairs du 8 janvier ; prières de quarante heures avant l'élection (fol. 338r–338v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1693.m01">
+<pb n="338r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f723.item"/>
+<head><s xml:id="o.j6.a1693.m01.s001"><lb n="1"/>1693</s></head>
+<head><s xml:id="o.j6.a1693.m01.s002"><lb n="2"/>Janvier</s></head>
+<p><s xml:id="o.j6.a1693.m01.s003"><lb n="3"/>Le Vendredy 2.d <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Noir dit la Messe d'apres Laudes de <foreign xml:lang="la" rend="underline">Requiem</foreign> pour <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> sa Soeur</s>
+<s xml:id="o.j6.a1693.m01.s004">Elle fut conuentuelle</s></p>
+<p><s xml:id="o.j6.a1693.m01.s005"><lb n="4"/>Le Jeudy 8.e Il commenca a éclairer le soir a la nuit, et quoy que le temps fut fort serain et qu'il y eut beaucoup d'étoiles cela dura vne partie de la nuit et aussi frequemment qu'en Esté, et il y en a même qui <del rend="strikethrough">sont</del> disent en auoir veu le Matin, Ce que je n'ay point veu quoy que j'aye esté dehors</s>
+<pb n="338v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f724.item"/><fw type="head" place="top-right">Feurier 1693</fw></p>
+<p><s xml:id="o.j6.a1693.m01.s006"><lb n="1"/>Le Samedy 31.e Apres la Messe de Tierces l'on commença les prieres de 40. heures en la maniere accoutumée.</s>
+<s xml:id="o.j6.a1693.m01.s007">Apres auoir chanté <foreign xml:lang="la" rend="underline">Veni Sancte</foreign>, On fut aux <choice><abbr>S.tes</abbr><expan>Saintes</expan></choice> Reliques qui venoient d'estre exposées, et qui le furent jusqu'a l'heure de la lecture de Complies que l'on les resserra apres auoir fait le salut.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1693.m01">
+<pb n="338r"/>
+<head><s xml:id="m.j6.a1693.m01.s001" corresp="#o.j6.a1693.m01.s001">1693.</s></head>
+<head><s xml:id="m.j6.a1693.m01.s002" corresp="#o.j6.a1693.m01.s002">Janvier.</s></head>
+<p><s xml:id="m.j6.a1693.m01.s003" corresp="#o.j6.a1693.m01.s003">Le vendredi 2, M. Le Noir dit la messe d'après laudes, de Requiem, pour Mademoiselle sa sœur.</s>
+<s xml:id="m.j6.a1693.m01.s004" corresp="#o.j6.a1693.m01.s004">Elle fut conventuelle.</s></p>
+<p><s xml:id="m.j6.a1693.m01.s005" corresp="#o.j6.a1693.m01.s005">Le jeudi 8, il commença à faire des éclairs le soir à la nuit tombante ; et quoique le temps fût fort serein et qu'il y eût beaucoup d'étoiles, cela dura une partie de la nuit, et aussi fréquemment qu'en été ; et il y en a même qui disent en avoir vu le matin, ce que je n'ai point vu, quoique j'aie été dehors.</s>
+<pb n="338v"/></p>
+<p><s xml:id="m.j6.a1693.m01.s006" corresp="#o.j6.a1693.m01.s006">Le samedi 31, après la messe de tierce, on commença les prières de quarante heures en la manière accoutumée.</s>
+<s xml:id="m.j6.a1693.m01.s007" corresp="#o.j6.a1693.m01.s007">Après avoir chanté Veni Sancte, on alla aux saintes reliques, qui venaient d'être exposées, et qui le furent jusqu'à l'heure de la lecture de complies, qu'on les resserra après avoir fait le salut.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

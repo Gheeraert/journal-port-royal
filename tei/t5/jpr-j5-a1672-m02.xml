@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1672.m02">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : février 1672 (fol. 129r–129v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1672.m02">
+<pb n="129r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f259.item"/>
+<fw type="head" place="top-right">1672 Fevrier</fw>
+<fw type="folio" place="top-right">129</fw>
+<head><s xml:id="o.j5.a1672.m02.s001"><lb n="1"/>Fevrier</s></head>
+<p><s xml:id="o.j5.a1672.m02.s002"><lb n="2"/>Le Jeudy 4.e Nous apprismes la mort de Madame la Princesse de Conty arrivée le mesme jour a 3 heures du matin</s></p>
+<p><s xml:id="o.j5.a1672.m02.s003"><lb n="3"/>Le Vendredy 5.e Apres Vespres on chanta pour elle Vespres des Morts &amp; les trois Nocturnes avec les Repons</s></p>
+<p><s xml:id="o.j5.a1672.m02.s004"><lb n="4"/><note place="margin"><supplied reason="reliure">Se</supplied>rvice pour Madame <supplied reason="reliure">la</supplied> Princesse de Conty</note>Le Samedy 6.e Apres Tierces Laudes &amp; la Messe, puis le <foreign xml:lang="la" rend="underline">Libera</foreign></s></p>
+<p><s xml:id="o.j5.a1672.m02.s005"><lb n="5"/>Le Vendredy 19.e Apres Vespres Vespres et un Nocturne avec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour le bout de l'an de la Mere Agnes</s></p>
+<p><s xml:id="o.j5.a1672.m02.s006"><lb n="6"/><note place="margin"><supplied reason="reliure">B</supplied>out de l'an de la Mere <supplied reason="reliure">Ag</supplied>nes.</note>Le Samedy 20.e Apres Tierces Laudes et la Messe qui fut chantée par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson, et en suitte de laquelle il entra avec le Diacre &amp; Soudiacre, &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe en surplis pour venir dans nostre Choeur au lieu de la Sepulture ou il fit les encensemens &amp; aspersions ordinaires pendant le <foreign xml:lang="la" rend="underline">Libera</foreign> que les Soeurs chanterent <del rend="strikethrough">estant demeuré</del> debout dans les chaises d'en haut avec chacun<supplied reason="reliure">e</supplied> des Cierges allumez.</s></p>
+<p><s xml:id="o.j5.a1672.m02.s007"><lb n="7"/>Le Dimanche 21.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson donna les Sacremens a <unclear>S.t</unclear> Martin.</s></p>
+<p><s xml:id="o.j5.a1672.m02.s008"><lb n="8"/>Le mesme jour durant Vespres il arriva un Carosse dans lequel on <del rend="strikethrough">est</del> Nous apportoit les entrailles de <choice><abbr>Mad.</abbr><expan>Madame</expan></choice> la Princesse de Conty pour estre enterrées en ce Monastere que Madame la Duchesse de Longueville vouloit gratifier de ce saint depost, scachant combien il avoit esté honoré de l'amitié &amp; de l'affection de cette Princesse</s>
+<s xml:id="o.j5.a1672.m02.s009">Comme toute la Communauté estoit a l'heure a l'Eglise elles furent receues seulement par sept ou huit Soeurs lesquelles se trouverent a la porte de Closture avec la Croix &amp; l'eau beniste,</s>
+<s xml:id="o.j5.a1672.m02.s010">Et l'Ecclesiastiqu<supplied reason="reliure">e</supplied> qui les accompagnoit estant entré on les porta de cette maniere dans le Chapitre en attendant que Vespres fussent achevées en disant <hi rend="underline"><foreign xml:lang="la" rend="underline">De profundis</foreign></hi> en psalmodie et en suitte l'oraison.</s>
+<pb n="129v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f260.item"/><fw type="head" place="top-right">1672. fevrier</fw></p>
+<p><s xml:id="o.j5.a1672.m02.s011"><lb n="1"/>Vespres estant dittes on les transporta au Cloistre dans l'allée <supplied reason="reliure">des</supplied> Morts ou se devoit faire le Convoy aussy tost que toutes chos<supplied reason="reliure">es</supplied> seroient disposées pour l'enterrement.</s>
+<s xml:id="o.j5.a1672.m02.s012">On mit la quaisse dan<supplied reason="reliure">s</supplied> quoy elles estoient sur des aix posez sur des treteaux avec le gra<supplied reason="reliure">nd</supplied> poisle de velours noir par dessus et quatre chandeliers avec <supplied reason="reliure">des</supplied> Cierges aux quatre coins.</s></p>
+<p><s xml:id="o.j5.a1672.m02.s013"><lb n="2"/>A l'heure de la lecture tout le monde s'assembla au Cloistre ran<supplied reason="reliure">gé comme</supplied> en Choeur des deux costez du Cercueil avec des Cierges a la <supplied reason="reliure">main</supplied></s>
+<s xml:id="o.j5.a1672.m02.s014"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson fit le Convoy en la maniere ordinaire,</s>
+<s xml:id="o.j5.a1672.m02.s015"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Bourgeois et de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe y assisterent, et le cercueil fut <supplied reason="reliure">porté</supplied> par quatre de nos Messieurs couvert du poisle dont quatre <supplied reason="reliure">de nos</supplied> petites filles portoient les quatre bouts, et 4 autres des chandeli<supplied reason="reliure">ers</supplied> avec des Cierges allumez.</s>
+<s xml:id="o.j5.a1672.m02.s016">En suitte du Convoy on fit l'Enterr<supplied reason="reliure">ement</supplied> dans l'Eglise mesme, et les entrailles furent mises au costé d<supplied reason="reliure">e</supplied> la grille a la place ou est la tombe de marbre noir.</s></p>
+<p><s xml:id="o.j5.a1672.m02.s017"><lb n="3"/>Le Lundy 22.e Apres tierces on chanta une grande Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign>, sans repetter les Vigiles qui avoient deja esté chan<supplied reason="reliure">tées</supplied> et la Messe aussy</s></p>
+<p><s xml:id="o.j5.a1672.m02.s018"><lb n="4"/>Le mesme Jour Nostre Mere proposa au Chapitre Ma Soeu<supplied reason="reliure">r</supplied> Anthoinette Couturier pour la profession</s></p>
+<p><s xml:id="o.j5.a1672.m02.s019"><lb n="5"/>Le Vendredy 26.e Elle fut receue et on luy dit au Chapit<supplied reason="reliure">re</supplied> sa reception.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1672.m02">
+<pb n="129r"/>
+<head><s xml:id="m.j5.a1672.m02.s001" corresp="#o.j5.a1672.m02.s001">Février</s></head>
+<p><s xml:id="m.j5.a1672.m02.s002" corresp="#o.j5.a1672.m02.s002">Le jeudi 4, nous apprîmes la mort de Mme la princesse de Conti, survenue le jour même à 3 heures du matin.</s></p>
+<p><s xml:id="m.j5.a1672.m02.s003" corresp="#o.j5.a1672.m02.s003">Le vendredi 5, après Vêpres, on chanta pour elle les Vêpres des morts et les trois nocturnes avec les répons.</s></p>
+<p><s xml:id="m.j5.a1672.m02.s004" corresp="#o.j5.a1672.m02.s004">[Note marginale : Service pour Mme la princesse de Conti.] Le samedi 6, après Tierce, Laudes et la messe, puis le Libera.</s></p>
+<p><s xml:id="m.j5.a1672.m02.s005" corresp="#o.j5.a1672.m02.s005">Le vendredi 19, après Vêpres, les Vêpres et un nocturne avec les répons pour le bout de l'an de la Mère Agnès.</s></p>
+<p><s xml:id="m.j5.a1672.m02.s006" corresp="#o.j5.a1672.m02.s006">[Note marginale : Bout de l'an de la Mère Agnès.] Le samedi 20, après Tierce, Laudes et la messe, chantée par M. de Boisbuisson ; après celle-ci, il entra avec le diacre et le sous-diacre, et M. de Sainte-Marthe en surplis, pour venir dans notre chœur au lieu de la sépulture, où il fit les encensements et aspersions ordinaires pendant le Libera, que les sœurs chantèrent debout dans les stalles hautes, chacune avec un cierge allumé.</s></p>
+<p><s xml:id="m.j5.a1672.m02.s007" corresp="#o.j5.a1672.m02.s007">Le dimanche 21, M. de Boisbuisson donna les sacrements à Saint-Martin [lecture incertaine].</s></p>
+<p><s xml:id="m.j5.a1672.m02.s008" corresp="#o.j5.a1672.m02.s008">Le même jour, pendant Vêpres, arriva un carrosse dans lequel on nous apportait les entrailles de Mme la princesse de Conti pour être enterrées en ce monastère, que Mme la duchesse de Longueville voulait gratifier de ce saint dépôt, sachant combien il avait été honoré de l'amitié et de l'affection de cette princesse.</s>
+<s xml:id="m.j5.a1672.m02.s009" corresp="#o.j5.a1672.m02.s009">Comme toute la communauté était à ce moment à l'église, elles ne furent reçues que par sept ou huit sœurs, qui se trouvèrent à la porte de clôture avec la croix et l'eau bénite.</s>
+<s xml:id="m.j5.a1672.m02.s010" corresp="#o.j5.a1672.m02.s010">L'ecclésiastique qui les accompagnait étant entré, on les porta ainsi dans le chapitre, en attendant la fin de Vêpres, en disant le De profundis en psalmodie, puis l'oraison.</s>
+<pb n="129v"/></p>
+<p><s xml:id="m.j5.a1672.m02.s011" corresp="#o.j5.a1672.m02.s011">Vêpres dites, on les transporta au cloître, dans l'allée des morts, où devait se faire le convoi dès que tout serait disposé pour l'enterrement.</s>
+<s xml:id="m.j5.a1672.m02.s012" corresp="#o.j5.a1672.m02.s012">On mit la caisse qui les contenait sur des ais posés sur des tréteaux, avec le grand poêle de velours noir par-dessus et quatre chandeliers garnis de cierges aux quatre coins.</s></p>
+<p><s xml:id="m.j5.a1672.m02.s013" corresp="#o.j5.a1672.m02.s013">À l'heure de la lecture, tout le monde s'assembla au cloître, rangé comme au chœur des deux côtés du cercueil, des cierges à la main.</s>
+<s xml:id="m.j5.a1672.m02.s014" corresp="#o.j5.a1672.m02.s014">M. de Boisbuisson fit le convoi de la manière ordinaire.</s>
+<s xml:id="m.j5.a1672.m02.s015" corresp="#o.j5.a1672.m02.s015">MM. Bourgeois et de Sainte-Marthe y assistèrent, et le cercueil fut porté par quatre de nos Messieurs, couvert du poêle dont quatre de nos petites filles tenaient les quatre bouts, et quatre autres les chandeliers avec des cierges allumés.</s>
+<s xml:id="m.j5.a1672.m02.s016" corresp="#o.j5.a1672.m02.s016">Après le convoi, on fit l'enterrement dans l'église même, et les entrailles furent placées à côté de la grille, à l'endroit où se trouve la tombe de marbre noir.</s></p>
+<p><s xml:id="m.j5.a1672.m02.s017" corresp="#o.j5.a1672.m02.s017">Le lundi 22, après Tierce, on chanta une grand-messe de Requiem, sans répéter les Vigiles, qui avaient déjà été chantées, ainsi que la messe.</s></p>
+<p><s xml:id="m.j5.a1672.m02.s018" corresp="#o.j5.a1672.m02.s018">Le même jour, notre Mère proposa au chapitre ma sœur Antoinette Couturier pour la profession.</s></p>
+<p><s xml:id="m.j5.a1672.m02.s019" corresp="#o.j5.a1672.m02.s019">Le vendredi 26, elle fut reçue, et on lui annonça sa réception au chapitre.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

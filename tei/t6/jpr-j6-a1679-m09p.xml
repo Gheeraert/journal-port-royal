@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1679.m09p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : septembre 1679, pièces insérées (fol. 56–57) (fol. 56r–57v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1679.m09p">
+<pb n="56r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f119.item"/>
+<fw type="folio" place="top-right">56</fw>
+<p><s xml:id="o.j6.a1679.m09p.s001"><lb n="1"/>A Rome le 23 Septembre.</s></p>
+<p><s xml:id="o.j6.a1679.m09p.s002"><lb n="2"/>Il me fut impossible, Ma Reuerende Mere de me donner l'honneur de vous escrire par le dernier ordinaire comme je l'auois souhaitté, &amp; comme j'y estois obligé pour vous rendre conte de ce que le Pape m'auoit ordonné de vous mander de sa part.</s>
+<s xml:id="o.j6.a1679.m09p.s003">J'eus vne audience fort fauorable de sa Sainteté de la quelle je vous diray seulement icy ce qui vous regarde en particulier, c'est a dire vostre Sainte Maison.</s>
+<s xml:id="o.j6.a1679.m09p.s004">Le Pape me temoigna estre informé de la regularité &amp; de la vertu qui y est en vigueur.</s>
+<s xml:id="o.j6.a1679.m09p.s005">Il me chargea de vous dire qu'il compatissoit a vostre affliction qu'il vous exortoit a beaucoup prier Dieu &amp; auoir recours a luy, comme il faut toujours faire &amp; surtout en de certaines affaires aux quelles on ne voit aucun remede de la part des hommes, &amp; que Dieu se plaisoit quelques fois a faire voir <foreign xml:lang="la" rend="underline">quod est Deus in Israel</foreign>.</s>
+<s xml:id="o.j6.a1679.m09p.s006">Que les leçons de Job que l'Eglise faisoit lire en ce temps estoient vne instruction pour tous les gens de bien qui souffroient.</s>
+<s xml:id="o.j6.a1679.m09p.s007">Il me repeta plusieurs fois de vous asseurer de cela de sa part, &amp; qu'il ne voyoit pas presentement
+<pb n="56v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f120.item"/><lb n="1"/>qu'il y eut rien a faire.</s>
+<s xml:id="o.j6.a1679.m09p.s008">Je luy dis que si on vouloit faire quelque chose de plus contre vous &amp; vous donner vne abbesse de nomination Royalle <del rend="strikethrough">vous auriez recours a sa protection</del> contre vos droits confirmez par le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Siege &amp; par le Roy mesme vous auriez recours a sa protection.</s>
+<s xml:id="o.j6.a1679.m09p.s009">Enfin il me dit de vous mander qu'il auoit donné ordre qu'on examinast vos Constitutions &amp; que je les presentasse aussy tost qu'elles seroient traduittes en Italien.</s>
+<s xml:id="o.j6.a1679.m09p.s010">J'ay cru Ma R<supplied reason="reliure">euerende</supplied> Mere ne deuoir pas differer plus long temps a vous apprendre quels sont les sentimens de <choice><abbr>S. S.te</abbr><expan>Sa Sainteté</expan></choice> sur le sujet de l'estat ou l'on vous a reduittes.</s>
+<s xml:id="o.j6.a1679.m09p.s011">Je souhaitte que vous n'ayez pas besoin de recourir a elle pour en auoir la protection si on poussoit plus loin la persecution qu'on vous fait.</s>
+<s xml:id="o.j6.a1679.m09p.s012">Mais si cela arriuoit vous pouuez conter sur moy comme sur la personne du monde qui est le plus sincerement toute a vous &amp; a vostre Sainte communauté dont je vous demande les prieres.</s>
+<pb n="57r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f121.item"/><fw type="folio" place="top-right">57</fw></p>
+<p><s xml:id="o.j6.a1679.m09p.s013"><lb n="1"/>Nostre Venerable frere Salut &amp; benediction Apostolique.</s>
+<s xml:id="o.j6.a1679.m09p.s014">Ce que vostre <del rend="strikethrough">vous auez mandé</del> fraternité nous a mandé auec estendue touchant la singuliere pieté &amp; l'excellente discipline des Religieuses de Port Royal de l'ordre de Cisteaux ne nous estoit pas inconnu.</s>
+<s xml:id="o.j6.a1679.m09p.s015">C'est pourquoy nous sommes disposez a leur accorder de bon coeur &amp; auec joye tout ce que <del rend="strikethrough">depend</del> nostre amour paternel pourra contribuer a leur auancement &amp; a leur vtilité</s></p>
+<p><s xml:id="o.j6.a1679.m09p.s016"><lb n="2"/>Ceci a esté escrit par le Pape Innocent XI. apparemment a <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'Euesque d'Angers, Je le mets icy afin qu'il ne soit pas perdu ne sçachant ou le placer.</s>
+<pb n="57v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f122.item"/></p>
+<p><s xml:id="o.j6.a1679.m09p.s017"><lb n="1"/><gap reason="illisible"/>e trouuera soulagée de toutes manieres de la consolation d'estre aupres de vous.</s>
+<s xml:id="o.j6.a1679.m09p.s018">Je suis Ma Reuerende mere, vostre tres humble &amp; tres obeissant seruiteur.</s>
+<s xml:id="o.j6.a1679.m09p.s019"><gap reason="illisible"/>ois le 4.me <choice><abbr>nov.bre</abbr><expan>nouembre</expan></choice> 1678.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1679.m09p">
+<pb n="56r"/>
+<p><s xml:id="m.j6.a1679.m09p.s001" corresp="#o.j6.a1679.m09p.s001">À Rome, le 23 septembre.</s></p>
+<p><s xml:id="m.j6.a1679.m09p.s002" corresp="#o.j6.a1679.m09p.s002">Il me fut impossible, ma révérende mère, de me donner l'honneur de vous écrire par le dernier ordinaire, comme je l'avais souhaité et comme j'y étais obligé, pour vous rendre compte de ce que le pape m'avait ordonné de vous mander de sa part.</s>
+<s xml:id="m.j6.a1679.m09p.s003" corresp="#o.j6.a1679.m09p.s003">J'eus une audience fort favorable de Sa Sainteté, de laquelle je vous dirai seulement ici ce qui vous regarde en particulier, c'est-à-dire votre sainte maison.</s>
+<s xml:id="m.j6.a1679.m09p.s004" corresp="#o.j6.a1679.m09p.s004">Le pape me témoigna être informé de la régularité et de la vertu qui y sont en vigueur.</s>
+<s xml:id="m.j6.a1679.m09p.s005" corresp="#o.j6.a1679.m09p.s005">Il me chargea de vous dire qu'il compatissait à votre affliction, qu'il vous exhortait à beaucoup prier Dieu et à avoir recours à lui, comme il faut toujours faire, et surtout en de certaines affaires auxquelles on ne voit aucun remède de la part des hommes, et que Dieu se plaisait quelquefois à faire voir « quod est Deus in Israel » [qu'il y a un Dieu en Israël].</s>
+<s xml:id="m.j6.a1679.m09p.s006" corresp="#o.j6.a1679.m09p.s006">Que les leçons de Job que l'Église faisait lire en ce temps étaient une instruction pour tous les gens de bien qui souffraient.</s>
+<pb n="56v"/><s xml:id="m.j6.a1679.m09p.s007" corresp="#o.j6.a1679.m09p.s007">Il me répéta plusieurs fois de vous assurer de cela de sa part, et qu'il ne voyait pas présentement qu'il y eût rien à faire.</s>
+<s xml:id="m.j6.a1679.m09p.s008" corresp="#o.j6.a1679.m09p.s008">Je lui dis que, si l'on voulait faire quelque chose de plus contre vous et vous donner une abbesse de nomination royale contre vos droits confirmés par le Saint-Siège et par le roi même, vous auriez recours à sa protection.</s>
+<s xml:id="m.j6.a1679.m09p.s009" corresp="#o.j6.a1679.m09p.s009">Enfin il me dit de vous mander qu'il avait donné ordre qu'on examinât vos constitutions, et que je les présentasse aussitôt qu'elles seraient traduites en italien.</s>
+<s xml:id="m.j6.a1679.m09p.s010" corresp="#o.j6.a1679.m09p.s010">J'ai cru, ma révérende mère, ne devoir pas différer plus longtemps à vous apprendre quels sont les sentiments de Sa Sainteté sur l'état où l'on vous a réduites.</s>
+<s xml:id="m.j6.a1679.m09p.s011" corresp="#o.j6.a1679.m09p.s011">Je souhaite que vous n'ayez pas besoin de recourir à elle pour en obtenir la protection, si l'on poussait plus loin la persécution qu'on vous fait.</s>
+<s xml:id="m.j6.a1679.m09p.s012" corresp="#o.j6.a1679.m09p.s012">Mais, si cela arrivait, vous pouvez compter sur moi comme sur la personne du monde qui est le plus sincèrement toute à vous et à votre sainte communauté, dont je vous demande les prières.</s>
+<pb n="57r"/></p>
+<p><s xml:id="m.j6.a1679.m09p.s013" corresp="#o.j6.a1679.m09p.s013">Notre vénérable frère, salut et bénédiction apostolique.</s>
+<s xml:id="m.j6.a1679.m09p.s014" corresp="#o.j6.a1679.m09p.s014">Ce que Votre Fraternité nous a mandé avec étendue touchant la singulière piété et l'excellente discipline des religieuses de Port-Royal, de l'ordre de Cîteaux, ne nous était pas inconnu.</s>
+<s xml:id="m.j6.a1679.m09p.s015" corresp="#o.j6.a1679.m09p.s015">C'est pourquoi nous sommes disposé à leur accorder de bon cœur et avec joie tout ce que notre amour paternel pourra contribuer à leur avancement et à leur utilité.</s></p>
+<p><s xml:id="m.j6.a1679.m09p.s016" corresp="#o.j6.a1679.m09p.s016">Ceci a été écrit par le pape Innocent XI, apparemment à M. l'évêque d'Angers ; je le mets ici afin qu'il ne soit pas perdu, ne sachant où le placer.</s>
+<pb n="57v"/></p>
+<p><s xml:id="m.j6.a1679.m09p.s017" corresp="#o.j6.a1679.m09p.s017">[…] se trouvera soulagée de toutes manières de la consolation d'être auprès de vous.</s>
+<s xml:id="m.j6.a1679.m09p.s018" corresp="#o.j6.a1679.m09p.s018">Je suis, ma révérende mère, votre très humble et très obéissant serviteur.</s>
+<s xml:id="m.j6.a1679.m09p.s019" corresp="#o.j6.a1679.m09p.s019">[…]ois, le 4 novembre 1678.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1683.m05">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mai 1683 : processions pour le beau temps ; le curé de Magny fait signifier sa réponse (fol. 197v–197v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1683.m05">
+<pb n="197v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f438.item"/>
+<fw type="head" place="top-right">May</fw>
+<fw type="head" place="top-right">1683.</fw>
+<p><s xml:id="o.j6.a1683.m05.s001"><lb n="1"/>Le Dimanche 9.e de May troisieme d'apres Pasques <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert amena icy sa Procession qui n'auoit pû venir plustost parce que le Lundy de Pasques qu'il a accoutumé de le faire &amp; tous les Dimanches suiuans il ne l'auoit pû a cause de la pluye</s>
+<s xml:id="o.j6.a1683.m05.s002">Il estoit pres de trois heures et dem<supplied reason="reliure">ie</supplied></s>
+<s xml:id="o.j6.a1683.m05.s003">Ils chantoient en arriuant le <choice><abbr>℟.</abbr><expan>Repons</expan></choice> <foreign xml:lang="la" rend="underline">Faelix namque es</foreign>,</s>
+<s xml:id="o.j6.a1683.m05.s004">Et en suitte <foreign xml:lang="la" rend="underline">Vnus panis</foreign> tout du long, l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> <foreign xml:lang="la" rend="underline">O Sacrum conuiuium</foreign>, &amp; en s'en retournant les Litanies des Saints.</s></p>
+<p><s xml:id="o.j6.a1683.m05.s005"><lb n="2"/>Le Mardy 11.e Apres la Conference On fit vne procession chantant les litanies des <choice><abbr>S.ts</abbr><expan>Saints</expan></choice> pour demander le beau temps dont on auoit vn extreme besoin, les pluyes deuenant contin<supplied reason="reliure">uelles</supplied> en sorte que l'on craignoit beaucoup pour les bleds</s>
+<s xml:id="o.j6.a1683.m05.s006">&amp; les seigles les plus forts estoient deja versez</s></p>
+<p><s xml:id="o.j6.a1683.m05.s007"><lb n="3"/>Le Vendredy 14 &amp; le Samedy 15.e On fit encore vne procession chaque jour pour le mesme sujet chantant les mesmes Litanies</s>
+<s xml:id="o.j6.a1683.m05.s008">La derniere se fit au Jardin.</s></p>
+<p><s xml:id="o.j6.a1683.m05.s009"><lb n="4"/>Celle de Montigny n'est point venue aux Rogations.</s></p>
+<p><s xml:id="o.j6.a1683.m05.s010"><lb n="5"/>Le Mecredy 26.e Entre onze heures &amp; <del rend="strikethrough">demie</del> <add place="above">midy</add> le Curé de Magny enuoya icy vn Sergent signifier la Reponse qu'il auoit obtenue de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'Archeuesque a sa Requeste</s></p>
+<p><s xml:id="o.j6.a1683.m05.s011"><lb n="6"/>Le Dimanche 30.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson chanta la Messe <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Lhermite estant allé faire vn voyage a Paris</s>
+<s xml:id="o.j6.a1683.m05.s012">On n'y fit point de prosne</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1683.m05">
+<pb n="197v"/>
+<p><s xml:id="m.j6.a1683.m05.s001" corresp="#o.j6.a1683.m05.s001">Le dimanche 9 mai, troisième après Pâques, M. le curé de Saint-Lambert amena ici sa procession, qui n'avait pu venir plus tôt : le lundi de Pâques, où il a coutume de la faire, et tous les dimanches suivants, il ne l'avait pu à cause de la pluie.</s>
+<s xml:id="m.j6.a1683.m05.s002" corresp="#o.j6.a1683.m05.s002">Il était près de trois heures et demie.</s>
+<s xml:id="m.j6.a1683.m05.s003" corresp="#o.j6.a1683.m05.s003">Ils chantaient en arrivant le répons Felix namque es.</s>
+<s xml:id="m.j6.a1683.m05.s004" corresp="#o.j6.a1683.m05.s004">Et ensuite Unus panis tout du long, l'antienne O sacrum convivium, et en s'en retournant les litanies des saints.</s></p>
+<p><s xml:id="m.j6.a1683.m05.s005" corresp="#o.j6.a1683.m05.s005">Le mardi 11, après la conférence, on fit une procession en chantant les litanies des saints pour demander le beau temps, dont on avait un extrême besoin, les pluies devenant continuelles, en sorte qu'on craignait beaucoup pour les blés.</s>
+<s xml:id="m.j6.a1683.m05.s006" corresp="#o.j6.a1683.m05.s006">Et les seigles les plus forts étaient déjà versés.</s></p>
+<p><s xml:id="m.j6.a1683.m05.s007" corresp="#o.j6.a1683.m05.s007">Le vendredi 14 et le samedi 15, on fit encore une procession chaque jour pour le même sujet, en chantant les mêmes litanies.</s>
+<s xml:id="m.j6.a1683.m05.s008" corresp="#o.j6.a1683.m05.s008">La dernière se fit au jardin.</s></p>
+<p><s xml:id="m.j6.a1683.m05.s009" corresp="#o.j6.a1683.m05.s009">Celle de Montigny n'est point venue aux Rogations.</s></p>
+<p><s xml:id="m.j6.a1683.m05.s010" corresp="#o.j6.a1683.m05.s010">Le mercredi 26, entre onze heures et midi, le curé de Magny envoya ici un sergent signifier la réponse qu'il avait obtenue de M. l'Archevêque à sa requête.</s></p>
+<p><s xml:id="m.j6.a1683.m05.s011" corresp="#o.j6.a1683.m05.s011">Le dimanche 30, M. Sanson chanta la messe, M. Lhermite étant allé faire un voyage à Paris.</s>
+<s xml:id="m.j6.a1683.m05.s012" corresp="#o.j6.a1683.m05.s012">On n'y fit point de prône.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

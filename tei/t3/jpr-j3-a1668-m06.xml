@@ -1,0 +1,653 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j3.a1668.m06">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. III : juin 1668 (fol. 273v–282v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17776</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b525094090</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j3.a1668.m06">
+<pb n="273v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f554.item"/>
+<head><s xml:id="o.j3.a1668.m06.s001"><lb n="1"/>43. Acte Du 11 Juin 1668.</s></head>
+<head><s xml:id="o.j3.a1668.m06.s002"><lb n="2"/>A Ma <choice><abbr>Sr</abbr><expan>Sœur</expan></choice> Marie de <choice><abbr>Ste</abbr><expan>Sainte</expan></choice> Dorotée Perdreau.</s></head>
+<p><s xml:id="o.j3.a1668.m06.s003"><lb n="3"/>Nous soussignées Abbesse, Prieures et
+<lb n="4"/>Religieuses de l'Abbaye et Monasteres de <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice>
+<lb n="5"/>du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement, y aiant plusieurs années que
+<lb n="6"/>nous souffrons la plus rigoureuse conduite dont
+<lb n="7"/>dont on puisse user envers des personnes consacrées
+<lb n="8"/>a Dieu que l'on a entrepris de detruire par violence
+<lb n="9"/>et voie de fait sans aucune forme de justice
+<lb n="10"/>et l'etroite captivité où nous sommes reduites
+<lb n="11"/>depuis trois ans au vû et au sçu de toute la
+<lb n="12"/>France qui est comme le sceau qu'on a voulu
+<lb n="13"/>mettre à nôtre opression, nous otant tout
+<lb n="14"/>moien de faire nos plaintes, de justifier nôtre
+<lb n="15"/>innocence et de defendre nos droits devant les
+<lb n="16"/>tribunaux qui sont etablis pour rendre la
+<lb n="17"/>justice aux personnes qui n'ont qu'elle pour leur
+<lb n="18"/>apui en sorte qu'on nous a toujours refusé, et qu'on
+<lb n="19"/>nous refuse encore de nous faire raison sur toutes
+<lb n="20"/>nos protestations et apellations, bien qu'en
+<lb n="21"/>toutes et chacune occasion nous n'ayons point
+<lb n="22"/>manqué de les interjetter tant pardevant
+<lb n="23"/><choice><abbr>Mgr</abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> que pardevant ceux qu'il avoit
+<lb n="24"/>établis ou envoiez ici pour y faire quelques
+<lb n="25"/>nouvelles procedures contre nous ce qui s'est
+<fw type="catch" place="bottom">etend</fw><pb n="274r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f555.item"/><fw type="folio" place="top-right">274.</fw><lb n="1"/>étendue jusque là que le Sieur du Saugey prêtre
+<lb n="2"/>qui demeuroit ici de la part dudit <choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> Archeveque
+<lb n="3"/>ne voulut jamais quelque instance que nous lui
+<lb n="4"/>en fissions faire rendre une Lettre charitable
+<lb n="5"/>que nous avions cru etre obligées d'ecrire à Notre <choice><abbr>Sr</abbr><expan>Sœur</expan></choice>
+<lb n="6"/>Marie de Sainte Dorothée Perdreau sur la fin
+<lb n="7"/>de l'année 1665, lorsque nous eumes apris
+<lb n="8"/>l'Election illegitime et contraire aux Canons
+<lb n="9"/>qui avoit été faite de sa personne en la Charge
+<lb n="10"/>d'Abbesse par un petit nombre de nos Sœurs
+<lb n="11"/>sans la participation, ni consentement de
+<lb n="12"/>toute notre Communauté, de laquelle susdite
+<lb n="13"/>Election elle n'a pas laissé de se prevaloir depuis
+<lb n="14"/>ce tems et d'exercer la fonction de ladite charge
+<lb n="15"/>en recevant même plusieurs filles à la Vêture et
+<lb n="16"/>Profession nonobstant l'acte d'opposition que
+<lb n="17"/>nous dressames entre nous contre cette pretendue
+<lb n="18"/>Election et veritable usurpation de ladite Sœur
+<lb n="19"/>Marie de <choice><abbr>S.</abbr><expan>Sainte</expan></choice> Dorotée et contre tout ce qu'elle
+<lb n="20"/>feroit et entreprendroit en vertu de cette autorité
+<lb n="21"/>qui ne lui appartenoit pas:</s>
+<s xml:id="o.j3.a1668.m06.s004">lequeldit acte signé
+<lb n="22"/>de tous nos seings en datte du 18 Decembre de
+<lb n="23"/>l'année 1665 fut rendu de nôtre part a <choice><abbr>Mgr</abbr><expan>Monseigneur</expan></choice>
+<lb n="24"/><choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> le 20 du meme mois audit an par l'un
+<lb n="25"/>des Gardes de la Garnison qui etoit ici pour lors
+<lb n="26"/>ainsi qu'il aparoit par l'Arrêt du Conseil que <choice><abbr>led.</abbr><expan>ledit</expan></choice>
+<lb n="27"/><choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice> obtint quelque tems aprés datté du
+<lb n="28"/><choice><abbr>10e</abbr><expan>dixième</expan></choice> fevrier de l'année suivante 1666 et qui
+<fw type="catch" place="bottom">nous</fw><pb n="274v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f556.item"/><lb n="1"/>nous fut signifié le 23 dudit mois audit an dans
+<lb n="2"/>lequel Arrêt il est fait mention du susdit Acte.</s>
+<s xml:id="o.j3.a1668.m06.s005">La
+<lb n="3"/>providence divine qui regle tout ce qui arrive dans
+<lb n="4"/>le monde et qui prend un soin particulier des
+<lb n="5"/>personnes affligées et abandonnées a permis que
+<lb n="6"/>malgré tous les soins que l'on prend de nous
+<lb n="7"/>oter toute sorte de communication et tout
+<lb n="8"/>moyen d'avoir connoissance de ce qui se passe
+<lb n="9"/>dans nos affaires, il soit arrivé une rencontre
+<lb n="10"/>qui nous ait donné occasion d'aprendre et de
+<lb n="11"/>nous oposer a un nouveau dessein formé
+<lb n="12"/>pour achever de detruire le bien spirituel
+<lb n="13"/>et temporel de la Maison, savoir la nomi<lb n="14" break="no"/>nation qu'on dit avoir été faite de ladite Sœur
+<lb n="15"/>Marie Dorotée au prejudice du droit d'Election
+<lb n="16"/>dont nous jouissons en la Charge d'Abbesse
+<lb n="17"/>Titulaire et perpetuelle de notre Abbaye.</s>
+<s xml:id="o.j3.a1668.m06.s006"><lb n="18"/>Ca été à l'occasion d'une de nos Sœurs nommée
+<lb n="19"/><choice><abbr>S.</abbr><expan>Sœur</expan></choice> Marie de <choice><abbr>Ste</abbr><expan>Sainte</expan></choice> Therese Colart que nous
+<lb n="20"/>avons apris cette nouvelle.</s>
+<s xml:id="o.j3.a1668.m06.s007">Car ladite Sœur
+<lb n="21"/>s'étant desunie de notre Communauté et
+<lb n="22"/>ayant desiré de retourner a Paris où elle est de
+<lb n="23"/>present, le pere de ladite Sœur qui eut pour ce
+<lb n="24"/>sujet permission de la voir seul, quoique <choice><abbr>Mgr</abbr><expan>Monseigneur</expan></choice>
+<lb n="25"/><choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> refuse cette permission a tous les <choice><abbr>aut.</abbr><expan>autres</expan></choice>
+<lb n="26"/>parens, et qu'il donne ses ordres aux Gardes
+<lb n="27"/>pour l'empêcher, lui dit ce qui se passoit touchant
+<lb n="28"/>cette nouvelle Nomination et elle l'aiant depuis
+<fw type="catch" place="bottom">redit</fw><pb n="275r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f557.item"/><fw type="folio" place="top-right">275.</fw><lb n="1"/>redit à quelqu'une de nous, Notre Mere Abbesse
+<lb n="2"/>accompagnée de la Mere Agnés en prirent sujet
+<lb n="3"/>de parler de cette affaire a <choice><abbr>Mr</abbr><expan>Monsieur</expan></choice> de la Brunetiere
+<lb n="4"/><choice><abbr>G. Vic.</abbr><expan>Grand Vicaire</expan></choice> de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> qui vint peu aprés ici
+<lb n="5"/>apportant une obedience pour faire retourner
+<lb n="6"/>ladite <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Marie Therese en nôtre Monastere
+<lb n="7"/>de Paris où il la devoit conduire, de quoi nous
+<lb n="8"/>ne crumes point devoir faire aucune difficulté,
+<lb n="9"/>puisqu'aussibien ladite Sœur n'étoit avec nous
+<lb n="10"/>que de corps il y avoit long tems aiant même
+<lb n="11"/>deja eu une obedience pour s'en aller il y a trois
+<lb n="12"/>ans qu'elle ne voulut pas accepter pour lors.</s>
+<s xml:id="o.j3.a1668.m06.s008"><choice><abbr>Nosd.</abbr><expan>Nosdites</expan></choice>
+<lb n="13"/>Meres representerent donc à <choice><abbr>Mr</abbr><expan>Monsieur</expan></choice> de la Brunetiere
+<lb n="14"/>une partie des raisons que nous avons de nous
+<lb n="15"/>opposer à cette entreprise si prejudiciable au bien
+<lb n="16"/>spirituel de nôtre Monastere, tout le monde
+<lb n="17"/>étant assez informé du renversement que cause
+<lb n="18"/>souvent dans les Communautez le gouverne<lb n="19" break="no"/>ment de ces Abbesses, que l'ambition seule
+<lb n="20"/>pour l'ordinaire éleve dans ces charges, et qui
+<lb n="21"/>n'y recherchant que l'honneur et leur utilité
+<lb n="22"/>particuliere n'ont aucune des conditions de
+<lb n="23"/>cette charité desinteressée qui devroit les rendre
+<lb n="24"/>les Meres des filles que Dieu leur a soumises
+<lb n="25"/>et les faire renoncer à tous leurs propres interêts,
+<lb n="26"/>pour ne veiller qu'à ceux des ames dont elles
+<lb n="27"/>doivent rendre compte à Dieu.</s>
+<s xml:id="o.j3.a1668.m06.s009">Elles declarerent
+<lb n="28"/>au susdit <choice><abbr>G. V.</abbr><expan>Grand Vicaire</expan></choice> que nous avions dés il y a
+<fw type="catch" place="bottom">long</fw><pb n="275v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f558.item"/><lb n="1"/>longtems fait nos protestations contre de sem<lb n="2" break="no"/>blables changemens de la discipline et des droits
+<lb n="3"/>de nôtre Monastere ainsi qu'il en apparoit
+<lb n="4"/>en public par l'acte que nous en dressames
+<lb n="5"/>le <choice><abbr>11e</abbr><expan>onzième</expan></choice> d'Août de l'année 1664 qui fut imprimé
+<lb n="6"/>au mois de Septembre ensuivant.</s>
+<s xml:id="o.j3.a1668.m06.s010">Et elles
+<lb n="7"/>ajouterent que nous persistions encore à present
+<lb n="8"/>dans les memes protestations, à quoi il ne fit
+<lb n="9"/>autre reponse que celle avec laquelle il y a long
+<lb n="10"/>tems qu'on se joue de nôtre misere, disant qu'il
+<lb n="11"/>nous est permis de defendre nos droits comme
+<lb n="12"/>nous jugerons bon être, qu'on ne nous en empeche
+<lb n="13"/>pas, en meme tems qu'à la face de toute la terre,
+<lb n="14"/>on entretient ici une garnison depuis trois ans
+<lb n="15"/>pour nous garder jour et nuit avec une
+<lb n="16"/>vigilance continuelle, de peur que nous ne
+<lb n="17"/>recevions aucun avis, ou que nous puissions
+<lb n="18"/>demander aucun conseil à qui que ce soit, de
+<lb n="19"/>vive voix ou par écrit, tant pour les affaires
+<lb n="20"/>de nôtre Maison que pour les besoins de
+<lb n="21"/>nôtre conscience.</s>
+<s xml:id="o.j3.a1668.m06.s011">Mais quoique cette occasion
+<lb n="22"/>nous fut arrivée heureusement pour pouvoir
+<lb n="23"/>renouveler nos premieres oppositions; neanmoins
+<lb n="24"/>comme il est vrai semblable que le susdit
+<lb n="25"/><choice><abbr>S. G. V.</abbr><expan>Sieur Grand Vicaire</expan></choice> ne nous fera pas la justice d'en
+<lb n="26"/>temoigner à ceux qui le devroient savoir;
+<lb n="27"/>ainsi qu'il nous le fit bien entendre, nous
+<lb n="28"/>avons cru ne devoir pas negliger une <choice><abbr>aut.</abbr><expan>autre</expan></choice> voie
+<fw type="catch" place="bottom">que D.</fw><pb n="276r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f559.item"/><fw type="folio" place="top-right">276.</fw><lb n="1"/>que Dieu nous ouvre de faire tomber entre les mains
+<lb n="2"/>de la susdite Sœur Marie Dorothée et de celles
+<lb n="3"/>qui lui adherent le present acte que nous
+<lb n="4"/>avons dressé à cet effet et que nous lui envoions
+<lb n="5"/>parmi les hardes et les meubles qu'elle nous
+<lb n="6"/>demande pour ladite Sœur Marie Therese.</s></p>
+<p><s xml:id="o.j3.a1668.m06.s012"><lb n="7"/>C'est donc nommement à vous même, ma
+<lb n="8"/>chere Sœur que nous nous adressons pour vous
+<lb n="9"/>temoigner d'abord la compassion que nous
+<lb n="10"/>avons de l'etrange jugement que Dieu exerce
+<lb n="11"/>sur vous.</s>
+<s xml:id="o.j3.a1668.m06.s013">La Sagesse s'étoit batie une Maison
+<lb n="12"/>elle l'avoit affermie sur des colonnes, qui par
+<lb n="13"/>la force de leur zele et l'exemple de leur vertu
+<lb n="14"/>que Dieu a deja couronné, etoient capables
+<lb n="15"/>de soutenir la pieté et la regularité dans ce
+<lb n="16"/>Monastere beaucoup plus long tems que leur
+<lb n="17"/>vie.</s>
+<s xml:id="o.j3.a1668.m06.s014">Un grand nombre d'ames avoient été
+<lb n="18"/>invitées de tous cotés a venir recevoir gratuite<lb n="19" break="no"/>ment la grace qu'on y offroit a toutes sans rien
+<lb n="20"/>exiger d'elles qu'une bonne volonté.</s>
+<s xml:id="o.j3.a1668.m06.s015">Mais <choice><abbr>cōme</abbr><expan>comme</expan></choice>
+<lb n="21"/>toutes choses ont leur tems, aprés que ce tems
+<lb n="22"/>d'edifier a été accompli et que la Maison a
+<lb n="23"/>été remplie, le tems de detruire est venu et
+<lb n="24"/>il ne s'est trouvé que trop de gens qui ont
+<lb n="25"/>mis la main à cet ouvrage, il leur manquoit
+<lb n="26"/>neanmoins un instrument dont ils ne se
+<lb n="27"/>pouvoient passer, et il la falu chercher; le
+<lb n="28"/>monde est rempli de ces vases de colere preparés
+<fw type="catch" place="bottom">à</fw><pb n="276v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f560.item"/><lb n="1"/>a toute sorte de mal, et neanmoins parmi ce
+<lb n="2"/>grand nombre où il y avoit tant à choisir, vous
+<lb n="3"/>avez eu le malheur que ce sort soit tombé sur
+<lb n="4"/>vous.</s>
+<s xml:id="o.j3.a1668.m06.s016">Il faloit bien que Dieu fut fort en colere
+<lb n="5"/>quand il a fait un tel choix, et s'il restoit
+<lb n="6"/>quelque chose de sa crainte dans votre cœur,
+<lb n="7"/>vous auriez du ouvrir les yeux a ce moment et
+<lb n="8"/>penser au moins quoique tard d'échaper de ce
+<lb n="9"/>dernier peril par une sage fuite en renonçant
+<lb n="10"/>volontairement et a la charge où vous étiez
+<lb n="11"/>mal entrée et à la nouvelle nomination qui
+<lb n="12"/>va perpetuer votre crime en rendant perpetuelle
+<lb n="13"/>l'usurpation d'une dignité qui ne vous sauroit
+<lb n="14"/>appartenir legitimement en la maniere que
+<lb n="15"/>vous y êtes élevée.</s>
+<s xml:id="o.j3.a1668.m06.s017">Ne vous imaginez pas que ce
+<lb n="16"/>soit le ressentiment de nôtre opression et de
+<lb n="17"/>la ruine temporelle d'une maison qui nous
+<lb n="18"/>appartient qui nous fasse parler de la sorte.</s>
+<s xml:id="o.j3.a1668.m06.s018"><lb n="19"/>La Maison dont nous deplorons la ruine est
+<lb n="20"/>un temple spirituel bâti de pierres vivantes
+<lb n="21"/>qui devoit s'élever de jour en jour, par une
+<lb n="22"/>succession de personnes qui y auroient servi
+<lb n="23"/>Dieu dans la sainteté et la justice pendant
+<lb n="24"/>la suite de plusieurs âges.</s>
+<s xml:id="o.j3.a1668.m06.s019">Vous etiez deja
+<lb n="25"/>placée et celles qui vous adherent dans cet
+<lb n="26"/>edifice saint, mais n'étant pas demeurées
+<lb n="27"/>fermes dans la verité, vous etes tombée de
+<lb n="28"/>votre lieu et avez fait par là une brêche à
+<fw type="catch" place="bottom">nôtre</fw><pb n="277r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f561.item"/><fw type="folio" place="top-right">277.</fw><lb n="1"/>a notre union pour donner une libre entrée
+<lb n="2"/>à ceux qui ne respiroient depuis trente ans
+<lb n="3"/>que de demolir jusqu'aux fondemens une place
+<lb n="4"/>dans laquelle ils n'avoient pu venir à bout
+<lb n="5"/>de commander.</s>
+<s xml:id="o.j3.a1668.m06.s020">C'est vous à present qui les y
+<lb n="6"/>introduisez et il s'en faudra peu que vous ne
+<lb n="7"/>vous rendiez digne par votre nouvelle qualité
+<lb n="8"/>de participer à celle que le <choice><abbr>St</abbr><expan>Saint</expan></choice> Esprit donne à
+<lb n="9"/>l'un d'entre les Apôtres qu'il apele le Chef de
+<lb n="10"/>ceux qui prirent Jesus, puisqu'il est ordinaire
+<lb n="11"/>dans l'Ecriture d'égaler la persecution que l'on
+<lb n="12"/>fait a ses membres à celle que l'on lui a
+<lb n="13"/>faite à lui même et d'en parler en commun
+<lb n="14"/>comme ne faisant qu'un même corps.</s>
+<s xml:id="o.j3.a1668.m06.s021">Vous
+<lb n="15"/>voyez bien par cette idée que nous avons de
+<lb n="16"/>votre élevation que nous sommes fort eloignées
+<lb n="17"/>de vous l'envier et que nôtre condition nous
+<lb n="18"/>paroit aussi heureuse que la votre est digne de
+<lb n="19"/>larmes.</s>
+<s xml:id="o.j3.a1668.m06.s022">Nous pouvons vous assurer, nôtre
+<lb n="20"/>tres chere Sœur, que nous en repandons devant
+<lb n="21"/>Dieu sur vous et sur nos cheres Sœurs qui
+<lb n="22"/>perissent avec vous si elles consentent à votre
+<lb n="23"/>intrusion.</s>
+<s xml:id="o.j3.a1668.m06.s023">Pour etre du troupeau de Jesus <choice><abbr>C.</abbr><expan>Christ</expan></choice>
+<lb n="24"/>il faut avoir egalement les deux qualitez qu'il
+<lb n="25"/>attribue a ses brebis dont l'une est de connoître
+<lb n="26"/>la voix de leur Pasteur et de la suivre et l'<choice><abbr>aut.</abbr><expan>autre</expan></choice>
+<lb n="27"/>de ne connoitre point l'etranger et de s'enfuir
+<lb n="28"/>de lui.</s>
+<s xml:id="o.j3.a1668.m06.s024">Et elles ne sauroient se meprendre
+<fw type="catch" place="bottom">en</fw><pb n="277v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f562.item"/><lb n="1"/>en cette occasion si elles veulent suivre la lumiere
+<lb n="2"/>que donne l'Evangile pour les discerner, puisqu'il
+<lb n="3"/>declare nettement, que quiconque n'entre pas
+<lb n="4"/>par la porte de la Bergerie, mais y monte par
+<lb n="5"/>quelqu'autre endroit, est assurement un voleur.</s>
+<s xml:id="o.j3.a1668.m06.s025"><lb n="6"/>C'en est assez pour faire peur à des brebis de <choice><abbr>J. C.</abbr><expan>Jesus Christ</expan></choice>
+<lb n="7"/>c'est a dire à des ames simples et droites qui
+<lb n="8"/>cherchent Dieu sincerement et qui aumoins
+<lb n="9"/>s'apercevront à cette heure que vous n'entrez
+<lb n="10"/>pas par la porte, mais que vous ne montez
+<lb n="11"/>si haut que pour chercher a voler l'autorité
+<lb n="12"/>que Dieu ne vous a point donnée dans sa maison
+<lb n="13"/>et sur son troupeau.</s>
+<s xml:id="o.j3.a1668.m06.s026">Nous prions avec toute
+<lb n="14"/>l'ardeur dont nous sommes capables celui qui est
+<lb n="15"/>apelé le grand Pasteur, et qui se nomme lui
+<lb n="16"/>meme le bon Pasteur, que selon la grandeur
+<lb n="17"/>de sa puissance et l'étendue de sa bonté il
+<lb n="18"/>rassemble ses brebis et les visite par sa grace
+<lb n="19"/>pour les delivrer d'un si grand peril, pour
+<lb n="20"/>guerir toutes leurs langueurs et pour les tenir
+<lb n="21"/>en sureté sous sa divine protection, afin que
+<lb n="22"/>selon sa promesse pas une d'elles ne lui soit
+<lb n="23"/>ravie et ne perisse, mais que nous ayons
+<lb n="24"/>quelque jour la joie de nous voir toutes reunies
+<lb n="25"/>dans le sein si large de sa charité qui enferme
+<lb n="26"/>les forts et les foibles, les innocens et les penitens
+<lb n="27"/>et egale souvent par l'humilité ceux qui sont
+<lb n="28"/>venus les derniers, à ceux qui avoient travaillé
+<fw type="catch" place="bottom">plus</fw><pb n="278r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f563.item"/><fw type="folio" place="top-right">278.</fw><lb n="1"/>plus qu'eux et porté le poids d'une longue affliction.</s>
+<s xml:id="o.j3.a1668.m06.s027"><lb n="2"/>Ce sont là nos souhaits, nôtre tres chere Sœur,
+<lb n="3"/>et les vœux les plus ordinaires de notre cœur dans
+<lb n="4"/>nos prieres.</s>
+<s xml:id="o.j3.a1668.m06.s028">Mais comme il semble que vous
+<lb n="5"/>vous oposez en toutes les manieres possibles à
+<lb n="6"/>un si heureux effet, continuant plus que jamais
+<lb n="7"/>à dechirer la robe de <choice><abbr>J. C.</abbr><expan>Jesus Christ</expan></choice> par le Schisme que
+<lb n="8"/>vous faites dans notre Communauté, en <choice><abbr>usurpāt</abbr><expan>usurpant</expan></choice>
+<lb n="9"/>une autorité laquelle ni par le droit d'Election,
+<lb n="10"/>ni par le titre de nomination, ne vous sauroit
+<lb n="11"/>apartenir, ni à qui que ce soit tant que notre
+<lb n="12"/>Mere Abbesse ni la Mere Agnés ne se
+<lb n="13"/>seront pas volontairement demises de la posses<lb n="14" break="no"/>sion de cette charge où elles ont été établies
+<lb n="15"/>par l'Eglise selon toutes les formes.</s>
+<s xml:id="o.j3.a1668.m06.s029">Nous sommes
+<lb n="16"/>aussi obligées de notre coté de nous opposer
+<lb n="17"/>de tout nôtre pouvoir a la ruine totale d'une
+<lb n="18"/>Maison de Dieu, dont cette nomination va
+<lb n="19"/>sapper les fondemens en ce qui regarde princi<lb n="20" break="no"/>palement le bien spirituel, qui est sans compa<lb n="21" break="no"/>raison ce qui nous touche davantage.</s>
+<s xml:id="o.j3.a1668.m06.s030">A raison
+<lb n="22"/>de quoi nous vous declarons a vous, Notre tres
+<lb n="23"/>chere Sœur et a toutes nos Sœurs qui sont avec
+<lb n="24"/>vous que nous n'avons point desisté et ne desistons
+<lb n="25"/>point encore de faire toutes nos protestations
+<lb n="26"/>et oppositions tant a l'encontre de <add place="above">tout</add> ce que
+<lb n="27"/><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> a fait et continue de faire dans
+<lb n="28"/>notre Monastere depuis 4 ans contre tout droit
+<fw type="catch" place="bottom">et</fw><pb n="278v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f564.item"/><lb n="1"/>et justice qu'à l'encontre de toutes les entreprises
+<lb n="2"/>non moins injustes du <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Chamillard et <choice><abbr>aut.</abbr><expan>autres</expan></choice>
+<lb n="3"/>ci devant designez dans nos Actes precedens.</s>
+<s xml:id="o.j3.a1668.m06.s031">Et
+<lb n="4"/>nommement nous nous opposons et apelons de
+<lb n="5"/>nouveau en adherant à nos premieres apellations
+<lb n="6"/>de l'usurpation que vous, Sœur Marie de <choice><abbr>Ste</abbr><expan>Sainte</expan></choice>
+<lb n="7"/>Dorotée avez faite et en laquelle vous pretendez
+<lb n="8"/>vous maintenir, de la qualité d'Abbesse de
+<lb n="9"/>notre dit Monastere soit sous le titre d'Election
+<lb n="10"/>nomination ou autrement, comme aussi
+<lb n="11"/>de toutes Elections, admissions, professions,
+<lb n="12"/>cessions, pactions, accords ou autres choses
+<lb n="13"/>quelconques derogeant en quelque maniere <choice><abbr>q̄</abbr><expan>que</expan></choice>
+<lb n="14"/>ce soit a nos droits qui auroient été faits ou
+<lb n="15"/>pourroient être faits à l'avenir par vous et par
+<lb n="16"/>nos Sœurs vos adherentes.</s>
+<s xml:id="o.j3.a1668.m06.s032">Et pour poursuivre
+<lb n="17"/><choice><abbr>notred.</abbr><expan>notredit</expan></choice> apel tant comme d'abus au <choice><abbr>Parlemt</abbr><expan>Parlement</expan></choice>
+<lb n="18"/>que partout ailleurs où il apartiendra, nous
+<lb n="19"/>avons choisi M. N. que par nous toutes ensem<lb n="20" break="no"/>ble aussi bien que par nosdites Sœurs Marie
+<lb n="21"/>Dorotée, Flavie et autres, avant qu'elles fussent
+<lb n="22"/>divisées d'avec nous, nous avons fait et constitué
+<lb n="23"/>notre Procureur general et special auquel
+<lb n="24"/>nous avons dés à present comme dés lors donné
+<lb n="25"/>et donnons pleine puissance et pouvoir de
+<lb n="26"/>pour nous et en notre nom plaider, oposer,
+<lb n="27"/>apeler, elire domicile et substituer un ou
+<lb n="28"/>plusieurs Procureurs presenter de nouvelles
+<fw type="catch" place="bottom">requêtes</fw><pb n="279r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f565.item"/><fw type="folio" place="top-right">279.</fw><lb n="1"/>requêtes, et <choice><abbr>gnalemt</abbr><expan>generalement</expan></choice> faire tout ce qu'il apartiendra
+<lb n="2"/>et sera par lui jugé necessaire pour la conserva<lb n="3" break="no"/>tion et le maintien de nos droits.</s>
+<s xml:id="o.j3.a1668.m06.s033">Fait et dressé
+<lb n="4"/>en nôtre Monastere de <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice> des <choice><abbr>Ch.</abbr><expan>Champs</expan></choice> l'onze
+<lb n="5"/>Juin de la presente année 1668 relu et signé
+<lb n="6"/>de nos seings le quinze dudit mois et an.</s></p>
+<p><s xml:id="o.j3.a1668.m06.s034"><lb n="7"/>Signé de toute la Communauté.</s></p>
+<head><s xml:id="o.j3.a1668.m06.s035"><lb n="8"/>Lettre des Religieuses de <choice><abbr>P. R. d. C.</abbr><expan>Port Royal des Champs</expan></choice> à celles de Paris.</s></head>
+<p type="piece"><s xml:id="o.j3.a1668.m06.s036"><lb n="9"/>Gloire a Jesus au tres <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement.</s></p>
+<p><s xml:id="o.j3.a1668.m06.s037"><lb n="10"/>Nos tres Cheres Sœurs</s></p>
+<p><s xml:id="o.j3.a1668.m06.s038"><lb n="11"/>Quelque spirituelle que soit une
+<lb n="12"/>veritable amitié fondée sur la Charité, elle
+<lb n="13"/>ne se peut pas depouiller entierement de
+<lb n="14"/>certains mouvemens sensibles de tendresse
+<lb n="15"/>qui lui causent ou de la joie quand elle a
+<lb n="16"/>occasion de communiquer avec les personnes
+<lb n="17"/>qu'elle aime, ou de la tristesse quand elle
+<lb n="18"/>se trouve entierement privée de cette consolation.</s>
+<s xml:id="o.j3.a1668.m06.s039"><lb n="19"/>Si votre amitié étoit au même degré que la
+<lb n="20"/>nôtre, vous demeureriez d'accord par vôtre
+<lb n="21"/>experience de ce que nous ne disons qu'aprés
+<fw type="catch" place="bottom">l'avoir</fw><pb n="279v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f566.item"/><lb n="1"/>l'avoir ressenti.</s>
+<s xml:id="o.j3.a1668.m06.s040">Car il arrive par une conduite
+<lb n="2"/>de Dieu assez particuliere qu'encore que l'on ait
+<lb n="3"/>eu dessein de faire une grande difference entre
+<lb n="4"/>vous et nous et que l'on ait employé ce moyen
+<lb n="5"/>comme l'un des plus puissans pour vous
+<lb n="6"/>porter à vous desunir, en vous promettant
+<lb n="7"/>que votre obeïssance vous mettroit à couvert
+<lb n="8"/>de tous les maux que notre resistance alloit
+<lb n="9"/>attirer sur nous et qu'elle vous donneroit
+<lb n="10"/>la paix, la liberté, la conservation de
+<lb n="11"/>vos droits et la protection de toutes les <choice><abbr>puissces</abbr><expan>puissances</expan></choice>
+<lb n="12"/>de l'Eglise et de l'Etat pour vous y maintenir;
+<lb n="13"/>vous eprouvez dés à present combien il y a peu
+<lb n="14"/>d'assurance dans les promesses des hommes
+<lb n="15"/>puisque vous n'avez pas joui un moment
+<lb n="16"/>de cette paix et de cette liberté qu'on vous
+<lb n="17"/>faisoit esperer, et que vous voila sur le point
+<lb n="18"/>de perdre le plus important de nos droits
+<lb n="19"/>pour ce qui regarde le maintien de la discipline
+<lb n="20"/>et de la reforme de notre Monastere qu'il faut
+<lb n="21"/>preferer sans comparaison à tout ce qui
+<lb n="22"/>n'apartient qu'au temporel puisque le salut
+<lb n="23"/>des ames en depend.</s>
+<s xml:id="o.j3.a1668.m06.s041">Si nous pouvions voir les
+<lb n="24"/>choses de plus prés et savoir ce qui se passe
+<lb n="25"/>parmi vous il seroit sans doute assez facile
+<lb n="26"/>de justifier que la paix n'a pas été mieux
+<lb n="27"/>établie entre vous quoique vous soyez un
+<lb n="28"/>si petit nombre depuis que vous avez crû
+<fw type="catch" place="bottom">la pouvoir</fw><pb n="280r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f567.item"/><fw type="folio" place="top-right">280.</fw><lb n="1"/>la pouvoir separer d'avec la verité, au lieu que
+<lb n="2"/>Dieu nous commande de les aimer toutes deux
+<lb n="3"/>ensemble et inseparablement comme l'Eglise
+<lb n="4"/>nous le fait repeter souvent dans notre Office
+<lb n="5"/><hi rend="underline"><foreign xml:lang="la" rend="underline">Pacem et veritatem diligite</foreign></hi>, afin que ces
+<lb n="6"/>paroles si importantes soient toujours
+<lb n="7"/>gravées dans nôtre cœur.</s>
+<s xml:id="o.j3.a1668.m06.s042">Mais il est encore
+<lb n="8"/>plus visible que bien loin que vous ayez joui
+<lb n="9"/>de la liberté aprés avoir engagé celle de
+<lb n="10"/>votre conscience, qu'au contraire votre capti<lb n="11" break="no"/>vité est devenue en une maniere plus insupor<lb n="12" break="no"/>table que celle que nous souffrons parce qu'elle
+<lb n="13"/>est moins volontaire et qu'elle n'est pas soutenue
+<lb n="14"/>par la consolation qui adoucit la nôtre de <choice><abbr>nō</abbr><expan>nous</expan></choice>
+<lb n="15"/>y voir reduites pour avoir preferé l'interêt de
+<lb n="16"/>Dieu à tous nos propres interêts, ce qui <choice><abbr>dōne</abbr><expan>donne</expan></choice>
+<lb n="17"/>aumoins un grand repos a la conscience, la<lb n="18" break="no"/>quelle est toujours libre quand elle n'a
+<lb n="19"/>point de passions et de remords qui trou<lb n="20" break="no"/>blent sa paix.</s>
+<s xml:id="o.j3.a1668.m06.s043">Cependant nôtre tres chere
+<lb n="21"/>Sœur vous devez considerer comme une
+<lb n="22"/>misericorde de Dieu sur vous que des <choice><abbr>esperces</abbr><expan>esperances</expan></choice>
+<lb n="23"/>humaines qui avoient aidé a vous seduire
+<lb n="24"/>vous ayent si peu reussi.</s>
+<s xml:id="o.j3.a1668.m06.s044">C'est un des sujets
+<lb n="25"/>qui nous donne plus de confiance que Dieu
+<lb n="26"/>vous aime encore puis qu'il vous chatie et
+<lb n="27"/>que c'est une marque qu'il vous veut assujettir
+<lb n="28"/>a son sceptre et vous faire rentrer dans
+<fw type="catch" place="bottom">les</fw><pb n="280v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f568.item"/><lb n="1"/>les liens de son alliance par une heureuse
+<lb n="2"/>contrainte en vous faisant eprouver la pesan<lb n="3" break="no"/>teur de cet autre joug et vous faire reconnoitre
+<lb n="4"/>par vous même qu'il n'y a rien de moins solide
+<lb n="5"/>que l'apuy que l'on fonde sur la creature.</s>
+<s xml:id="o.j3.a1668.m06.s045">Si
+<lb n="6"/>cette Lettre que nous exposons au hazard
+<lb n="7"/>pouvoit etre si heureusement conduite par la
+<lb n="8"/>providence divine qu'elle tombât entre vos
+<lb n="9"/>mains, regardez la, nôtre tres chere Sœur,
+<lb n="10"/>comme le temoignage de la charité sincere
+<lb n="11"/>qui nous fera toujours prendre part à tous
+<lb n="12"/>les biens et a tous les maux qui vous
+<lb n="13"/>arriveront en tout ce qu'ils pourront avoir
+<lb n="14"/>de raport avec votre salut.</s>
+<s xml:id="o.j3.a1668.m06.s046">Et comme la
+<lb n="15"/>nouvelle que nous avons aprise de la nomi<lb n="16" break="no"/>nation d'une Abbesse est la chose du monde
+<lb n="17"/>que vous devez le plus aprehender, et qui peut
+<lb n="18"/>etre le plus prejudiciable au veritable
+<lb n="19"/>bien de notre Monastere, nous avons cru
+<lb n="20"/>ne devoir pas laisser passer cette occasion
+<lb n="21"/>sans vous suplier de faire <choice><abbr>quelq.</abbr><expan>quelque</expan></choice> effort
+<lb n="22"/>pour vous reveiller à ce coup de tonnere,
+<lb n="23"/>d'en prendre sujet de faire reflexion sur
+<lb n="24"/>ce que Dieu veut vous dire par là, et de
+<lb n="25"/>tacher de rendre utile pour le salut de
+<lb n="26"/>vos ames, ce qui va etre dans la suite la
+<lb n="27"/>perte de nôtre Maison.</s>
+<s xml:id="o.j3.a1668.m06.s047">C'est la conduite
+<lb n="28"/>de Dieu la plus ordinaire dans le monde que
+<fw type="catch" place="bottom">de tirer</fw><pb n="281r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f569.item"/><fw type="folio" place="top-right">281.</fw><lb n="1"/>de tirer du bien du mal même, et c'est aussi l'usage
+<lb n="2"/>qu'il veut que nous fassions de nos pechez quand
+<lb n="3"/>il se sert de la douleur et de la confusion qu'ils
+<lb n="4"/>nous causent pour guerir la plus grande maladie
+<lb n="5"/>de notre ame qui est son orgueil et la reduire
+<lb n="6"/>à rechercher le Secours de son Medecin et
+<lb n="7"/>la misericorde de son Juge par une humble
+<lb n="8"/>penitence.</s>
+<s xml:id="o.j3.a1668.m06.s048">Nous vous Suplions donc de
+<lb n="9"/>tout notre cœur, nôtre tres chere Sœur, de
+<lb n="10"/>vouloir Seulement faire un peu d'attention
+<lb n="11"/>a ce qui se passe à cette heure, et de vous
+<lb n="12"/>Souvenir en même tems de ce qui s'est passé
+<lb n="13"/>dans votre esprit, lorsqu'il etoit agité entre
+<lb n="14"/>la repugnance de votre concience a faire ce <choice><abbr>q.</abbr><expan>que</expan></choice>
+<lb n="15"/>l'on demandoit de vous et les diverses craintes
+<lb n="16"/>des Suites qui devoient arriver de ce refus, et
+<lb n="17"/>meme les Scrupules qu'on s'efforçoit de <choice><abbr>vo.</abbr><expan>vous</expan></choice>
+<lb n="18"/>donner de cette pretendue desobeissance.</s>
+<s xml:id="o.j3.a1668.m06.s049">N'est
+<lb n="19"/>il pas vrai que pour lors quand vous vous
+<lb n="20"/>sentites prêtes à tomber, vous ne vous
+<lb n="21"/>apuiates que Sur l'esperance qu'on vous
+<lb n="22"/>donnoit que vous ne vous blesseriez pas, parce
+<lb n="23"/>que <choice><abbr>Mgr</abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> qui vous faisoit le comman<lb n="24" break="no"/>dement repondoit de votre ame, qu'il se
+<lb n="25"/>chargeoit de votre peché s'il y en avoit, et qu'il
+<lb n="26"/>vous defendroit devant Dieu.</s>
+<s xml:id="o.j3.a1668.m06.s050">On vous a dit
+<lb n="27"/>tout cela, car on nous l'a dit à nous mêmes
+<lb n="28"/>et on y ajoutoit encore les promesses de la vie
+<fw type="catch" place="bottom">pres.</fw><pb n="281v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f570.item"/><lb n="1"/>presente aussi bien que celles de l'autre future, en
+<lb n="2"/>assurant que toutes celles d'entre nous qui obei<lb n="3" break="no"/>roient, n'auroient rien a craindre Sous la pro<lb n="4" break="no"/>tection d'un Si puissant Archeveque,
+<lb n="5"/>qu'elles devroient tout attendre de son affection,
+<lb n="6"/>et qu'il entreprenoit de rendre leur Maison
+<lb n="7"/>plus florissante qu'elle n'avoit jamais été.</s>
+<s xml:id="o.j3.a1668.m06.s051"><lb n="8"/>Que l'un vous Soit donc a present la
+<lb n="9"/>preuve de l'autre.</s>
+<s xml:id="o.j3.a1668.m06.s052"><choice><abbr>Mr.</abbr><expan>Monsieur</expan></choice> l'Archevêque a
+<lb n="10"/>certainement beaucoup de pouvoir auprès
+<lb n="11"/>du Roy qui l'honore de Son amitié, et l'on
+<lb n="12"/>ne Sait pas aussi bien jusqu'où va le pouvoir
+<lb n="13"/>qu'il peut avoir auprés de Dieu.</s>
+<s xml:id="o.j3.a1668.m06.s053">Cependant
+<lb n="14"/>il n'a pu a ce que l'on dit, ou il n'a pas osé
+<lb n="15"/>ce qui est le plus vraisemblable, Soutenir
+<lb n="16"/>devant <choice><abbr>S. M.</abbr><expan>Sa Majesté</expan></choice> les interets de son petit
+<lb n="17"/>troupeau, ainsi qu'il l'apele quoiqu'il ne
+<lb n="18"/>lui eut pas été difficile puisque la pieté de
+<lb n="19"/><choice><abbr>S. M.</abbr><expan>Sa Majesté</expan></choice> se seroit aisement persuadée des
+<lb n="20"/>fortes raisons qu'un <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice> avoit à lui
+<lb n="21"/>representer Sur ce point.</s>
+<s xml:id="o.j3.a1668.m06.s054">Vous tiendrez vous
+<lb n="22"/>aprés cela fort assurées que dans le terrible
+<lb n="23"/>conte qu'il aura a rendre devant Dieu
+<lb n="24"/>d'une aussi grande administration qu'est
+<lb n="25"/>celle qu'il lui a commise, il lui reste encore
+<lb n="26"/>aprés avoir payé ses dettes dequoy Satisfaire
+<lb n="27"/>pour la votre dont il s'est rendu caution, et
+<lb n="28"/>trouverez vous l'assurance de votre salut assez
+<fw type="catch" place="bottom">bien</fw><pb n="282r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f571.item"/><fw type="folio" place="top-right">282.</fw><lb n="1"/>bien fondée Sur sa parole qui vous manque deja
+<lb n="2"/>Sur un point qui sans doute en dependoit
+<lb n="3"/>davantage.</s>
+<s xml:id="o.j3.a1668.m06.s055">Il vaut mieux nos tres cheres Sœurs
+<lb n="4"/>en croire a la parole de Dieu qui nous assure
+<lb n="5"/>qu'il n'y a point de Roy ni de puissant qui
+<lb n="6"/>ose faire aucune recherche de ceux que Dieu
+<lb n="7"/>aura perdus, ou s'opposer en rien à la justice
+<lb n="8"/>de son jugement.</s>
+<s xml:id="o.j3.a1668.m06.s056">Ainsi ne mettons point
+<lb n="9"/>notre confiance en l'homme car notre salut
+<lb n="10"/>ne peut venir que de Dieu et si nous ne <choice><abbr>tachõs</abbr><expan>tachons</expan></choice>
+<lb n="11"/>de l'assurer par la penitence de nos pechez
+<lb n="12"/>et par l'accomplissement de ses <choice><abbr>comandem.ts</abbr><expan>comandements</expan></choice>
+<lb n="13"/>c'est inutilement qu'on s'efforce d'assurer
+<lb n="14"/>nos consciences par des esperances trompeuses.</s>
+<s xml:id="o.j3.a1668.m06.s057"><lb n="15"/>Et vous Serez au hazard, Nos tres <choice><abbr>ch.</abbr><expan>cheres</expan></choice> Sœurs,
+<lb n="16"/>de vous trouver a la fin de votre vie, avec
+<lb n="17"/>aussi peu de pouvoir de vous defendre de la
+<lb n="18"/>colere de Dieu, que vous en avez peu de
+<lb n="19"/>maintenir aujourd'hui un droit qu'on vous
+<lb n="20"/>va faire perdre avec tous les avantages
+<lb n="21"/>qui en dependent.</s>
+<s xml:id="o.j3.a1668.m06.s058">Plût a Dieu que vous
+<lb n="22"/>fussiez du nombre de ceux au bien desquels
+<lb n="23"/>toutes choses cooperent: car si cela étoit cette
+<lb n="24"/>occasion ci vous deviendroit un Sujet de
+<lb n="25"/>retourner a Dieu dans votre affliction et de
+<lb n="26"/>rentrer dans la justice en ne consentant
+<lb n="27"/>point a une intrusion injuste.</s>
+<s xml:id="o.j3.a1668.m06.s059">Vous y
+<lb n="28"/>étes deja obligées par l'acte de protestation
+<fw type="catch" place="bottom">que</fw><pb n="282v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f572.item"/><lb n="1"/>que vous avez Signé avec nous et qui porteroit
+<lb n="2"/>temoignage de votre prevarication si vous
+<lb n="3"/>donnés les mains a la perte du plus beau
+<lb n="4"/>droit d'une Communauté reformee.</s>
+<s xml:id="o.j3.a1668.m06.s060">La
+<lb n="5"/>fermeté que vous temoignerez en cette occasion
+<lb n="6"/>nous fera voir qu'il y a eu plus de Surprise
+<lb n="7"/>que de foiblesse en tout ce qu'on vous a
+<lb n="8"/>engagées de faire contre nous jusqu'a
+<lb n="9"/>present, et nous aurons tant de joie de voir
+<lb n="10"/>revivre parmi vous quelques etincelles du
+<lb n="11"/>zele de la justice que cela nous engagera
+<lb n="12"/>plus que jamais a redoubler nôtre affection
+<lb n="13"/>et nos prieres envers Dieu pour obtenir
+<lb n="14"/>une parfaite reunion entre nous, qui
+<lb n="15"/>Seroit l'accomplissement de nôtre bonheur
+<lb n="16"/>sur la terre et le plus grand gage de la
+<lb n="17"/>misericorde que Dieu voudroit faire à
+<lb n="18"/>toutes dans l'eternité.</s>
+<s xml:id="o.j3.a1668.m06.s061">Ne doutez pas que
+<lb n="19"/>nous ne vous parlions avec une veritable
+<lb n="20"/>Sincerité, et qu'encore qu'il y en ait entre
+<lb n="21"/>vous dont les Sentimens sont fort eloignez
+<lb n="22"/>de ce Souhait que nous faisons, nous ne
+<lb n="23"/>laissons pas de leur pardonner et de les
+<lb n="24"/>aimer etant toujours sans changement
+<lb n="25"/>de nôtre part, nos tres cheres Sœurs, vos
+<lb n="26"/>Meres et vos Sœurs qui sont <choice><abbr>presentem.t</abbr><expan>presentement</expan></choice>
+<lb n="27"/>à Port Royal Des Champs.</s></p>
+<list>
+<item><s xml:id="o.j3.a1668.m06.s062"><lb n="28"/>Ce 17. Juin 1668.</s></item>
+</list>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j3.a1668.m06">
+<pb n="273v"/>
+<head><s xml:id="m.j3.a1668.m06.s001" corresp="#o.j3.a1668.m06.s001">Quarante-troisième acte, du 11 juin 1668.</s></head>
+<head><s xml:id="m.j3.a1668.m06.s002" corresp="#o.j3.a1668.m06.s002">À ma sœur Marie de Sainte-Dorothée Perdreau.</s></head>
+<p><pb n="274r"/><s xml:id="m.j3.a1668.m06.s003" corresp="#o.j3.a1668.m06.s003">Nous, soussignées, abbesse, prieures et religieuses de l'abbaye et des monastères de Port-Royal du Saint-Sacrement : comme il y a plusieurs années que nous subissons la conduite la plus rigoureuse dont on puisse user envers des personnes consacrées à Dieu, que l'on a entrepris de détruire par violence et voie de fait sans aucune forme de justice, et que l'étroite captivité où nous sommes réduites depuis trois ans, au vu et au su de toute la France, est comme le sceau qu'on a voulu mettre à notre oppression, nous ôtant tout moyen de faire nos plaintes, de justifier notre innocence et de défendre nos droits devant les tribunaux qui sont établis pour rendre la justice aux personnes qui n'ont qu'elle pour appui, de sorte qu'on nous a toujours refusé, et qu'on nous refuse encore, de nous faire droit sur toutes nos protestations et appels, bien qu'en toutes occasions, et en chacune, nous n'ayons point manqué de les interjeter, tant par-devant Monseigneur l'Archevêque que par-devant ceux qu'il avait établis ou envoyés ici pour y faire quelques nouvelles procédures contre nous ; ce qui s'est étendu jusqu'au point que le sieur du Sauget, prêtre, qui demeurait ici de la part dudit seigneur Archevêque, ne voulut jamais, quelque instance que nous lui en fissions, faire remettre une lettre charitable que nous avions cru être obligées d'écrire à notre sœur Marie de Sainte-Dorothée Perdreau sur la fin de l'année 1665, lorsque nous eûmes appris l'élection illégitime et contraire aux canons qui avait été faite de sa personne à la charge d'abbesse par un petit nombre de nos sœurs, sans la participation ni le consentement de toute notre communauté ; élection dont elle n'a pas laissé de se prévaloir depuis ce temps, et d'exercer la fonction de ladite charge, en recevant même plusieurs filles à la vêture et à la profession, nonobstant l'acte d'opposition que nous dressâmes entre nous contre cette prétendue élection et véritable usurpation de ladite sœur Marie de Sainte-Dorothée, et contre tout ce qu'elle ferait et entreprendrait en vertu de cette autorité qui ne lui appartenait pas.</s>
+<pb n="274v"/><s xml:id="m.j3.a1668.m06.s004" corresp="#o.j3.a1668.m06.s004">Ledit acte, signé de tous nos seings et daté du 18 décembre de l'année 1665, fut remis de notre part à Monseigneur l'Archevêque le 20 du même mois de ladite année par l'un des gardes de la garnison qui était ici alors, ainsi qu'il apparaît par l'arrêt du Conseil que ledit seigneur Archevêque obtint quelque temps après, daté du dix février de l'année suivante 1666, qui nous fut signifié le 23 dudit mois de la même année, et dans lequel il est fait mention du susdit acte.</s>
+<s xml:id="m.j3.a1668.m06.s005" corresp="#o.j3.a1668.m06.s005">La providence divine, qui règle tout ce qui arrive dans le monde et qui prend un soin particulier des personnes affligées et abandonnées, a permis que, malgré tous les soins que l'on prend pour nous ôter toute sorte de communication et tout moyen d'avoir connaissance de ce qui se passe dans nos affaires, il soit arrivé une rencontre qui nous a donné l'occasion d'apprendre un nouveau dessein, formé pour achever de détruire le bien spirituel et temporel de la maison, et de nous y opposer : à savoir la nomination qu'on dit avoir été faite de ladite sœur Marie-Dorothée au préjudice du droit d'élection dont nous jouissons pour la charge d'abbesse titulaire et perpétuelle de notre abbaye.</s>
+<s xml:id="m.j3.a1668.m06.s006" corresp="#o.j3.a1668.m06.s006">C'est à l'occasion de l'une de nos sœurs, nommée sœur Marie de Sainte-Thérèse Colart, que nous avons appris cette nouvelle.</s>
+<pb n="275r"/><s xml:id="m.j3.a1668.m06.s007" corresp="#o.j3.a1668.m06.s007">Car ladite sœur, s'étant désunie de notre communauté et ayant désiré retourner à Paris, où elle est à présent, son père, qui eut pour ce sujet la permission de la voir seul, quoique Monseigneur l'Archevêque refuse cette permission à tous les autres parents et donne ses ordres aux gardes pour l'empêcher, lui dit ce qui se passait touchant cette nouvelle nomination ; et comme elle l'avait depuis répété à quelqu'une d'entre nous, notre Mère Abbesse, accompagnée de la Mère Agnès, en prit occasion de parler de cette affaire à Monsieur de La Brunetière, grand vicaire de Monsieur l'Archevêque, qui vint peu après ici, apportant une obédience pour faire retourner ladite sœur Marie-Thérèse dans notre monastère de Paris, où il devait la conduire ; ce à quoi nous ne crûmes point devoir faire aucune difficulté, puisque aussi bien ladite sœur n'était plus avec nous que de corps depuis longtemps, ayant même déjà eu, il y a trois ans, une obédience pour s'en aller, qu'elle ne voulut pas accepter alors.</s>
+<s xml:id="m.j3.a1668.m06.s008" corresp="#o.j3.a1668.m06.s008">Nosdites Mères représentèrent donc à Monsieur de La Brunetière une partie des raisons que nous avons de nous opposer à cette entreprise si préjudiciable au bien spirituel de notre monastère, tout le monde étant assez informé du bouleversement que cause souvent dans les communautés le gouvernement de ces abbesses que, pour l'ordinaire, l'ambition seule élève à ces charges, et qui, n'y recherchant que l'honneur et leur utilité particulière, n'ont aucune des qualités de cette charité désintéressée qui devrait les rendre mères des filles que Dieu leur a soumises, et leur faire renoncer à tous leurs propres intérêts pour ne veiller qu'à ceux des âmes dont elles doivent rendre compte à Dieu.</s>
+<pb n="275v"/><s xml:id="m.j3.a1668.m06.s009" corresp="#o.j3.a1668.m06.s009">Elles déclarèrent au susdit grand vicaire que nous avions, depuis longtemps, fait nos protestations contre de semblables changements de la discipline et des droits de notre monastère, ainsi qu'il apparaît publiquement par l'acte que nous en dressâmes le onze août de l'année 1664, qui fut imprimé au mois de septembre suivant.</s>
+<s xml:id="m.j3.a1668.m06.s010" corresp="#o.j3.a1668.m06.s010">Et elles ajoutèrent que nous persistions encore à présent dans les mêmes protestations ; à quoi il ne fit point d'autre réponse que celle par laquelle on se joue depuis longtemps de notre misère, disant qu'il nous est permis de défendre nos droits comme nous le jugerons bon, et qu'on ne nous en empêche pas, alors même qu'à la face de toute la terre on entretient ici depuis trois ans une garnison pour nous garder jour et nuit avec une vigilance continuelle, de peur que nous ne recevions aucun avis ou que nous puissions demander aucun conseil à qui que ce soit, de vive voix ou par écrit, tant pour les affaires de notre maison que pour les besoins de notre conscience.</s>
+<pb n="276r"/><s xml:id="m.j3.a1668.m06.s011" corresp="#o.j3.a1668.m06.s011">Mais quoique cette occasion nous fût heureusement arrivée pour pouvoir renouveler nos premières oppositions, néanmoins, comme il est vraisemblable que le susdit sieur grand vicaire ne nous fera pas la justice d'en témoigner auprès de ceux qui devraient le savoir, ainsi qu'il nous l'a bien fait entendre, nous avons cru ne pas devoir négliger une autre voie que Dieu nous ouvre, celle de faire tomber entre les mains de la susdite sœur Marie-Dorothée et de celles qui lui adhèrent le présent acte, que nous avons dressé à cet effet, et que nous lui envoyons parmi les hardes et les meubles qu'elle nous demande pour ladite sœur Marie-Thérèse.</s></p>
+<p><s xml:id="m.j3.a1668.m06.s012" corresp="#o.j3.a1668.m06.s012">C'est donc nommément à vous-même, ma chère sœur, que nous nous adressons, pour vous témoigner d'abord la compassion que nous avons de l'étrange jugement que Dieu exerce sur vous.</s>
+<s xml:id="m.j3.a1668.m06.s013" corresp="#o.j3.a1668.m06.s013">La Sagesse s'était bâti une maison ; elle l'avait affermie sur des colonnes qui, par la force de leur zèle et l'exemple de leur vertu, que Dieu a déjà couronnée, étaient capables de soutenir la piété et la régularité dans ce monastère beaucoup plus longtemps que leur vie.</s>
+<s xml:id="m.j3.a1668.m06.s014" corresp="#o.j3.a1668.m06.s014">Un grand nombre d'âmes avaient été invitées de tous côtés à venir recevoir gratuitement la grâce qu'on y offrait à toutes, sans rien exiger d'elles qu'une bonne volonté.</s>
+<pb n="276v"/><s xml:id="m.j3.a1668.m06.s015" corresp="#o.j3.a1668.m06.s015">Mais comme toutes choses ont leur temps, après que ce temps d'édifier a été accompli et que la maison a été remplie, le temps de détruire est venu, et il ne s'est trouvé que trop de gens qui ont mis la main à cet ouvrage ; il leur manquait néanmoins un instrument dont ils ne pouvaient se passer, et il a fallu le chercher : le monde est rempli de ces vases de colère préparés à toute sorte de mal ; et néanmoins, parmi ce grand nombre, où il y avait tant à choisir, vous avez eu le malheur que ce sort tombât sur vous.</s>
+<s xml:id="m.j3.a1668.m06.s016" corresp="#o.j3.a1668.m06.s016">Il fallait bien que Dieu fût fort en colère quand il a fait un tel choix ; et s'il restait quelque chose de sa crainte dans votre cœur, vous auriez dû ouvrir les yeux à ce moment, et penser au moins, quoique tard, à échapper à ce dernier péril par une sage fuite, en renonçant volontairement et à la charge où vous étiez mal entrée, et à la nouvelle nomination qui va perpétuer votre crime en rendant perpétuelle l'usurpation d'une dignité qui ne saurait vous appartenir légitimement de la manière dont vous y êtes élevée.</s>
+<s xml:id="m.j3.a1668.m06.s017" corresp="#o.j3.a1668.m06.s017">Ne vous imaginez pas que ce soit le ressentiment de notre oppression et de la ruine temporelle d'une maison qui nous appartient qui nous fasse parler de la sorte.</s>
+<s xml:id="m.j3.a1668.m06.s018" corresp="#o.j3.a1668.m06.s018">La maison dont nous déplorons la ruine est un temple spirituel bâti de pierres vivantes, qui devait s'élever de jour en jour par une succession de personnes qui y auraient servi Dieu dans la sainteté et la justice pendant la suite de plusieurs âges.</s>
+<pb n="277r"/><s xml:id="m.j3.a1668.m06.s019" corresp="#o.j3.a1668.m06.s019">Vous étiez déjà placée dans cet édifice saint, avec celles qui vous adhèrent ; mais, n'étant pas demeurées fermes dans la vérité, vous êtes tombée de votre place, et avez fait par là une brèche à notre union pour donner une libre entrée à ceux qui ne respiraient depuis trente ans que de démolir jusqu'aux fondements une place où ils n'avaient pu venir à bout de commander.</s>
+<s xml:id="m.j3.a1668.m06.s020" corresp="#o.j3.a1668.m06.s020">C'est vous à présent qui les y introduisez, et il s'en faudra de peu que vous ne vous rendiez digne, par votre nouvelle qualité, de partager celle que le Saint-Esprit donne à l'un des apôtres, qu'il appelle le chef de ceux qui prirent Jésus, puisqu'il est ordinaire dans l'Écriture d'égaler la persécution que l'on fait à ses membres à celle qu'on lui a faite à lui-même, et d'en parler en commun, comme ne faisant qu'un même corps.</s>
+<s xml:id="m.j3.a1668.m06.s021" corresp="#o.j3.a1668.m06.s021">Vous voyez bien, par cette idée que nous avons de votre élévation, que nous sommes fort éloignées de vous l'envier, et que notre condition nous paraît aussi heureuse que la vôtre est digne de larmes.</s>
+<s xml:id="m.j3.a1668.m06.s022" corresp="#o.j3.a1668.m06.s022">Nous pouvons vous assurer, notre très chère sœur, que nous en répandons devant Dieu sur vous et sur nos chères sœurs, qui périssent avec vous si elles consentent à votre intrusion.</s>
+<s xml:id="m.j3.a1668.m06.s023" corresp="#o.j3.a1668.m06.s023">Pour être du troupeau de Jésus-Christ, il faut avoir également les deux qualités qu'il attribue à ses brebis, dont l'une est de connaître la voix de leur pasteur et de la suivre, et l'autre de ne point connaître l'étranger et de s'enfuir loin de lui.</s>
+<pb n="277v"/><s xml:id="m.j3.a1668.m06.s024" corresp="#o.j3.a1668.m06.s024">Et elles ne sauraient se méprendre en cette occasion, si elles veulent suivre la lumière que donne l'Évangile pour les discerner, puisqu'il déclare nettement que quiconque n'entre pas par la porte de la bergerie, mais y monte par quelque autre endroit, est assurément un voleur.</s>
+<s xml:id="m.j3.a1668.m06.s025" corresp="#o.j3.a1668.m06.s025">C'en est assez pour faire peur à des brebis de Jésus-Christ, c'est-à-dire à des âmes simples et droites qui cherchent Dieu sincèrement, et qui du moins s'apercevront maintenant que vous n'entrez pas par la porte, mais que vous ne montez si haut que pour chercher à voler l'autorité que Dieu ne vous a point donnée dans sa maison et sur son troupeau.</s>
+<pb n="278r"/><s xml:id="m.j3.a1668.m06.s026" corresp="#o.j3.a1668.m06.s026">Nous prions avec toute l'ardeur dont nous sommes capables celui qui est appelé le grand Pasteur, et qui se nomme lui-même le bon Pasteur, de rassembler, selon la grandeur de sa puissance et l'étendue de sa bonté, ses brebis, et de les visiter par sa grâce, pour les délivrer d'un si grand péril, pour guérir toutes leurs langueurs et pour les tenir en sûreté sous sa divine protection, afin que, selon sa promesse, pas une d'elles ne lui soit ravie et ne périsse, mais que nous ayons un jour la joie de nous voir toutes réunies dans le sein si large de sa charité, qui enferme les forts et les faibles, les innocents et les pénitents, et égale souvent, par l'humilité, ceux qui sont venus les derniers à ceux qui avaient travaillé plus qu'eux et porté le poids d'une longue affliction.</s>
+<s xml:id="m.j3.a1668.m06.s027" corresp="#o.j3.a1668.m06.s027">Ce sont là nos souhaits, notre très chère sœur, et les vœux les plus ordinaires de notre cœur dans nos prières.</s>
+<s xml:id="m.j3.a1668.m06.s028" corresp="#o.j3.a1668.m06.s028">Mais comme il semble que vous vous opposiez de toutes les manières possibles à un si heureux effet, continuant plus que jamais à déchirer la robe de Jésus-Christ par le schisme que vous faites dans notre communauté, en usurpant une autorité qui ne saurait vous appartenir, ni par le droit d'élection ni par le titre de nomination, non plus qu'à qui que ce soit, tant que notre Mère Abbesse et la Mère Agnès ne se seront pas volontairement démises de la possession de cette charge, où elles ont été établies par l'Église selon toutes les formes.</s>
+<s xml:id="m.j3.a1668.m06.s029" corresp="#o.j3.a1668.m06.s029">Nous sommes aussi obligées, de notre côté, de nous opposer de tout notre pouvoir à la ruine totale d'une maison de Dieu dont cette nomination va saper les fondements, principalement en ce qui regarde le bien spirituel, qui est sans comparaison ce qui nous touche davantage.</s>
+<pb n="278v"/><s xml:id="m.j3.a1668.m06.s030" corresp="#o.j3.a1668.m06.s030">C'est pourquoi nous vous déclarons, à vous, notre très chère sœur, et à toutes nos sœurs qui sont avec vous, que nous ne nous sommes point désistées et ne nous désistons point encore de toutes nos protestations et oppositions, tant à l'encontre de tout ce que Monsieur l'Archevêque a fait et continue de faire dans notre monastère depuis quatre ans contre tout droit et toute justice, qu'à l'encontre de toutes les entreprises, non moins injustes, du sieur Chamillard et des autres désignés ci-devant dans nos actes précédents.</s>
+<s xml:id="m.j3.a1668.m06.s031" corresp="#o.j3.a1668.m06.s031">Et nommément, nous nous opposons et appelons de nouveau, en adhérant à nos premiers appels, de l'usurpation que vous, sœur Marie de Sainte-Dorothée, avez faite, et dans laquelle vous prétendez vous maintenir, de la qualité d'abbesse de notredit monastère, soit sous le titre d'élection, soit sous celui de nomination ou autrement ; comme aussi de toutes élections, admissions, professions, cessions, pactes, accords ou autres choses quelconques dérogeant en quelque manière que ce soit à nos droits, qui auraient été faits ou pourraient être faits à l'avenir par vous et par nos sœurs vos adhérentes.</s>
+<pb n="279r"/><s xml:id="m.j3.a1668.m06.s032" corresp="#o.j3.a1668.m06.s032">Et pour poursuivre notredit appel, tant comme d'abus au Parlement que partout ailleurs où il appartiendra, nous avons choisi M. N., que nous avons fait et constitué notre procureur général et spécial, par nous toutes ensemble, aussi bien que par nosdites sœurs Marie-Dorothée, Flavie et autres, avant qu'elles fussent divisées d'avec nous ; nous lui avons donné, dès à présent comme dès lors, et lui donnons pleine puissance et pouvoir de plaider pour nous et en notre nom, de s'opposer, d'appeler, d'élire domicile, de substituer un ou plusieurs procureurs, de présenter de nouvelles requêtes, et généralement de faire tout ce qu'il appartiendra et qu'il jugera nécessaire pour la conservation et le maintien de nos droits.</s>
+<s xml:id="m.j3.a1668.m06.s033" corresp="#o.j3.a1668.m06.s033">Fait et dressé en notre monastère de Port-Royal des Champs, le onze juin de la présente année 1668, relu et signé de nos seings le quinze dudit mois de la même année.</s></p>
+<p><s xml:id="m.j3.a1668.m06.s034" corresp="#o.j3.a1668.m06.s034">Signé de toute la communauté.</s></p>
+<head><s xml:id="m.j3.a1668.m06.s035" corresp="#o.j3.a1668.m06.s035">Lettre des religieuses de Port-Royal des Champs à celles de Paris.</s></head>
+<p type="piece"><s xml:id="m.j3.a1668.m06.s036" corresp="#o.j3.a1668.m06.s036">Gloire à Jésus au très Saint-Sacrement.</s></p>
+<p><s xml:id="m.j3.a1668.m06.s037" corresp="#o.j3.a1668.m06.s037">Nos très chères sœurs,</s></p>
+<p><s xml:id="m.j3.a1668.m06.s038" corresp="#o.j3.a1668.m06.s038">Si spirituelle que soit une véritable amitié fondée sur la charité, elle ne peut pas se dépouiller entièrement de certains mouvements sensibles de tendresse, qui lui causent soit de la joie quand elle a l'occasion de communiquer avec les personnes qu'elle aime, soit de la tristesse quand elle se trouve entièrement privée de cette consolation.</s>
+<pb n="279v"/><s xml:id="m.j3.a1668.m06.s039" corresp="#o.j3.a1668.m06.s039">Si votre amitié était au même degré que la nôtre, vous conviendriez par votre propre expérience de ce que nous ne disons qu'après l'avoir ressenti.</s>
+<s xml:id="m.j3.a1668.m06.s040" corresp="#o.j3.a1668.m06.s040">Car il arrive, par une conduite assez particulière de Dieu, que, bien que l'on ait eu le dessein de faire une grande différence entre vous et nous, et que l'on ait employé ce moyen comme l'un des plus puissants pour vous porter à vous désunir, en vous promettant que votre obéissance vous mettrait à couvert de tous les maux que notre résistance allait attirer sur nous, et qu'elle vous donnerait la paix, la liberté, la conservation de vos droits et la protection de toutes les puissances de l'Église et de l'État pour vous y maintenir, vous éprouvez dès à présent combien il y a peu d'assurance dans les promesses des hommes, puisque vous n'avez pas joui un moment de cette paix et de cette liberté qu'on vous faisait espérer, et que vous voilà sur le point de perdre le plus important de nos droits pour ce qui regarde le maintien de la discipline et de la réforme de notre monastère, qu'il faut préférer sans comparaison à tout ce qui n'appartient qu'au temporel, puisque le salut des âmes en dépend.</s>
+<pb n="280r"/><s xml:id="m.j3.a1668.m06.s041" corresp="#o.j3.a1668.m06.s041">Si nous pouvions voir les choses de plus près et savoir ce qui se passe parmi vous, il serait sans doute assez facile de démontrer que la paix n'a pas été mieux établie entre vous, bien que vous soyez en si petit nombre, depuis que vous avez cru pouvoir la séparer d'avec la vérité, alors que Dieu nous commande de les aimer toutes deux ensemble et inséparablement, comme l'Église nous le fait souvent répéter dans notre office : Pacem et veritatem diligite, afin que ces paroles si importantes soient toujours gravées dans notre cœur.</s>
+<s xml:id="m.j3.a1668.m06.s042" corresp="#o.j3.a1668.m06.s042">Mais il est encore plus visible que, bien loin d'avoir joui de la liberté après avoir engagé celle de votre conscience, votre captivité est au contraire devenue d'une certaine manière plus insupportable que celle que nous souffrons, parce qu'elle est moins volontaire, et qu'elle n'est pas soutenue par la consolation qui adoucit la nôtre, celle de nous y voir réduites pour avoir préféré l'intérêt de Dieu à tous nos propres intérêts, ce qui donne au moins un grand repos à la conscience, laquelle est toujours libre quand elle n'a point de passions ni de remords qui troublent sa paix.</s>
+<s xml:id="m.j3.a1668.m06.s043" corresp="#o.j3.a1668.m06.s043">Cependant, notre très chère sœur, vous devez considérer comme une miséricorde de Dieu sur vous que des espérances humaines, qui avaient aidé à vous séduire, vous aient si peu réussi.</s>
+<pb n="280v"/><s xml:id="m.j3.a1668.m06.s044" corresp="#o.j3.a1668.m06.s044">C'est l'un des motifs qui nous donnent le plus de confiance que Dieu vous aime encore, puisqu'il vous châtie, et que c'est une marque qu'il veut vous assujettir à son sceptre et vous faire rentrer dans les liens de son alliance par une heureuse contrainte, en vous faisant éprouver la pesanteur de cet autre joug, et en vous faisant reconnaître par vous-même qu'il n'y a rien de moins solide que l'appui que l'on fonde sur la créature.</s>
+<s xml:id="m.j3.a1668.m06.s045" corresp="#o.j3.a1668.m06.s045">Si cette lettre, que nous exposons au hasard, pouvait être si heureusement conduite par la providence divine qu'elle tombât entre vos mains, regardez-la, notre très chère sœur, comme le témoignage de la charité sincère qui nous fera toujours prendre part à tous les biens et à tous les maux qui vous arriveront, en tout ce qu'ils pourront avoir de rapport avec votre salut.</s>
+<s xml:id="m.j3.a1668.m06.s046" corresp="#o.j3.a1668.m06.s046">Et comme la nouvelle que nous avons apprise de la nomination d'une abbesse est la chose du monde que vous devez le plus appréhender, et qui peut être la plus préjudiciable au véritable bien de notre monastère, nous avons cru ne pas devoir laisser passer cette occasion sans vous supplier de faire quelque effort pour vous réveiller à ce coup de tonnerre, d'en prendre occasion de réfléchir à ce que Dieu veut vous dire par là, et de tâcher de rendre utile au salut de vos âmes ce qui va être par la suite la perte de notre maison.</s>
+<pb n="281r"/><s xml:id="m.j3.a1668.m06.s047" corresp="#o.j3.a1668.m06.s047">C'est la conduite la plus ordinaire de Dieu dans le monde que de tirer le bien du mal même, et c'est aussi l'usage qu'il veut que nous fassions de nos péchés, quand il se sert de la douleur et de la confusion qu'ils nous causent pour guérir la plus grande maladie de notre âme, qui est son orgueil, et la réduire à rechercher le secours de son médecin et la miséricorde de son juge par une humble pénitence.</s>
+<s xml:id="m.j3.a1668.m06.s048" corresp="#o.j3.a1668.m06.s048">Nous vous supplions donc de tout notre cœur, notre très chère sœur, de vouloir seulement prêter un peu d'attention à ce qui se passe à cette heure, et de vous souvenir en même temps de ce qui s'est passé dans votre esprit lorsqu'il était agité entre la répugnance de votre conscience à faire ce que l'on demandait de vous, les diverses craintes des suites que devait entraîner ce refus, et même les scrupules qu'on s'efforçait de vous donner de cette prétendue désobéissance.</s>
+<s xml:id="m.j3.a1668.m06.s049" corresp="#o.j3.a1668.m06.s049">N'est-il pas vrai qu'alors, quand vous vous sentîtes prêtes à tomber, vous ne vous appuyâtes que sur l'espérance qu'on vous donnait que vous ne vous blesseriez pas, parce que Monseigneur l'Archevêque, qui vous faisait le commandement, répondait de votre âme, qu'il se chargeait de votre péché s'il y en avait, et qu'il vous défendrait devant Dieu ?</s>
+<pb n="281v"/><s xml:id="m.j3.a1668.m06.s050" corresp="#o.j3.a1668.m06.s050">On vous a dit tout cela, car on nous l'a dit à nous-mêmes, et l'on y ajoutait encore les promesses de la vie présente aussi bien que celles de la vie future, en assurant que toutes celles d'entre nous qui obéiraient n'auraient rien à craindre sous la protection d'un si puissant archevêque, qu'elles devraient tout attendre de son affection, et qu'il entreprenait de rendre leur maison plus florissante qu'elle ne l'avait jamais été.</s>
+<s xml:id="m.j3.a1668.m06.s051" corresp="#o.j3.a1668.m06.s051">Que l'un vous soit donc à présent la preuve de l'autre.</s>
+<s xml:id="m.j3.a1668.m06.s052" corresp="#o.j3.a1668.m06.s052">Monsieur l'Archevêque a certainement beaucoup de pouvoir auprès du roi, qui l'honore de son amitié, et l'on ne sait pas aussi bien jusqu'où va le pouvoir qu'il peut avoir auprès de Dieu.</s>
+<s xml:id="m.j3.a1668.m06.s053" corresp="#o.j3.a1668.m06.s053">Cependant il n'a pu, à ce que l'on dit, ou il n'a pas osé, ce qui est le plus vraisemblable, soutenir devant Sa Majesté les intérêts de son petit troupeau, ainsi qu'il l'appelle, quoique cela ne lui eût pas été difficile, puisque la piété de Sa Majesté se serait aisément laissé persuader par les fortes raisons qu'un archevêque avait à lui représenter sur ce point.</s>
+<pb n="282r"/><s xml:id="m.j3.a1668.m06.s054" corresp="#o.j3.a1668.m06.s054">Vous tiendrez-vous, après cela, fort assurées que, dans le terrible compte qu'il aura à rendre devant Dieu d'une administration aussi grande que celle qu'il lui a confiée, il lui reste encore, après avoir payé ses dettes, de quoi satisfaire pour la vôtre, dont il s'est rendu caution, et trouverez-vous l'assurance de votre salut assez bien fondée sur sa parole, qui vous manque déjà sur un point qui sans doute en dépendait davantage ?</s>
+<s xml:id="m.j3.a1668.m06.s055" corresp="#o.j3.a1668.m06.s055">Il vaut mieux, nos très chères sœurs, en croire la parole de Dieu, qui nous assure qu'il n'y a point de roi ni de puissant qui ose faire aucune recherche de ceux que Dieu aura perdus, ou s'opposer en rien à la justice de son jugement.</s>
+<s xml:id="m.j3.a1668.m06.s056" corresp="#o.j3.a1668.m06.s056">Ainsi ne mettons point notre confiance en l'homme, car notre salut ne peut venir que de Dieu, et si nous ne tâchons de l'assurer par la pénitence de nos péchés et par l'accomplissement de ses commandements, c'est inutilement qu'on s'efforce de rassurer nos consciences par des espérances trompeuses.</s>
+<s xml:id="m.j3.a1668.m06.s057" corresp="#o.j3.a1668.m06.s057">Et vous courrez le risque, nos très chères sœurs, de vous trouver à la fin de votre vie avec aussi peu de pouvoir de vous défendre de la colère de Dieu que vous en avez aujourd'hui de maintenir un droit qu'on va vous faire perdre avec tous les avantages qui en dépendent.</s>
+<s xml:id="m.j3.a1668.m06.s058" corresp="#o.j3.a1668.m06.s058">Plût à Dieu que vous fussiez du nombre de ceux pour le bien desquels toutes choses coopèrent : car, si cela était, cette occasion deviendrait pour vous un sujet de retourner à Dieu dans votre affliction et de rentrer dans la justice en ne consentant point à une intrusion injuste.</s>
+<pb n="282v"/><s xml:id="m.j3.a1668.m06.s059" corresp="#o.j3.a1668.m06.s059">Vous y êtes déjà obligées par l'acte de protestation que vous avez signé avec nous, et qui porterait témoignage de votre prévarication si vous prêtiez les mains à la perte du plus beau droit d'une communauté réformée.</s>
+<s xml:id="m.j3.a1668.m06.s060" corresp="#o.j3.a1668.m06.s060">La fermeté que vous témoignerez en cette occasion nous fera voir qu'il y a eu plus de surprise que de faiblesse en tout ce qu'on vous a engagées à faire contre nous jusqu'à présent, et nous aurons tant de joie de voir revivre parmi vous quelques étincelles du zèle de la justice que cela nous engagera plus que jamais à redoubler notre affection et nos prières envers Dieu pour obtenir une parfaite réunion entre nous, qui serait l'accomplissement de notre bonheur sur la terre et le plus grand gage de la miséricorde que Dieu voudrait nous faire à toutes dans l'éternité.</s>
+<s xml:id="m.j3.a1668.m06.s061" corresp="#o.j3.a1668.m06.s061">Ne doutez pas que nous ne vous parlions avec une véritable sincérité, et que, bien qu'il y en ait parmi vous dont les sentiments sont fort éloignés du souhait que nous faisons, nous ne laissions pas de leur pardonner et de les aimer, étant toujours sans changement de notre part, nos très chères sœurs, vos mères et vos sœurs, qui sont présentement à Port-Royal-des-Champs.</s></p>
+<list>
+<item><s xml:id="m.j3.a1668.m06.s062" corresp="#o.j3.a1668.m06.s062">Ce 17 juin 1668.</s></item>
+</list>
+      </div>
+    </body>
+  </text>
+</TEI>

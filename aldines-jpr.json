@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "reader": "port-royal",
+  "corpus": {
+    "id": "journal-port-royal",
+    "title": "Journal de l'abbaye de Port-Royal",
+    "subtitle": "Édition numérique · 1661-1696 · six tomes",
+    "author": "Religieuses de Port-Royal",
+    "editor": "Tony Gheeraert",
+    "contributors": [
+      "Claude (Anthropic) — transcription assistée, encodage et version modernisée, non révisés"
+    ],
+    "institution": null,
+    "laboratory": null,
+    "description": "Transcription diplomatique et version modernisée, alignées phrase à phrase, du Journal de l'abbaye de Port-Royal (BnF, Français 17774-17779). Édition provisoire, en cours de relecture.",
+    "source_edition": "BnF, département des Manuscrits, Français 17774-17779.",
+    "languages": [
+      "fr"
+    ],
+    "status": "Édition provisoire, transcription non révisée",
+    "publication_date": null,
+    "version": "0.1",
+    "license": "CC-BY 4.0",
+    "citation": null,
+    "identifiers": []
+  },
+  "sources": {
+    "directory": "tei",
+    "master": "tei/jpr.xml",
+    "manifest": "jpr-units.json",
+    "selection": null
+  },
+  "reading": {
+    "default_mode": "bilingual",
+    "show_marginalia": true,
+    "show_notes": true,
+    "show_page_numbers": true,
+    "show_column_markers": false,
+    "show_uncertainties": true,
+    "show_sentence_ids": false
+  },
+  "layers": {
+    "original": {
+      "label": "Texte original",
+      "lang": "fr"
+    },
+    "translation": {
+      "label": "Texte modernisé",
+      "lang": "fr"
+    }
+  },
+  "appearance": {
+    "theme": "light",
+    "font": "EB Garamond",
+    "font_size": 20,
+    "line_height": 1.65,
+    "content_width": 1200,
+    "column_ratio": 50,
+    "text_align": "left"
+  },
+  "editorial": {
+    "resources": [
+      "ressources/presentation.md",
+      "ressources/journal.md",
+      "ressources/conventions.md",
+      "ressources/volumes.md"
+    ],
+    "credits": null,
+    "home_image": "images/accueil-jpr.jpg",
+    "home_caption": "Journal des six derniers mois de l'année 1665, juillet.\nBnF, Français 17775, f. 1 (source gallica.bnf.fr / BnF).",
+    "home_alt": "Page de titre manuscrite du registre : « Journal des six derniers mois de l'année 1665. Juillet », suivie des premières lignes du mois.",
+    "home_intro": "Le registre tenu au jour le jour par les religieuses de Port-Royal, d'avril 1661 à mars 1696 : offices, élections, maladies et morts, persécutions et négociations avec l'archevêché.",
+    "home_edition": "Six tomes manuscrits (BnF, Français 17774-17779), en transcription originale et en version modernisée alignées phrase à phrase. Édition provisoire, en cours de relecture.",
+    "home_resources": "Présentation de l'édition, présentation du Journal, conventions de transcription et tableau des six volumes."
+  },
+  "publication": {
+    "output": "_site",
+    "base_path": "/journal-port-royal/",
+    "origin": "https://gheeraert.github.io"
+  }
+}

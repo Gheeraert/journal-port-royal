@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1689.m12">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : décembre 1689 : service de la sœur Madeleine-Christine ; mort de Mlle du Boulay (fol. 287r–288r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1689.m12">
+<pb n="287r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f619.item"/>
+<head><s xml:id="o.j6.a1689.m12.s001"><lb n="1"/>Decembre</s></head>
+<p><s xml:id="o.j6.a1689.m12.s002"><lb n="2"/>Le Jeudy 1.er Apres Tierces l'on fit le Conuoy puis l'on chanta Laudes &amp; la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign></s>
+<s xml:id="o.j6.a1689.m12.s003">Apres None Vespres &amp; <del rend="strikethrough">les</del> deux Nocturnes des Morts auec les Repons <del rend="strikethrough">puis</del> <add place="above">et en suitte</add> l'enterrement dont on reuint a 3. heures.</s>
+<s xml:id="o.j6.a1689.m12.s004">Au retour l'on dit Vespres du jour.</s></p>
+<p><s xml:id="o.j6.a1689.m12.s005"><lb n="3"/><note place="margin"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace <supplied reason="reliure">off</supplied>icia &amp; il y <supplied reason="reliure">au</supplied>oit d'assistans <supplied reason="reliure">{M.r|Monsieur}</supplied> Marigner <supplied reason="reliure">{M.r|Monsieur}</supplied> l'hermite <supplied reason="reliure">{M.r|Monsieur}</supplied> Sanson <supplied reason="reliure">le C</supplied>uré de Magny <supplied reason="reliure">le</supplied> vicaire de <supplied reason="reliure">Mo</supplied>ntigny nomé <supplied reason="reliure">{M.r|Monsieur}</supplied> du Breuil</note></s></p>
+<p><s xml:id="o.j6.a1689.m12.s006"><lb n="4"/>Le Vendredy 2.d l'on joignit Laudes a Matines</s>
+<s xml:id="o.j6.a1689.m12.s007">A 6. heures l'on dit le 3.e Nocturne qui fut chanté &amp; les <choice><abbr>R.</abbr><expan>Repons</expan></choice> aussy.</s>
+<s xml:id="o.j6.a1689.m12.s008">Puis la Messe de deuotion Prime &amp; Pretiosa</s></p>
+<p><s xml:id="o.j6.a1689.m12.s009"><lb n="5"/>Le Vendredy 9.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner donna les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> apres la grande Messe a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Mad. Scholastique postulante qui auoit plusieurs accidens qui faisoient craindre que la cause <del rend="strikethrough">n'en</del> <add place="above">de son mal</add> fut <unclear>d'</unclear>vn coup qu'elle auoit eu <add place="above">a</add> la teste il y auoit pres de deux Mois, qui la pouuoit conduire a la mort selon le jugement des Medecins qui croyoient qu'il s'étoit fait abces par le rapport que la fille faisoit de son mal</s>
+<pb n="286v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f618.item"/><fw type="head" place="top-right">Decembre 1689</fw></p>
+<p><s xml:id="o.j6.a1689.m12.s010"><lb n="1"/>Le Vendredy 16.e du Mois <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> du Boulay mourut.</s>
+<s xml:id="o.j6.a1689.m12.s011">Elle étoit allictée depuis quelques jours et sa maladie paroissoit la même chose que celle qu'elle auoit eue au Mois de Mars</s>
+<s xml:id="o.j6.a1689.m12.s012">Le Medecin luy auoit trouué la fieure tres forte le soir de ce jour cy &amp; toute la nuit on l'auoit entendue se plaindre beaucoup</s>
+<s xml:id="o.j6.a1689.m12.s013">Vne postulante qui couchoit dans la même chambre en auertit vne autre qui vint pour luy donner de la nourriture.</s>
+<s xml:id="o.j6.a1689.m12.s014">Celle cy la trouuant plus mal que l'ordinaire alla auertir vne <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> professe qui la trouua aussi fort mal.</s>
+<s xml:id="o.j6.a1689.m12.s015">Mais comme elle auoit le poulx bon elle ne connut point assez l'état de la malade.</s>
+<s xml:id="o.j6.a1689.m12.s016">Elle voulut luy faire prendre vn bouillon,</s>
+<s xml:id="o.j6.a1689.m12.s017">la malade en prit vn peu, puis fit vn geste comme le refusant et en même temps ses yeux changerent qui effrayerent la <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Professe qui prit la chandelle a sa main et s'en alla promptement auertir la <choice><abbr>M. P.</abbr><expan>Mere Prieure</expan></choice> laissant seule la fille qui étoit dans l'autre lit qui n'entendant plus vn peu de temps apres la malade eut vne si grande frayeur qu'elle se leua de son lit &amp; s'enfuit chercher du monde</s>
+<s xml:id="o.j6.a1689.m12.s018">Pendant cela <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> M. Cath. reuint plustost que la <choice><abbr>M. P.</abbr><expan>Mere Prieure</expan></choice> et comme elle approcha de la malade elle vit qu'elle acheuoit d'expirer</s>
+<s xml:id="o.j6.a1689.m12.s019">Ce qui la surprit comme on le peut croire &amp; la <choice><abbr>M. P.</abbr><expan>Mere Prieure</expan></choice> ne fut pas moins étonnée en arriuant de trouuer la <choice><abbr>D.lle</abbr><expan>Demoiselle</expan></choice> morte.</s>
+<s xml:id="o.j6.a1689.m12.s020">Il étoit
+<pb n="288r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f621.item"/><fw type="head" place="top-right">Decembre 1689</fw><fw type="folio" place="top-right">288</fw><lb n="1"/>alors vne heure &amp; entre la demie &amp; les trois quarts de deuant deux heures.</s>
+<s xml:id="o.j6.a1689.m12.s021"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange étant icy la <choice><abbr>M. P.</abbr><expan>Mere Prieure</expan></choice> l'auertit de cette mort pendant Matines ou il assistoit &amp; apres qu'elles furent dittes la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> fut dire vn De profundis a la <choice><abbr>Chamb.</abbr><expan>Chambre</expan></choice> de la defunte</s></p>
+<p><s xml:id="o.j6.a1689.m12.s022"><lb n="2"/>Le même Jour apres None l'on dit Vespres &amp; deux <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans chanter.</s>
+<s xml:id="o.j6.a1689.m12.s023">A l'heure de la lecture le 3.e</s></p>
+<p><s xml:id="o.j6.a1689.m12.s024"><lb n="3"/>Le Samedy 17.e Apres Tierces que l'on sonna a 9. heures a l'ordinaire l'on fit le Conuoy, puis l'on chanta Laudes la Messe &amp; l'enterrement en la même maniere que l'on auoit fait a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Louise Valerie.</s>
+<s xml:id="o.j6.a1689.m12.s025">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange qui officia <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Eustace &amp; Marigner furent Diacre &amp; soudiacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite Acolite.</s></p>
+<p><s xml:id="o.j6.a1689.m12.s026"><lb n="4"/>Le Samedy 31. Apres Vespres <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner donna les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> a Marie Cheualier qui étoit tombée malade d'vne pluresie le jour des Innocens</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1689.m12">
+<pb n="287r"/>
+<head><s xml:id="m.j6.a1689.m12.s001" corresp="#o.j6.a1689.m12.s001">Décembre.</s></head>
+<p><s xml:id="m.j6.a1689.m12.s002" corresp="#o.j6.a1689.m12.s002">Le jeudi 1er, après tierce, on fit le convoi, puis on chanta les laudes et la messe de requiem.</s>
+<s xml:id="m.j6.a1689.m12.s003" corresp="#o.j6.a1689.m12.s003">Après none, les vêpres et deux nocturnes des morts avec les répons, et ensuite l'enterrement, dont on revint à trois heures.</s>
+<s xml:id="m.j6.a1689.m12.s004" corresp="#o.j6.a1689.m12.s004">Au retour, on dit les vêpres du jour.</s></p>
+<p><s xml:id="m.j6.a1689.m12.s005" corresp="#o.j6.a1689.m12.s005">[En marge : M. Eustace officia, et il y avait pour assistants M. Marignier, M. L'Hermite, M. Sanson, le curé de Magny et le vicaire de Montigny, nommé M. du Breuil.]</s></p>
+<p><s xml:id="m.j6.a1689.m12.s006" corresp="#o.j6.a1689.m12.s006">Le vendredi 2, on joignit laudes à matines.</s>
+<s xml:id="m.j6.a1689.m12.s007" corresp="#o.j6.a1689.m12.s007">À six heures, on dit le troisième nocturne, qui fut chanté, et les répons aussi.</s>
+<s xml:id="m.j6.a1689.m12.s008" corresp="#o.j6.a1689.m12.s008">Puis la messe de dévotion, prime et Pretiosa.</s></p>
+<p><s xml:id="m.j6.a1689.m12.s009" corresp="#o.j6.a1689.m12.s009">Le vendredi 9, M. Marignier donna les sacrements après la grand-messe à ma sœur Madeleine-Scholastique, postulante, qui avait plusieurs accidents qui faisaient craindre que la cause de son mal ne fût un coup qu'elle avait reçu à la tête il y avait près de deux mois, lequel pouvait la conduire à la mort, selon le jugement des médecins, qui croyaient qu'il s'était fait un abcès, d'après le rapport que la fille faisait de son mal.</s>
+<pb n="286v"/></p>
+<p><s xml:id="m.j6.a1689.m12.s010" corresp="#o.j6.a1689.m12.s010">Le vendredi 16 du mois, Mlle du Boulay mourut.</s>
+<s xml:id="m.j6.a1689.m12.s011" corresp="#o.j6.a1689.m12.s011">Elle était alitée depuis quelques jours, et sa maladie paraissait la même que celle qu'elle avait eue au mois de mars.</s>
+<s xml:id="m.j6.a1689.m12.s012" corresp="#o.j6.a1689.m12.s012">Le médecin lui avait trouvé la fièvre très forte le soir de ce jour-ci, et toute la nuit on l'avait entendue se plaindre beaucoup.</s>
+<s xml:id="m.j6.a1689.m12.s013" corresp="#o.j6.a1689.m12.s013">Une postulante qui couchait dans la même chambre en avertit une autre, qui vint pour lui donner de la nourriture.</s>
+<s xml:id="m.j6.a1689.m12.s014" corresp="#o.j6.a1689.m12.s014">Celle-ci, la trouvant plus mal que d'ordinaire, alla avertir une sœur professe, qui la trouva aussi fort mal.</s>
+<s xml:id="m.j6.a1689.m12.s015" corresp="#o.j6.a1689.m12.s015">Mais comme elle avait le pouls bon, elle ne connut point assez l'état de la malade.</s>
+<s xml:id="m.j6.a1689.m12.s016" corresp="#o.j6.a1689.m12.s016">Elle voulut lui faire prendre un bouillon ;</s>
+<s xml:id="m.j6.a1689.m12.s017" corresp="#o.j6.a1689.m12.s017">la malade en prit un peu, puis fit un geste comme pour le refuser, et en même temps ses yeux changèrent, ce qui effraya la sœur professe, qui prit la chandelle à la main et s'en alla promptement avertir la mère prieure, laissant seule la fille qui était dans l'autre lit ; laquelle, n'entendant plus la malade un peu de temps après, eut une si grande frayeur qu'elle se leva de son lit et s'enfuit chercher du monde.</s>
+<s xml:id="m.j6.a1689.m12.s018" corresp="#o.j6.a1689.m12.s018">Pendant cela, ma sœur Marie-Catherine revint plus tôt que la mère prieure, et comme elle approchait de la malade, elle vit qu'elle achevait d'expirer.</s>
+<s xml:id="m.j6.a1689.m12.s019" corresp="#o.j6.a1689.m12.s019">Ce qui la surprit, comme on peut le croire, et la mère prieure ne fut pas moins étonnée de trouver en arrivant la demoiselle morte.</s>
+<pb n="288r"/><s xml:id="m.j6.a1689.m12.s020" corresp="#o.j6.a1689.m12.s020">Il était alors une heure, entre la demie et les trois quarts, avant deux heures.</s>
+<s xml:id="m.j6.a1689.m12.s021" corresp="#o.j6.a1689.m12.s021">M. de La Grange étant ici, la mère prieure l'avertit de cette mort pendant matines, auxquelles il assistait, et après qu'elles furent dites, la communauté alla dire un De profundis à la chambre de la défunte.</s></p>
+<p><s xml:id="m.j6.a1689.m12.s022" corresp="#o.j6.a1689.m12.s022">Le même jour, après none, on dit les vêpres et deux nocturnes des morts sans chanter.</s>
+<s xml:id="m.j6.a1689.m12.s023" corresp="#o.j6.a1689.m12.s023">À l'heure de la lecture, le troisième.</s></p>
+<p><s xml:id="m.j6.a1689.m12.s024" corresp="#o.j6.a1689.m12.s024">Le samedi 17, après tierce, qu'on sonna à neuf heures comme à l'ordinaire, on fit le convoi, puis on chanta les laudes, la messe et l'enterrement, de la même manière qu'on l'avait fait pour ma sœur Louise-Valérie.</s>
+<s xml:id="m.j6.a1689.m12.s025" corresp="#o.j6.a1689.m12.s025">Ce fut M. de La Grange qui officia ; MM. Eustace et Marignier furent diacre et sous-diacre, et M. L'Hermite acolyte.</s></p>
+<p><s xml:id="m.j6.a1689.m12.s026" corresp="#o.j6.a1689.m12.s026">Le samedi 31, après vêpres, M. Marignier donna les sacrements à Marie Chevalier, qui était tombée malade d'une pleurésie le jour des Innocents.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

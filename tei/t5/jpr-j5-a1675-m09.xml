@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1675.m09">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : septembre 1675 (fol. 199r–200r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1675.m09">
+<pb n="199r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f399.item"/>
+<fw type="head" place="top-right">1675. Septembre</fw>
+<fw type="folio" place="top-right">199</fw>
+<head><s xml:id="o.j5.a1675.m09.s001"><lb n="1"/>Septembre.</s></head>
+<p><s xml:id="o.j5.a1675.m09.s002"><lb n="2"/>Le Dimanche 1.er Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Francoise Agathe qui estoit tombée malade le Lundy precedent sans que sa maladie eust paru violente ny fort perilleuse empira beaucoup dans ce Septieme,</s>
+<s xml:id="o.j5.a1675.m09.s003">Elle n'eut presque point de connoissance <del rend="strikethrough">presque</del> pendant tout son acces,</s>
+<s xml:id="o.j5.a1675.m09.s004">Ce qui fit resoudre de la communier la nuit suivante pour prevenir celuy du Lundy craignant que sa teste ne se prit tout a fait.</s>
+<s xml:id="o.j5.a1675.m09.s005">En effet elle retomba dans le mesme accident a l'entrée de son redoublement, son poulx devint tres mechant et son visage changea tellement qu'on crut qu'il n'y avoit point de temps a perdre et qu'il falloit promptement luy donner l'extreme Onction,</s>
+<s xml:id="o.j5.a1675.m09.s006">Ce que l'on fit a deux heures et un quart auparavant que de dire None.</s>
+<s xml:id="o.j5.a1675.m09.s007">La connoissance luy revint durant que l'on disposoit toutes choses pour cela.</s>
+<s xml:id="o.j5.a1675.m09.s008">Elle demanda pardon elle mesme aux Soeurs et parla a plusieurs <del rend="strikethrough">la C</del> lors que la <choice><abbr>Com.té</abbr><expan>Communauté</expan></choice> fut retirée avec bien des larmes et de grands temoignages de charité et de tendresse.</s></p>
+<p><s xml:id="o.j5.a1675.m09.s009"><lb n="3"/>Le Mardy 3.e Nostre Mere etablit Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Elizabeth de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Anne <add place="above">2.de</add> Sousprieure</s>
+<s xml:id="o.j5.a1675.m09.s010">Elle le vint dire a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Francoise Agathe qui en temoigna une joye sensible toute mourante qu'elle estoit croyant qu'elle l'estoit a sa place et que si elle rechappoit elle ne la seroit plus.</s></p>
+<p><s xml:id="o.j5.a1675.m09.s011"><lb n="4"/>Le Vendredy 6. Elle mourut a onze heures et un quart du Soir apres une agonie tres violente ou elle estoit entrée a 5. heures qu'elle estoit demeurée sans parole quoy qu'il parut par quelques mouvemens qu'elle entendoit encore.</s>
+<s xml:id="o.j5.a1675.m09.s012">Elle n'estoit point revenue de son assoupissement depuis le Lundy et ne pouvoit dire que quelques paroles dans le temps mesme qu'elle avoit connoissance
+<pb n="199v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f400.item"/><fw type="head" place="top-right">1675. Septembre</fw><lb n="1"/>ayant quelque chose a la langue qui l'empeschoit de prono<supplied reason="reliure">ncer</supplied>.</s>
+<s xml:id="o.j5.a1675.m09.s013"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe fut toujours aupres d'elle pendant cet<supplied reason="reliure">te</supplied> agonie excepté le temps de son souper que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbu<supplied reason="reliure">isson</supplied> vint en sa place qui se retira quand il fut rentré.</s>
+<s xml:id="o.j5.a1675.m09.s014">La <choice><abbr>Com.té</abbr><expan>Communauté</expan></choice> <supplied reason="reliure">ne</supplied> sortit point non plus depuis sept heures que l'on appella cro<supplied reason="reliure">yant</supplied> qu'elle alloit passer.</s>
+<s xml:id="o.j5.a1675.m09.s015">On dit seulement Complies sans faire <supplied reason="reliure">de</supplied> lecture.</s></p>
+<p><s xml:id="o.j5.a1675.m09.s016"><lb n="2"/>Comme il estoit onze heures et demie lors que les prieres d'a<supplied reason="reliure">pres</supplied> la mort furent achevées on alla dire Matines au choeur <supplied reason="reliure">aupara</supplied>vant que de se coucher.</s></p>
+<p><s xml:id="o.j5.a1675.m09.s017"><lb n="3"/>Le Samedy 7.e Apres tierces l'on chanta Laudes des Morts, <supplied reason="reliure">puis</supplied> le Convoy au Cloistre, &amp; la grande Messe sur le corps.</s></p>
+<p><s xml:id="o.j5.a1675.m09.s018"><lb n="4"/>A deux heures on dit None apres lesquelles on chanta Vespres <supplied reason="reliure">des</supplied> Morts et deux Nocturnes avec les Repons.</s>
+<s xml:id="o.j5.a1675.m09.s019">A quatre heur<supplied reason="reliure">es</supplied> Vespres de la feste de la Nativité de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Vierge</s></p>
+<p><s xml:id="o.j5.a1675.m09.s020"><lb n="5"/>A 6. heures et un quart le 3.e Nocturne sans les <choice><abbr>R.</abbr><expan>Repons</expan></choice> puis l'e<supplied reason="reliure">nter</supplied>rement ou il assista <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe qui le fit <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bor<supplied reason="reliure">el</supplied> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bureau, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Maistre, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Tillemont et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Constan<supplied reason="reliure">t</supplied>.</s>
+<s xml:id="o.j5.a1675.m09.s021">Et Complies en suitte</s></p>
+<p><s xml:id="o.j5.a1675.m09.s022"><lb n="6"/>Le Lundy 23.e Nostre Mere proposa au Chapitre Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> An<supplied reason="reliure">thoinette</supplied> Christine pour la profession, et Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Francoise Agnes de <supplied reason="reliure">{S.te|Sainte}</supplied> Marthe pour l'habit.</s></p>
+<p><s xml:id="o.j5.a1675.m09.s023"><lb n="7"/>Le mesme Jour apres Vespres on chanta <choice><abbr>Vesp.</abbr><expan>Vespres</expan></choice> et un <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des <supplied reason="reliure">Morts</supplied> avec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour le bout de l'an de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Sens.</s></p>
+<p><s xml:id="o.j5.a1675.m09.s024"><lb n="8"/>Le Mardy 24.e Apres tierces Laudes la Messe <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi></s></p>
+<p><s xml:id="o.j5.a1675.m09.s025"><lb n="9"/>Le Vendredy 27.e On prit les voix pour Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Christine</s>
+<s xml:id="o.j5.a1675.m09.s026">E<supplied reason="reliure">t</supplied> <choice><abbr>N.M.</abbr><expan>Nostre Mere</expan></choice> proposa en mesme temps de les prendre quelqu'un des jours suivans pour Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Isabelle Genevieve</s>
+<pb n="200r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f401.item"/><fw type="head" place="top-right">1675 Septembre</fw><fw type="folio" place="top-right">200</fw></p>
+<p><s xml:id="o.j5.a1675.m09.s027"><lb n="1"/>Le Lundy 30.e On chanta Vespres et un Nocturne des Morts avec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour le bout de l'an de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> D'andilly</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1675.m09">
+<pb n="199r"/>
+<head><s xml:id="m.j5.a1675.m09.s001" corresp="#o.j5.a1675.m09.s001">Septembre.</s></head>
+<p><s xml:id="m.j5.a1675.m09.s002" corresp="#o.j5.a1675.m09.s002">Le dimanche 1er, ma sœur Françoise-Agathe, tombée malade le lundi précédent sans que sa maladie eût paru violente ni fort périlleuse, empira beaucoup en ce septième jour.</s>
+<s xml:id="m.j5.a1675.m09.s003" corresp="#o.j5.a1675.m09.s003">Elle n'eut presque pas de connaissance pendant tout son accès.</s>
+<s xml:id="m.j5.a1675.m09.s004" corresp="#o.j5.a1675.m09.s004">Ce qui fit résoudre de lui donner la communion la nuit suivante, pour prévenir l'accès du lundi, de crainte que sa tête ne se prît tout à fait.</s>
+<s xml:id="m.j5.a1675.m09.s005" corresp="#o.j5.a1675.m09.s005">En effet, elle retomba dans le même accident au début de son redoublement ; son pouls devint très mauvais, et son visage changea tellement qu'on crut qu'il n'y avait pas de temps à perdre et qu'il fallait promptement lui donner l'extrême-onction.</s>
+<s xml:id="m.j5.a1675.m09.s006" corresp="#o.j5.a1675.m09.s006">Ce qu'on fit à deux heures et quart, avant de dire None.</s>
+<s xml:id="m.j5.a1675.m09.s007" corresp="#o.j5.a1675.m09.s007">La connaissance lui revint pendant que l'on disposait toutes choses pour cela.</s>
+<s xml:id="m.j5.a1675.m09.s008" corresp="#o.j5.a1675.m09.s008">Elle demanda elle-même pardon aux sœurs et parla à plusieurs, quand la communauté se fut retirée, avec bien des larmes et de grands témoignages de charité et de tendresse.</s></p>
+<p><s xml:id="m.j5.a1675.m09.s009" corresp="#o.j5.a1675.m09.s009">Le mardi 3, notre Mère établit ma sœur Élisabeth de Sainte-Anne seconde sous-prieure.</s>
+<s xml:id="m.j5.a1675.m09.s010" corresp="#o.j5.a1675.m09.s010">Elle vint le dire à ma sœur Françoise-Agathe, qui en témoigna une joie sensible, toute mourante qu'elle était, croyant qu'elle l'était à sa place et que, si elle en réchappait, elle ne le serait plus.</s></p>
+<p><s xml:id="m.j5.a1675.m09.s011" corresp="#o.j5.a1675.m09.s011">Le vendredi 6, elle mourut à onze heures et quart du soir, après une très violente agonie où elle était entrée à cinq heures, demeurée sans parole, quoiqu'il parût à quelques mouvements qu'elle entendait encore.</s>
+<pb n="199v"/><s xml:id="m.j5.a1675.m09.s012" corresp="#o.j5.a1675.m09.s012">Elle n'était pas revenue de son assoupissement depuis le lundi et ne pouvait dire que quelques paroles, même dans les moments où elle avait sa connaissance, ayant à la langue quelque chose qui l'empêchait d'articuler.</s>
+<s xml:id="m.j5.a1675.m09.s013" corresp="#o.j5.a1675.m09.s013">M. de Sainte-Marthe resta toujours auprès d'elle pendant cette agonie, sauf pendant son souper, où M. de Boisbuisson vint à sa place et se retira quand il fut revenu.</s>
+<s xml:id="m.j5.a1675.m09.s014" corresp="#o.j5.a1675.m09.s014">La communauté ne sortit pas non plus depuis sept heures, où on l'appela, croyant qu'elle allait passer.</s>
+<s xml:id="m.j5.a1675.m09.s015" corresp="#o.j5.a1675.m09.s015">On dit seulement Complies, sans faire de lecture.</s></p>
+<p><s xml:id="m.j5.a1675.m09.s016" corresp="#o.j5.a1675.m09.s016">Comme il était onze heures et demie quand les prières d'après la mort furent achevées, on alla dire Matines au chœur avant de se coucher.</s></p>
+<p><s xml:id="m.j5.a1675.m09.s017" corresp="#o.j5.a1675.m09.s017">Le samedi 7, après Tierce, on chanta les Laudes des morts, puis le convoi au cloître, et la grand-messe sur le corps.</s></p>
+<p><s xml:id="m.j5.a1675.m09.s018" corresp="#o.j5.a1675.m09.s018">À deux heures on dit None, après laquelle on chanta les Vêpres des morts et deux nocturnes avec les répons.</s>
+<s xml:id="m.j5.a1675.m09.s019" corresp="#o.j5.a1675.m09.s019">À quatre heures, les Vêpres de la fête de la Nativité de la sainte Vierge.</s></p>
+<p><s xml:id="m.j5.a1675.m09.s020" corresp="#o.j5.a1675.m09.s020">À six heures et quart, le troisième nocturne sans les répons, puis l'enterrement, auquel assistèrent M. de Sainte-Marthe, qui le fit, M. Borel, M. Bureau, M. Le Maistre, M. de Tillemont et M. Constant.</s>
+<s xml:id="m.j5.a1675.m09.s021" corresp="#o.j5.a1675.m09.s021">Et Complies ensuite.</s></p>
+<p><s xml:id="m.j5.a1675.m09.s022" corresp="#o.j5.a1675.m09.s022">Le lundi 23, notre Mère proposa au chapitre ma sœur Antoinette-Christine pour la profession, et ma sœur Françoise-Agnès de Sainte-Marthe pour l'habit.</s></p>
+<p><s xml:id="m.j5.a1675.m09.s023" corresp="#o.j5.a1675.m09.s023">Le même jour, après Vêpres, on chanta les Vêpres et un nocturne des morts avec les répons pour le bout de l'an de M. de Sens.</s></p>
+<p><s xml:id="m.j5.a1675.m09.s024" corresp="#o.j5.a1675.m09.s024">Le mardi 24, après Tierce, Laudes, la messe et le Libera.</s></p>
+<p><s xml:id="m.j5.a1675.m09.s025" corresp="#o.j5.a1675.m09.s025">Le vendredi 27, on prit les voix pour ma sœur Christine.</s>
+<s xml:id="m.j5.a1675.m09.s026" corresp="#o.j5.a1675.m09.s026">Et notre Mère proposa en même temps de les prendre l'un des jours suivants pour ma sœur Isabelle-Geneviève.</s>
+<pb n="200r"/></p>
+<p><s xml:id="m.j5.a1675.m09.s027" corresp="#o.j5.a1675.m09.s027">Le lundi 30, on chanta les Vêpres et un nocturne des morts avec les répons pour le bout de l'an de M. d'Andilly.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

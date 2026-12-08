@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j1.a1661.m10">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. I : octobre 1661 (fol. 44r–46r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17774</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b9063803w</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j1.a1661.m10">
+<pb n="44r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f50.item"/>
+<p><s xml:id="o.j1.a1661.m10.s001"><lb n="1"/>Au mois d'Octobre 5. ou 6. semaines environ aprés la visite <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice>
+<lb n="2"/>crut devoir écrire la lettre qui suit à <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Doyen, dont on n'avoit sceu
+<lb n="3"/>aucune nouvelle depuis qu'il en avoit fait la conclusion.</s></p>
+<p type="piece"><s xml:id="o.j1.a1661.m10.s002"><lb n="4"/>Monsieur,</s>
+<s xml:id="o.j1.a1661.m10.s003">Il y auroit desja quelque temps que je me serois
+<lb n="5"/>donné l'honneur de vous supplier tres <choice><abbr>humblem<hi rend="sup">t</hi></abbr><expan>humblement</expan></choice> de vous souvenir de <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice>
+<lb n="6"/>si je n'avois cru qu'il ne <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> falloit pas presser dans vos grandes <choice><abbr>occupa<hi rend="sup">ons</hi></abbr><expan>occupations</expan></choice>
+<lb n="7"/>et qu'aprés nous avoir donné tant d'heures de votre loisir pour vous appli<lb n="8" break="no"/>quer à la visite de ce Monastere, il estoit raisonnable de vous laisser quel<lb n="9" break="no"/>ques semaines attendre votre commodité, avant que d'oser <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> solliciter
+<lb n="10"/>de donner une heureuse fin au travail que votre charité vous a fait
+<lb n="11"/>prendre pour cette maison.</s>
+<s xml:id="o.j1.a1661.m10.s004">Je ne puis, Monsieur, que je n'espere cette
+<lb n="12"/>justice de votre part, puis qu'aprés la <choice><abbr>declara<hi rend="sup">on</hi></abbr><expan>declaration</expan></choice> que <choice><abbr>S.M.</abbr><expan>Sa Majesté</expan></choice> a eu la bonté
+<lb n="13"/>de <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> faire par la lettre qu'elle me fit l'<choice><abbr>hon<hi rend="sup">r</hi></abbr><expan>honneur</expan></choice> de m'écrire du 6. May, qu'elle
+<lb n="14"/>n'avoit point pretendu supprimer notre Monastere par une deffense ab<lb n="15" break="no"/>solüe de ne plus recevoir à l'avenir des novices, mais <choice><abbr>seulem<hi rend="sup">t</hi></abbr><expan>seulement</expan></choice> jusqu'à un
+<lb n="16"/>nouvel ordre qui seroit donné par autorité Ecclesiastique, lorsqu'il auroit
+<lb n="17"/>esté pourveu à nostre Couvent d'un superieur et directeur d'une capacité
+<lb n="18"/>et pieté reconnües, ce qui nous fut encore confirmé par celle que <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le
+<lb n="19"/>Tellier se donna la peine de m'écrire en mesme temps, où il <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> mandoit,
+<lb n="20"/>qu'il ne se pouvoit dispenser de <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> dire que <choice><abbr>S.M.</abbr><expan>Sa Majesté</expan></choice> n'avoit jamais pre<lb n="21" break="no"/>tendu <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> oster <choice><abbr>p<hi rend="sup">r</hi></abbr><expan>pour</expan></choice> toujours la faculté de recevoir des pensionnaires et des
+<lb n="22"/>Novices, mais <choice><abbr>seulem<hi rend="sup">t</hi></abbr><expan>seulement</expan></choice> jusqu'à ce que par l'autorité de <choice><abbr>M<hi rend="sup">rs</hi></abbr><expan>Messieurs</expan></choice> les <choice><abbr>g.</abbr><expan>grands</expan></choice> Vicaires,
+<lb n="23"/>l'on eust estably <choice><abbr>p<hi rend="sup">r</hi></abbr><expan>pour</expan></choice> superieur dans notre Monastere un Ecclesiastique
+<lb n="24"/>d'une creance non suspecte en la place de <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de Singlin, aprés quoi
+<lb n="25"/>nous pourrions recevoir en toute liberté et prendre suivant notre insti<lb n="26" break="no"/>tution les filles qui se presenteroient pour estre pensionnaires ou novices.</s>
+<s xml:id="o.j1.a1661.m10.s005"><lb n="27"/>Il y a long temps que <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> aurions pu <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> supplier de <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> remettre dans l'estat
+<lb n="28"/>où le Roi a voulu que <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> fussions remises aussitost aprés qu'on auroit
+<lb n="29"/>executé le changement qui s'est fait dans ce monastere il y a <choice><abbr>plus<hi rend="sup">rs</hi></abbr><expan>plusieurs</expan></choice>
+<lb n="30"/>mois, mais la peine que <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> avez voulu prendre de <choice><abbr>f.</abbr><expan>faire</expan></choice> la visite de
+<pb n="44v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f51.item"/><lb n="1"/>cette maison avec tant de soin et d'exactitude nous a portées à diffe<lb n="2" break="no"/>rer à vous en parler que vous ne l'eussiez <choice><abbr>entierem<hi rend="sup">t</hi></abbr><expan>entierement</expan></choice> achevée, afin
+<lb n="3"/>qu'ayant reconnu notre innocence et la pureté de nostre foi, vous
+<lb n="4"/>fussiez encore plus persuadé de la justice de notre <choice><abbr>retablissem<hi rend="sup">t</hi></abbr><expan>retablissement</expan></choice>
+<lb n="5"/>que le Roi a remis <choice><abbr>entierem<hi rend="sup">t</hi></abbr><expan>entierement</expan></choice> à votre autorité, sa pieté luy ayan<supplied reason="reliure">t</supplied>
+<lb n="6"/>bien fait connoistre que Dieu avoit attaché ces sortes d'affaires à
+<lb n="7"/>la puissance de l'Eglise.</s>
+<s xml:id="o.j1.a1661.m10.s006">C'est pourquoi, Monsieur, n'y ayant
+<lb n="8"/>aucun sujet de douter que <choice><abbr>S.M.</abbr><expan>Sa Majesté</expan></choice> ne trouve bon que nous repre<lb n="9" break="no"/>nions nos pensionnaires et nos novices, selon la parole Royale
+<lb n="10"/>qu'elle a daigné nous en donner, nous nous tenons encore plus
+<lb n="11"/>asseurées que vous l'agreerez, par la connoissance plus par<lb n="12" break="no"/>ticuliere que vous avez de l'estat de ce monastere.</s>
+<s xml:id="o.j1.a1661.m10.s007">Ainsi, <choice><abbr>Mons<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>
+<lb n="13"/>nous <add place="above">n'</add>attendons que votre ordre pour leur donner l'entrée qu'<lb n="14" break="no"/>elles desirent depuis tant de temps avec tant d'ardeur et pour
+<lb n="15"/>secher les larmes qu'elles n'ont point cessé de répandre depuis
+<lb n="16"/>une si dure <choice><abbr>separa<hi rend="sup">on</hi></abbr><expan>separation</expan></choice>.</s>
+<s xml:id="o.j1.a1661.m10.s008">Elles attribueront leur bonheur à la
+<lb n="17"/>pieté de <choice><abbr>S.M<hi rend="sup">té</hi></abbr><expan>Sa Majesté</expan></choice> <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> elles n'ont attribué leur disgrace qu'à son
+<lb n="18"/>Zele, et nous nous trouverons obligées de redoubler nos vœux
+<lb n="19"/>pour sa prosperité, et de vous en temoigner aussi, <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>, notre
+<lb n="20"/>reconnoissance auprés de Dieu par les prieres que nous lui
+<lb n="21"/>offrirons toute notre vie afin qu'il vous comble de ses benedic<lb n="22" break="no"/>tions et de ses graces.</s>
+<s xml:id="o.j1.a1661.m10.s009"><choice><abbr>Cet</abbr><expan>etc.</expan></choice></s></p>
+<p><s xml:id="o.j1.a1661.m10.s010"><lb n="23"/><choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Doyen aprés avoir receu cette lettre promit qu'il
+<lb n="24"/>en écriroit à la Cour.</s></p>
+<p><s xml:id="o.j1.a1661.m10.s011"><lb n="25"/><choice><abbr>N. Mere</abbr><expan>Nostre Mere</expan></choice> avoit escrit en mesme temps à <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Tellier sur
+<lb n="26"/>le mesme sujet.</s>
+<s xml:id="o.j1.a1661.m10.s012">Voici la copie de sa lettre.</s></p>
+<head><s xml:id="o.j1.a1661.m10.s013"><lb n="27"/>Monseigneur,</s></head>
+<p type="piece"><s xml:id="o.j1.a1661.m10.s014"><lb n="28"/>Aprés avoir donné tant de marques de notre profond respect
+<lb n="29"/>pour les ordres du Roi par l'exacte obeissance que nous avons
+<lb n="30"/>rendüe à tous ceux qui nous ont esté donnez de sa part depuis
+<lb n="31"/>quelques mois, il me semble que ce seroit avoir moins d'es<lb n="32" break="no"/>time de sa bonté que de sa puissance si nous differions
+<lb n="33"/>encore de l'implorer ayant entre les mains les gages qu'il
+<fw type="catch" place="bottom">luy a</fw><pb n="45r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f51.item"/><fw type="folio" place="top-right">45.</fw><lb n="1"/>lui a plu de nous donner de cette douceur qui lui est si naturelle.</s>
+<s xml:id="o.j1.a1661.m10.s015"><lb n="2"/>Car vous pouvez vous souvenir, Monseigneur, que dans le temps
+<lb n="3"/>mesme que l'on avoit taché davantage d'aigrir <choice><abbr>S.M<hi rend="sup">té</hi></abbr><expan>Sa Majesté</expan></choice> contre
+<lb n="4"/>nous, elle ne dédaigna pas de nous engager sa parole royale
+<lb n="5"/>dont vous fustes alors le depositaire, nous ayant fait sçavoir
+<lb n="6"/>par la lettre que vous me fistes l'<choice><abbr>hon<hi rend="sup">r</hi></abbr><expan>honneur</expan></choice> de m'escrire le 6. de Mai
+<lb n="7"/>que son intention estoit tres éloignée de vouloir destruire et
+<lb n="8"/>supprimer cette maison en nous interdisant pour toujours
+<lb n="9"/>d'y recevoir des filles, mais que dez que les superieurs qui la
+<lb n="10"/>gouvernoient s'en <del rend="strikethrough">f</del>seroient retirez, et que <choice><abbr>M<hi rend="sup">rs</hi></abbr><expan>Messieurs</expan></choice> les <choice><abbr>G.</abbr><expan>grands</expan></choice> Vicaires
+<lb n="11"/>ou ceux qu'ils y auroient establis auroient pris connoissance
+<lb n="12"/>de notre conduitte, <choice><abbr>S.M<hi rend="sup">té</hi></abbr><expan>Sa Majesté</expan></choice> nous permettroit de reprendre des
+<lb n="13"/>filles <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> auparavant pour estre pensionnaires et Novices.</s>
+<s xml:id="o.j1.a1661.m10.s016"><lb n="14"/>Je n'entre pas en doute, <choice><abbr>Monseig<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice>, que nous n'ayons sujet
+<lb n="15"/>de nous appuyer <choice><abbr>entierem<hi rend="sup">t</hi></abbr><expan>entierement</expan></choice> sur cette promesse si juste, et
+<lb n="16"/>n'osant pas détourner <choice><abbr>S.M<hi rend="sup">té</hi></abbr><expan>Sa Majesté</expan></choice> des grandes et importantes
+<lb n="17"/><choice><abbr>occupa<hi rend="sup">ons</hi></abbr><expan>occupations</expan></choice> qu'elle se donne pour le bonheur de ses peuples,
+<lb n="18"/>Nous avons cru que vous auriez la bonté de l'en faire sou<lb n="19" break="no"/>venir, et de lui representer que la visite <unclear>si exacte</unclear> qui nous
+<lb n="20"/>vient d'estre faite, et que je ne croi pas qui puisse estre de<lb n="21" break="no"/>savantageuse à cette maison, puisque les <choice><abbr>ordon<hi rend="sup">ces</hi></abbr><expan>ordonnances</expan></choice> qui y ont
+<lb n="22"/>esté faites ne presuposent point que nous ayons eu besoin
+<lb n="23"/>d'estre redressées ni dans la foi, ni dans les mœurs, doit per<lb n="24" break="no"/>suader <choice><abbr>S.M<hi rend="sup">té</hi></abbr><expan>Sa Majesté</expan></choice> de l'innocence de ses servantes, et lui donner
+<lb n="25"/>lieu de jetter un de ses regards favorables sur tant de filles
+<lb n="26"/>affligées, qui n'ayant plus d'autre part à tout ce qui se passe
+<lb n="27"/>dans le monde que celle de prier Dieu, et de le faire par<lb n="28" break="no"/><choice><abbr>ticulierem<hi rend="sup">t</hi></abbr><expan>ticulierement</expan></choice> pour la gloire et la prosperité de toute la
+<lb n="29"/>maison royale, ne demandent point d'autres faveurs que
+<lb n="30"/>la liberté de s'y employer dans la tranquilité et dans le
+<lb n="31"/>repos de leur solitude, et à pouvoir continuer une succes<lb n="32" break="no"/>sion de personnes qui estant <choice><abbr>entierem<hi rend="sup">t</hi></abbr><expan>entierement</expan></choice> devoüées au
+<lb n="33"/>service de Dieu à qui elles rendent aux pieds des Autels
+<lb n="34"/>une <choice><abbr>adora<hi rend="sup">on</hi></abbr><expan>adoration</expan></choice> continuelle, le seront aussi par une nou<lb n="35" break="no"/>velle <choice><abbr>obliga<hi rend="sup">on</hi></abbr><expan>obligation</expan></choice> à celui de sa Majesté.</s>
+<s xml:id="o.j1.a1661.m10.s017">C'est ce que nous
+<lb n="36"/>esperons de la justice de <choice><abbr>S.M<hi rend="sup">té</hi></abbr><expan>Sa Majesté</expan></choice> et de la protection
+<lb n="37"/>dont il vous plaist de nous honorer, qui m'obligera
+<pb n="45v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f52.item"/><lb n="1"/>avec toute cette maison de vous en témoigner une recon<lb n="2" break="no"/>noissance auprés de Dieu comme estant avec tout le <unclear>fon<supplied reason="reliure">d</supplied></unclear>
+<lb n="3"/>de respect.</s></p>
+<p><s xml:id="o.j1.a1661.m10.s018"><lb n="4"/>Le 20. Octobre 1661. <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> ayant appris que <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Nonce
+<lb n="5"/>devoit aller trouver <choice><abbr>M<hi rend="sup">rs</hi></abbr><expan>Messieurs</expan></choice> les <choice><abbr>gr.</abbr><expan>grands</expan></choice> Vicaires pour leur faire
+<lb n="6"/>revoquer leur <choice><abbr>p<hi rend="sup">r</hi></abbr><expan>premier</expan></choice> <choice><abbr>Mandem<hi rend="sup">t</hi></abbr><expan>Mandement</expan></choice> touchant la signature, elle en
+<lb n="7"/>donna avis à la <choice><abbr>Comm<hi rend="sup">te</hi></abbr><expan>Communauté</expan></choice> nous recommandant tres expresse<lb n="8" break="no"/>ment de beaucoup prier Dieu qu'il éclairast et fortifiast
+<lb n="9"/>par son esprit Saint <choice><abbr>M<hi rend="sup">rs</hi></abbr><expan>Messieurs</expan></choice> les grands Vicaires particulierement <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>
+<lb n="10"/>de Contes Doyen duquel nous estions obligées de reconnoistre la charité par
+<lb n="11"/>nos prieres et nos gemissements vers Dieu, n'estant pas capables d'autre chos<supplied reason="reliure">e</supplied>.</s>
+<s xml:id="o.j1.a1661.m10.s019"><lb n="12"/>Elle nous representa qu'autant que nostre profession nous oblige à nous
+<lb n="13"/>separer de toutes les choses qui ne nous regardent point, et à ne prendre
+<lb n="14"/>aucune part dans les affaires du monde, autant elle nous engage à
+<lb n="15"/>avoir du sentiment et du Zele pour celles de l'Eglise, que nous ne pou<lb n="16" break="no"/>vions mieux temoigner qu'en nous humiliant profondement devant
+<lb n="17"/>Dieu, et en lui offrant nos larmes et nos prieres pour elle et pour ceux qui
+<lb n="18"/>en sont les colonnes et les pasteurs.</s>
+<s xml:id="o.j1.a1661.m10.s020">Elle ordonna quelques prieres gene<lb n="19" break="no"/>rales, pour attirer la grace de Dieu sur <choice><abbr>M<hi rend="sup">rs</hi></abbr><expan>Messieurs</expan></choice> les grands Vicaires, outr<supplied reason="reliure">e</supplied>
+<lb n="20"/>celle que chacune faisoit en son particulier pour ce sujet.</s></p>
+<p><s xml:id="o.j1.a1661.m10.s021"><lb n="21"/>Le dernier jour d'octobre <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> fit assembler les <choice><abbr>S<hi rend="sup">rs</hi></abbr><expan>Sœurs</expan></choice> de la <choice><abbr>Comm<hi rend="sup">te</hi></abbr><expan>Communauté</expan></choice>
+<lb n="22"/>aprés Vespres pour leur faire sçavoir la conclusion du dernier entre<lb n="23" break="no"/>tien que <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Nonce avoit eu avec <choice><abbr>M<hi rend="sup">rs</hi></abbr><expan>Messieurs</expan></choice> les <choice><abbr>G.</abbr><expan>grands</expan></choice> Vicaires, dans lequel
+<lb n="24"/>ils s'estoient resolus pour ceder à la violence de retracter ce qu'ils a<lb n="25" break="no"/>voient fait, et de faire un nouveau <choice><abbr>mandem<hi rend="sup">t</hi></abbr><expan>mandement</expan></choice> conforme au desir
+<lb n="26"/>de <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Nonce.</s>
+<s xml:id="o.j1.a1661.m10.s022">Elle nous representa <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> l'affliction de l'Eglise
+<lb n="27"/>dans laquelle la persecution de ce monastere estoit enfermée <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice>
+<lb n="28"/>devoit estre un nouveau motif de mieux celebrer la feste de tous
+<lb n="29"/>les Saints, dont on venoit de dire Vespres, qui ne sont devenus citoy<lb n="30" break="no"/>ens de l'Eglise du Ciel, que parce qu'ils ont combatu et souffert dans
+<lb n="31"/>celle de la terre pour conserver la verité et la justice.</s>
+<s xml:id="o.j1.a1661.m10.s023">Elle nous re<lb n="32" break="no"/>commanda sur tout de redoubler nos prieres pour <choice><abbr>M<hi rend="sup">rs</hi></abbr><expan>Messieurs</expan></choice> les grands Vi<lb n="33" break="no"/>caires, et de nous offrir de nouveau à Dieu pour faire et souffrir
+<lb n="34"/>tout ce qu'il lui plairoit.</s>
+<s xml:id="o.j1.a1661.m10.s024">Toute la <choice><abbr>Comm<hi rend="sup">te</hi></abbr><expan>Communauté</expan></choice> temoigna estre sensible<lb n="35" break="no"/>ment touchée d'une part de voir l'Eglise si affligée : Mais elle se
+<lb n="36"/>trouva de l'autre dans une disposition de cœur de dire à Dieu
+<fw type="catch" place="bottom">coe David</fw><pb n="46r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f52.item"/><fw type="folio" place="top-right">46.</fw><lb n="1"/>comme David. Que sa Grace et sa misericorde est meilleure que
+<lb n="2"/>toutes les vies, plusieurs temoignant par leur contenance, leurs larmes
+<lb n="3"/>et leurs paroles, qu'elles craignoient beaucoup moins la mort et toutes les
+<lb n="4"/>autres peines qu'on leur pouvoit <choice><abbr>f.</abbr><expan>faire</expan></choice> souffrir, que de faire quelque chos<supplied reason="reliure">e</supplied>
+<lb n="5"/>qui pust desplaire à Dieu, et blesser la pureté de leur conscience.</s>
+<s xml:id="o.j1.a1661.m10.s025">Aprés
+<lb n="6"/>quoi <unclear>fut sortie</unclear> du Chapitre presque toutes les Sœurs furent repandre leur
+<lb n="7"/>cœur devant Dieu, les unes se prosternant devant le <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> <choice><abbr>Sacrem<hi rend="sup">t</hi></abbr><expan>Sacrement</expan></choice>, les
+<lb n="8"/>autres priant les bras en croix, chacune selon l'instinct de sa pieté.</s></p>
+<p><s xml:id="o.j1.a1661.m10.s026"><lb n="9"/>Quelques jours aprés <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Doyen vint voir <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> pour lui faire
+<lb n="10"/>sçavoir la reponse que <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Tellier avoit fait à la lettre qu'il lui
+<lb n="11"/>avoit escrite <choice><abbr>p<hi rend="sup">r</hi></abbr><expan>pour</expan></choice> le prier de s'employer auprés du Roy pour le resta<lb n="12" break="no"/>blissement de la maison, dans laquelle il n'avoit rien trouvé à reprendre,
+<lb n="13"/>mais au contraire beaucoup de pieté.</s>
+<s xml:id="o.j1.a1661.m10.s027">A quoi <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Tellier avoit re<lb n="14" break="no"/>pondu, qu'il en avoit parlé au Roy, et qu'il lui avoit fait voir la
+<lb n="15"/>lettre qu'il lui avoit escrite en faveur des <choice><abbr>R<hi rend="sup">ses</hi></abbr><expan>Religieuses</expan></choice> de <choice><abbr>P.R.</abbr><expan>Port-Royal</expan></choice> mais que <choice><abbr>S.M.</abbr><expan>Sa Majesté</expan></choice>
+<lb n="16"/>jugeoit à propos de remettre ce <choice><abbr>restablissem<hi rend="sup">t</hi></abbr><expan>restablissement</expan></choice> à un autre temps.</s>
+<s xml:id="o.j1.a1661.m10.s028"><lb n="17"/>Il n'est pas besoin d'expliquer ce que signifie cette parole.</s>
+<s xml:id="o.j1.a1661.m10.s029">On voit
+<lb n="18"/>assez <choice><abbr>clairem<hi rend="sup">t</hi></abbr><expan>clairement</expan></choice> que ce temps est celui de la signature, qui est un pi<lb n="19" break="no"/>ege que nos ennemis <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> ont tendu, et par lequel il y a long temps qu'ils
+<lb n="20"/>esperent de nous perdre.</s>
+<s xml:id="o.j1.a1661.m10.s030"><choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> qui entendoit assez le sens de cette
+<lb n="21"/>parole, en dit un mot à <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Doyen qui l'exhorta fort à signer sim<lb n="22" break="no"/>plement, lui disant que si elle ne le faisoit, elle perdroit sa maison,
+<lb n="23"/>et qu'elle en repondroit en sa personne, parceque quoiqu'elle eust une
+<lb n="24"/>grande <choice><abbr>Comm<hi rend="sup">te</hi></abbr><expan>Communauté</expan></choice> neanmoins le respect et la creance que toutes ses
+<lb n="25"/>filles avoient en elle, faisoit que tout dependoit d'elle.</s>
+<s xml:id="o.j1.a1661.m10.s031">Ce qu'il ne
+<lb n="26"/>lui disoit pas par menace, mais fort <choice><abbr>bonnem<hi rend="sup">t</hi></abbr><expan>bonnement</expan></choice> et par conseil.</s>
+<s xml:id="o.j1.a1661.m10.s032">Ensuite
+<lb n="27"/>pour la mieux persuader il lui dit, que tout cela n'estoit rien, qu'il
+<lb n="28"/>viendroit un temps où tout s'eclairciroit.</s>
+<s xml:id="o.j1.a1661.m10.s033">A quoi <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> repondit que
+<lb n="29"/>cela pourroit estre, mais que si nous venions à mourir auparavant
+<lb n="30"/>nous tomberions entre les mains d'un juge qui nous jugeroit sur
+<lb n="31"/>nostre estat present, et non pas sur cet <choice><abbr>éclaircissem<hi rend="sup">t</hi></abbr><expan>éclaircissement</expan></choice> futur.</s>
+<s xml:id="o.j1.a1661.m10.s034"><choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>
+<lb n="32"/>le Doyen lui repondit, il est vrai, mais déchargez vous en sur moy,
+<lb n="33"/>parceque je suis vostre superieur, je vous le dis : faites le donc
+<lb n="34"/>par soumission, <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> je l'ay fait malgré moi, parceque le Pape m'y
+<lb n="35"/>a contraint, et je m'en decharge sur lui.</s>
+<s xml:id="o.j1.a1661.m10.s035">Il se recommanda beaucoup
+<lb n="36"/>ensuite aux prieres de la Communauté et temoigna grande
+<lb n="37"/>affection pour la maison.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j1.a1661.m10">
+<pb n="44r"/>
+<p><s xml:id="m.j1.a1661.m10.s001" corresp="#o.j1.a1661.m10.s001">Au mois d'octobre, cinq ou six semaines environ après la visite, notre Mère crut devoir écrire la lettre qui suit à M. le doyen, dont on n'avait su aucune nouvelle depuis qu'il en avait fait la conclusion.</s></p>
+<p type="piece"><s xml:id="m.j1.a1661.m10.s002" corresp="#o.j1.a1661.m10.s002">Monsieur,</s>
+<s xml:id="m.j1.a1661.m10.s003" corresp="#o.j1.a1661.m10.s003">Il y aurait déjà quelque temps que je me serais donné l'honneur de vous supplier très humblement de vous souvenir de nous, si je n'avais cru qu'il ne vous fallait pas presser dans vos grandes occupations, et qu'après nous avoir donné tant d'heures de votre loisir pour vous appliquer à la visite de ce monastère, il était raisonnable de vous laisser quelques semaines attendre votre commodité, avant que d'oser vous solliciter de donner une heureuse fin au travail que votre charité vous a fait prendre pour cette maison.</s>
+<s xml:id="m.j1.a1661.m10.s004" corresp="#o.j1.a1661.m10.s004">Je ne puis, Monsieur, que je n'espère cette justice de votre part, puisqu'après la déclaration que Sa Majesté a eu la bonté de nous faire par la lettre qu'elle me fit l'honneur de m'écrire du 6 mai, qu'elle n'avait point prétendu supprimer notre monastère par une défense absolue de ne plus recevoir à l'avenir des novices, mais seulement jusqu'à un nouvel ordre qui serait donné par autorité ecclésiastique, lorsqu'il aurait été pourvu à notre couvent d'un supérieur et directeur d'une capacité et piété reconnues ; ce qui nous fut encore confirmé par celle que M. le Tellier se donna la peine de m'écrire en même temps, où il nous mandait qu'il ne se pouvait dispenser de nous dire que Sa Majesté n'avait jamais prétendu nous ôter pour toujours la faculté de recevoir des pensionnaires et des novices, mais seulement jusqu'à ce que, par l'autorité de MM. les grands vicaires, l'on eût établi pour supérieur dans notre monastère un ecclésiastique d'une créance non suspecte en la place de M. Singlin, après quoi nous pourrions recevoir en toute liberté et prendre, suivant notre institution, les filles qui se présenteraient pour être pensionnaires ou novices.</s>
+<pb n="44v"/><s xml:id="m.j1.a1661.m10.s005" corresp="#o.j1.a1661.m10.s005">Il y a longtemps que nous aurions pu vous supplier de nous remettre dans l'état où le roi a voulu que nous fussions remises aussitôt après qu'on aurait exécuté le changement qui s'est fait dans ce monastère il y a plusieurs mois ; mais la peine que vous avez voulu prendre de faire la visite de cette maison avec tant de soin et d'exactitude nous a portées à différer de vous en parler avant que vous l'eussiez entièrement achevée, afin qu'ayant reconnu notre innocence et la pureté de notre foi, vous fussiez encore plus persuadé de la justice de notre rétablissement, que le roi a remis entièrement à votre autorité, sa piété lui ayant bien fait connaître que Dieu avait attaché ces sortes d'affaires à la puissance de l'Église.</s>
+<s xml:id="m.j1.a1661.m10.s006" corresp="#o.j1.a1661.m10.s006">C'est pourquoi, Monsieur, n'y ayant aucun sujet de douter que Sa Majesté ne trouve bon que nous reprenions nos pensionnaires et nos novices, selon la parole royale qu'elle a daigné nous en donner, nous nous tenons encore plus assurées que vous l'agréerez, par la connaissance plus particulière que vous avez de l'état de ce monastère.</s>
+<s xml:id="m.j1.a1661.m10.s007" corresp="#o.j1.a1661.m10.s007">Ainsi, Monsieur, nous n'attendons que votre ordre pour leur donner l'entrée qu'elles désirent depuis tant de temps avec tant d'ardeur, et pour sécher les larmes qu'elles n'ont point cessé de répandre depuis une si dure séparation.</s>
+<s xml:id="m.j1.a1661.m10.s008" corresp="#o.j1.a1661.m10.s008">Elles attribueront leur bonheur à la piété de Sa Majesté, comme elles n'ont attribué leur disgrâce qu'à son zèle ; et nous nous trouverons obligées de redoubler nos vœux pour sa prospérité, et de vous témoigner aussi, Monsieur, notre reconnaissance auprès de Dieu par les prières que nous lui offrirons toute notre vie, afin qu'il vous comble de ses bénédictions et de ses grâces.</s>
+<s xml:id="m.j1.a1661.m10.s009" corresp="#o.j1.a1661.m10.s009">Etc.</s></p>
+<p><s xml:id="m.j1.a1661.m10.s010" corresp="#o.j1.a1661.m10.s010">M. le doyen, après avoir reçu cette lettre, promit qu'il en écrirait à la cour.</s></p>
+<p><s xml:id="m.j1.a1661.m10.s011" corresp="#o.j1.a1661.m10.s011">Notre Mère avait écrit en même temps à M. le Tellier sur le même sujet.</s>
+<s xml:id="m.j1.a1661.m10.s012" corresp="#o.j1.a1661.m10.s012">Voici la copie de sa lettre.</s></p>
+<head><s xml:id="m.j1.a1661.m10.s013" corresp="#o.j1.a1661.m10.s013">Monseigneur,</s></head>
+<p type="piece"><pb n="45r"/><s xml:id="m.j1.a1661.m10.s014" corresp="#o.j1.a1661.m10.s014">Après avoir donné tant de marques de notre profond respect pour les ordres du roi par l'exacte obéissance que nous avons rendue à tous ceux qui nous ont été donnés de sa part depuis quelques mois, il me semble que ce serait avoir moins d'estime de sa bonté que de sa puissance si nous différions encore de l'implorer, ayant entre les mains les gages qu'il lui a plu de nous donner de cette douceur qui lui est si naturelle.</s>
+<s xml:id="m.j1.a1661.m10.s015" corresp="#o.j1.a1661.m10.s015">Car vous pouvez vous souvenir, Monseigneur, que dans le temps même que l'on avait tâché davantage d'aigrir Sa Majesté contre nous, elle ne dédaigna pas de nous engager sa parole royale, dont vous fûtes alors le dépositaire, nous ayant fait savoir, par la lettre que vous me fîtes l'honneur de m'écrire le 6 de mai, que son intention était très éloignée de vouloir détruire et supprimer cette maison en nous interdisant pour toujours d'y recevoir des filles, mais que, dès que les supérieurs qui la gouvernaient s'en seraient retirés, et que MM. les grands vicaires ou ceux qu'ils y auraient établis auraient pris connaissance de notre conduite, Sa Majesté nous permettrait de reprendre des filles comme auparavant pour être pensionnaires et novices.</s>
+<s xml:id="m.j1.a1661.m10.s016" corresp="#o.j1.a1661.m10.s016">Je n'entre pas en doute, Monseigneur, que nous n'ayons sujet de nous appuyer entièrement sur cette promesse si juste ; et, n'osant pas détourner Sa Majesté des grandes et importantes occupations qu'elle se donne pour le bonheur de ses peuples, nous avons cru que vous auriez la bonté de l'en faire souvenir, et de lui représenter que la visite si exacte [?] qui nous vient d'être faite, et que je ne crois pas qui puisse être désavantageuse à cette maison, puisque les ordonnances qui y ont été faites ne présupposent point que nous ayons eu besoin d'être redressées ni dans la foi ni dans les mœurs, doit persuader Sa Majesté de l'innocence de ses servantes, et lui donner lieu de jeter un de ses regards favorables sur tant de filles affligées, qui, n'ayant plus d'autre part à tout ce qui se passe dans le monde que celle de prier Dieu, et de le faire particulièrement pour la gloire et la prospérité de toute la maison royale, ne demandent point d'autres faveurs que la liberté de s'y employer dans la tranquillité et dans le repos de leur solitude, et de pouvoir continuer une succession de personnes qui, étant entièrement dévouées au service de Dieu, à qui elles rendent aux pieds des autels une adoration continuelle, le seront aussi par une nouvelle obligation à celui de Sa Majesté.</s>
+<pb n="45v"/><s xml:id="m.j1.a1661.m10.s017" corresp="#o.j1.a1661.m10.s017">C'est ce que nous espérons de la justice de Sa Majesté et de la protection dont il vous plaît de nous honorer, qui m'obligera, avec toute cette maison, à vous en témoigner notre reconnaissance auprès de Dieu, comme étant avec tout le fond [?] de respect…</s></p>
+<p><s xml:id="m.j1.a1661.m10.s018" corresp="#o.j1.a1661.m10.s018">Le 20 octobre 1661, notre Mère, ayant appris que M. le nonce devait aller trouver MM. les grands vicaires pour leur faire révoquer leur premier mandement touchant la signature, en donna avis à la communauté, nous recommandant très expressément de beaucoup prier Dieu qu'il éclairât et fortifiât par son Esprit saint MM. les grands vicaires, particulièrement M. de Contes, doyen, duquel nous étions obligées de reconnaître la charité par nos prières et nos gémissements vers Dieu, n'étant pas capables d'autre chose.</s>
+<s xml:id="m.j1.a1661.m10.s019" corresp="#o.j1.a1661.m10.s019">Elle nous représenta qu'autant que notre profession nous oblige à nous séparer de toutes les choses qui ne nous regardent point et à ne prendre aucune part dans les affaires du monde, autant elle nous engage à avoir du sentiment et du zèle pour celles de l'Église ; ce que nous ne pouvions mieux témoigner qu'en nous humiliant profondément devant Dieu, et en lui offrant nos larmes et nos prières pour elle et pour ceux qui en sont les colonnes et les pasteurs.</s>
+<s xml:id="m.j1.a1661.m10.s020" corresp="#o.j1.a1661.m10.s020">Elle ordonna quelques prières générales pour attirer la grâce de Dieu sur MM. les grands vicaires, outre celles que chacune faisait en son particulier pour ce sujet.</s></p>
+<p><s xml:id="m.j1.a1661.m10.s021" corresp="#o.j1.a1661.m10.s021">Le dernier jour d'octobre, notre Mère fit assembler les sœurs de la communauté après vêpres pour leur faire savoir la conclusion du dernier entretien que M. le nonce avait eu avec MM. les grands vicaires, dans lequel ils s'étaient résolus, pour céder à la violence, à rétracter ce qu'ils avaient fait et à faire un nouveau mandement conforme au désir de M. le nonce.</s>
+<s xml:id="m.j1.a1661.m10.s022" corresp="#o.j1.a1661.m10.s022">Elle nous représenta comment l'affliction de l'Église, dans laquelle la persécution de ce monastère était enfermée, nous devait être un nouveau motif de mieux célébrer la fête de tous les saints, dont on venait de dire vêpres, qui ne sont devenus citoyens de l'Église du ciel que parce qu'ils ont combattu et souffert dans celle de la terre pour conserver la vérité et la justice.</s>
+<s xml:id="m.j1.a1661.m10.s023" corresp="#o.j1.a1661.m10.s023">Elle nous recommanda surtout de redoubler nos prières pour MM. les grands vicaires, et de nous offrir de nouveau à Dieu pour faire et souffrir tout ce qu'il lui plairait.</s>
+<pb n="46r"/><s xml:id="m.j1.a1661.m10.s024" corresp="#o.j1.a1661.m10.s024">Toute la communauté témoigna être sensiblement touchée, d'une part, de voir l'Église si affligée ; mais elle se trouva, de l'autre, dans une disposition de cœur à dire à Dieu, comme David, que sa grâce et sa miséricorde est meilleure que toutes les vies, plusieurs témoignant par leur contenance, leurs larmes et leurs paroles qu'elles craignaient beaucoup moins la mort et toutes les autres peines qu'on leur pouvait faire souffrir que de faire quelque chose qui pût déplaire à Dieu et blesser la pureté de leur conscience.</s>
+<s xml:id="m.j1.a1661.m10.s025" corresp="#o.j1.a1661.m10.s025">Après quoi, au sortir [?] du chapitre, presque toutes les sœurs allèrent répandre leur cœur devant Dieu, les unes se prosternant devant le saint sacrement, les autres priant les bras en croix, chacune selon l'instinct de sa piété.</s></p>
+<p><s xml:id="m.j1.a1661.m10.s026" corresp="#o.j1.a1661.m10.s026">Quelques jours après, M. le doyen vint voir notre Mère pour lui faire savoir la réponse que M. le Tellier avait faite à la lettre qu'il lui avait écrite pour le prier de s'employer auprès du roi pour le rétablissement de la maison, dans laquelle il n'avait rien trouvé à reprendre, mais au contraire beaucoup de piété.</s>
+<s xml:id="m.j1.a1661.m10.s027" corresp="#o.j1.a1661.m10.s027">À quoi M. le Tellier avait répondu qu'il en avait parlé au roi, et qu'il lui avait fait voir la lettre qu'il lui avait écrite en faveur des religieuses de Port-Royal, mais que Sa Majesté jugeait à propos de remettre ce rétablissement à un autre temps.</s>
+<s xml:id="m.j1.a1661.m10.s028" corresp="#o.j1.a1661.m10.s028">Il n'est pas besoin d'expliquer ce que signifie cette parole.</s>
+<s xml:id="m.j1.a1661.m10.s029" corresp="#o.j1.a1661.m10.s029">On voit assez clairement que ce temps est celui de la signature, qui est un piège que nos ennemis nous ont tendu, et par lequel il y a longtemps qu'ils espèrent nous perdre.</s>
+<s xml:id="m.j1.a1661.m10.s030" corresp="#o.j1.a1661.m10.s030">Notre Mère, qui entendait assez le sens de cette parole, en dit un mot à M. le doyen, qui l'exhorta fort à signer simplement, lui disant que, si elle ne le faisait, elle perdrait sa maison, et qu'elle en répondrait en sa personne, parce que, quoiqu'elle eût une grande communauté, néanmoins le respect et la créance que toutes ses filles avaient en elle faisaient que tout dépendait d'elle.</s>
+<s xml:id="m.j1.a1661.m10.s031" corresp="#o.j1.a1661.m10.s031">Ce qu'il ne lui disait pas par menace, mais fort bonnement et par conseil.</s>
+<s xml:id="m.j1.a1661.m10.s032" corresp="#o.j1.a1661.m10.s032">Ensuite, pour la mieux persuader, il lui dit que tout cela n'était rien, qu'il viendrait un temps où tout s'éclaircirait.</s>
+<s xml:id="m.j1.a1661.m10.s033" corresp="#o.j1.a1661.m10.s033">À quoi notre Mère répondit que cela pourrait être, mais que, si nous venions à mourir auparavant, nous tomberions entre les mains d'un juge qui nous jugerait sur notre état présent, et non pas sur cet éclaircissement futur.</s>
+<s xml:id="m.j1.a1661.m10.s034" corresp="#o.j1.a1661.m10.s034">M. le doyen lui répondit : « Il est vrai, mais déchargez-vous-en sur moi, parce que je suis votre supérieur ; je vous le dis : faites-le donc par soumission, comme je l'ai fait malgré moi, parce que le pape m'y a contraint, et je m'en décharge sur lui. »</s>
+<s xml:id="m.j1.a1661.m10.s035" corresp="#o.j1.a1661.m10.s035">Il se recommanda beaucoup ensuite aux prières de la communauté et témoigna grande affection pour la maison.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

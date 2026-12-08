@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1696.m03">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mars 1696 : ouverture du jubilé ; lettre de M. Racine annonçant M. Roynette supérieur ; fin du registre (fol. 383r–385r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1696.m03">
+<pb n="383r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f817.item"/>
+<head><s xml:id="o.j6.a1696.m03.s001"><lb n="1"/>Mars</s></head>
+<p><s xml:id="o.j6.a1696.m03.s002"><lb n="2"/>Mardy</s></p>
+<p><s xml:id="o.j6.a1696.m03.s003"><lb n="3"/>Le Lundy 5.e Apres tierces L'ouuerture du Jubilé se fit par le <foreign xml:lang="la" rend="underline">Veni Creator</foreign> &amp; la Messe du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Esprit a l'ordinaire</s></p>
+<p><s xml:id="o.j6.a1696.m03.s004"><lb n="4"/>Le Mardy 6.e <choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice> receut des nouuelles de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Racine par <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Anne de Lie qui reuenoit de Paris et a qui il auoit enuoyé sa lettre le soir precedent.</s>
+<s xml:id="o.j6.a1696.m03.s005">L'on ne scauoit depuis sa derniere a quoy l'on en etoit pour le Superieur que l'on auoit demandé.</s>
+<s xml:id="o.j6.a1696.m03.s006">Voicy la Copie de cette lettre.</s></p>
+<head><s xml:id="o.j6.a1696.m03.s007"><lb n="5"/>A Paris ce Lundy au soir</s></head>
+<p type="piece"><s xml:id="o.j6.a1696.m03.s008"><lb n="6"/>Je ne doute pas Ma chere tante que vous n'ayez deja appris que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> vous a enfin donné le Superieur que vous luy auez demandé.</s>
+<s xml:id="o.j6.a1696.m03.s009">Je luy auois fait presenter il y a 5. ou 6. jours par <choice><abbr>M.e</abbr><expan>Madame</expan></choice> la Duchesse de Noailles sa belle <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> vn Memoire que j'auois ecrit a Marly, dans lequel je luy marquois que vous et <choice><abbr>vre</abbr><expan>vôtre</expan></choice> <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> perseueriez a luy demander qu'il vous donnast <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Roynette pour Superieur ou du moins qu'il luy ordonnast d'en faire les fonctions sans en auoir le titre, si l'on jugeoit que ce titre pust luy faire tort dans l'esprit des gens preuenus contre votre Maison.</s>
+<s xml:id="o.j6.a1696.m03.s010">Qu'il suffisoit que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Roynette fust chargé de prendre
+<pb n="383v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f818.item"/><fw type="head" place="top-right">Mars 1696</fw><lb n="1"/>connoissance de vos besoins et de l'etat de <choice><abbr>vre</abbr><expan>vôtre</expan></choice> <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> pour en rendre conte a <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> et que ce fut aussi par luy que <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> vous fit connoistre ses volontez.</s>
+<s xml:id="o.j6.a1696.m03.s011">Qu'on ne pretendoit <choice><abbr>p.t</abbr><expan>point</expan></choice> exposer la santé de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> le <choice><abbr>G.V.</abbr><expan>Grand Vicaire</expan></choice> en l'obligeant a faire de frequens voyages a <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice></s>
+<s xml:id="o.j6.a1696.m03.s012">Que ce seroit assez qu'il luy en fit vn presentement pour prendre vne exacte connoissance de la Maison.</s>
+<s xml:id="o.j6.a1696.m03.s013">En suite dequoy il pourroit s'il vouloit n'y <choice><abbr>p.t</abbr><expan>point</expan></choice> aller qu'a la premiere Election, c'est a dire apparemment dans trois ans, si pourtant on pouuoit supposer que cette pauure <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> qui n'est plus a proprement parler qu'vne Infirmerie dureroit encore trois années.</s>
+<s xml:id="o.j6.a1696.m03.s014">Voila a peu pres ce que contenoit mon Memoire, et j'ay mis ces dernieres paroles, parce que je scauois de fort bonne part qu'on auoit oui dire a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> que ce seroit grand dommage de laisser perir vne Maison ou la jeunesse etoit autrefois si bien instruite dans les principes du Christianisme.</s>
+<s xml:id="o.j6.a1696.m03.s015">Je suis fort aise Ma chere tante que la chose ait reussi selon vos intentions.</s>
+<s xml:id="o.j6.a1696.m03.s016"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Roynette chargea auant hyer <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <unclear>Vuil.</unclear> de me dire que <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> l'auoit en effet pressé de consentir a estre vôtre Superieur, et qu'apres auoir representé a ce Prelat les raisons qu'il auoit de refuser cette commission fondées <choice><abbr>principalem.t</abbr><expan>principalement</expan></choice> sur son peu de
+<pb n="385r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f821.item"/><fw type="head" place="top-right">Mars 1696</fw><fw type="folio" place="top-right">385</fw><lb n="1"/>capacité (car c'est ainsi que son humilité le fait parler) et encore sur ses infirmitez enfin voyant que <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> persistoit a l'en presser il l'auoit acceptée, et qu'il feroit de son mieux pour s'en bien acquitter.</s>
+<s xml:id="o.j6.a1696.m03.s017">Il ne reste donc plus qu'a prier Dieu qu'il entretienne dans le coeur de ce nouueau Superieur les bons sentimens que je luy voy <choice><abbr>p.r</abbr><expan>pour</expan></choice> <choice><abbr>vre</abbr><expan>vôtre</expan></choice> Maison.</s>
+<s xml:id="o.j6.a1696.m03.s018">Ce qui est certain c'est qu'il me reuient de toutes parts qu'il est tres sage tres doux et tout plein de justice et de probité.</s>
+<s xml:id="o.j6.a1696.m03.s019">J'iray au premier jour faire vos <choice><abbr>t.h.</abbr><expan>tres humbles</expan></choice> remercimens a <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> et voir aussi <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Roynette et vous rendray conte de ce qui se sera passé dans ces deux visites &amp;c</s></p>
+<p><s xml:id="o.j6.a1696.m03.s020"><lb n="2"/>Le Mecredy 7.e Vendredy 9. et Samedy 10.e l'on fit les Stations du Jubilé a l'heure et en la maniere marquée dans ce papier</s>
+<s xml:id="o.j6.a1696.m03.s021">Les gens les firent a vne heure et demie les deux premiers jours, Et le Samedy</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1696.m03">
+<pb n="383r"/>
+<head><s xml:id="m.j6.a1696.m03.s001" corresp="#o.j6.a1696.m03.s001">Mars.</s></head>
+<p><s xml:id="m.j6.a1696.m03.s002" corresp="#o.j6.a1696.m03.s002">Mardi [mot isolé].</s></p>
+<p><s xml:id="m.j6.a1696.m03.s003" corresp="#o.j6.a1696.m03.s003">Le lundi 5, après tierce, l'ouverture du jubilé se fit par le Veni Creator et la messe du Saint-Esprit, à l'ordinaire.</s></p>
+<p><s xml:id="m.j6.a1696.m03.s004" corresp="#o.j6.a1696.m03.s004">Le mardi 6, notre mère reçut des nouvelles de M. Racine par ma sœur Anne de Lie [?], qui revenait de Paris et à qui il avait envoyé sa lettre le soir précédent.</s>
+<s xml:id="m.j6.a1696.m03.s005" corresp="#o.j6.a1696.m03.s005">L'on ne savait pas, depuis sa dernière, où l'on en était pour le supérieur que l'on avait demandé.</s>
+<s xml:id="m.j6.a1696.m03.s006" corresp="#o.j6.a1696.m03.s006">Voici la copie de cette lettre.</s></p>
+<head><s xml:id="m.j6.a1696.m03.s007" corresp="#o.j6.a1696.m03.s007">À Paris, ce lundi au soir.</s></head>
+<p type="piece"><s xml:id="m.j6.a1696.m03.s008" corresp="#o.j6.a1696.m03.s008">Je ne doute pas, ma chère tante, que vous n'ayez déjà appris que M. l'archevêque vous a enfin donné le supérieur que vous lui avez demandé.</s>
+<s xml:id="m.j6.a1696.m03.s009" corresp="#o.j6.a1696.m03.s009">Je lui avais fait présenter, il y a cinq ou six jours, par Mme la duchesse de Noailles, sa belle-sœur, un mémoire que j'avais écrit à Marly, dans lequel je lui marquais que vous et votre communauté persévériez à lui demander qu'il vous donnât M. Roynette pour supérieur, ou du moins qu'il lui ordonnât d'en faire les fonctions sans en avoir le titre, si l'on jugeait que ce titre pût lui faire tort dans l'esprit des gens prévenus contre votre maison.</s>
+<pb n="383v"/><s xml:id="m.j6.a1696.m03.s010" corresp="#o.j6.a1696.m03.s010">Qu'il suffisait que M. Roynette fût chargé de prendre connaissance de vos besoins et de l'état de votre communauté pour en rendre compte à Monseigneur l'archevêque, et que ce fût aussi par lui que Monseigneur l'archevêque vous fît connaître ses volontés.</s>
+<s xml:id="m.j6.a1696.m03.s011" corresp="#o.j6.a1696.m03.s011">Qu'on ne prétendait point exposer la santé de M. le grand vicaire en l'obligeant à faire de fréquents voyages à Port-Royal.</s>
+<s xml:id="m.j6.a1696.m03.s012" corresp="#o.j6.a1696.m03.s012">Que ce serait assez qu'il y en fît un présentement pour prendre une exacte connaissance de la maison.</s>
+<s xml:id="m.j6.a1696.m03.s013" corresp="#o.j6.a1696.m03.s013">Ensuite de quoi il pourrait, s'il voulait, n'y aller qu'à la prochaine élection, c'est-à-dire apparemment dans trois ans, si pourtant on pouvait supposer que cette pauvre communauté, qui n'est plus, à proprement parler, qu'une infirmerie, durerait encore trois années.</s>
+<s xml:id="m.j6.a1696.m03.s014" corresp="#o.j6.a1696.m03.s014">Voilà à peu près ce que contenait mon mémoire, et j'ai mis ces dernières paroles parce que je savais de fort bonne part qu'on avait ouï dire à M. l'archevêque que ce serait grand dommage de laisser périr une maison où la jeunesse était autrefois si bien instruite dans les principes du christianisme.</s>
+<s xml:id="m.j6.a1696.m03.s015" corresp="#o.j6.a1696.m03.s015">Je suis fort aise, ma chère tante, que la chose ait réussi selon vos intentions.</s>
+<pb n="385r"/><s xml:id="m.j6.a1696.m03.s016" corresp="#o.j6.a1696.m03.s016">M. Roynette chargea avant-hier M. Vuillart [?] de me dire que Monseigneur l'archevêque l'avait en effet pressé de consentir à être votre supérieur, et qu'après avoir représenté à ce prélat les raisons qu'il avait de refuser cette commission, fondées principalement sur son peu de capacité (car c'est ainsi que son humilité le fait parler) et encore sur ses infirmités, enfin, voyant que Monseigneur l'archevêque persistait à l'en presser, il l'avait acceptée, et qu'il ferait de son mieux pour s'en bien acquitter.</s>
+<s xml:id="m.j6.a1696.m03.s017" corresp="#o.j6.a1696.m03.s017">Il ne reste donc plus qu'à prier Dieu qu'il entretienne dans le cœur de ce nouveau supérieur les bons sentiments que je lui vois pour votre maison.</s>
+<s xml:id="m.j6.a1696.m03.s018" corresp="#o.j6.a1696.m03.s018">Ce qui est certain, c'est qu'il me revient de toutes parts qu'il est très sage, très doux et tout plein de justice et de probité.</s>
+<s xml:id="m.j6.a1696.m03.s019" corresp="#o.j6.a1696.m03.s019">J'irai au premier jour faire vos très humbles remerciements à Monseigneur l'archevêque, et voir aussi M. Roynette, et je vous rendrai compte de ce qui se sera passé dans ces deux visites, etc.</s></p>
+<p><s xml:id="m.j6.a1696.m03.s020" corresp="#o.j6.a1696.m03.s020">Le mercredi 7, le vendredi 9 et le samedi 10, l'on fit les stations du jubilé à l'heure et en la manière marquées dans ce papier.</s>
+<s xml:id="m.j6.a1696.m03.s021" corresp="#o.j6.a1696.m03.s021">Les gens les firent à une heure et demie les deux premiers jours, et le samedi [la phrase et le registre s'arrêtent ici].</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

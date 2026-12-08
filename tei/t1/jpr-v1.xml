@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="j1">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal (1661-1696). Tome I : avril 1661 – avril 1662</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+      </titleStmt>
+      <publicationStmt><publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability></publicationStmt>
+      <sourceDesc><p>BnF, ms. Français 17774 (ark:/12148/btv1b9063803w).</p></sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <xi:include href="jpr-j1-liste.xml"/>
+  <xi:include href="jpr-j1-a1661-m04.xml"/>
+  <xi:include href="jpr-j1-a1661-m05.xml"/>
+  <xi:include href="jpr-j1-a1661-m06.xml"/>
+  <xi:include href="jpr-j1-a1661-m07.xml"/>
+  <xi:include href="jpr-j1-a1661-m08.xml"/>
+  <xi:include href="jpr-j1-a1661-m09.xml"/>
+  <xi:include href="jpr-j1-a1661-m10.xml"/>
+  <xi:include href="jpr-j1-a1661-m11.xml"/>
+  <xi:include href="jpr-j1-a1661-m12.xml"/>
+  <xi:include href="jpr-j1-a1662-m01.xml"/>
+  <xi:include href="jpr-j1-a1662-m02.xml"/>
+  <xi:include href="jpr-j1-a1662-m03.xml"/>
+  <xi:include href="jpr-j1-annexe1.xml"/>
+  <xi:include href="jpr-j1-annexe2.xml"/>
+  <xi:include href="jpr-j1-annexe3.xml"/>
+  <xi:include href="jpr-j1-annexe4.xml"/>
+</teiCorpus>

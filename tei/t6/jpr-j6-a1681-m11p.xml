@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1681.m11p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : novembre 1681 : lettre de M. Le Tourneux à l'abbesse (8 novembre) (fol. 146r–147v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1681.m11p">
+<pb n="146r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f331.item"/>
+<fw type="head" place="top-right">M. le Tourneux. Superiorité de M. Grenet. affaire de Magni.</fw>
+<fw type="head" place="top-right">8 Nov. 81.</fw>
+<fw type="folio" place="top-right">146</fw>
+<p><s xml:id="o.j6.a1681.m11p.s001"><lb n="1"/>Ma Reuerende mere</s></p>
+<p><s xml:id="o.j6.a1681.m11p.s002"><lb n="2"/>J'ay veu ce matin Monseigneur l'<choice><abbr>Archeuesq.</abbr><expan>Archeuesque</expan></choice> qui m'a permis de continuer de vous voir, et de vous rendre le seruice <choice><abbr>q.</abbr><expan>que</expan></choice> vous pourrez desirer de moy.</s>
+<s xml:id="o.j6.a1681.m11p.s003">Il souhaitte <choice><abbr>q.</abbr><expan>que</expan></choice> vous viuiez toutes en paix, dans l'obseruation de vos regles, et dans l'vnion auec luy.</s>
+<s xml:id="o.j6.a1681.m11p.s004">Quant a la continuation de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Grenet pour vostre Superieur, il dit <choice><abbr>q.</abbr><expan>qu'</expan></choice>il faut le laisser guerir pendant <choice><abbr>q.</abbr><expan>que</expan></choice> son temps expirera, et <choice><abbr>q.</abbr><expan>qu'</expan></choice>il sera bien aise de le voir et de l'entretenir.</s>
+<s xml:id="o.j6.a1681.m11p.s005">Il m'a paru <choice><abbr>q.</abbr><expan>qu'</expan></choice>il le continuera.</s>
+<s xml:id="o.j6.a1681.m11p.s006">Pour l'affaire de Magni, je luy ay dit <choice><abbr>q.</abbr><expan>que</expan></choice> s'il veut en sçauoir quelq<choice><abbr>.</abbr><expan>ue</expan></choice> chose <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <unclear>Isabi</unclear> l'en pourra instruire.</s>
+<s xml:id="o.j6.a1681.m11p.s007">Il m'a repondu <choice><abbr>q.</abbr><expan>qu'</expan></choice>il a dit a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de Magni <choice><abbr>q.</abbr><expan>qu'</expan></choice>il vous vist et taschast de s'accommoder auec vous, sinon qu'il faudra vous juger ou par arbitres, ou par procez.</s>
+<s xml:id="o.j6.a1681.m11p.s008">Je luy ay dit <choice><abbr>q.</abbr><expan>que</expan></choice> les choses en pourroient bien en venir la, parce <choice><abbr>q.</abbr><expan>que</expan></choice> des <unclear>Sentences</unclear> de transaction ne sont pas toujours tenues par les successeurs, il en est conuenu.</s>
+<s xml:id="o.j6.a1681.m11p.s009">Si par hazard vostre petite chaise amenoit quelqu'vn icy demain ou apres demain, je voudrois presq<choice><abbr>.</abbr><expan>ue</expan></choice> vous l'emprunter pour aller a Pomponne.</s>
+<s xml:id="o.j6.a1681.m11p.s010">J'attens de vos nouuelles pour vostre sacristie, et cependant je me recommande a vos prieres, et je suis en <choice><abbr>N.S.</abbr><expan>Nostre Seigneur</expan></choice> ma Reuerende mere, tout a vous.</s>
+<pb n="146v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f332.item"/><pb n="147r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f333.item"/><fw type="folio" place="top-right">147</fw><pb n="147v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f334.item"/></p>
+<p><s xml:id="o.j6.a1681.m11p.s011"><lb n="1"/>A la Reuerende Mere</s></p>
+<p><s xml:id="o.j6.a1681.m11p.s012"><lb n="2"/>La Reuerende mere Abbesse A Port royal des champs</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1681.m11p">
+<pb n="146r"/>
+<p><s xml:id="m.j6.a1681.m11p.s001" corresp="#o.j6.a1681.m11p.s001">Ma Révérende Mère,</s></p>
+<p><s xml:id="m.j6.a1681.m11p.s002" corresp="#o.j6.a1681.m11p.s002">J'ai vu ce matin Monseigneur l'Archevêque, qui m'a permis de continuer à vous voir et de vous rendre les services que vous pourrez désirer de moi.</s>
+<s xml:id="m.j6.a1681.m11p.s003" corresp="#o.j6.a1681.m11p.s003">Il souhaite que vous viviez toutes en paix, dans l'observance de vos règles et dans l'union avec lui.</s>
+<s xml:id="m.j6.a1681.m11p.s004" corresp="#o.j6.a1681.m11p.s004">Quant à la continuation de M. Grenet comme votre supérieur, il dit qu'il faut le laisser guérir pendant que son temps expirera, et qu'il sera bien aise de le voir et de l'entretenir.</s>
+<s xml:id="m.j6.a1681.m11p.s005" corresp="#o.j6.a1681.m11p.s005">Il m'a semblé qu'il le continuera.</s>
+<s xml:id="m.j6.a1681.m11p.s006" corresp="#o.j6.a1681.m11p.s006">Pour l'affaire de Magny, je lui ai dit que, s'il voulait en savoir quelque chose, M. Isabi [?] pourrait l'en instruire.</s>
+<s xml:id="m.j6.a1681.m11p.s007" corresp="#o.j6.a1681.m11p.s007">Il m'a répondu qu'il avait dit à M. le curé de Magny de vous voir et de tâcher de s'accommoder avec vous ; sinon, qu'il faudra vous faire juger, ou par arbitres, ou par procès.</s>
+<s xml:id="m.j6.a1681.m11p.s008" corresp="#o.j6.a1681.m11p.s008">Je lui ai dit que les choses pourraient bien en venir là, parce que les sentences [?] de transaction ne sont pas toujours tenues par les successeurs ; il en est convenu.</s>
+<s xml:id="m.j6.a1681.m11p.s009" corresp="#o.j6.a1681.m11p.s009">Si par hasard votre petite chaise amenait quelqu'un ici demain ou après-demain, je voudrais presque vous l'emprunter pour aller à Pomponne.</s>
+<s xml:id="m.j6.a1681.m11p.s010" corresp="#o.j6.a1681.m11p.s010">J'attends de vos nouvelles pour votre sacristie ; et cependant je me recommande à vos prières, et je suis en Notre-Seigneur, ma Révérende Mère, tout à vous.</s>
+<pb n="146v"/>
+<pb n="147r"/>
+<pb n="147v"/></p>
+<p><s xml:id="m.j6.a1681.m11p.s011" corresp="#o.j6.a1681.m11p.s011">À la Révérende Mère,</s></p>
+<p><s xml:id="m.j6.a1681.m11p.s012" corresp="#o.j6.a1681.m11p.s012">la Révérende Mère abbesse, à Port-Royal-des-Champs.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1675.m11">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : novembre 1675 (fol. 201r–201v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1675.m11">
+<pb n="201r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f403.item"/>
+<fw type="head" place="top-right">1675. Novembre</fw>
+<fw type="folio" place="top-right">201</fw>
+<head><s xml:id="o.j5.a1675.m11.s001"><lb n="1"/>Novembre</s></head>
+<p><s xml:id="o.j5.a1675.m11.s002"><lb n="2"/>Le Dimanche 3.e du Mois Jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Marceau <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Tillemont chanta l'Evangile pour la premiere fois</s>
+<s xml:id="o.j5.a1675.m11.s003"><del rend="strikethrough">Il estoit</del> avoit esté Diacre aux quatre temps de Septembre.</s>
+<s xml:id="o.j5.a1675.m11.s004"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy dit la <choice><abbr>g.de</abbr><expan>grande</expan></choice> Messe solemnellement pour ce sujet</s></p>
+<p><s xml:id="o.j5.a1675.m11.s005"><lb n="3"/>Le Jeudy 7.e Durant Vespres <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy donna les Sacrements a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Nicolas Normand nostre Menuisier qui estoit tombé malade le jour de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Marceau au soir d'une Esquilancie toute formée qui degenera en un grand mal de costé</s></p>
+<p><s xml:id="o.j5.a1675.m11.s006"><lb n="4"/>Le Lundy 11.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Vertus Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert mourut a sa paroisse a onze heures du matin.</s>
+<s xml:id="o.j5.a1675.m11.s007">Il n'estoit malade que du Jeudy ou Mecredy d'une pluresie qui luy avoit pris de s'estre trop fatigué et echauffé a un enterrement qu'il avoit fait ce jour la a la Brosse.</s></p>
+<p><s xml:id="o.j5.a1675.m11.s008"><lb n="5"/>Le Mardy 12.e On fit au Choeur a la fin de None les prieres des recommandations de l'ame pour Nicolas pendant lesquelles on nous vint avertir de sa mort.</s>
+<s xml:id="o.j5.a1675.m11.s009">De sorte que l'on y adjousta incontinent le <choice><abbr>R.</abbr><expan>Repons</expan></choice> <hi rend="underline"><foreign xml:lang="la" rend="underline">Subvenite</foreign></hi> avec le reste des prieres qui se disent en suitte</s></p>
+<p><s xml:id="o.j5.a1675.m11.s010"><lb n="6"/>A cette mesme heure on fit a <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert le Service &amp; l'enterrem<supplied reason="reliure">ent</supplied> de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé auquel se trouverent tous nos Messieurs, et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy mesme et les autres qui avoient assisté a la mort de Nicolas qui y arriverent <del rend="strikethrough">encore</del> tous encore assez a temps estant partis incontinent apres.</s></p>
+<p><s xml:id="o.j5.a1675.m11.s011"><lb n="7"/>Le Mecredy 13. l'on dit Laudes en suitte de Matines.</s>
+<s xml:id="o.j5.a1675.m11.s012">A six heures Prime &amp; <foreign xml:lang="la" rend="underline">Pretiosa</foreign> &amp; Laudes des Morts</s>
+<s xml:id="o.j5.a1675.m11.s013">Et apres une petite espace que l'on fut obligé de faire parce que le deffunt n'estoit pas encore enseveli, les <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> firent le Convoy,
+<pb n="201v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f404.item"/><fw type="head" place="top-right">1675. Novembre</fw><lb n="1"/>duquel les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> chanterent la Messe de <hi rend="underline"><foreign xml:lang="la" rend="underline">Requiem</foreign></hi> et l'ent<supplied reason="reliure">errement</supplied> qui se fit dans l'Eglise.</s>
+<s xml:id="o.j5.a1675.m11.s014">Elles demeurerent cependant a <supplied reason="reliure">la</supplied> grille avec leurs grands voiles et des cierges allumez &amp; chanterent d'abord le <choice><abbr>R.</abbr><expan>Repons</expan></choice> <hi rend="underline"><foreign xml:lang="la" rend="underline">Subvenite</foreign></hi> &amp;c et puis le Pseau<supplied reason="reliure">me</supplied> <hi rend="underline"><foreign xml:lang="la" rend="underline">In convertendo</foreign></hi> sous l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> <hi rend="underline"><foreign xml:lang="la" rend="underline">Chorus</foreign></hi> pendant que l'on levoit <supplied reason="reliure">le</supplied> corps pour le porter a la Sepulture.</s>
+<s xml:id="o.j5.a1675.m11.s015">Et a la fin de tout <hi rend="underline"><foreign xml:lang="la" rend="underline">Clementissime</foreign></hi></s></p>
+<p><s xml:id="o.j5.a1675.m11.s016"><lb n="2"/>Apres None on dit Vespres des Morts &amp; les 3. Nocturnes sa<supplied reason="reliure">ns</supplied> chanter.</s>
+<s xml:id="o.j5.a1675.m11.s017">Et a l'heure de la lecture de Complies les sept psea<supplied reason="reliure">umes</supplied>.</s></p>
+<p><s xml:id="o.j5.a1675.m11.s018"><lb n="3"/>Le Vendredy 15.e Apres Vespres on chanta Vespres &amp; les <supplied reason="reliure">trois</supplied> <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts excepté les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lamb<supplied reason="reliure">ert</supplied></s></p>
+<p><s xml:id="o.j5.a1675.m11.s019"><lb n="4"/>Le Samedy 16.e On joignit Laudes a Matines</s>
+<s xml:id="o.j5.a1675.m11.s020">A six heure<supplied reason="reliure">s on</supplied> dit Prime &amp; <foreign xml:lang="la" rend="underline">Pretiosa</foreign>.</s>
+<s xml:id="o.j5.a1675.m11.s021">Puis Laudes &amp; la Messe suivie du <foreign xml:lang="la" rend="underline">Li<supplied reason="reliure">bera</supplied></foreign></s></p>
+<p><s xml:id="o.j5.a1675.m11.s022"><lb n="5"/>Le Dimanche 24.e <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'Evesque de Beauvais fit l'Eau be<supplied reason="reliure">niste</supplied> &amp; dit en suitte la Messe qui ne fut point <del rend="strikethrough">confirmée</del> chant<supplied reason="reliure">ée</supplied></s>
+<s xml:id="o.j5.a1675.m11.s023">Apres laquelle il confirma sa Niece &amp; Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marie Ann<supplied reason="reliure">e</supplied> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe que Nostre Mere nomma toutes deux.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1675.m11">
+<pb n="201r"/>
+<head><s xml:id="m.j5.a1675.m11.s001" corresp="#o.j5.a1675.m11.s001">Novembre.</s></head>
+<p><s xml:id="m.j5.a1675.m11.s002" corresp="#o.j5.a1675.m11.s002">Le dimanche 3 du mois, jour de saint Marceau, M. de Tillemont chanta l'Évangile pour la première fois.</s>
+<s xml:id="m.j5.a1675.m11.s003" corresp="#o.j5.a1675.m11.s003">Il avait été fait diacre aux Quatre-Temps de septembre.</s>
+<s xml:id="m.j5.a1675.m11.s004" corresp="#o.j5.a1675.m11.s004">M. de Sacy dit solennellement la grand-messe à cette occasion.</s></p>
+<p><s xml:id="m.j5.a1675.m11.s005" corresp="#o.j5.a1675.m11.s005">Le jeudi 7, pendant Vêpres, M. de Sacy donna les sacrements à M. Nicolas Normand, notre menuisier, tombé malade le soir de la Saint-Marceau d'une esquinancie déclarée, qui dégénéra en un grand mal de côté.</s></p>
+<p><s xml:id="m.j5.a1675.m11.s006" corresp="#o.j5.a1675.m11.s006">Le lundi 11, M. de Vertus, curé de Saint-Lambert, mourut en sa paroisse à onze heures du matin.</s>
+<s xml:id="m.j5.a1675.m11.s007" corresp="#o.j5.a1675.m11.s007">Il n'était malade que depuis le jeudi ou le mercredi, d'une pleurésie qui l'avait pris pour s'être trop fatigué et échauffé à un enterrement qu'il avait fait ce jour-là à la Brosse.</s></p>
+<p><s xml:id="m.j5.a1675.m11.s008" corresp="#o.j5.a1675.m11.s008">Le mardi 12, on fit au chœur, à la fin de None, les prières de la recommandation de l'âme pour Nicolas, pendant lesquelles on vint nous avertir de sa mort.</s>
+<s xml:id="m.j5.a1675.m11.s009" corresp="#o.j5.a1675.m11.s009">Si bien qu'on y ajouta aussitôt le répons Subvenite avec le reste des prières qui se disent ensuite.</s></p>
+<p><s xml:id="m.j5.a1675.m11.s010" corresp="#o.j5.a1675.m11.s010">À cette même heure, on fit à Saint-Lambert le service et l'enterrement de M. le curé, auxquels se trouvèrent tous nos Messieurs, et même M. de Sacy et les autres qui avaient assisté à la mort de Nicolas, qui y arrivèrent encore tous assez à temps, étant partis aussitôt après.</s></p>
+<p><s xml:id="m.j5.a1675.m11.s011" corresp="#o.j5.a1675.m11.s011">Le mercredi 13, on dit Laudes à la suite de Matines.</s>
+<s xml:id="m.j5.a1675.m11.s012" corresp="#o.j5.a1675.m11.s012">À six heures, Prime, le Pretiosa et les Laudes des morts.</s>
+<pb n="201v"/><s xml:id="m.j5.a1675.m11.s013" corresp="#o.j5.a1675.m11.s013">Après un court intervalle, que l'on fut obligé de faire parce que le défunt n'était pas encore enseveli, les Messieurs firent le convoi, après lequel les religieuses chantèrent la messe de Requiem et l'enterrement, qui se fit dans l'église.</s>
+<s xml:id="m.j5.a1675.m11.s014" corresp="#o.j5.a1675.m11.s014">Elles restèrent cependant à la grille avec leurs grands voiles et des cierges allumés, et chantèrent d'abord le répons Subvenite, etc., puis le psaume In convertendo sous l'antienne Chorus, pendant qu'on levait le corps pour le porter à la sépulture.</s>
+<s xml:id="m.j5.a1675.m11.s015" corresp="#o.j5.a1675.m11.s015">Et à la fin de tout, le Clementissime.</s></p>
+<p><s xml:id="m.j5.a1675.m11.s016" corresp="#o.j5.a1675.m11.s016">Après None, on dit sans chanter les Vêpres des morts et les trois nocturnes.</s>
+<s xml:id="m.j5.a1675.m11.s017" corresp="#o.j5.a1675.m11.s017">Et à l'heure de la lecture de Complies, les sept psaumes.</s></p>
+<p><s xml:id="m.j5.a1675.m11.s018" corresp="#o.j5.a1675.m11.s018">Le vendredi 15, après Vêpres, on chanta les Vêpres et les trois nocturnes des morts, excepté les répons, pour M. le curé de Saint-Lambert.</s></p>
+<p><s xml:id="m.j5.a1675.m11.s019" corresp="#o.j5.a1675.m11.s019">Le samedi 16, on joignit Laudes à Matines.</s>
+<s xml:id="m.j5.a1675.m11.s020" corresp="#o.j5.a1675.m11.s020">À six heures, on dit Prime et le Pretiosa.</s>
+<s xml:id="m.j5.a1675.m11.s021" corresp="#o.j5.a1675.m11.s021">Puis Laudes et la messe, suivie du Libera.</s></p>
+<p><s xml:id="m.j5.a1675.m11.s022" corresp="#o.j5.a1675.m11.s022">Le dimanche 24, M. l'évêque de Beauvais fit l'eau bénite et dit ensuite la messe, qui ne fut pas chantée.</s>
+<s xml:id="m.j5.a1675.m11.s023" corresp="#o.j5.a1675.m11.s023">Après quoi il confirma sa nièce et ma sœur Marie-Anne de Sainte-Marthe, que notre Mère nomma toutes deux.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

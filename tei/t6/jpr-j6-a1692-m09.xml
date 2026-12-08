@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1692.m09">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : septembre 1692 : mort de ma sœur Louise-Madeleine ; tremblement de terre du 18 septembre (fol. 328r–329r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1692.m09">
+<pb n="328r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f703.item"/>
+<head><s xml:id="o.j6.a1692.m09.s001"><lb n="1"/>Septembre</s></head>
+<p><s xml:id="o.j6.a1692.m09.s002"><lb n="2"/>Le Lundy 1.er Elle mourut a trois heures &amp; demie apres Midy, La Communauté y étoit ayant esté appellée
+<pb n="328v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f704.item"/><fw type="head" place="top-right">Sept. 1692.</fw><lb n="1"/>il y auoit plus d'vne demie <add place="above">heure</add>, cette Soeur n'ayant <unclear>d<supplied reason="reliure">eja</supplied></unclear> plus de connoissance qu'elle n'auoit perdüe neantmoins que depuis fort peu ayant encore parlé a <choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice> a deux heures apres la Conference.</s>
+<s xml:id="o.j6.a1692.m09.s003"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace étant alors allé promener &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite se trouuant mal, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson entra pour faire les prieres.</s>
+<s xml:id="o.j6.a1692.m09.s004"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner étoit en son pays.</s></p>
+<p><s xml:id="o.j6.a1692.m09.s005"><lb n="2"/>Le Mardy 2.d Apres tierces <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace fit le Conuoy puis l'on chanta Laudes &amp; la Messe.</s>
+<s xml:id="o.j6.a1692.m09.s006">Apres None, On dit Vespres et deux Nocturnes des Morts sans chanter.</s></p>
+<p><s xml:id="o.j6.a1692.m09.s007"><lb n="3"/>On sonna Vespres a l'heure ordinaire, le Reffectoir a 5. heures et vn quart.</s>
+<s xml:id="o.j6.a1692.m09.s008">A 6. heures et vn quart le 3.e Nocturne suiui de l'enterrement dont on reuint a sept heures et demie, la demie ayant sonné comme l'on commencoit Qui Lazarum</s>
+<s xml:id="o.j6.a1692.m09.s009">L'on dit Complies en suite.</s></p>
+<p><s xml:id="o.j6.a1692.m09.s010"><lb n="4"/>On pensoit faire l'enterrement apres la <choice><abbr>g.de</abbr><expan>grande</expan></choice> Messe Mais le grand Soleil en empêcha et comme il étoit encore grand apres Vespres le couchant tenant tout ce carré &amp; l'allée même on differa jusqu'a ce qu'il fut couché.</s>
+<s xml:id="o.j6.a1692.m09.s011">Il étoit <del rend="strikethrough">des</del> a 5. heures et demie c'est a dire hors de cet endroit.</s>
+<s xml:id="o.j6.a1692.m09.s012">Comme il faisoit fort beau l'on vit assez clair jusqu'au bout pour n'auoir point besoin de flambeau</s>
+<pb n="329r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f705.item"/><fw type="head" place="top-right">Septemb. 1692</fw><fw type="folio" place="top-right">329</fw></p>
+<p><s xml:id="o.j6.a1692.m09.s013"><lb n="1"/>Le Jeudy 18.e Vers deux heures et demie apres Midy <del rend="strikethrough"><gap reason="illisible"/></del> l'on sentit en quelques endroits de la Maison <del rend="strikethrough"><gap reason="illisible"/></del> vn tremblement de terre qui ne se marqua point neantmoins dans les lieux bas, toutes celles qui étoient dans les Cours Jardins Cuisines four &amp; Lauoir ne s'en étant point apperceües,</s>
+<s xml:id="o.j6.a1692.m09.s014">Ce fut principalement au Grenier ou <choice><abbr>plus.rs</abbr><expan>plusieurs</expan></choice> personnes faisoient de la Carte, au Dortoir, dans les <choice><abbr>Ch.</abbr><expan>Chambres</expan></choice> de la Galerie, <choice><abbr>S.</abbr><expan>Saint</expan></choice> Hilaire quelques vnes de l'Infirmerie, &amp; a la Vitrerie.</s>
+<s xml:id="o.j6.a1692.m09.s015">Les <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> qui étoient au Choeur et qui en sortoient pour aller au <foreign xml:lang="la" rend="underline">Libera</foreign> de <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Louise Madelene ne s'en apperceurent point,</s>
+<s xml:id="o.j6.a1692.m09.s016">Il y en eut vne seulement qui n'étoit pas de l'office qui dit qu'elle auoit veu <del rend="strikethrough">b</del> remuer le lambris &amp; le ban de sapin au dessus duquel sont les Images des <choice><abbr>S.ts</abbr><expan>Saints</expan></choice> de Holande.</s>
+<s xml:id="o.j6.a1692.m09.s017">Personne n'en a aparlé au dehors sinon <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> le Bastier qui etoit seule a l'Eglise qui dit qu'elle sentit son prié Dieu remuer.</s>
+<s xml:id="o.j6.a1692.m09.s018"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace qui étoit a <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jean &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner en vn autre Parloir sentirent &amp; virent les Grilles branler, &amp; les <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> qui étoient auec eux s'apperceurent de la même chose</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1692.m09">
+<pb n="328r"/>
+<head><s xml:id="m.j6.a1692.m09.s001" corresp="#o.j6.a1692.m09.s001">Septembre.</s></head>
+<p><pb n="328v"/><s xml:id="m.j6.a1692.m09.s002" corresp="#o.j6.a1692.m09.s002">Le lundi 1er, elle mourut à trois heures et demie après midi ; la communauté y était, ayant été appelée il y avait plus d'une demi-heure, cette sœur n'ayant déjà [?] plus de connaissance, qu'elle n'avait perdue néanmoins que depuis fort peu, ayant encore parlé à notre mère à deux heures, après la conférence.</s>
+<s xml:id="m.j6.a1692.m09.s003" corresp="#o.j6.a1692.m09.s003">M. Eustace étant alors allé se promener et M. L'Hermite se trouvant mal, M. Sanson entra pour faire les prières.</s>
+<s xml:id="m.j6.a1692.m09.s004" corresp="#o.j6.a1692.m09.s004">M. Marignier était en son pays.</s></p>
+<p><s xml:id="m.j6.a1692.m09.s005" corresp="#o.j6.a1692.m09.s005">Le mardi 2, après tierce, M. Eustace fit le convoi, puis on chanta les laudes et la messe.</s>
+<s xml:id="m.j6.a1692.m09.s006" corresp="#o.j6.a1692.m09.s006">Après none, on dit les vêpres et deux nocturnes des morts sans chanter.</s></p>
+<p><s xml:id="m.j6.a1692.m09.s007" corresp="#o.j6.a1692.m09.s007">On sonna vêpres à l'heure ordinaire, le réfectoire à cinq heures et quart.</s>
+<s xml:id="m.j6.a1692.m09.s008" corresp="#o.j6.a1692.m09.s008">À six heures et quart, le troisième nocturne, suivi de l'enterrement, dont on revint à sept heures et demie, la demie ayant sonné comme on commençait Qui Lazarum.</s>
+<s xml:id="m.j6.a1692.m09.s009" corresp="#o.j6.a1692.m09.s009">On dit complies ensuite.</s></p>
+<p><s xml:id="m.j6.a1692.m09.s010" corresp="#o.j6.a1692.m09.s010">On pensait faire l'enterrement après la grand-messe, mais le grand soleil l'en empêcha ; et, comme il était encore fort après vêpres, le couchant tenant tout ce carré et l'allée même, on différa jusqu'à ce qu'il fût couché.</s>
+<s xml:id="m.j6.a1692.m09.s011" corresp="#o.j6.a1692.m09.s011">Il l'était à cinq heures et demie, c'est-à-dire hors de cet endroit.</s>
+<s xml:id="m.j6.a1692.m09.s012" corresp="#o.j6.a1692.m09.s012">Comme il faisait fort beau, on vit assez clair jusqu'au bout pour n'avoir point besoin de flambeau.</s>
+<pb n="329r"/></p>
+<p><s xml:id="m.j6.a1692.m09.s013" corresp="#o.j6.a1692.m09.s013">Le jeudi 18, vers deux heures et demie après midi, on sentit en quelques endroits de la maison un tremblement de terre, qui ne se marqua point néanmoins dans les lieux bas, toutes celles qui étaient dans les cours, les jardins, les cuisines, le four et le lavoir ne s'en étant point aperçues.</s>
+<s xml:id="m.j6.a1692.m09.s014" corresp="#o.j6.a1692.m09.s014">Ce fut principalement au grenier, où plusieurs personnes faisaient de la carte, au dortoir, dans les chambres de la galerie, à Saint-Hilaire, à quelques-unes de l'infirmerie et à la vitrerie.</s>
+<s xml:id="m.j6.a1692.m09.s015" corresp="#o.j6.a1692.m09.s015">Les sœurs qui étaient au chœur, et qui en sortaient pour aller au Libera de ma sœur Louise-Madeleine, ne s'en aperçurent point.</s>
+<s xml:id="m.j6.a1692.m09.s016" corresp="#o.j6.a1692.m09.s016">Il y en eut une seulement, qui n'était pas de l'office, qui dit qu'elle avait vu remuer le lambris et le banc de sapin au-dessus duquel sont les images des saints de Hollande.</s>
+<s xml:id="m.j6.a1692.m09.s017" corresp="#o.j6.a1692.m09.s017">Personne n'en a parlé au dehors, sinon Mlle Le Bastier, qui était seule à l'église, qui dit qu'elle sentit son prie-Dieu remuer.</s>
+<s xml:id="m.j6.a1692.m09.s018" corresp="#o.j6.a1692.m09.s018">M. Eustace, qui était à Saint-Jean, et M. Marignier, dans un autre parloir, sentirent et virent les grilles branler, et les sœurs qui étaient avec eux s'aperçurent de la même chose.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

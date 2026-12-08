@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1689.m06">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : juin 1689 : Fête-Dieu et octave ; service pour M. Lombert ; Guérinet malade (fol. 281v–281v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1689.m06">
+<pb n="281v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f608.item"/>
+<fw type="head" place="top-right">1689</fw>
+<head><s xml:id="o.j6.a1689.m06.s001"><lb n="1"/>Juin</s></head>
+<p><s xml:id="o.j6.a1689.m06.s002"><lb n="2"/>Le jour du S. Sacrement 9.e du Mois <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange porta le S. Sacrement a la Procession <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Eustace &amp; Marigner l'assisterent &amp; <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Sanson Marsolier de la Croix &amp; Janvier porterent le daix <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite en surplis encensa.</s></p>
+<p><s xml:id="o.j6.a1689.m06.s003"><lb n="3"/>Le Jour de l'octaue 16.e Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Beaupuis qui porta le S. Sacrement a la Procession et officia a la Messe</s>
+<s xml:id="o.j6.a1689.m06.s004"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Marsolier &amp; Santueil Diacre &amp; <choice><abbr>soud.</abbr><expan>soudiacre</expan></choice> <del rend="strikethrough">qui</del> porterent a la Procession <del rend="strikethrough">les</del> l'un le liure des <choice><abbr>Euang.</abbr><expan>Euangiles</expan></choice> &amp; l'autre l'Epistolier et marcherent les premiers,</s>
+<s xml:id="o.j6.a1689.m06.s005">Vn acolite parent de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Beaupuits encensa,</s>
+<s xml:id="o.j6.a1689.m06.s006"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner portoit vn cierge.</s>
+<s xml:id="o.j6.a1689.m06.s007"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Bocquilot Eustace Sanson<add place="above">'</add> &amp; Janvier porterent le daix.</s>
+<s xml:id="o.j6.a1689.m06.s008">Vn Prestre de Dampierre &amp; le Pere Godinot Religieux de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Geneuieve a Nanterre estoient a côté du Celebrant</s></p>
+<p><s xml:id="o.j6.a1689.m06.s009"><lb n="4"/><note place="margin">' <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite auoit la fieure</note></s></p>
+<p><s xml:id="o.j6.a1689.m06.s010"><lb n="5"/>Le Vendredy 17. Apres None l'on dit Vespres &amp; les trois <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Lombert decedé le <gap reason="illisible"/></s></p>
+<p><s xml:id="o.j6.a1689.m06.s011"><lb n="6"/>Le Samedy 18. Apres tierces On chanta Laudes la Messe Libera</s></p>
+<p><s xml:id="o.j6.a1689.m06.s012"><lb n="7"/>Le Mecredy 29. <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner porta les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> a Guerinet qui étoit tombé malade le Samedy precedent d'vne grande fieure auec fluxion sur la poitrine</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1689.m06">
+<pb n="281v"/>
+<head><s xml:id="m.j6.a1689.m06.s001" corresp="#o.j6.a1689.m06.s001">Juin.</s></head>
+<p><s xml:id="m.j6.a1689.m06.s002" corresp="#o.j6.a1689.m06.s002">Le jour du Saint-Sacrement, 9 du mois, M. de La Grange porta le saint sacrement à la procession ; MM. Eustace et Marignier l'assistèrent, et MM. Sanson, Marsolier, de La Croix et Janvier portèrent le dais ; M. L'Hermite, en surplis, encensa.</s></p>
+<p><s xml:id="m.j6.a1689.m06.s003" corresp="#o.j6.a1689.m06.s003">Le jour de l'octave, 16, ce fut M. de Beaupuis qui porta le saint sacrement à la procession et officia à la messe.</s>
+<s xml:id="m.j6.a1689.m06.s004" corresp="#o.j6.a1689.m06.s004">MM. Marsolier et Santeul, diacre et sous-diacre, portèrent à la procession, l'un le livre des Évangiles et l'autre l'épistolier, et marchèrent les premiers.</s>
+<s xml:id="m.j6.a1689.m06.s005" corresp="#o.j6.a1689.m06.s005">Un acolyte, parent de M. de Beaupuis, encensa.</s>
+<s xml:id="m.j6.a1689.m06.s006" corresp="#o.j6.a1689.m06.s006">M. Marignier portait un cierge.</s>
+<s xml:id="m.j6.a1689.m06.s007" corresp="#o.j6.a1689.m06.s007">MM. Bocquillot, Eustace, Sanson et Janvier portèrent le dais.</s>
+<s xml:id="m.j6.a1689.m06.s008" corresp="#o.j6.a1689.m06.s008">Un prêtre de Dampierre et le père Godinot, religieux de Sainte-Geneviève à Nanterre, étaient à côté du célébrant.</s></p>
+<p><s xml:id="m.j6.a1689.m06.s009" corresp="#o.j6.a1689.m06.s009">[En marge : M. L'Hermite avait la fièvre.]</s></p>
+<p><s xml:id="m.j6.a1689.m06.s010" corresp="#o.j6.a1689.m06.s010">Le vendredi 17, après none, on dit les vêpres et les trois nocturnes des morts pour M. Lombert, décédé le […].</s></p>
+<p><s xml:id="m.j6.a1689.m06.s011" corresp="#o.j6.a1689.m06.s011">Le samedi 18, après tierce, on chanta laudes, la messe et le Libera.</s></p>
+<p><s xml:id="m.j6.a1689.m06.s012" corresp="#o.j6.a1689.m06.s012">Le mercredi 29, M. Marignier porta les sacrements à Guérinet, qui était tombé malade le samedi précédent d'une grande fièvre avec fluxion de poitrine.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

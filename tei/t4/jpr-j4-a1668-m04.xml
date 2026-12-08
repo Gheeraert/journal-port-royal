@@ -1,0 +1,721 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j4.a1668.m04">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. IV : avril 1668 (fol. 12r–19r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17777</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509428c</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j4.a1668.m04">
+<pb n="12r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f29.item"/>
+<fw type="folio" place="top-right">12.</fw>
+<fw type="head" place="top-right">Avril 3. 4. 5.</fw>
+<head><s xml:id="o.j4.a1668.m04.s001"><lb n="1"/>Avril</s></head>
+<p><s xml:id="o.j4.a1668.m04.s002"><lb n="2"/><del rend="strikethrough">Le Mardy de Pasques <choice><abbr>3.e</abbr><expan>troisiesme</expan></choice> du mois</del> .... <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Boüilly qui ne
+<lb n="3"/>s'estoit pas espargné à servir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Riviere dans sa
+<lb n="4"/>derniere maladie se trouva si mal et si abbatu de lassitude
+<lb n="5"/>et de fatigue qu'il fut obligé de se faire seigner, et avec cela
+<lb n="6"/>ne laissa pas d'agir tout le jour et de veiller encore la nuit
+<lb n="7"/>suivante pour rendre office de charité à quelques personnes.</s></p>
+<p><s xml:id="o.j4.a1668.m04.s003"><lb n="8"/>Le Mercredi 4. <del rend="strikethrough">du mois</del> <add place="above">de Pasques <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Boüilly</add> il demeura tout d'un coup si accablé
+<lb n="9"/>de son mal qu'il se mit au lit à 3. heures au matin dont il
+<lb n="10"/>n'est pas relevé depuis.</s></p>
+<p><s xml:id="o.j4.a1668.m04.s004"><lb n="11"/>Ce mesme jour Michel Baston Charon des Granges tomba
+<lb n="12"/>aussi malade d'une grosse fievre.</s></p>
+<p><s xml:id="o.j4.a1668.m04.s005"><lb n="13"/>Le jeudi <choice><abbr>5.me</abbr><expan>cinquiesme</expan></choice> <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Hamon trouva <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Boüilli en si grand
+<lb n="14"/>peril ayant une fievre tres violente et tres maligne qu'encore
+<lb n="15"/>que ce ne fust que le second jour de sa maladie, il nous
+<lb n="16"/>dit en le venant recommander aux prieres que c'estoit
+<lb n="17"/>un homme mort à moins qu'on ne vit du changement
+<lb n="18"/>dans un jour ou deux.</s>
+<s xml:id="o.j4.a1668.m04.s006">Ce qui nous affligea et nous sur<lb n="19" break="no"/>prit plus que l'on ne le peut dire, car c'estoit la premiere
+<lb n="20"/>nouvelle que nous aprenions de sa maladie, et la
+<lb n="21"/>conjoncture où nous estions, n'y ayant que huit jours
+<lb n="22"/>que nous avions perdu <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de la Riviere augmentoit
+<lb n="23"/>encore l'apprehension que nous avions de perdre
+<lb n="24"/>celui cy ....</s></p>
+<p><s xml:id="o.j4.a1668.m04.s007"><lb n="25"/>... Le Vendredy <choice><abbr>6.e</abbr><expan>sixiesme</expan></choice> apres None <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de
+<lb n="26"/>Magni porta les sacremens à <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Boüilly.</s>
+<s xml:id="o.j4.a1668.m04.s008">Nous dismes
+<lb n="27"/>cependant les sept Pseaumes au Chœur.</s></p>
+<p><s xml:id="o.j4.a1668.m04.s009"><lb n="28"/>Ce mesme jour au soir nostre Mere demanda <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<lb n="29"/>de la <unclear>Sommerie</unclear> au parloir pour le supplier de trouver
+<lb n="30"/>bon que Françoise allast à confesse à son curé pour
+<lb n="31"/>faire ses Pasques le dimanche suivant.</s>
+<s xml:id="o.j4.a1668.m04.s010">Il repondit
+<lb n="32"/>qu'il ne pouvoit l'accorder qu'il avoit des raisons pour
+<lb n="33"/>cela, et ensuite temoigna trouver à redire que l'on
+<lb n="34"/>ne l'eut pas fait aller à <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Feuardent lorsqu'il estoit
+<pb n="12v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f30.item"/><fw type="head" place="top-right">Avril. 6. 8.</fw><lb n="1"/>venu ici de la part de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>L'Archev.</abbr><expan>l'Archevesque</expan></choice> pour confesser les Sœurs
+<lb n="2"/>converses.</s>
+<s xml:id="o.j4.a1668.m04.s011">Sur quoy <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> l'asseura que cela s'estoit fait par
+<lb n="3"/>mesgarde et sans qu'elle l'eust sceu, la sœur qui faisoit aller
+<lb n="4"/>à confesse ayant cru que cette femme estoit deja sortie au
+<lb n="5"/>Jubilé pour le mesme sujet, et que cet Ecclesiastique qui
+<lb n="6"/>estoit venu de Paris estoit assez pressé de s'en retourner, on
+<lb n="7"/>pouvoit la remettre et la faire <del rend="strikethrough">se</del> aller dehors.</s>
+<s xml:id="o.j4.a1668.m04.s012">Il repeta
+<lb n="8"/>encore qu'il ne pouvoit la laisser aller à Magny, mais qu'il
+<lb n="9"/>la feroit conduire le lendemain par un garde qui la meneroit
+<lb n="10"/>au Vicaire de Voisin.</s></p>
+<p><s xml:id="o.j4.a1668.m04.s013"><lb n="11"/>Le Dimanche <choice><abbr>8.e</abbr><expan>huitiesme</expan></choice> à huit heures et demie du matin
+<lb n="12"/>l'on nous avertit que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Boüilly estoit à l'extremité,
+<lb n="13"/>toutte la communauté s'assembla à l'heure mesme
+<lb n="14"/>au Chœur pour prier pour lui et dire ensemble les recom<lb n="15" break="no"/>mandations de l'ame.</s>
+<s xml:id="o.j4.a1668.m04.s014">Ensuitte desquelles on chanta Tier<lb n="16" break="no"/>ce parce qu'il en estoit le tems et aussitost, c'est à dire lors
+<lb n="17"/>qu'on la commençoit l'on nous apprit qu'il estoit allé à
+<lb n="18"/>Dieu .....</s>
+<s xml:id="o.j4.a1668.m04.s015">L'on sçait assez les obligations que nous lui
+<lb n="19"/>avons qui nous doivent rendre sa memoire immortelle,
+<lb n="20"/>puisqu'il n'y a point de peines et de soins qu'il n'ait pris
+<lb n="21"/>pour le service de la maison.</s>
+<s xml:id="o.j4.a1668.m04.s016">Et pour sa vertu et son
+<lb n="22"/>merite il n'y a personne de tous ceux qui l'ont connu qui
+<lb n="23"/>n'en ayent esté temoins aussi bien que nous, et qui n'ay<lb n="24" break="no"/>ent admiré avec nous la ferveur et le zele qui l'a fait
+<lb n="25"/>perseverer plus de 20. années et jusques au dernier
+<lb n="26"/>jour de sa vie, dans les exercices de la penitence et dans
+<lb n="27"/>le travail des mains, où il s'est employé avec un plus
+<lb n="28"/>grand soin <del rend="strikethrough">et une plus grande infatigabilité</del> que n'auroit
+<lb n="29"/>pu faire un artisan et un homme de journée.</s>
+<s xml:id="o.j4.a1668.m04.s017">Il y a
+<lb n="30"/>mesme quelque sujet de croire que ce travail a pu
+<lb n="31"/>contribuer à abreger ses jours n'ayant jamais pris aucun
+<lb n="32"/>repos et ne s'estant jamais excusé de faire les choses
+<lb n="33"/>quelques penibles qu'elles fussent et quelque incom<lb n="34" break="no"/>modité qu'il en receust, lorsque le service de la maison
+<lb n="35"/>ou des personnes avec qui Dieu l'avoit uni l'y engageoit.</s>
+<s xml:id="o.j4.a1668.m04.s018"><fw type="catch" place="bottom">Il ne s'est pas</fw><pb n="13r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f31.item"/><fw type="folio" place="top-right">13</fw><lb n="1"/>Il ne s'est pas plus épargné dans les exercices de la penitence
+<lb n="2"/>qu'il a autant affectionnée et estimée le dernier jour de sa vie
+<lb n="3"/>comme le premier de sa conversion.</s>
+<s xml:id="o.j4.a1668.m04.s019">Il a avoüé à une personne
+<lb n="4"/>qui avoit la conduite de son ame, dans une rencontre où il ne luy
+<lb n="5"/>estoit pas permis de dissimuler que quand il alloit à Paris il mar<lb n="6" break="no"/>choit souvent tout le long du jour sans manger, et que sur le soir il
+<lb n="7"/>achettoit un pain de deux liards dont il prenoit une bouchée ou
+<lb n="8"/>deux <del rend="strikethrough">qu'il</del> afin de pouvoir dire en arrivant qu'il avoit mangé
+<lb n="9"/>il n'y avoit pas long tems et qu'il n'avoit pas besoin de souper.</s>
+<s xml:id="o.j4.a1668.m04.s020"><lb n="10"/>Durant le dernier Jubilé quelque foible et attenué qu'il fust
+<lb n="11"/>il jeuna huit jours au pain et à l'eau, et il le faisoit quand
+<lb n="12"/>cela lui estoit possible sans qu'on s'en apperceust.</s>
+<s xml:id="o.j4.a1668.m04.s021">Dans sa
+<lb n="13"/>Maladie il fut un jour entier dans de si grandes incommo<lb n="14" break="no"/>dités qu'il ne pouvoit prendre une goutte d'eau qu'avec des
+<lb n="15"/>douleurs qui lui estoient une espece de tourment quasi in<lb n="16" break="no"/><del rend="strikethrough"><unclear>surmontable</unclear></del> supportable.</s>
+<s xml:id="o.j4.a1668.m04.s022">Cependant comme on lui eut dit
+<lb n="17"/>qu'il ne falloit pas qu'il laissast perdre une seule goutte du
+<lb n="18"/>Calice que Dieu luy presentoit, et qu'il avoit besoin de tout pour
+<lb n="19"/>purifier ses pechez, il demandoit souvent à boire et ne refu<lb n="20" break="no"/>soit jamais les boüillons qu'on lui presentoit, non plus que les
+<lb n="21"/>remedes que l'on vouloit qu'il prist, ce qui etonnoit ceux qui
+<lb n="22"/>sçavoient l'extreme repugnance qu'il y avoit qui estoient
+<lb n="23"/>edifiez de voir qu'il souffroit tous ceux qu'on lui faisoit sans
+<lb n="24"/>y trouver la moindre difficulté.</s>
+<s xml:id="o.j4.a1668.m04.s023">Il a paru dans cette derniere
+<lb n="25"/>maladie que non seulement il n'avoit plus de desir des choses
+<lb n="26"/>du monde, mais qu'il estoit entierement detaché de soy
+<lb n="27"/>mesme, et qu'il avoit renoncé à ses propres inclinations.</s>
+<s xml:id="o.j4.a1668.m04.s024">Les
+<lb n="28"/>personnes qui l'avoient connu en santé admiroient sa paix
+<lb n="29"/>et sa tranquilité qui ne lui estoit point du tout naturel et
+<lb n="30"/>ordinaire, ayant toujours vescu dans la crainte et dans
+<lb n="31"/>l'apprehension qu'il n'y eust quelque deffaut dans toutes
+<lb n="32"/>ses actions, et que l'amour propre ne gastast tout ce qu'il
+<lb n="33"/>y avoit de meilleur.</s>
+<s xml:id="o.j4.a1668.m04.s025">Mais dans ces derniers jours rien ne
+<lb n="34"/>l'inquietoit plus, et ceux qui l'ont observé n'ont pu remarquer
+<lb n="35"/>qu'il soit tombé dans aucune faute, ni qu'il ait dit la moindre
+<pb n="13v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f32.item"/><lb n="1"/>parole de mauvaise humeur ou de promptitude à ceux qui
+<lb n="2"/>le servoient.</s>
+<s xml:id="o.j4.a1668.m04.s026">Luy mesme quelque tendresse de conscience qu'il
+<lb n="3"/>eust et quelque presence d'esprit qu'il conservast pour s'appli<lb n="4" break="no"/>quer à Dieu et à son cœur, ne reconnoissoit rien dont il pust
+<lb n="5"/>s'accuser ou avoir quelque scrupule.</s>
+<s xml:id="o.j4.a1668.m04.s027">La seule chose qui lui
+<lb n="6"/>donnoit un peu de peine et qui lui faisoit dire avec humi<lb n="7" break="no"/>lité qu'il n'estoit encore gueres à Dieu, c'est que dans les
+<lb n="8"/>assoupissemens où il tomboit il ne songeoit qu'à des choses
+<lb n="9"/>exterieures, il ne pansoit qu'à planter et tailler des arbres.</s>
+<s xml:id="o.j4.a1668.m04.s028"><lb n="10"/>Mais cela mesme ne le troubloit pas et il demeura dans
+<lb n="11"/>un grand calme apres qu'on luy eut parlé sur ce sujet.</s>
+<s xml:id="o.j4.a1668.m04.s029">Les
+<lb n="12"/>saintes dispositions dans lesquelles il est allé à Dieu estoi<lb n="13" break="no"/>ent l'effet du changement qui se remarquoit en lui depuis
+<lb n="14"/>quelque tems et qui estoit si sensible qu'encore qu'il eust
+<lb n="15"/>toujours vescu exemplairement, depuis qu'il s'estoit reti<lb n="16" break="no"/>ré dans cette solitude, ceux qui vivoient avec lui et qui
+<lb n="17"/>pouvoient mieux l'observer y voyoient neanmoins quel<lb n="18" break="no"/>que chose d'extraordinaire, et s'estonnoient de le voir
+<lb n="19"/>changer tout à fait d'humeur et se corriger de cer<lb n="20" break="no"/>tains deffauts dont les plus parfaits ne sont pas exempts
+<lb n="21"/>en cette vie.</s>
+<s xml:id="o.j4.a1668.m04.s030">Je ne parleray point icy de son desinte<lb n="22" break="no"/>ressement, il est connu de tout le monde, et on sçait que
+<lb n="23"/>la maison lui ayant creé une pension en recevant son
+<lb n="24"/>bien, il ne s'est jamais mis en peine de se l'asseurer et de
+<lb n="25"/>la faire reconnoistre par la <choice><abbr>S.r</abbr><expan>Sœur</expan></choice> Dorothée et qu'il a mesme
+<lb n="26"/>temoigné plusieurs fois que s'il arrivoit qu'on le chas<lb n="27" break="no"/>sast de ce lieu cy, il ne demanderoit jamais rien de cette
+<lb n="28"/>pension, mais qu'il loüeroit Dieu de se voir verita<lb n="29" break="no"/>blement pauvre.</s></p>
+<p><s xml:id="o.j4.a1668.m04.s031"><lb n="30"/>Ce mesme jour de sa mort sur les trois heures apres<lb n="31" break="no"/>midy, <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Hilaire partit pour aller à Paris trouver
+<lb n="32"/><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> L'Archevesque et le supplier de permettre que son
+<lb n="33"/>corps fust enterré dans nostre Eglise et non à Magny
+<lb n="34"/>comme l'avoit esté <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de la Riviere;</s>
+<s xml:id="o.j4.a1668.m04.s032">ce qui nous feroit
+<lb n="35"/>perdre pour l'avenir un des principaux droits de la
+<fw type="catch" place="bottom">maison</fw><pb n="14r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f33.item"/><fw type="folio" place="top-right">14</fw><fw type="head" place="top-right">Avril 8. 9.</fw><lb n="1"/>maison qui est les droits Curiaux, outre que c'estoit asseure<lb n="2" break="no"/>ment l'intention du deffunt qui n'avoit point de lieu qu'il af<lb n="3" break="no"/>fectionnast plus que celui ci ...</s></p>
+<p><s xml:id="o.j4.a1668.m04.s033"><lb n="4"/>Le Lundy <choice><abbr>9.me</abbr><expan>neufviesme</expan></choice> entre huit et neuf heures du matin on donna
+<lb n="5"/>les Sacremens à Michel Baston qui estoit demeuré malade
+<lb n="6"/>le mesme jour que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Boüilly ...</s>
+<s xml:id="o.j4.a1668.m04.s034">Peu de tems apres <choice><abbr>Mons.r</abbr><expan>Monsieur</expan></choice>
+<lb n="7"/>Hilaire arriva de Paris et alla droit aux Granges où il fit
+<lb n="8"/>sçavoir le refus que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> L'Archevesque faisoit de permettre
+<lb n="9"/>que le susdit Sieur Boüilly fust enterré dans nostre eglise,
+<lb n="10"/>ce qui obligea de prendre heure pour le porter à Magny, et
+<lb n="11"/>cependant ces messieurs se mirent à l'ensevelir.</s></p>
+<p><s xml:id="o.j4.a1668.m04.s035"><lb n="12"/>Vers onze heures <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Moreau qui leur aidoit et qui avoit rendu
+<lb n="13"/>au deffunt durant sa maladie tous les services qu'il avoit pu,
+<lb n="14"/>aussi bien qu'à <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Riviere ayant veillé l'un et l'autre
+<lb n="15"/>avec grand soin, tomba tout d'un coup comme dans une deffail<lb n="16" break="no"/>lance ou une foiblesse, au moins cela ne parut il que cela d'abord.</s>
+<s xml:id="o.j4.a1668.m04.s036"><lb n="17"/>Son visage changea, et il commença à chanceler.</s>
+<s xml:id="o.j4.a1668.m04.s037">Ces Messieurs
+<lb n="18"/>qui estoient avec lui l'exhortoient d'avoir bon courage croyant
+<lb n="19"/>que ce n'estoit qu'une simple foiblesse, mais il ne put leur re<lb n="20" break="no"/>pondre que deux ou trois paroles intelligiblement, et il se mit à
+<lb n="21"/>begayer, les jambes lui manquerent en mesme tems en sorte qu'un
+<lb n="22"/>d'eux fut obligé de le prendre entre ses bras parce qu'il ne se
+<lb n="23"/>soutenoit plus.</s>
+<s xml:id="o.j4.a1668.m04.s038">Ils virent bien par tous ces accidens <del rend="strikethrough">qu'il n'y avoit</del>
+<lb n="24"/><del rend="strikethrough">pas de jeu</del>, que le mal estoit plus grand qu'ils ne l'avoient
+<lb n="25"/>cru d'abord et qu'il leur falloit du secours.</s>
+<s xml:id="o.j4.a1668.m04.s039">Ils envoyerent
+<lb n="26"/>promptement ici pour avoir <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Hamon qui le trouva dans
+<lb n="27"/>cet estat, et que cette attaque augmentoit de moment en
+<lb n="28"/>moment en sorte qu'en tres peu de tems il eut plusieurs re<lb n="29" break="no"/>charges qui formerent une Apoplexie des plus fortes qui se
+<lb n="30"/>puisse voir.</s>
+<s xml:id="o.j4.a1668.m04.s040"><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Hamon renvoya aussitost icy en grande
+<lb n="31"/>haste pour avoir des drogues et le recommander aux prieres.</s>
+<s xml:id="o.j4.a1668.m04.s041"><lb n="32"/>L'on fut incontinent en avertir Nostre Mere qui estoit au refec<lb n="33" break="no"/>toir que l'on ne faisoit que commencer.</s>
+<s xml:id="o.j4.a1668.m04.s042">Elle demeura dans
+<lb n="34"/>un tel effroi que son visage auroit parlé quand elle n'auroit
+<lb n="35"/>rien dit s'il avoit esté possible de deviner ce qui se passoit.</s>
+<s xml:id="o.j4.a1668.m04.s043"><pb n="14v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f34.item"/><fw type="head" place="top-right">Avril. 9.</fw><lb n="1"/>mais cela estoit bien eloigné de l'esprit.</s>
+<s xml:id="o.j4.a1668.m04.s044">hé qui auroit pu prevoir
+<lb n="2"/>jusqu'où Dieu nous vouloit affliger.</s>
+<s xml:id="o.j4.a1668.m04.s045">Elle dit tout haut ce que l'on
+<lb n="3"/>luy venoit d'apprendre et recommanda le malade aux prieres.</s>
+<s xml:id="o.j4.a1668.m04.s046">On
+<lb n="4"/>ne peut pas s'imaginer quel effroy nous donna cette nouvelle.</s>
+<s xml:id="o.j4.a1668.m04.s047">on
+<lb n="5"/>ne vit jamais une telle consternation.</s>
+<s xml:id="o.j4.a1668.m04.s048">Nous éprouvions sensible<lb n="6" break="no"/>ment que la main de Dieu estoit sur nous, et il sembloit que
+<lb n="7"/>nous n'avions plus qu'à nous attendre de nous voir comme Job accar<lb n="8" break="no"/>blées de toutes sortes d'afflictions.</s>
+<s xml:id="o.j4.a1668.m04.s049">Durant que l'on apprestoit les drogues
+<lb n="9"/>que le medecin avoit demandées on vint coup sur coup nous presser
+<lb n="10"/>de donner le Rituel, l'estole et ce qu'il falloit pour lui porter les
+<lb n="11"/>saintes huiles n'estant pas en estat de recevoir le Viatique, et l'on
+<lb n="12"/>craignit mesme de n'estre pas assez à tems pour lui donner l'extre<lb n="13" break="no"/>me onction.</s>
+<s xml:id="o.j4.a1668.m04.s050"><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Hilaire descendit lui mesme pour faire faire
+<lb n="14"/>plus grande diligence, et il estoit si effrayé d'un tel accident qu'il
+<lb n="15"/>estoit hors d'haleine et demi mort.</s>
+<s xml:id="o.j4.a1668.m04.s051">Il ne falloit pas aller loin pour
+<lb n="16"/>avoir le curé de la paroisse.</s>
+<s xml:id="o.j4.a1668.m04.s052">Car comme l'on avoit pris cette heure
+<lb n="17"/>pour l'enterrement de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Boüilli, <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Magni, son vicaire, et
+<lb n="18"/>le curé des Troux arriverent aux Granges durant tout ce desastre.</s>
+<s xml:id="o.j4.a1668.m04.s053"><lb n="19"/><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Magni lui donna l'extreme onction, et ces messieurs ayant
+<lb n="20"/>achevé d'ensevelir le deffunt avec l'angoisse qu'on se peut imagi<lb n="21" break="no"/>ner on resolut de lever le corps.</s>
+<s xml:id="o.j4.a1668.m04.s054"><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Magni pria <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> le curé
+<lb n="22"/>des Troux de faire l'enterrement, et lui demeura aupres du ma<lb n="23" break="no"/>lade pour attendre quelque moment de raison et de connoissan<lb n="24" break="no"/>ce où il pourroit peut estre se confesser.</s>
+<s xml:id="o.j4.a1668.m04.s055"><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Hilaire ny pas
+<lb n="25"/>uns de ces Messieurs des Granges reduits à deux ne suivirent
+<lb n="26"/>l'enterrement ne croyant pas devoir quitter le malade <del rend="strikethrough">pour</del>
+<lb n="27"/>dans une telle extremité.</s>
+<s xml:id="o.j4.a1668.m04.s056">Comme il arrive d'ordinaire dans
+<lb n="28"/>ces allarmes que l'effroi où l'on est est cause que l'on en dit
+<lb n="29"/>encore plus qu'il n'y en a, environ un quart d'heure apres que
+<lb n="30"/>l'on eut porté les saintes huiles on vint nous dire qu'il estoit mort.</s>
+<s xml:id="o.j4.a1668.m04.s057"><lb n="31"/>Quelques surprises que nous fûmes de cette nouvelle nous n'eus<lb n="32" break="no"/>mes pas peine à la croire à cause de l'extremité où nous sçavions
+<lb n="33"/>qu'il estoit.</s>
+<s xml:id="o.j4.a1668.m04.s058">Nous fumes aussitost sonner son glaix à nos petites
+<lb n="34"/>cloches;</s>
+<s xml:id="o.j4.a1668.m04.s059">Mais comme l'on achevoit la premiere volée <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Hamon
+<lb n="35"/>arriva ici qui nous apprit qu'il ne l'estoit pas, mais qu'il n'en
+<lb n="36"/>esperoit rien à moins qu'il ne plust à Dieu de faire un mi<fw type="catch" place="bottom">racle</fw><pb n="15r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f35.item"/><fw type="folio" place="top-right">15.</fw><fw type="head" place="top-right">Avril 9. 10.</fw><lb n="1" break="no"/>racle, parceque l'on ne revenoit quasi jamais de ces sortes d'apo<lb n="2" break="no"/>plexies, qu'il falloit neanmoins faire ce que l'on pouvoit et que
+<lb n="3"/>le principal estoit de prier continuellement pour lui.</s>
+<s xml:id="o.j4.a1668.m04.s060">On l'asseura que
+<lb n="4"/>toute la Communauté le faisoit sans cesse, et en effet la plus part
+<lb n="5"/>passerent une partie de l'apresdinée à l'eglise. <del rend="strikethrough">On fit cesser la</del>
+<lb n="6"/><del rend="strikethrough"><unclear>sonnerie en attendant ce que Dieu en disposeroit</unclear>.</del></s></p>
+<p><s xml:id="o.j4.a1668.m04.s061"><lb n="7"/>Durant vespres l'on vint recommander aux prieres Michel
+<lb n="8"/>Baston qui estoit à l'agonie.</s>
+<s xml:id="o.j4.a1668.m04.s062">C'est ce pauvre garçon qui avoit
+<lb n="9"/>receu les Sacremens le matin et qui estoit demeuré malade
+<lb n="10"/>le mesme jour que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Boüilly.</s>
+<s xml:id="o.j4.a1668.m04.s063">Incontinent apres nous ap<lb n="11" break="no"/>primes qu'il venoit d'expirer.</s></p>
+<p><s xml:id="o.j4.a1668.m04.s064"><lb n="12"/>Le Mardy <choice><abbr>10.me</abbr><expan>dixiesme</expan></choice> <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> le Curé de Magni et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le curé des
+<lb n="13"/>Troux passerent la nuit aux Granges jusqu'à deux heures
+<lb n="14"/>et demie du matin que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Moreau mourut sans avoir
+<lb n="15"/>eu un moment de connoissance depuis la premiere attaque
+<lb n="16"/>qu'il avoit eüe la veille encore qu'on lui eut fait tous les remedes
+<lb n="17"/>dequoi on se put aviser.</s>
+<s xml:id="o.j4.a1668.m04.s065">Quelque fascheuse et affligeante
+<lb n="18"/>qu'ait esté cette mort, il semble neanmoins que Dieu nous
+<lb n="19"/>a voulu donner quelque sujet de consolation en permettant
+<lb n="20"/>qu'il se soit raproché de la maison dans les derniers jours de
+<lb n="21"/>sa vie et qu'il l'ait fait dans un dessein qui nous doit faire
+<lb n="22"/>esperer beaucoup de sa misericorde sur lui.</s>
+<s xml:id="o.j4.a1668.m04.s066">Car il y a asseu<lb n="23" break="no"/>rement lieu de le faire et d'admirer sa conduitte sur cette per<lb n="24" break="no"/>sonne qui n'ayant pas esté assez heureuse pour perseverer
+<lb n="25"/>dans la penitence et dans la sainte vie qu'il avoit embras<lb n="26" break="no"/>sée, comme ces autres Messieurs avec qui Dieu l'avoit uni,
+<lb n="27"/>et ayant si on le peut dire abandonné la voye qu'il lui avoit
+<lb n="28"/>marquée pour son salut, il soit arrivé neanmoins par une
+<lb n="29"/>rencontre de sa providence qu'il soit venu mourir au lieu
+<lb n="30"/>où il ne s'estoit pas rendu digne de vivre, et que son corps
+<lb n="31"/>ait esté porté à la mesme église et enterré proche des person<lb n="32" break="no"/>nes dont il avoit toujours estimé et honoré la vertu et la vie,
+<lb n="33"/>et qu'il regardoit si fort au dessus de lui qu'il ne se conside<lb n="34" break="no"/>roit plus à leur egard que comme un enfant prodigue,
+<lb n="35"/>ainsi qu'il le disoit souvent.</s>
+<s xml:id="o.j4.a1668.m04.s067">Il paroit par cette reü<lb n="36" break="no"/>nion (au moins faut il l'esperer) que Dieu lui a voulu
+<pb n="15v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f36.item"/><fw type="head" place="top-right">Avril 10.</fw><lb n="1"/>donner quelque part à leurs merites et à leur grace, nonobstant sa
+<lb n="2"/>foiblesse, et qu'il a eu egard au dessein qu'il avoit de quitter tout
+<lb n="3"/>à fait le monde.</s>
+<s xml:id="o.j4.a1668.m04.s068">Car c'estoit pour penser à la voye qu'il prendroit
+<lb n="4"/>pour cela qu'il s'estoit retiré de tout cette derniere quinzaine qui a precedé
+<lb n="5"/>sa mort, demeurant toujours ou aux Granges ou ici bas où il a assisté à
+<lb n="6"/>tout le service des saints jours dans nostre église et mesme à Tenebres, les
+<lb n="7"/>Gardes le lui ayant permis.</s>
+<s xml:id="o.j4.a1668.m04.s069">Il avoit deja vendu son cheval et il ne cachoit
+<lb n="8"/>plus le dessein qu'il avoit de penser à lui comme <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> le Fevre mesme nous
+<lb n="9"/>l'a temoigné:</s>
+<s xml:id="o.j4.a1668.m04.s070">Ce qui estoit une preuve qu'il estoit sincere.</s></p>
+<p><s xml:id="o.j4.a1668.m04.s071"><lb n="10"/>Il faut rapporter en ce lieu une chose qui n'est rien de soy puisque
+<lb n="11"/>ce n'est qu'un songe mais qui a quelque chose d'extraordinaire à cause
+<lb n="12"/>de l'occasion et du rapport qu'elle semble avoir avec la verité.</s>
+<s xml:id="o.j4.a1668.m04.s072">Cette
+<lb n="13"/>mesme nuit qui suivit l'enterrement de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Boüilli et que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Moreau
+<lb n="14"/>tiroit à la fin, Ma <choice><abbr>S.r</abbr><expan>Sœur</expan></choice> Susanne Cecile qui ne se souvient jamais de pas
+<lb n="15"/>un de ses songes, en fit un qui lui laissa tant de joye qu'elle ne put s'em<lb n="16" break="no"/>pescher de le dire le jour mesme à ma <choice><abbr>S.r</abbr><expan>Sœur</expan></choice> Angelique qui l'a escrit.</s>
+<s xml:id="o.j4.a1668.m04.s073"><lb n="17"/>Elle songeoit en dormant qu'elle n'avoit point oui sonner Matines, et
+<lb n="18"/>que s'estant eveillée elle avoit entendu chanter de loin comme si Ma<lb n="19" break="no"/>tines eussent esté commencées.</s>
+<s xml:id="o.j4.a1668.m04.s074">Sur quoi estant ce lui sembloit sortie
+<lb n="20"/>de sa cellule pour aller au Chœur voir ce qui se passoit à mesure
+<lb n="21"/>qu'elle s'approchoit de l'église elle entendoit de plus en plus un chant
+<lb n="22"/>si beau et si extraordinaire qu'elle n'en avoit jamais entendu de sem<lb n="23" break="no"/>blable;</s>
+<s xml:id="o.j4.a1668.m04.s075">et comme elle fut sur l'escalier qui descend du dortoir au chœur
+<lb n="24"/>faisant plus particulierement attention à ce que l'on chantoit elle enten<lb n="25" break="no"/>dit distinctement ces paroles <hi rend="underline"><foreign xml:lang="la" rend="underline">Gloria et honore coronasti eos domine</foreign></hi>, dont
+<lb n="26"/>ayant encore esté plus surprise, elle demanda à une personne qu'elle
+<lb n="27"/>trouva ce que signifioit tout ce qu'elle entendoit, qu'il n'estoit point un
+<lb n="28"/>jour à chanter Matines, et de plus qu'on faisoit ce jour là <del rend="strikethrough">la feste</del> <add place="above">l'office</add>
+<lb n="29"/>d'un confesseur, et non de plusieurs Martyrs.</s>
+<s xml:id="o.j4.a1668.m04.s076">Sur quoi cette personne
+<lb n="30"/>lui repondit, vous estonnez vous qu'on les traitte comme des martyrs,
+<lb n="31"/>puisque leur charité leur a fait meriter les mesmes loüanges.</s>
+<s xml:id="o.j4.a1668.m04.s077">A quoi
+<lb n="32"/>elle ne comprit encore rien;</s>
+<s xml:id="o.j4.a1668.m04.s078">mais voulant aller reconnoistre elle mes<lb n="33" break="no"/>me ce que l'on faisoit au Chœur, d'abord qu'elle approcha elle
+<lb n="34"/>vit la porte toute ouverte, et toute l'eglise remplie d'une clarté
+<lb n="35"/>admirable plus que s'il y eut eu mille flambeaux allumez
+<lb n="36"/>quoi qu'elle n'en apperceust aucun, et en mesme tems elle entendit
+<fw type="catch" place="bottom">une</fw><pb n="16r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f37.item"/><fw type="folio" place="top-right">16.</fw><fw type="head" place="top-right">Avril 10.</fw><lb n="1"/>une harmonie de voix si belles qu'elles ne ressembloient à rien d'humain.</s>
+<s xml:id="o.j4.a1668.m04.s079"><lb n="2"/>Elle vint donc à la porte pensant entrer dans l'avant chœur, et quand elle y fut
+<lb n="3"/>arrivée elle apperceut devant l'Autel des <choice><abbr>S.tes</abbr><expan>Saintes</expan></choice> Reliques un fort grand poisle
+<lb n="4"/>étendu qui alloit jusqu'à la porte du Chœur, et qui couvroit quelque chose
+<lb n="5"/>qui ne ressembloit point à un cercueil, il sembloit plustost que ce fust di<lb n="6" break="no"/>verses choses comme plusieurs chasses de Reliques.</s>
+<s xml:id="o.j4.a1668.m04.s080">Ce poisle n'estoit point
+<lb n="7"/>noir, mais paroissoit comme quelque chose fort riche et fort éclatante.</s>
+<s xml:id="o.j4.a1668.m04.s081"><lb n="8"/>Elle encore plus étonnée de voir tant de magnificences, et de ne sçavoir
+<lb n="9"/>à quel sujet se faisoit une si grande feste s'imagina que c'estoit peut<lb n="10" break="no"/>estre que l'on avoit voulu exposer les <choice><abbr>S.tes</abbr><expan>Saintes</expan></choice> Reliques pour quelque sujet
+<lb n="11"/>extraordinaire.</s>
+<s xml:id="o.j4.a1668.m04.s082">Elle jetta les yeux sur l'autel des Reliques pour voir
+<lb n="12"/>ce qui en estoit, et vit que l'armoire où elles sont estoit fermée, et qu'il n'y
+<lb n="13"/>avoit point de cierges allumez ni aucune marque qu'on les eut
+<lb n="14"/>voulu exposer.</s>
+<s xml:id="o.j4.a1668.m04.s083">En mesme tems qu'elle regardoit toutes ces choses de la
+<lb n="15"/>porte de l'avant-chœur elle vit venir par celle du Chapitre une per<lb n="16" break="no"/>sonne fort grave qui lui parut un prestre et qui ressembloit à <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de
+<lb n="17"/>Sacy.</s>
+<s xml:id="o.j4.a1668.m04.s084">Il portoit encore quelque chose entre ses mains et ayant monté
+<lb n="18"/>les degrez il entra dans l'avant chœur et posa ce qu'il tenoit sous ce mesme
+<lb n="19"/>poisle avec le reste qui y estoit deja.</s>
+<s xml:id="o.j4.a1668.m04.s085">Elle se reveilla apres cela et l'impres<lb n="20" break="no"/>sion lui en demeura si forte dans l'esprit qu'elle ne pouvoit s'empescher
+<lb n="21"/>d'en ressentir de la joye et de se trouver portée à loüer Dieu et à le remercier
+<lb n="22"/>plustost qu'à pleurer les pertes que la maison faisoit.</s>
+<s xml:id="o.j4.a1668.m04.s086">Ce fut ce qui lui
+<lb n="23"/>donna occasion en rendant compte de sa disposition de dire ce songe.</s>
+<s xml:id="o.j4.a1668.m04.s087"><lb n="24"/>Et cette derniere circonstance de ce qu'elle avoit vu apporter encore
+<lb n="25"/>quelque chose sous ce poisle fit craindre aussitost qu'il ne dust mou<lb n="26" break="no"/>rir encore quelqu'un de nos amis.</s></p>
+<p><s xml:id="o.j4.a1668.m04.s088"><lb n="27"/>Il faut reprendre nostre discours ou plustost nostre histoire.</s>
+<s xml:id="o.j4.a1668.m04.s089"><lb n="28"/>Ce mesme jour de la mort de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Moreau sur les 7. heures ou huit
+<lb n="29"/>heures du matin on porta le corps de Michel Baston à <unclear>Montigni</unclear>
+<lb n="30"/>qui est sa paroisse.</s></p>
+<p><s xml:id="o.j4.a1668.m04.s090"><lb n="31"/>Le soir entre 4. et 5. on porta celui de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Moreau à Magny
+<lb n="32"/>pour y estre enterré, cependant nous sonnasmes son glaix à nos
+<lb n="33"/>petites cloches et en mesme tems nous chantasmes pour luy
+<lb n="34"/>Vespres et le premier Nocturne des Morts avec les Respons.</s>
+<s xml:id="o.j4.a1668.m04.s091">A six
+<lb n="35"/>heures et demie à l'heure de la lecture de Complies on dit le <choice><abbr>2.e</abbr><expan>second</expan></choice>
+<lb n="36"/>Nocturne.</s>
+<s xml:id="o.j4.a1668.m04.s092"><pb n="16v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f38.item"/><fw type="head" place="top-right">Avril 10.</fw><lb n="1"/>Comme l'on emportoit son corps le Berger des Granges qui
+<lb n="2"/>estoit demeuré malade en mesme tems que les autres s'effraya
+<lb n="3"/>si fort de voir toute cette mortalité, s'imaginant qu'il alloit
+<lb n="4"/>aussi mourir, qu'il lui prit une si grande oppression que
+<lb n="5"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Deslandres fut obligé de le seigner à l'heure mesme par<lb n="6" break="no"/>ce qu'il étouffoit.</s>
+<s xml:id="o.j4.a1668.m04.s093">Catherine qui estoit quasi demeurée seule
+<lb n="7"/>s'estonna tellement de le voir en cet estat croyant aussi bien
+<lb n="8"/>que lui qu'il alloit passer qu'elle accourut ici dans le plus
+<lb n="9"/>grand effroy du monde pour avoir de l'eau benite, et en
+<lb n="10"/>mesme tems envoya à Magni où on faisoit l'enterrement
+<lb n="11"/>de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Moreau afin d'avoir un prestre.</s>
+<s xml:id="o.j4.a1668.m04.s094"><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> le Curé vint lui
+<lb n="12"/>mesme aussitost que l'enterrement fut achevé et laissa en
+<lb n="13"/>faire un autre à son Vicaire.</s>
+<s xml:id="o.j4.a1668.m04.s095">Il ne fit neanmoins que
+<lb n="14"/>confesser ce pauvre homme ayant jugé que l'on pouvoit
+<lb n="15"/>differer les sacremens et que la frayeur qu'il avoit eüe avoit
+<lb n="16"/>esté la cause de cet accident qui ne dura pas.</s></p>
+<p><s xml:id="o.j4.a1668.m04.s096"><lb n="17"/>Ce soir mesme la fievre prit à Catherine et à <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Des<lb n="18" break="no"/>landres.</s>
+<s xml:id="o.j4.a1668.m04.s097">Celle de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Deslandres paroissoit peu de chose,
+<lb n="19"/>et comme on ne nous vouloit pas effrayer on nous asseuroit
+<lb n="20"/>à ce commencement que ce ne seroit rien et que ce n'estoit
+<lb n="21"/>que la fatigue qu'il avoit eüe à servir et à veiller les autres
+<lb n="22"/>qui lui avoit causé cette fievre, n'estant pas encore trop bien
+<lb n="23"/>remis d'une tierce dont il avoit esté mal en mesme tems que
+<lb n="24"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Riviere estoit tombé malade, et c'est cela mesme
+<lb n="25"/>qui devoit donner sujet de craindre la suite de celle cy.</s></p>
+<p><s xml:id="o.j4.a1668.m04.s098"><lb n="26"/>Cependant toutes ces maladies et cette mortalité mit l'al<lb n="27" break="no"/>larme dans le païs et ce qui l'augmenta encore fut de ne
+<lb n="28"/>voir pas un de ces Messieurs à ces 2. derniers enterremens.</s>
+<s xml:id="o.j4.a1668.m04.s099"><lb n="29"/>Car ils ne purent assister comme nous l'avons dit à celui
+<lb n="30"/>de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Boüilli estant impossible de quitter <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Moreau
+<lb n="31"/>dans l'estat où il estoit;</s>
+<s xml:id="o.j4.a1668.m04.s100">et pour celui de ce dernier ils estoient
+<lb n="32"/>tous <unclear>estrangement</unclear> las et fatiguez tant de l'affliction que
+<lb n="33"/>leur donnoit ces morts que du travail et des veilles qu'ils
+<lb n="34"/>avoient faites pour les assister qu'ils en estoient malades,
+<lb n="35"/>et l'on fut obligé de les empescher de sortir de peur qu'ils
+<fw type="catch" place="bottom">ne demeurass</fw><pb n="17r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f39.item"/><fw type="folio" place="top-right">17.</fw><fw type="head" place="top-right">Avril 10. 12.</fw><lb n="1"/>ne demeurassent tout à fait, y ayant si grande disposition
+<lb n="2"/>que nous tremblions à tous momens de frayeur d'en appren<lb n="3" break="no"/>dre les nouvelles et de les perdre comme les autres.</s>
+<s xml:id="o.j4.a1668.m04.s101">De cinq
+<lb n="4"/>qu'ils estoient sçavoir <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Charles, <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Hamon, <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> des Landres
+<lb n="5"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <unclear>Dessaux</unclear>, et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire il n'y avoit que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Hamon
+<lb n="6"/>qui fust en santé et en estat de pouvoir aller jusques à
+<lb n="7"/>Magni comme il pretendoit bien aussi, Mais s'estant engagé
+<lb n="8"/>trop tard à une visite de Malade il arriva ici que le con<lb n="9" break="no"/>voi estoit deja parti, de sorte qu'il demeura dans nostre
+<lb n="10"/>eglise où nous chantions Vigiles pour le deffunt.</s>
+<s xml:id="o.j4.a1668.m04.s102">Ce qui fut
+<lb n="11"/>cause avec tout le reste que l'on fit courir toutes sortes de bruits.</s>
+<s xml:id="o.j4.a1668.m04.s103"><lb n="12"/>L'on disoit qu'un tel estoit mort, qu'un autre estoit à l'extre<lb n="13" break="no"/>mité, <choice><abbr>&amp;c.</abbr><expan>et cetera</expan></choice> et que toutes les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> mouroient qu'il n'en restoit
+<lb n="14"/>plus que 3. ou 4.</s>
+<s xml:id="o.j4.a1668.m04.s104">enfin l'on conta comme l'on a coutume
+<lb n="15"/>de faire dans de semblables occasions où l'on en dit tou<lb n="16" break="no"/>jours plus qu'il n'y en a lorsque l'on a pris l'alarme.</s></p>
+<p><s xml:id="o.j4.a1668.m04.s105"><lb n="17"/>Le Mercredy <choice><abbr>11.me</abbr><expan>onziesme</expan></choice> .... Apres None toute la Communauté
+<lb n="18"/>estant au Chœur et les <choice><abbr>S.rs</abbr><expan>Sœurs</expan></choice> debout et rangées dans leurs
+<lb n="19"/>chaises l'on chanta pour le deffunt le <hi rend="underline"><foreign xml:lang="la" rend="underline">Clementissime</foreign></hi> des
+<lb n="20"/>enterremens, et ensuite l'on recita les sept Pseaumes prosternées comme
+<lb n="21"/>l'on a accoustumé de faire pour toutes celles de nous qui meurent.</s>
+<s xml:id="o.j4.a1668.m04.s106">C'est
+<lb n="22"/>un devoir que nous rendons à tous ces Messieurs que Dieu a unis avec
+<lb n="23"/>nous et que nous regardons comme nos freres, et nous pouvons mettre
+<lb n="24"/>celui ci du nombre puisqu'il l'a esté autrefois, et que nous lui avons de
+<lb n="25"/>grandes obligations nous ayant rendu avec beaucoup de charité
+<lb n="26"/>tous les services que l'on a souhaitez de lui sans avoir voulu jamais
+<lb n="27"/>rien prendre de nous ...</s></p>
+<p><s xml:id="o.j4.a1668.m04.s107"><lb n="28"/>Cette mesme apres disnée à .... une heure apres midy <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> le Vicaire
+<lb n="29"/>de Magny porta <supplied reason="reliure">les {S.|Saints} Sacremens</supplied> au berger des Granges dont nous
+<lb n="30"/>avons deja parlé qui continuoit à estre mal, et l'on craignoit que sa
+<lb n="31"/>teste ne s'engageast et qu'il ne les pust plus recevoir avec connois<lb n="32" break="no"/>sance.<note place="margin">Il n'y a que ce homme qui soit rechappé de tous ceux qui sont tombé malades aux Granges durant ce tems.</note></s></p>
+<p><s xml:id="o.j4.a1668.m04.s108"><lb n="33"/>Le Jeudy <choice><abbr>12.me</abbr><expan>douziesme</expan></choice> on passa à <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Hilaire la réponse au memoire
+<lb n="34"/>qu'il nous avoit donné le 5. de ce mois à quoi l'on n'avoit pu satisfaire
+<lb n="35"/>plustost.</s></p>
+<p type="piece"><s xml:id="o.j4.a1668.m04.s109"><lb n="36"/><hi rend="underline">Il n'y a point dans nostre monastere de fondation ni aucun</hi>
+<pb n="17v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f40.item"/><fw type="head" place="top-right">Avril 12. 13. 15.</fw><lb n="1"/><hi rend="underline">titre qui nous oblige à une veneration particuliere de sainte juli=</hi>
+<lb n="2"/><hi rend="underline">enne.</hi></s></p>
+<p><s xml:id="o.j4.a1668.m04.s110"><lb n="3"/><hi rend="underline">Il ne se trouve dans l'eglise ni dans le cloistre de statüe ni d'image</hi>
+<lb n="4"/><hi rend="underline">ancienne de cette sainte.</hi></s></p>
+<p><s xml:id="o.j4.a1668.m04.s111"><lb n="5"/><hi rend="underline">On n'en a jamais fait l'office ni dit la messe.</hi></s></p>
+<p><s xml:id="o.j4.a1668.m04.s112"><lb n="6"/><hi rend="underline">Il y a environ 50. ans que cette devotion particuliere que nous lui</hi>
+<lb n="7"/><hi rend="underline">portons s'est introduitte dans ce monastere.</hi></s>
+<s xml:id="o.j4.a1668.m04.s113"><hi rend="underline">Elle n'a point eu d'autre</hi>
+<lb n="8"/><hi rend="underline">origine que la lecture de la vie de cette sainte qui se trouve dans un</hi>
+<lb n="9"/><hi rend="underline">livre intitulé le cabinet de l'ordre de Cisteaux, dans laquelle nous</hi>
+<lb n="10"/><hi rend="underline">avons remarqué des choses tres saintes et tres edifiantes;</hi> <hi rend="underline">mais</hi>
+<lb n="11"/><hi rend="underline">particulierement la devotion singuliere qu'elle a eüe envers le</hi>
+<lb n="12"/><hi rend="underline">tres saint Sacrement de l'autel, et cette devotion est toujours de=</hi>
+<lb n="13"/><hi rend="underline">meurée depuis dans la maison, et s'y est augmentée lorsque l'institu=</hi>
+<lb n="14"/><hi rend="underline">t du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement y a esté establi.</hi></s></p>
+<p><s xml:id="o.j4.a1668.m04.s114"><lb n="15"/><hi rend="underline">Ainsi n'y ayant rien d'ancien dans la veneration particuliere</hi>
+<lb n="16"/><hi rend="underline">que nous avons pour cette sainte elle ne peut servir à l'effet</hi>
+<lb n="17"/><hi rend="underline">que l'on desire.</hi></s></p>
+<p><s xml:id="o.j4.a1668.m04.s115"><lb n="18"/>Le Vendredy <choice><abbr>13.me</abbr><expan>treiziesme</expan></choice> entre 10. et 11. heures du matin on porta les
+<lb n="19"/>Sacremens à Catherine servante des Granges que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Hamon jugeoit
+<lb n="20"/>en grand peril encore qu'elle ne fust malade que depuis le mardy
+<lb n="21"/>precedent au soir, ayant oppression et un crachement de sang
+<lb n="22"/>à quoi il ne croyoit pas qu'elle pust resister à son aage .....</s></p>
+<p><s xml:id="o.j4.a1668.m04.s116"><lb n="23"/>Le dimanche <choice><abbr>15.me</abbr><expan>quinziesme</expan></choice> nous apprismes que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Deslandres estoit en
+<lb n="24"/>si grand peril, encore que sa fievre n'eut pas paru jusques là
+<lb n="25"/>bien violente, que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon estoit d'avis qu'on lui donnast le <choice><abbr>S.t</abbr><expan>Saint</expan></choice>
+<lb n="26"/>Viatique parce qu'il craignoit tout à fait le transport et que sa
+<lb n="27"/>teste, qui commençoit à s'engager, ne se prist si fort qu'il ne fust
+<lb n="28"/>plus en estat de le recevoir avec connoissance.</s>
+<s xml:id="o.j4.a1668.m04.s117">On eut assez de
+<lb n="29"/>peine à le proposer au malade à cause de la crainte qu'il avoit
+<lb n="30"/>de la mort, et que cette frayeur estoit en partie cause de sa maladie,
+<lb n="31"/>tout ce qu'il avoit vu les jours precedens ayant fait grande im<lb n="32" break="no"/>pression sur son esprit.</s>
+<s xml:id="o.j4.a1668.m04.s118">Il se rendit neanmoins et les receut à
+<lb n="33"/>quatre heures apres midy avec beaucoup d'humilité et de
+<lb n="34"/>ressentiment du peu de disposition qu'il disoit y avoir ap<lb n="35" break="no"/>porté.</s>
+<s xml:id="o.j4.a1668.m04.s119">On ne crut pas luy devoir parler de l'extreme onction
+<lb n="36"/>parce qu'il ne se croyoit pas assez mal pour cela.</s>
+<lb n="37"/><fw type="catch" place="bottom">Le Lundy <choice><abbr>16.e</abbr><expan>seiziesme</expan></choice></fw>
+<pb n="18r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f41.item"/><fw type="folio" place="top-right">18.</fw><fw type="head" place="top-right">Avril 16.</fw></p>
+<p><s xml:id="o.j4.a1668.m04.s120"><lb n="1"/>Le lundy <choice><abbr>16.me</abbr><expan>seiziesme</expan></choice> Catherine mourut à neuf heures du soir.</s>
+<s xml:id="o.j4.a1668.m04.s121">Elle a souf<lb n="2" break="no"/>fert sa maladie qui estoit fort douloureuse avec une patience tres
+<lb n="3"/>grande et témoignant tant de joye et de reconnoissance envers Dieu
+<lb n="4"/>de la grace qu'il luy faisoit de mourir ceans, et envers la maison
+<lb n="5"/>de la charité que l'on avoit toujours eu pour elle et que l'on luy conti<lb n="6" break="no"/>nuoit encore, que tous ceux qui la voyoient en estoient edifiez et consolez.</s></p>
+<p><s xml:id="o.j4.a1668.m04.s122"><lb n="7"/>Cependant le pauvre <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Deslandres empiroit beaucoup et sa
+<lb n="8"/>teste se prenoit tout à fait quoiqu'il eust encore quelque intervale où il
+<lb n="9"/>revenoit à lui et temoignoit mesme de la peine de se voir en cet estat.</s>
+<s xml:id="o.j4.a1668.m04.s123"><lb n="10"/>Mais hors cela il estoit dans une inquietude et une agitation si estrange
+<lb n="11"/>qu'il fut contraint de prier <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Hamon <del rend="strikethrough">qu'il</del> avec de grandes instances
+<lb n="12"/>et conjurations qu'il lui fit prendre un petit grain qu'il esperoit lui de<lb n="13" break="no"/>voir donner un peu de repos.</s>
+<s xml:id="o.j4.a1668.m04.s124"><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Hamon auroit souhaitté le luy pou<lb n="14" break="no"/>voir accorder tant pour ce sujet que pour sa satisfaction, mais il n'osa
+<lb n="15"/>jamais s'y hazarder dans l'estat où il le voyoit, parceque sa poitrine
+<lb n="16"/>commenceant à se prendre il craignoit que ce remede ne fust trop
+<lb n="17"/>dangereux et ne lui fit quelque mauvais tour, et la suite fit bien
+<lb n="18"/>voir qu'il avoit raison, quoyqu'il ne crust pas que cela deust estre si
+<lb n="19"/>prompt ayant encore bien de la force et de la vigueur.</s>
+<s xml:id="o.j4.a1668.m04.s125">Il recom<lb n="20" break="no"/>manda neanmoins que l'on le veillast de pres et que l'on observast
+<lb n="21"/>les moindres changemens parce qu'il craignoit fort sa poitrine,</s>
+<s xml:id="o.j4.a1668.m04.s126"><lb n="22"/>en effet elle s'engagea entierement ayant passé la nuit dans la mesme
+<lb n="23"/>agitation où il avoit esté tout le jour, et il tomba tout à fait en
+<lb n="24"/>delire, les forces se soutenant neantmoins toujours beaucoup.</s></p>
+<p><s xml:id="o.j4.a1668.m04.s127"><lb n="25"/>Le Mardy <choice><abbr>17.me</abbr><expan>dixseptiesme</expan></choice> entre une <add place="above">et 2</add> heures il tourna tout d'un coup à
+<lb n="26"/>la mort et expira <del rend="strikethrough">auparav</del> avant que l'on luy pust apporter l'ex<lb n="27" break="no"/>treme onction que l'on avoit cru devoir differer de peur de le
+<lb n="28"/>trop effrayer et d'augmenter son mal.</s>
+<s xml:id="o.j4.a1668.m04.s128">On ne peut dire combien
+<lb n="29"/>cette mort nous surprit, et jusqu'à quel point nous nous trou<lb n="30" break="no"/>vasmes accablées d'affliction en voyant cette mortalité qui emportoit
+<lb n="31"/>sept personnes en moins de quinze jours.</s>
+<s xml:id="o.j4.a1668.m04.s129">Il sembloit que Dieu ne nous
+<lb n="32"/>vouloit laisser pas un de nos amis.</s>
+<s xml:id="o.j4.a1668.m04.s130">tout le dehors estoit consterné,
+<lb n="33"/>et sur tout <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Charles qui nous a dit lui mesme que cette derniere
+<lb n="34"/>mort l'avoit encore plus touché que toutes les autres.</s>
+<s xml:id="o.j4.a1668.m04.s131">Il est aisé
+<lb n="35"/>de juger pour quelle raison et quelle douleur il avoit de se voir
+<lb n="36"/>demeurer tout seul, privé de la joye et de la consolation que
+<pb n="18v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f42.item"/><fw type="head" place="top-right">Avril 17. 18.</fw><lb n="1"/>leur donnoit l'union qu'ils avoient les uns avec les autres vivant ensem<lb n="2" break="no"/>ble comme des freres.</s>
+<s xml:id="o.j4.a1668.m04.s132">Il paroit comme un miracle qu'il ait pu sur<lb n="3" break="no"/>vivre à tant de pertes dont tout ce qu'il voyoit lui renouvelloit la me<lb n="4" break="no"/>moire n'y ayant quasi point de lieu aux Granges où il ne fust mort
+<lb n="5"/>quelqu'un. <del rend="strikethrough">Sur les 8. heures du matin nous sonnasmes son</del>
+<lb n="6"/><del rend="strikethrough">glaix à nos petites cloches</del></s></p>
+<p><s xml:id="o.j4.a1668.m04.s133"><lb n="7"/>Apres Vespres nous chantasmes pour lui Vespres et deux nocturnes
+<lb n="8"/>des Vigiles avec les responds.</s>
+<s xml:id="o.j4.a1668.m04.s134">L'on avoit destiné ce jour là pour le
+<lb n="9"/>service de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Boüilly, mais ce mort cy estant present l'emporta.</s>
+<s xml:id="o.j4.a1668.m04.s135"><lb n="10"/>A la mesme heure l'on fit à Magni l'enterrement de Catherine.</s></p>
+<p><s xml:id="o.j4.a1668.m04.s136"><lb n="11"/>Le Mercredy 18. à huit heures du matin on porta le corps de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<lb n="12"/>Deslandres à Magni où on lui fit un service solennel à quoi tous nos
+<lb n="13"/>Messieurs assisterent ayant fait effort pour cela afin de faire
+<lb n="14"/>cesser les faux bruits que l'on faisoit courir partout à cause qu'on
+<lb n="15"/>ne les voyoit point.</s>
+<s xml:id="o.j4.a1668.m04.s137">Il y en avoit une si grande alarme dans le
+<lb n="16"/>païs que l'on disoit publiquement qu'ils estoient tous morts et que la
+<lb n="17"/>maladie estoit ceans.</s>
+<s xml:id="o.j4.a1668.m04.s138">Cela courut jusqu'à Neofle, à Villepreux <choice><abbr>&amp;c.</abbr><expan>et cetera</expan></choice>
+<lb n="18"/>en sorte que qui que ce soit ne vouloit plus venir travailler ceans ni
+<lb n="19"/>aux Granges, et <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Charles ne put trouver personne pour fai<lb n="20" break="no"/>re la lexive <unclear>de la chaux</unclear>.</s>
+<s xml:id="o.j4.a1668.m04.s139">Les nouvelles allerent mesme jusques à Pa<lb n="21" break="no"/>ris.</s>
+<s xml:id="o.j4.a1668.m04.s140">et la premiere fois que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire y fut apres cette mor<lb n="22" break="no"/>talité il trouva chez <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Gallois un memoire de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> le Procureur
+<lb n="23"/>general qui mandoit à <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Luynes qu'il avoit oüi dire qu'il
+<lb n="24"/>estoit mort un Chirurgien à Chevreuse tout subitement et il le
+<lb n="25"/>prioit de trouver bon qu'à cause de cela l'on comprist Chevreuse
+<lb n="26"/>dans les lieux dont on vouloit interdire le commerce à cause des
+<lb n="27"/>Maladies.</s>
+<s xml:id="o.j4.a1668.m04.s141">Ces lieux qui estoient nommez dans le memoire estoi<lb n="28" break="no"/>ent Villepreux, Romainville, Magni, Port Royal, un petit
+<lb n="29"/>village d'aupres Villepreux dont je n'ay pas retenu le nom, et je
+<lb n="30"/>ne sçay pas non plus s'il n'y en avoit point d'autres.</s>
+<s xml:id="o.j4.a1668.m04.s142">On marquoit
+<lb n="31"/>aussi dans le memoire tous ceux qui estoient morts, et le tems qu'ils
+<lb n="32"/>avoient esté malades.</s>
+<s xml:id="o.j4.a1668.m04.s143"><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Hilaire en estoit du nombre, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Charles
+<lb n="33"/><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Dessaux <choice><abbr>&amp;c.</abbr><expan>et cetera</expan></choice></s>
+<s xml:id="o.j4.a1668.m04.s144">Il detrompa par sa presence d'une partie de ces
+<lb n="34"/>faussetez, et éclaircit les choses dont on ne parloit pas correcte<lb n="35" break="no"/>ment.</s>
+<s xml:id="o.j4.a1668.m04.s145">Car on disoit par exemple qu'un tel ou une telle n'avoit
+<fw type="catch" place="bottom">esté malade</fw><pb n="19r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f43.item"/><fw type="folio" place="top-right">19.</fw><fw type="head" place="top-right">Avril 18. 26.</fw><lb n="1"/>esté malade qu'un jour, un jour et demi, deux jours, qui l'avoit esté
+<lb n="2"/>sept huit ou neuf.</s>
+<s xml:id="o.j4.a1668.m04.s146">Ainsi il empescha que cet ordre ne fust executé
+<lb n="3"/>ayant asseuré qu'il n'y avoit ni peste ni contagion dans toutes ces
+<lb n="4"/>maladies et que c'avoit esté des fievres qui avoient eu le cours ordinai<lb n="5" break="no"/>re;</s>
+<s xml:id="o.j4.a1668.m04.s147">outre qu'elles n'avoient pas emporté autant de monde comme
+<lb n="6"/>on le vouloit faire croire ....</s></p>
+<p><s xml:id="o.j4.a1668.m04.s148"><lb n="7"/>Ce mesme jour on donna l'extreme onction à un pauvre gar<lb n="8" break="no"/>çon innocent que l'on garde aux Granges par charité ....<note place="margin">Ce garçon n'est pas mort de cette maladie.</note></s></p>
+<p><s xml:id="o.j4.a1668.m04.s149"><lb n="9"/>Le Jeudy <choice><abbr>26.me</abbr><expan>vingt-sixiesme</expan></choice> <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Rey porta le Viatique à Jeanne <unclear>Poiere</unclear>
+<lb n="10"/>servante de la basse cour qui estoit malade depuis le jeudy pre<lb n="11" break="no"/>cedent d'une grosse fievre avec mal de costé.</s>
+<s xml:id="o.j4.a1668.m04.s150">Les personnes
+<lb n="12"/>chez qui ses enfans sont en service leur defendirent de la
+<lb n="13"/>venir voir s'imaginant qu'il y avoit du mauvais air et que
+<lb n="14"/>la mortalité s'alloit mettre ici bas comme elle avoit esté
+<lb n="15"/>aux Granges.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j4.a1668.m04">
+<pb n="12r"/>
+<head><s xml:id="m.j4.a1668.m04.s001" corresp="#o.j4.a1668.m04.s001">Avril.</s></head>
+<p><s xml:id="m.j4.a1668.m04.s002" corresp="#o.j4.a1668.m04.s002">Monsieur Bouilly, qui ne s'était pas épargné à servir Monsieur de La Rivière dans sa dernière maladie, se trouva si mal et si abattu de lassitude et de fatigue qu'il fut obligé de se faire saigner ; et avec cela il ne laissa pas d'agir tout le jour et de veiller encore la nuit suivante pour rendre office de charité à quelques personnes.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s003" corresp="#o.j4.a1668.m04.s003">Le mercredi de Pâques, quatre du mois, Monsieur Bouilly se trouva tout d'un coup si accablé de son mal qu'il se mit au lit à trois heures du matin, et il ne s'est pas relevé depuis.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s004" corresp="#o.j4.a1668.m04.s004">Ce même jour, Michel Baston, charron des Granges, tomba aussi malade d'une grosse fièvre.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s005" corresp="#o.j4.a1668.m04.s005">Le jeudi cinq, Monsieur Hamon trouva Monsieur Bouilly en si grand péril, avec une fièvre très violente et très maligne, que, bien que ce ne fût que le second jour de sa maladie, il nous dit en venant le recommander à nos prières que c'était un homme mort, à moins qu'on ne vît du changement dans un jour ou deux.</s>
+<s xml:id="m.j4.a1668.m04.s006" corresp="#o.j4.a1668.m04.s006">Ce qui nous affligea et nous surprit plus qu'on ne peut le dire, car c'était la première nouvelle que nous apprenions de sa maladie ; et la conjoncture où nous étions, n'y ayant que huit jours que nous avions perdu Monsieur de La Rivière, augmentait encore la crainte que nous avions de perdre celui-ci.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s007" corresp="#o.j4.a1668.m04.s007">Le vendredi six, après none, Monsieur le curé de Magny porta les sacrements à Monsieur Bouilly.</s>
+<s xml:id="m.j4.a1668.m04.s008" corresp="#o.j4.a1668.m04.s008">Nous dîmes cependant les sept psaumes au chœur.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s009" corresp="#o.j4.a1668.m04.s009">Ce même jour au soir, notre mère demanda Monsieur de La Sommerie au parloir pour le supplier de trouver bon que Françoise allât se confesser à son curé pour faire ses Pâques le dimanche suivant.</s>
+<pb n="12v"/><s xml:id="m.j4.a1668.m04.s010" corresp="#o.j4.a1668.m04.s010">Il répondit qu'il ne pouvait l'accorder, qu'il avait des raisons pour cela, et ensuite il témoigna trouver à redire qu'on ne l'eût pas fait aller à Monsieur de Feuardent lorsqu'il était venu ici de la part de Monsieur l'Archevêque pour confesser les sœurs converses.</s>
+<s xml:id="m.j4.a1668.m04.s011" corresp="#o.j4.a1668.m04.s011">Sur quoi notre mère l'assura que cela s'était fait par mégarde et à son insu, la sœur qui faisait aller à confesse ayant cru que cette femme était déjà sortie au jubilé pour le même sujet, et que, cet ecclésiastique venu de Paris étant assez pressé de s'en retourner, on pouvait remettre la chose et la faire aller dehors.</s>
+<s xml:id="m.j4.a1668.m04.s012" corresp="#o.j4.a1668.m04.s012">Il répéta encore qu'il ne pouvait la laisser aller à Magny, mais qu'il la ferait conduire le lendemain par un garde, qui la mènerait au vicaire de Voisins.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s013" corresp="#o.j4.a1668.m04.s013">Le dimanche huit, à huit heures et demie du matin, on nous avertit que Monsieur Bouilly était à l'extrémité ; toute la communauté s'assembla à l'heure même au chœur pour prier pour lui et dire ensemble les recommandations de l'âme.</s>
+<s xml:id="m.j4.a1668.m04.s014" corresp="#o.j4.a1668.m04.s014">Après quoi on chanta tierce, parce qu'il en était l'heure, et aussitôt, c'est-à-dire au moment où on la commençait, on nous apprit qu'il était allé à Dieu.</s>
+<s xml:id="m.j4.a1668.m04.s015" corresp="#o.j4.a1668.m04.s015">On sait assez les obligations que nous lui avons, qui doivent nous rendre sa mémoire immortelle, puisqu'il n'y a point de peines et de soins qu'il n'ait pris pour le service de la maison.</s>
+<s xml:id="m.j4.a1668.m04.s016" corresp="#o.j4.a1668.m04.s016">Et pour sa vertu et son mérite, il n'est personne de tous ceux qui l'ont connu qui n'en ait été témoin aussi bien que nous, et qui n'ait admiré avec nous la ferveur et le zèle qui l'ont fait persévérer plus de vingt années, et jusqu'au dernier jour de sa vie, dans les exercices de la pénitence et dans le travail des mains, où il s'est employé avec plus de soin que n'aurait pu le faire un artisan ou un journalier.</s>
+<s xml:id="m.j4.a1668.m04.s017" corresp="#o.j4.a1668.m04.s017">Il y a même quelque sujet de croire que ce travail a pu contribuer à abréger ses jours, puisqu'il n'a jamais pris aucun repos et ne s'est jamais dispensé de faire les choses, si pénibles qu'elles fussent et quelque incommodité qu'il en reçût, lorsque le service de la maison ou des personnes avec qui Dieu l'avait uni l'y engageait.</s>
+<pb n="13r"/><s xml:id="m.j4.a1668.m04.s018" corresp="#o.j4.a1668.m04.s018">Il ne s'est pas plus épargné dans les exercices de la pénitence, qu'il a autant aimée et estimée le dernier jour de sa vie que le premier de sa conversion.</s>
+<s xml:id="m.j4.a1668.m04.s019" corresp="#o.j4.a1668.m04.s019">Il a avoué à une personne qui avait la conduite de son âme, dans une occasion où il ne lui était pas permis de dissimuler, que, quand il allait à Paris, il marchait souvent tout le long du jour sans manger, et que, sur le soir, il achetait un pain de deux liards dont il prenait une bouchée ou deux, afin de pouvoir dire en arrivant qu'il avait mangé peu de temps auparavant et qu'il n'avait pas besoin de souper.</s>
+<s xml:id="m.j4.a1668.m04.s020" corresp="#o.j4.a1668.m04.s020">Durant le dernier jubilé, si faible et si exténué qu'il fût, il jeûna huit jours au pain et à l'eau, et il le faisait quand cela lui était possible sans qu'on s'en aperçût.</s>
+<s xml:id="m.j4.a1668.m04.s021" corresp="#o.j4.a1668.m04.s021">Dans sa maladie, il fut un jour entier dans de si grandes incommodités qu'il ne pouvait prendre une goutte d'eau qu'avec des douleurs qui étaient pour lui une espèce de tourment presque insupportable.</s>
+<s xml:id="m.j4.a1668.m04.s022" corresp="#o.j4.a1668.m04.s022">Cependant, comme on lui eut dit qu'il ne fallait pas qu'il laissât perdre une seule goutte du calice que Dieu lui présentait, et qu'il avait besoin de tout pour purifier ses péchés, il demandait souvent à boire et ne refusait jamais les bouillons qu'on lui présentait, non plus que les remèdes qu'on voulait qu'il prît : ce qui étonnait ceux qui savaient l'extrême répugnance qu'il y avait, et qui étaient édifiés de voir qu'il souffrait tous ceux qu'on lui faisait sans y trouver la moindre difficulté.</s>
+<s xml:id="m.j4.a1668.m04.s023" corresp="#o.j4.a1668.m04.s023">Il a paru, dans cette dernière maladie, que non seulement il n'avait plus de désir des choses du monde, mais qu'il était entièrement détaché de lui-même et qu'il avait renoncé à ses propres inclinations.</s>
+<s xml:id="m.j4.a1668.m04.s024" corresp="#o.j4.a1668.m04.s024">Les personnes qui l'avaient connu en santé admiraient sa paix et sa tranquillité, qui ne lui étaient point du tout naturelles et ordinaires, car il avait toujours vécu dans la crainte et l'appréhension qu'il n'y eût quelque défaut dans toutes ses actions, et que l'amour-propre ne gâtât tout ce qu'il y avait de meilleur.</s>
+<pb n="13v"/><s xml:id="m.j4.a1668.m04.s025" corresp="#o.j4.a1668.m04.s025">Mais dans ces derniers jours rien ne l'inquiétait plus, et ceux qui l'ont observé n'ont pu remarquer qu'il soit tombé dans aucune faute, ni qu'il ait dit la moindre parole de mauvaise humeur ou d'emportement à ceux qui le servaient.</s>
+<s xml:id="m.j4.a1668.m04.s026" corresp="#o.j4.a1668.m04.s026">Lui-même, quelque délicatesse de conscience qu'il eût et quelque présence d'esprit qu'il conservât pour s'appliquer à Dieu et à son cœur, ne reconnaissait rien dont il pût s'accuser ou avoir quelque scrupule.</s>
+<s xml:id="m.j4.a1668.m04.s027" corresp="#o.j4.a1668.m04.s027">La seule chose qui lui donnait un peu de peine, et qui lui faisait dire avec humilité qu'il n'était encore guère à Dieu, c'est que, dans les assoupissements où il tombait, il ne songeait qu'à des choses extérieures : il ne pensait qu'à planter et tailler des arbres.</s>
+<s xml:id="m.j4.a1668.m04.s028" corresp="#o.j4.a1668.m04.s028">Mais cela même ne le troublait pas, et il demeura dans un grand calme après qu'on lui eut parlé à ce sujet.</s>
+<s xml:id="m.j4.a1668.m04.s029" corresp="#o.j4.a1668.m04.s029">Les saintes dispositions dans lesquelles il est allé à Dieu étaient l'effet du changement qui se remarquait en lui depuis quelque temps, et qui était si sensible que, bien qu'il eût toujours vécu de façon exemplaire depuis qu'il s'était retiré dans cette solitude, ceux qui vivaient avec lui et pouvaient mieux l'observer y voyaient néanmoins quelque chose d'extraordinaire, et s'étonnaient de le voir changer tout à fait d'humeur et se corriger de certains défauts dont les plus parfaits ne sont pas exempts en cette vie.</s>
+<s xml:id="m.j4.a1668.m04.s030" corresp="#o.j4.a1668.m04.s030">Je ne parlerai point ici de son désintéressement : il est connu de tout le monde, et l'on sait que, la maison lui ayant constitué une pension en recevant son bien, il ne s'est jamais mis en peine de se l'assurer et de la faire reconnaître par la sœur Dorothée, et qu'il a même témoigné plusieurs fois que, s'il arrivait qu'on le chassât de ce lieu, il ne demanderait jamais rien de cette pension, mais qu'il louerait Dieu de se voir véritablement pauvre.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s031" corresp="#o.j4.a1668.m04.s031">Ce même jour de sa mort, vers trois heures de l'après-midi, Monsieur Hilaire partit pour aller à Paris trouver Monsieur l'Archevêque et le supplier de permettre que son corps fût enterré dans notre église, et non à Magny comme l'avait été Monsieur de La Rivière.</s>
+<pb n="14r"/><s xml:id="m.j4.a1668.m04.s032" corresp="#o.j4.a1668.m04.s032">Ce qui nous ferait perdre à l'avenir un des principaux droits de la maison, qui est le droit curial, outre que c'était assurément l'intention du défunt, qui n'avait point de lieu qu'il affectionnât plus que celui-ci.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s033" corresp="#o.j4.a1668.m04.s033">Le lundi neuf, entre huit et neuf heures du matin, on donna les sacrements à Michel Baston, qui était tombé malade le même jour que Monsieur Bouilly.</s>
+<s xml:id="m.j4.a1668.m04.s034" corresp="#o.j4.a1668.m04.s034">Peu de temps après, Monsieur Hilaire arriva de Paris et alla droit aux Granges, où il fit savoir le refus que faisait Monsieur l'Archevêque de permettre que ledit sieur Bouilly fût enterré dans notre église : ce qui obligea à prendre heure pour le porter à Magny, et cependant ces messieurs se mirent à l'ensevelir.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s035" corresp="#o.j4.a1668.m04.s035">Vers onze heures, Monsieur Moreau, qui les aidait et qui avait rendu au défunt durant sa maladie tous les services qu'il avait pu, aussi bien qu'à Monsieur de La Rivière, les ayant veillés l'un et l'autre avec grand soin, tomba tout d'un coup comme dans une défaillance ou une faiblesse ; du moins cela ne parut-il d'abord que cela.</s>
+<s xml:id="m.j4.a1668.m04.s036" corresp="#o.j4.a1668.m04.s036">Son visage changea, et il commença à chanceler.</s>
+<s xml:id="m.j4.a1668.m04.s037" corresp="#o.j4.a1668.m04.s037">Ces messieurs qui étaient avec lui l'exhortaient à avoir bon courage, croyant que ce n'était qu'une simple faiblesse ; mais il ne put leur répondre intelligiblement que deux ou trois paroles, et il se mit à bégayer ; les jambes lui manquèrent en même temps, en sorte que l'un d'eux fut obligé de le prendre entre ses bras, parce qu'il ne se soutenait plus.</s>
+<s xml:id="m.j4.a1668.m04.s038" corresp="#o.j4.a1668.m04.s038">Ils virent bien, par tous ces accidents, que le mal était plus grand qu'ils ne l'avaient cru d'abord et qu'il leur fallait du secours.</s>
+<s xml:id="m.j4.a1668.m04.s039" corresp="#o.j4.a1668.m04.s039">Ils envoyèrent promptement ici chercher Monsieur Hamon, qui le trouva dans cet état, et cette attaque augmentait de moment en moment, en sorte qu'en très peu de temps il eut plusieurs rechutes qui formèrent une apoplexie des plus fortes qui se puissent voir.</s>
+<s xml:id="m.j4.a1668.m04.s040" corresp="#o.j4.a1668.m04.s040">Monsieur Hamon renvoya aussitôt ici en grande hâte pour avoir des drogues et le recommander aux prières.</s>
+<s xml:id="m.j4.a1668.m04.s041" corresp="#o.j4.a1668.m04.s041">On alla incontinent en avertir notre mère, qui était au réfectoire, où l'on ne faisait que commencer.</s>
+<s xml:id="m.j4.a1668.m04.s042" corresp="#o.j4.a1668.m04.s042">Elle demeura dans un tel effroi que son visage aurait parlé quand elle n'aurait rien dit, s'il avait été possible de deviner ce qui se passait.</s>
+<pb n="14v"/><s xml:id="m.j4.a1668.m04.s043" corresp="#o.j4.a1668.m04.s043">Mais cela était bien éloigné de l'esprit.</s>
+<s xml:id="m.j4.a1668.m04.s044" corresp="#o.j4.a1668.m04.s044">Eh ! qui aurait pu prévoir jusqu'où Dieu voulait nous affliger ?</s>
+<s xml:id="m.j4.a1668.m04.s045" corresp="#o.j4.a1668.m04.s045">Elle dit tout haut ce qu'on venait de lui apprendre et recommanda le malade aux prières.</s>
+<s xml:id="m.j4.a1668.m04.s046" corresp="#o.j4.a1668.m04.s046">On ne peut s'imaginer quel effroi nous donna cette nouvelle.</s>
+<s xml:id="m.j4.a1668.m04.s047" corresp="#o.j4.a1668.m04.s047">On ne vit jamais une telle consternation.</s>
+<s xml:id="m.j4.a1668.m04.s048" corresp="#o.j4.a1668.m04.s048">Nous éprouvions sensiblement que la main de Dieu était sur nous, et il semblait que nous n'avions plus qu'à nous attendre à nous voir, comme Job, accablées de toutes sortes d'afflictions.</s>
+<s xml:id="m.j4.a1668.m04.s049" corresp="#o.j4.a1668.m04.s049">Pendant qu'on apprêtait les drogues que le médecin avait demandées, on vint coup sur coup nous presser de donner le rituel, l'étole et ce qu'il fallait pour lui porter les saintes huiles, car il n'était pas en état de recevoir le viatique ; et l'on craignit même de n'être pas à temps pour lui donner l'extrême-onction.</s>
+<s xml:id="m.j4.a1668.m04.s050" corresp="#o.j4.a1668.m04.s050">Monsieur Hilaire descendit lui-même pour faire faire plus grande diligence, et il était si effrayé d'un tel accident qu'il était hors d'haleine et à demi mort.</s>
+<s xml:id="m.j4.a1668.m04.s051" corresp="#o.j4.a1668.m04.s051">Il ne fallait pas aller loin pour avoir le curé de la paroisse.</s>
+<s xml:id="m.j4.a1668.m04.s052" corresp="#o.j4.a1668.m04.s052">Car, comme on avait pris cette heure pour l'enterrement de Monsieur Bouilly, Monsieur de Magny, son vicaire et le curé des Troux arrivèrent aux Granges pendant tout ce désastre.</s>
+<s xml:id="m.j4.a1668.m04.s053" corresp="#o.j4.a1668.m04.s053">Monsieur de Magny lui donna l'extrême-onction, et ces messieurs ayant achevé d'ensevelir le défunt, avec l'angoisse qu'on peut imaginer, on résolut de lever le corps.</s>
+<s xml:id="m.j4.a1668.m04.s054" corresp="#o.j4.a1668.m04.s054">Monsieur de Magny pria Monsieur le curé des Troux de faire l'enterrement, et lui-même demeura auprès du malade pour attendre quelque moment de raison et de connaissance où il pourrait peut-être se confesser.</s>
+<s xml:id="m.j4.a1668.m04.s055" corresp="#o.j4.a1668.m04.s055">Ni Monsieur Hilaire ni aucun de ces messieurs des Granges, réduits à deux, ne suivirent l'enterrement, ne croyant pas devoir quitter le malade dans une telle extrémité.</s>
+<s xml:id="m.j4.a1668.m04.s056" corresp="#o.j4.a1668.m04.s056">Comme il arrive d'ordinaire dans ces alarmes que l'effroi où l'on est fait qu'on en dit plus qu'il n'y en a, environ un quart d'heure après qu'on eut porté les saintes huiles, on vint nous dire qu'il était mort.</s>
+<s xml:id="m.j4.a1668.m04.s057" corresp="#o.j4.a1668.m04.s057">Si surprises que nous fussions de cette nouvelle, nous n'eûmes pas de peine à la croire, à cause de l'extrémité où nous savions qu'il était.</s>
+<s xml:id="m.j4.a1668.m04.s058" corresp="#o.j4.a1668.m04.s058">Nous allâmes aussitôt sonner son glas à nos petites cloches.</s>
+<pb n="15r"/><s xml:id="m.j4.a1668.m04.s059" corresp="#o.j4.a1668.m04.s059">Mais comme on achevait la première volée, Monsieur Hamon arriva ici et nous apprit qu'il ne l'était pas, mais qu'il n'en espérait rien, à moins qu'il ne plût à Dieu de faire un miracle, parce qu'on ne revenait presque jamais de ces sortes d'apoplexies ; qu'il fallait néanmoins faire ce qu'on pouvait, et que le principal était de prier continuellement pour lui.</s>
+<s xml:id="m.j4.a1668.m04.s060" corresp="#o.j4.a1668.m04.s060">On l'assura que toute la communauté le faisait sans cesse, et en effet la plupart passèrent une partie de l'après-dînée à l'église.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s061" corresp="#o.j4.a1668.m04.s061">Pendant vêpres, on vint recommander aux prières Michel Baston, qui était à l'agonie.</s>
+<s xml:id="m.j4.a1668.m04.s062" corresp="#o.j4.a1668.m04.s062">C'est ce pauvre garçon qui avait reçu les sacrements le matin, et qui était tombé malade le même jour que Monsieur Bouilly.</s>
+<s xml:id="m.j4.a1668.m04.s063" corresp="#o.j4.a1668.m04.s063">Incontinent après, nous apprîmes qu'il venait d'expirer.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s064" corresp="#o.j4.a1668.m04.s064">Le mardi dix, Monsieur le curé de Magny et Monsieur le curé des Troux passèrent la nuit aux Granges, jusqu'à deux heures et demie du matin, où Monsieur Moreau mourut sans avoir eu un moment de connaissance depuis la première attaque qu'il avait eue la veille, bien qu'on lui eût fait tous les remèdes dont on put s'aviser.</s>
+<s xml:id="m.j4.a1668.m04.s065" corresp="#o.j4.a1668.m04.s065">Si fâcheuse et affligeante qu'ait été cette mort, il semble néanmoins que Dieu ait voulu nous donner quelque sujet de consolation, en permettant qu'il se soit rapproché de la maison dans les derniers jours de sa vie, et qu'il l'ait fait dans un dessein qui doit nous faire beaucoup espérer de la miséricorde de Dieu sur lui.</s>
+<s xml:id="m.j4.a1668.m04.s066" corresp="#o.j4.a1668.m04.s066">Car il y a assurément lieu de l'espérer, et d'admirer la conduite de Dieu sur cette personne : n'ayant pas été assez heureux pour persévérer dans la pénitence et dans la sainte vie qu'il avait embrassée, comme ces autres messieurs avec qui Dieu l'avait uni, et ayant, si on peut le dire, abandonné la voie que Dieu lui avait marquée pour son salut, il est néanmoins arrivé, par une disposition de sa providence, qu'il soit venu mourir au lieu où il ne s'était pas rendu digne de vivre, et que son corps ait été porté à la même église et enterré près des personnes dont il avait toujours estimé et honoré la vertu et la vie, et qu'il regardait tellement au-dessus de lui qu'il ne se considérait plus à leur égard que comme un enfant prodigue, ainsi qu'il le disait souvent.</s>
+<pb n="15v"/><s xml:id="m.j4.a1668.m04.s067" corresp="#o.j4.a1668.m04.s067">Il paraît, par cette réunion (du moins faut-il l'espérer), que Dieu a voulu lui donner quelque part à leurs mérites et à leur grâce, nonobstant sa faiblesse, et qu'il a eu égard au dessein qu'il avait de quitter tout à fait le monde.</s>
+<s xml:id="m.j4.a1668.m04.s068" corresp="#o.j4.a1668.m04.s068">Car c'était pour réfléchir à la voie qu'il prendrait pour cela qu'il s'était retiré de tout pendant cette dernière quinzaine qui a précédé sa mort, demeurant toujours soit aux Granges, soit ici en bas, où il a assisté à tout l'office des jours saints dans notre église, et même à ténèbres, les gardes le lui ayant permis.</s>
+<s xml:id="m.j4.a1668.m04.s069" corresp="#o.j4.a1668.m04.s069">Il avait déjà vendu son cheval et ne cachait plus le dessein qu'il avait de penser à lui-même, comme Monsieur Le Fèvre lui-même nous l'a témoigné.</s>
+<s xml:id="m.j4.a1668.m04.s070" corresp="#o.j4.a1668.m04.s070">Ce qui était une preuve qu'il était sincère.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s071" corresp="#o.j4.a1668.m04.s071">Il faut rapporter en ce lieu une chose qui n'est rien en soi, puisque ce n'est qu'un songe, mais qui a quelque chose d'extraordinaire à cause de l'occasion et du rapport qu'elle semble avoir avec la vérité.</s>
+<s xml:id="m.j4.a1668.m04.s072" corresp="#o.j4.a1668.m04.s072">Cette même nuit qui suivit l'enterrement de Monsieur Bouilly, et où Monsieur Moreau tirait à sa fin, ma sœur Suzanne-Cécile, qui ne se souvient jamais d'aucun de ses songes, en fit un qui lui laissa tant de joie qu'elle ne put s'empêcher de le dire le jour même à ma sœur Angélique, qui l'a écrit.</s>
+<s xml:id="m.j4.a1668.m04.s073" corresp="#o.j4.a1668.m04.s073">Elle songeait en dormant qu'elle n'avait point entendu sonner matines, et que, s'étant éveillée, elle avait entendu chanter de loin, comme si matines avaient été commencées.</s>
+<s xml:id="m.j4.a1668.m04.s074" corresp="#o.j4.a1668.m04.s074">Sur quoi, étant, lui semblait-il, sortie de sa cellule pour aller au chœur voir ce qui se passait, à mesure qu'elle s'approchait de l'église, elle entendait de plus en plus un chant si beau et si extraordinaire qu'elle n'en avait jamais entendu de semblable.</s>
+<s xml:id="m.j4.a1668.m04.s075" corresp="#o.j4.a1668.m04.s075">Et comme elle était sur l'escalier qui descend du dortoir au chœur, faisant plus particulièrement attention à ce qu'on chantait, elle entendit distinctement ces paroles : Gloria et honore coronasti eos, Domine ; de quoi, encore plus surprise, elle demanda à une personne qu'elle trouva ce que signifiait tout ce qu'elle entendait, puisque ce n'était point un jour à chanter matines, et que de plus on faisait ce jour-là l'office d'un confesseur, et non de plusieurs martyrs.</s>
+<s xml:id="m.j4.a1668.m04.s076" corresp="#o.j4.a1668.m04.s076">Sur quoi cette personne lui répondit : « Vous étonnez-vous qu'on les traite comme des martyrs, puisque leur charité leur a fait mériter les mêmes louanges ? »</s>
+<s xml:id="m.j4.a1668.m04.s077" corresp="#o.j4.a1668.m04.s077">À quoi elle ne comprit encore rien.</s>
+<pb n="16r"/><s xml:id="m.j4.a1668.m04.s078" corresp="#o.j4.a1668.m04.s078">Mais voulant aller reconnaître elle-même ce qu'on faisait au chœur, dès qu'elle en approcha, elle vit la porte tout ouverte et toute l'église remplie d'une clarté admirable, plus que s'il y avait eu mille flambeaux allumés, quoiqu'elle n'en aperçût aucun ; et en même temps elle entendit une harmonie de voix si belles qu'elles ne ressemblaient à rien d'humain.</s>
+<s xml:id="m.j4.a1668.m04.s079" corresp="#o.j4.a1668.m04.s079">Elle vint donc à la porte, pensant entrer dans l'avant-chœur, et quand elle y fut arrivée, elle aperçut devant l'autel des saintes reliques un fort grand poêle étendu, qui allait jusqu'à la porte du chœur, et qui couvrait quelque chose qui ne ressemblait point à un cercueil : il semblait plutôt que ce fussent diverses choses, comme plusieurs châsses de reliques.</s>
+<s xml:id="m.j4.a1668.m04.s080" corresp="#o.j4.a1668.m04.s080">Ce poêle n'était point noir, mais paraissait comme quelque chose de fort riche et de fort éclatant.</s>
+<s xml:id="m.j4.a1668.m04.s081" corresp="#o.j4.a1668.m04.s081">Encore plus étonnée de voir tant de magnificence, et ne sachant à quel sujet se faisait une si grande fête, elle s'imagina que peut-être on avait voulu exposer les saintes reliques pour quelque motif extraordinaire.</s>
+<s xml:id="m.j4.a1668.m04.s082" corresp="#o.j4.a1668.m04.s082">Elle jeta les yeux sur l'autel des reliques pour voir ce qui en était, et vit que l'armoire où elles sont était fermée, et qu'il n'y avait point de cierges allumés ni aucune marque qu'on eût voulu les exposer.</s>
+<s xml:id="m.j4.a1668.m04.s083" corresp="#o.j4.a1668.m04.s083">Pendant qu'elle regardait toutes ces choses de la porte de l'avant-chœur, elle vit venir par celle du chapitre une personne fort grave, qui lui parut un prêtre et qui ressemblait à Monsieur de Sacy.</s>
+<s xml:id="m.j4.a1668.m04.s084" corresp="#o.j4.a1668.m04.s084">Il portait encore quelque chose entre ses mains, et ayant monté les degrés, il entra dans l'avant-chœur et posa ce qu'il tenait sous ce même poêle, avec le reste qui y était déjà.</s>
+<s xml:id="m.j4.a1668.m04.s085" corresp="#o.j4.a1668.m04.s085">Elle se réveilla après cela, et l'impression lui en demeura si forte dans l'esprit qu'elle ne pouvait s'empêcher d'en ressentir de la joie et de se trouver portée à louer Dieu et à le remercier, plutôt qu'à pleurer les pertes que faisait la maison.</s>
+<s xml:id="m.j4.a1668.m04.s086" corresp="#o.j4.a1668.m04.s086">C'est ce qui lui donna l'occasion, en rendant compte de sa disposition, de raconter ce songe.</s>
+<s xml:id="m.j4.a1668.m04.s087" corresp="#o.j4.a1668.m04.s087">Et cette dernière circonstance, d'avoir vu apporter encore quelque chose sous ce poêle, fit aussitôt craindre que quelqu'un de nos amis ne dût encore mourir.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s088" corresp="#o.j4.a1668.m04.s088">Il faut reprendre notre discours, ou plutôt notre histoire.</s>
+<s xml:id="m.j4.a1668.m04.s089" corresp="#o.j4.a1668.m04.s089">Ce même jour de la mort de Monsieur Moreau, vers sept ou huit heures du matin, on porta le corps de Michel Baston à Montigny, qui est sa paroisse.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s090" corresp="#o.j4.a1668.m04.s090">Le soir, entre quatre et cinq heures, on porta celui de Monsieur Moreau à Magny pour y être enterré ; pendant ce temps nous sonnâmes son glas à nos petites cloches, et en même temps nous chantâmes pour lui les vêpres et le premier nocturne des morts avec les répons.</s>
+<s xml:id="m.j4.a1668.m04.s091" corresp="#o.j4.a1668.m04.s091">À six heures et demie, à l'heure de la lecture de complies, on dit le second nocturne.</s>
+<pb n="16v"/><s xml:id="m.j4.a1668.m04.s092" corresp="#o.j4.a1668.m04.s092">Comme on emportait son corps, le berger des Granges, qui était tombé malade en même temps que les autres, s'effraya si fort de voir toute cette mortalité, s'imaginant qu'il allait mourir aussi, qu'il fut pris d'une si grande oppression que Monsieur Deslandres fut obligé de le saigner à l'heure même, parce qu'il étouffait.</s>
+<s xml:id="m.j4.a1668.m04.s093" corresp="#o.j4.a1668.m04.s093">Catherine, qui était presque restée seule, s'effraya tellement de le voir en cet état, croyant aussi bien que lui qu'il allait passer, qu'elle accourut ici dans le plus grand effroi du monde pour avoir de l'eau bénite, et en même temps envoya à Magny, où l'on faisait l'enterrement de Monsieur Moreau, afin d'avoir un prêtre.</s>
+<s xml:id="m.j4.a1668.m04.s094" corresp="#o.j4.a1668.m04.s094">Monsieur le curé vint lui-même aussitôt que l'enterrement fut achevé, et laissa son vicaire en faire un autre.</s>
+<s xml:id="m.j4.a1668.m04.s095" corresp="#o.j4.a1668.m04.s095">Il ne fit néanmoins que confesser ce pauvre homme, ayant jugé qu'on pouvait différer les sacrements et que la frayeur qu'il avait eue avait été la cause de cet accident, qui ne dura pas.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s096" corresp="#o.j4.a1668.m04.s096">Ce soir même, la fièvre prit Catherine et Monsieur Deslandres.</s>
+<s xml:id="m.j4.a1668.m04.s097" corresp="#o.j4.a1668.m04.s097">Celle de Monsieur Deslandres paraissait peu de chose, et comme on ne voulait pas nous effrayer, on nous assurait au début que ce ne serait rien, et que ce n'était que la fatigue qu'il avait eue à servir et à veiller les autres qui lui avait causé cette fièvre, n'étant pas encore bien remis d'une fièvre tierce dont il avait été malade au moment où Monsieur de La Rivière était tombé malade ; et c'est cela même qui devait faire craindre la suite de celle-ci.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s098" corresp="#o.j4.a1668.m04.s098">Cependant toutes ces maladies et cette mortalité mirent l'alarme dans le pays, et ce qui l'augmenta encore fut de ne voir aucun de ces messieurs à ces deux derniers enterrements.</s>
+<s xml:id="m.j4.a1668.m04.s099" corresp="#o.j4.a1668.m04.s099">Car ils ne purent assister, comme nous l'avons dit, à celui de Monsieur Bouilly, étant impossible de quitter Monsieur Moreau dans l'état où il était.</s>
+<pb n="17r"/><s xml:id="m.j4.a1668.m04.s100" corresp="#o.j4.a1668.m04.s100">Et quant à celui de ce dernier, ils étaient tous si étrangement las et fatigués, tant par l'affliction que leur donnaient ces morts que par le travail et les veilles qu'ils avaient faits pour les assister, qu'ils en étaient malades ; et l'on fut obligé de les empêcher de sortir, de peur qu'ils ne le demeurassent tout à fait, y ayant une si grande disposition que nous tremblions à tout moment de frayeur d'en apprendre la nouvelle et de les perdre comme les autres.</s>
+<s xml:id="m.j4.a1668.m04.s101" corresp="#o.j4.a1668.m04.s101">Des cinq qu'ils étaient, à savoir Monsieur Charles, Monsieur Hamon, Monsieur Deslandres, Monsieur Dessaux et Monsieur Hilaire, il n'y avait que Monsieur Hamon qui fût en santé et en état de pouvoir aller jusqu'à Magny, comme il comptait bien le faire ; mais s'étant engagé trop tard dans une visite de malade, il arriva ici alors que le convoi était déjà parti, de sorte qu'il demeura dans notre église, où nous chantions vigiles pour le défunt.</s>
+<s xml:id="m.j4.a1668.m04.s102" corresp="#o.j4.a1668.m04.s102">Ce qui fut cause, avec tout le reste, qu'on fit courir toutes sortes de bruits.</s>
+<s xml:id="m.j4.a1668.m04.s103" corresp="#o.j4.a1668.m04.s103">On disait qu'un tel était mort, qu'un autre était à l'extrémité, etc., et que toutes les religieuses mouraient, qu'il n'en restait plus que trois ou quatre.</s>
+<s xml:id="m.j4.a1668.m04.s104" corresp="#o.j4.a1668.m04.s104">Enfin on raconta, comme on a coutume de le faire dans de semblables occasions, où l'on en dit toujours plus qu'il n'y en a lorsqu'on a pris l'alarme.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s105" corresp="#o.j4.a1668.m04.s105">Le mercredi onze, après none, toute la communauté étant au chœur et les sœurs debout et rangées dans leurs stalles, on chanta pour le défunt le Clementissime des enterrements, et ensuite on récita les sept psaumes, prosternées, comme on a coutume de le faire pour toutes celles d'entre nous qui meurent.</s>
+<s xml:id="m.j4.a1668.m04.s106" corresp="#o.j4.a1668.m04.s106">C'est un devoir que nous rendons à tous ces messieurs que Dieu a unis avec nous et que nous regardons comme nos frères, et nous pouvons compter celui-ci du nombre, puisqu'il l'a été autrefois, et que nous lui avons de grandes obligations, puisqu'il nous a rendu avec beaucoup de charité tous les services qu'on a souhaités de lui, sans avoir jamais voulu rien prendre de nous.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s107" corresp="#o.j4.a1668.m04.s107">Cette même après-dînée, à une heure après midi, Monsieur le vicaire de Magny porta les saints sacrements au berger des Granges dont nous avons déjà parlé, qui continuait d'être mal, et l'on craignait que sa tête ne se prît et qu'il ne pût plus les recevoir avec connaissance. [En marge : Cet homme est le seul qui ait réchappé de tous ceux qui sont tombés malades aux Granges en ce temps-là.]</s></p>
+<p><s xml:id="m.j4.a1668.m04.s108" corresp="#o.j4.a1668.m04.s108">Le jeudi douze, on passa à Monsieur Hilaire la réponse au mémoire qu'il nous avait donné le cinq de ce mois, à quoi l'on n'avait pu satisfaire plus tôt.</s></p>
+<p type="piece"><pb n="17v"/><s xml:id="m.j4.a1668.m04.s109" corresp="#o.j4.a1668.m04.s109">Il n'y a dans notre monastère ni fondation ni aucun titre qui nous oblige à une vénération particulière de sainte Julienne.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s110" corresp="#o.j4.a1668.m04.s110">Il ne se trouve, ni dans l'église ni dans le cloître, de statue ni d'image ancienne de cette sainte.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s111" corresp="#o.j4.a1668.m04.s111">On n'en a jamais fait l'office ni dit la messe.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s112" corresp="#o.j4.a1668.m04.s112">Il y a environ cinquante ans que cette dévotion particulière que nous lui portons s'est introduite dans ce monastère.</s>
+<s xml:id="m.j4.a1668.m04.s113" corresp="#o.j4.a1668.m04.s113">Elle n'a point eu d'autre origine que la lecture de la vie de cette sainte, qui se trouve dans un livre intitulé le Cabinet de l'ordre de Cîteaux, où nous avons remarqué des choses très saintes et très édifiantes, mais particulièrement la dévotion singulière qu'elle a eue envers le très saint sacrement de l'autel ; et cette dévotion est toujours demeurée depuis dans la maison, et s'y est accrue lorsque l'institut du Saint-Sacrement y a été établi.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s114" corresp="#o.j4.a1668.m04.s114">Ainsi, n'y ayant rien d'ancien dans la vénération particulière que nous avons pour cette sainte, elle ne peut servir à l'effet que l'on désire.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s115" corresp="#o.j4.a1668.m04.s115">Le vendredi treize, entre dix et onze heures du matin, on porta les sacrements à Catherine, servante des Granges, que Monsieur Hamon jugeait en grand péril, bien qu'elle ne fût malade que depuis le mardi précédent au soir, car elle avait de l'oppression et un crachement de sang, à quoi il ne croyait pas qu'elle pût résister à son âge.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s116" corresp="#o.j4.a1668.m04.s116">Le dimanche quinze, nous apprîmes que Monsieur Deslandres était en si grand péril, bien que sa fièvre n'eût pas paru jusque-là bien violente, que Monsieur Hamon était d'avis qu'on lui donnât le saint viatique, parce qu'il craignait fort le transport au cerveau, et que sa tête, qui commençait à se prendre, ne fût si atteinte qu'il ne fût plus en état de le recevoir avec connaissance.</s>
+<s xml:id="m.j4.a1668.m04.s117" corresp="#o.j4.a1668.m04.s117">On eut assez de peine à le proposer au malade, à cause de la crainte qu'il avait de la mort, cette frayeur étant en partie cause de sa maladie, car tout ce qu'il avait vu les jours précédents avait fait une grande impression sur son esprit.</s>
+<s xml:id="m.j4.a1668.m04.s118" corresp="#o.j4.a1668.m04.s118">Il se rendit néanmoins et le reçut à quatre heures après midi, avec beaucoup d'humilité et un vif sentiment du peu de disposition qu'il disait y avoir apporté.</s>
+<s xml:id="m.j4.a1668.m04.s119" corresp="#o.j4.a1668.m04.s119">On ne crut pas devoir lui parler de l'extrême-onction, parce qu'il ne se croyait pas assez mal pour cela.</s>
+<pb n="18r"/></p>
+<p><s xml:id="m.j4.a1668.m04.s120" corresp="#o.j4.a1668.m04.s120">Le lundi seize, Catherine mourut à neuf heures du soir.</s>
+<s xml:id="m.j4.a1668.m04.s121" corresp="#o.j4.a1668.m04.s121">Elle a souffert sa maladie, qui était fort douloureuse, avec une très grande patience, et en témoignant tant de joie et de reconnaissance envers Dieu pour la grâce qu'il lui faisait de mourir céans, et envers la maison pour la charité qu'on avait toujours eue pour elle et qu'on lui continuait encore, que tous ceux qui la voyaient en étaient édifiés et consolés.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s122" corresp="#o.j4.a1668.m04.s122">Cependant le pauvre Monsieur Deslandres empirait beaucoup, et sa tête se prenait tout à fait, quoiqu'il eût encore quelques intervalles où il revenait à lui et témoignait même de la peine de se voir en cet état.</s>
+<s xml:id="m.j4.a1668.m04.s123" corresp="#o.j4.a1668.m04.s123">Mais hors de là, il était dans une inquiétude et une agitation si étranges qu'il fut contraint de prier Monsieur Hamon, avec de grandes instances et supplications, de lui faire prendre un petit grain, qui devait, espérait-il, lui donner un peu de repos.</s>
+<s xml:id="m.j4.a1668.m04.s124" corresp="#o.j4.a1668.m04.s124">Monsieur Hamon aurait souhaité pouvoir le lui accorder, tant pour ce motif que pour le satisfaire, mais il n'osa jamais s'y hasarder dans l'état où il le voyait, parce que, sa poitrine commençant à se prendre, il craignait que ce remède ne fût trop dangereux et ne lui jouât quelque mauvais tour ; et la suite fit bien voir qu'il avait raison, quoiqu'il ne crût pas que cela dût être si prompt, le malade ayant encore bien de la force et de la vigueur.</s>
+<s xml:id="m.j4.a1668.m04.s125" corresp="#o.j4.a1668.m04.s125">Il recommanda néanmoins qu'on le veillât de près et qu'on observât les moindres changements, parce qu'il craignait fort pour sa poitrine.</s>
+<s xml:id="m.j4.a1668.m04.s126" corresp="#o.j4.a1668.m04.s126">En effet elle se prit entièrement, le malade ayant passé la nuit dans la même agitation où il avait été tout le jour, et il tomba tout à fait en délire, ses forces se soutenant néanmoins toujours beaucoup.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s127" corresp="#o.j4.a1668.m04.s127">Le mardi dix-sept, entre une et deux heures, il tourna tout d'un coup à la mort et expira avant qu'on pût lui apporter l'extrême-onction, qu'on avait cru devoir différer de peur de trop l'effrayer et d'augmenter son mal.</s>
+<s xml:id="m.j4.a1668.m04.s128" corresp="#o.j4.a1668.m04.s128">On ne peut dire combien cette mort nous surprit, et jusqu'à quel point nous nous trouvâmes accablées d'affliction en voyant cette mortalité, qui emportait sept personnes en moins de quinze jours.</s>
+<s xml:id="m.j4.a1668.m04.s129" corresp="#o.j4.a1668.m04.s129">Il semblait que Dieu ne voulait nous laisser aucun de nos amis.</s>
+<s xml:id="m.j4.a1668.m04.s130" corresp="#o.j4.a1668.m04.s130">Tout le dehors était consterné, et surtout Monsieur Charles, qui nous a dit lui-même que cette dernière mort l'avait encore plus touché que toutes les autres.</s>
+<pb n="18v"/><s xml:id="m.j4.a1668.m04.s131" corresp="#o.j4.a1668.m04.s131">Il est aisé de juger pour quelle raison, et quelle douleur il avait de se voir demeurer tout seul, privé de la joie et de la consolation que leur donnait l'union qu'ils avaient les uns avec les autres, vivant ensemble comme des frères.</s>
+<s xml:id="m.j4.a1668.m04.s132" corresp="#o.j4.a1668.m04.s132">Il paraît comme un miracle qu'il ait pu survivre à tant de pertes, dont tout ce qu'il voyait lui renouvelait la mémoire, n'y ayant presque aucun lieu aux Granges où quelqu'un ne fût mort.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s133" corresp="#o.j4.a1668.m04.s133">Après vêpres, nous chantâmes pour lui les vêpres et deux nocturnes des vigiles avec les répons.</s>
+<s xml:id="m.j4.a1668.m04.s134" corresp="#o.j4.a1668.m04.s134">On avait destiné ce jour-là au service de Monsieur Bouilly, mais ce mort-ci, étant présent, l'emporta.</s>
+<s xml:id="m.j4.a1668.m04.s135" corresp="#o.j4.a1668.m04.s135">À la même heure, on fit à Magny l'enterrement de Catherine.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s136" corresp="#o.j4.a1668.m04.s136">Le mercredi dix-huit, à huit heures du matin, on porta le corps de Monsieur Deslandres à Magny, où on lui fit un service solennel, auquel tous nos messieurs assistèrent, ayant fait un effort pour cela afin de faire cesser les faux bruits qu'on faisait courir partout parce qu'on ne les voyait point.</s>
+<s xml:id="m.j4.a1668.m04.s137" corresp="#o.j4.a1668.m04.s137">Il y avait une si grande alarme dans le pays qu'on disait publiquement qu'ils étaient tous morts et que la contagion était céans.</s>
+<s xml:id="m.j4.a1668.m04.s138" corresp="#o.j4.a1668.m04.s138">Cela courut jusqu'à Neauphle, à Villepreux, etc., en sorte que personne ne voulait plus venir travailler céans ni aux Granges, et Monsieur Charles ne put trouver personne pour faire la lessive de la chaux.</s>
+<s xml:id="m.j4.a1668.m04.s139" corresp="#o.j4.a1668.m04.s139">Les nouvelles allèrent même jusqu'à Paris.</s>
+<s xml:id="m.j4.a1668.m04.s140" corresp="#o.j4.a1668.m04.s140">Et la première fois que Monsieur Hilaire y alla après cette mortalité, il trouva chez Monsieur Gallois un mémoire de Monsieur le procureur général, qui mandait à Monsieur de Luynes qu'il avait ouï dire qu'un chirurgien était mort tout subitement à Chevreuse, et qui le priait de trouver bon qu'à cause de cela on comprît Chevreuse parmi les lieux dont on voulait interdire le commerce à cause des maladies.</s>
+<s xml:id="m.j4.a1668.m04.s141" corresp="#o.j4.a1668.m04.s141">Les lieux qui étaient nommés dans le mémoire étaient Villepreux, Romainville, Magny, Port-Royal, un petit village près de Villepreux dont je n'ai pas retenu le nom, et je ne sais pas non plus s'il n'y en avait point d'autres.</s>
+<s xml:id="m.j4.a1668.m04.s142" corresp="#o.j4.a1668.m04.s142">On marquait aussi dans le mémoire tous ceux qui étaient morts, et le temps qu'ils avaient été malades.</s>
+<s xml:id="m.j4.a1668.m04.s143" corresp="#o.j4.a1668.m04.s143">Monsieur Hilaire en était du nombre, Monsieur Charles, Monsieur Dessaux, etc.</s>
+<s xml:id="m.j4.a1668.m04.s144" corresp="#o.j4.a1668.m04.s144">Il détrompa par sa présence d'une partie de ces faussetés, et éclaircit les choses dont on ne parlait pas exactement.</s>
+<pb n="19r"/><s xml:id="m.j4.a1668.m04.s145" corresp="#o.j4.a1668.m04.s145">Car on disait par exemple qu'un tel ou une telle n'avait été malade qu'un jour, un jour et demi, deux jours, qui l'avait été sept, huit ou neuf.</s>
+<s xml:id="m.j4.a1668.m04.s146" corresp="#o.j4.a1668.m04.s146">Ainsi il empêcha que cet ordre ne fût exécuté, ayant assuré qu'il n'y avait ni peste ni contagion dans toutes ces maladies, et que c'étaient des fièvres qui avaient eu leur cours ordinaire.</s>
+<s xml:id="m.j4.a1668.m04.s147" corresp="#o.j4.a1668.m04.s147">Outre qu'elles n'avaient pas emporté autant de monde qu'on voulait le faire croire.</s></p>
+<p><s xml:id="m.j4.a1668.m04.s148" corresp="#o.j4.a1668.m04.s148">Ce même jour, on donna l'extrême-onction à un pauvre garçon innocent qu'on garde aux Granges par charité. [En marge : Ce garçon n'est pas mort de cette maladie.]</s></p>
+<p><s xml:id="m.j4.a1668.m04.s149" corresp="#o.j4.a1668.m04.s149">Le jeudi vingt-six, Monsieur Rey porta le viatique à Jeanne Poiere, servante de la basse-cour, qui était malade depuis le jeudi précédent d'une grosse fièvre avec un mal de côté.</s>
+<s xml:id="m.j4.a1668.m04.s150" corresp="#o.j4.a1668.m04.s150">Les personnes chez qui ses enfants sont en service leur défendirent d'aller la voir, s'imaginant qu'il y avait du mauvais air et que la mortalité allait s'installer ici en bas comme elle l'avait fait aux Granges.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

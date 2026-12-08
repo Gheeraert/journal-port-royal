@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1696.m01">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : janvier 1696 : lettre et billet de M. Racine sur l'envoi de M. Roynette pour l'élection (fol. 378r–378v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1696.m01">
+<pb n="378r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f807.item"/>
+<fw type="folio" place="top-right">378</fw>
+<head><s xml:id="o.j6.a1696.m01.s001"><lb n="1"/>Lettre de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Racine a <choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice> en date du 27 Janu.</s></head>
+<p type="piece"><s xml:id="o.j6.a1696.m01.s002"><lb n="2"/>Comme j'ay veu Ma chere tante que le temps de la Chandeleur s'approchoit j'ay cru que je me deuois haster d'executer vos intentions et celles de <choice><abbr>vre</abbr><expan>vôtre</expan></choice> Maison de la maniere qu'elles m'ont esté expliquées par <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> N.</s>
+<s xml:id="o.j6.a1696.m01.s003">Je fis demander auant hyer a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> vne audience qu'il m'accorda hyer a l'issue de son disner.</s>
+<s xml:id="o.j6.a1696.m01.s004">Il me receut auec sa bonté ordinaire et la conuersation dura fort longtemps sur vos affaires.</s>
+<s xml:id="o.j6.a1696.m01.s005">J'auois resolu de vous en mander le detail, Mais j'ay cru qu'il valloit mieux le faire de viue voix et dans cette veue je feray mon possible <choice><abbr>p.r</abbr><expan>pour</expan></choice> vous aller voir auant la fin de la semaine.</s>
+<s xml:id="o.j6.a1696.m01.s006">Je ne vous manderay donc que ce qui est de plus essentiel.</s>
+<s xml:id="o.j6.a1696.m01.s007">Je dis a <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> que le temps depuis la derniere Election estant expiré la coutume etoit chez vous d'en faire vne nouuelle le lendemain de la Chandeleur.</s>
+<s xml:id="o.j6.a1696.m01.s008">Que cette election ne se pouuant faire sans que luy ou quelque <choice><abbr>Ecclesiastiq.</abbr><expan>Ecclesiastique</expan></choice> de sa part y assistast, Comme vous n'esperiez pas qu'il put s'y trouuer luy même vous auiez resolu de le suplier d'y vouloir enuoyer <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Roynette vous conformant en cela a tous les temoignages qu'on vous auoit rendus de sa pieté et de sa vertu, et au jugement que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> luy même en auoit fait en le choisissant pour son <choice><abbr>G.V.</abbr><expan>Grand Vicaire</expan></choice></s>
+<s xml:id="o.j6.a1696.m01.s009">Il me parut que cette proposition etoit fort agreable a <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> qui s'etendit beaucoup sur tout le bien qu'il auoit reconnu en <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Roynette et sur l'estime particuliere que feu <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Chaalon faisoit de luy.</s>
+<s xml:id="o.j6.a1696.m01.s010">J'auois vne belle occasion de le demander même pour Superieur.</s>
+<s xml:id="o.j6.a1696.m01.s011">Mais je me renfermay <choice><abbr>d.s</abbr><expan>dans</expan></choice> les bornes de la commission que <choice><abbr>v.</abbr><expan>vous</expan></choice> m'auez donnée d'autant plus que je la trouuois tres judicieuse et tres
+<pb n="378v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f808.item"/><lb n="1"/>raisonnable.</s>
+<s xml:id="o.j6.a1696.m01.s012"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> me dit qu'il luy en parleroit et qu'il faudroit donc qu'il se transportast a <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> la veille de la Chandeleur pour y passer la feste et assister a l'Election le lendemain.</s>
+<s xml:id="o.j6.a1696.m01.s013">J'auray soin Ma chere tante d'auertir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Boileau de <unclear>Rubercy</unclear>, afin qu'il voye de son côté <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Roynette son amy et qu'il le confirme dans les <choice><abbr>disp.</abbr><expan>dispositions</expan></choice> fauorables ou j'apprends qu'il est pour vôtre Maison &amp;c</s></p>
+<p><s xml:id="o.j6.a1696.m01.s014"><lb n="2"/><note place="margin"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Racine rendit icy vne visite a <choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice> le 23. Janvier <unclear>Ld. P. y fut Ma S.r Ang. &amp; moy</unclear></note></s></p>
+<head><s xml:id="o.j6.a1696.m01.s015"><lb n="3"/>Billet du même</s></head>
+<head><s xml:id="o.j6.a1696.m01.s016"><lb n="4"/>A Paris ce Lundy 30 Janvier</s></head>
+<p type="piece"><s xml:id="o.j6.a1696.m01.s017"><lb n="5"/>Je sors de chez <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Roynette auec qui j'ay esté pres de deux heures.</s>
+<s xml:id="o.j6.a1696.m01.s018">J'ay trouué que c'étoit vne de mes plus anciennes connoissances et que je l'auois veu <choice><abbr>d.s</abbr><expan>dans</expan></choice> ma jeunesse chez <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Gué de Bagnolx.</s>
+<s xml:id="o.j6.a1696.m01.s019">Il m'a temoigné vne extreme joie de me reuoir, m'a parlé auec de <choice><abbr>g.ds</abbr><expan>grands</expan></choice> <choice><abbr>sentim.s</abbr><expan>sentimens</expan></choice> d'estime et de veneration et <choice><abbr>p.r</abbr><expan>pour</expan></choice> <choice><abbr>vre</abbr><expan>vôtre</expan></choice> Maison et <choice><abbr>p.r</abbr><expan>pour</expan></choice> toutes les personnes dont la memoire y est chere, et j'ay tout lieu de croire que vous serez aussi satisfaite de luy comme il espere d'estre edifié de toute la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice></s>
+<s xml:id="o.j6.a1696.m01.s020">Il consent volontiers de remettre son voyage a Samedy prochain et s'est chargé de faire approuuer ce <choice><abbr>retardem.t</abbr><expan>retardement</expan></choice> a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice></s>
+<s xml:id="o.j6.a1696.m01.s021">Je luy ay dit qu'il trouueroit donc Samedy prochain 4.e feurier a la porte de Sorbonne ou il loge vn Carosse precisement a vne heure apres midy.</s>
+<s xml:id="o.j6.a1696.m01.s022">Je luy ay demandé s'il trouueroit bon que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <unclear>…</unclear> a <unclear>Kezia</unclear> dont la presence <choice><abbr>v.</abbr><expan>vous</expan></choice> etoit necessaire le jour de l'Election allast <choice><abbr>d.s</abbr><expan>dans</expan></choice> le même carosse auec luy.</s>
+<s xml:id="o.j6.a1696.m01.s023">Il m'a dit qu'il se tiendroit honoré d'aller en si bonne compagnie.</s>
+<s xml:id="o.j6.a1696.m01.s024">Mais il m'a paru souhaiter qu'il y eut place aussi pour vne espece de valet de chambre qu'il voudroit mener auec luy.</s>
+<s xml:id="o.j6.a1696.m01.s025">Je n'ay pas creu luy en deuoir faire la moindre difficulté &amp;c</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1696.m01">
+<pb n="378r"/>
+<head><s xml:id="m.j6.a1696.m01.s001" corresp="#o.j6.a1696.m01.s001">Lettre de M. Racine à notre mère, en date du 27 janvier.</s></head>
+<p type="piece"><s xml:id="m.j6.a1696.m01.s002" corresp="#o.j6.a1696.m01.s002">Comme j'ai vu, ma chère tante, que le temps de la Chandeleur approchait, j'ai cru que je devais me hâter d'exécuter vos intentions et celles de votre maison, de la manière qu'elles m'ont été expliquées par ma sœur N.</s>
+<s xml:id="m.j6.a1696.m01.s003" corresp="#o.j6.a1696.m01.s003">Je fis demander avant-hier à M. l'archevêque une audience, qu'il m'accorda hier à l'issue de son dîner.</s>
+<s xml:id="m.j6.a1696.m01.s004" corresp="#o.j6.a1696.m01.s004">Il me reçut avec sa bonté ordinaire, et la conversation dura fort longtemps sur vos affaires.</s>
+<s xml:id="m.j6.a1696.m01.s005" corresp="#o.j6.a1696.m01.s005">J'avais résolu de vous en mander le détail, mais j'ai cru qu'il valait mieux le faire de vive voix, et dans cette vue je ferai mon possible pour vous aller voir avant la fin de la semaine.</s>
+<s xml:id="m.j6.a1696.m01.s006" corresp="#o.j6.a1696.m01.s006">Je ne vous manderai donc que ce qui est le plus essentiel.</s>
+<s xml:id="m.j6.a1696.m01.s007" corresp="#o.j6.a1696.m01.s007">Je dis à M. l'archevêque que, le temps depuis la dernière élection étant expiré, la coutume était chez vous d'en faire une nouvelle le lendemain de la Chandeleur.</s>
+<s xml:id="m.j6.a1696.m01.s008" corresp="#o.j6.a1696.m01.s008">Que, cette élection ne se pouvant faire sans que lui ou quelque ecclésiastique de sa part y assistât, comme vous n'espériez pas qu'il pût s'y trouver lui-même, vous aviez résolu de le supplier d'y vouloir envoyer M. Roynette, vous conformant en cela à tous les témoignages qu'on vous avait rendus de sa piété et de sa vertu, et au jugement que M. l'archevêque lui-même en avait fait en le choisissant pour son grand vicaire.</s>
+<s xml:id="m.j6.a1696.m01.s009" corresp="#o.j6.a1696.m01.s009">Il me parut que cette proposition était fort agréable à M. l'archevêque, qui s'étendit beaucoup sur tout le bien qu'il avait reconnu en M. Roynette et sur l'estime particulière que feu M. de Châlons faisait de lui.</s>
+<s xml:id="m.j6.a1696.m01.s010" corresp="#o.j6.a1696.m01.s010">J'avais une belle occasion de le demander même pour supérieur.</s>
+<pb n="378v"/><s xml:id="m.j6.a1696.m01.s011" corresp="#o.j6.a1696.m01.s011">Mais je me renfermai dans les bornes de la commission que vous m'avez donnée, d'autant plus que je la trouvais très judicieuse et très raisonnable.</s>
+<s xml:id="m.j6.a1696.m01.s012" corresp="#o.j6.a1696.m01.s012">M. l'archevêque me dit qu'il lui en parlerait, et qu'il faudrait donc qu'il se transportât à Port-Royal la veille de la Chandeleur pour y passer la fête et assister à l'élection le lendemain.</s>
+<s xml:id="m.j6.a1696.m01.s013" corresp="#o.j6.a1696.m01.s013">J'aurai soin, ma chère tante, d'avertir M. Boileau de Rubercy [?], afin qu'il voie de son côté M. Roynette, son ami, et qu'il le confirme dans les dispositions favorables où j'apprends qu'il est pour votre maison, etc.</s></p>
+<p><s xml:id="m.j6.a1696.m01.s014" corresp="#o.j6.a1696.m01.s014">[En marge : M. Racine rendit ici une visite à notre mère le 23 janvier ; […] y fut, ma sœur Ang. [?] et moi.]</s></p>
+<head><s xml:id="m.j6.a1696.m01.s015" corresp="#o.j6.a1696.m01.s015">Billet du même.</s></head>
+<head><s xml:id="m.j6.a1696.m01.s016" corresp="#o.j6.a1696.m01.s016">À Paris, ce lundi 30 janvier.</s></head>
+<p type="piece"><s xml:id="m.j6.a1696.m01.s017" corresp="#o.j6.a1696.m01.s017">Je sors de chez M. Roynette, avec qui j'ai été près de deux heures.</s>
+<s xml:id="m.j6.a1696.m01.s018" corresp="#o.j6.a1696.m01.s018">J'ai trouvé que c'était une de mes plus anciennes connaissances, et que je l'avais vu dans ma jeunesse chez M. du Gué de Bagnols.</s>
+<s xml:id="m.j6.a1696.m01.s019" corresp="#o.j6.a1696.m01.s019">Il m'a témoigné une extrême joie de me revoir, m'a parlé avec de grands sentiments d'estime et de vénération et pour votre maison et pour toutes les personnes dont la mémoire y est chère, et j'ai tout lieu de croire que vous serez aussi satisfaite de lui qu'il espère être édifié de toute la communauté.</s>
+<s xml:id="m.j6.a1696.m01.s020" corresp="#o.j6.a1696.m01.s020">Il consent volontiers à remettre son voyage à samedi prochain, et s'est chargé de faire approuver ce retardement à M. l'archevêque.</s>
+<s xml:id="m.j6.a1696.m01.s021" corresp="#o.j6.a1696.m01.s021">Je lui ai dit qu'il trouverait donc samedi prochain, 4 février, à la porte de Sorbonne, où il loge, un carrosse, précisément à une heure après midi.</s>
+<s xml:id="m.j6.a1696.m01.s022" corresp="#o.j6.a1696.m01.s022">Je lui ai demandé s'il trouverait bon que M. de […] [?], dont la présence vous était nécessaire le jour de l'élection, allât dans le même carrosse avec lui.</s>
+<s xml:id="m.j6.a1696.m01.s023" corresp="#o.j6.a1696.m01.s023">Il m'a dit qu'il se tiendrait honoré d'aller en si bonne compagnie.</s>
+<s xml:id="m.j6.a1696.m01.s024" corresp="#o.j6.a1696.m01.s024">Mais il m'a paru souhaiter qu'il y eût place aussi pour une espèce de valet de chambre qu'il voudrait mener avec lui.</s>
+<s xml:id="m.j6.a1696.m01.s025" corresp="#o.j6.a1696.m01.s025">Je n'ai pas cru devoir lui en faire la moindre difficulté, etc.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

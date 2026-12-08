@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1678.m01">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : janvier 1678 (fol. 234r–234v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1678.m01">
+<pb n="234r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f469.item"/>
+<fw type="head" place="top-right">1678. Januier</fw>
+<fw type="folio" place="top-right">234</fw>
+<head><s xml:id="o.j5.a1678.m01.s001"><lb n="1"/>Année 1678.</s></head>
+<head><s xml:id="o.j5.a1678.m01.s002"><lb n="2"/>Januier</s></head>
+<p><s xml:id="o.j5.a1678.m01.s003"><lb n="3"/>Le Mecredy 12.e a deux heures apres Midy <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois donna les Sacremens a Jean Pagnon qui estoit tombé malade le jour des Roys d'une grosse fieure auec mal de costé.</s></p>
+<p><s xml:id="o.j5.a1678.m01.s004"><lb n="4"/>Le Dimanche 16.e Jeanne Oviere Seruante de la basse Cour de Vaumurier y mourut entre neuf &amp; dix du Matin.</s></p>
+<p><s xml:id="o.j5.a1678.m01.s005"><lb n="5"/>Elle fut enterrée le lendemain a <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert ou <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé luy fit <del rend="strikethrough">faire</del> un Seruice entier de Vigiles a neuf lecons qui se dirent apres le Conuoy &amp; en suitte Laudes la Messe &amp; l'enterrement ou assisterent la plus part des Messieurs &amp; tous nos gens des Granges &amp; d'icy bas, et dont on ne reuint qu'a plus de deux heures apres Midy.</s></p>
+<p><s xml:id="o.j5.a1678.m01.s006"><lb n="6"/>Le Mardy 25.e A deux heures <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois porta le <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Viatique au Valet de Chambre de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Cheualier de Longueuill<supplied reason="reliure">e</supplied> nommé Nicolas Fontaine qui estoit malade du Mecredy precede<supplied reason="reliure">nt</supplied>.</s></p>
+<p><s xml:id="o.j5.a1678.m01.s007"><lb n="7"/>Le Mecredy 26.e A la mesme heure il luy donna l'extreme onct<supplied reason="reliure">ion</supplied>.</s></p>
+<p><s xml:id="o.j5.a1678.m01.s008"><lb n="8"/>Le Jeudy 27.e Il mourut a Cinq heures du Matin.</s></p>
+<p><s xml:id="o.j5.a1678.m01.s009"><lb n="9"/>Le mesme Jour on auanca Vespres d'une demie heure Apres qu'elles furent chantées &amp; l'Adoration aussy on fit le Conuoy au dehors ou on chanta en suitte Vespres des Morts et un Nocturne qui fut le second &amp; puis l'Enterrement au Cimetiere.</s>
+<s xml:id="o.j5.a1678.m01.s010">Six heures sonnerent comme l'on en reuenoit.</s></p>
+<p><s xml:id="o.j5.a1678.m01.s011"><lb n="10"/>Le Vendredy 28.e apres tierces les <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> chanterent Laudes &amp; la Messe qui fut ditte par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Borel seruit de Diacre &amp; de Sousdiacre, et il n'y auoit pour chanter que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bur<supplied reason="reliure">lugay</supplied> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Luzancy <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Lin &amp; un jeune homme qui se trouua icy
+<pb n="234v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f470.item"/><fw type="head" place="top-right">1678. Januier</fw><lb n="1"/>par occasion qui prit le surplis et fit le Chantre scachant tres bien son chant.</s>
+<s xml:id="o.j5.a1678.m01.s012"><del rend="strikethrough">Et</del> Ils ne laisserent pas n'estant que quatre de faire un fort beau Choeur aussy rempli que s'il y auoit eu bien du monde.</s></p>
+<p><s xml:id="o.j5.a1678.m01.s013"><lb n="2"/>Apres la Messe ils furent au Cimetiere ou ils chanterent le grand <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi> tout entier.</s></p>
+<p><s xml:id="o.j5.a1678.m01.s014"><lb n="3"/>Le mesme Jour apres Vespres que l'on sonna a trois heures o<supplied reason="reliure">n</supplied> chanta Vigiles entieres auec tous les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour Madame la Marquise de Sablé morte au dehors de Port Royal de Pa<supplied reason="reliure">ris</supplied> dans son appartement le Dimanche 16.e du Mois.</s></p>
+<p><s xml:id="o.j5.a1678.m01.s015"><lb n="4"/>Le Samedy 29.e Apres tierces on chanta Laudes la Messe <supplied reason="reliure">et</supplied> le <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi>.</s>
+<s xml:id="o.j5.a1678.m01.s016">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy qui officia.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1678.m01">
+<pb n="234r"/>
+<head><s xml:id="m.j5.a1678.m01.s001" corresp="#o.j5.a1678.m01.s001">ANNÉE 1678</s></head>
+<head><s xml:id="m.j5.a1678.m01.s002" corresp="#o.j5.a1678.m01.s002">JANVIER</s></head>
+<p><s xml:id="m.j5.a1678.m01.s003" corresp="#o.j5.a1678.m01.s003">Le mercredi 12, à deux heures après midi, M. Bourgeois donna les sacrements à Jean Pagnon, qui était tombé malade le jour des Rois d'une forte fièvre avec point de côté.</s></p>
+<p><s xml:id="m.j5.a1678.m01.s004" corresp="#o.j5.a1678.m01.s004">Le dimanche 16, Jeanne Oviere [lecture incertaine], servante de la basse-cour de Vaumurier, y mourut entre neuf et dix heures du matin.</s></p>
+<p><s xml:id="m.j5.a1678.m01.s005" corresp="#o.j5.a1678.m01.s005">Elle fut enterrée le lendemain à Saint-Lambert, où M. le curé lui fit un service entier de vigiles à neuf leçons, qui se dirent après le convoi, et ensuite laudes, la messe et l'enterrement, auxquels assistèrent la plupart des Messieurs et tous nos gens des Granges et d'ici-bas, et dont on ne revint qu'après deux heures de l'après-midi.</s></p>
+<p><s xml:id="m.j5.a1678.m01.s006" corresp="#o.j5.a1678.m01.s006">Le mardi 25, à deux heures, M. Bourgeois porta le saint viatique au valet de chambre de M. le chevalier de Longueville, nommé Nicolas Fontaine, qui était malade depuis le mercredi précédent.</s></p>
+<p><s xml:id="m.j5.a1678.m01.s007" corresp="#o.j5.a1678.m01.s007">Le mercredi 26, à la même heure, il lui donna l'extrême-onction.</s></p>
+<p><s xml:id="m.j5.a1678.m01.s008" corresp="#o.j5.a1678.m01.s008">Le jeudi 27, il mourut à cinq heures du matin.</s></p>
+<p><s xml:id="m.j5.a1678.m01.s009" corresp="#o.j5.a1678.m01.s009">Le même jour, on avança vêpres d'une demi-heure ; après qu'elles furent chantées, et l'adoration aussi, on fit le convoi au-dehors, où l'on chanta ensuite les vêpres des morts et un nocturne, qui fut le second, puis l'enterrement au cimetière.</s>
+<s xml:id="m.j5.a1678.m01.s010" corresp="#o.j5.a1678.m01.s010">Six heures sonnèrent comme l'on en revenait.</s></p>
+<p><pb n="234v"/><s xml:id="m.j5.a1678.m01.s011" corresp="#o.j5.a1678.m01.s011">Le vendredi 28, après tierce, les Messieurs chantèrent laudes et la messe, qui fut dite par M. Bourgeois ; M. Borel servit de diacre et de sous-diacre, et il n'y avait pour chanter que M. Burlugay, M. de Luzancy, M. du Lin [lecture incertaine] et un jeune homme qui se trouva ici par occasion, qui prit le surplis et fit le chantre, sachant très bien son chant.</s>
+<s xml:id="m.j5.a1678.m01.s012" corresp="#o.j5.a1678.m01.s012">Ils ne laissèrent pas, n'étant que quatre, de faire un fort beau chœur, aussi rempli que s'il y avait eu beaucoup de monde.</s></p>
+<p><s xml:id="m.j5.a1678.m01.s013" corresp="#o.j5.a1678.m01.s013">Après la messe, ils allèrent au cimetière, où ils chantèrent le grand Libera tout entier.</s></p>
+<p><s xml:id="m.j5.a1678.m01.s014" corresp="#o.j5.a1678.m01.s014">Le même jour, après vêpres, que l'on sonna à trois heures, on chanta les vigiles entières avec tous les répons pour Madame la marquise de Sablé, morte au-dehors de Port-Royal de Paris, dans son appartement, le dimanche 16 du mois.</s></p>
+<p><s xml:id="m.j5.a1678.m01.s015" corresp="#o.j5.a1678.m01.s015">Le samedi 29, après tierce, on chanta laudes, la messe et le Libera.</s>
+<s xml:id="m.j5.a1678.m01.s016" corresp="#o.j5.a1678.m01.s016">Ce fut M. de Sacy qui officia.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

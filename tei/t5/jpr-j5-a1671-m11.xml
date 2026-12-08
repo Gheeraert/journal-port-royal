@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1671.m11">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : novembre 1671 (fol. 125r–125v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1671.m11">
+<pb n="125r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f251.item"/>
+<fw type="head" place="top-right">1671. Novembre</fw>
+<fw type="folio" place="top-right">125</fw>
+<head><s xml:id="o.j5.a1671.m11.s001"><lb n="1"/>Novembre</s></head>
+<p><s xml:id="o.j5.a1671.m11.s002"><lb n="2"/>Le Jeudy 5.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson donna l'extreme onction a une fille que l'on nommoit ceans Marguerite Gertrude &amp; dans le monde <gap reason="illisible"/></s>
+<s xml:id="o.j5.a1671.m11.s003">Elle estoit fille d'un des fermiers de Madame la Princesse de Conty,</s>
+<s xml:id="o.j5.a1671.m11.s004">Et son mal estoit un vomissement, C'est pourquoy + <note place="margin">+ <supplied reason="reliure">on ne l</supplied>uy peut donner le <supplied reason="reliure">Viatiq</supplied>ue</note></s></p>
+<p><s xml:id="o.j5.a1671.m11.s005"><lb n="3"/>Le Lundy 9.e On prit les voix pour <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Françoise Paule &amp; ayant esté receue Nostre Mere la fit venir le mesme jour au Chapitre</s></p>
+<p><s xml:id="o.j5.a1671.m11.s006"><lb n="4"/><del rend="strikethrough">Le Mardy 10.e La Mere Prieure proposa a l'Assemblée de la part de Nostre Mere <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Françoise Madeleine le Vavasseur pour estre Novice</del> Le mesme jour apres Vespres On chanta Vespres un Nocturne des Morts pour le bout de l'an de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Angran, Madame sa femme ayant demandé que l'on luy en fit un ceans.</s></p>
+<p><s xml:id="o.j5.a1671.m11.s007"><lb n="5"/><note place="margin"><supplied reason="reliure">Vigiles</supplied> pour le bout de l'an <supplied reason="reliure">de M.</supplied>r Angran</note>Le Mardy 10.e Apres Tierces on chanta Laudes et la Messe</s></p>
+<p><s xml:id="o.j5.a1671.m11.s008"><lb n="6"/>Le mesme Jour la Mere Prieure proposa a l'Assemblée de la part de Nostre Mere <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Françoise Madeleine le Vavasseur pour estre Novice</s></p>
+<p><s xml:id="o.j5.a1671.m11.s009"><lb n="7"/>Le Mecredy 18.e A 4 heures du soir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de Magny receut ses Sacremens <note place="margin"><supplied reason="reliure">Il s'a</supplied>ppelloit <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Le Br<gap reason="illisible"/></note></s>
+<s xml:id="o.j5.a1671.m11.s010">Il y avoit fort longtemps qu'il estoit malade et en langueur Mais estant beaucoup empiré et hors d'estat de pouvoir faire ses fonctions on luy offrit de venir ceans pour y estre traitté avec plus d'application et de soin qu'il ne l'auroit esté a sa Paroisse ou le Medecin ne pouvoit pas le voir si souvent</s>
+<s xml:id="o.j5.a1671.m11.s011">Ce qu'il accepta et il y avoit deja du temps qu'il y estoit quand on luy donna ce jour cy les Sacremens.</s></p>
+<p><s xml:id="o.j5.a1671.m11.s012"><lb n="8"/>Le Lundy 23 Nostre Mere fit venir au Chapitre <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Françoise Madeleine pour luy dire qu'elle estoit receue a l'habit.</s>
+<s xml:id="o.j5.a1671.m11.s013">Et en mesme temps dit aux Soeurs qu'elle donnoit encore huit jours pour dire leur sentiment de <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Victoire qu'elle avoit deja fait proposer et de laquelle
+<pb n="125v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f252.item"/><fw type="head" place="top-right">1671. Novembre</fw><lb n="1"/>on ne luy avoit rien dit depuis</s></p>
+<p><s xml:id="o.j5.a1671.m11.s014"><lb n="2"/>Le Mardy 24.e <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> du Tronchoy sortit de la Maison</s></p>
+<p><s xml:id="o.j5.a1671.m11.s015"><lb n="3"/>Le Mecredy 25.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de Magny mourut a Neuf h<supplied reason="reliure">eures</supplied> du soir.</s></p>
+<p><s xml:id="o.j5.a1671.m11.s016"><lb n="4"/>Le Jeudy 26.e Apres la premiere Messe nous sonnasmes son glas a nos trois cloches.</s></p>
+<p><s xml:id="o.j5.a1671.m11.s017"><lb n="5"/>A trois heures apres Midy les Messieurs firent son Convoy &amp; le porterent a l'Eglise en chantant le <foreign xml:lang="la" rend="underline">Libera</foreign>.</s>
+<s xml:id="o.j5.a1671.m11.s018">Aussy tost qu'il fut ac<supplied reason="reliure">hevé</supplied> &amp; les oraisons qui se disent apres, ils prirent le corps pour l'em<supplied reason="reliure">porter</supplied> processionellement a Magny,</s>
+<s xml:id="o.j5.a1671.m11.s019">Lors qu'ils furent sortis la porte d<supplied reason="reliure">e la</supplied> Maison <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson qui officioit donna l'estole au Cu<supplied reason="reliure">ré</supplied> d'a present " successeur du deffunt &amp; luy s'en revint icy.</s>
+<s xml:id="o.j5.a1671.m11.s020"><note place="margin">" Il s'appelle <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Besson</note></s></p>
+<p><s xml:id="o.j5.a1671.m11.s021"><lb n="6"/>Le Convoy rencontra en chemin Messieurs les Curez de Chastea<supplied reason="reliure">ufort</supplied> de Voisin &amp; de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Remy avec leurs Vicaires lesquels venoient <supplied reason="reliure">pour</supplied> y assister &amp; qui conduisirent le Corps jusqu'a Magny en disa<supplied reason="reliure">nt les</supplied> Vespres des Morts &amp; l'enterrerent dans l'Eglise en arrivant</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1671.m11">
+<pb n="125r"/>
+<head><s xml:id="m.j5.a1671.m11.s001" corresp="#o.j5.a1671.m11.s001">Novembre</s></head>
+<p><s xml:id="m.j5.a1671.m11.s002" corresp="#o.j5.a1671.m11.s002">Le jeudi 5, M. de Boisbuisson donna l'extrême-onction à une fille que l'on nommait ici Marguerite-Gertrude, et dans le monde […].</s>
+<s xml:id="m.j5.a1671.m11.s003" corresp="#o.j5.a1671.m11.s003">Elle était fille d'un des fermiers de Mme la princesse de Conti.</s>
+<s xml:id="m.j5.a1671.m11.s004" corresp="#o.j5.a1671.m11.s004">Son mal était un vomissement ; c'est pourquoi [Note marginale : on ne lui put donner le viatique].</s></p>
+<p><s xml:id="m.j5.a1671.m11.s005" corresp="#o.j5.a1671.m11.s005">Le lundi 9, on prit les voix pour ma sœur Françoise-Paule, et, celle-ci ayant été reçue, notre Mère la fit venir le jour même au chapitre.</s></p>
+<p><s xml:id="m.j5.a1671.m11.s006" corresp="#o.j5.a1671.m11.s006">Le même jour, après Vêpres, on chanta les Vêpres et un nocturne des morts pour le bout de l'an de M. Angran, Mme sa femme ayant demandé qu'on lui en fît un ici.</s></p>
+<p><s xml:id="m.j5.a1671.m11.s007" corresp="#o.j5.a1671.m11.s007">[Note marginale : Vigiles pour le bout de l'an de M. Angran.] Le mardi 10, après Tierce, on chanta Laudes et la messe.</s></p>
+<p><s xml:id="m.j5.a1671.m11.s008" corresp="#o.j5.a1671.m11.s008">Le même jour, la Mère prieure proposa à l'assemblée, de la part de notre Mère, ma sœur Françoise-Madeleine le Vavasseur pour être novice.</s></p>
+<p><s xml:id="m.j5.a1671.m11.s009" corresp="#o.j5.a1671.m11.s009">Le mercredi 18, à 4 heures du soir, M. le curé de Magny reçut ses sacrements. [Note marginale : Il s'appelait M. Le Br…]</s>
+<s xml:id="m.j5.a1671.m11.s010" corresp="#o.j5.a1671.m11.s010">Il était malade et languissant depuis fort longtemps ; mais comme il avait beaucoup empiré et n'était plus en état de faire ses fonctions, on lui offrit de venir ici pour y être soigné avec plus d'application et de soin qu'il ne l'aurait été dans sa paroisse, où le médecin ne pouvait pas le voir si souvent.</s>
+<s xml:id="m.j5.a1671.m11.s011" corresp="#o.j5.a1671.m11.s011">Il accepta, et il y avait déjà quelque temps qu'il était ici quand on lui donna ce jour-là les sacrements.</s></p>
+<p><s xml:id="m.j5.a1671.m11.s012" corresp="#o.j5.a1671.m11.s012">Le lundi 23, notre Mère fit venir au chapitre ma sœur Françoise-Madeleine pour lui dire qu'elle était reçue à l'habit.</s>
+<pb n="125v"/><s xml:id="m.j5.a1671.m11.s013" corresp="#o.j5.a1671.m11.s013">Notre Mère dit en même temps aux sœurs qu'elle leur donnait encore huit jours pour dire leur sentiment sur ma sœur Victoire, qu'elle avait déjà fait proposer et dont on ne leur avait rien dit depuis.</s></p>
+<p><s xml:id="m.j5.a1671.m11.s014" corresp="#o.j5.a1671.m11.s014">Le mardi 24, ma sœur du Tronchoy sortit de la maison.</s></p>
+<p><s xml:id="m.j5.a1671.m11.s015" corresp="#o.j5.a1671.m11.s015">Le mercredi 25, M. le curé de Magny mourut à neuf heures du soir.</s></p>
+<p><s xml:id="m.j5.a1671.m11.s016" corresp="#o.j5.a1671.m11.s016">Le jeudi 26, après la première messe, nous sonnâmes son glas à nos trois cloches.</s></p>
+<p><s xml:id="m.j5.a1671.m11.s017" corresp="#o.j5.a1671.m11.s017">À trois heures après midi, les Messieurs firent son convoi et le portèrent à l'église en chantant le Libera.</s>
+<s xml:id="m.j5.a1671.m11.s018" corresp="#o.j5.a1671.m11.s018">Aussitôt qu'il fut achevé, ainsi que les oraisons qui se disent ensuite, ils prirent le corps pour l'emporter processionnellement à Magny.</s>
+<s xml:id="m.j5.a1671.m11.s019" corresp="#o.j5.a1671.m11.s019">Lorsqu'ils eurent franchi la porte de la maison, M. de Boisbuisson, qui officiait, donna l'étole au curé actuel, successeur du défunt, et s'en revint ici.</s>
+<s xml:id="m.j5.a1671.m11.s020" corresp="#o.j5.a1671.m11.s020">[Note marginale : Il s'appelle M. Besson.]</s></p>
+<p><s xml:id="m.j5.a1671.m11.s021" corresp="#o.j5.a1671.m11.s021">Le convoi rencontra en chemin MM. les curés de Châteaufort, de Voisins et de Saint-Rémy, avec leurs vicaires, qui venaient y assister ; ils conduisirent le corps jusqu'à Magny en disant les Vêpres des morts et l'enterrèrent dans l'église dès leur arrivée.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

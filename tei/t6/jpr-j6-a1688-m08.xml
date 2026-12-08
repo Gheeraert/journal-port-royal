@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1688.m08">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : août 1688 : faiblesse de Louis le jardinier (fol. 277v–277v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1688.m08">
+<pb n="277v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f598.item"/>
+<fw type="head" place="top-right">1688. aoust septembre octobre</fw>
+<head><s xml:id="o.j6.a1688.m08.s001"><lb n="1"/>Aoust</s></head>
+<p><s xml:id="o.j6.a1688.m08.s002"><lb n="2"/>Le Samedy 7.e Il prit vers Midy vne grande foiblesse a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Louis le Jardinier qui fit croire qu'il se mourroit</s>
+<s xml:id="o.j6.a1688.m08.s003">On luy donna les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> <choice><abbr>co~e</abbr><expan>comme</expan></choice> a l'heure même</s>
+<s xml:id="o.j6.a1688.m08.s004">Il étoit allicté du Jeudy apres disner</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1688.m08">
+<pb n="277v"/>
+<head><s xml:id="m.j6.a1688.m08.s001" corresp="#o.j6.a1688.m08.s001">Août.</s></head>
+<p><s xml:id="m.j6.a1688.m08.s002" corresp="#o.j6.a1688.m08.s002">Le samedi 7, vers midi, il prit une grande faiblesse à M. Louis le jardinier, qui fit croire qu'il se mourait.</s>
+<s xml:id="m.j6.a1688.m08.s003" corresp="#o.j6.a1688.m08.s003">On lui donna les sacrements pour ainsi dire à l'heure même.</s>
+<s xml:id="m.j6.a1688.m08.s004" corresp="#o.j6.a1688.m08.s004">Il était alité depuis le jeudi après-dîner.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

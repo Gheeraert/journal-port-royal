@@ -1,0 +1,521 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j4.a1668.m11">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. IV : novembre 1668 (fol. 55v–60r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17777</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509428c</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j4.a1668.m11">
+<pb n="55v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f120.item"/>
+<fw type="head" place="top-right">Novembre 3. 7. 8. 9. 13.</fw>
+<head><s xml:id="o.j4.a1668.m11.s001"><lb n="1"/>Novembre</s></head>
+<p><s xml:id="o.j4.a1668.m11.s002"><lb n="2"/>Le Samedy <choice><abbr>3.me</abbr><expan>troisième</expan></choice> apres la Grande Messe nous chantasmes le <hi rend="underline"><foreign xml:lang="la" rend="underline">Te</foreign></hi>
+<lb n="3"/><hi rend="underline"><foreign xml:lang="la" rend="underline">Deum</foreign></hi> au son des cloches pour action de grace de la delivrance
+<lb n="4"/>de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy.</s></p>
+<p><s xml:id="o.j4.a1668.m11.s003"><lb n="5"/>Le Mercredy <choice><abbr>7.me</abbr><expan>septième</expan></choice> Nous apprismes qu'il s'estoit fait le jour precedent
+<lb n="6"/>au matin une grande assemblée à <choice><abbr>P.R.</abbr><expan>Port-Royal</expan></choice> de Paris où s'estoient trouvez
+<lb n="7"/><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Chamillard, du Saugey, de Hodenk, le Roy, <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Augustin et deux
+<lb n="8"/>Bernardins, et que le soir à cinq heure il s'estoit chanté un <hi rend="underline"><foreign xml:lang="la" rend="underline">Te Deum</foreign></hi>
+<lb n="9"/>au son des cloches.</s></p>
+<p><s xml:id="o.j4.a1668.m11.s004"><lb n="10"/>Le Jeudy <choice><abbr>8.me</abbr><expan>huitième</expan></choice> à sept heures du soir nous apprimes que cette ceremo<lb n="11" break="no"/>nie estoit que ma <choice><abbr>S.r</abbr><expan>Sœur</expan></choice> Dorothée avoit pris possession avec ses bulles...</s></p>
+<p><s xml:id="o.j4.a1668.m11.s005"><lb n="12"/>Le Vendredy <choice><abbr>9.me</abbr><expan>neuvième</expan></choice>... On assembla la Communauté et toutes les
+<lb n="13"/>professes Converses pour leur dire cette nouvelle qui surprit estran<lb n="14" break="no"/>gement, car l'on avoit esperé que nos <choice><abbr>opp.ons</abbr><expan>oppositions</expan></choice> pourroient estre à
+<lb n="15"/>Rome auparavant la delivrance de ses bulles, et qu'au moins cela
+<lb n="16"/>les retarderoit un peu, Mais il estoit trop tard, et le Courier estant
+<lb n="17"/>deja parti lors qu'elles arriverent.</s></p>
+<p><s xml:id="o.j4.a1668.m11.s006"><lb n="18"/>Le Mardy <choice><abbr>13.me</abbr><expan>treizième</expan></choice> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire retourna à Paris pour voir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<lb n="19"/>L'Archevesque...</s>
+<s xml:id="o.j4.a1668.m11.s007">Voici la Relation qu'il a fait de l'entretien qu'il eut
+<lb n="20"/>avec lui.</s>
+<s xml:id="o.j4.a1668.m11.s008">Il me demanda s'il n'y avoit rien de nouveau et ce que di<lb n="21" break="no"/>soient les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice>...</s>
+<s xml:id="o.j4.a1668.m11.s009">Que cela estoit pitoyable qu'elles s'arrestassent
+<lb n="22"/>toujours à leur sentiment et qu'elles feroient bien mieux d'obeïr
+<lb n="23"/>et de faire ce que leur superieur desiroit d'elles.</s>
+<s xml:id="o.j4.a1668.m11.s010">Je luy demanday
+<lb n="24"/>quelle signature il desiroit.</s>
+<s xml:id="o.j4.a1668.m11.s011">S'il entendoit qu'elles signassent les
+<lb n="25"/>procez verbaux de <choice><abbr>Mg.rs</abbr><expan>Messeigneurs</expan></choice> les 4. Evesques dont le Pape avoit nouvel<lb n="26" break="no"/>lement approuvé la signature.</s>
+<s xml:id="o.j4.a1668.m11.s012">Point du tout me dit il j'entends
+<lb n="27"/>qu'elles signent le Formulaire au pied de mon Mandement et
+<fw type="catch" place="bottom">rien autre</fw><pb n="56r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f121.item"/><fw type="folio" place="top-right">56.</fw><fw type="head" place="top-right">Novembre 13. 15.</fw><lb n="1"/>rien autre chose...</s>
+<s xml:id="o.j4.a1668.m11.s013">Je pris la liberté de lui dire que voyant tout ce
+<lb n="2"/>qui s'estoit passé depuis si long tems et tout ce qu'elles avoient souffert
+<lb n="3"/>et aussi la persuasion où elles sont qu'elles offenseroient Dieu si elles
+<lb n="4"/>signoient croyant avoir suffisament satisfait à tout ce que l'on peut de<lb n="5" break="no"/>mander à des <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> Je pensois estre obligé de dire à sa grandeur qu'elles
+<lb n="6"/>ne signeroient jamais et qu'ainsi il devoit avoir la bonté de trouver
+<lb n="7"/>un autre expedient pour terminer cette affaire.</s>
+<s xml:id="o.j4.a1668.m11.s014">Il me dit qu'il n'en
+<lb n="8"/>sçavoit point d'autre...</s>
+<s xml:id="o.j4.a1668.m11.s015">Que si le Pape estoit content que l'on n'exigeast
+<lb n="9"/>plus la signature il falloit qu'il luy envoyast un Bref dans le<lb n="10" break="no"/>quel il luy temoigneroit &amp;c... qu'à moins de cela il ne changeroit
+<lb n="11"/>point.</s>
+<s xml:id="o.j4.a1668.m11.s016">Il adjouta à cela qu'avant peu de tems tout ce que l'on avoit
+<lb n="12"/>fait ne subsisteroit plus et que les choses recommenceroient tout de nou<lb n="13" break="no"/>veau...</s></p>
+<p><s xml:id="o.j4.a1668.m11.s017"><lb n="14"/>Le Jeudy <choice><abbr>15.me</abbr><expan>quinzième</expan></choice> <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Meaux me dit... qu'il seroit bon de prevenir
+<lb n="15"/>aux moyens d'empescher la <choice><abbr>S.r</abbr><expan>Sœur</expan></choice> Dorothée de recevoir à la profession les
+<lb n="16"/>Novices qui avoient fait leur tems de Noviciat.</s>
+<s xml:id="o.j4.a1668.m11.s018">L'on pensa à
+<lb n="17"/>divers expediens et l'on se reduisit à un qui estoit d'escrire au Roy
+<lb n="18"/>pour obtenir de sa Majesté que cette fille ne put s'establir dans
+<lb n="19"/>un endroit qui ne luy appartenoit pas, n'ayant obtenu le Brevet que
+<lb n="20"/>par une surprise manifeste.</s>
+<s xml:id="o.j4.a1668.m11.s019">On crut qu'il estoit à propos que ce fust
+<lb n="21"/>la Mere Agnes qui escrivist cette lettre...</s></p>
+<p><s xml:id="o.j4.a1668.m11.s020"><lb n="22"/>Voicy la copie de la lettre au Roy.</s></p>
+<head><s xml:id="o.j4.a1668.m11.s021"><lb n="23"/>Sire,</s></head>
+<p type="piece"><s xml:id="o.j4.a1668.m11.s022"><lb n="24"/><hi rend="underline">Le profond respect que nous devons aux ordres de Dieu et à ceux de vostre</hi>
+<lb n="25"/><hi rend="underline"><choice><abbr>Maj.té</abbr><expan>Majesté</expan></choice> Nous a reduit depuis 7. ans à souffrir dans le silence l'accablement de</hi>
+<lb n="26"/><hi rend="underline">toutes sortes d'afflictions qui nous ont rendües un spectacle de douleur à toute</hi>
+<lb n="27"/><hi rend="underline">la France, et si je l'ose dire à toute l'Eglise, sans avoir osé implorer dans</hi>
+<lb n="28"/><hi rend="underline">une extremité si grande la clemence de <choice><abbr>V.M.té</abbr><expan>Vostre Majesté</expan></choice> quoyque ce soit une qualité</hi>
+<lb n="29"/><hi rend="underline">commune à tous les grands Princes qui sont <choice><abbr>com̃e</abbr><expan>comme</expan></choice> vous, Sire, l'image de la bonté</hi>
+<lb n="30"/><hi rend="underline">aussi bien que de la puissance de Dieu, que d'estre l'azile de leurs sujets</hi>
+<lb n="31"/><hi rend="underline">quand leur innocence</hi> <add place="above">a</add> <hi rend="underline">besoin de leur Royale protection.</hi></s>
+<s xml:id="o.j4.a1668.m11.s023"><hi rend="underline">Quoy que nous</hi>
+<lb n="32"/><hi rend="underline">fussions persuadées que la justice de <choice><abbr>V.M.té</abbr><expan>Vostre Majesté</expan></choice> ne nous refuseroit pas cette grace</hi>
+<lb n="33"/><hi rend="underline">si elle estoit informée de nostre innocence.</hi> <hi rend="underline">Nous n'avons osé nous la</hi>
+<lb n="34"/><hi rend="underline">promettre pendant que les contestations qui troubloient la paix</hi>
+<lb n="35"/><hi rend="underline">de l'Eglise obscurcissoient si fort le fond de cette grande affaire</hi>
+<lb n="36"/><hi rend="underline">qu'il estoit facile à des personnes mal affectionnées de pre=</hi>
+<lb n="37"/><hi rend="underline">venir contre nous l'esprit de <choice><abbr>V.M.</abbr><expan>Vostre Majesté</expan></choice></hi></s>
+<s xml:id="o.j4.a1668.m11.s024"><hi rend="underline">Mais maintenant que la</hi>
+<pb n="56v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f122.item"/><fw type="head" place="top-right">Novemb. 17.</fw><lb n="1"/><hi rend="underline">lumiere et son equité ont dissipé ce nuage et rendu le calme à l'Eglise</hi>
+<lb n="2"/><hi rend="underline">de France, ce seroit, Sire, diminuer quelque chose de ce qui est dub à la pieté</hi>
+<lb n="3"/><hi rend="underline">de Vostre <choice><abbr>Maj.té</abbr><expan>Majesté</expan></choice> de craindre qu'elle voulust exclure de la participation de</hi>
+<lb n="4"/><hi rend="underline">la paix une communauté si affligée que l'on n'a pris sujet d'inquieter jus=</hi>
+<lb n="5"/><hi rend="underline">ques icy. que parceque l'on pretendoit qu'elle estoit devenüe suspecte</hi>
+<lb n="6"/><hi rend="underline">pour avoir esté conduitte par les mesmes personnes que <choice><abbr>V.M.</abbr><expan>Vostre Majesté</expan></choice> vient</hi>
+<lb n="7"/><hi rend="underline">d'honorer du temoignage de son approbation et de sa bienveillance.</hi></s>
+<s xml:id="o.j4.a1668.m11.s025"><lb n="8"/><hi rend="underline">C'est pourquoy ne pouvant plus douter que les raisons qui ont, Sire,</hi>
+<lb n="9"/><hi rend="underline">persuadé <choice><abbr>V.M.</abbr><expan>Vostre Majesté</expan></choice> de leur obeïssance à l'Eglise ne la persuadent aussi</hi>
+<lb n="10"/><hi rend="underline">de la nostre, puisque nous en avons il y a long tems donné les mesmes</hi>
+<lb n="11"/><hi rend="underline"><del rend="strikethrough">preuves</del> marques lorsque <choice><abbr>M.gr</abbr><expan>Monseigneur</expan></choice> <choice><abbr>L'Archev.</abbr><expan>l'Archevêque</expan></choice> de Paris vint dans le</hi>
+<lb n="12"/><hi rend="underline">Diocese, et qu'il exigea de nous un témoignage de nostre soumission</hi>
+<lb n="13"/><hi rend="underline">à la condamnation que les Papes Innocent X. et Alexandre VII. ont</hi>
+<lb n="14"/><hi rend="underline">faites dans leurs constitutions des erreurs contenües dans les cinq</hi>
+<lb n="15"/><hi rend="underline">Propositions, ce que nous fimes tres <choice><abbr>sincerem.t</abbr><expan>sincerement</expan></choice> par la signature</hi>
+<lb n="16"/><hi rend="underline">que nous lui envoyasmes alors.</hi> <hi rend="underline">J'ay cru ne devoir plus apprehen=</hi>
+<lb n="17"/><hi rend="underline">der de me jetter aux pieds de <choice><abbr>V.M.té</abbr><expan>Vostre Majesté</expan></choice> pour lui porter avec un profond res=</hi>
+<lb n="18"/><hi rend="underline">pect les larmes et les prieres de quatre vint filles dont Dieu m'a en quel=</hi>
+<lb n="19"/><hi rend="underline">que sorte rendüe la Mere, n'y en ayant pas une que je n'aye receüe</hi>
+<lb n="20"/><hi rend="underline">dans cette maison depuis plus de soixante ans qu'il y a qu'il me fait</hi>
+<lb n="21"/><hi rend="underline">la grace de l'y servir.</hi></s>
+<s xml:id="o.j4.a1668.m11.s026"><hi rend="underline">Je ne sçay pourquoy Dieu m'auroit conservé la</hi>
+<lb n="22"/><hi rend="underline">vie jusqu'à un si grand age et parmi tant d'afflictions et de maladies</hi>
+<lb n="23"/><hi rend="underline">qui ont pensé me la faire perdre plusieurs fois depuis 4. ans, si ce</hi>
+<lb n="24"/><hi rend="underline">n'estoit peut estre pour pouvoir porter devant lui la reconnoissance</hi>
+<lb n="25"/><hi rend="underline">dont je seray redevable à la pieté et à la clemence de <choice><abbr>V.M.</abbr><expan>Vostre Majesté</expan></choice> si elle</hi>
+<lb n="26"/><hi rend="underline">daigne accorder sa protection à cette communauté qui l'implore dans</hi>
+<lb n="27"/><hi rend="underline">une occasion où elle ne peut éviter de prendre cette hardiesse puis=</hi>
+<lb n="28"/><hi rend="underline">que nous ne sçaurions, Sire, demander qu'à <choice><abbr>V.M.</abbr><expan>Vostre Majesté</expan></choice> de revoquer par</hi>
+<lb n="29"/><hi rend="underline">sa justice ce que l'on a obtenu d'elle par une surprise manifeste</hi>
+<lb n="30"/><hi rend="underline">quand on l'a porté à donner le Brevet de cette Abbaye à une de</hi>
+<lb n="31"/><hi rend="underline">nos <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> qui s'estoit deja intruse dans la charge d'Abbesse triennale</hi>
+<lb n="32"/><hi rend="underline">par une élection irreguliere, quoiqu'elle n'ait ny les qualitez d'esprit</hi>
+<lb n="33"/><hi rend="underline">ni celles de la vertu qui sont necessaires pour bien gouverner les ames.</hi></s>
+<s xml:id="o.j4.a1668.m11.s027"><lb n="34"/><hi rend="underline">Le respect que je dois à <choice><abbr>V.M.</abbr><expan>Vostre Majesté</expan></choice> ne me permet pas de luy exposer icy</hi>
+<lb n="35"/><hi rend="underline">toutes les nullitez qui se rencontrent dans les Bulles que cette <choice><abbr>R.se</abbr><expan>Religieuse</expan></choice></hi>
+<lb n="36"/><hi rend="underline">vient d'obtenir de Rome, en suitte desquelles elle a pris possession</hi>
+<lb n="37"/><fw type="catch" place="bottom"><hi rend="underline">nonobstant</hi></fw>
+<pb n="57r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f123.item"/><fw type="folio" place="top-right">57.</fw><fw type="head" place="top-right">Novembre 17.</fw><lb n="1"/><hi rend="underline">nonobstant nos oppositions que nous lui avons fait signifier par un acte</hi>
+<lb n="2"/><hi rend="underline">signé de nous toutes qui est tombé entre ses mains.</hi></s>
+<s xml:id="o.j4.a1668.m11.s028"><hi rend="underline">Mais ce que j'ose,</hi>
+<lb n="3"/><hi rend="underline">Sire, representer à <choice><abbr>V.M.</abbr><expan>Vostre Majesté</expan></choice> est que le droit d'elire nostre abbesse dont</hi>
+<lb n="4"/><hi rend="underline">nous joüissons il y a pres de 40. ans estant une grace dont nous</hi>
+<lb n="5"/><hi rend="underline">sommes redevables à la pieté du feu Roy vostre pere de glori=</hi>
+<lb n="6"/><hi rend="underline">euse memoire qui nous l'avoit accordée à la priere de la Reyne</hi>
+<lb n="7"/><hi rend="underline">Mere Ayeule de <choice><abbr>V.M.</abbr><expan>Vostre Majesté</expan></choice> Laquelle nous avoit fait l'honneur de</hi>
+<lb n="8"/><hi rend="underline">se déclarer fondatrice de nostre monastere de Paris, nous ne</hi>
+<lb n="9"/><hi rend="underline">sçaurions croire que <choice><abbr>V.M.</abbr><expan>Vostre Majesté</expan></choice> ait voulu empescher l'effet de leurs</hi>
+<lb n="10"/><hi rend="underline">pieuses intentions, mais bien plustost qu'on lui a mal exposé</hi>
+<lb n="11"/><hi rend="underline">l'estat veritable de cette affaire, puisqu'on ne lui a pas fait en=</hi>
+<lb n="12"/><hi rend="underline">tendre que quand mesme on auroit voulu nous inquieter dans</hi>
+<lb n="13"/><hi rend="underline">nostre droit d'élection, on n'auroit pu, Sire, establir une autre</hi>
+<lb n="14"/><hi rend="underline">abbesse titulaire durant</hi> <del rend="strikethrough">vostre</del> <add place="above">ma</add> <hi rend="underline">vie, puisque le Roy vostre</hi>
+<lb n="15"/><hi rend="underline">pere m'ayant honorée de sa nomination pour la Coadjutore=</hi>
+<lb n="16"/><hi rend="underline">rie de cette abbaije dont j'avois obtenu les Bulles et pris posses=</hi>
+<lb n="17"/><hi rend="underline">sion dez l'année 1620. je n'ay donné ma demission en faveur</hi>
+<lb n="18"/><hi rend="underline">du droit d'élection que la feüe Mere Marie Angelique abbesse</hi>
+<lb n="19"/><hi rend="underline">ma Sœur et moy desirions de voir estabi dans ce Monastere</hi>
+<lb n="20"/><hi rend="underline">comme le plus grand moyen d'y maintenir la réforme, que sous</hi>
+<lb n="21"/><hi rend="underline">la condition et pour autant de tems que cette succession d'Abbesses</hi>
+<lb n="22"/><hi rend="underline">triennales se conserveroit dans cette abbaye, me reservant le pou=</hi>
+<lb n="23"/><hi rend="underline">voir d'y rentrer s'il s'y faisoit quelque changement.</hi></s>
+<s xml:id="o.j4.a1668.m11.s029"><hi rend="underline">Ce n'est pas</hi>
+<lb n="24"/><hi rend="underline">cela neantmoins, Sire, que je desire d'obtenir de l'equité de</hi>
+<lb n="25"/><hi rend="underline"><choice><abbr>V.M.</abbr><expan>Vostre Majesté</expan></choice></hi></s>
+<s xml:id="o.j4.a1668.m11.s030"><hi rend="underline">Je sçay trop par experience le poids de cette charge qui</hi>
+<lb n="26"/><hi rend="underline">oblige à rendre compte à Dieu des ames dequi l'on a eu la con=</hi>
+<lb n="27"/><hi rend="underline">duitte, pour ne la pas apprehender en un age où je suis si proche</hi>
+<lb n="28"/><hi rend="underline">de lui aller bientost rendre compte de la mienne.</hi></s>
+<s xml:id="o.j4.a1668.m11.s031"><hi rend="underline">Mais comme</hi>
+<lb n="29"/><hi rend="underline">l'autorité souveraine que Dieu a mise entre les mains de <choice><abbr>V.M.</abbr><expan>Vostre Majesté</expan></choice></hi>
+<lb n="30"/><hi rend="underline">l'oblige à procurer le bien de tous ses sujets et sur tout des personnes</hi>
+<lb n="31"/><hi rend="underline">foibles et humbles dont luy mesme se déclare le pere et le</hi>
+<lb n="32"/><hi rend="underline">protecteur, c'est pour celles qui dans ce nombre peuvent passer</hi>
+<lb n="33"/><hi rend="underline">pour les plus affligées que je vous demande, Sire, un regard</hi>
+<lb n="34"/><hi rend="underline">favorable, puisqu'il suffira pour essuyer</hi> <del rend="strikethrough"><gap reason="illisible"/></del> <hi rend="underline">leurs larmes, et</hi>
+<lb n="35"/><hi rend="underline">pour faire cesser tous les</hi> <add place="above">autres</add> <hi rend="underline">maux dont la representation</hi>
+<lb n="36"/><hi rend="underline">toucheroit certainement de pitié la bonté de <choice><abbr>V.M.</abbr><expan>Vostre Majesté</expan></choice> si j'osois</hi>
+<pb n="57v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f124.item"/><fw type="head" place="top-right">Novembre 17.</fw><lb n="1"/><hi rend="underline">entreprendre de lui faire le tableau de l'estat où se trouve reduitte</hi>
+<lb n="2"/><hi rend="underline">depuis 4. ans une Communauté <choice><abbr>R.se</abbr><expan>Religieuse</expan></choice> qu'on a dépoüillée de tous les</hi>
+<lb n="3"/><hi rend="underline">secours temporels et spirituels qui peuvent la faire subsister, et expo=</hi>
+<lb n="4"/><hi rend="underline">sée dans un si grand abandonnement à des extremitez, dont la seule</hi>
+<lb n="5"/><hi rend="underline">protection de Dieu l'a preservée jusqu'à cette heure.</hi></s>
+<s xml:id="o.j4.a1668.m11.s032"><hi rend="underline"><choice><abbr>V.M.</abbr><expan>Vostre Majesté</expan></choice> Sire</hi>
+<lb n="6"/><hi rend="underline">qui a autant de lumiere que de justice pour pacifier les choses les</hi>
+<lb n="7"/><hi rend="underline">plus difficiles, n'aura pas peine à mettre la derniere main à ce</hi>
+<lb n="8"/><hi rend="underline">grand ouvrage de la paix de l'Eglise qui lui a acquis tant de gloire</hi>
+<lb n="9"/><hi rend="underline">et elle prendra sans doute plaisir à esteindre jusqu'à la derniere</hi>
+<lb n="10"/><hi rend="underline">étincelle le feu de ces contestations qui l'avoient troublée, en resta=</hi>
+<lb n="11"/><hi rend="underline">blissant les ruines qu'il a faites dans cette maison, afin que les person=</hi>
+<lb n="12"/><hi rend="underline">nes qui la composent et qui n'ont point d'autre employ que prier</hi>
+<lb n="13"/><hi rend="underline">Dieu et de le loüer soyent <choice><abbr>continuellem.t</abbr><expan>continuellement</expan></choice> occupées à lui offrir leurs</hi>
+<lb n="14"/><hi rend="underline">voeux pour la prosperité de <choice><abbr>V.M.</abbr><expan>Vostre Majesté</expan></choice> avec toute l'ardeur que leur ins=</hi>
+<lb n="15"/><hi rend="underline">pirera la reconnoissance d'un si grand bienfait.</hi></s>
+<s xml:id="o.j4.a1668.m11.s033"><hi rend="underline">Encore que je</hi>
+<lb n="16"/><hi rend="underline">sois, Sire, la moindre de toutes, je me trouveray la plus redevable</hi>
+<lb n="17"/><hi rend="underline">si <choice><abbr>V.M.</abbr><expan>Vostre Majesté</expan></choice> daigne avoir quelque compassion pour la douleur d'une</hi>
+<lb n="18"/><hi rend="underline">mere qui ressent l'affliction et le peril de tant de filles.</hi></s>
+<s xml:id="o.j4.a1668.m11.s034"><hi rend="underline">Cette douleur</hi>
+<lb n="19"/><hi rend="underline">est si vive qu'elle peut en partie excuser la hardiesse que j'ay osé</hi>
+<lb n="20"/><hi rend="underline">prendre d'importuner <choice><abbr>V.M.</abbr><expan>Vostre Majesté</expan></choice> par ce long recit de nos peines, et je</hi>
+<lb n="21"/><hi rend="underline">me prometz de sa bonté qu'elle voudra bien me pardonner ce que</hi>
+<lb n="22"/><hi rend="underline">Dieu pardonne tous les jours aux plus miserables quand ils ont</hi>
+<lb n="23"/><hi rend="underline">recours à sa misericorde au fort de leurs afflictions et de leurs</hi>
+<lb n="24"/><hi rend="underline">craintes.</hi></s>
+<s xml:id="o.j4.a1668.m11.s035"><hi rend="underline">Je le Supplie, Sire, qu'il comble de ses plus saintes be=</hi>
+<lb n="25"/><hi rend="underline">nedictions vostre personne Sacrée pour sa propre gloire, pour le</hi>
+<lb n="26"/><hi rend="underline">Salut de <choice><abbr>V.M.</abbr><expan>Vostre Majesté</expan></choice> et pour le bonheur de ses peuples.</hi></s>
+<s xml:id="o.j4.a1668.m11.s036"><hi rend="underline">Ce sont les voeux les</hi>
+<lb n="27"/><hi rend="underline">plus ardens et les souhaits continuels de celle qui est avec un tres pro=</hi>
+<lb n="28"/><hi rend="underline">fond respect</hi>
+<lb n="29"/><hi rend="underline">Sire,</hi>
+<lb n="30"/><hi rend="underline">De <choice><abbr>V.</abbr><expan>Vostre</expan></choice> Majesté</hi>
+<lb n="31"/><hi rend="underline">La tres humble &amp;c</hi></s></p>
+<p><s xml:id="o.j4.a1668.m11.s037"><lb n="32"/>De <choice><abbr>P.R.</abbr><expan>Port-Royal</expan></choice> des champs
+<lb n="33"/>ce 17. <choice><abbr>Novem.</abbr><expan>Novembre</expan></choice> 1668. ....</s></p>
+<p><s xml:id="o.j4.a1668.m11.s038"><lb n="34"/>La lettre de la Mere Agnes fut presentée par <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Lionne
+<lb n="35"/>qui s'estant trouvé seul au Conseil, avoit entretenu le Roy deux
+<fw type="catch" place="bottom">heures</fw><pb n="58r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f125.item"/><fw type="head" place="top-right">Novembre 19. 20. 24.</fw><fw type="folio" place="top-right">58.</fw><lb n="1"/>heures durant et avoit pris cette occasion de lui dire que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Me<lb n="2" break="no"/>aux lui avoit mis entre les mains une lettre de la Mere Agnes pour
+<lb n="3"/>sa Majesté.</s>
+<s xml:id="o.j4.a1668.m11.s039">Que le Roy l'avoit prise et lüe luy mesme, mais qu'il
+<lb n="4"/>n'avoit point fait d'autre reponse que de temoigner qu'il la trou<lb n="5" break="no"/>voit belle et bien faite ....</s></p>
+<p><s xml:id="o.j4.a1668.m11.s040"><lb n="6"/>Le Samedy <choice><abbr>24.me</abbr><expan>vingt-quatriesme</expan></choice> on mit entre les mains de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire
+<lb n="7"/>une lettre de la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Agnes pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <choice><abbr>L'Arch.e</abbr><expan>l'Archevesque</expan></choice> à qui l'on avoit donné avis
+<lb n="8"/>qu'elle escrivit au sujet de la paix de l'Eglise <unclear>qu'il tesmoignoit qu'il devoit estre</unclear>
+<lb n="9"/>suivie de la nostre.</s>
+<s xml:id="o.j4.a1668.m11.s041">En voicy la Copie.</s></p>
+<p type="piece"><s xml:id="o.j4.a1668.m11.s042"><lb n="10"/><hi rend="underline">Monseigneur</hi></s></p>
+<p><s xml:id="o.j4.a1668.m11.s043"><lb n="11"/><hi rend="underline">Je n'avois que trop de sujet et par mon aage et par l'estat où nous sommes</hi>
+<lb n="12"/><hi rend="underline">de croire qu'il ne se rencontreroit peut estre jamais plus d'occasion où je</hi>
+<lb n="13"/><hi rend="underline">pusse importuner Vostre Grandeur par mes lettres.</hi></s>
+<s xml:id="o.j4.a1668.m11.s044"><hi rend="underline">Je me suis mesme</hi>
+<lb n="14"/><hi rend="underline">veüe plusieurs fois toute proche de n'avoir affaire qu'à Dieu seul</hi>
+<lb n="15"/><hi rend="underline">et à son jugement supreme où les pauvres et les affligez ont un droit</hi>
+<lb n="16"/><hi rend="underline">particulier d'esperer qu'ils obtiendront misericorde.</hi></s>
+<s xml:id="o.j4.a1668.m11.s045"><hi rend="underline">Mais quand</hi>
+<lb n="17"/><hi rend="underline">on nous compteroit en effet au rang des morts, je pense, <choice><abbr>Monseig.r</abbr><expan>Monseigneur</expan></choice>,</hi>
+<lb n="18"/><hi rend="underline">qu'apres que Dieu a parlé aussi favorablement qu'il vient</hi>
+<lb n="19"/><hi rend="underline">de faire en rendant la paix à l'Eglise, on peut dire que ceux</hi>
+<lb n="20"/><hi rend="underline">mesmes qui sont dans les tombeaux doivent revivre en entendant</hi>
+<lb n="21"/><hi rend="underline">cette voix et doivent parler pour lui temoigner leur reconnois=</hi>
+<lb n="22"/><hi rend="underline">sance; apres quoi il est bien juste que je vous rende aussi, <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice>,</hi>
+<lb n="23"/><hi rend="underline">de tres humbles</hi> <add place="above">actions de</add> <hi rend="underline">graces de ce que vous daignez vous appliquer</hi>
+<lb n="24"/><hi rend="underline">comme on nous en asseure à chercher les moyens de nous faire</hi>
+<lb n="25"/><hi rend="underline">avoir part à ce bonheur universel, à quoi vous n'aurez jamais</hi>
+<lb n="26"/><hi rend="underline">de peine, <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice>, quand vous voudrez bien</hi> <del rend="strikethrough">m'</del><hi rend="underline">écouter que les</hi>
+<lb n="27"/><hi rend="underline">sentimens de vostre bonté et de vostre equité naturelle, et que</hi>
+<lb n="28"/><hi rend="underline">vous ne donnerez plus de creance aux personnes mal affecti=</hi>
+<lb n="29"/><hi rend="underline">onnées qui s'efforcent de vous rendre nostre sincerité suspec=</hi>
+<lb n="30"/><hi rend="underline">te, et qui vous auroient irrité tres <choice><abbr>justem.t</abbr><expan>justement</expan></choice> contre nous s'ils</hi>
+<lb n="31"/><hi rend="underline">avoient pu prouver la moindre des calomnies qu'ils ont</hi>
+<lb n="32"/><hi rend="underline">ozé encore depuis peu avancer dans des escrits publics,</hi>
+<lb n="33"/><hi rend="underline">où ils nous font passer pour des personnes qui font une E=</hi>
+<lb n="34"/><hi rend="underline">glise nouvelle, et qui ne reconnoissent plus la veritable</hi>
+<lb n="35"/><hi rend="underline">Eglise, mais qui se sont separées de ses Pasteurs et de</hi>
+<pb n="58v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f126.item"/><fw type="head" place="top-right">Novembre 24.</fw><lb n="1"/><hi rend="underline">sa foy.</hi></s>
+<s xml:id="o.j4.a1668.m11.s046"><hi rend="underline">J'avoüe, <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice>, que nous avons besoin de quelque</hi>
+<lb n="2"/><hi rend="underline">moderation pour <choice><abbr>pardoñer</abbr><expan>pardonner</expan></choice> de tels excez à un prestre et à un</hi>
+<lb n="3"/><hi rend="underline">Docteur qui s'attribüe d'avoir toujours agi par vos ordres en ce</hi>
+<lb n="4"/><hi rend="underline">qu'il a fait contre cette Communauté.</hi></s>
+<s xml:id="o.j4.a1668.m11.s047"><hi rend="underline">Mais nous ne trouvons</hi>
+<lb n="5"/><hi rend="underline"><choice><abbr>nullem.t</abbr><expan>nullement</expan></choice> estrange que sur de telles suppositions vous ayez pu nous</hi>
+<lb n="6"/><hi rend="underline">traitter <choice><abbr>cõe</abbr><expan>comme</expan></choice> criminelles, puisqu'en effet nul crime n'egalleroit</hi>
+<lb n="7"/><hi rend="underline">le nostre si nous estions, <choice><abbr>cõe</abbr><expan>comme</expan></choice> le dit <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Chamillart, des maistresses</hi>
+<lb n="8"/><hi rend="underline">d'erreurs qui dogmatisent <choice><abbr>cõe</abbr><expan>comme</expan></choice> les heresiarques, et qui repandent</hi>
+<lb n="9"/><hi rend="underline">dans les ames le poison de l'heresie, au lieu de les nourrir du lait</hi>
+<lb n="10"/><hi rend="underline">de pieté.</hi></s>
+<s xml:id="o.j4.a1668.m11.s048"><hi rend="underline">Je veux esperer, <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice>, de trouver encore assez de creance</hi>
+<lb n="11"/><hi rend="underline">dans vostre esprit pour oser me promettre que vous me ferez la</hi>
+<lb n="12"/><hi rend="underline">justice de recevoir le temoignage que je vous rend en la presence</hi>
+<lb n="13"/><hi rend="underline">de Dieu, <choice><abbr>cõe</abbr><expan>comme</expan></choice> de l'unique temoin de mon cœur, et de la sincerité avec</hi>
+<lb n="14"/><hi rend="underline">laquelle je vous parle.</hi></s>
+<s xml:id="o.j4.a1668.m11.s049"><hi rend="underline">Il y a plus de 60. ans que je le sers dans</hi>
+<lb n="15"/><hi rend="underline">cette maison, j'y ay veu establir la reforme et l'etroitte observance par</hi>
+<lb n="16"/><hi rend="underline">le zele et la pieté de feüe la Mere Marie Angelique ma Sœur qui</hi>
+<lb n="17"/><hi rend="underline">en estoit abbesse.</hi></s>
+<s xml:id="o.j4.a1668.m11.s050"><hi rend="underline">Elle a toujours eu soin depuis de procurer à sa</hi>
+<lb n="18"/><hi rend="underline">Communauté la conduite des directeurs qui avoient la reputation</hi>
+<lb n="19"/><hi rend="underline">d'estre les plus saints et les plus éclairez.</hi></s>
+<s xml:id="o.j4.a1668.m11.s051"><hi rend="underline"><choice><abbr>S.</abbr><expan>Saint</expan></choice> François de Sales</hi>
+<lb n="20"/><hi rend="underline">a esté de ce nombre qui lui a donné jusques à sa mort ses avis</hi>
+<lb n="21"/><hi rend="underline">par ses lettres, et j'ay aussi eu part à cette grace.</hi></s>
+<s xml:id="o.j4.a1668.m11.s052"><hi rend="underline">Le Pere Seuffren</hi>
+<lb n="22"/><hi rend="underline">avoit une affection particuliere pour cette Communauté et</hi>
+<lb n="23"/><hi rend="underline">nous rendoit beaucoup d'assistances spirituelles, ainsi qu'ont</hi>
+<lb n="24"/><hi rend="underline">fait plusieurs autres personnes de grand merite et irrepro=</hi>
+<lb n="25"/><hi rend="underline">chables, qu'il est superflu de nommer.</hi></s>
+<s xml:id="o.j4.a1668.m11.s053"><hi rend="underline">Apres avoir esté</hi>
+<lb n="26"/><hi rend="underline">instruites de cette sorte tant d'années il seroit impossible</hi>
+<lb n="27"/><hi rend="underline">qu'il se fust fait un aussi grand changement dans l'esprit et</hi>
+<lb n="28"/><hi rend="underline">dans la conduite de ce monastere, que d'y avoir renversé les</hi>
+<lb n="29"/><hi rend="underline">fondemens mesme de la Religion et de la foy sans que pas une</hi>
+<lb n="30"/><hi rend="underline">de nous s'en fust apperceu.</hi></s>
+<s xml:id="o.j4.a1668.m11.s054"><hi rend="underline">Or je declare à <choice><abbr>V.G.</abbr><expan>Vostre Grandeur</expan></choice> et nous</hi>
+<lb n="31"/><hi rend="underline">sommes toutes prestes de le temoigner à toute l'Eglise que l'on</hi>
+<lb n="32"/><hi rend="underline">ne nous a jamais enseigné d'autre doctrine et que nous n'avons</hi>
+<lb n="33"/><hi rend="underline">jamais</hi> <del rend="strikethrough"><gap reason="illisible"/></del> <hi rend="underline">eu d'autre creance que celle que l'Eglise ensei=</hi>
+<lb n="34"/><hi rend="underline">gne à tous ses enfans qui est la mesme aujourd'huy qu'elle</hi>
+<lb n="35"/><hi rend="underline">estoit il y a 60. ans et qui ne changera jamais parceque</hi>
+<lb n="36"/><hi rend="underline">la verité est immuable.</hi></s>
+<s xml:id="o.j4.a1668.m11.s055"><hi rend="underline">J'ay eu Monseigneur vous</hi>
+<lb n="37"/><fw type="catch" place="bottom"><hi rend="underline">devoir</hi></fw>
+<pb n="59r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f127.item"/><fw type="head" place="top-right">Novembre 24.</fw><fw type="folio" place="top-right">59.</fw><lb n="1"/><hi rend="underline">devoir faire cette protestation tout de nouveau dans le tems que</hi>
+<lb n="2"/><hi rend="underline"><choice><abbr>V.G.</abbr><expan>Vostre Grandeur</expan></choice> daigne s'appliquer au <choice><abbr>jugem.t</abbr><expan>jugement</expan></choice> qu'elle doit porter de nous, afin que</hi>
+<lb n="3"/><hi rend="underline">de soupçons si desavantageux n'obscurcissent pas la lumiere par laquelle</hi>
+<lb n="4"/><hi rend="underline">elle se conduira dans cette rencontre, mais que sa sagesse et sa justice</hi>
+<lb n="5"/><hi rend="underline">lui fassent discerner combien il a esté facile que la calomnie luy ait</hi>
+<lb n="6"/><hi rend="underline">fait passer une peine de conscience pour une opiniastreté criminelle</hi>
+<lb n="7"/><hi rend="underline">en posant ce <choice><abbr>fondem.t</abbr><expan>fondement</expan></choice> si faux que nous avons de mauvais sen=</hi>
+<lb n="8"/><hi rend="underline">timens contre la foy, et que nous n'avons pas esté sinceres quand nous</hi>
+<lb n="9"/><hi rend="underline">avons souscrit entre vos mains, <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice>, à la condemnation des erreurs</hi>
+<lb n="10"/><hi rend="underline">que les Papes ont condamnées.</hi></s>
+<s xml:id="o.j4.a1668.m11.s056"><hi rend="underline"><unclear>C'en est un point</unclear>, <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice>, où nul temoignage</hi>
+<lb n="11"/><hi rend="underline">n'est recevable que celui que chacun rend de soy mesme.</hi></s>
+<s xml:id="o.j4.a1668.m11.s057"><hi rend="underline">Dieu de=</hi>
+<lb n="12"/><hi rend="underline">mande la creance du cœur pour nous rendre justes, et l'Eglise exige</hi>
+<lb n="13"/><hi rend="underline">la confession de la bouche pour nous donner part au salut qui</hi>
+<lb n="14"/><hi rend="underline">ne se rencontre que dans son sein.</hi></s>
+<s xml:id="o.j4.a1668.m11.s058"><hi rend="underline">Recevez donc s'il vous plaist,</hi>
+<lb n="15"/><hi rend="underline"><choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice>, celle que je vous ay faite ici comme à Dieu au nom de nous</hi>
+<lb n="16"/><hi rend="underline">toutes, et ne differez plus à nous accorder vostre benediction avec</hi>
+<lb n="17"/><hi rend="underline">toutes les graces qui en seront une suitte, dont une des plus</hi>
+<lb n="18"/><hi rend="underline">grandes sera de pouvoir persuader à l'avenir à <choice><abbr>V.G.</abbr><expan>Vostre Grandeur</expan></choice> par</hi>
+<lb n="19"/><hi rend="underline">toutes sortes d'experiences avec quelle soumission et quel pro=</hi>
+<lb n="20"/><hi rend="underline">fond respect nous sommes toutes et moy particulierement</hi>
+<lb n="21"/><hi rend="underline">Monseigneur</hi></s></p>
+<p><s xml:id="o.j4.a1668.m11.s059"><lb n="22"/>Ce 24. Novembre 1668.</s></p>
+<p><s xml:id="o.j4.a1668.m11.s060"><lb n="23"/>Le 25. <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Hilaire alla à Paris chargé de cette lettre que nos
+<lb n="24"/>amis ne luy conseillerent pas de rendre à <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <choice><abbr>L'Archev.</abbr><expan>l'Archevêque</expan></choice> qu'il n'eust
+<lb n="25"/>auparavant sondé sa disposition ...</s>
+<s xml:id="o.j4.a1668.m11.s061">Voicy l'entretien qu'il eut avec
+<lb n="26"/>luy qui a esté escrit par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire.</s></p>
+<p><s xml:id="o.j4.a1668.m11.s062"><lb n="27"/>Ayant esté chez <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Paris ...</s>
+<s xml:id="o.j4.a1668.m11.s063">Il me dit qu'on parloit encore de
+<lb n="28"/>l'eschange du Lis, mais que la <choice><abbr>S.r</abbr><expan>Sœur</expan></choice> Dorothée ... l'embarassoit.</s>
+<s xml:id="o.j4.a1668.m11.s064">Qu'il
+<lb n="29"/>ne voyoit point d'autre chose à faire que de lui donner ... l'abbaye
+<lb n="30"/>de <choice><abbr>P.R.</abbr><expan>Port-Royal</expan></choice> des champs, celle de Paris à <choice><abbr>Mad.e</abbr><expan>Madame</expan></choice> du Lis, et que les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> des
+<lb n="31"/>champs allassent à l'abbaye du Lis.</s>
+<s xml:id="o.j4.a1668.m11.s065">Je lui dis que cette affaire me
+<lb n="32"/>paroissoit entierement infaisable, que c'estoit vouloir faire de deux
+<lb n="33"/>communautez qui estoient <choice><abbr>raisonablem.t</abbr><expan>raisonablement</expan></choice> bien, trois tres incommodées
+<lb n="34"/>qui ne pourroient subsister ...</s>
+<s xml:id="o.j4.a1668.m11.s066"><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Paris m'ecouta assez là dessus.</s>
+<s xml:id="o.j4.a1668.m11.s067"><lb n="35"/>Mais il me demanda si je croyois que le Roy voulust abandonner
+<lb n="36"/>la <choice><abbr>S.r</abbr><expan>Sœur</expan></choice> Dorothée ...</s>
+<s xml:id="o.j4.a1668.m11.s068">Je lui dis que si les affaires s'accommodoient
+<pb n="59v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f128.item"/><fw type="head" place="top-right">Novembre 25. 26. 27.</fw><lb n="1"/>il n'y avoit nulle difficulté que la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Agnes estant vivante le Roy ne
+<lb n="2"/>lui voudroit pas oster un droit qui lui appartenoit depuis si longtems; mais
+<lb n="3"/>que l'on esperoit de la bonté du Roy et de la sienne que l'on laisseroit dans l'abbaye
+<lb n="4"/>le droit de Triennalité ...</s>
+<s xml:id="o.j4.a1668.m11.s069">Il me repondit que si les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> vouloient signer le
+<lb n="5"/>formulaire elles se tireroient elles et les autres aussi de bien des embarras ...</s>
+<s xml:id="o.j4.a1668.m11.s070">Je luy
+<lb n="6"/>dis qu'il ne falloit plus parler de signature ...</s>
+<s xml:id="o.j4.a1668.m11.s071">Il repartit qu'apres
+<lb n="7"/>tout ce qui s'estoit passé il estoit impossible de les restablir dans
+<lb n="8"/>la maison de Paris qu'elles n'eussent satisfait à ce qu'il leur deman<lb n="9" break="no"/>doit ...</s>
+<s xml:id="o.j4.a1668.m11.s072">Je luy dis ensuitte comme une pensée qui me venoit
+<lb n="10"/>dans l'esprit que si les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> lui escrivoient une lettre par laquelle
+<lb n="11"/>elles asseurassent sa Grandeur qu'elles sont bien éloignées d'avoir
+<lb n="12"/>ny de soutenir les erreurs que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Chamillard leur attribüe dans
+<lb n="13"/>son livre et qu'elles fissent une declaration de leurs sentimens
+<lb n="14"/>qui sont <choice><abbr>entierem.t</abbr><expan>entierement</expan></choice> opposez à ce que ce Docteur leur attribüe,
+<lb n="15"/>s'il ne s'en satisferoit pas? ....</s>
+<s xml:id="o.j4.a1668.m11.s073">Il me temoigna qu'il n'avoit pas
+<lb n="16"/>approuvé ni mesme esté satisfait que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Chamillard eut escrit
+<lb n="17"/>.... que ce n'estoit pas à cause de ce que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Chamillard ou les autres
+<lb n="18"/>avoient escrit, mais à cause du refus de la signature qu'on les
+<lb n="19"/>traittoit de la sorte et qu'ainsi il falloit chercher un autre expe<lb n="20" break="no"/>dient ...</s></p>
+<p><s xml:id="o.j4.a1668.m11.s074"><lb n="21"/>Le Lundy 26. je me donnay l'honneur de voir <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Meaux
+<lb n="22"/>qui me dit que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Paris avoit dit à une Dame de qualité que
+<lb n="23"/>s'il estoit contraint d'abandonner la <choice><abbr>S.r</abbr><expan>Sœur</expan></choice> Dorothée il falloit lui
+<lb n="24"/>donner cinq cens escus de pension ...</s>
+<s xml:id="o.j4.a1668.m11.s075">Il me dit aussi qu'on avoit
+<lb n="25"/>eu des nouvelles de <choice><abbr>Mad.e</abbr><expan>Madame</expan></choice> du Lis qui acceptoit l'echange de son
+<lb n="26"/>abbaije avec <choice><abbr>P.R.</abbr><expan>Port-Royal</expan></choice> de Paris, mais à condition qu'on luy donneroit
+<lb n="27"/>beaucoup de bien.</s>
+<s xml:id="o.j4.a1668.m11.s076">Qu'elle demandoit <choice><abbr>premierem.t</abbr><expan>premierement</expan></choice> 60. ou 80.
+<lb n="28"/>mil livres d'argent comptant pour payer une partie des debtes
+<lb n="29"/>de son abbaije, et outre cela 5. à 6. mille livres de rente plus
+<lb n="30"/>qu'elle n'avoit, qu'avec cela elle se vouloit bien charger de toutes
+<lb n="31"/>les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> qui estoient à <choice><abbr>P.R.</abbr><expan>Port-Royal</expan></choice> de Paris à la reserve de la <choice><abbr>S.r</abbr><expan>Sœur</expan></choice> Dorothée
+<lb n="32"/>et de la <choice><abbr>S.r</abbr><expan>Sœur</expan></choice> Flavie, pourveu que l'on donnast à chacune d'elles
+<lb n="33"/>300.<choice><abbr>lt</abbr><expan>livres</expan></choice> de pension viagere afin que si elle n'estoit pas contente d'elles
+<lb n="34"/>elle les pust placer ailleurs ...</s>
+<s xml:id="o.j4.a1668.m11.s077">Il me temoigna improuver
+<lb n="35"/>... beaucoup cette demande et me dit qu'il ne falloit rien conclure
+<lb n="36"/>ny rien rompre dans l'estat où estoient les choses ...</s></p>
+<p><s xml:id="o.j4.a1668.m11.s078"><lb n="37"/>Le Mardy 27. <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire ... apporta une copie du Bre<fw type="catch" place="bottom">vet du</fw><pb n="60r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f129.item"/><fw type="head" place="top-right">Novembre 28.</fw><fw type="folio" place="top-right">60.</fw><lb n="1" break="no"/>vet du Roy pour la Nomination de la <choice><abbr>S.r</abbr><expan>Sœur</expan></choice> Dorothée à l'abbaije.</s>
+<s xml:id="o.j4.a1668.m11.s079"><lb n="2"/>Voicy ce qu'il porte ....</s></p>
+<p type="piece"><s xml:id="o.j4.a1668.m11.s080"><lb n="3"/><hi rend="underline">Aujourd'huy 18. de May 1668. le Roy estant à <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Germain</hi>
+<lb n="4"/><hi rend="underline">en Laye, ayant revoqué la faculté d'elire à l'abbaye de Nostre</hi>
+<lb n="5"/><hi rend="underline">Dame de <choice><abbr>P.</abbr><expan>Port</expan></choice> Royal de l'ordre de Cisteaux transferé au faubourg</hi>
+<lb n="6"/><hi rend="underline"><choice><abbr>S.t</abbr><expan>Saint</expan></choice> Jacques de la ville de Paris et voulant user de son droit de</hi>
+<lb n="7"/><hi rend="underline">Nomination à icelle suivant et <choice><abbr>conformem.t</abbr><expan>conformement</expan></choice> à ses lettres patentes en</hi>
+<lb n="8"/><hi rend="underline">forme de declaration du present mois de May, et estant d'ailleurs</hi>
+<lb n="9"/><hi rend="underline">bien informé des bonnes vie, mœurs, pieté, sage conduitte, et par=</hi>
+<lb n="10"/><hi rend="underline">faitte soumission aux ordres de l'Eglise de <choice><abbr>S.r</abbr><expan>Sœur</expan></choice> Marie de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Doro=</hi>
+<lb n="11"/><hi rend="underline">thée Perdreau <choice><abbr>R.se</abbr><expan>Religieuse</expan></choice> Professe dudit Monastere</hi> <del rend="strikethrough">et abbaye</del> <hi rend="underline">abbesse</hi>
+<lb n="12"/><hi rend="underline">éleüe d'icelui pour les diverses preuves qu'elle en a données en diver=</hi>
+<lb n="13"/><hi rend="underline">ses occasions, Sa Majesté desirant pour ces considerations la</hi>
+<lb n="14"/><hi rend="underline">gratifier et traitter favorablement luy fait don de ladite ab=</hi>
+<lb n="15"/><hi rend="underline">baije de Nostre Dame de <choice><abbr>P.R.</abbr><expan>Port-Royal</expan></choice> Ordre de Cisteaux transferé au</hi>
+<lb n="16"/><hi rend="underline">Faubourg <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Jacques de ladite ville de Paris, laquelle est à pre=</hi>
+<lb n="17"/><hi rend="underline">sent vacante tant par les demissions qu'en ont volontairement</hi>
+<lb n="18"/><hi rend="underline">faittes, lorsque ladite élection a esté introduite, Sœur Marie</hi>
+<lb n="19"/><hi rend="underline">Angelique Arnauld Abbesse, et <choice><abbr>S.r</abbr><expan>Sœur</expan></choice> Catherine Agnes Arnauld</hi>
+<lb n="20"/><hi rend="underline">Coadjutrice de ladite abbaye, et par le deceds de ladite abbesse arrivé</hi>
+<lb n="21"/><hi rend="underline">depuis ladite demission, que par l'incapacité et inhabileté de</hi>
+<lb n="22"/><hi rend="underline">ladite Coadjutrice, causée par sa desobeïssance consommée et son</hi>
+<lb n="23"/><hi rend="underline">refus formel de souscrire le Formulaire de Foy dans le tems</hi>
+<lb n="24"/><hi rend="underline">exprimé par les Bulles des Papes Innocent X. et Alexandre VII.</hi>
+<lb n="25"/><hi rend="underline">et par les declarations que sa <choice><abbr>Maj.té</abbr><expan>Majesté</expan></choice> a données pour l'execution</hi>
+<lb n="26"/><hi rend="underline">d'icelles, comme aussi par la revocation faitte par ladite Majesté</hi>
+<lb n="27"/><hi rend="underline">du droit de ladite élection et <choice><abbr>autrem.t</abbr><expan>autrement</expan></choice> en quelque sorte et maniere</hi>
+<lb n="28"/><hi rend="underline">que ladite Abbaye puisse vacquer.</hi></s>
+<s xml:id="o.j4.a1668.m11.s081"><hi rend="underline">M'ayant à cet effet com=</hi>
+<lb n="29"/><hi rend="underline">mandé Sa Majesté d'expedier à ladite Sœur Marie de Sainte</hi>
+<lb n="30"/><hi rend="underline">Dorothée Perdreau, toutes depesches necessaires pour l'obten=</hi>
+<lb n="31"/><hi rend="underline">tion des Bulles et provisions Apostoliques de ladite Abbaye.</hi></s>
+<s xml:id="o.j4.a1668.m11.s082"><hi rend="underline">Et</hi>
+<lb n="32"/><hi rend="underline">cependant pour asseurance de sa volonté le present Bre=</hi>
+<lb n="33"/><hi rend="underline">vet qu'elle a voulu signer de sa main, et estre contresigné par</hi>
+<lb n="34"/><hi rend="underline">Moy son Conseiller et Secretaire d'Estat et de ses comman=</hi>
+<lb n="35"/><hi rend="underline">demens et finances.</hi></s>
+<s xml:id="o.j4.a1668.m11.s083">Ainsi signé <hi rend="underline">Louis</hi> et plus bas
+<lb n="36"/><hi rend="underline">De Lionne.</hi></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j4.a1668.m11">
+<pb n="55v"/>
+<head><s xml:id="m.j4.a1668.m11.s001" corresp="#o.j4.a1668.m11.s001">Novembre.</s></head>
+<p><s xml:id="m.j4.a1668.m11.s002" corresp="#o.j4.a1668.m11.s002">Le samedi trois, après la grand-messe, nous chantâmes le Te Deum au son des cloches, en action de grâces de la délivrance de Monsieur de Sacy.</s></p>
+<p><s xml:id="m.j4.a1668.m11.s003" corresp="#o.j4.a1668.m11.s003">Le mercredi sept, nous apprîmes qu'il s'était fait le jour précédent, au matin, une grande assemblée à Port-Royal de Paris, où s'étaient trouvés Messieurs Chamillart, du Sauget, de Hodencq, Le Roy, Saint-Augustin et deux bernardins, et que le soir, à cinq heures, il s'était chanté un Te Deum au son des cloches.</s></p>
+<p><s xml:id="m.j4.a1668.m11.s004" corresp="#o.j4.a1668.m11.s004">Le jeudi huit, à sept heures du soir, nous apprîmes que cette cérémonie était que ma sœur Dorothée avait pris possession avec ses bulles…</s></p>
+<p><s xml:id="m.j4.a1668.m11.s005" corresp="#o.j4.a1668.m11.s005">Le vendredi neuf… on assembla la communauté et toutes les professes converses pour leur dire cette nouvelle, qui surprit étrangement, car l'on avait espéré que nos oppositions pourraient être à Rome avant la délivrance de ses bulles, et qu'au moins cela les retarderait un peu ; mais il était trop tard, le courrier étant déjà parti lorsqu'elles arrivèrent.</s></p>
+<p><s xml:id="m.j4.a1668.m11.s006" corresp="#o.j4.a1668.m11.s006">Le mardi treize, Monsieur Hilaire retourna à Paris pour voir Monsieur l'Archevêque…</s>
+<s xml:id="m.j4.a1668.m11.s007" corresp="#o.j4.a1668.m11.s007">Voici la relation qu'il a faite de l'entretien qu'il eut avec lui.</s>
+<s xml:id="m.j4.a1668.m11.s008" corresp="#o.j4.a1668.m11.s008">« Il me demanda s'il n'y avait rien de nouveau, et ce que disaient les religieuses…</s>
+<s xml:id="m.j4.a1668.m11.s009" corresp="#o.j4.a1668.m11.s009">Que cela était pitoyable qu'elles s'arrêtassent toujours à leur sentiment, et qu'elles feraient bien mieux d'obéir et de faire ce que leur supérieur désirait d'elles.</s>
+<s xml:id="m.j4.a1668.m11.s010" corresp="#o.j4.a1668.m11.s010">Je lui demandai quelle signature il désirait.</s>
+<s xml:id="m.j4.a1668.m11.s011" corresp="#o.j4.a1668.m11.s011">S'il entendait qu'elles signassent les procès-verbaux de Messeigneurs les quatre évêques, dont le pape avait nouvellement approuvé la signature.</s>
+<pb n="56r"/><s xml:id="m.j4.a1668.m11.s012" corresp="#o.j4.a1668.m11.s012">Point du tout, me dit-il ; j'entends qu'elles signent le Formulaire au pied de mon mandement, et rien autre chose…</s>
+<s xml:id="m.j4.a1668.m11.s013" corresp="#o.j4.a1668.m11.s013">Je pris la liberté de lui dire que, voyant tout ce qui s'était passé depuis si longtemps, et tout ce qu'elles avaient souffert, et aussi la persuasion où elles sont qu'elles offenseraient Dieu si elles signaient, croyant avoir suffisamment satisfait à tout ce que l'on peut demander à des religieuses, je pensais être obligé de dire à Sa Grandeur qu'elles ne signeraient jamais, et qu'ainsi il devait avoir la bonté de trouver un autre expédient pour terminer cette affaire.</s>
+<s xml:id="m.j4.a1668.m11.s014" corresp="#o.j4.a1668.m11.s014">Il me dit qu'il n'en savait point d'autre…</s>
+<s xml:id="m.j4.a1668.m11.s015" corresp="#o.j4.a1668.m11.s015">Que, si le pape était content que l'on n'exigeât plus la signature, il fallait qu'il lui envoyât un bref dans lequel il lui témoignerait, etc.… qu'à moins de cela il ne changerait point.</s>
+<s xml:id="m.j4.a1668.m11.s016" corresp="#o.j4.a1668.m11.s016">Il ajouta à cela qu'avant peu de temps, tout ce que l'on avait fait ne subsisterait plus, et que les choses recommenceraient tout de nouveau… »</s></p>
+<p><s xml:id="m.j4.a1668.m11.s017" corresp="#o.j4.a1668.m11.s017">Le jeudi quinze, Monsieur de Meaux me dit… qu'il serait bon de pourvoir aux moyens d'empêcher la sœur Dorothée de recevoir à la profession les novices qui avaient fait leur temps de noviciat.</s>
+<s xml:id="m.j4.a1668.m11.s018" corresp="#o.j4.a1668.m11.s018">L'on pensa à divers expédients, et l'on se réduisit à un, qui était d'écrire au roi pour obtenir de Sa Majesté que cette fille ne pût s'établir dans un endroit qui ne lui appartenait pas, n'ayant obtenu le brevet que par une surprise manifeste.</s>
+<s xml:id="m.j4.a1668.m11.s019" corresp="#o.j4.a1668.m11.s019">On crut qu'il était à propos que ce fût la mère Agnès qui écrivît cette lettre…</s></p>
+<p><s xml:id="m.j4.a1668.m11.s020" corresp="#o.j4.a1668.m11.s020">Voici la copie de la lettre au roi.</s></p>
+<head><s xml:id="m.j4.a1668.m11.s021" corresp="#o.j4.a1668.m11.s021">Sire,</s></head>
+<p type="piece"><s xml:id="m.j4.a1668.m11.s022" corresp="#o.j4.a1668.m11.s022">Le profond respect que nous devons aux ordres de Dieu et à ceux de Votre Majesté nous a réduites depuis sept ans à souffrir dans le silence l'accablement de toutes sortes d'afflictions, qui nous ont rendues un spectacle de douleur à toute la France, et, si je l'ose dire, à toute l'Église, sans avoir osé implorer, dans une extrémité si grande, la clémence de Votre Majesté, quoique ce soit une qualité commune à tous les grands princes, qui sont comme vous, Sire, l'image de la bonté aussi bien que de la puissance de Dieu, que d'être l'asile de leurs sujets quand leur innocence a besoin de leur royale protection.</s>
+<s xml:id="m.j4.a1668.m11.s023" corresp="#o.j4.a1668.m11.s023">Quoique nous fussions persuadées que la justice de Votre Majesté ne nous refuserait pas cette grâce si elle était informée de notre innocence, nous n'avons osé nous la promettre pendant que les contestations qui troublaient la paix de l'Église obscurcissaient si fort le fond de cette grande affaire qu'il était facile à des personnes mal affectionnées de prévenir contre nous l'esprit de Votre Majesté.</s>
+<pb n="56v"/><s xml:id="m.j4.a1668.m11.s024" corresp="#o.j4.a1668.m11.s024">Mais maintenant que la lumière et l'équité de Votre Majesté ont dissipé ce nuage et rendu le calme à l'Église de France, ce serait, Sire, diminuer quelque chose de ce qui est dû à la piété de Votre Majesté que de craindre qu'elle voulût exclure de la participation à la paix une communauté si affligée, que l'on n'a pris sujet d'inquiéter jusqu'ici que parce que l'on prétendait qu'elle était devenue suspecte pour avoir été conduite par les mêmes personnes que Votre Majesté vient d'honorer du témoignage de son approbation et de sa bienveillance.</s>
+<s xml:id="m.j4.a1668.m11.s025" corresp="#o.j4.a1668.m11.s025">C'est pourquoi, ne pouvant plus douter que les raisons qui ont, Sire, persuadé Votre Majesté de leur obéissance à l'Église ne la persuadent aussi de la nôtre, puisque nous en avons il y a longtemps donné les mêmes marques, lorsque Monseigneur l'Archevêque de Paris vint dans le diocèse et qu'il exigea de nous un témoignage de notre soumission à la condamnation que les papes Innocent X et Alexandre VII ont faite, dans leurs constitutions, des erreurs contenues dans les cinq propositions, ce que nous fîmes très sincèrement par la signature que nous lui envoyâmes alors, j'ai cru ne devoir plus appréhender de me jeter aux pieds de Votre Majesté pour lui porter avec un profond respect les larmes et les prières de quatre-vingts filles dont Dieu m'a en quelque sorte rendue la mère, n'y en ayant pas une que je n'aie reçue dans cette maison depuis plus de soixante ans qu'il me fait la grâce de l'y servir.</s>
+<s xml:id="m.j4.a1668.m11.s026" corresp="#o.j4.a1668.m11.s026">Je ne sais pourquoi Dieu m'aurait conservé la vie jusqu'à un si grand âge, et parmi tant d'afflictions et de maladies qui ont pensé me la faire perdre plusieurs fois depuis quatre ans, si ce n'était peut-être pour pouvoir porter devant lui la reconnaissance dont je serai redevable à la piété et à la clémence de Votre Majesté, si elle daigne accorder sa protection à cette communauté qui l'implore dans une occasion où elle ne peut éviter de prendre cette hardiesse, puisque nous ne saurions, Sire, demander qu'à Votre Majesté de révoquer par sa justice ce que l'on a obtenu d'elle par une surprise manifeste, quand on l'a portée à donner le brevet de cette abbaye à une de nos religieuses qui s'était déjà intruse dans la charge d'abbesse triennale par une élection irrégulière, quoiqu'elle n'ait ni les qualités d'esprit ni celles de la vertu qui sont nécessaires pour bien gouverner les âmes.</s>
+<pb n="57r"/><s xml:id="m.j4.a1668.m11.s027" corresp="#o.j4.a1668.m11.s027">Le respect que je dois à Votre Majesté ne me permet pas de lui exposer ici toutes les nullités qui se rencontrent dans les bulles que cette religieuse vient d'obtenir de Rome, en suite desquelles elle a pris possession nonobstant nos oppositions, que nous lui avons fait signifier par un acte signé de nous toutes, qui est tombé entre ses mains.</s>
+<s xml:id="m.j4.a1668.m11.s028" corresp="#o.j4.a1668.m11.s028">Mais ce que j'ose, Sire, représenter à Votre Majesté, c'est que, le droit d'élire notre abbesse, dont nous jouissons depuis près de quarante ans, étant une grâce dont nous sommes redevables à la piété du feu roi votre père, de glorieuse mémoire, qui nous l'avait accordée à la prière de la reine mère, aïeule de Votre Majesté, laquelle nous avait fait l'honneur de se déclarer fondatrice de notre monastère de Paris, nous ne saurions croire que Votre Majesté ait voulu empêcher l'effet de leurs pieuses intentions, mais bien plutôt qu'on lui a mal exposé l'état véritable de cette affaire, puisqu'on ne lui a pas fait entendre que, quand même on aurait voulu nous inquiéter dans notre droit d'élection, on n'aurait pu, Sire, établir une autre abbesse titulaire de mon vivant, puisque, le roi votre père m'ayant honorée de sa nomination à la coadjutorerie de cette abbaye, dont j'avais obtenu les bulles et pris possession dès l'année 1620, je n'ai donné ma démission en faveur du droit d'élection, que feu la mère Marie-Angélique, abbesse, ma sœur, et moi désirions voir établi dans ce monastère comme le plus grand moyen d'y maintenir la réforme, que sous la condition et pour autant de temps que cette succession d'abbesses triennales se conserverait dans cette abbaye, me réservant le pouvoir d'y rentrer s'il s'y faisait quelque changement.</s>
+<s xml:id="m.j4.a1668.m11.s029" corresp="#o.j4.a1668.m11.s029">Ce n'est pas cela néanmoins, Sire, que je désire obtenir de l'équité de Votre Majesté.</s>
+<s xml:id="m.j4.a1668.m11.s030" corresp="#o.j4.a1668.m11.s030">Je sais trop par expérience le poids de cette charge, qui oblige à rendre compte à Dieu des âmes dont on a eu la conduite, pour ne la pas appréhender à un âge où je suis si proche d'aller bientôt lui rendre compte de la mienne.</s>
+<pb n="57v"/><s xml:id="m.j4.a1668.m11.s031" corresp="#o.j4.a1668.m11.s031">Mais comme l'autorité souveraine que Dieu a mise entre les mains de Votre Majesté l'oblige à procurer le bien de tous ses sujets, et surtout des personnes faibles et humbles dont lui-même se déclare le père et le protecteur, c'est pour celles qui dans ce nombre peuvent passer pour les plus affligées que je vous demande, Sire, un regard favorable, puisqu'il suffira pour essuyer leurs larmes et pour faire cesser tous les autres maux, dont la représentation toucherait certainement de pitié la bonté de Votre Majesté si j'osais entreprendre de lui faire le tableau de l'état où se trouve réduite depuis quatre ans une communauté religieuse qu'on a dépouillée de tous les secours temporels et spirituels qui peuvent la faire subsister, et exposée dans un si grand abandonnement à des extrémités dont la seule protection de Dieu l'a préservée jusqu'à cette heure.</s>
+<s xml:id="m.j4.a1668.m11.s032" corresp="#o.j4.a1668.m11.s032">Votre Majesté, Sire, qui a autant de lumière que de justice pour pacifier les choses les plus difficiles, n'aura pas de peine à mettre la dernière main à ce grand ouvrage de la paix de l'Église, qui lui a acquis tant de gloire, et elle prendra sans doute plaisir à éteindre jusqu'à la dernière étincelle le feu de ces contestations qui l'avaient troublée, en rétablissant les ruines qu'il a faites dans cette maison, afin que les personnes qui la composent, et qui n'ont point d'autre emploi que de prier Dieu et de le louer, soient continuellement occupées à lui offrir leurs vœux pour la prospérité de Votre Majesté avec toute l'ardeur que leur inspirera la reconnaissance d'un si grand bienfait.</s>
+<s xml:id="m.j4.a1668.m11.s033" corresp="#o.j4.a1668.m11.s033">Encore que je sois, Sire, la moindre de toutes, je me trouverai la plus redevable si Votre Majesté daigne avoir quelque compassion pour la douleur d'une mère qui ressent l'affliction et le péril de tant de filles.</s>
+<s xml:id="m.j4.a1668.m11.s034" corresp="#o.j4.a1668.m11.s034">Cette douleur est si vive qu'elle peut en partie excuser la hardiesse que j'ai osé prendre d'importuner Votre Majesté par ce long récit de nos peines, et je me promets de sa bonté qu'elle voudra bien me pardonner, comme Dieu pardonne tous les jours aux plus misérables quand ils ont recours à sa miséricorde au fort de leurs afflictions et de leurs craintes.</s>
+<s xml:id="m.j4.a1668.m11.s035" corresp="#o.j4.a1668.m11.s035">Je le supplie, Sire, qu'il comble de ses plus saintes bénédictions votre personne sacrée, pour sa propre gloire, pour le salut de Votre Majesté et pour le bonheur de ses peuples.</s>
+<s xml:id="m.j4.a1668.m11.s036" corresp="#o.j4.a1668.m11.s036">Ce sont les vœux les plus ardents et les souhaits continuels de celle qui est, avec un très profond respect, Sire, de Votre Majesté la très humble, etc.</s></p>
+<p><s xml:id="m.j4.a1668.m11.s037" corresp="#o.j4.a1668.m11.s037">De Port-Royal des Champs, ce 17 novembre 1668.</s></p>
+<p><pb n="58r"/><s xml:id="m.j4.a1668.m11.s038" corresp="#o.j4.a1668.m11.s038">La lettre de la mère Agnès fut présentée par Monsieur de Lionne, qui, s'étant trouvé seul au Conseil, avait entretenu le roi deux heures durant et avait pris cette occasion de lui dire que Monsieur de Meaux lui avait mis entre les mains une lettre de la mère Agnès pour Sa Majesté.</s>
+<s xml:id="m.j4.a1668.m11.s039" corresp="#o.j4.a1668.m11.s039">Le roi l'avait prise et lue lui-même, mais il n'avait point fait d'autre réponse que de témoigner qu'il la trouvait belle et bien faite.</s></p>
+<p><s xml:id="m.j4.a1668.m11.s040" corresp="#o.j4.a1668.m11.s040">Le samedi vingt-quatre, on mit entre les mains de Monsieur Hilaire une lettre de la mère Agnès pour Monsieur l'Archevêque, à qui l'on avait donné avis qu'elle écrivît au sujet de la paix de l'Église, qu'il témoignait devoir être suivie de la nôtre [lecture incertaine].</s>
+<s xml:id="m.j4.a1668.m11.s041" corresp="#o.j4.a1668.m11.s041">En voici la copie.</s></p>
+<p type="piece"><s xml:id="m.j4.a1668.m11.s042" corresp="#o.j4.a1668.m11.s042">Monseigneur,</s></p>
+<p><s xml:id="m.j4.a1668.m11.s043" corresp="#o.j4.a1668.m11.s043">Je n'avais que trop de sujet, et par mon âge et par l'état où nous sommes, de croire qu'il ne se rencontrerait peut-être jamais plus d'occasion où je pusse importuner Votre Grandeur par mes lettres.</s>
+<s xml:id="m.j4.a1668.m11.s044" corresp="#o.j4.a1668.m11.s044">Je me suis même vue plusieurs fois toute proche de n'avoir affaire qu'à Dieu seul et à son jugement suprême, où les pauvres et les affligés ont un droit particulier d'espérer qu'ils obtiendront miséricorde.</s>
+<pb n="58v"/><s xml:id="m.j4.a1668.m11.s045" corresp="#o.j4.a1668.m11.s045">Mais quand on nous compterait en effet au rang des morts, je pense, Monseigneur, qu'après que Dieu a parlé aussi favorablement qu'il vient de le faire en rendant la paix à l'Église, on peut dire que ceux-là mêmes qui sont dans les tombeaux doivent revivre en entendant cette voix et doivent parler pour lui témoigner leur reconnaissance ; après quoi il est bien juste que je vous rende aussi, Monseigneur, de très humbles actions de grâces de ce que vous daignez vous appliquer, comme on nous en assure, à chercher les moyens de nous faire avoir part à ce bonheur universel, à quoi vous n'aurez jamais de peine, Monseigneur, quand vous voudrez bien n'écouter que les sentiments de votre bonté et de votre équité naturelle, et que vous ne donnerez plus créance aux personnes mal intentionnées qui s'efforcent de vous rendre notre sincérité suspecte, et qui vous auraient très justement irrité contre nous si elles avaient pu prouver la moindre des calomnies qu'elles ont encore osé avancer depuis peu dans des écrits publics, où elles nous font passer pour des personnes qui font une Église nouvelle et qui ne reconnaissent plus la véritable Église, mais qui se sont séparées de ses pasteurs et de sa foi.</s>
+<s xml:id="m.j4.a1668.m11.s046" corresp="#o.j4.a1668.m11.s046">J'avoue, Monseigneur, que nous avons besoin de quelque modération pour pardonner de tels excès à un prêtre et à un docteur qui s'attribue d'avoir toujours agi par vos ordres en ce qu'il a fait contre cette communauté.</s>
+<s xml:id="m.j4.a1668.m11.s047" corresp="#o.j4.a1668.m11.s047">Mais nous ne trouvons nullement étrange que, sur de telles suppositions, vous ayez pu nous traiter comme des criminelles, puisqu'en effet nul crime n'égalerait le nôtre si nous étions, comme le dit Monsieur Chamillart, des maîtresses d'erreur qui dogmatisent comme les hérésiarques et qui répandent dans les âmes le poison de l'hérésie, au lieu de les nourrir du lait de la piété.</s>
+<s xml:id="m.j4.a1668.m11.s048" corresp="#o.j4.a1668.m11.s048">Je veux espérer, Monseigneur, trouver encore assez de créance dans votre esprit pour oser me promettre que vous me ferez la justice de recevoir le témoignage que je vous rends en la présence de Dieu, comme de l'unique témoin de mon cœur et de la sincérité avec laquelle je vous parle.</s>
+<s xml:id="m.j4.a1668.m11.s049" corresp="#o.j4.a1668.m11.s049">Il y a plus de soixante ans que je le sers dans cette maison ; j'y ai vu établir la réforme et l'étroite observance par le zèle et la piété de feu la mère Marie-Angélique, ma sœur, qui en était abbesse.</s>
+<s xml:id="m.j4.a1668.m11.s050" corresp="#o.j4.a1668.m11.s050">Elle a toujours eu soin depuis de procurer à sa communauté la conduite des directeurs qui avaient la réputation d'être les plus saints et les plus éclairés.</s>
+<s xml:id="m.j4.a1668.m11.s051" corresp="#o.j4.a1668.m11.s051">Saint François de Sales a été de ce nombre, lui qui lui a donné jusqu'à sa mort ses avis par ses lettres, et j'ai eu part moi aussi à cette grâce.</s>
+<s xml:id="m.j4.a1668.m11.s052" corresp="#o.j4.a1668.m11.s052">Le père Suffren avait une affection particulière pour cette communauté et nous rendait beaucoup d'assistances spirituelles, ainsi qu'ont fait plusieurs autres personnes de grand mérite et irréprochables qu'il est superflu de nommer.</s>
+<s xml:id="m.j4.a1668.m11.s053" corresp="#o.j4.a1668.m11.s053">Après avoir été instruites de cette sorte pendant tant d'années, il serait impossible qu'il se fût fait dans l'esprit et dans la conduite de ce monastère un changement assez grand pour en renverser les fondements mêmes de la religion et de la foi sans qu'aucune de nous s'en fût aperçue.</s>
+<s xml:id="m.j4.a1668.m11.s054" corresp="#o.j4.a1668.m11.s054">Or je déclare à Votre Grandeur, et nous sommes toutes prêtes à le témoigner à toute l'Église, que l'on ne nous a jamais enseigné d'autre doctrine et que nous n'avons jamais eu d'autre créance que celle que l'Église enseigne à tous ses enfants, qui est la même aujourd'hui qu'elle était il y a soixante ans, et qui ne changera jamais, parce que la vérité est immuable.</s>
+<pb n="59r"/><s xml:id="m.j4.a1668.m11.s055" corresp="#o.j4.a1668.m11.s055">J'ai dû, Monseigneur, vous faire cette protestation tout de nouveau dans le temps que Votre Grandeur daigne s'appliquer au jugement qu'elle doit porter de nous, afin que des soupçons si désavantageux n'obscurcissent pas la lumière par laquelle elle se conduira dans cette rencontre, mais que sa sagesse et sa justice lui fassent discerner combien il a été facile à la calomnie de lui faire passer une peine de conscience pour une opiniâtreté criminelle, en posant ce fondement si faux que nous avons de mauvais sentiments contre la foi, et que nous n'avons pas été sincères quand nous avons souscrit entre vos mains, Monseigneur, à la condamnation des erreurs que les papes ont condamnées.</s>
+<s xml:id="m.j4.a1668.m11.s056" corresp="#o.j4.a1668.m11.s056">C'est là un point, Monseigneur, où nul témoignage n'est recevable que celui que chacun rend de soi-même [lecture incertaine].</s>
+<s xml:id="m.j4.a1668.m11.s057" corresp="#o.j4.a1668.m11.s057">Dieu demande la créance du cœur pour nous rendre justes, et l'Église exige la confession de la bouche pour nous donner part au salut, qui ne se rencontre que dans son sein.</s>
+<s xml:id="m.j4.a1668.m11.s058" corresp="#o.j4.a1668.m11.s058">Recevez donc, s'il vous plaît, Monseigneur, celle que je vous ai faite ici comme à Dieu au nom de nous toutes, et ne différez plus de nous accorder votre bénédiction, avec toutes les grâces qui en seront une suite, dont l'une des plus grandes sera de pouvoir persuader à l'avenir Votre Grandeur, par toutes sortes d'expériences, avec quelle soumission et quel profond respect nous sommes toutes, et moi particulièrement, Monseigneur, [vos très humbles servantes].</s></p>
+<p><s xml:id="m.j4.a1668.m11.s059" corresp="#o.j4.a1668.m11.s059">Ce 24 novembre 1668.</s></p>
+<p><s xml:id="m.j4.a1668.m11.s060" corresp="#o.j4.a1668.m11.s060">Le vingt-cinq, Monsieur Hilaire alla à Paris, chargé de cette lettre, que nos amis ne lui conseillèrent pas de rendre à Monsieur l'Archevêque avant d'avoir sondé sa disposition.</s>
+<s xml:id="m.j4.a1668.m11.s061" corresp="#o.j4.a1668.m11.s061">Voici l'entretien qu'il eut avec lui, tel que Monsieur Hilaire l'a écrit.</s></p>
+<p><s xml:id="m.j4.a1668.m11.s062" corresp="#o.j4.a1668.m11.s062">« Étant allé chez Monsieur de Paris…</s>
+<s xml:id="m.j4.a1668.m11.s063" corresp="#o.j4.a1668.m11.s063">Il me dit qu'on parlait encore de l'échange du Lys, mais que la sœur Dorothée… l'embarrassait.</s>
+<s xml:id="m.j4.a1668.m11.s064" corresp="#o.j4.a1668.m11.s064">Il ne voyait point d'autre chose à faire que de lui donner… l'abbaye de Port-Royal des Champs, de donner celle de Paris à Madame du Lys, et que les religieuses des Champs allassent à l'abbaye du Lys.</s>
+<s xml:id="m.j4.a1668.m11.s065" corresp="#o.j4.a1668.m11.s065">Je lui dis que cette affaire me paraissait entièrement infaisable, que c'était vouloir faire, de deux communautés qui étaient raisonnablement bien, trois très incommodées qui ne pourraient subsister…</s>
+<s xml:id="m.j4.a1668.m11.s066" corresp="#o.j4.a1668.m11.s066">Monsieur de Paris m'écouta assez là-dessus.</s>
+<s xml:id="m.j4.a1668.m11.s067" corresp="#o.j4.a1668.m11.s067">Mais il me demanda si je croyais que le roi voulût abandonner la sœur Dorothée…</s>
+<pb n="59v"/><s xml:id="m.j4.a1668.m11.s068" corresp="#o.j4.a1668.m11.s068">Je lui dis que, si les affaires s'accommodaient, il n'y avait nulle difficulté que, la mère Agnès étant vivante, le roi ne voudrait pas lui ôter un droit qui lui appartenait depuis si longtemps ; mais que l'on espérait de la bonté du roi et de la sienne que l'on laisserait dans l'abbaye le droit de triennalité…</s>
+<s xml:id="m.j4.a1668.m11.s069" corresp="#o.j4.a1668.m11.s069">Il me répondit que, si les religieuses voulaient signer le formulaire, elles se tireraient, elles et les autres aussi, de bien des embarras…</s>
+<s xml:id="m.j4.a1668.m11.s070" corresp="#o.j4.a1668.m11.s070">Je lui dis qu'il ne fallait plus parler de signature…</s>
+<s xml:id="m.j4.a1668.m11.s071" corresp="#o.j4.a1668.m11.s071">Il repartit qu'après tout ce qui s'était passé, il était impossible de les rétablir dans la maison de Paris si elles n'avaient pas satisfait à ce qu'il leur demandait…</s>
+<s xml:id="m.j4.a1668.m11.s072" corresp="#o.j4.a1668.m11.s072">Je lui dis ensuite, comme une pensée qui me venait à l'esprit, que si les religieuses lui écrivaient une lettre par laquelle elles assureraient Sa Grandeur qu'elles sont bien éloignées d'avoir ni de soutenir les erreurs que Monsieur Chamillart leur attribue dans son livre, et qu'elles fissent une déclaration de leurs sentiments, qui sont entièrement opposés à ce que ce docteur leur attribue, ne s'en satisferait-il pas ?…</s>
+<s xml:id="m.j4.a1668.m11.s073" corresp="#o.j4.a1668.m11.s073">Il me témoigna qu'il n'avait pas approuvé, ni même vu avec satisfaction, que Monsieur Chamillart eût écrit… que ce n'était pas à cause de ce que Monsieur Chamillart ou les autres avaient écrit, mais à cause du refus de la signature, qu'on les traitait de la sorte, et qu'ainsi il fallait chercher un autre expédient…</s></p>
+<p><s xml:id="m.j4.a1668.m11.s074" corresp="#o.j4.a1668.m11.s074">Le lundi vingt-six, je me donnai l'honneur de voir Monsieur de Meaux, qui me dit que Monsieur de Paris avait dit à une dame de qualité que, s'il était contraint d'abandonner la sœur Dorothée, il fallait lui donner cinq cents écus de pension…</s>
+<s xml:id="m.j4.a1668.m11.s075" corresp="#o.j4.a1668.m11.s075">Il me dit aussi qu'on avait eu des nouvelles de Madame du Lys, qui acceptait l'échange de son abbaye avec Port-Royal de Paris, mais à condition qu'on lui donnerait beaucoup de bien.</s>
+<s xml:id="m.j4.a1668.m11.s076" corresp="#o.j4.a1668.m11.s076">Elle demandait premièrement soixante ou quatre-vingt mille livres d'argent comptant pour payer une partie des dettes de son abbaye, et en outre cinq à six mille livres de rente de plus qu'elle n'avait ; avec cela, elle voulait bien se charger de toutes les religieuses qui étaient à Port-Royal de Paris, à la réserve de la sœur Dorothée et de la sœur Flavie, pourvu que l'on donnât à chacune d'elles trois cents livres de pension viagère, afin que, si elle n'était pas contente d'elles, elle pût les placer ailleurs…</s>
+<s xml:id="m.j4.a1668.m11.s077" corresp="#o.j4.a1668.m11.s077">Il me témoigna improuver… beaucoup cette demande et me dit qu'il ne fallait rien conclure ni rien rompre dans l'état où étaient les choses… »</s></p>
+<p><pb n="60r"/><s xml:id="m.j4.a1668.m11.s078" corresp="#o.j4.a1668.m11.s078">Le mardi vingt-sept, Monsieur Hilaire… apporta une copie du brevet du roi pour la nomination de la sœur Dorothée à l'abbaye.</s>
+<s xml:id="m.j4.a1668.m11.s079" corresp="#o.j4.a1668.m11.s079">Voici ce qu'il porte.</s></p>
+<p type="piece"><s xml:id="m.j4.a1668.m11.s080" corresp="#o.j4.a1668.m11.s080">Aujourd'hui, 18 mai 1668, le roi étant à Saint-Germain-en-Laye, ayant révoqué la faculté d'élire à l'abbaye de Notre-Dame de Port-Royal, de l'ordre de Cîteaux, transférée au faubourg Saint-Jacques de la ville de Paris, et voulant user de son droit de nomination à celle-ci suivant et conformément à ses lettres patentes en forme de déclaration du présent mois de mai, et étant d'ailleurs bien informé des bonnes vie, mœurs, piété, sage conduite et parfaite soumission aux ordres de l'Église de sœur Marie de Sainte-Dorothée Perdreau, religieuse professe dudit monastère, abbesse élue de celui-ci, par les diverses preuves qu'elle en a données en diverses occasions, Sa Majesté, désirant pour ces considérations la gratifier et la traiter favorablement, lui fait don de ladite abbaye de Notre-Dame de Port-Royal, ordre de Cîteaux, transférée au faubourg Saint-Jacques de ladite ville de Paris, laquelle est à présent vacante, tant par les démissions qu'en ont volontairement faites, lorsque ladite élection a été introduite, sœur Marie-Angélique Arnauld, abbesse, et sœur Catherine-Agnès Arnauld, coadjutrice de ladite abbaye, et par le décès de ladite abbesse, arrivé depuis ladite démission, que par l'incapacité et l'inhabileté de ladite coadjutrice, causée par sa désobéissance consommée et son refus formel de souscrire le formulaire de foi dans le temps exprimé par les bulles des papes Innocent X et Alexandre VII et par les déclarations que Sa Majesté a données pour leur exécution, comme aussi par la révocation faite par Sa Majesté du droit de ladite élection, et autrement, en quelque sorte et manière que ladite abbaye puisse vaquer.</s>
+<s xml:id="m.j4.a1668.m11.s081" corresp="#o.j4.a1668.m11.s081">Sa Majesté m'a commandé à cet effet d'expédier à ladite sœur Marie de Sainte-Dorothée Perdreau toutes les dépêches nécessaires pour l'obtention des bulles et provisions apostoliques de ladite abbaye.</s>
+<s xml:id="m.j4.a1668.m11.s082" corresp="#o.j4.a1668.m11.s082">Et cependant, pour assurance de sa volonté, [elle m'a commandé d'expédier] le présent brevet, qu'elle a voulu signer de sa main et faire contresigner par moi, son conseiller et secrétaire d'État et de ses commandements et finances.</s>
+<s xml:id="m.j4.a1668.m11.s083" corresp="#o.j4.a1668.m11.s083">Ainsi signé Louis, et plus bas De Lionne.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

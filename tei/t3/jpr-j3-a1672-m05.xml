@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j3.a1672.m05">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. III : mai 1672 (fol. 300r–301r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17776</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b525094090</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j3.a1672.m05">
+<pb n="300r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f607.item"/>
+<head><s xml:id="o.j3.a1672.m05.s001"><lb n="1"/>53.e Acte Du <choice><abbr>4.e</abbr><expan>quatriéme</expan></choice> May 1672.</s></head>
+<p><s xml:id="o.j3.a1672.m05.s002"><lb n="2"/>Nous Abbesse, Prieure et Religieuses
+<lb n="3"/>de l'Abbaïe de Notre Dame de Port Royal du
+<lb n="4"/><choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement etant de present en <choice><abbr>n̄re</abbr><expan>notre</expan></choice> Maison
+<fw type="catch" place="bottom">des</fw><pb n="300v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f608.item"/><lb n="1"/>des Champs et Monastere, aiant apris que la
+<lb n="2"/><choice><abbr>S.r</abbr><expan>Sœur</expan></choice> Dorotée continuant toujours dans son
+<lb n="3"/>dessein d'envahir nôtre Maison de Paris et la
+<lb n="4"/>partie de nôtre bien qu'elle y a fait joindre par le
+<lb n="5"/>credit et l'autorité de nos ennemis qui nous
+<lb n="6"/>opriment depuis tant de tems quoique par
+<lb n="7"/>la plus grande injustice du monde, elle s'est
+<lb n="8"/>pourvue en Cour de Rome, et suposant que
+<lb n="9"/>nous aussi bien qu'elle demandions l'execu<lb n="10" break="no"/>tion de la desunion des deux Maisons des
+<lb n="11"/>Champs et de Paris, et du bien qui y a été
+<lb n="12"/>joint, elle y a obtenu par cette surprise et
+<lb n="13"/>cette fausseté une Bulle qui l'autorise, la<lb n="14" break="no"/>quelle Bulle on dit qu'elle a fait fulminer
+<lb n="15"/>aussi par surprise et sans nôtre participation
+<lb n="16"/>se doutant bien que nous n'y aurions jamais
+<lb n="17"/>consenti.</s>
+<s xml:id="o.j3.a1672.m05.s003">C'est pourquoi suivant le conseil
+<lb n="18"/>qui nous a été donné, nous protestons par
+<lb n="19"/>ces presentes comme nous avons fait plusieurs
+<lb n="20"/>fois ci devant, afin que cette Bulle et la fulmina<lb n="21" break="no"/>tion qui en a été faite, si elle l'a été, ou qui
+<lb n="22"/>en sera faite ci-aprés, ne nous puisse prejudicier
+<lb n="23"/>aux poursuites que nous entendons faire à l'avenir,
+<lb n="24"/>lors que les tems de la preoccupation que l'on
+<lb n="25"/>a contre nous et de l'injustice que l'on rend
+<lb n="26"/>depuis si long tems seront passez.</s>
+<s xml:id="o.j3.a1672.m05.s004">Et pour faire
+<lb n="27"/>autoriser ces presentes par deux Notaires du
+<lb n="28"/>Châtelet, sachant qu'aucun ne voudroit nous
+<fw type="catch" place="bottom">en</fw><pb n="301r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f609.item"/><fw type="folio" place="top-right">301.</fw><lb n="1"/>en donner Acte, nous avons envoyé cette presente
+<lb n="2"/>protestation à une personne qui connoit l'op<lb n="3" break="no"/>pression que l'on nous fait, afin qu'il mette
+<lb n="4"/>au pié une espece de testament, pour en faire
+<lb n="5"/>faire ensuite une reconnoissance pardevant deux
+<lb n="6"/>Notaires du Châtelet de Paris afin d'y avoir
+<lb n="7"/>recours quand besoin sera.</s>
+<s xml:id="o.j3.a1672.m05.s005">En foy de quoi nous
+<lb n="8"/>avons Signé ces presentes en nôtre Monastere
+<lb n="9"/>de Port Royal des Champs étant assemblées
+<lb n="10"/>au son de la Cloche dans nôtre Chapitre Ce <choice><abbr>4.e</abbr><expan>quatriéme</expan></choice>
+<lb n="11"/>May de la presente année mil six cens soixante
+<lb n="12"/>et douze.</s>
+<fw type="catch" place="bottom">Noms</fw></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j3.a1672.m05">
+<pb n="300r"/>
+<head><s xml:id="m.j3.a1672.m05.s001" corresp="#o.j3.a1672.m05.s001">Cinquante-troisième acte, du 4 mai 1672.</s></head>
+<p><pb n="300v"/><s xml:id="m.j3.a1672.m05.s002" corresp="#o.j3.a1672.m05.s002">Nous, abbesse, prieure et religieuses de l'abbaye de Notre-Dame de Port-Royal du Saint-Sacrement, étant présentement en notre maison et monastère des Champs, ayant appris que sœur Dorothée, persistant toujours dans son dessein d'envahir notre maison de Paris et la partie de notre bien qu'elle y a fait joindre par le crédit et l'autorité de nos ennemis, qui nous oppriment depuis si longtemps, quoique par la plus grande injustice du monde, s'est pourvue en cour de Rome, et que, supposant que nous demandions aussi bien qu'elle l'exécution de la désunion des deux maisons des Champs et de Paris et du bien qui y a été joint, elle y a obtenu, par cette surprise et cette fausseté, une bulle qui l'autorise, bulle qu'on dit qu'elle a fait fulminer, aussi par surprise et sans notre participation, se doutant bien que nous n'y aurions jamais consenti.</s>
+<s xml:id="m.j3.a1672.m05.s003" corresp="#o.j3.a1672.m05.s003">C'est pourquoi, suivant le conseil qui nous a été donné, nous protestons par les présentes, comme nous l'avons fait plusieurs fois ci-devant, afin que cette bulle et la fulmination qui en a été faite, si elle l'a été, ou qui en sera faite ci-après, ne puisse porter préjudice aux poursuites que nous entendons faire à l'avenir, lorsque le temps de la prévention que l'on a contre nous et de l'injustice que l'on rend depuis si longtemps sera passé.</s>
+<pb n="301r"/><s xml:id="m.j3.a1672.m05.s004" corresp="#o.j3.a1672.m05.s004">Et, pour faire authentifier les présentes par deux notaires du Châtelet, sachant qu'aucun ne voudrait nous en donner acte, nous avons envoyé cette présente protestation à une personne qui connaît l'oppression que l'on nous fait, afin qu'elle y mette au pied une sorte de testament, pour en faire faire ensuite une reconnaissance par-devant deux notaires du Châtelet de Paris, afin d'y avoir recours quand besoin sera.</s>
+<s xml:id="m.j3.a1672.m05.s005" corresp="#o.j3.a1672.m05.s005">En foi de quoi nous avons signé les présentes en notre monastère de Port-Royal-des-Champs, assemblées au son de la cloche dans notre chapitre, ce 4 mai de la présente année mil six cent soixante-douze.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

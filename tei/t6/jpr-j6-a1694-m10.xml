@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1694.m10">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : octobre 1694 : mort de ma sœur Anne de Sainte-Gertrude ; visite de Madame la Princesse (fol. 358r–359r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1694.m10">
+<pb n="358r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f763.item"/>
+<fw type="folio" place="top-right">358</fw>
+<head><s xml:id="o.j6.a1694.m10.s001"><lb n="1"/>Octobre</s></head>
+<p><s xml:id="o.j6.a1694.m10.s002"><lb n="2"/>Le Samedy jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Denis <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Anne de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Gertrude mourut a 5. heures au matin enuiron,</s>
+<s xml:id="o.j6.a1694.m10.s003">L'on ne scait point combien il y auoit qu'elle étoit malade Car cette pauure fille étant fort particuliere et prenant beaucoup sur elle s'etoit toujours demeurée a sa Cellule jusqu'au Vendredy veille de cette feste <add place="above">que <choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice></add> <del rend="strikethrough"><choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> l'ayant rencontrée qui ne pouuoit se trainer en auertit <choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice></del> qui y alla <del rend="strikethrough">apres la Conference et</del> la trouua enfermée ayant mis sa table deuant sa porte.</s></p>
+<p><s xml:id="o.j6.a1694.m10.s004"><lb n="3"/><note place="margin">l'ayant <choice><abbr>p.t</abbr><expan>point</expan></choice> veue au <choice><abbr>Chap.</abbr><expan>Chapitre</expan></choice> elle l'alla <supplied reason="reliure">tr</supplied>ouuer a sa <choice><abbr>Cell.</abbr><expan>Cellule</expan></choice> et la trouua</note></s></p>
+<p><s xml:id="o.j6.a1694.m10.s005"><lb n="4"/>Elle fit d'abord quelques resistances d'ouurir sa porte et de venir ne pouuant peutetre se leuer,</s>
+<s xml:id="o.j6.a1694.m10.s006">De sorte que l'on fut obligé de pousser la porte a force pour y entrer.</s>
+<s xml:id="o.j6.a1694.m10.s007"><choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice> la trouua couchée et dans la derniere foiblesse comme vne personne preste a mourir.</s>
+<s xml:id="o.j6.a1694.m10.s008">Elle luy fit prendre <add place="above">vn peu de vin et vne heure apres</add> vn bouillon qu'elle prit auec vne grande auidité.</s>
+<s xml:id="o.j6.a1694.m10.s009"><choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice> la voulut persuader d'aller a l'Infirmerie Mais l'ayant refusé Notre Mere luy dit <add place="above">en fit prendre encore</add> qu'elle viendroit deuant Vespres luy rapporter vn bouillon.</s>
+<s xml:id="o.j6.a1694.m10.s010">Et en même temps donna ordre qu'on luy fit vn lit a l'<choice><abbr>Inf.</abbr><expan>Infirmerie</expan></choice></s>
+<s xml:id="o.j6.a1694.m10.s011"><choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice> <del rend="strikethrough">etan</del> se disposant a aller a sa Cellule vn quart deuant Vespres on luy vint dire qu'elle etoit sur les montées proche des lieux communs comme vne personne qui va expirer</s>
+<s xml:id="o.j6.a1694.m10.s012"><choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice> y courut auec la <choice><abbr>M.P.</abbr><expan>Mere Prieure</expan></choice> qui etoit alors auec elle a <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Catherine et nous qui y etions aussi la suiuimes.</s>
+<s xml:id="o.j6.a1694.m10.s013">Nous la trouuasmes en effet comme
+<pb n="358v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f764.item"/><fw type="head" place="top-right">Octobre 1694</fw><lb n="1"/>vne personne a l'agonie, toute froide les mains toutes bleues les yeux &amp; le visage tous changés et fort oppressée.</s>
+<s xml:id="o.j6.a1694.m10.s014">Quelque effort qu'elle fit pour se leuer de dessus le degré ou elle etoit assise ne voulant pas qu'on luy toucha, elle ne put en venir a bout,</s>
+<s xml:id="o.j6.a1694.m10.s015">De sorte qu'il la fallut prendre et la mettre dans vne chaise sans qu'elle put s'aider.</s>
+<s xml:id="o.j6.a1694.m10.s016">On la porta a l'Infirmerie ou elle entroit comme Vespres sonnoient.</s>
+<s xml:id="o.j6.a1694.m10.s017">On la coucha aussitôt et on luy vouloit faire voir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace apres Vespres,</s>
+<s xml:id="o.j6.a1694.m10.s018">Mais ne l'ayant pas voulu ne se croyant pas si mal, on remit au lendemain paroissant vn peu mieux et commencant a s'echauffer, sa fieure n'etoit pas violente,</s>
+<s xml:id="o.j6.a1694.m10.s019">Mais l'oppression continua,</s>
+<s xml:id="o.j6.a1694.m10.s020">Elle sentoit beaucoup de feu au dedans, et neantmoins ses mains n'echauffoient pas.</s>
+<s xml:id="o.j6.a1694.m10.s021">Elle auoit outre cela vn petit deuoyement qui est vne mechante marque aux maladies de cette Année.</s>
+<s xml:id="o.j6.a1694.m10.s022">Elle passa la nuit sans que l'on s'apperceut de rien jusqu'a trois heures que luy ayant voulu donner de la nourriture on trouua son pous tres foible</s>
+<s xml:id="o.j6.a1694.m10.s023">On en auertit <choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice> &amp; l'Infirmiere &amp; en même temps on fit entrer <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace pour la confesser.</s>
+<s xml:id="o.j6.a1694.m10.s024">Elle dit son <foreign xml:lang="la" rend="underline">Confiteor</foreign> et <del rend="strikethrough">puis</del> ne put dire autre chose</s>
+<s xml:id="o.j6.a1694.m10.s025"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace luy donna l'absolution &amp; se retira comme on sonnoit l'<foreign xml:lang="la" rend="underline">Angelus</foreign></s>
+<pb n="359r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f765.item"/><fw type="head" place="top-right">Octobre 1694</fw><fw type="folio" place="top-right">359</fw></p>
+<p><s xml:id="o.j6.a1694.m10.s026"><lb n="1"/>Fort peu apres on s'apperceut qu'elle tournoit a la mort,</s>
+<s xml:id="o.j6.a1694.m10.s027">on appella aussitôt la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> et on alla pour auertir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace &amp; les Ecclesiastiques qui se tenoient prests ne scachant ce que vouloit dire ce que l'on auoit sonné a vne heure indue Car il n'etoit pas Cinq heures.</s>
+<s xml:id="o.j6.a1694.m10.s028">Par vne meprise d'vne clochette que l'on prit pour vne autre tout cela dura pres d'vne petite demie <del rend="strikethrough">heure</del> pendant quoy cette pauure fille mourut, auparauant que l'Extreme Onction fut arriuée a sa chambre</s>
+<s xml:id="o.j6.a1694.m10.s029">Les Ecclesiastiques qui etoient ceux de la Maison scauoir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> L'hermite ne laisserent pas de continuer leur <add place="margin">chemin</add> pour dire les prieres d'apres la mort.</s></p>
+<p><s xml:id="o.j6.a1694.m10.s030"><lb n="2"/>Le Conuoy se fit le même jour apres l'Adoration et l'on chanta en suite Vespres des Morts seules.</s></p>
+<p><s xml:id="o.j6.a1694.m10.s031"><lb n="3"/>Le Dimanche 10.e L'on dit Prime <foreign xml:lang="la" rend="underline">Pretiosa</foreign> en suite vne Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> basse et puis l'Enterrement</s>
+<s xml:id="o.j6.a1694.m10.s032">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace qui fit l'vn et l'autre assisté seulement des deux autres Messieurs</s></p>
+<p><s xml:id="o.j6.a1694.m10.s033"><lb n="4"/>Le Lundy 11.e Apres tierces on chanta Laudes et la Messe.</s>
+<s xml:id="o.j6.a1694.m10.s034">Apres None les trois <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> sans les Repons excepté le <foreign xml:lang="la" rend="underline">Libera</foreign> qui fut chanté</s></p>
+<p><s xml:id="o.j6.a1694.m10.s035"><lb n="5"/>Le Mardy 19.e <choice><abbr>M.e</abbr><expan>Madame</expan></choice> la Princesse arriua ceans apres None</s>
+<s xml:id="o.j6.a1694.m10.s036">On l'auoit attendue la semaine precedente, ayant mandé a <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Bussy qu'elle auoit ce dessein Mais ne l'ayant pu parce qu'elle manda depuis qu'elle auoit pris Medecine et remettoit au Lundy suiuant a venir entendre nos Vespres.</s>
+<s xml:id="o.j6.a1694.m10.s037">Ce <unclear>j.r|jour</unclear> Lundy elle escriuit a <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de <choice><abbr>B.</abbr><expan>Bussy</expan></choice> que <choice><abbr>M.e</abbr><expan>Madame</expan></choice> la <choice><abbr>P.</abbr><expan>Princesse</expan></choice> de <unclear>Conty</unclear> s'étant trouuée mal la nuit et deuant estre saignée peut estre l'apresdinée</s></p>
+<p><s xml:id="o.j6.a1694.m10.s038"><lb n="6"/><note place="margin">cela l'obligeoit de remettre sa visite et que ce seroit dans vn jour ou deux en ayant bien enuie. Des le lendemain elle arriua comme je viens de dire sans qu'on l'attendit sans aucun train qu'vne <choice><abbr>D.lle</abbr><expan>Demoiselle</expan></choice> et de son Ecuyer Mais auec les 2. carosses a 6. cheuaux et vn de relais, Il n'y auoit alors aucun <choice><abbr>Eccl.</abbr><expan>Ecclesiastique</expan></choice> estant tous allés a l'enterrement du Curé de Montigny <supplied reason="reliure">…</supplied></note></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1694.m10">
+<pb n="358r"/>
+<head><s xml:id="m.j6.a1694.m10.s001" corresp="#o.j6.a1694.m10.s001">Octobre.</s></head>
+<p><s xml:id="m.j6.a1694.m10.s002" corresp="#o.j6.a1694.m10.s002">Le samedi, jour de saint Denis, ma sœur Anne de Sainte-Gertrude mourut à cinq heures du matin environ.</s>
+<s xml:id="m.j6.a1694.m10.s003" corresp="#o.j6.a1694.m10.s003">L'on ne sait point depuis combien de temps elle était malade, car cette pauvre fille, étant fort particulière et prenant beaucoup sur elle, était toujours demeurée en sa cellule jusqu'au vendredi, veille de cette fête, que notre mère, qui y alla, la trouva enfermée, ayant mis sa table devant sa porte.</s></p>
+<p><s xml:id="m.j6.a1694.m10.s004" corresp="#o.j6.a1694.m10.s004">[En marge : Ne l'ayant point vue au chapitre, elle l'alla trouver en sa cellule, et la trouva.]</s></p>
+<p><s xml:id="m.j6.a1694.m10.s005" corresp="#o.j6.a1694.m10.s005">Elle fit d'abord quelques résistances pour ouvrir sa porte et pour venir, ne pouvant peut-être se lever.</s>
+<s xml:id="m.j6.a1694.m10.s006" corresp="#o.j6.a1694.m10.s006">De sorte que l'on fut obligé de pousser la porte de force pour y entrer.</s>
+<s xml:id="m.j6.a1694.m10.s007" corresp="#o.j6.a1694.m10.s007">Notre mère la trouva couchée et dans la dernière faiblesse, comme une personne prête à mourir.</s>
+<s xml:id="m.j6.a1694.m10.s008" corresp="#o.j6.a1694.m10.s008">Elle lui fit prendre un peu de vin, et une heure après un bouillon, qu'elle prit avec une grande avidité.</s>
+<s xml:id="m.j6.a1694.m10.s009" corresp="#o.j6.a1694.m10.s009">Notre mère voulut la persuader d'aller à l'infirmerie, mais, comme elle refusa, notre mère lui dit qu'elle viendrait avant vêpres lui rapporter un bouillon [add. interl. : « en fit prendre encore »].</s>
+<s xml:id="m.j6.a1694.m10.s010" corresp="#o.j6.a1694.m10.s010">Et en même temps elle donna ordre qu'on lui fît un lit à l'infirmerie.</s>
+<s xml:id="m.j6.a1694.m10.s011" corresp="#o.j6.a1694.m10.s011">Comme notre mère se disposait à aller à sa cellule un quart d'heure avant vêpres, on lui vint dire qu'elle était sur les montées, près des lieux communs, comme une personne qui va expirer.</s>
+<s xml:id="m.j6.a1694.m10.s012" corresp="#o.j6.a1694.m10.s012">Notre mère y courut avec la mère prieure, qui était alors avec elle à Sainte-Catherine, et nous, qui y étions aussi, la suivîmes.</s>
+<pb n="358v"/><s xml:id="m.j6.a1694.m10.s013" corresp="#o.j6.a1694.m10.s013">Nous la trouvâmes en effet comme une personne à l'agonie, toute froide, les mains toutes bleues, les yeux et le visage tout changés, et fort oppressée.</s>
+<s xml:id="m.j6.a1694.m10.s014" corresp="#o.j6.a1694.m10.s014">Quelque effort qu'elle fît pour se lever de dessus le degré où elle était assise, ne voulant pas qu'on la touchât, elle ne put en venir à bout.</s>
+<s xml:id="m.j6.a1694.m10.s015" corresp="#o.j6.a1694.m10.s015">De sorte qu'il fallut la prendre et la mettre dans une chaise sans qu'elle pût s'aider.</s>
+<s xml:id="m.j6.a1694.m10.s016" corresp="#o.j6.a1694.m10.s016">On la porta à l'infirmerie, où elle entrait comme vêpres sonnaient.</s>
+<s xml:id="m.j6.a1694.m10.s017" corresp="#o.j6.a1694.m10.s017">On la coucha aussitôt, et on voulait lui faire voir M. Eustace après vêpres.</s>
+<s xml:id="m.j6.a1694.m10.s018" corresp="#o.j6.a1694.m10.s018">Mais, comme elle ne le voulut pas, ne se croyant pas si mal, on remit au lendemain, car elle paraissait un peu mieux et commençait à se réchauffer ; sa fièvre n'était pas violente.</s>
+<s xml:id="m.j6.a1694.m10.s019" corresp="#o.j6.a1694.m10.s019">Mais l'oppression continua.</s>
+<s xml:id="m.j6.a1694.m10.s020" corresp="#o.j6.a1694.m10.s020">Elle sentait beaucoup de feu au-dedans, et néanmoins ses mains ne se réchauffaient pas.</s>
+<s xml:id="m.j6.a1694.m10.s021" corresp="#o.j6.a1694.m10.s021">Elle avait outre cela un petit dévoiement, qui est une méchante marque dans les maladies de cette année.</s>
+<s xml:id="m.j6.a1694.m10.s022" corresp="#o.j6.a1694.m10.s022">Elle passa la nuit sans que l'on s'aperçût de rien jusqu'à trois heures, où, lui ayant voulu donner de la nourriture, on trouva son pouls très faible.</s>
+<s xml:id="m.j6.a1694.m10.s023" corresp="#o.j6.a1694.m10.s023">On en avertit notre mère et l'infirmière, et en même temps on fit entrer M. Eustace pour la confesser.</s>
+<s xml:id="m.j6.a1694.m10.s024" corresp="#o.j6.a1694.m10.s024">Elle dit son Confiteor et ne put dire autre chose.</s>
+<s xml:id="m.j6.a1694.m10.s025" corresp="#o.j6.a1694.m10.s025">M. Eustace lui donna l'absolution et se retira comme on sonnait l'Angelus.</s>
+<pb n="359r"/></p>
+<p><s xml:id="m.j6.a1694.m10.s026" corresp="#o.j6.a1694.m10.s026">Fort peu après, on s'aperçut qu'elle tournait à la mort.</s>
+<s xml:id="m.j6.a1694.m10.s027" corresp="#o.j6.a1694.m10.s027">On appela aussitôt la communauté, et on alla avertir M. Eustace et les ecclésiastiques, qui se tenaient prêts, ne sachant ce que voulait dire ce que l'on avait sonné à une heure indue, car il n'était pas cinq heures.</s>
+<s xml:id="m.j6.a1694.m10.s028" corresp="#o.j6.a1694.m10.s028">Par une méprise sur une clochette, que l'on prit pour une autre, tout cela dura près d'une petite demi-heure, pendant quoi cette pauvre fille mourut, avant que l'extrême-onction fût arrivée à sa chambre.</s>
+<s xml:id="m.j6.a1694.m10.s029" corresp="#o.j6.a1694.m10.s029">Les ecclésiastiques, qui étaient ceux de la maison, à savoir M. Eustace, M. Marigner et M. L'Hermite, ne laissèrent pas de continuer leur chemin pour dire les prières d'après la mort.</s></p>
+<p><s xml:id="m.j6.a1694.m10.s030" corresp="#o.j6.a1694.m10.s030">Le convoi se fit le même jour après l'adoration, et l'on chanta ensuite vêpres des morts seules.</s></p>
+<p><s xml:id="m.j6.a1694.m10.s031" corresp="#o.j6.a1694.m10.s031">Le dimanche 10, l'on dit prime, Pretiosa, ensuite une messe de Requiem basse, et puis l'enterrement.</s>
+<s xml:id="m.j6.a1694.m10.s032" corresp="#o.j6.a1694.m10.s032">Ce fut M. Eustace qui fit l'un et l'autre, assisté seulement des deux autres messieurs.</s></p>
+<p><s xml:id="m.j6.a1694.m10.s033" corresp="#o.j6.a1694.m10.s033">Le lundi 11, après tierce, on chanta laudes et la messe.</s>
+<s xml:id="m.j6.a1694.m10.s034" corresp="#o.j6.a1694.m10.s034">Après none, les trois nocturnes sans les répons, excepté le Libera, qui fut chanté.</s></p>
+<p><s xml:id="m.j6.a1694.m10.s035" corresp="#o.j6.a1694.m10.s035">Le mardi 19, Madame la Princesse arriva céans après none.</s>
+<s xml:id="m.j6.a1694.m10.s036" corresp="#o.j6.a1694.m10.s036">On l'avait attendue la semaine précédente, car elle avait mandé à Mme de Bussy qu'elle en avait le dessein ; mais elle ne le put, car elle manda depuis qu'elle avait pris médecine et remettait au lundi suivant pour venir entendre nos vêpres.</s>
+<s xml:id="m.j6.a1694.m10.s037" corresp="#o.j6.a1694.m10.s037">Ce jour-là, lundi, elle écrivit à Mme de Bussy que Mme la princesse de Conti [?] s'étant trouvée mal la nuit et devant être saignée, peut-être l'après-dînée,</s></p>
+<p><s xml:id="m.j6.a1694.m10.s038" corresp="#o.j6.a1694.m10.s038">[En marge : cela l'obligeait de remettre sa visite, et que ce serait dans un jour ou deux, en ayant bien envie. Dès le lendemain, elle arriva, comme je viens de le dire, sans qu'on l'attendît, sans autre train qu'une demoiselle et son écuyer, mais avec les deux carrosses à six chevaux et un de relais. Il n'y avait alors aucun ecclésiastique, tous étant allés à l'enterrement du curé de Montigny […].]</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

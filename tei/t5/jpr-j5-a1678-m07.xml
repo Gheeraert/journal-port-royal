@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1678.m07">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : juillet 1678 (fol. 241r–241r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1678.m07">
+<pb n="241r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f483.item"/>
+<fw type="head" place="top-right">1678. Juillet</fw>
+<fw type="folio" place="top-right">241</fw>
+<head><s xml:id="o.j5.a1678.m07.s001"><lb n="1"/>Juillet.</s></head>
+<p><s xml:id="o.j5.a1678.m07.s002"><lb n="2"/>Le Lundy 18.e Apres Vespres on dit Vigiles entieres des Morts sans chanter pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Meusnier mort le 11.e du Mois lequel nous a laissé 3000 <choice><abbr>tt</abbr><expan>liures</expan></choice>.</s></p>
+<p><s xml:id="o.j5.a1678.m07.s003"><lb n="3"/>Le Mardy 19.e Apres tierces on chanta Laudes &amp; la Messe &amp; le <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi>.</s></p>
+<p><s xml:id="o.j5.a1678.m07.s004"><lb n="4"/>Le Vendredy 22.e Jour de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Madeleine Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marie Geneuieue fit profession.</s>
+<s xml:id="o.j5.a1678.m07.s005">Ce fut encore <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld qui receut ses voeux <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist s'en estant excusé parce qu'il auoit la goutte.</s>
+<s xml:id="o.j5.a1678.m07.s006">Le <choice><abbr>P.</abbr><expan>Pere</expan></choice> Quesnel chanta l'Euangile &amp; le <choice><abbr>P.</abbr><expan>Pere</expan></choice> Salmon l'Epistre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe prescha.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1678.m07">
+<pb n="241r"/>
+<head><s xml:id="m.j5.a1678.m07.s001" corresp="#o.j5.a1678.m07.s001">JUILLET</s></head>
+<p><s xml:id="m.j5.a1678.m07.s002" corresp="#o.j5.a1678.m07.s002">Le lundi 18, après vêpres, on dit les vigiles entières des morts sans chanter pour M. Meusnier, mort le 11 du mois, qui nous a laissé 3 000 livres.</s></p>
+<p><s xml:id="m.j5.a1678.m07.s003" corresp="#o.j5.a1678.m07.s003">Le mardi 19, après tierce, on chanta laudes, la messe et le Libera.</s></p>
+<p><s xml:id="m.j5.a1678.m07.s004" corresp="#o.j5.a1678.m07.s004">Le vendredi 22, jour de sainte Madeleine, ma sœur Marie-Geneviève fit profession.</s>
+<s xml:id="m.j5.a1678.m07.s005" corresp="#o.j5.a1678.m07.s005">Ce fut encore M. Arnauld qui reçut ses vœux, M. de Saint-Benoît s'en étant excusé parce qu'il avait la goutte.</s>
+<s xml:id="m.j5.a1678.m07.s006" corresp="#o.j5.a1678.m07.s006">Le père Quesnel chanta l'évangile et le père Salmon l'épître ; M. de Sainte-Marthe prêcha.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

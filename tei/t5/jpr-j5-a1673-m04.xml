@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1673.m04">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : avril 1673 (fol. 147v–147v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1673.m04">
+<pb n="147v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f296.item"/>
+<fw type="head" place="top-right">1673. avril</fw>
+<head><s xml:id="o.j5.a1673.m04.s001"><lb n="1"/>Avril</s></head>
+<p><s xml:id="o.j5.a1673.m04.s002"><lb n="2"/>Le Samedy Saint 1.er du Mois <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy officia</s>
+<s xml:id="o.j5.a1673.m04.s003"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> B<supplied reason="reliure">orel</supplied> fut Diacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bureau Soudiacre</s></p>
+<p><s xml:id="o.j5.a1673.m04.s004"><lb n="3"/>Le Jour de Pasques 2.e du Mois Ce fut encore <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sa<supplied reason="reliure">cy</supplied> qui officia,</s>
+<s xml:id="o.j5.a1673.m04.s005">M. de Bourgis servit de Diacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> B<supplied reason="reliure">orel</supplied> de Soudiacre</s></p>
+<p><s xml:id="o.j5.a1673.m04.s006"><lb n="4"/>Le Lundy de Pasques 3.e A deux heures &amp; demie la Process<supplied reason="reliure">ion</supplied> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert arriva dans nostre Eglise chantant le <choice><abbr>R.</abbr><expan>Repons</expan></choice> de <supplied reason="reliure">{S.|Saint}</supplied> Laurens en suitte duquel <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé dit le verset &amp; l'or<supplied reason="reliure">aison</supplied></s>
+<s xml:id="o.j5.a1673.m04.s007">puis la Paroisse chanta Vespres &amp; s'en retourna chantan<supplied reason="reliure">t les</supplied> litanies de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Vierge</s></p>
+<p><s xml:id="o.j5.a1673.m04.s008"><lb n="5"/>Le Mardy de Pasques 4.e Celle de Magny vint a huit h<supplied reason="reliure">eures</supplied> et demie</s>
+<s xml:id="o.j5.a1673.m04.s009"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé chanta la grande Messe &amp; presch<supplied reason="reliure">a sur l'</supplied>Evangile.</s>
+<s xml:id="o.j5.a1673.m04.s010">La Procession s'en alla sans chanter <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> B<gap reason="illisible"/> ayant commencé Sexte par megarde</s></p>
+<p><s xml:id="o.j5.a1673.m04.s011"><lb n="6"/>Le Vendredy 7.e Nostre Mere fit venir au Chapitre Ma <supplied reason="reliure">{S.r|Soeur}</supplied> Marie Anne Couturier pour l'avertir qu'elle estoit receue a <supplied reason="reliure">pren</supplied>dre l'habit de Novice.</s>
+<s xml:id="o.j5.a1673.m04.s012">Je ne scay quand elle avoit esté proposée.</s></p>
+<p><s xml:id="o.j5.a1673.m04.s013"><lb n="7"/>Le Mardy 11.e Elle proposa aux Soeurs de le donner auss<supplied reason="reliure">y a</supplied> <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Marie Françoise</s></p>
+<p><s xml:id="o.j5.a1673.m04.s014"><lb n="8"/>Le Samedy 15.e Elle luy dit sa reception au Chapitre</s></p>
+<p><s xml:id="o.j5.a1673.m04.s015"><lb n="9"/>Le Lundy 17.e Apres None on dit Vespres des Morts &amp; <supplied reason="reliure">les</supplied> trois Nocturnes sans chanter pour <choice><abbr>Mad.</abbr><expan>Madame</expan></choice> Saureux qui estoi<supplied reason="reliure">t</supplied> morte le Jeudy Saint 30.e du Mois passé.</s></p>
+<p><s xml:id="o.j5.a1673.m04.s016"><lb n="10"/><note place="margin">Service pour <choice><abbr>M.e</abbr><expan>Madame</expan></choice> Saureux</note>Le Mardy 18.e On chanta apres Tierces Laudes &amp; la Me<supplied reason="reliure">sse</supplied> qui fut ditte par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1673.m04">
+<pb n="147v"/>
+<head><s xml:id="m.j5.a1673.m04.s001" corresp="#o.j5.a1673.m04.s001">Avril</s></head>
+<p><s xml:id="m.j5.a1673.m04.s002" corresp="#o.j5.a1673.m04.s002">Le Samedi saint, 1er du mois, M. de Sacy officia.</s>
+<s xml:id="m.j5.a1673.m04.s003" corresp="#o.j5.a1673.m04.s003">M. Borel fut diacre et M. Bureau sous-diacre.</s></p>
+<p><s xml:id="m.j5.a1673.m04.s004" corresp="#o.j5.a1673.m04.s004">Le jour de Pâques, 2 du mois, ce fut encore M. de Sacy qui officia.</s>
+<s xml:id="m.j5.a1673.m04.s005" corresp="#o.j5.a1673.m04.s005">M. de Bourgis servit de diacre et M. Borel de sous-diacre.</s></p>
+<p><s xml:id="m.j5.a1673.m04.s006" corresp="#o.j5.a1673.m04.s006">Le lundi de Pâques, 3, à deux heures et demie, la procession de Saint-Lambert arriva dans notre église en chantant le répons de saint Laurent, après quoi M. le curé dit le verset et l'oraison.</s>
+<s xml:id="m.j5.a1673.m04.s007" corresp="#o.j5.a1673.m04.s007">Puis la paroisse chanta Vêpres et s'en retourna en chantant les litanies de la Sainte Vierge.</s></p>
+<p><s xml:id="m.j5.a1673.m04.s008" corresp="#o.j5.a1673.m04.s008">Le mardi de Pâques, 4, celle de Magny vint à huit heures et demie.</s>
+<s xml:id="m.j5.a1673.m04.s009" corresp="#o.j5.a1673.m04.s009">M. le curé chanta la grand-messe et prêcha sur l'Évangile.</s>
+<s xml:id="m.j5.a1673.m04.s010" corresp="#o.j5.a1673.m04.s010">La procession s'en alla sans chanter, M. B[…] ayant commencé Sexte par mégarde.</s></p>
+<p><s xml:id="m.j5.a1673.m04.s011" corresp="#o.j5.a1673.m04.s011">Le vendredi 7, notre Mère fit venir au chapitre ma sœur Marie-Anne Couturier pour l'avertir qu'elle était reçue à prendre l'habit de novice.</s>
+<s xml:id="m.j5.a1673.m04.s012" corresp="#o.j5.a1673.m04.s012">Je ne sais quand elle avait été proposée.</s></p>
+<p><s xml:id="m.j5.a1673.m04.s013" corresp="#o.j5.a1673.m04.s013">Le mardi 11, elle proposa aux sœurs de le donner aussi à ma sœur Marie-Françoise.</s></p>
+<p><s xml:id="m.j5.a1673.m04.s014" corresp="#o.j5.a1673.m04.s014">Le samedi 15, elle lui annonça sa réception au chapitre.</s></p>
+<p><s xml:id="m.j5.a1673.m04.s015" corresp="#o.j5.a1673.m04.s015">Le lundi 17, après None, on dit sans chant les Vêpres des morts et les trois nocturnes pour Mme Saureux, morte le Jeudi saint, 30 du mois passé.</s></p>
+<p><s xml:id="m.j5.a1673.m04.s016" corresp="#o.j5.a1673.m04.s016">[Note marginale : Service pour Mme Saureux.] Le mardi 18, après Tierce, on chanta Laudes et la messe, qui fut dite par M. de Sainte-Marthe.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

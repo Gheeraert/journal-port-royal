@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1690.m06p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : juin 1690 : lettre de la Mère Marie de Sainte-Madeleine du Fargis à M. Arnauld, 3 juin 1690 (copie) (fol. 298r–299v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1690.m06p">
+<pb n="298r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f641.item"/>
+<fw type="folio" place="top-right">298</fw>
+<head><s xml:id="o.j6.a1690.m06p.s001"><lb n="1"/>Lettre de la Mere Marie de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Madelene du Fargis a <choice><abbr>M. A.</abbr><expan>Monsieur Arnauld</expan></choice></s></head>
+<head><s xml:id="o.j6.a1690.m06p.s002"><lb n="2"/>3. Juin 1690.</s></head>
+<p type="piece"><s xml:id="o.j6.a1690.m06p.s003"><lb n="3"/>L'occasion qui se presente m'est trop fauorable pour la laisser passer sans me procurer au moins le secours de vos prieres.</s>
+<s xml:id="o.j6.a1690.m06p.s004">Vous scauez que nous auons icy vne bonne fille qui a bien l'honneur de vous connoistre et qui a receu de la charité de vôtre part,</s>
+<s xml:id="o.j6.a1690.m06p.s005">J'ay cru que je ne deuois pas demeurer dans le silence et sans m'adresser a vôtre charité dans le temps que j'en ay le plus de besoin pour me disposer a finir ma course qui selon toutes les apparences ne durera pas encore longtemps.</s>
+<s xml:id="o.j6.a1690.m06p.s006">Je ne doute point que vous n'ayez sceu l'état ou j'ay esté tout l'hiuer retombant d'vn mal dans vn autre sans que les remedes m'ayent pû soulager.</s>
+<s xml:id="o.j6.a1690.m06p.s007">Cela fit croire aux Medecins que je n'auois plus gueres a viure et ainsy ils me conseillerent de receuoir les derniers <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice>.</s>
+<s xml:id="o.j6.a1690.m06p.s008">Ce que je fis comme ils le souhaittoient.</s>
+<s xml:id="o.j6.a1690.m06p.s009">Cependant Dieu m'a laissé encore viure perdant peu a peu tout ce qui rend la vie agreable.</s>
+<s xml:id="o.j6.a1690.m06p.s010">J'adore de tout mon coeur cet ordre de la prouidence, et je reconnois
+<pb n="298v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f642.item"/><lb n="1"/>la dedans vn effet de la misericorde de Dieu qui me donne par la le moyen de satisfaire a tant de fautes dont la veue seule <add place="above">seroit</add> capable de m'accabler s'il ne me faisoit la grace de mettre toute ma confiance aux merites infinis de <choice><abbr>J.C.</abbr><expan>Jesus Christ</expan></choice>.</s>
+<s xml:id="o.j6.a1690.m06p.s011">Je vous diray que j'ay esté surprise de me trouuer si tranquile dans les approches de ce grand et terrible moment, Mais j'ay attribué cet effet a la grande misericorde de Dieu qui n'a pas voulu que je me trouuasse abbatue dans la veue de tant de miseres afin que j'eusse plus de moyen de les reconnoistre, et qui me donne du temps pour en obtenir misericorde.</s>
+<s xml:id="o.j6.a1690.m06p.s012">Demandez luy s'il vous plaist qu'il me fasse cette grace et que je puisse luy offrir le sacrifice de ma vie auec l'amour et la confiance que je dois.</s>
+<s xml:id="o.j6.a1690.m06p.s013">J'ay commencé depuis vn Mois a perdre la veue et elle s'obscurcit de jour en jour.</s>
+<s xml:id="o.j6.a1690.m06p.s014">Je veux esperer que cette priuation me sera vtile et que Dieu m'oste la veue corporelle pour me disposer par cette petite peine a voir quelque jour <foreign xml:lang="la" rend="underline">manifestissimam beati oculis veritatem</foreign>.</s>
+<s xml:id="o.j6.a1690.m06p.s015">Vous auez sceu ce qui s'est passé a nôtre Election
+<pb n="299r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f643.item"/><fw type="folio" place="top-right">299</fw><lb n="1"/>qui a esté fort edifiant par la douceur l'obeissance et la docilité auec laquelle toutes nos Soeurs se sont portées a faire ce qu'on leur a conseillé.</s>
+<s xml:id="o.j6.a1690.m06p.s016">J'espere que cette bonne disposition attirera la misericorde de Dieu pour la suitte, et que vôtre charité n'abandonnera pas des ames que vous voyez qui cherchent Dieu sincerement.</s>
+<s xml:id="o.j6.a1690.m06p.s017">Je pense n'auoir pas besoin de vous asseurer icy de la <choice><abbr>t.h.</abbr><expan>tres humble</expan></choice> reconnoissance que je conserueray s'il plaist a Dieu jusques dans l'eternité de toutes les charitez dont je vous suis redeuable et a vôtre <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> famille.</s>
+<s xml:id="o.j6.a1690.m06p.s018">Je suis entierement Mon <choice><abbr>R. P.</abbr><expan>Reuerend Pere</expan></choice> <choice><abbr>V.re</abbr><expan>Vostre</expan></choice></s></p>
+<p type="piece"><s xml:id="o.j6.a1690.m06p.s019"><lb n="2"/>Je ne vous suplie point de continuer vôtre charité pour la Communauté n'ignorant pas que vous ne negligerez rien pour le seruice des ames que <choice><abbr>J.C.</abbr><expan>Jesus Christ</expan></choice> vous a données.</s>
+<s xml:id="o.j6.a1690.m06p.s020">J'ay vne Niece qui a bien besoin de vos prieres.</s>
+<s xml:id="o.j6.a1690.m06p.s021">Son fils se fait grand elle luy prepare vne Maison magnifique et j'ay peur qu'elle ne se priue par la et luy aussi de la demeure eternelle.</s>
+<pb n="299v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f644.item"/></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1690.m06p">
+<pb n="298r"/>
+<head><s xml:id="m.j6.a1690.m06p.s001" corresp="#o.j6.a1690.m06p.s001">Lettre de la mère Marie de Sainte-Madeleine du Fargis à M. Arnauld.</s></head>
+<head><s xml:id="m.j6.a1690.m06p.s002" corresp="#o.j6.a1690.m06p.s002">3 juin 1690.</s></head>
+<p type="piece"><s xml:id="m.j6.a1690.m06p.s003" corresp="#o.j6.a1690.m06p.s003">L'occasion qui se présente m'est trop favorable pour la laisser passer sans me procurer au moins le secours de vos prières.</s>
+<s xml:id="m.j6.a1690.m06p.s004" corresp="#o.j6.a1690.m06p.s004">Vous savez que nous avons ici une bonne fille qui a bien l'honneur de vous connaître et qui a reçu des marques de votre charité.</s>
+<s xml:id="m.j6.a1690.m06p.s005" corresp="#o.j6.a1690.m06p.s005">J'ai cru que je ne devais pas demeurer dans le silence, sans m'adresser à votre charité, au moment où j'en ai le plus besoin pour me disposer à finir ma course, qui selon toutes les apparences ne durera plus longtemps.</s>
+<s xml:id="m.j6.a1690.m06p.s006" corresp="#o.j6.a1690.m06p.s006">Je ne doute point que vous n'ayez su l'état où j'ai été tout l'hiver, retombant d'un mal dans un autre sans que les remèdes aient pu me soulager.</s>
+<s xml:id="m.j6.a1690.m06p.s007" corresp="#o.j6.a1690.m06p.s007">Cela fit croire aux médecins que je n'avais plus guère à vivre, et ainsi ils me conseillèrent de recevoir les derniers sacrements.</s>
+<s xml:id="m.j6.a1690.m06p.s008" corresp="#o.j6.a1690.m06p.s008">Ce que je fis, comme ils le souhaitaient.</s>
+<s xml:id="m.j6.a1690.m06p.s009" corresp="#o.j6.a1690.m06p.s009">Cependant Dieu m'a laissée encore vivre, en perdant peu à peu tout ce qui rend la vie agréable.</s>
+<pb n="298v"/><s xml:id="m.j6.a1690.m06p.s010" corresp="#o.j6.a1690.m06p.s010">J'adore de tout mon cœur cet ordre de la Providence, et je reconnais là-dedans un effet de la miséricorde de Dieu, qui me donne par là le moyen de satisfaire pour tant de fautes dont la vue seule serait capable de m'accabler, s'il ne me faisait la grâce de mettre toute ma confiance dans les mérites infinis de Jésus-Christ.</s>
+<s xml:id="m.j6.a1690.m06p.s011" corresp="#o.j6.a1690.m06p.s011">Je vous dirai que j'ai été surprise de me trouver si tranquille aux approches de ce grand et terrible moment, mais j'ai attribué cet effet à la grande miséricorde de Dieu, qui n'a pas voulu que je me trouvasse abattue à la vue de tant de misères, afin que j'eusse plus de moyens de les reconnaître, et qui me donne du temps pour en obtenir miséricorde.</s>
+<s xml:id="m.j6.a1690.m06p.s012" corresp="#o.j6.a1690.m06p.s012">Demandez-lui, s'il vous plaît, qu'il me fasse cette grâce, et que je puisse lui offrir le sacrifice de ma vie avec l'amour et la confiance que je dois.</s>
+<s xml:id="m.j6.a1690.m06p.s013" corresp="#o.j6.a1690.m06p.s013">J'ai commencé depuis un mois à perdre la vue, et elle s'obscurcit de jour en jour.</s>
+<s xml:id="m.j6.a1690.m06p.s014" corresp="#o.j6.a1690.m06p.s014">Je veux espérer que cette privation me sera utile, et que Dieu m'ôte la vue corporelle pour me disposer par cette petite peine à voir un jour manifestissimam beati oculis veritatem [la vérité toute manifeste, des yeux de la béatitude].</s>
+<pb n="299r"/><s xml:id="m.j6.a1690.m06p.s015" corresp="#o.j6.a1690.m06p.s015">Vous avez su ce qui s'est passé à notre élection, qui a été fort édifiante par la douceur, l'obéissance et la docilité avec lesquelles toutes nos sœurs se sont portées à faire ce qu'on leur a conseillé.</s>
+<s xml:id="m.j6.a1690.m06p.s016" corresp="#o.j6.a1690.m06p.s016">J'espère que cette bonne disposition attirera la miséricorde de Dieu pour la suite, et que votre charité n'abandonnera pas des âmes qui, vous le voyez, cherchent Dieu sincèrement.</s>
+<s xml:id="m.j6.a1690.m06p.s017" corresp="#o.j6.a1690.m06p.s017">Je pense n'avoir pas besoin de vous assurer ici de la très humble reconnaissance que je conserverai, s'il plaît à Dieu, jusque dans l'éternité, de toutes les charités dont je vous suis redevable, à vous et à votre sainte famille.</s>
+<s xml:id="m.j6.a1690.m06p.s018" corresp="#o.j6.a1690.m06p.s018">Je suis entièrement, mon révérend père, votre…</s></p>
+<p type="piece"><s xml:id="m.j6.a1690.m06p.s019" corresp="#o.j6.a1690.m06p.s019">Je ne vous supplie point de continuer votre charité pour la communauté, n'ignorant pas que vous ne négligerez rien pour le service des âmes que Jésus-Christ vous a données.</s>
+<s xml:id="m.j6.a1690.m06p.s020" corresp="#o.j6.a1690.m06p.s020">J'ai une nièce qui a bien besoin de vos prières.</s>
+<s xml:id="m.j6.a1690.m06p.s021" corresp="#o.j6.a1690.m06p.s021">Son fils devient grand ; elle lui prépare une maison magnifique, et j'ai peur qu'elle ne se prive par là, et lui aussi, de la demeure éternelle.</s>
+<pb n="299v"/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

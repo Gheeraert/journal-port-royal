@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1686.m03">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mars 1686 : maladie et mort de la sœur Catherine-Suzanne ; vol commis dans la maison ; mort du fils du berger (fol. 245r–246v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1686.m03">
+<pb n="245r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f533.item"/>
+<head><s xml:id="o.j6.a1686.m03.s001"><lb n="1"/>Mars</s></head>
+<p><s xml:id="o.j6.a1686.m03.s002"><lb n="2"/>Le Vendredy 15. Apres Complies <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace donna l'extreme Onction a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> <choice><abbr>Cath.</abbr><expan>Catherine</expan></choice> Susanne qui étoit tombée malade la veille a 4. heures
+<pb n="245v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f534.item"/><lb n="1"/><fw type="head" place="top-right">1686. <del rend="strikethrough">Feurier</del> Mars</fw>
+<lb n="2"/>du matin qu'il luy auoit pris vn grand frisson qui luy dura jusqu'a Midy accompagné de grandes douleurs par tout le corps &amp; d'vn extraordinaire mal de teste qui dés cette heure parut s'engager</s>
+<s xml:id="o.j6.a1686.m03.s003">ayant peine a s'exprimer ce qui dura tout le jour &amp; la nuit suiuante jusques sur les sept heures qu'elle parut vn peu a elle <del rend="strikethrough">&amp; par</del> pendant <choice><abbr>quelq.</abbr><expan>quelque</expan></choice> temps qu'elle parla raisonnablement sur ce qu'on luy disoit.</s>
+<s xml:id="o.j6.a1686.m03.s004">Mais vn second frisson luy ayant repris sur les dix heures sa teste s'engagea encore plus qu'auparauant</s>
+<s xml:id="o.j6.a1686.m03.s005">son poulx étant extraordin<supplied reason="reliure">airement</supplied> mechant &amp; la chaleur ne correspondant pas a tous ces grands accidens <add place="above">ce qui marquoit vne fieure maligne</add> ce fut ce qui porta <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon a ne differer pas l'extreme Onction craignant qu'elle ne passa pas la nuit.</s>
+<s xml:id="o.j6.a1686.m03.s006">Elle la passa neantmoins Mais sans aucune connoissance</s>
+<s xml:id="o.j6.a1686.m03.s007">ce qu'elle disoit s'entendoit d'abord <del rend="strikethrough">d</del>isant auec reueries quelques versets des pseaumes</s>
+<s xml:id="o.j6.a1686.m03.s008">Mais depuis dix ou onze heures elle parloit <add place="above">comme</add> vn langage barbare qui ne s'entendoit point</s>
+<s xml:id="o.j6.a1686.m03.s009">Elle eut a <choice><abbr>plus.rs</abbr><expan>plusieurs</expan></choice> reprises des conuulsions terribles de tout le corps</s>
+<s xml:id="o.j6.a1686.m03.s010">Apres Matines on fit entrer <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon pour v<supplied reason="reliure">oir</supplied> s'il n'y auoit rien a faire n'ayant été saignée qu'vne fois <del rend="strikethrough">parce</del> a quatre heures du matin du second jour de sa maladie</s>
+<s xml:id="o.j6.a1686.m03.s011">depuis quoy on n'en auoit pû trouuer le temps le frisson luy ayant pris a l'heure que l'on auoit destiné a le faire</s>
+<s xml:id="o.j6.a1686.m03.s012"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon <del rend="strikethrough">jugea</del> trouua son poulx encore plus mechant &amp; plus foible que le soir precedent qu'il luy auoit fait donner l'extreme Onction.</s>
+<s xml:id="o.j6.a1686.m03.s013">De sorte qu'il conclut qu'il n'y auoit ri<supplied reason="reliure">en</supplied> a
+<pb n="246r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f535.item"/><lb n="1"/><fw type="head" place="top-right">1686. <del rend="strikethrough">Feurier</del> Mars</fw>
+<fw type="folio" place="top-right">246</fw><lb n="2"/>luy faire.</s>
+<s xml:id="o.j6.a1686.m03.s014">On en demeura donc la.</s>
+<s xml:id="o.j6.a1686.m03.s015">Cependant cela elle ne parloit plus &amp; les conuulsions luy reprenoient de temps en temps.</s>
+<s xml:id="o.j6.a1686.m03.s016">Deuers onze heures du matin <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon l'ayant reueue &amp; luy trouuant le poulx ce luy sembloit plus fort il crut pouuoir essayer quelque remede, et qu'il ne risqueroit rien en le faisant n'y ayant point d'esperance qu'elle pût rechapper ne luy faisant rien,</s>
+<s xml:id="o.j6.a1686.m03.s017">Au lieu que peutêtre il plairoit a Dieu de benir les remedes.</s>
+<s xml:id="o.j6.a1686.m03.s018">Il luy fit donner deux onces de vin Emetique qu'elle prit bien &amp; sans qu'il parut de conuulsion comme le bouillon qu'on luy donnoit.</s>
+<s xml:id="o.j6.a1686.m03.s019">Ce qui luy fit hazarder de luy en donner vne <choice><abbr>2.de</abbr><expan>seconde</expan></choice> fois la même dose a quoy il ajouta du sirop de fleur de pesche.</s>
+<s xml:id="o.j6.a1686.m03.s020">Aussi tôt qu'elle l'eut pris le rasle luy prit <del rend="strikethrough">donc</del> qui augmenta si fort en vn moment qu'on l'entendoit de la porte,</s>
+<s xml:id="o.j6.a1686.m03.s021">Dés que l'on luy auoit donné l'emetique elle commençoit a aualer <del rend="strikethrough">de temps</del> assez souuent &amp; il paroissoit que la teste se dechargeoit sur la poitrine</s>
+<s xml:id="o.j6.a1686.m03.s022"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon ne douta point que ce ne fut l'Agonie</s>
+<s xml:id="o.j6.a1686.m03.s023">&amp; s'étant retiré <del rend="strikethrough"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice></del> l'on fit entrer <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace &amp; venir la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> pour dire les prieres</s>
+<s xml:id="o.j6.a1686.m03.s024">l'on y ajouta la Passion</s>
+<s xml:id="o.j6.a1686.m03.s025">&amp; comme l'on commençoit <add place="above">ensuite</add> le <choice><abbr>Ps.</abbr><expan>Pseaume</expan></choice> <foreign xml:lang="la" rend="underline">Dominus illuminatio</foreign> elle expira &amp; fut fort pleurée de la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice></s></p>
+<p><s xml:id="o.j6.a1686.m03.s026"><lb n="3"/>Le lendemain <choice><abbr>Dim.</abbr><expan>Dimanche</expan></choice> 17. du Mois Apres <foreign xml:lang="la" rend="underline">Pretiosa</foreign> l'on fit le Conuoy</s>
+<s xml:id="o.j6.a1686.m03.s027">On la mit dans le bas côté de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Laurent deuant la grille a cause de l'Eau
+<pb n="246v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f536.item"/><fw type="head" place="top-right">1686. Mars</fw><lb n="1"/>beniste,</s>
+<s xml:id="o.j6.a1686.m03.s028">Pendant le Reffectoir on la mit au <unclear>cercueil</unclear> sans ceremonie.</s>
+<s xml:id="o.j6.a1686.m03.s029">Apres None on chanta Vespres &amp; vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts sans les <choice><abbr>R.</abbr><expan>Repons</expan></choice> &amp; puis l'on fit l'enterrement ou officia <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace accompagné de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bocquillot <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thiboust</s>
+<s xml:id="o.j6.a1686.m03.s030"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert auoit été prié Mais parce que l'on auança il ne put venir assez a temps.</s>
+<s xml:id="o.j6.a1686.m03.s031">A l'heure de la Lecture on dit le 2.e Nocturne</s></p>
+<p><s xml:id="o.j6.a1686.m03.s032"><lb n="2"/><note place="margin">On dit <choice><abbr>d.s</abbr><expan>dans</expan></choice> cette Chappelle sur son corps vne Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign></note></s></p>
+<p><s xml:id="o.j6.a1686.m03.s033"><lb n="3"/>Le Lundy 18.e Apres Prime &amp; <foreign xml:lang="la" rend="underline">Pretiosa</foreign> on chanta le 3.e <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> &amp; le <foreign xml:lang="la" rend="underline">Libera</foreign> a la fin</s>
+<s xml:id="o.j6.a1686.m03.s034">Apres tierces Laudes &amp; la Messe</s>
+<s xml:id="o.j6.a1686.m03.s035"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace officia <add place="above"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bocquillot Diacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson Soudiacre</add></s></p>
+<p><s xml:id="o.j6.a1686.m03.s036"><lb n="4"/>Le Jeudy 21. Jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist on vola cette Maison la nuit par le tour du dedans</s>
+<s xml:id="o.j6.a1686.m03.s037">ou on fouilla tout &amp; y prit enuiron 2000 <choice><abbr>lt</abbr><expan>liures</expan></choice></s>
+<s xml:id="o.j6.a1686.m03.s038">On osta vn barreau de la petite fenestre apres auoir leué le chassis qui étoit au dehors &amp; coupé les filets de laton par ou on sonne</s>
+<s xml:id="o.j6.a1686.m03.s039">On entra par l'encognure de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Fontenelle &amp; l'on sortit apparemment par le pressoir dont on trouua la serrure leuée.</s></p>
+<p><s xml:id="o.j6.a1686.m03.s040"><lb n="5"/>Le Mardy 26. A six heures du soir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bocquillot porta les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> au fils du berger qui étoit languissant depuis plus long temps</s></p>
+<p><s xml:id="o.j6.a1686.m03.s041"><lb n="6"/><note place="margin">Le même Jour 26.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange fit transporter la chasse &amp; les <choice><abbr>reliq.</abbr><expan>reliques</expan></choice> ou elles sont</note></s></p>
+<p><s xml:id="o.j6.a1686.m03.s042"><lb n="7"/><note place="margin">Le même jour 26.e a la même heure la femme d'Abel rapporta douze cent <unclear>treize</unclear> liures qu'son mary auoit pris dans la même bourse et l'or enuelopé dedans comme il l'auoit trouué.</note></s></p>
+<p><s xml:id="o.j6.a1686.m03.s043"><lb n="8"/><note place="margin">On la retint a coucher &amp; on luy donna dix Ecus le lendemain deuant que partir.</note></s></p>
+<p><s xml:id="o.j6.a1686.m03.s044"><lb n="9"/><note place="margin">Elle reuint encore le Vendredy.</note></s></p>
+<p><s xml:id="o.j6.a1686.m03.s045"><lb n="10"/>Le Vendredy 29.e Il mourut entre vne &amp; deux heures <add place="above">apres minuit</add>.</s>
+<s xml:id="o.j6.a1686.m03.s046">A six heures du soir l'on fit son Conuoy</s>
+<s xml:id="o.j6.a1686.m03.s047">le dehors chanta Vespres des Morts sur son Corps &amp; puis l'on fit l'enterrement</s></p>
+<p><s xml:id="o.j6.a1686.m03.s048"><lb n="11"/>Le Samedy 30. L'on dit la Messe d'apres Prime de <foreign xml:lang="la" rend="underline">Requiem</foreign> pour luy</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1686.m03">
+<pb n="245r"/>
+<head><s xml:id="m.j6.a1686.m03.s001" corresp="#o.j6.a1686.m03.s001">Mars.</s></head>
+<p><pb n="245v"/><s xml:id="m.j6.a1686.m03.s002" corresp="#o.j6.a1686.m03.s002">Le vendredi 15, après complies, M. Eustace donna l'extrême-onction à ma sœur Catherine-Suzanne, qui était tombée malade la veille ; à quatre heures du matin il lui avait pris un grand frisson qui lui dura jusqu'à midi, accompagné de grandes douleurs par tout le corps et d'un extraordinaire mal de tête, qui dès ce moment parut s'engager.</s>
+<s xml:id="m.j6.a1686.m03.s003" corresp="#o.j6.a1686.m03.s003">Elle avait peine à s'exprimer, ce qui dura tout le jour et la nuit suivante, jusque sur les sept heures, où elle parut un peu revenue à elle pendant quelque temps, et parla raisonnablement sur ce qu'on lui disait.</s>
+<s xml:id="m.j6.a1686.m03.s004" corresp="#o.j6.a1686.m03.s004">Mais un second frisson l'ayant reprise sur les dix heures, sa tête s'engagea encore plus qu'auparavant.</s>
+<s xml:id="m.j6.a1686.m03.s005" corresp="#o.j6.a1686.m03.s005">Son pouls étant extraordinairement mauvais, et la chaleur ne répondant pas à tous ces grands accidents, ce qui marquait une fièvre maligne, ce fut ce qui porta M. Hamon à ne pas différer l'extrême-onction, craignant qu'elle ne passât pas la nuit.</s>
+<s xml:id="m.j6.a1686.m03.s006" corresp="#o.j6.a1686.m03.s006">Elle la passa néanmoins, mais sans aucune connaissance.</s>
+<s xml:id="m.j6.a1686.m03.s007" corresp="#o.j6.a1686.m03.s007">Ce qu'elle disait s'entendait d'abord : elle disait dans sa rêverie quelques versets des psaumes.</s>
+<s xml:id="m.j6.a1686.m03.s008" corresp="#o.j6.a1686.m03.s008">Mais depuis dix ou onze heures, elle parlait comme un langage barbare qui ne s'entendait point.</s>
+<s xml:id="m.j6.a1686.m03.s009" corresp="#o.j6.a1686.m03.s009">Elle eut à plusieurs reprises des convulsions terribles de tout le corps.</s>
+<s xml:id="m.j6.a1686.m03.s010" corresp="#o.j6.a1686.m03.s010">Après matines, on fit entrer M. Hamon pour voir s'il n'y avait rien à faire, car elle n'avait été saignée qu'une fois, à quatre heures du matin du second jour de sa maladie.</s>
+<s xml:id="m.j6.a1686.m03.s011" corresp="#o.j6.a1686.m03.s011">Depuis, on n'avait pu en trouver le temps, le frisson l'ayant prise à l'heure qu'on avait destinée à le faire.</s>
+<s xml:id="m.j6.a1686.m03.s012" corresp="#o.j6.a1686.m03.s012">M. Hamon trouva son pouls encore plus mauvais et plus faible que le soir précédent, quand il lui avait fait donner l'extrême-onction.</s>
+<pb n="246r"/><s xml:id="m.j6.a1686.m03.s013" corresp="#o.j6.a1686.m03.s013">De sorte qu'il conclut qu'il n'y avait rien à lui faire.</s>
+<s xml:id="m.j6.a1686.m03.s014" corresp="#o.j6.a1686.m03.s014">On en demeura donc là.</s>
+<s xml:id="m.j6.a1686.m03.s015" corresp="#o.j6.a1686.m03.s015">Cependant elle ne parlait plus, et les convulsions la reprenaient de temps en temps.</s>
+<s xml:id="m.j6.a1686.m03.s016" corresp="#o.j6.a1686.m03.s016">Vers onze heures du matin, M. Hamon l'ayant revue, et lui trouvant le pouls, lui semblait-il, plus fort, crut pouvoir essayer quelque remède, et qu'il ne risquait rien en le faisant, n'y ayant point d'espérance qu'elle pût réchapper si on ne lui faisait rien.</s>
+<s xml:id="m.j6.a1686.m03.s017" corresp="#o.j6.a1686.m03.s017">Au lieu que peut-être il plairait à Dieu de bénir les remèdes.</s>
+<s xml:id="m.j6.a1686.m03.s018" corresp="#o.j6.a1686.m03.s018">Il lui fit donner deux onces de vin émétique, qu'elle prit bien, et sans qu'il parût de convulsion, comme avec le bouillon qu'on lui donnait.</s>
+<s xml:id="m.j6.a1686.m03.s019" corresp="#o.j6.a1686.m03.s019">Ce qui le fit se hasarder à lui en donner une seconde fois la même dose, à quoi il ajouta du sirop de fleur de pêcher.</s>
+<s xml:id="m.j6.a1686.m03.s020" corresp="#o.j6.a1686.m03.s020">Aussitôt qu'elle l'eut pris, le râle la prit, qui augmenta si fort en un moment qu'on l'entendait de la porte.</s>
+<s xml:id="m.j6.a1686.m03.s021" corresp="#o.j6.a1686.m03.s021">Dès qu'on lui avait donné l'émétique, elle commençait à avaler assez souvent, et il paraissait que la tête se déchargeait sur la poitrine.</s>
+<s xml:id="m.j6.a1686.m03.s022" corresp="#o.j6.a1686.m03.s022">M. Hamon ne douta point que ce ne fût l'agonie.</s>
+<s xml:id="m.j6.a1686.m03.s023" corresp="#o.j6.a1686.m03.s023">Et s'étant retiré, on fit entrer M. Eustace et venir la communauté pour dire les prières.</s>
+<s xml:id="m.j6.a1686.m03.s024" corresp="#o.j6.a1686.m03.s024">On y ajouta la Passion.</s>
+<s xml:id="m.j6.a1686.m03.s025" corresp="#o.j6.a1686.m03.s025">Et comme on commençait ensuite le psaume Dominus illuminatio, elle expira, et fut fort pleurée de la communauté.</s></p>
+<p><s xml:id="m.j6.a1686.m03.s026" corresp="#o.j6.a1686.m03.s026">Le lendemain, dimanche 17 du mois, après Pretiosa, on fit le convoi.</s>
+<pb n="246v"/><s xml:id="m.j6.a1686.m03.s027" corresp="#o.j6.a1686.m03.s027">On la mit dans le bas-côté de Saint-Laurent, devant la grille, à cause de l'eau bénite.</s>
+<s xml:id="m.j6.a1686.m03.s028" corresp="#o.j6.a1686.m03.s028">Pendant le réfectoire, on la mit au cercueil [?] sans cérémonie.</s>
+<s xml:id="m.j6.a1686.m03.s029" corresp="#o.j6.a1686.m03.s029">Après none, on chanta les vêpres et un nocturne des morts sans les répons, puis on fit l'enterrement, où officia M. Eustace, accompagné de M. Bocquillot, M. Sanson, M. L'Hermite, M. Thiboust.</s>
+<s xml:id="m.j6.a1686.m03.s030" corresp="#o.j6.a1686.m03.s030">M. de Saint-Lambert avait été prié, mais, parce que l'on avança, il ne put venir assez à temps.</s>
+<s xml:id="m.j6.a1686.m03.s031" corresp="#o.j6.a1686.m03.s031">À l'heure de la lecture, on dit le second nocturne.</s></p>
+<p><s xml:id="m.j6.a1686.m03.s032" corresp="#o.j6.a1686.m03.s032">[En marge : On dit dans cette chapelle, sur son corps, une messe de Requiem.]</s></p>
+<p><s xml:id="m.j6.a1686.m03.s033" corresp="#o.j6.a1686.m03.s033">Le lundi 18, après prime et Pretiosa, on chanta le troisième nocturne, et le Libera à la fin.</s>
+<s xml:id="m.j6.a1686.m03.s034" corresp="#o.j6.a1686.m03.s034">Après tierce, laudes et la messe.</s>
+<s xml:id="m.j6.a1686.m03.s035" corresp="#o.j6.a1686.m03.s035">M. Eustace officia, M. Bocquillot diacre et M. Sanson sous-diacre.</s></p>
+<p><s xml:id="m.j6.a1686.m03.s036" corresp="#o.j6.a1686.m03.s036">Le jeudi 21, jour de saint Benoît, on vola cette maison la nuit, par le tour du dedans.</s>
+<s xml:id="m.j6.a1686.m03.s037" corresp="#o.j6.a1686.m03.s037">On y fouilla tout et on y prit environ 2 000 livres.</s>
+<s xml:id="m.j6.a1686.m03.s038" corresp="#o.j6.a1686.m03.s038">On ôta un barreau de la petite fenêtre, après avoir levé le châssis qui était au dehors et coupé les fils de laiton par où l'on sonne.</s>
+<s xml:id="m.j6.a1686.m03.s039" corresp="#o.j6.a1686.m03.s039">On entra par l'encoignure de M. Fontenelle, et l'on sortit apparemment par le pressoir, dont on trouva la serrure levée.</s></p>
+<p><s xml:id="m.j6.a1686.m03.s040" corresp="#o.j6.a1686.m03.s040">Le mardi 26, à six heures du soir, M. Bocquillot porta les sacrements au fils du berger, qui était languissant depuis assez longtemps.</s></p>
+<p><s xml:id="m.j6.a1686.m03.s041" corresp="#o.j6.a1686.m03.s041">[En marge : Le même jour, 26, M. de La Grange fit transporter la châsse et les reliques où elles sont.]</s></p>
+<p><s xml:id="m.j6.a1686.m03.s042" corresp="#o.j6.a1686.m03.s042">[En marge : Le même jour, 26, à la même heure, la femme d'Abel rapporta douze cent treize [?] livres, que son mari avait prises, dans la même bourse, et l'or enveloppé dedans comme il l'avait trouvé.]</s></p>
+<p><s xml:id="m.j6.a1686.m03.s043" corresp="#o.j6.a1686.m03.s043">[En marge : On la retint à coucher, et on lui donna dix écus le lendemain avant de partir.]</s></p>
+<p><s xml:id="m.j6.a1686.m03.s044" corresp="#o.j6.a1686.m03.s044">[En marge : Elle revint encore le vendredi.]</s></p>
+<p><s xml:id="m.j6.a1686.m03.s045" corresp="#o.j6.a1686.m03.s045">Le vendredi 29, il mourut entre une et deux heures après minuit.</s>
+<s xml:id="m.j6.a1686.m03.s046" corresp="#o.j6.a1686.m03.s046">À six heures du soir, on fit son convoi.</s>
+<s xml:id="m.j6.a1686.m03.s047" corresp="#o.j6.a1686.m03.s047">Le dehors chanta les vêpres des morts sur son corps, puis on fit l'enterrement.</s></p>
+<p><s xml:id="m.j6.a1686.m03.s048" corresp="#o.j6.a1686.m03.s048">Le samedi 30, on dit pour lui la messe d'après prime de Requiem.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

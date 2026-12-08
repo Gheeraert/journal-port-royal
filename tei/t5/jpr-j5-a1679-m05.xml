@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1679.m05">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : mai 1679 (fol. 256v–256v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1679.m05">
+<pb n="256v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f514.item"/>
+<fw type="head" place="top-right">1679 May</fw>
+<head><s xml:id="o.j5.a1679.m05.s001"><lb n="1"/>May.</s></head>
+<p><s xml:id="o.j5.a1679.m05.s002"><lb n="2"/>Le Mardy 2.d A Cinq heures du matin <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marth<supplied reason="reliure">e</supplied> porta le <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Viatique a Marie le Conte qui seruoit de Seruante de Cour a Vaumurier depuis enuiron deux ans qu'elle estoit a la Maison.</s></p>
+<p><s xml:id="o.j5.a1679.m05.s003"><lb n="3"/>Le Jeudy 4.e Elle mourut a Minuit precisement, Et fut portée a Neuf ou dix heures a la Paroisse de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert ou on chanta son Seruice, et elle y demeura jusqu'a Cinq heures du soir qu'elle fut amenée ceans ayant demandé par son Testament d'estre enterrée au Cimetiere, et outre cela laissé a la Maison afin qu'on priast pour elle et qu'on en disposast comme on voudroit, tout ce qu'elle pouuoit auoir de meubles e<supplied reason="reliure">t</supplied> de hardes a l'exception de quelques unes qu'elle destina elle mesm<supplied reason="reliure">e</supplied> a des pauures gens.</s></p>
+<p><s xml:id="o.j5.a1679.m05.s004"><lb n="4"/>Vespres qui se deuoient chanter du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement auec Adoration furen<supplied reason="reliure">t</supplied> auancées de demie heure pensant que le corps arriueroit plutost, Ma<supplied reason="reliure">is</supplied> il y eut espace apres l'Adoration et il estoit bien 5. heures quand l<supplied reason="reliure">a</supplied> Charette l'amena.</s>
+<s xml:id="o.j5.a1679.m05.s005"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert l'accompagna pendant le chemin et le presenta a la porte de l'Eglise a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Borel qui le receut auec les autres <choice><abbr>Ecclesiastiq.</abbr><expan>Ecclesiastiques</expan></choice> de la Maison et nos <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice></s>
+<s xml:id="o.j5.a1679.m05.s006">Ils chanterent a ce Conuoy <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera me Domine de viis inferni</foreign></hi> &amp;c et en suite commencerent Vespres des Morts aussi en chant, &amp; puis un <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> qui fut le dernie<supplied reason="reliure">r</supplied>.</s>
+<s xml:id="o.j5.a1679.m05.s007">Lors qu'ils furent au 3.e Reponds <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi> &amp;c ils sortirent de l'Eglise pour l'enterrement.</s>
+<s xml:id="o.j5.a1679.m05.s008"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert demeura apres auoir prese<supplied reason="reliure">nté</supplied> le corps, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Luzancy l'en ayant prié, Mais sans officier a rien.</s></p>
+<p><s xml:id="o.j5.a1679.m05.s009"><lb n="5"/>Le Vendredy 5.e Apres tierces On chanta au dehors Laudes des Morts, l<supplied reason="reliure">a</supplied> Messe de <hi rend="underline"><foreign xml:lang="la" rend="underline">Requiem</foreign></hi> &amp; le <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi> pendant lequel ils furent au Cimetiere.</s></p>
+<p><s xml:id="o.j5.a1679.m05.s010"><lb n="6"/>Le Dimanche 7.e apres Vespres <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe donna les</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1679.m05">
+<pb n="256v"/>
+<head><s xml:id="m.j5.a1679.m05.s001" corresp="#o.j5.a1679.m05.s001">MAI</s></head>
+<p><s xml:id="m.j5.a1679.m05.s002" corresp="#o.j5.a1679.m05.s002">Le mardi 2, à cinq heures du matin, M. de Sainte-Marthe porta le saint viatique à Marie Le Conte, qui servait comme servante de cour à Vaumurier depuis environ deux ans qu'elle était à la maison.</s></p>
+<p><s xml:id="m.j5.a1679.m05.s003" corresp="#o.j5.a1679.m05.s003">Le jeudi 4, elle mourut à minuit précis, et fut portée vers neuf ou dix heures à la paroisse de Saint-Lambert, où l'on chanta son service ; elle y demeura jusqu'à cinq heures du soir, où elle fut amenée céans, ayant demandé par son testament à être enterrée au cimetière, et ayant en outre laissé à la maison, afin qu'on priât pour elle et qu'on en disposât comme on voudrait, tout ce qu'elle pouvait avoir de meubles et de hardes, à l'exception de quelques-unes qu'elle destina elle-même à de pauvres gens.</s></p>
+<p><s xml:id="m.j5.a1679.m05.s004" corresp="#o.j5.a1679.m05.s004">Les vêpres, qui devaient se chanter du Saint-Sacrement avec adoration, furent avancées d'une demi-heure, dans la pensée que le corps arriverait plus tôt, mais il y eut un intervalle après l'adoration, et il était bien cinq heures quand la charrette l'amena.</s>
+<s xml:id="m.j5.a1679.m05.s005" corresp="#o.j5.a1679.m05.s005">M. de Saint-Lambert l'accompagna pendant le chemin et le présenta à la porte de l'église à M. Borel, qui le reçut avec les autres ecclésiastiques de la maison et nos Messieurs.</s>
+<s xml:id="m.j5.a1679.m05.s006" corresp="#o.j5.a1679.m05.s006">Ils chantèrent à ce convoi Libera me, Domine, de viis inferni, etc., et ensuite commencèrent les vêpres des morts, aussi en chant, puis un nocturne, qui fut le dernier.</s>
+<s xml:id="m.j5.a1679.m05.s007" corresp="#o.j5.a1679.m05.s007">Quand ils furent au troisième répons, Libera, etc., ils sortirent de l'église pour l'enterrement.</s>
+<s xml:id="m.j5.a1679.m05.s008" corresp="#o.j5.a1679.m05.s008">M. de Saint-Lambert resta après avoir présenté le corps, M. de Luzancy l'en ayant prié, mais sans officier à rien.</s></p>
+<p><s xml:id="m.j5.a1679.m05.s009" corresp="#o.j5.a1679.m05.s009">Le vendredi 5, après tierce, on chanta au-dehors les laudes des morts, la messe de Requiem et le Libera, pendant lequel ils allèrent au cimetière.</s></p>
+<p><s xml:id="m.j5.a1679.m05.s010" corresp="#o.j5.a1679.m05.s010">Le dimanche 7, après vêpres, M. de Sainte-Marthe donna les […]</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

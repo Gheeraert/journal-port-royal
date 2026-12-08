@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1694.m11p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : novembre 1694 : harangue de M. N. en apportant le cœur de M. Arnauld, et réponse de M. Eustace (fol. 360r–361r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1694.m11p">
+<pb n="360r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f767.item"/>
+<fw type="folio" place="top-right">360</fw>
+<head><s xml:id="o.j6.a1694.m11p.s001"><lb n="1"/>Harangue prononcée le 9.e Nouembre 1694 en apportant le coeur de Monsieur Arnauld.</s></head>
+<p type="piece"><s xml:id="o.j6.a1694.m11p.s002"><lb n="2"/>M… Je vous aporte le coeur de Messire Antoine Arnauld Docteur de Sorbonne.</s>
+<s xml:id="o.j6.a1694.m11p.s003">Ce seroit assez dire a des personnes qui comme celles a qui j'ay l'honneur de parler, ont connu son merite extraordinaire &amp; les diuers euenemens de sa vie.</s>
+<s xml:id="o.j6.a1694.m11p.s004">Il goustoit a paris dans vn Saint loisir les fruits de la paix que Dieu auoit rendu a son Eglise lors qu'il vit s'eleuer quelque nuage capable de la troubler &amp; qui l'a troublée en effet,</s>
+<s xml:id="o.j6.a1694.m11p.s005">La crainte que ses ennemis n'eussent vn pretexte apparent de l'accuser d'auoir contribué a ce trouble le porta a s'exiler volontairement de sa chere patrie.</s>
+<s xml:id="o.j6.a1694.m11p.s006">Il en sortit comme il est dit de Jacob ne sçachant ou aller <foreign xml:lang="la" rend="underline">Nesciens quo iret</foreign></s>
+<s xml:id="o.j6.a1694.m11p.s007">Mais Dieu qui conduisoit ses pas ne faisoit sortir de la France cette grande lumiere, qu'afin qu'elle allast eclairer toute l'Eglise dans les païs estrangers, &amp; qu'il eut la liberte de defendre la verité pour la quelle vous sçauez qu'il a toûjour sacrifié toutes choses,</s>
+<s xml:id="o.j6.a1694.m11p.s008">Les liures qu'il a donnez au public pendant sa retraitte justifient assez ce dessein que <del rend="strikethrough">ne</del> nous ne deuons point craindre d'attribuer a Dieu.</s>
+<s xml:id="o.j6.a1694.m11p.s009">Il en a fait pour defendre les principales veritez de nostre <choice><abbr>Religiõ</abbr><expan>Religion</expan></choice>, comme le commendement d'aimer Dieu, la grace de Jesus Christ &amp; d'autres points impotans de la morale chrestienne,</s>
+<s xml:id="o.j6.a1694.m11p.s010">L'Innocence a trouué plus d'vne fois dans sa plume vn azile contre la calomnie.</s>
+<s xml:id="o.j6.a1694.m11p.s011">Il a esté au deuant des Nouueautez dangereuse &amp; les a combatües,</s>
+<s xml:id="o.j6.a1694.m11p.s012">Il a vengé l'honneur dûe aux Souuerains,</s>
+<s xml:id="o.j6.a1694.m11p.s013">Il a toujours parlé du Roy, même en presence de ses fiers ennemis auec vne estime &amp; vn zele sans egal;</s>
+<s xml:id="o.j6.a1694.m11p.s014">&amp; on ne luy voioit rien dauantage a coeur que le Salut &amp; la gloire de sa majesté pour la quelle il faisoit sans cesse des voeux a Dieu.</s></p>
+<p type="piece"><s xml:id="o.j6.a1694.m11p.s015"><lb n="3"/>Pour vous ma <add place="above">tres chere</add>
+<pb n="360v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f768.item"/><lb n="1"/><choice><abbr>R.de</abbr><expan>Reuerende</expan></choice> Mere &amp; mes tres chere Soeurs, vous auez receu dans tous les tems de sa vie &amp; jusques sa mort des marques de son affection &amp; de sa tendresse,</s>
+<s xml:id="o.j6.a1694.m11p.s016">Et s'il a desiré quelque fois de reuenir dans sa patrie c'estoit principalement pour estre plus a portée de vous aider &amp; de vous soutenir par la sagesse de ses conseils,</s>
+<s xml:id="o.j6.a1694.m11p.s017">Dieu la exaucé, comme il exauca Moyse qui desiroit d'entrer dans la terre promise, en le retirant a lui, pour viure dans le Ciel la veritable patrie de tous les Chrestiens,</s>
+<s xml:id="o.j6.a1694.m11p.s018">mais en quoi sa mort a aussi quelque ressemblance auec celle de Moyse, est que le lieu de la sepulture de son corps est inconnu,</s>
+<s xml:id="o.j6.a1694.m11p.s019">Tout ce que j'en puis dire est qu'il est digne d'vn Martyr &amp; d'vn grand defenceur de la verite tel qu'il a esté toute sa vie,</s>
+<s xml:id="o.j6.a1694.m11p.s020">Pour son coeur que voici il a ordonné par son Testament qu'il vous seroit porté &amp; j'execute auec fidelité cette derniere volonté qui m'est si venerable malgré les perils &amp; les fatigues d'vn long voyage qu'il a fallu faire,</s>
+<s xml:id="o.j6.a1694.m11p.s021">Donnez luy la sepulture que vostre pieté &amp; la prudence <del rend="strikethrough">vous</del> vous suggeront,</s>
+<s xml:id="o.j6.a1694.m11p.s022">C'est le coeur de vostre Pere, dans lequel il n'a jamais cessé de vous porter, &amp; dans lequel vous auez esté toutes, ou presque toutes enfantees a <choice><abbr>J.C.</abbr><expan>Jesus Christ</expan></choice></s>
+<s xml:id="o.j6.a1694.m11p.s023">C'est ce coeur qui vous a tant aimé &amp; ou vous auez toûjours esté pour ainsi dire si magnifiquement logées:</s>
+<s xml:id="o.j6.a1694.m11p.s024">Mais souuenez vous qu'en vous domant cette marque si grande de son estime &amp; de sa confience, il n'en attend pas vne moins grande, par vos prieres, de vostre charité &amp; de vostre reconnoissance.</s>
+<pb n="361r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f769.item"/><fw type="folio" place="top-right">361</fw></p>
+<head><s xml:id="o.j6.a1694.m11p.s025"><lb n="1"/>Reponse dans la reception du Coeur de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld.</s></head>
+<p type="piece"><s xml:id="o.j6.a1694.m11p.s026"><lb n="2"/>Nous connoissons le prix du depost que vous nous remettez entre les mains, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> &amp; ce coeur qui a toûjours été plein de tendresse pour nous &amp; qui nous a aimez jusqu'a la fin nous est trop cher pour ne le receuoir pas auec toute la reconnoissance que nous luy deuons,</s>
+<s xml:id="o.j6.a1694.m11p.s027">mais la partie de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld que vous auez pris la peine de nous aporter auec tant de fatigues n'est pas celle qui nous est la plus <del rend="strikethrough">cxxi</del> pretieuse &amp; que nous estimons le plus.</s>
+<s xml:id="o.j6.a1694.m11p.s028">Ce coeur materiel qui va se reduire en poudre n'est <del rend="strikethrough">pas</del> que la maison terrestre &amp; qu'vn monument fragile du coeur spirituel &amp; inuisible qui est veritablement quelque choses de grand deuant Dieu,</s>
+<s xml:id="o.j6.a1694.m11p.s029">C'est vn vase que <choice><abbr>J.C.</abbr><expan>Jesus Christ</expan></choice> a rempli de l'onction de son Esprit pendant qu'il a été sur la terre, &amp; il en a fait vne lampe luisante &amp; ardente qui a eclairé toute son Eglise par la lumiere de la verité &amp; qui a toûjours brulé de zele pour tous ses interest auxquels il a consacré tout sa vie.</s>
+<s xml:id="o.j6.a1694.m11p.s030">Rien des grandeurs de la terre ni des richesses du monde n'a été capable de l'occuper ni de l'arrester</s>
+<s xml:id="o.j6.a1694.m11p.s031">Ca été vn coeur humble &amp; parsequent le coeur de Dieu même selon la parole d'vn <choice><abbr>S.</abbr><expan>Saint</expan></choice> Docteur de l'Eglise &amp; il n'a <add place="above">eu</add> point d'ambition que pour la gloire du Ciel.</s>
+<s xml:id="o.j6.a1694.m11p.s032">Tout son soin a été de se rendre vn temple digne du Dieu viuant en se purifiant sans cesse de l'amour de tout ce qui n'est pas Dieu qu'il a toûjours regardé comme des
+<pb n="361v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f770.item"/><lb n="1"/>ordures qui souillent le corps &amp; l'esprit,</s>
+<s xml:id="o.j6.a1694.m11p.s033">Toûjours plein de l'Eternité &amp; du desirs de la patie celeste, il n'a eu que du mepris pour toutes les choses temporelles &amp; visibles, &amp; il a vecu par tout sur la terre comme dans vn exil ou dans vn pays <choice><abbr>étrãger</abbr><expan>étranger</expan></choice> y renoncant a tout pour être toûjours en état de suiure toûjours <choice><abbr>J.C.</abbr><expan>Jesus Christ</expan></choice> par tout n'y tenant a rien ni voulant rien posseder encore moins qu'Abraham même qui pensoit qu'a suiure Dieu sans scauoir ou il alloit</s>
+<s xml:id="o.j6.a1694.m11p.s034">Ce patriarche si degagé de tous les liens de la cupidité ne voulut acheter dans la terre promise qu'vne cauerne pour seruir de Sepulche a son corps</s>
+<s xml:id="o.j6.a1694.m11p.s035"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld n'a pas tant <del rend="strikethrough">desirer</del> demandé.</s>
+<s xml:id="o.j6.a1694.m11p.s036">Dans l'acte qui renferme ses derniers volontez il n'a marqué rien desirer en detail qu'vne Sepulture pour son coeur dans cette maison qu'il a toûjours aimé &amp; consideree comme vn terre de benediction comme vne vray terre promise.</s>
+<s xml:id="o.j6.a1694.m11p.s037">Il a bien acheté ce Sepulche il l'a bien payé par tous les seruices qu'il nous a rendus si longtemps auec tant de charité,</s>
+<s xml:id="o.j6.a1694.m11p.s038">Sa bouche nous a parlé comme l'Apostre <choice><abbr>S.</abbr><expan>Saint</expan></choice> Paul le disoit de luy mesme aux Corinthiens:</s>
+<s xml:id="o.j6.a1694.m11p.s039">son coeur a esté ouuert pour toutes les parties de l'Eglise dans tous <del rend="strikethrough">les pa</del> ses besoins,</s>
+<s xml:id="o.j6.a1694.m11p.s040">mais c'est principalement pour cette maison que ce coeur s'est etendu afin d'y faire demeurer toutes les ames qui se sont ici consacrées au seruice de Dieu.</s>
+<s xml:id="o.j6.a1694.m11p.s041">Elles ont pris part a ses liens &amp; a sa joye en souffrant par la tendresse de leur coeur auec leur Pere lors qu'elles l'ont vu dans les souffrances, &amp; en se rejouissant auec luy lors qu'il a pleu a Dieu donner d'heureux succés a ses trauaux</s>
+<s xml:id="o.j6.a1694.m11p.s042">mais il les aimoit toutes dans les entrailles de <choice><abbr>J.C.</abbr><expan>Jesus Christ</expan></choice> comme <choice><abbr>S.</abbr><expan>Saint</expan></choice> Paul faisoi<add place="above">t</add> ses Enfans</s>
+<s xml:id="o.j6.a1694.m11p.s043">s'il nous a tant aimez pendant sa vie nous ne doutons point qu'il ne continue a nous amer, &amp; qu'il ne demande a Dieu pour nous comme <choice><abbr>S.</abbr><expan>Saint</expan></choice> Paul que <choice><abbr>nre</abbr><expan>nôtre</expan></choice> charité croisse toûjours de plus en plus en lumiere &amp; en intelligence, pour comprendre les saintes veritez qu'il nous a enseignées
+<pb n="360r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f767.item"/><lb n="1"/>afin que nous marchions jusqu'au jour de <choice><abbr>J.C.</abbr><expan>Jesus Christ</expan></choice> sans que <choice><abbr>nre</abbr><expan>nôtre</expan></choice> course soit interrompue par aucune chute.</s>
+<s xml:id="o.j6.a1694.m11p.s044">Nous receuons <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> ce pretieux <del rend="strikethrough">xx</del> depost
+<pb n="360v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f768.item"/><lb n="1"/>que vous nous auez remis comme vn monument inuiolable de la charité qu'il aura toûjours pour nous qui nous doit sans cesse remettre
+<pb n="361r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f769.item"/><lb n="1"/>nos obligations deuant les yeux &amp; nous tacherons de luy rendre tous les deuoirs auxquels la pieté &amp; <choice><abbr>nre</abbr><expan>nôtre</expan></choice> parfaite reconnoissance nous engagent.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1694.m11p">
+<pb n="360r"/>
+<head><s xml:id="m.j6.a1694.m11p.s001" corresp="#o.j6.a1694.m11p.s001">Harangue prononcée le 9 novembre 1694 en apportant le cœur de Monsieur Arnauld.</s></head>
+<p type="piece"><s xml:id="m.j6.a1694.m11p.s002" corresp="#o.j6.a1694.m11p.s002">M… Je vous apporte le cœur de messire Antoine Arnauld, docteur de Sorbonne.</s>
+<s xml:id="m.j6.a1694.m11p.s003" corresp="#o.j6.a1694.m11p.s003">Ce serait assez dire à des personnes qui, comme celles à qui j'ai l'honneur de parler, ont connu son mérite extraordinaire et les divers événements de sa vie.</s>
+<s xml:id="m.j6.a1694.m11p.s004" corresp="#o.j6.a1694.m11p.s004">Il goûtait à Paris, dans un saint loisir, les fruits de la paix que Dieu avait rendue à son Église, lorsqu'il vit s'élever quelque nuage capable de la troubler, et qui l'a troublée en effet.</s>
+<s xml:id="m.j6.a1694.m11p.s005" corresp="#o.j6.a1694.m11p.s005">La crainte que ses ennemis n'eussent un prétexte apparent de l'accuser d'avoir contribué à ce trouble le porta à s'exiler volontairement de sa chère patrie.</s>
+<s xml:id="m.j6.a1694.m11p.s006" corresp="#o.j6.a1694.m11p.s006">Il en sortit, comme il est dit de Jacob [sic : d'Abraham], ne sachant où aller : Nesciens quo iret.</s>
+<s xml:id="m.j6.a1694.m11p.s007" corresp="#o.j6.a1694.m11p.s007">Mais Dieu, qui conduisait ses pas, ne faisait sortir de la France cette grande lumière qu'afin qu'elle allât éclairer toute l'Église dans les pays étrangers, et qu'il eût la liberté de défendre la vérité, pour laquelle, vous le savez, il a toujours sacrifié toutes choses.</s>
+<s xml:id="m.j6.a1694.m11p.s008" corresp="#o.j6.a1694.m11p.s008">Les livres qu'il a donnés au public pendant sa retraite justifient assez ce dessein, que nous ne devons point craindre d'attribuer à Dieu.</s>
+<s xml:id="m.j6.a1694.m11p.s009" corresp="#o.j6.a1694.m11p.s009">Il en a fait pour défendre les principales vérités de notre religion, comme le commandement d'aimer Dieu, la grâce de Jésus-Christ et d'autres points importants de la morale chrétienne.</s>
+<s xml:id="m.j6.a1694.m11p.s010" corresp="#o.j6.a1694.m11p.s010">L'innocence a trouvé plus d'une fois dans sa plume un asile contre la calomnie.</s>
+<s xml:id="m.j6.a1694.m11p.s011" corresp="#o.j6.a1694.m11p.s011">Il est allé au-devant des nouveautés dangereuses et les a combattues.</s>
+<s xml:id="m.j6.a1694.m11p.s012" corresp="#o.j6.a1694.m11p.s012">Il a vengé l'honneur dû aux souverains.</s>
+<s xml:id="m.j6.a1694.m11p.s013" corresp="#o.j6.a1694.m11p.s013">Il a toujours parlé du roi, même en présence de ses fiers ennemis, avec une estime et un zèle sans égal ;</s>
+<s xml:id="m.j6.a1694.m11p.s014" corresp="#o.j6.a1694.m11p.s014">et on ne lui voyait rien davantage à cœur que le salut et la gloire de Sa Majesté, pour laquelle il faisait sans cesse des vœux à Dieu.</s></p>
+<p type="piece"><pb n="360v"/><s xml:id="m.j6.a1694.m11p.s015" corresp="#o.j6.a1694.m11p.s015">Pour vous, ma très chère révérende mère et mes très chères sœurs, vous avez reçu en tous les temps de sa vie, et jusqu'à sa mort, des marques de son affection et de sa tendresse.</s>
+<s xml:id="m.j6.a1694.m11p.s016" corresp="#o.j6.a1694.m11p.s016">Et s'il a désiré quelquefois de revenir dans sa patrie, c'était principalement pour être plus à portée de vous aider et de vous soutenir par la sagesse de ses conseils.</s>
+<s xml:id="m.j6.a1694.m11p.s017" corresp="#o.j6.a1694.m11p.s017">Dieu l'a exaucé, comme il exauça Moïse, qui désirait d'entrer dans la terre promise, en le retirant à lui pour vivre dans le ciel, la véritable patrie de tous les chrétiens.</s>
+<s xml:id="m.j6.a1694.m11p.s018" corresp="#o.j6.a1694.m11p.s018">Mais ce en quoi sa mort a aussi quelque ressemblance avec celle de Moïse, c'est que le lieu de la sépulture de son corps est inconnu.</s>
+<s xml:id="m.j6.a1694.m11p.s019" corresp="#o.j6.a1694.m11p.s019">Tout ce que j'en puis dire, c'est qu'il est digne d'un martyr et d'un grand défenseur de la vérité, tel qu'il l'a été toute sa vie.</s>
+<s xml:id="m.j6.a1694.m11p.s020" corresp="#o.j6.a1694.m11p.s020">Pour son cœur, que voici, il a ordonné par son testament qu'il vous serait porté, et j'exécute avec fidélité cette dernière volonté, qui m'est si vénérable, malgré les périls et les fatigues d'un long voyage qu'il a fallu faire.</s>
+<s xml:id="m.j6.a1694.m11p.s021" corresp="#o.j6.a1694.m11p.s021">Donnez-lui la sépulture que votre piété et la prudence vous suggéreront.</s>
+<s xml:id="m.j6.a1694.m11p.s022" corresp="#o.j6.a1694.m11p.s022">C'est le cœur de votre père, dans lequel il n'a jamais cessé de vous porter, et dans lequel vous avez été toutes, ou presque toutes, enfantées à Jésus-Christ.</s>
+<s xml:id="m.j6.a1694.m11p.s023" corresp="#o.j6.a1694.m11p.s023">C'est ce cœur qui vous a tant aimées, et où vous avez toujours été, pour ainsi dire, si magnifiquement logées.</s>
+<s xml:id="m.j6.a1694.m11p.s024" corresp="#o.j6.a1694.m11p.s024">Mais souvenez-vous qu'en vous donnant cette marque si grande de son estime et de sa confiance, il n'en attend pas une moins grande de vos prières, de votre charité et de votre reconnaissance.</s>
+<pb n="361r"/></p>
+<head><s xml:id="m.j6.a1694.m11p.s025" corresp="#o.j6.a1694.m11p.s025">Réponse dans la réception du cœur de M. Arnauld.</s></head>
+<p type="piece"><s xml:id="m.j6.a1694.m11p.s026" corresp="#o.j6.a1694.m11p.s026">Nous connaissons le prix du dépôt que vous nous remettez entre les mains, Monsieur, et ce cœur, qui a toujours été plein de tendresse pour nous et qui nous a aimées jusqu'à la fin, nous est trop cher pour que nous ne le recevions pas avec toute la reconnaissance que nous lui devons.</s>
+<s xml:id="m.j6.a1694.m11p.s027" corresp="#o.j6.a1694.m11p.s027">Mais la partie de M. Arnauld que vous avez pris la peine de nous apporter avec tant de fatigues n'est pas celle qui nous est la plus précieuse et que nous estimons le plus.</s>
+<s xml:id="m.j6.a1694.m11p.s028" corresp="#o.j6.a1694.m11p.s028">Ce cœur matériel, qui va se réduire en poudre, n'est que la maison terrestre et qu'un monument fragile du cœur spirituel et invisible, qui est véritablement quelque chose de grand devant Dieu.</s>
+<s xml:id="m.j6.a1694.m11p.s029" corresp="#o.j6.a1694.m11p.s029">C'est un vase que Jésus-Christ a rempli de l'onction de son Esprit pendant qu'il a été sur la terre, et il en a fait une lampe luisante et ardente qui a éclairé toute son Église par la lumière de la vérité, et qui a toujours brûlé de zèle pour tous ses intérêts, auxquels il a consacré toute sa vie.</s>
+<s xml:id="m.j6.a1694.m11p.s030" corresp="#o.j6.a1694.m11p.s030">Rien des grandeurs de la terre ni des richesses du monde n'a été capable de l'occuper ni de l'arrêter.</s>
+<s xml:id="m.j6.a1694.m11p.s031" corresp="#o.j6.a1694.m11p.s031">Ç'a été un cœur humble, et par conséquent le cœur de Dieu même, selon la parole d'un saint docteur de l'Église, et il n'a eu d'ambition que pour la gloire du ciel.</s>
+<pb n="361v"/><s xml:id="m.j6.a1694.m11p.s032" corresp="#o.j6.a1694.m11p.s032">Tout son soin a été de se rendre un temple digne du Dieu vivant, en se purifiant sans cesse de l'amour de tout ce qui n'est pas Dieu, qu'il a toujours regardé comme des ordures qui souillent le corps et l'esprit.</s>
+<s xml:id="m.j6.a1694.m11p.s033" corresp="#o.j6.a1694.m11p.s033">Toujours plein de l'éternité et du désir de la patrie céleste, il n'a eu que du mépris pour toutes les choses temporelles et visibles, et il a vécu partout sur la terre comme dans un exil ou dans un pays étranger, renonçant à tout pour être toujours en état de suivre Jésus-Christ partout, ne tenant à rien et ne voulant rien posséder, encore moins qu'Abraham même, qui ne pensait qu'à suivre Dieu sans savoir où il allait.</s>
+<s xml:id="m.j6.a1694.m11p.s034" corresp="#o.j6.a1694.m11p.s034">Ce patriarche, si dégagé de tous les liens de la cupidité, ne voulut acheter dans la terre promise qu'une caverne pour servir de sépulcre à son corps.</s>
+<s xml:id="m.j6.a1694.m11p.s035" corresp="#o.j6.a1694.m11p.s035">M. Arnauld n'en a pas tant demandé.</s>
+<s xml:id="m.j6.a1694.m11p.s036" corresp="#o.j6.a1694.m11p.s036">Dans l'acte qui renferme ses dernières volontés, il n'a marqué désirer en détail rien d'autre qu'une sépulture pour son cœur dans cette maison, qu'il a toujours aimée et considérée comme une terre de bénédiction, comme une vraie terre promise.</s>
+<s xml:id="m.j6.a1694.m11p.s037" corresp="#o.j6.a1694.m11p.s037">Il a bien acheté ce sépulcre ; il l'a bien payé par tous les services qu'il nous a rendus si longtemps avec tant de charité.</s>
+<s xml:id="m.j6.a1694.m11p.s038" corresp="#o.j6.a1694.m11p.s038">Sa bouche nous a parlé, comme l'apôtre saint Paul le disait de lui-même aux Corinthiens ;</s>
+<s xml:id="m.j6.a1694.m11p.s039" corresp="#o.j6.a1694.m11p.s039">son cœur a été ouvert pour toutes les parties de l'Église dans tous ses besoins.</s>
+<s xml:id="m.j6.a1694.m11p.s040" corresp="#o.j6.a1694.m11p.s040">Mais c'est principalement pour cette maison que ce cœur s'est étendu, afin d'y faire demeurer toutes les âmes qui se sont ici consacrées au service de Dieu.</s>
+<s xml:id="m.j6.a1694.m11p.s041" corresp="#o.j6.a1694.m11p.s041">Elles ont pris part à ses liens et à sa joie, en souffrant par la tendresse de leur cœur avec leur père lorsqu'elles l'ont vu dans les souffrances, et en se réjouissant avec lui lorsqu'il a plu à Dieu de donner d'heureux succès à ses travaux.</s>
+<s xml:id="m.j6.a1694.m11p.s042" corresp="#o.j6.a1694.m11p.s042">Mais il les aimait toutes dans les entrailles de Jésus-Christ, comme saint Paul faisait ses enfants.</s>
+<pb n="360r"/><s xml:id="m.j6.a1694.m11p.s043" corresp="#o.j6.a1694.m11p.s043">S'il nous a tant aimées pendant sa vie, nous ne doutons point qu'il ne continue à nous aimer, et qu'il ne demande à Dieu pour nous, comme saint Paul, que notre charité croisse toujours de plus en plus en lumière et en intelligence, pour comprendre les saintes vérités qu'il nous a enseignées, afin que nous marchions jusqu'au jour de Jésus-Christ sans que notre course soit interrompue par aucune chute.</s>
+<pb n="360v"/><pb n="361r"/><s xml:id="m.j6.a1694.m11p.s044" corresp="#o.j6.a1694.m11p.s044">Nous recevons, Monsieur, ce précieux dépôt, que vous nous avez remis comme un monument inviolable de la charité qu'il aura toujours pour nous, qui doit sans cesse nous remettre nos obligations devant les yeux, et nous tâcherons de lui rendre tous les devoirs auxquels la piété et notre parfaite reconnaissance nous engagent.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

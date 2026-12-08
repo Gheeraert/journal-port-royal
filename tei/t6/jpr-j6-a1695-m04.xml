@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1695.m04">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : avril 1695 : Semaine sainte ; mort de Jean Landax [?], enterré à Port-Royal ; processions pour la pluie ; mort de Mlle de Pomponne (fol. 363r–364r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1695.m04">
+<pb n="363r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f775.item"/>
+<head><s xml:id="o.j6.a1695.m04.s001"><lb n="1"/>Auril</s></head>
+<p><s xml:id="o.j6.a1695.m04.s002"><lb n="2"/>Le Vendredy <choice><abbr>S.t</abbr><expan>Saint</expan></choice> 1.er du Mois <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> des Essarts officia <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Mabile Diacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner Soudiacre</s>
+<s xml:id="o.j6.a1695.m04.s003">Les <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> chanterent les <foreign xml:lang="la" rend="underline">Agios</foreign> &amp; les reproches</s></p>
+<p><s xml:id="o.j6.a1695.m04.s004"><lb n="3"/>Le Samedy <choice><abbr>S.t</abbr><expan>Saint</expan></choice> les mêmes officierent</s></p>
+<p><s xml:id="o.j6.a1695.m04.s005"><lb n="4"/>La Procession de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert ne vint point le Lundy de Pasques</s></p>
+<p><s xml:id="o.j6.a1695.m04.s006"><lb n="5"/>Le Dimanche de l'oct. de Pasques 10.e du Mois <add place="above">apres Vespres</add> Le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert porta les <choice><abbr>S.S.</abbr><expan>Saints Sacremens</expan></choice> a <unclear>Jean Landax</unclear> qui étoit tombé malade <add place="above">au chasteau</add> de Vaumurier d'vne fluction sur la poitrine le Jeudy precedent 7.e du Mois le Matin, tous nos gens y furent.</s>
+<s xml:id="o.j6.a1695.m04.s007">Il empira toujours et mourut vers Midy le Mardy suiuant 12.e</s>
+<s xml:id="o.j6.a1695.m04.s008">Cette maladie étoit vne rechute ayant
+<pb n="363v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f776.item"/><fw type="head" place="top-right">1695. Auril</fw><lb n="1"/>eu la fieure tierce ce Carême dont il se croyoit fort bien guery, mangeant et dormant bien.</s></p>
+<p><s xml:id="o.j6.a1695.m04.s009"><lb n="2"/><del rend="strikethrough">Le d.</del> L'on sonna le glaix a Midy icy, ce que l'on n'a pas accoutumé de faire</s></p>
+<p><s xml:id="o.j6.a1695.m04.s010"><lb n="3"/>Le Mecredy 13. Apres tierces l'on apporta le Corps qui auoit été porté auparauant a <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert par ceux que le defunt y auoit destinez.</s>
+<s xml:id="o.j6.a1695.m04.s011"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé le presenta a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner au <del rend="strikethrough">heure</del> lieu ordinaire et harangua,</s>
+<s xml:id="o.j6.a1695.m04.s012"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner apres auoir repondu le pria de vouloir assister a la Messe et au seruice</s>
+<s xml:id="o.j6.a1695.m04.s013">Il n'y auoit que luy et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> L'hermite d'Ecclesiastique icy <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace s'étant fait seigner pour vn rhume</s>
+<s xml:id="o.j6.a1695.m04.s014">Il auoit fatigué pour le defunt ayant passé aupres de luy vne partie de la nuit <del rend="strikethrough">du Lundy</del> de sa mort</s>
+<s xml:id="o.j6.a1695.m04.s015">Il n'en reuint qu'a plus d'vne heure apres Minuit</s>
+<s xml:id="o.j6.a1695.m04.s016"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner y alla le reste de la nuit jusque vers la grande Messe que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace y retourna et y demeura jusqu'a ce qu'il fut expiré.</s></p>
+<p><s xml:id="o.j6.a1695.m04.s017"><lb n="4"/>J'oubliois a dire que le jour même de sa mort l'on dit apres None que l'on sonna a deux heures Vespres et les 3. Nocturnes des Morts sans chanter pour le defunt.</s></p>
+<p><s xml:id="o.j6.a1695.m04.s018"><lb n="5"/>Le Corps ayant <add place="above">donc</add> esté apporté dans l'Eglise <add place="above">comme il est dit cy dessus</add> l'on dit Laudes, puis la Messe chantée &amp; l'Enterrement</s>
+<s xml:id="o.j6.a1695.m04.s019">Il ordonna que l'on ne luy fit point de bierre et nomma ses porteurs a qui il voulut qu'on donna vn Ecu.</s>
+<s xml:id="o.j6.a1695.m04.s020">C'étoit les deux Jardiniers de
+<pb n="364r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f777.item"/><fw type="head" place="top-right">1695 Auril</fw><fw type="folio" place="top-right">364</fw><lb n="1"/>Vaumurier Nicolas Louuain &amp; Denis, <unclear>Tranchant</unclear> et Bourdon</s></p>
+<p><s xml:id="o.j6.a1695.m04.s021"><lb n="2"/>Le Vendredy 15. l'on chanta a l'ordinaire la Messe et le <foreign xml:lang="la" rend="underline">Libera</foreign> pour <choice><abbr>Mad.</abbr><expan>Madame</expan></choice> de Longueuille</s></p>
+<p><s xml:id="o.j6.a1695.m04.s022"><lb n="3"/>Le Mardy 19, Mecredy 20, &amp; Vendredy 22. l'on fit chaque jour vne Procession pour demander de la pluye, la secheresse etant tres grande.</s>
+<s xml:id="o.j6.a1695.m04.s023">On y dit les <foreign xml:lang="la" rend="underline">Miserere</foreign> sans chanter.</s>
+<s xml:id="o.j6.a1695.m04.s024">Il commenca a pleuuoir des la premiere, et il a continué depuis</s></p>
+<p><s xml:id="o.j6.a1695.m04.s025"><lb n="4"/>Le Samedy 23. a huit heures du Matin <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace donna les <choice><abbr>S.S.</abbr><expan>Saints Sacremens</expan></choice> a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Francoise Beatrice qui étoit dans son huitieme d'vn mal de côté auec fieure que l'on craignoit estre pluresie d'abord, Mais n'etoit que rhumatisme.</s>
+<s xml:id="o.j6.a1695.m04.s026"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Clerc y assista auec les deux <choice><abbr>Eccles.</abbr><expan>Ecclesiastiques</expan></choice> d'icy <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> L'hermite.</s></p>
+<p><s xml:id="o.j6.a1695.m04.s027"><lb n="5"/>L'on auoit dit la veille apres Vespres Vespres et vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts sans chanter pour le bout de l'An de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <unclear>Ariste</unclear> que l'on auoit appris il y auoit peu de jours par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> son frere nous auoir laissé par son testament 400 <choice><abbr>lt</abbr><expan>liures</expan></choice></s>
+<s xml:id="o.j6.a1695.m04.s028">Ce jour cy l'on acheua le seruice apres Tierces,</s>
+<s xml:id="o.j6.a1695.m04.s029">On ne chanta point Laudes Mais seulement la Messe auec le <foreign xml:lang="la" rend="underline">Libera</foreign></s>
+<s xml:id="o.j6.a1695.m04.s030">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Clerc qui étoit venu la veille.</s></p>
+<p><s xml:id="o.j6.a1695.m04.s031"><lb n="6"/>Le Samedy 30. L'on apprit la mort de <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Pomponne fille de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Marquis et agée de 5. Mois moins quatre jours, et que l'on l'apporteroit icy pour y estre enterrée auec ses proches</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1695.m04">
+<pb n="363r"/>
+<head><s xml:id="m.j6.a1695.m04.s001" corresp="#o.j6.a1695.m04.s001">Avril.</s></head>
+<p><s xml:id="m.j6.a1695.m04.s002" corresp="#o.j6.a1695.m04.s002">Le Vendredi saint, 1er du mois, M. des Essarts officia, M. Mabile diacre, M. Marigner sous-diacre.</s>
+<s xml:id="m.j6.a1695.m04.s003" corresp="#o.j6.a1695.m04.s003">Ces messieurs chantèrent les Agios et les reproches.</s></p>
+<p><s xml:id="m.j6.a1695.m04.s004" corresp="#o.j6.a1695.m04.s004">Le Samedi saint, les mêmes officièrent.</s></p>
+<p><s xml:id="m.j6.a1695.m04.s005" corresp="#o.j6.a1695.m04.s005">La procession de Saint-Lambert ne vint point le lundi de Pâques.</s></p>
+<p><s xml:id="m.j6.a1695.m04.s006" corresp="#o.j6.a1695.m04.s006">Le dimanche de l'octave de Pâques, 10 du mois, après vêpres, le curé de Saint-Lambert porta les sacrements à Jean Landax [?], qui était tombé malade au château de Vaumurier d'une fluxion sur la poitrine le jeudi précédent, 7 du mois, au matin ; tous nos gens y furent.</s>
+<s xml:id="m.j6.a1695.m04.s007" corresp="#o.j6.a1695.m04.s007">Il empira toujours et mourut vers midi le mardi suivant, 12.</s>
+<pb n="363v"/><s xml:id="m.j6.a1695.m04.s008" corresp="#o.j6.a1695.m04.s008">Cette maladie était une rechute, car il avait eu la fièvre tierce ce carême, dont il se croyait fort bien guéri, mangeant et dormant bien.</s></p>
+<p><s xml:id="m.j6.a1695.m04.s009" corresp="#o.j6.a1695.m04.s009">L'on sonna le glas à midi ici, ce que l'on n'a pas accoutumé de faire.</s></p>
+<p><s xml:id="m.j6.a1695.m04.s010" corresp="#o.j6.a1695.m04.s010">Le mercredi 13, après tierce, l'on apporta le corps, qui avait été porté auparavant à Saint-Lambert par ceux que le défunt y avait destinés.</s>
+<s xml:id="m.j6.a1695.m04.s011" corresp="#o.j6.a1695.m04.s011">M. le curé le présenta à M. Marigner au lieu ordinaire et le harangua.</s>
+<s xml:id="m.j6.a1695.m04.s012" corresp="#o.j6.a1695.m04.s012">M. Marigner, après avoir répondu, le pria de vouloir assister à la messe et au service.</s>
+<s xml:id="m.j6.a1695.m04.s013" corresp="#o.j6.a1695.m04.s013">Il n'y avait que lui et M. L'Hermite d'ecclésiastiques ici, M. Eustace s'étant fait saigner pour un rhume.</s>
+<s xml:id="m.j6.a1695.m04.s014" corresp="#o.j6.a1695.m04.s014">Il s'était fatigué pour le défunt, ayant passé auprès de lui une partie de la nuit de sa mort.</s>
+<s xml:id="m.j6.a1695.m04.s015" corresp="#o.j6.a1695.m04.s015">Il n'en revint qu'à plus d'une heure après minuit.</s>
+<s xml:id="m.j6.a1695.m04.s016" corresp="#o.j6.a1695.m04.s016">M. Marigner y alla le reste de la nuit, jusque vers la grand-messe, que M. Eustace y retourna et y demeura jusqu'à ce qu'il fût expiré.</s></p>
+<p><s xml:id="m.j6.a1695.m04.s017" corresp="#o.j6.a1695.m04.s017">J'oubliais de dire que le jour même de sa mort, après none, que l'on sonna à deux heures, l'on dit vêpres et les trois nocturnes des morts sans chanter pour le défunt.</s></p>
+<p><s xml:id="m.j6.a1695.m04.s018" corresp="#o.j6.a1695.m04.s018">Le corps ayant donc été apporté dans l'église, comme il est dit ci-dessus, l'on dit laudes, puis la messe chantée et l'enterrement.</s>
+<s xml:id="m.j6.a1695.m04.s019" corresp="#o.j6.a1695.m04.s019">Il avait ordonné que l'on ne lui fît point de bière, et nommé ses porteurs, à qui il voulut qu'on donnât un écu.</s>
+<pb n="364r"/><s xml:id="m.j6.a1695.m04.s020" corresp="#o.j6.a1695.m04.s020">C'étaient les deux jardiniers de Vaumurier, Nicolas Louvain et Denis, Tranchant [?] et Bourdon.</s></p>
+<p><s xml:id="m.j6.a1695.m04.s021" corresp="#o.j6.a1695.m04.s021">Le vendredi 15, l'on chanta à l'ordinaire la messe et le Libera pour Mme de Longueville.</s></p>
+<p><s xml:id="m.j6.a1695.m04.s022" corresp="#o.j6.a1695.m04.s022">Le mardi 19, le mercredi 20 et le vendredi 22, l'on fit chaque jour une procession pour demander de la pluie, la sécheresse étant très grande.</s>
+<s xml:id="m.j6.a1695.m04.s023" corresp="#o.j6.a1695.m04.s023">On y dit les Miserere sans chanter.</s>
+<s xml:id="m.j6.a1695.m04.s024" corresp="#o.j6.a1695.m04.s024">Il commença à pleuvoir dès la première, et il a continué depuis.</s></p>
+<p><s xml:id="m.j6.a1695.m04.s025" corresp="#o.j6.a1695.m04.s025">Le samedi 23, à huit heures du matin, M. Eustace donna les sacrements à ma sœur Françoise-Béatrice, qui était dans son huitième jour d'un mal de côté avec fièvre, que l'on craignait d'abord être une pleurésie, mais qui n'était qu'un rhumatisme.</s>
+<s xml:id="m.j6.a1695.m04.s026" corresp="#o.j6.a1695.m04.s026">M. le Clerc y assista avec les deux ecclésiastiques d'ici, M. Marigner et M. L'Hermite.</s></p>
+<p><s xml:id="m.j6.a1695.m04.s027" corresp="#o.j6.a1695.m04.s027">L'on avait dit la veille, après vêpres, vêpres et un nocturne des morts sans chanter pour le bout de l'an de M. Ariste [?], dont l'on avait appris, il y avait peu de jours, par M. son frère, qu'il nous avait laissé par son testament 400 livres.</s>
+<s xml:id="m.j6.a1695.m04.s028" corresp="#o.j6.a1695.m04.s028">Ce jour-ci, l'on acheva le service après tierce.</s>
+<s xml:id="m.j6.a1695.m04.s029" corresp="#o.j6.a1695.m04.s029">On ne chanta point laudes, mais seulement la messe avec le Libera.</s>
+<s xml:id="m.j6.a1695.m04.s030" corresp="#o.j6.a1695.m04.s030">Ce fut M. le Clerc, qui était venu la veille.</s></p>
+<p><s xml:id="m.j6.a1695.m04.s031" corresp="#o.j6.a1695.m04.s031">Le samedi 30, l'on apprit la mort de Mlle de Pomponne, fille de M. le marquis, âgée de cinq mois moins quatre jours, et que l'on l'apporterait ici pour y être enterrée avec ses proches.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

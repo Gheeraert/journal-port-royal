@@ -1,0 +1,51 @@
+name: Publication
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+env:
+  # Version d'Aldines utilisée pour générer le site (commit fixé).
+  ALDINES_REF: 8d38f773b366948d60baecb1a428e45a1eff6132
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installer Pandoc et Aldines
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc
+          pip install "git+https://github.com/gheeraert/aldines@${ALDINES_REF}"
+      - name: Vérifier le corpus
+        run: python -m aldines check aldines-jpr.json
+      - name: Générer le site
+        run: python -m aldines build aldines-jpr.json
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

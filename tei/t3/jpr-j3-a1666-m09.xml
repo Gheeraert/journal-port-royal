@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j3.a1666.m09">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. III : septembre 1666 (fol. 219v–220r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17776</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b525094090</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j3.a1666.m09">
+<head><s xml:id="o.j3.a1666.m09.s001"><lb n="1"/>38. Acte Du 2. Sept. 1666.</s></head>
+<p><s xml:id="o.j3.a1666.m09.s002"><lb n="2"/>Aujourd'huy Jeudy <choice><abbr>2<hi rend="sup">e.</hi></abbr><expan>deuxième</expan></choice> Septembre
+<lb n="3"/>de la presente année 1666. le <choice><abbr>S<hi rend="sup">r.</hi></abbr><expan>Sieur</expan></choice> Soupiche
+<lb n="4"/>nous vint declarer que le sujet pour lequel il
+<lb n="5"/>refuse les Sacremens à notre Sœur malade
+<lb n="6"/>n'est pas le refus de la signature, demeurant
+<lb n="7"/>lui même d'accord que nous ne la devons pas
+<lb n="8"/>faire dans la disposition où nous <choice><abbr>n<hi rend="sup">s.</hi></abbr><expan>nous</expan></choice> <choice><abbr>trouvōs</abbr><expan>trouvons</expan></choice>
+<lb n="9"/>de ne pouvoir admettre dans notre esprit la
+<lb n="10"/>creance d'un fait contesté, mais que la seule
+<lb n="11"/>chose qu'il nous demande est de changer de
+<fw type="catch" place="bottom">disp.</fw><pb n="219v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f444.item"/><lb n="1"/>disposition pour nous raporter au jugement que
+<lb n="2"/>le Pape et les Evêques ont rendu du fait de <choice><abbr>Jansen.</abbr><expan>Jansenius</expan></choice></s>
+<s xml:id="o.j3.a1666.m09.s003"><lb n="3"/>Cette seule raison est celle pour laquelle il ne
+<lb n="4"/>craint point d'abandonner une ame rachetée
+<lb n="5"/>par le sang de <choice><abbr>J.C.</abbr><expan>Jesus-Christ</expan></choice> en l'extremité de la mort.</s>
+<s xml:id="o.j3.a1666.m09.s004"><lb n="6"/>Il dit qu'il est prêt d'aller comparoître devant
+<lb n="7"/>son tribunal terrible pour repondre de cette
+<lb n="8"/>conduite si extraordinaire; en même tems il
+<lb n="9"/>refuse d'aller trouver <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> pour l'informer
+<lb n="10"/>de l'état où est notre chere Sœur, mais il ne
+<lb n="11"/>veut pas même se donner la peine de lui en
+<lb n="12"/>écrire un mot, comme elle l'en a suplié
+<lb n="13"/>instamment, et toute la raison qu'il lui
+<lb n="14"/>rend de ce refus est qu'il a des ordres suffisans
+<lb n="15"/>aiant entendu parler de la signature à <choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice>
+<lb n="16"/>de Paris avant que d'être établi en cette Maison
+<lb n="17"/>et qu'il a depuis cela reçu des ordres de luy
+<lb n="18"/>par un des Gardes du Roy.</s></p>
+<p><s xml:id="o.j3.a1666.m09.s005"><lb n="19"/>Ce même jour à la même heure savoir
+<lb n="20"/>à 8. <choice><abbr>h.</abbr><expan>heures</expan></choice> et demie du matin le present acte a
+<lb n="21"/>été lu <choice><abbr>aud.</abbr><expan>audit</expan></choice> <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Soupiche à ce qu'il eut à
+<lb n="22"/>declarer s'il demeuroit d'accord du contenu en
+<lb n="23"/>icelui, ce qu'il nous a volontiers confirmé,
+<lb n="24"/>assurant qu'il n'y avoit rien que de vray, et
+<lb n="25"/>disant seulement que ce n'étoit pas de sa
+<lb n="26"/>conduite mais de celle de l'Eglise dont nous
+<lb n="27"/>nous plaignions en cette rencontre.</s>
+<s xml:id="o.j3.a1666.m09.s006">Puis il a
+<lb n="28"/>dit que quand même nous ne croirions pas le
+<fw type="catch" place="bottom">fait</fw><pb n="220r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f445.item"/><fw type="folio" place="top-right">220.</fw><lb n="1"/>le fait de Jansenius, si neanmoins nous voulions bien
+<lb n="2"/>signer sans declarer notre disposition là dessus, il <choice><abbr>n<hi rend="sup">s.</hi></abbr><expan>nous</expan></choice>
+<lb n="3"/>donneroit aussitôt les <choice><abbr>SS.</abbr><expan>Saints</expan></choice> Sacremens.</s>
+<s xml:id="o.j3.a1666.m09.s007">C'est de quoi
+<lb n="4"/>peuvent particulierement rendre temoignage les
+<lb n="5"/>soussignées par le present acte que nous entendons
+<lb n="6"/>être joint à celui que nous allons dresser pour
+<lb n="7"/>informer plus particulierement de tout ce qui s'est
+<lb n="8"/>passé en cette occasion, et ensuite faire toutes
+<lb n="9"/>ensemble nos opositions et apels, comme celles qui
+<lb n="10"/>se sont trouvées presentes les ont faits <choice><abbr>aud.</abbr><expan>audit</expan></choice> Sieur
+<lb n="11"/>Soupiche, lui declarant que c'étoit au nom de
+<lb n="12"/>toute la Communauté que nous en apelions
+<lb n="13"/>à tous les tribunaux et même à celui de <choice><abbr>J.C.</abbr><expan>Jesus-Christ</expan></choice> où
+<lb n="14"/><choice><abbr>notred.</abbr><expan>notredite</expan></choice> Sœur malade lui avoit dit expressement
+<lb n="15"/>qu'elle le citoit pour comparoître après elle en
+<lb n="16"/>cas que Dieu la retirât de ce monde.</s>
+<s xml:id="o.j3.a1666.m09.s008">Fait et
+<lb n="17"/>dressé en notre Monastere de <choice><abbr>P.R.</abbr><expan>Port-Royal</expan></choice> des <choice><abbr>Ch.</abbr><expan>Champs</expan></choice> <choice><abbr>led.</abbr><expan>ledit</expan></choice>
+<lb n="18"/>jour et an que dessus, relu et signé de nos
+<lb n="19"/>seings ce <choice><abbr>4<hi rend="sup">e.</hi></abbr><expan>quatrième</expan></choice> de Septembre de la presente année
+<lb n="20"/>1666. ainsi signé.</s></p>
+<list>
+<item><s xml:id="o.j3.a1666.m09.s009"><lb n="21"/><choice><abbr>S.</abbr><expan>Sœur</expan></choice> Marie de <choice><abbr>S<hi rend="sup">te.</hi></abbr><expan>Sainte</expan></choice> Madeleine Prieure de <choice><abbr>P.R.D.C.</abbr><expan>Port-Royal des Champs</expan></choice></s></item>
+<item><s xml:id="o.j3.a1666.m09.s010"><lb n="22"/><choice><abbr>S.</abbr><expan>Sœur</expan></choice> Angelique de <choice><abbr>S<hi rend="sup">t.</hi></abbr><expan>Saint</expan></choice> Jean</s></item>
+<item><s xml:id="o.j3.a1666.m09.s011"><lb n="23"/><choice><abbr>S.</abbr><expan>Sœur</expan></choice> Marie Charlotte de <choice><abbr>S<hi rend="sup">te.</hi></abbr><expan>Sainte</expan></choice> Claire</s></item>
+<item><s xml:id="o.j3.a1666.m09.s012"><lb n="24"/><choice><abbr>S.</abbr><expan>Sœur</expan></choice> Anne de <choice><abbr>S<hi rend="sup">te.</hi></abbr><expan>Sainte</expan></choice> Gertrude</s></item>
+<item><s xml:id="o.j3.a1666.m09.s013"><lb n="25"/><choice><abbr>S.</abbr><expan>Sœur</expan></choice> Louise de <choice><abbr>S<hi rend="sup">te.</hi></abbr><expan>Sainte</expan></choice> Eugenie</s></item>
+<item><s xml:id="o.j3.a1666.m09.s014"><lb n="26"/><choice><abbr>S.</abbr><expan>Sœur</expan></choice> Caterine de <choice><abbr>S<hi rend="sup">te.</hi></abbr><expan>Sainte</expan></choice> Hildegarde</s></item>
+<item><s xml:id="o.j3.a1666.m09.s015"><lb n="27"/><choice><abbr>S.</abbr><expan>Sœur</expan></choice> Agnès de <choice><abbr>S<hi rend="sup">te.</hi></abbr><expan>Sainte</expan></choice> Thecle</s></item>
+<item><s xml:id="o.j3.a1666.m09.s016"><lb n="28"/><choice><abbr>S.</abbr><expan>Sœur</expan></choice> Caterine de <choice><abbr>S<hi rend="sup">te.</hi></abbr><expan>Sainte</expan></choice> Suzanne</s></item>
+<item><s xml:id="o.j3.a1666.m09.s017"><lb n="29"/><choice><abbr>S.</abbr><expan>Sœur</expan></choice> Charlotte de <choice><abbr>S<hi rend="sup">t.</hi></abbr><expan>Saint</expan></choice> Bernard, <choice><abbr>S.</abbr><expan>Sœur</expan></choice> <choice><abbr>Mad<hi rend="sup">ne.</hi></abbr><expan>Madeleine</expan></choice> de <choice><abbr>S<hi rend="sup">te.</hi></abbr><expan>Sainte</expan></choice> Christine</s></item>
+</list>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j3.a1666.m09">
+<head><s xml:id="m.j3.a1666.m09.s001" corresp="#o.j3.a1666.m09.s001">Trente-huitième acte, du 2 septembre 1666.</s></head>
+<p><pb n="219v"/><s xml:id="m.j3.a1666.m09.s002" corresp="#o.j3.a1666.m09.s002">Aujourd'hui, jeudi deux septembre de la présente année 1666, le sieur Soupiche est venu nous déclarer que le motif pour lequel il refuse les sacrements à notre sœur malade n'est pas le refus de la signature, convenant lui-même que nous ne devons pas la faire dans la disposition où nous nous trouvons, de ne pouvoir admettre dans notre esprit la croyance d'un fait contesté ; mais que la seule chose qu'il nous demande est de changer de disposition, pour nous en rapporter au jugement que le pape et les évêques ont rendu sur le fait de Jansénius.</s>
+<s xml:id="m.j3.a1666.m09.s003" corresp="#o.j3.a1666.m09.s003">Cette seule raison est celle pour laquelle il ne craint point d'abandonner une âme rachetée par le sang de Jésus-Christ à l'extrémité de la mort.</s>
+<s xml:id="m.j3.a1666.m09.s004" corresp="#o.j3.a1666.m09.s004">Il dit qu'il est prêt à aller comparaître devant son tribunal terrible pour répondre de cette conduite si extraordinaire ; en même temps il refuse d'aller trouver M. l'Archevêque pour l'informer de l'état où est notre chère sœur, et il ne veut même pas se donner la peine de lui en écrire un mot, comme elle l'en a instamment supplié ; et toute la raison qu'il lui donne de ce refus est qu'il a des ordres suffisants, ayant entendu M. de Paris parler de la signature avant d'être établi en cette maison, et qu'il a reçu depuis lors des ordres de lui par un des gardes du Roi.</s></p>
+<p><s xml:id="m.j3.a1666.m09.s005" corresp="#o.j3.a1666.m09.s005">Ce même jour, à la même heure, à savoir à huit heures et demie du matin, le présent acte a été lu audit sieur Soupiche, afin qu'il eût à déclarer s'il était d'accord avec son contenu ; ce qu'il nous a volontiers confirmé, assurant qu'il n'y avait rien que de vrai, et disant seulement que ce n'était pas de sa conduite, mais de celle de l'Église, que nous nous plaignions en cette rencontre.</s>
+<pb n="220r"/><s xml:id="m.j3.a1666.m09.s006" corresp="#o.j3.a1666.m09.s006">Puis il a dit que, quand même nous ne croirions pas le fait de Jansénius, si néanmoins nous voulions bien signer sans déclarer là-dessus notre disposition, il nous donnerait aussitôt les saints sacrements.</s>
+<s xml:id="m.j3.a1666.m09.s007" corresp="#o.j3.a1666.m09.s007">C'est de quoi peuvent particulièrement rendre témoignage les soussignées, par le présent acte, que nous entendons voir joint à celui que nous allons dresser pour informer plus particulièrement de tout ce qui s'est passé en cette occasion, et faire ensuite toutes ensemble nos oppositions et nos appels, comme celles qui se sont trouvées présentes les ont faits audit sieur Soupiche, en lui déclarant que c'était au nom de toute la communauté que nous en appelions à tous les tribunaux, et même à celui de Jésus-Christ, où notredite sœur malade lui avait dit expressément qu'elle le citait à comparaître après elle, au cas où Dieu la retirerait de ce monde.</s>
+<s xml:id="m.j3.a1666.m09.s008" corresp="#o.j3.a1666.m09.s008">Fait et dressé en notre monastère de Port-Royal des Champs, lesdits jour et an que dessus ; relu et signé de nos seings ce quatre septembre de la présente année 1666 ; ainsi signé :</s></p>
+<list>
+<item><s xml:id="m.j3.a1666.m09.s009" corresp="#o.j3.a1666.m09.s009">Sœur Marie de Sainte-Madeleine, prieure de Port-Royal des Champs.</s></item>
+<item><s xml:id="m.j3.a1666.m09.s010" corresp="#o.j3.a1666.m09.s010">Sœur Angélique de Saint-Jean.</s></item>
+<item><s xml:id="m.j3.a1666.m09.s011" corresp="#o.j3.a1666.m09.s011">Sœur Marie-Charlotte de Sainte-Claire.</s></item>
+<item><s xml:id="m.j3.a1666.m09.s012" corresp="#o.j3.a1666.m09.s012">Sœur Anne de Sainte-Gertrude.</s></item>
+<item><s xml:id="m.j3.a1666.m09.s013" corresp="#o.j3.a1666.m09.s013">Sœur Louise de Sainte-Eugénie.</s></item>
+<item><s xml:id="m.j3.a1666.m09.s014" corresp="#o.j3.a1666.m09.s014">Sœur Catherine de Sainte-Hildegarde.</s></item>
+<item><s xml:id="m.j3.a1666.m09.s015" corresp="#o.j3.a1666.m09.s015">Sœur Agnès de Sainte-Thècle.</s></item>
+<item><s xml:id="m.j3.a1666.m09.s016" corresp="#o.j3.a1666.m09.s016">Sœur Catherine de Sainte-Suzanne.</s></item>
+<item><s xml:id="m.j3.a1666.m09.s017" corresp="#o.j3.a1666.m09.s017">Sœur Charlotte de Saint-Bernard, Sœur Madeleine de Sainte-Christine.</s></item>
+</list>
+      </div>
+    </body>
+  </text>
+</TEI>

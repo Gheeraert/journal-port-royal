@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1690.m05">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mai 1690 : Rogations ; ouverture du Jubilé à la Pentecôte et stations ; Fête-Dieu (fol. 295r–297r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1690.m05">
+<pb n="295r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f635.item"/>
+<fw type="head" place="top-right">1690</fw>
+<fw type="folio" place="top-right">295</fw>
+<head><s xml:id="o.j6.a1690.m05.s001"><lb n="1"/>May</s></head>
+<p><s xml:id="o.j6.a1690.m05.s002"><lb n="2"/>Le Mecredy 3.e La Procession de Montigny arriua vn peu deuant 6 heures chantant vn <choice><abbr>R.</abbr><expan>Repons</expan></choice> et en suite Regina.</s>
+<s xml:id="o.j6.a1690.m05.s003">Apres Prime <add place="above"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé</add> <del rend="strikethrough">et</del> dit la Messe Conuentuelle.</s>
+<s xml:id="o.j6.a1690.m05.s004">Puis l'on fut dire Pretiosa au Chapitre.</s>
+<s xml:id="o.j6.a1690.m05.s005">Et en suite l'on fit la Procession au Jardin.</s>
+<s xml:id="o.j6.a1690.m05.s006">L'on n'y auoit point esté la veille a cause de la pluye</s>
+<s xml:id="o.j6.a1690.m05.s007">C'est pourquoy l'on fut chez <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertu et <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Longueville ce jour cy et on fit comme il a esté marqué l'Année passée, excepté qu'en reuenant par l'allée des groseillers au lieu de gagner le paué l'on prit la petite allée de trauerse proche des degrez du Canal et de <add place="above">la l'on entra</add> celle dans la petite la plus proche pour prendre l'allée d'entrée du Jardin et en suite tourner dans celle du Dortoir pour reuenir au Cloitre par <del rend="strikethrough">celle de</del> S. Paulin.</s>
+<s xml:id="o.j6.a1690.m05.s008">L'on finissoit les Litanies en entrant dans le Choeur et on disoit Fili Dei quand les anciennes monterent aux chaises De sorte qu'il ne fut point besoin de se remettre a genoux</s></p>
+<p><s xml:id="o.j6.a1690.m05.s009"><lb n="3"/>Le Lundy l'on auoit fait la Procession come il a esté marqué l'année passée que l'on la deuoit faire ce jour cy si la pluye n'auoit point pris en chemin.</s>
+<s xml:id="o.j6.a1690.m05.s010">L'on acheua les Litanies dans la basse Cour et l'on y commenca <foreign xml:lang="la" rend="underline">Regina</foreign></s>
+<pb n="295v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f636.item"/><fw type="head" place="top-right">May 1690.</fw></p>
+<p><s xml:id="o.j6.a1690.m05.s011"><lb n="1"/>Le Mardy 9.e Apres Vespres <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace donna les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Domitile</s></p>
+<p><s xml:id="o.j6.a1690.m05.s012"><lb n="2"/>Le Samedy 1<del rend="strikethrough">4</del>3.e veille de la Pentecoste l'on leut a l'Assemblée la Bulle et le Mandement de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Archeuêque pour le Jubilé dont on deuoit faire l'ouuerture le lendemain.</s></p>
+<p><s xml:id="o.j6.a1690.m05.s013"><lb n="3"/>Le Dimanche 14. Jour de la Pentecoste l'on dit Pretiosa en suite de Prime, Et apres la 1.re Messe <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner leut aux domestiques dans l'Eglise la Bulle et le Mandement &amp; leur parla dessus.</s>
+<s xml:id="o.j6.a1690.m05.s014">A huit heures et demie l'on fit l'ouuerture du Jubilé par vne Procession ou l'on chanta les Litanies du S. Esprit.</s>
+<s xml:id="o.j6.a1690.m05.s015">En rentrant <add place="above">dans</add> le Choeur au retour de la Procession l'on tira les dons.</s></p>
+<p><s xml:id="o.j6.a1690.m05.s016"><lb n="4"/>Le Mardy 16. A Midy la Procession de la Confrerie du <choice><abbr>S. S.</abbr><expan>Saint Sacrement</expan></choice> arriua dans nôtre Eglise.</s>
+<s xml:id="o.j6.a1690.m05.s017">Il en vint encore vne le lendemain.</s>
+<s xml:id="o.j6.a1690.m05.s018">Je ne scay si c'est Villepreux</s></p>
+<p><s xml:id="o.j6.a1690.m05.s019"><lb n="5"/>Le Mecredy 17. Vendredy 19. et Samedy 20.e l'on jeusna pour les quatre temps &amp; le Jubilé.</s>
+<s xml:id="o.j6.a1690.m05.s020">L'on fit aussi les Stations tous ces trois jours en la maniere qu'elles sont marquées dans la fueille icy jointe qui fut exposée au Choeur.</s>
+<s xml:id="o.j6.a1690.m05.s021">L'on exposa au petit Choeur le Reliquaire de <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertu ou est vne relique de S. Jean Baptiste &amp; S. Laurens, La Station etant a ces deux saints</s>
+<pb n="297r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f639.item"/><fw type="head" place="top-right">May Juin 1690</fw><fw type="folio" place="top-right">297</fw></p>
+<p><s xml:id="o.j6.a1690.m05.s022"><lb n="1"/>Le Vendredy &amp; le Samedy Vne des Stations se fit a la <choice><abbr>Chap.</abbr><expan>Chappelle</expan></choice> des Reliques come il est marqué dans le billet, Mais l'on ne les exposa pas toutes Mais seulement quelques vnes.</s></p>
+<p><s xml:id="o.j6.a1690.m05.s023"><lb n="2"/>A celle du Samedy qui se fit au petit Cemetiere de S. Bernard l'on exposa sa figure et celle de S. Benoist</s></p>
+<p><s xml:id="o.j6.a1690.m05.s024"><lb n="3"/>Pour ce qui est de l'heure des Stations l'on ne les fit pas a deux heures, Mais apres None qui se dirent comme a l'ordinaire a deux heures et demie parce que l'on prit cette heure la pour les Stations des domestiques qui ne les auroient pas pu faire en entendant chanter, et a qui on auoit donné cette heure de deux heures en leur parlant pour le Jubilé</s></p>
+<p><s xml:id="o.j6.a1690.m05.s025"><lb n="4"/>Le Dimanche 21. Jour de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Trinité l'on communia pour le Jubilé, au moins la plus part</s></p>
+<p><s xml:id="o.j6.a1690.m05.s026"><lb n="5"/>Le Jeudy 25. Jour du S. Sacrement <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Granges officia &amp; porta le <choice><abbr>S. S.</abbr><expan>Saint Sacrement</expan></choice> a la <del rend="strikethrough">paroisse</del> <add place="above">procession</add> accompagné de <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> de Beaupuits &amp; de l'Abbé Leger qui deuoit prescher l'apres disner.</s>
+<s xml:id="o.j6.a1690.m05.s027"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Eustace, Janvier Marigner &amp; Sanson porterent le daix, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite encensa.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1690.m05">
+<pb n="295r"/>
+<head><s xml:id="m.j6.a1690.m05.s001" corresp="#o.j6.a1690.m05.s001">Mai.</s></head>
+<p><s xml:id="m.j6.a1690.m05.s002" corresp="#o.j6.a1690.m05.s002">Le mercredi 3, la procession de Montigny arriva un peu avant six heures en chantant un répons, et ensuite le Regina.</s>
+<s xml:id="m.j6.a1690.m05.s003" corresp="#o.j6.a1690.m05.s003">Après prime, M. le curé dit la messe conventuelle.</s>
+<s xml:id="m.j6.a1690.m05.s004" corresp="#o.j6.a1690.m05.s004">Puis on alla dire Pretiosa au chapitre.</s>
+<s xml:id="m.j6.a1690.m05.s005" corresp="#o.j6.a1690.m05.s005">Et ensuite on fit la procession au jardin.</s>
+<s xml:id="m.j6.a1690.m05.s006" corresp="#o.j6.a1690.m05.s006">On n'y était point allé la veille à cause de la pluie.</s>
+<s xml:id="m.j6.a1690.m05.s007" corresp="#o.j6.a1690.m05.s007">C'est pourquoi on alla ce jour-ci chez Mlle de Vertus et chez Mme de Longueville, et on fit comme il a été marqué l'année passée, excepté qu'en revenant par l'allée des groseilliers, au lieu de gagner le pavé, on prit la petite allée de traverse près des degrés du canal, et de là on entra dans la petite allée la plus proche pour prendre l'allée d'entrée du jardin, et ensuite tourner dans celle du dortoir pour revenir au cloître par Saint-Paulin.</s>
+<s xml:id="m.j6.a1690.m05.s008" corresp="#o.j6.a1690.m05.s008">On finissait les litanies en entrant dans le chœur, et l'on disait Fili Dei quand les anciennes montèrent aux chaises, de sorte qu'il ne fut point besoin de se remettre à genoux.</s></p>
+<p><s xml:id="m.j6.a1690.m05.s009" corresp="#o.j6.a1690.m05.s009">Le lundi, on avait fait la procession comme il a été marqué l'année passée qu'on devait la faire ce jour-là si la pluie ne nous avait point prises en chemin.</s>
+<s xml:id="m.j6.a1690.m05.s010" corresp="#o.j6.a1690.m05.s010">On acheva les litanies dans la basse-cour, et on y commença le Regina.</s>
+<pb n="295v"/></p>
+<p><s xml:id="m.j6.a1690.m05.s011" corresp="#o.j6.a1690.m05.s011">Le mardi 9, après vêpres, M. Eustace donna les sacrements à ma sœur Domitille.</s></p>
+<p><s xml:id="m.j6.a1690.m05.s012" corresp="#o.j6.a1690.m05.s012">Le samedi 13, veille de la Pentecôte, on lut à l'assemblée la bulle et le mandement de M. l'archevêque pour le Jubilé, dont on devait faire l'ouverture le lendemain.</s></p>
+<p><s xml:id="m.j6.a1690.m05.s013" corresp="#o.j6.a1690.m05.s013">Le dimanche 14, jour de la Pentecôte, on dit Pretiosa à la suite de prime, et après la première messe M. Marignier lut aux domestiques, dans l'église, la bulle et le mandement, et leur parla là-dessus.</s>
+<s xml:id="m.j6.a1690.m05.s014" corresp="#o.j6.a1690.m05.s014">À huit heures et demie, on fit l'ouverture du Jubilé par une procession où l'on chanta les litanies du Saint-Esprit.</s>
+<s xml:id="m.j6.a1690.m05.s015" corresp="#o.j6.a1690.m05.s015">En rentrant dans le chœur, au retour de la procession, on tira les dons.</s></p>
+<p><s xml:id="m.j6.a1690.m05.s016" corresp="#o.j6.a1690.m05.s016">Le mardi 16, à midi, la procession de la confrérie du Saint-Sacrement arriva dans notre église.</s>
+<s xml:id="m.j6.a1690.m05.s017" corresp="#o.j6.a1690.m05.s017">Il en vint encore une le lendemain.</s>
+<s xml:id="m.j6.a1690.m05.s018" corresp="#o.j6.a1690.m05.s018">Je ne sais si c'est celle de Villepreux.</s></p>
+<p><s xml:id="m.j6.a1690.m05.s019" corresp="#o.j6.a1690.m05.s019">Le mercredi 17, le vendredi 19 et le samedi 20, on jeûna pour les quatre-temps et le Jubilé.</s>
+<s xml:id="m.j6.a1690.m05.s020" corresp="#o.j6.a1690.m05.s020">On fit aussi les stations ces trois jours, de la manière qu'elles sont marquées dans la feuille ci-jointe, qui fut exposée au chœur.</s>
+<s xml:id="m.j6.a1690.m05.s021" corresp="#o.j6.a1690.m05.s021">On exposa au petit chœur le reliquaire de Mlle de Vertus, où est une relique de saint Jean-Baptiste et de saint Laurent, la station se faisant à ces deux saints.</s>
+<pb n="297r"/></p>
+<p><s xml:id="m.j6.a1690.m05.s022" corresp="#o.j6.a1690.m05.s022">Le vendredi et le samedi, une des stations se fit à la chapelle des reliques, comme il est marqué dans le billet, mais on ne les exposa pas toutes, mais seulement quelques-unes.</s></p>
+<p><s xml:id="m.j6.a1690.m05.s023" corresp="#o.j6.a1690.m05.s023">À celle du samedi, qui se fit au petit cimetière de Saint-Bernard, on exposa sa figure et celle de saint Benoît.</s></p>
+<p><s xml:id="m.j6.a1690.m05.s024" corresp="#o.j6.a1690.m05.s024">Quant à l'heure des stations, on ne les fit pas à deux heures, mais après none, qui se dirent comme à l'ordinaire à deux heures et demie, parce qu'on prit l'heure de deux heures pour les stations des domestiques, qui n'auraient pas pu les faire en entendant chanter, et à qui on avait donné cette heure en leur parlant du Jubilé.</s></p>
+<p><s xml:id="m.j6.a1690.m05.s025" corresp="#o.j6.a1690.m05.s025">Le dimanche 21, jour de la Sainte-Trinité, on communia pour le Jubilé, du moins la plupart.</s></p>
+<p><s xml:id="m.j6.a1690.m05.s026" corresp="#o.j6.a1690.m05.s026">Le jeudi 25, jour du Saint-Sacrement, M. de La Grange officia et porta le saint sacrement à la procession, accompagné de M. de Beaupuis et de M. l'abbé Léger, qui devait prêcher l'après-dînée.</s>
+<s xml:id="m.j6.a1690.m05.s027" corresp="#o.j6.a1690.m05.s027">MM. Eustace, Janvier, Marignier et Sanson portèrent le dais ; M. L'Hermite encensa.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1682.m01">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : janvier 1682 (fol. 149v–150r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1682.m01">
+<pb n="149v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f338.item"/>
+<pb n="150r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f339.item"/>
+<fw type="head" place="top-right">1682</fw>
+<fw type="folio" place="top-right">150</fw>
+<head><s xml:id="o.j6.a1682.m01.s001"><lb n="1"/>Januier</s></head>
+<p><s xml:id="o.j6.a1682.m01.s002"><lb n="2"/>Le Vendredy 16.e Apres Vespres que l'on n'auança que d'vn quart d'heure l'on dit sans chanter Vespres &amp; les 3. Nocturnes des Morts pour <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Helene morte a l'Abbaye de l'Eau le jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jean l'Euangeliste 27.e Decembre de l'Année precedente</s></p>
+<p><s xml:id="o.j6.a1682.m01.s003"><lb n="3"/>Le Samedy 17. Apres tierces on chanta Laudes &amp; la Messe</s>
+<s xml:id="o.j6.a1682.m01.s004">Et le soir a l'heure de la lecture de Complies l'on dit pour elle les sept Pseaumes.</s></p>
+<p><s xml:id="o.j6.a1682.m01.s005"><lb n="4"/>L'on auoit demandé la misericorde le matin a <foreign xml:lang="la" rend="underline">Pretiosa</foreign></s>
+<s xml:id="o.j6.a1682.m01.s006">Mais sans exhortation ny discours sur son sujet,</s>
+<s xml:id="o.j6.a1682.m01.s007">On dit seulement le <foreign xml:lang="la" rend="underline">De profundis</foreign> &amp; vne oraison que l'on a continué les 30. jours sans faire l'aumosne</s></p>
+<p><s xml:id="o.j6.a1682.m01.s008"><lb n="5"/>Le Mardy 27.e Il vint vn Ecclesiastique pour seruir de Chappelain <add place="above">ce Caresme</add> en l'absence de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le tourneux qui s'en retournoit a Paris ou il deuoit prescher le jour de la Purification a la Paroisse de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist pour commencer son Caresme</s>
+<s xml:id="o.j6.a1682.m01.s009">Cet Ecclesiastique s'appelle <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le fort.</s>
+<s xml:id="o.j6.a1682.m01.s010">Il est a la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Chappelle a la place de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le tourneux qui en est <del rend="strikethrough">Chanoine</del> <add place="above">Chappelain</add> et a le benefice de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> fournier.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1682.m01">
+<pb n="149v"/>
+<pb n="150r"/>
+<head><s xml:id="m.j6.a1682.m01.s001" corresp="#o.j6.a1682.m01.s001">Janvier.</s></head>
+<p><s xml:id="m.j6.a1682.m01.s002" corresp="#o.j6.a1682.m01.s002">Le vendredi 16, après vêpres, qu'on n'avança que d'un quart d'heure, on dit sans chanter les vêpres et les trois nocturnes des morts pour ma sœur Hélène, morte à l'abbaye de l'Eau le jour de saint Jean l'Évangéliste, 27 décembre de l'année précédente.</s></p>
+<p><s xml:id="m.j6.a1682.m01.s003" corresp="#o.j6.a1682.m01.s003">Le samedi 17, après tierce, on chanta laudes et la messe.</s>
+<s xml:id="m.j6.a1682.m01.s004" corresp="#o.j6.a1682.m01.s004">Et le soir, à l'heure de la lecture de complies, on dit pour elle les sept psaumes.</s></p>
+<p><s xml:id="m.j6.a1682.m01.s005" corresp="#o.j6.a1682.m01.s005">On avait demandé la miséricorde le matin à Pretiosa,</s>
+<s xml:id="m.j6.a1682.m01.s006" corresp="#o.j6.a1682.m01.s006">mais sans exhortation ni discours à son sujet.</s>
+<s xml:id="m.j6.a1682.m01.s007" corresp="#o.j6.a1682.m01.s007">On dit seulement le De profundis et une oraison, que l'on a continués pendant les trente jours, sans faire l'aumône.</s></p>
+<p><s xml:id="m.j6.a1682.m01.s008" corresp="#o.j6.a1682.m01.s008">Le mardi 27 vint un ecclésiastique pour servir de chapelain ce carême, en l'absence de M. Le Tourneux, qui s'en retournait à Paris, où il devait prêcher le jour de la Purification à la paroisse de Saint-Benoît pour commencer son carême.</s>
+<s xml:id="m.j6.a1682.m01.s009" corresp="#o.j6.a1682.m01.s009">Cet ecclésiastique s'appelle M. Le Fort.</s>
+<s xml:id="m.j6.a1682.m01.s010" corresp="#o.j6.a1682.m01.s010">Il est à la Sainte-Chapelle à la place de M. Le Tourneux, qui en est chapelain, et il a le bénéfice de M. Fournier.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j4.a1668.m01">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. IV : janvier 1668 (fol. 1r–4r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17777</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509428c</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j4.a1668.m01">
+<pb n="1r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f7.item"/>
+<fw type="folio" place="top-right">1.</fw>
+<fw type="head" place="top-right">Janvier 1. 3. 4.</fw>
+<head><s xml:id="o.j4.a1668.m01.s001"><lb n="1"/>Extrait du Journal de l'Année 1668.</s></head>
+<head><s xml:id="o.j4.a1668.m01.s002"><lb n="2"/>Janvier</s></head>
+<p><s xml:id="o.j4.a1668.m01.s003"><lb n="3"/>Le Dimanche premier jour de l'année le dernier du Jubilé
+<lb n="4"/><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Rey donna la benediction du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement aux deux adorati<lb n="5" break="no"/>ons du matin et du soir comme il avoit fait la veille.</s></p>
+<p><s xml:id="o.j4.a1668.m01.s004"><lb n="6"/><del rend="strikethrough">Ce meme jour</del> <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de la Hottée l'un des Gardes mena dés le grand
+<lb n="7"/><note place="margin">Cela leur fut accordé par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Ferté à la priere de notre mere abbesse et en faveur des privileges accordés par la Bulle et le mandement.</note>matin toutes les femmes et quelques unes des seculieres qui sont
+<lb n="8"/>icy dedans, à la paroisse de Magny où elles se confesserent à <choice><abbr>M.</abbr><expan>Monsieur</expan></choice>
+<lb n="9"/>le Curé, et communierent ensuite à la grande messe pour gai<lb n="10" break="no"/>gner leur Jubilé ...</s></p>
+<p><s xml:id="o.j4.a1668.m01.s005"><lb n="11"/>Le Mercredy <choice><abbr>4.e</abbr><expan>quatriéme</expan></choice> à six heures et demie du soir une de nos
+<lb n="12"/>Soeurs Converses <del rend="strikethrough">qui etoit Couturiere</del> nommée la sœur Cathe<lb n="13" break="no"/>rine de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Eugenie ayant travaillé tout le jour à tailler des
+<lb n="14"/>habits pour les pauvres elle voulut quitter son ouvrage pour
+<lb n="15"/>aller à la lecture de Complies ...</s>
+<s xml:id="o.j4.a1668.m01.s006">Comme elle descendoit a
+<lb n="16"/>tastons elle entendit une Sœur qui la suivoit à qui elle voulut
+<lb n="17"/>faire place et en se retirant pour cela elle se trouva a l'endroit
+<lb n="18"/>des marches qui tournent en sorte que son pied ne trouvant
+<lb n="19"/>point d'appui elle tomba sur l'autre rampe de l'escalier qui
+<lb n="20"/>est au dessous, et sa teste alla <del rend="strikethrough">donner</del> rencontrer une pierre de
+<lb n="21"/>taille qui est en saillie dans le gros mur et qui faisoit autrefois
+<lb n="22"/>les arrachemens de la Voute du Cloitre.</s>
+<s xml:id="o.j4.a1668.m01.s007">La carne de cette pierre
+<lb n="23"/>luy fit une playe dans le front et enfonça le crane avec gran<lb n="24" break="no"/><del rend="strikethrough">de fracture. Elle</del> tomba <del rend="strikethrough">de la sorte</del> au bas de la montée sans
+<lb n="25"/>dire une parole et sans crier, de sorte que des Sœurs qui estoi<lb n="26" break="no"/>ent au haut du degré et qui entendirent le bruit de sa cheute cru<lb n="27" break="no"/>rent qu'elle se seroit tuée toute roide.</s>
+<s xml:id="o.j4.a1668.m01.s008">Quand on eut apporté de
+<lb n="28"/>la lumiere on la vit toute couverte de son sang <del rend="strikethrough">qui couloit même</del>
+<lb n="29"/><del rend="strikethrough">sur le degré</del>.</s>
+<s xml:id="o.j4.a1668.m01.s009">Tout le monde fut effrayé estrangement et
+<lb n="30"/>on voulut l'emporter, mais elle se releva et dit sans paroistre
+<lb n="31"/>effrayée qu'elle iroit bien de son pied et pour rasseurer les
+<fw type="sig" place="top-right">2..</fw><pb n="1v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f8.item"/><fw type="head" place="top-right">Janvier 5. 6.</fw><lb n="1"/>Soeurs elle leur disoit qu'elle n'avoit eu aucun accident, point d'estour<lb n="2" break="no"/>dissement, point de mal de cœur <choice><abbr>&amp;c.</abbr><expan>et cetera</expan></choice> et en effet elle ne s'affoiblit
+<lb n="3"/>point, et eut tousjours l'esprit aussi libre que s'il ne lui fut rien arrivé.</s>
+<s xml:id="o.j4.a1668.m01.s010"><lb n="4"/>Cette pauvre fille avoit esté fort pressée par les Sœurs qui travailloi<lb n="5" break="no"/>ent avec elle de ne point aller à la lecture parce qu'elles avoient beaucoup
+<lb n="6"/>à travailler, mais l'estime qu'elle avoit pour la parole de Dieu, et son
+<lb n="7"/>affection pour les observances, à quoi elle ne manquoit quasi jamais
+<lb n="8"/>quelque infirme qu'elle fust, lui fit croire qu'elle devoit preferer celle
+<lb n="9"/>là à son ouvrage à quoi elle donnoit tout le reste du jour et dont elle
+<lb n="10"/>ne se dispensoit pas mesme à cette heure là puisqu'elle l'y portoit
+<lb n="11"/>comme il est permis.</s></p>
+<p><s xml:id="o.j4.a1668.m01.s011"><lb n="12"/>Le Jeudy <choice><abbr>5.e</abbr><expan>cinquiéme</expan></choice> Le Medecin <unclear>bw</unclear> ... luy ordonna deux seignées
+<lb n="13"/>pour ce jour là et autant pour le lendemain.</s>
+<s xml:id="o.j4.a1668.m01.s012">Elle l'avoit esté
+<lb n="14"/><del rend="strikethrough">dés le soir aussi tost apres sa cheute</del> ..... <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Moreau ... ayant
+<lb n="15"/>sondé la playe jugea qu'il y avoit fracture à l'os, de sorte qu'il fit
+<lb n="16"/>la croix sur le champ ...</s></p>
+<p><s xml:id="o.j4.a1668.m01.s013"><lb n="17"/>Le Vendredy 6. Nos meres chargerent <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Hilaire d'escrire promp<lb n="18" break="no"/>tement à <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'Archevesque pour avoir un confesseur pour la malade,
+<lb n="19"/>que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Moreau témoignoit avoir dessein de trespaner ce jour là.
+<lb n="20"/>Ce qu'il ne croyoit pas pouvoir faire <del rend="strikethrough">(aussi bien que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon)</del>
+<lb n="21"/>sans qu'elle fust en grand peril de sa vie.</s>
+<s xml:id="o.j4.a1668.m01.s014"><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Hilaire escrivit <del rend="strikethrough">la</del>
+<lb n="22"/>lettre ....</s></p>
+<p><s xml:id="o.j4.a1668.m01.s015"><lb n="23"/><hi rend="underline">Il y a ici une Sœur Converse nommée Catherine Eugenie aagée de</hi>
+<lb n="24"/><hi rend="underline">63 ans qui tomba avant hier et qui s'est beaucoup blessée à la teste en</hi>
+<lb n="25"/><hi rend="underline">sorte qu'elle sera trespannée aujourd'huy.</hi></s>
+<s xml:id="o.j4.a1668.m01.s016"><hi rend="underline">Les Meres</hi> ... <hi rend="underline">m'ont</hi>
+<lb n="26"/><hi rend="underline">dit</hi> ... <hi rend="underline">qu'elles vous supplioient tres humblement de faire la grace</hi>
+<lb n="27"/><hi rend="underline">à cette bonne fille de lui envoyer un Confesseur parce qu'elle estoit</hi>
+<lb n="28"/><hi rend="underline">en tres grand peril de sa vie.</hi></s>
+<s xml:id="o.j4.a1668.m01.s017"><hi rend="underline">Je leur ay dit que Vostre Grandeur</hi>
+<lb n="29"/><hi rend="underline">m'avoit chargé de leur faire sçavoir que votre intention estoit</hi>
+<lb n="30"/><hi rend="underline">qu'elles se servissent de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Rey</hi> ...</s>
+<s xml:id="o.j4.a1668.m01.s018"><hi rend="underline">Mais elles m'ont chargé de vous</hi>
+<lb n="31"/><hi rend="underline">mander que cette bonne Sœur ne s'y pouvoit resoudre non plus que toutes</hi>
+<lb n="32"/><hi rend="underline">les autres Sœurs converses, et qu'elles avoient sujet de croire que vostre</hi>
+<lb n="33"/><hi rend="underline">Grandeur ne connoissoit pas cette personne, et qu'elles avoient beaucoup</hi>
+<lb n="34"/><hi rend="underline">de raisons essentielles qui les empeschoient de pouvoir jamais se</hi>
+<lb n="35"/><hi rend="underline">confesser à lui</hi> ....</s>
+<fw type="catch" place="bottom">Ce mesme jour</fw><pb n="2r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f9.item"/><fw type="folio" place="top-right">2.</fw><fw type="head" place="top-right">Janvier 7.</fw></p>
+<p><s xml:id="o.j4.a1668.m01.s019"><lb n="1"/>Ce meme jour <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Moreau ... trouva qu'il y avoit fracture a l'os ...
+<lb n="2"/>et que la premiere table estoit toute brisée.</s>
+<s xml:id="o.j4.a1668.m01.s020">Il leva toute cette pre<lb n="3" break="no"/>miere table en plusieurs esquilles ....</s></p>
+<p><s xml:id="o.j4.a1668.m01.s021"><lb n="4"/>Le Samedy <choice><abbr>7.e</abbr><expan>septiéme</expan></choice> à huit heures du matin Nostre Mere redemanda
+<lb n="5"/><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Hilaire au parloir craignant que le confesseur qu'il avoit
+<lb n="6"/>demandé ne fust pas venu assez à tems pour confesser la malade.</s>
+<s xml:id="o.j4.a1668.m01.s022"><lb n="7"/>Elle luy dit .... qu'il falloit tascher d'obtenir de ces messieurs
+<lb n="8"/>les gardes qu'ils trouvassent bon de faire venir quelque <choice><abbr>Ecclesiastiq.</abbr><expan>Ecclesiastique</expan></choice>
+<lb n="9"/>d'ici autour pour la confesser durant qu'elle avoit le jugement
+<lb n="10"/>libre, qu'asseurement <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Archevesque n'y trouveroit point à
+<lb n="11"/>redire .....</s>
+<s xml:id="o.j4.a1668.m01.s023"><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de la <unclear>Semmerie</unclear> ... temoigna qu'il avoit desja pre<lb n="12" break="no"/>venu ce que l'on lui proposoit, non pas pour l'occasion presente, mais
+<lb n="13"/>pour d'autres semblables, qu'il en avoit de lui mesme fait la pro<lb n="14" break="no"/>position à <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevesque</expan></choice> ... et que là dessus ledit Seigneur luy
+<lb n="15"/>avoit dit qu'il s'en remettoit à lui, et qu'il le vouloit bien pourveu
+<lb n="16"/>qu'il respondist des personnes qui viendroient, ce qui ne l'avoit nulle<lb n="17" break="no"/>ment satisfait, comme il le luy avoit dit à lui mesme ... qu'ainsi
+<lb n="18"/>c'estoit se moquer de lui que d'adjouster cette condition qu'il prenoit
+<lb n="19"/>pour un refus ...</s>
+<s xml:id="o.j4.a1668.m01.s024">la conclusion fut que l'on attendroit jusqu'au
+<lb n="20"/>soir l'ecclesiastique que l'on avoit demandé et que s'il ne venoit
+<lb n="21"/>point on aviseroit ....</s></p>
+<p><s xml:id="o.j4.a1668.m01.s025"><lb n="22"/>Ce mesme jour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Moreau .... ayant levé l'appareil
+<lb n="23"/>il vit que la seconde table estoit fracassée aussi bien que la pre<lb n="24" break="no"/>miere, il la tira comme l'autre en plusieurs petits morceaux et trouva
+<lb n="25"/>que l'ouverture estoit de la mesme grandeur qu'il l'auroit pu faire
+<lb n="26"/>avec le trepan ....</s></p>
+<p><s xml:id="o.j4.a1668.m01.s026"><lb n="27"/>A trois heures apres midy <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Feu ardent Sous Vicaire de Saint
+<lb n="28"/>Medard arriva ici pour confesser la malade ....</s></p>
+<p><s xml:id="o.j4.a1668.m01.s027"><lb n="29"/><hi rend="underline">Je ne sçay si le prestre que je vous envoye sera au goust de vostre</hi>
+<lb n="30"/><hi rend="underline">Converse, mais je sçay qu'il est <choice><abbr>hõe</abbr><expan>homme</expan></choice> de bien et suffisament capable.</hi></s>
+<s xml:id="o.j4.a1668.m01.s028"><lb n="31"/><hi rend="underline">Quand à l'autre qui est sur le lieu, il me semble qu'on devroit dire</hi>
+<lb n="32"/><hi rend="underline">les raisons pour lesquelles on ne veut pas se confesser à lui, car on peut</hi>
+<lb n="33"/><hi rend="underline">bien juger que si je sçavois qu'il y en eust une seule qui fust bonne</hi>
+<lb n="34"/><hi rend="underline">je ne <del rend="strikethrough">le</del> l'y laisserois pas un quart d'heure</hi> ...</s>
+<s xml:id="o.j4.a1668.m01.s029"><hi rend="underline">Hardoüin</hi>
+<lb n="35"/><hi rend="underline">Archevesque de Paris.</hi></s></p>
+<p><s xml:id="o.j4.a1668.m01.s030"><lb n="36"/>Cet Ecclesiastique ayant fait colation (car il ne voulut pas
+<pb n="2v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f10.item"/><fw type="head" place="top-right">Janvier 7. 8. 9. 14.</fw><lb n="1"/>disner) il entra pour confesser la malade et lui donner le saint
+<lb n="2"/>viatique qu'elle receut avec une entiere liberté d'esprit, ne l'ayant
+<lb n="3"/>pas perdüe un moment depuis cet accident ....</s></p>
+<p><s xml:id="o.j4.a1668.m01.s031"><lb n="4"/>Cet Ecclesiastique estant sorti, <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> le demanda au parloir,
+<lb n="5"/>lors qu'il y fut venu il parla le premier sans attendre que <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice>
+<lb n="6"/>le fist et l'appella tousjours ma sœur.</s>
+<s xml:id="o.j4.a1668.m01.s032"><del rend="strikethrough">Je ne sçay s'il l'affectoit,</del>
+<lb n="7"/><del rend="strikethrough">ou s'il ne sçavoit pas effectivement qu'elle fust nostre mere</del>
+<lb n="8"/><del rend="strikethrough">abbesse.</del> ... Il lui dit dans une grande froideur que <choice><abbr>Mons.r</abbr><expan>Monsieur</expan></choice>
+<lb n="9"/>l'Archevesque l'avoit envoyé ici pour confesser seulement
+<lb n="10"/>une Sœur Converse qui estoit fort malade qui est celle qu'il
+<lb n="11"/>avoit deja veüe, et la dessus se loüa fort d'elle s'estonnant de
+<lb n="12"/>sa grande presence d'esprit apres un tel accident et un si
+<lb n="13"/>grand mal.</s>
+<s xml:id="o.j4.a1668.m01.s033"><choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> luy demanda s'il ne feroit pas bien la
+<lb n="14"/>mesme charité à toutes les autres qui ne s'estoient point con<lb n="15" break="no"/>fessées pour le Jubilé.</s>
+<s xml:id="o.j4.a1668.m01.s034">Il repondit qu'il avoit ordre de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<lb n="16"/><choice><abbr>l'Archev.</abbr><expan>l'Archevesque</expan></choice> de s'en retourner le lendemain ... et qu'il ne pouvoit
+<lb n="17"/>partir plustard que sur les onze heures ou midy.</s>
+<s xml:id="o.j4.a1668.m01.s035"><choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice>
+<lb n="18"/>le supplia de vouloir au moins employer ce tems là à confesser
+<lb n="19"/>ces filles.</s>
+<s xml:id="o.j4.a1668.m01.s036">Il repondit dans sa froideur qu'il le vouloit bien ....</s></p>
+<p><s xml:id="o.j4.a1668.m01.s037"><lb n="20"/>Le Dimanche 8. cet Ecclesiastique estant venu au parloir
+<lb n="21"/>plustard qu'il n'avoit promis il dit que c'estoit Messieurs les
+<lb n="22"/>gardes qui l'avoient empesché de venir plus matin, l'ayant
+<lb n="23"/>obligé de demeurer ici tout le jour ce qui estoit cause qu'il
+<lb n="24"/>n'estoit plus si pressé.</s></p>
+<p><s xml:id="o.j4.a1668.m01.s038"><lb n="25"/>Le Lundy <choice><abbr>9.e</abbr><expan>neuviéme</expan></choice> <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Feu ardent donna l'extreme onction
+<lb n="26"/>à la malade.</s>
+<s xml:id="o.j4.a1668.m01.s039">Elle n'estoit pas empirée, mais on jugea qu'il
+<lb n="27"/>falloit se servir de l'occasion pour eviter l'entrée de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Rey.
+<lb n="28"/>....</s></p>
+<p><s xml:id="o.j4.a1668.m01.s040"><lb n="29"/>Le Samedy <choice><abbr>14.e</abbr><expan>quatorziéme</expan></choice> qui estoit l'onzieme de la cheute de la malade,
+<lb n="30"/>pendant qu'on la pensoit il y eut une des Sœurs qui aidoient
+<lb n="31"/>qui apperceut une playe à la dure mere qu'elle pouvoit mi<lb n="32" break="no"/>eux voir que le Chirurgien, parce qu'elle estoit en meilleure
+<lb n="33"/>situation, et comme on alloit mettre l'appareil il commença
+<lb n="34"/>de sortir par là quelque chose qu'elle crut estre de la substance
+<lb n="35"/>du cerveau, ce qu'elle dit, mais ni le medecin ny le Chirur<lb n="36" break="no"/>gien ne le voulurent croire, parce qu'ils ne voyoient point
+<fw type="catch" place="bottom">comme elle</fw><pb n="3r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f11.item"/><fw type="folio" place="top-right">3.</fw><fw type="head" place="top-right">Janvier 14. 16. 18. 22.</fw><lb n="1"/>comme elle cette petite playe de la membrane par où le mou<lb n="2" break="no"/>vement du cerveau faisoit sortir cela avec beaucoup de sanie
+<lb n="3"/>qu'on se hasta d'essuyer promptement, et de la penser le plus viste
+<lb n="4"/>qu'on peut, les playes de la teste ne pouvant pas porter d'estre décou<lb n="5" break="no"/>vertes long tems.</s></p>
+<p><s xml:id="o.j4.a1668.m01.s041"><lb n="6"/>Le Lundy <choice><abbr>16.e</abbr><expan>seiziéme</expan></choice> Comme on la pensoit et que craignant qu'elle ne
+<lb n="7"/>s'affoiblist on luy eut mis du citron dans la bouche, ce que l'on
+<lb n="8"/>faisoit assez souvent, il arriva ce jour là que cela la fit tousser
+<lb n="9"/>avec assez d'effort, et en mesme tems l'on vit le mouvement du
+<lb n="10"/>cerveau se hausser beaucoup, et la dure mere qui s'ouvrit
+<lb n="11"/>en ce mesme endroit où elle l'avoit deja paru un peu, par
+<lb n="12"/>où la substance du cerveau commença à sortir en boüillon<lb n="13" break="no"/>nant de telle sorte que le Medecin et le Chirurgien ne furent
+<lb n="14"/>pas moins effrayez que celles qui estoient presentes, n'ayant
+<lb n="15"/>rien veu de semblable.</s>
+<s xml:id="o.j4.a1668.m01.s042">La malade crioit qu'elle n'en pouvoit
+<lb n="16"/>plus et qu'on se hastast de la penser, ce que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Moreau fit en grande
+<lb n="17"/>diligence sans neanmoins qu'elle s'affoiblist, ni changeast en
+<lb n="18"/>aucune maniere, ne laissant pas mesme de parler durant
+<lb n="19"/>cela et d'avoir le jugement tout libre.</s>
+<s xml:id="o.j4.a1668.m01.s043">De cette quantité de la
+<lb n="20"/>substance du cerveau qui estoit sortie il y en avoit de toute
+<lb n="21"/>corrompüe et une partie qui ne l'estoit pas encore, comme on en
+<lb n="22"/>fit l'essay ensuite sur une pelle chaude.</s></p>
+<p><s xml:id="o.j4.a1668.m01.s044"><lb n="23"/>Le Mercredy <choice><abbr>18.e</abbr><expan>dix huitiéme</expan></choice> <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Moreau la pensant à l'ordinaire trou<lb n="24" break="no"/>va la dure mere separée tout à l'entour de la playe, de sorte
+<lb n="25"/>qu'elle sortit tout a fait, et le cerveau parut tout à decouvert ...</s>
+<s xml:id="o.j4.a1668.m01.s045"><lb n="26"/>Depuis qu'elle se fut ainsi separée on voyoit de jour en jour la
+<lb n="27"/>substance du cerveau se corrompre, de sorte qu'il se faisoit une
+<lb n="28"/>grande cavité d'où l'on ne pouvoit plus presque essuyer
+<lb n="29"/>la sanie qui y estoit en quantité; il fallut se servir d'invention
+<lb n="30"/>et faire une maniere de petite cueillere à la mesure de l'ou<lb n="31" break="no"/>verture du crâne et avec cela on puisoit dans la pouriture
+<lb n="32"/>qui estoit là dedans ce que les fausses tentes et les plumaceaux
+<lb n="33"/>ne pouvoient oster; ce qui estoit une chose presque incroya<lb n="34" break="no"/>ble à voir qu'une personne en cet estat pust encore parler et
+<lb n="35"/>avoir l'esprit libre.</s></p>
+<p><s xml:id="o.j4.a1668.m01.s046"><lb n="36"/>Le Dimanche <choice><abbr>22.e</abbr><expan>vingt deuxiéme</expan></choice> On s'apperceut en la pensant
+<pb n="3v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f12.item"/><fw type="head" place="top-right">Janvier 22. 24. 25. 27. 28. 29. 30.</fw><lb n="1"/>qu'elle ne voyoit plus, et que ses yeux estoient tout couverts
+<lb n="2"/>d'une humeur transparante qui s'estoit endurcie comme de
+<lb n="3"/>la corne.</s>
+<s xml:id="o.j4.a1668.m01.s047">Il y a apparence qu'elle ne s'en estoit pas elle mesme
+<lb n="4"/>apperceüe plustost parce qu'elle ne les ouvroit quasi point
+<lb n="5"/>ayant peine a voir le jour, ce qui estoit cause qu'elle les tenoit
+<lb n="6"/>tousjours fermez et ses rideaux abbatus.</s>
+<s xml:id="o.j4.a1668.m01.s048">On lui dit de regarder
+<lb n="7"/>si elle nous voyoit, et on lui mit la chandelle devant les yeux
+<lb n="8"/>sans qu'elle en pust rien appercevoir, ce qui ne l'effraya point
+<lb n="9"/>du tout, et elle nous dit dans sa maniere ordinaire qu'elle
+<lb n="10"/>avoit deja esté une fois 30. jours sans voir lors qu'elle eut
+<lb n="11"/>la petite verole.</s></p>
+<p><s xml:id="o.j4.a1668.m01.s049"><lb n="12"/>Le Mardy 24 ... apres disnée la malade tomba dans
+<lb n="13"/>l'assoupissement, ce qui n'empeschoit pas qu'elle n'eust
+<lb n="14"/>quelque petit intervale où elle repondoit quelque parole
+<lb n="15"/>à ce qu'on luy disoit, ou bien faisoit quelque mouvement et
+<lb n="16"/>quelque signe pour témoigner sa pieté et qu'elle pensoit
+<lb n="17"/>tousjours à Dieu, comme de baiser la croix, de frapper sa
+<lb n="18"/>poitrine.</s></p>
+<p><s xml:id="o.j4.a1668.m01.s050"><lb n="19"/>Le Mercredy <choice><abbr>25.e</abbr><expan>vingt cinquiéme</expan></choice> Sur les neuf heures du matin elle changea
+<lb n="20"/>un peu, et ayant de l'oppression on crut qu'elle entroit en l'a<lb n="21" break="no"/>gonie.</s>
+<s xml:id="o.j4.a1668.m01.s051">Ce qui fut cause que l'on appella la communauté ....</s></p>
+<p><s xml:id="o.j4.a1668.m01.s052"><lb n="22"/>Le Samedy <choice><abbr>28.e</abbr><expan>vingt huitiéme</expan></choice> ... Nostre malade parla durant qu'on
+<lb n="23"/>la pensoit, ce qu'elle n'avoit point fait depuis le mardi precedent
+<lb n="24"/>ne faisant plus que quelques signes qui tesmoignoient sa
+<lb n="25"/>douleur ...</s></p>
+<p><s xml:id="o.j4.a1668.m01.s053"><lb n="26"/>Le Dimanche <choice><abbr>29.e</abbr><expan>vingt neuviéme</expan></choice> elle ne parla point tout le jour et ne
+<lb n="27"/>témoigna pas mesme connoitre personne ni rien entendre de
+<lb n="28"/>ce qu'on lui disoit.</s>
+<s xml:id="o.j4.a1668.m01.s054">Le soir l'oppression lui prit et elle entra
+<lb n="29"/>a l'agonie.</s></p>
+<p><s xml:id="o.j4.a1668.m01.s055"><lb n="30"/>Le Lundy <choice><abbr>30.e</abbr><expan>trentiéme</expan></choice> a une heure apres midy <del rend="strikethrough">elle</del> <add place="above"><choice><abbr>N.</abbr><expan>Nostre</expan></choice> Soeur</add> alla à
+<lb n="31"/>Dieu toutes les Sœurs s'estant assemblées dans sa cham<lb n="32" break="no"/>bre pour prier <del rend="strikethrough">Dieu</del> pour elle.</s>
+<s xml:id="o.j4.a1668.m01.s056">Elle nous a laissées toutes
+<lb n="33"/>dans l'admiration de sa patience et de sa tranquilité,
+<lb n="34"/>n'ayant jamais fait paroistre le moindre ennuy
+<lb n="35"/>d'une maladie si longue qui a duré 26. jours ny au<lb n="36" break="no"/>cune inquietude de se voir tous les jours à la veille de
+<fw type="catch" place="bottom">mourir</fw><pb n="4r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f13.item"/><fw type="folio" place="top-right">4.</fw><lb n="1"/>mourir, et sans esperance de reschapper comme le Chirurgien
+<lb n="2"/>lui disoit souvent à moins <del rend="strikethrough">que</del> d'un miracle.</s>
+<s xml:id="o.j4.a1668.m01.s057">On a remarqué
+<lb n="3"/>qu'elle a passé cette maladie dans un silence extraordinaire
+<lb n="4"/>et qui ne luy estoit nullement naturel.</s>
+<s xml:id="o.j4.a1668.m01.s058">Elle n'a jamais exa<lb n="5" break="no"/>geré son mal, et le diminuoit plustost.</s>
+<s xml:id="o.j4.a1668.m01.s059">Elle s'en occupoit si
+<lb n="6"/>peu qu'elle ne se mettoit point en peine de demander ce que
+<lb n="7"/>l'on en pensoit, à quoi il en estoit, si cela dureroit encore long<lb n="8" break="no"/>tems, s'il n'y avoit point esperance de guerison <choice><abbr>&amp;c.</abbr><expan>et cetera</expan></choice> tout cela
+<lb n="9"/>ne l'inquietoit point, et elle estoit tousjours en paix et dans la
+<lb n="10"/>mesme tranquilité que si elle n'eust point eu de mal.</s>
+<s xml:id="o.j4.a1668.m01.s060">Quand
+<lb n="11"/>on la pensoit et que la douleur la contraignoit de se plaindre elle
+<lb n="12"/>en demandoit pardon aussi tost, et prioit que l'on n'y eust point
+<lb n="13"/>egard et que l'on priast pour elle.</s>
+<s xml:id="o.j4.a1668.m01.s061">Elle le faisoit souvent elle
+<lb n="14"/>mesme pendant ce tems là, et comme elle n'entendoit pas tou<lb n="15" break="no"/>jours tout ce que l'on disoit parce qu'elle estoit un peu sourde
+<lb n="16"/>elle s'occupoit durant à dire quelques prieres.</s>
+<s xml:id="o.j4.a1668.m01.s062">Une fois
+<lb n="17"/>entre autres comme l'on s'en fut apperceu et qu'on luy eut
+<lb n="18"/>demandé ce qu'elle disoit, elle respondit qu'elle disoit le petit
+<lb n="19"/>office de l'ange gardien, et dit tout haut l'endroit où elle en
+<lb n="20"/>estoit sans se broüiller le moins du monde.</s></p>
+<p><s xml:id="o.j4.a1668.m01.s063"><lb n="21"/>Ce mesme jour à une heure apres midy on luy ouvrit la
+<lb n="22"/>teste le medecin et le Chirurgien l'ayant souhaité pour eux.</s>
+<s xml:id="o.j4.a1668.m01.s064"><lb n="23"/>Ils trouverent qu'outre la blessure qui avoit paru, il y avoit
+<lb n="24"/>eu un contrecoup derriere la teste où il s'estoit fait une
+<lb n="25"/>contusion à la membrane qui avoit mesme alteré l'os qui
+<lb n="26"/>paroissoit tout noir en cet endroit et dans le ventricule gau<lb n="27" break="no"/>che du cerveau qui n'estoit pas le costé de sa blessure, il s'y
+<lb n="28"/>estoit fait un abcez.</s>
+<s xml:id="o.j4.a1668.m01.s065">La racine du nerf optique estoit toute
+<lb n="29"/>consumée de pouriture, et enfin jamais on ne vit tant de
+<lb n="30"/>mal dans toute la teste universellement, et rien n'est
+<lb n="31"/>plus estrange que de ce qu'avec tout cela il ne parut au<lb n="32" break="no"/>cun accident au commencement de cette cheute comme
+<lb n="33"/>on l'a remarqué, excepté la fievre qui fut toujours
+<lb n="34"/>grande ...</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j4.a1668.m01">
+<pb n="1r"/>
+<head><s xml:id="m.j4.a1668.m01.s001" corresp="#o.j4.a1668.m01.s001">Extrait du journal de l'année 1668.</s></head>
+<head><s xml:id="m.j4.a1668.m01.s002" corresp="#o.j4.a1668.m01.s002">Janvier.</s></head>
+<p><s xml:id="m.j4.a1668.m01.s003" corresp="#o.j4.a1668.m01.s003">Le dimanche, premier jour de l'année et dernier jour du jubilé, Monsieur Rey donna la bénédiction du Saint-Sacrement aux deux adorations du matin et du soir, comme il l'avait fait la veille.</s></p>
+<p><s xml:id="m.j4.a1668.m01.s004" corresp="#o.j4.a1668.m01.s004">Monsieur de La Hottée, l'un des gardes, mena dès le grand matin toutes les femmes et quelques-unes des séculières qui sont ici dedans à la paroisse de Magny, où elles se confessèrent à Monsieur le curé et communièrent ensuite à la grand-messe pour gagner leur jubilé (cela leur fut accordé par Monsieur de La Ferté à la prière de notre mère abbesse, et en vertu des privilèges accordés par la bulle et le mandement).</s></p>
+<p><s xml:id="m.j4.a1668.m01.s005" corresp="#o.j4.a1668.m01.s005">Le mercredi 4, à six heures et demie du soir, une de nos sœurs converses, nommée sœur Catherine de Sainte-Eugénie, ayant travaillé tout le jour à tailler des habits pour les pauvres, voulut quitter son ouvrage pour aller à la lecture de complies.</s>
+<s xml:id="m.j4.a1668.m01.s006" corresp="#o.j4.a1668.m01.s006">Comme elle descendait à tâtons, elle entendit une sœur qui la suivait, à qui elle voulut faire place ; et, en se retirant pour cela, elle se trouva à l'endroit où les marches tournent, de sorte que, son pied ne trouvant point d'appui, elle tomba sur l'autre rampe de l'escalier, qui est au-dessous, et sa tête alla heurter une pierre de taille qui est en saillie dans le gros mur et qui formait autrefois l'arrachement de la voûte du cloître.</s>
+<s xml:id="m.j4.a1668.m01.s007" corresp="#o.j4.a1668.m01.s007">L'arête de cette pierre lui fit une plaie au front et lui enfonça le crâne ; elle tomba au bas de la montée sans dire une parole et sans crier, de sorte que les sœurs qui étaient au haut de l'escalier et qui entendirent le bruit de sa chute crurent qu'elle s'était tuée sur le coup.</s>
+<s xml:id="m.j4.a1668.m01.s008" corresp="#o.j4.a1668.m01.s008">Quand on eut apporté de la lumière, on la vit toute couverte de son sang.</s>
+<pb n="1v"/><s xml:id="m.j4.a1668.m01.s009" corresp="#o.j4.a1668.m01.s009">Tout le monde fut étrangement effrayé et l'on voulut l'emporter, mais elle se releva et dit, sans paraître effrayée, qu'elle irait bien sur ses pieds ; et, pour rassurer les sœurs, elle leur disait qu'elle n'avait eu aucun accident, point d'étourdissement, point de mal de cœur, etc. ; et en effet elle ne s'affaiblit point et garda toujours l'esprit aussi libre que s'il ne lui était rien arrivé.</s>
+<s xml:id="m.j4.a1668.m01.s010" corresp="#o.j4.a1668.m01.s010">Cette pauvre fille avait été fort pressée par les sœurs qui travaillaient avec elle de ne point aller à la lecture, parce qu'elles avaient beaucoup à faire ; mais l'estime qu'elle avait pour la parole de Dieu et son affection pour les observances, auxquelles elle ne manquait presque jamais, quelque infirme qu'elle fût, lui firent croire qu'elle devait préférer celle-là à son ouvrage, auquel elle donnait tout le reste du jour et dont elle ne se dispensait pas même à cette heure-là, puisqu'elle l'y emportait, comme il est permis.</s></p>
+<p><s xml:id="m.j4.a1668.m01.s011" corresp="#o.j4.a1668.m01.s011">Le jeudi 5, le médecin [?] lui ordonna deux saignées pour ce jour-là et autant pour le lendemain.</s>
+<s xml:id="m.j4.a1668.m01.s012" corresp="#o.j4.a1668.m01.s012">Elle avait déjà été saignée ; Monsieur Moreau, ayant sondé la plaie, jugea qu'il y avait fracture de l'os, de sorte qu'il fit l'incision en croix sur-le-champ.</s></p>
+<p><s xml:id="m.j4.a1668.m01.s013" corresp="#o.j4.a1668.m01.s013">Le vendredi 6, nos mères chargèrent Monsieur Hilaire d'écrire promptement à Monsieur l'Archevêque pour avoir un confesseur pour la malade, que Monsieur Moreau avait l'intention de trépaner ce jour-là, ce qu'il ne croyait pas pouvoir faire sans qu'elle fût en grand péril de sa vie.</s>
+<s xml:id="m.j4.a1668.m01.s014" corresp="#o.j4.a1668.m01.s014">Monsieur Hilaire écrivit la lettre.</s></p>
+<p><s xml:id="m.j4.a1668.m01.s015" corresp="#o.j4.a1668.m01.s015">« Il y a ici une sœur converse nommée Catherine-Eugénie, âgée de soixante-trois ans, qui tomba avant-hier et qui s'est beaucoup blessée à la tête, en sorte qu'elle sera trépanée aujourd'hui.</s>
+<s xml:id="m.j4.a1668.m01.s016" corresp="#o.j4.a1668.m01.s016">Les mères m'ont dit qu'elles vous suppliaient très humblement de faire à cette bonne fille la grâce de lui envoyer un confesseur, parce qu'elle était en très grand péril de sa vie.</s>
+<s xml:id="m.j4.a1668.m01.s017" corresp="#o.j4.a1668.m01.s017">Je leur ai dit que Votre Grandeur m'avait chargé de leur faire savoir que votre intention était qu'elles se servissent de Monsieur Rey.</s>
+<s xml:id="m.j4.a1668.m01.s018" corresp="#o.j4.a1668.m01.s018">Mais elles m'ont chargé de vous mander que cette bonne sœur ne pouvait s'y résoudre, non plus que toutes les autres sœurs converses, qu'elles avaient sujet de croire que Votre Grandeur ne connaissait pas cette personne, et qu'elles avaient beaucoup de raisons essentielles qui les empêchaient de pouvoir jamais se confesser à lui. »</s>
+<pb n="2r"/></p>
+<p><s xml:id="m.j4.a1668.m01.s019" corresp="#o.j4.a1668.m01.s019">Ce même jour, Monsieur Moreau trouva qu'il y avait fracture de l'os et que la première table était toute brisée.</s>
+<s xml:id="m.j4.a1668.m01.s020" corresp="#o.j4.a1668.m01.s020">Il leva toute cette première table en plusieurs esquilles.</s></p>
+<p><s xml:id="m.j4.a1668.m01.s021" corresp="#o.j4.a1668.m01.s021">Le samedi 7, à huit heures du matin, notre mère redemanda Monsieur Hilaire au parloir, craignant que le confesseur qu'il avait demandé ne fût pas venu assez à temps pour confesser la malade.</s>
+<s xml:id="m.j4.a1668.m01.s022" corresp="#o.j4.a1668.m01.s022">Elle lui dit qu'il fallait tâcher d'obtenir de ces messieurs les gardes qu'ils trouvassent bon de faire venir quelque ecclésiastique des environs pour la confesser tant qu'elle avait le jugement libre, et qu'assurément Monsieur l'Archevêque n'y trouverait rien à redire.</s>
+<s xml:id="m.j4.a1668.m01.s023" corresp="#o.j4.a1668.m01.s023">Monsieur de la Semmerie [?] témoigna qu'il avait déjà devancé ce que l'on lui proposait, non pour l'occasion présente, mais pour d'autres semblables ; qu'il en avait de lui-même fait la proposition à Monsieur l'Archevêque, et que là-dessus ledit seigneur lui avait dit qu'il s'en remettait à lui et qu'il le voulait bien, pourvu qu'il répondît des personnes qui viendraient, ce qui ne l'avait nullement satisfait, comme il le lui avait dit à lui-même ; et qu'ainsi c'était se moquer de lui que d'ajouter cette condition, qu'il prenait pour un refus.</s>
+<s xml:id="m.j4.a1668.m01.s024" corresp="#o.j4.a1668.m01.s024">La conclusion fut que l'on attendrait jusqu'au soir l'ecclésiastique que l'on avait demandé, et que, s'il ne venait point, on aviserait.</s></p>
+<p><s xml:id="m.j4.a1668.m01.s025" corresp="#o.j4.a1668.m01.s025">Ce même jour, Monsieur Moreau, ayant levé l'appareil, vit que la seconde table était fracassée aussi bien que la première ; il la retira, comme l'autre, en plusieurs petits morceaux, et trouva que l'ouverture était de la même grandeur que celle qu'il aurait pu faire avec le trépan.</s></p>
+<p><s xml:id="m.j4.a1668.m01.s026" corresp="#o.j4.a1668.m01.s026">À trois heures après midi, Monsieur de Feuardent, sous-vicaire de Saint-Médard, arriva ici pour confesser la malade.</s></p>
+<p><s xml:id="m.j4.a1668.m01.s027" corresp="#o.j4.a1668.m01.s027">« Je ne sais si le prêtre que je vous envoie sera au goût de votre converse, mais je sais qu'il est homme de bien et suffisamment capable.</s>
+<s xml:id="m.j4.a1668.m01.s028" corresp="#o.j4.a1668.m01.s028">Quant à l'autre, qui est sur le lieu, il me semble qu'on devrait dire les raisons pour lesquelles on ne veut pas se confesser à lui, car on peut bien juger que, si je savais qu'il y en eût une seule qui fût bonne, je ne l'y laisserais pas un quart d'heure.</s>
+<s xml:id="m.j4.a1668.m01.s029" corresp="#o.j4.a1668.m01.s029">Hardouin, archevêque de Paris. »</s></p>
+<p><pb n="2v"/><s xml:id="m.j4.a1668.m01.s030" corresp="#o.j4.a1668.m01.s030">Cet ecclésiastique ayant fait collation (car il ne voulut pas dîner), il entra pour confesser la malade et lui donner le saint viatique, qu'elle reçut avec une entière liberté d'esprit, ne l'ayant pas perdue un moment depuis cet accident.</s></p>
+<p><s xml:id="m.j4.a1668.m01.s031" corresp="#o.j4.a1668.m01.s031">Cet ecclésiastique étant sorti, notre mère le demanda au parloir ; lorsqu'il y fut venu, il parla le premier, sans attendre que notre mère le fît, et l'appela toujours « ma sœur ».</s>
+<s xml:id="m.j4.a1668.m01.s032" corresp="#o.j4.a1668.m01.s032">Il lui dit avec une grande froideur que Monsieur l'Archevêque l'avait envoyé ici pour confesser seulement une sœur converse qui était fort malade, celle qu'il avait déjà vue, et là-dessus il se loua fort d'elle, s'étonnant de sa grande présence d'esprit après un tel accident et un si grand mal.</s>
+<s xml:id="m.j4.a1668.m01.s033" corresp="#o.j4.a1668.m01.s033">Notre mère lui demanda s'il ne ferait pas bien la même charité à toutes les autres, qui ne s'étaient point confessées pour le jubilé.</s>
+<s xml:id="m.j4.a1668.m01.s034" corresp="#o.j4.a1668.m01.s034">Il répondit qu'il avait ordre de Monsieur l'Archevêque de s'en retourner le lendemain, et qu'il ne pouvait partir plus tard que vers onze heures ou midi.</s>
+<s xml:id="m.j4.a1668.m01.s035" corresp="#o.j4.a1668.m01.s035">Notre mère le supplia de vouloir au moins employer ce temps-là à confesser ces filles.</s>
+<s xml:id="m.j4.a1668.m01.s036" corresp="#o.j4.a1668.m01.s036">Il répondit avec sa froideur qu'il le voulait bien.</s></p>
+<p><s xml:id="m.j4.a1668.m01.s037" corresp="#o.j4.a1668.m01.s037">Le dimanche 8, cet ecclésiastique, étant venu au parloir plus tard qu'il ne l'avait promis, dit que c'étaient messieurs les gardes qui l'avaient empêché de venir plus tôt, l'ayant obligé à demeurer ici tout le jour, ce qui faisait qu'il n'était plus si pressé.</s></p>
+<p><s xml:id="m.j4.a1668.m01.s038" corresp="#o.j4.a1668.m01.s038">Le lundi 9, Monsieur de Feuardent donna l'extrême-onction à la malade.</s>
+<s xml:id="m.j4.a1668.m01.s039" corresp="#o.j4.a1668.m01.s039">Son état n'avait pas empiré, mais on jugea qu'il fallait se servir de l'occasion pour éviter l'entrée de Monsieur Rey.</s></p>
+<p><pb n="3r"/><s xml:id="m.j4.a1668.m01.s040" corresp="#o.j4.a1668.m01.s040">Le samedi 14, qui était le onzième jour depuis la chute de la malade, pendant qu'on la pansait, l'une des sœurs qui aidaient, se trouvant mieux placée que le chirurgien, aperçut une plaie à la dure-mère ; et, comme on allait mettre l'appareil, quelque chose commença à sortir par là, qu'elle crut être de la substance du cerveau ; elle le dit, mais ni le médecin ni le chirurgien ne voulurent la croire, parce qu'ils ne voyaient pas, comme elle, cette petite plaie de la membrane par où le mouvement du cerveau faisait sortir cela avec beaucoup de sanie, qu'on se hâta d'essuyer promptement, en la pansant le plus vite qu'on put, les plaies de la tête ne pouvant supporter d'être longtemps découvertes.</s></p>
+<p><s xml:id="m.j4.a1668.m01.s041" corresp="#o.j4.a1668.m01.s041">Le lundi 16, comme on la pansait et que, de crainte qu'elle ne s'affaiblît, on lui avait mis du citron dans la bouche, ce que l'on faisait assez souvent, il arriva ce jour-là que cela la fit tousser avec assez d'effort ; et en même temps l'on vit le cerveau se soulever beaucoup, et la dure-mère s'ouvrir au même endroit où elle avait déjà paru un peu ouverte, par où la substance du cerveau commença à sortir en bouillonnant, de telle sorte que le médecin et le chirurgien ne furent pas moins effrayés que celles qui étaient présentes, n'ayant rien vu de semblable.</s>
+<s xml:id="m.j4.a1668.m01.s042" corresp="#o.j4.a1668.m01.s042">La malade criait qu'elle n'en pouvait plus et qu'on se hâtât de la panser, ce que Monsieur Moreau fit en grande diligence, sans néanmoins qu'elle s'affaiblît ni changeât en aucune manière, ne laissant pas même de parler pendant ce temps et d'avoir le jugement tout libre.</s>
+<s xml:id="m.j4.a1668.m01.s043" corresp="#o.j4.a1668.m01.s043">De cette quantité de substance du cerveau qui était sortie, une partie était toute corrompue et une autre ne l'était pas encore, comme on en fit l'essai ensuite sur une pelle chaude.</s></p>
+<p><s xml:id="m.j4.a1668.m01.s044" corresp="#o.j4.a1668.m01.s044">Le mercredi 18, Monsieur Moreau, la pansant à l'ordinaire, trouva la dure-mère séparée tout autour de la plaie, de sorte qu'elle se détacha tout à fait, et le cerveau parut entièrement à découvert.</s>
+<s xml:id="m.j4.a1668.m01.s045" corresp="#o.j4.a1668.m01.s045">Depuis qu'elle se fut ainsi séparée, on voyait de jour en jour la substance du cerveau se corrompre, de sorte qu'il se formait une grande cavité dont on ne pouvait presque plus essuyer la sanie, qui y était en quantité ; il fallut user d'invention et faire une sorte de petite cuillère à la mesure de l'ouverture du crâne, avec laquelle on puisait dans la pourriture qui était là-dedans ce que les fausses tentes et les plumasseaux ne pouvaient ôter ; et c'était une chose presque incroyable à voir qu'une personne en cet état pût encore parler et avoir l'esprit libre.</s></p>
+<p><pb n="3v"/><s xml:id="m.j4.a1668.m01.s046" corresp="#o.j4.a1668.m01.s046">Le dimanche 22, on s'aperçut, en la pansant, qu'elle ne voyait plus, et que ses yeux étaient tout couverts d'une humeur transparente qui s'était durcie comme de la corne.</s>
+<s xml:id="m.j4.a1668.m01.s047" corresp="#o.j4.a1668.m01.s047">Il y a apparence qu'elle ne s'en était pas aperçue elle-même plus tôt, parce qu'elle ne les ouvrait presque pas, ayant de la peine à voir le jour, ce qui faisait qu'elle les tenait toujours fermés et ses rideaux baissés.</s>
+<s xml:id="m.j4.a1668.m01.s048" corresp="#o.j4.a1668.m01.s048">On lui dit de regarder si elle nous voyait, et on lui mit la chandelle devant les yeux sans qu'elle pût rien apercevoir, ce qui ne l'effraya point du tout ; et elle nous dit, à sa manière ordinaire, qu'elle avait déjà été une fois trente jours sans voir, lorsqu'elle avait eu la petite vérole.</s></p>
+<p><s xml:id="m.j4.a1668.m01.s049" corresp="#o.j4.a1668.m01.s049">Le mardi 24, après dîner, la malade tomba dans l'assoupissement, ce qui n'empêchait pas qu'elle n'eût quelques petits intervalles où elle répondait quelques mots à ce qu'on lui disait, ou bien faisait quelque mouvement et quelque signe pour témoigner sa piété et montrer qu'elle pensait toujours à Dieu, comme de baiser la croix ou de se frapper la poitrine.</s></p>
+<p><s xml:id="m.j4.a1668.m01.s050" corresp="#o.j4.a1668.m01.s050">Le mercredi 25, vers neuf heures du matin, son état changea un peu ; et, comme elle avait de l'oppression, on crut qu'elle entrait en agonie.</s>
+<s xml:id="m.j4.a1668.m01.s051" corresp="#o.j4.a1668.m01.s051">C'est pourquoi l'on appela la communauté.</s></p>
+<p><s xml:id="m.j4.a1668.m01.s052" corresp="#o.j4.a1668.m01.s052">Le samedi 28, notre malade parla pendant qu'on la pansait, ce qu'elle n'avait point fait depuis le mardi précédent, ne faisant plus que quelques signes qui témoignaient sa douleur.</s></p>
+<p><s xml:id="m.j4.a1668.m01.s053" corresp="#o.j4.a1668.m01.s053">Le dimanche 29, elle ne parla point de tout le jour et ne témoigna même reconnaître personne ni entendre rien de ce qu'on lui disait.</s>
+<s xml:id="m.j4.a1668.m01.s054" corresp="#o.j4.a1668.m01.s054">Le soir, l'oppression la prit et elle entra en agonie.</s></p>
+<p><s xml:id="m.j4.a1668.m01.s055" corresp="#o.j4.a1668.m01.s055">Le lundi 30, à une heure après midi, notre sœur alla à Dieu, toutes les sœurs s'étant assemblées dans sa chambre pour prier pour elle.</s>
+<pb n="4r"/><s xml:id="m.j4.a1668.m01.s056" corresp="#o.j4.a1668.m01.s056">Elle nous a toutes laissées dans l'admiration de sa patience et de sa tranquillité, n'ayant jamais montré le moindre ennui d'une maladie si longue, qui a duré vingt-six jours, ni aucune inquiétude de se voir tous les jours à la veille de mourir, et sans espérance d'en réchapper, comme le chirurgien le lui disait souvent, à moins d'un miracle.</s>
+<s xml:id="m.j4.a1668.m01.s057" corresp="#o.j4.a1668.m01.s057">On a remarqué qu'elle a passé cette maladie dans un silence extraordinaire, qui ne lui était nullement naturel.</s>
+<s xml:id="m.j4.a1668.m01.s058" corresp="#o.j4.a1668.m01.s058">Elle n'a jamais exagéré son mal, et le diminuait plutôt.</s>
+<s xml:id="m.j4.a1668.m01.s059" corresp="#o.j4.a1668.m01.s059">Elle s'en occupait si peu qu'elle ne se mettait point en peine de demander ce que l'on en pensait, où elle en était, si cela durerait encore longtemps, s'il n'y avait point d'espérance de guérison, etc. ; tout cela ne l'inquiétait point, et elle était toujours en paix et dans la même tranquillité que si elle n'avait eu aucun mal.</s>
+<s xml:id="m.j4.a1668.m01.s060" corresp="#o.j4.a1668.m01.s060">Quand on la pansait et que la douleur la contraignait à se plaindre, elle en demandait pardon aussitôt, et priait que l'on n'y prît point garde et que l'on priât pour elle.</s>
+<s xml:id="m.j4.a1668.m01.s061" corresp="#o.j4.a1668.m01.s061">Elle le faisait souvent elle-même pendant ce temps-là ; et, comme elle n'entendait pas toujours tout ce que l'on disait parce qu'elle était un peu sourde, elle s'occupait pendant ce temps à dire quelques prières.</s>
+<s xml:id="m.j4.a1668.m01.s062" corresp="#o.j4.a1668.m01.s062">Une fois entre autres, comme on s'en était aperçu et qu'on lui avait demandé ce qu'elle disait, elle répondit qu'elle disait le petit office de l'ange gardien, et dit tout haut l'endroit où elle en était, sans s'embrouiller le moins du monde.</s></p>
+<p><s xml:id="m.j4.a1668.m01.s063" corresp="#o.j4.a1668.m01.s063">Ce même jour, à une heure après midi, on lui ouvrit la tête, le médecin et le chirurgien l'ayant souhaité pour leur instruction.</s>
+<s xml:id="m.j4.a1668.m01.s064" corresp="#o.j4.a1668.m01.s064">Ils trouvèrent qu'outre la blessure qui avait paru, il y avait eu un contrecoup derrière la tête, où il s'était fait à la membrane une contusion qui avait même altéré l'os, qui paraissait tout noir à cet endroit ; et que dans le ventricule gauche du cerveau, qui n'était pas du côté de sa blessure, il s'était formé un abcès.</s>
+<s xml:id="m.j4.a1668.m01.s065" corresp="#o.j4.a1668.m01.s065">La racine du nerf optique était toute consumée de pourriture ; enfin on ne vit jamais tant de mal dans toute la tête, et rien n'est plus étrange que le fait qu'avec tout cela il ne parut aucun accident au début, après cette chute, comme on l'a remarqué, excepté la fièvre, qui fut toujours forte.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

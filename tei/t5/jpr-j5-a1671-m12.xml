@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1671.m12">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : décembre 1671 (fol. 126r–126v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1671.m12">
+<pb n="126r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f253.item"/>
+<fw type="head" place="top-right">1671 Decembre</fw>
+<fw type="folio" place="top-right">126</fw>
+<head><s xml:id="o.j5.a1671.m12.s001"><lb n="1"/>Decembre</s></head>
+<p><s xml:id="o.j5.a1671.m12.s002"><lb n="2"/>Le Mardy 1.er Jour du Mois Apres Vespres on chanta Vespres &amp; les trois Nocturnes des Morts avec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de Magny</s></p>
+<p><s xml:id="o.j5.a1671.m12.s003"><lb n="3"/><note place="margin"><supplied reason="reliure">Serv</supplied>ice pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le <supplied reason="reliure">Cur</supplied>é de Magny</note>Le Mecredy 2.d Apres Tierces Laudes la Messe &amp; le <foreign xml:lang="la" rend="underline">Libera</foreign></s></p>
+<p><s xml:id="o.j5.a1671.m12.s004"><lb n="4"/>Le Jeudy 3.e Nostre Mere fit venir <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Victoire au <choice><abbr>Chap.</abbr><expan>Chapitre</expan></choice> a qui elle dit sa reception pour l'habit</s></p>
+<p><s xml:id="o.j5.a1671.m12.s005"><lb n="5"/>Le Dimanche 6.e <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Marguerite Luce qui estoit pulmonique depuis plus d'un an &amp; ne bougeoit plus de l'Infirmerie depuis plusieurs Mois qu'elle empiroit tousjours peu a peu se trouva si mal ce jour cy que luy ayant pris pendant None une fort grande oppression avec un raste qui firent craindre qu'elle ne pas<supplied reason="reliure">sast</supplied> a l'heure mesme, on crut ne devoir pas differer ses Sacremens et estre obligées de les luy donner devant Vespres sans attendre apres de peur qu'elle ne surprit</s></p>
+<p><s xml:id="o.j5.a1671.m12.s006"><lb n="6"/>Le Lundy 7.e On se releva la nuit croyant qu'elle alloit mourir,</s>
+<s xml:id="o.j5.a1671.m12.s007">Mais ayant paru un peu mieux on se retira jusqu'a la grande Messe que l'on rappella celles qui n'y estoient pas pour faire les prieres parce qu'elle tournoit tout a fait a la Mort,</s>
+<s xml:id="o.j5.a1671.m12.s008">Les autres estant venues apres qu'elle fut achevée elle dura encore jusqu'a un peu devant <add place="above">onze</add> heures ayant esté ce temps la a l'agonie</s></p>
+<p><s xml:id="o.j5.a1671.m12.s009"><lb n="7"/>Le soir a 6 heures trois quarts <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson fit le Convoy &amp; puis on chanta Vespres des Morts &amp; Complies en suitte</s></p>
+<p><s xml:id="o.j5.a1671.m12.s010"><lb n="8"/>Le Mardy 8.e Jour de la Conception de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Vierge l'on joignit Laudes a Matines que l'on ne chanta pas Mais seulement Laudes</s>
+<s xml:id="o.j5.a1671.m12.s011">A six heures on chanta Prime &amp; <foreign xml:lang="la" rend="underline">Pretiosa</foreign> &amp; puis <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson dit une Messe basse de <foreign xml:lang="la" rend="underline">Requiem</foreign> en suitte de laquelle on fit l'enterrement qui est le premier fait dans le Cimetiere depuis qu'il est augmenté &amp; que nous avons un Cloistre</s>
+<pb n="126v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f254.item"/><fw type="head" place="top-right">1672 Decembre</fw></p>
+<p><s xml:id="o.j5.a1671.m12.s012"><lb n="1"/>Le soir apres l'Adoration l'on chanta les trois Nocturnes &amp; a la fin le grand <foreign xml:lang="la" rend="underline">Libera</foreign>,</s>
+<s xml:id="o.j5.a1671.m12.s013">les autres Repons ne furent point chantez</s></p>
+<p><s xml:id="o.j5.a1671.m12.s014"><lb n="2"/><note place="margin">Service pour <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Marguerite Luce</note>Le Mecredy 9.e Apres Tierces on chanta Laudes et la Messe</s></p>
+<p><s xml:id="o.j5.a1671.m12.s015"><lb n="3"/>Le Mecredy 16.e Apres Vespres on chanta Vespres et un Nocturn<supplied reason="reliure">e</supplied> avec les Repons pour l'obiit du voeu fait l'Année 1658.</s></p>
+<p><s xml:id="o.j5.a1671.m12.s016"><lb n="4"/><note place="margin">Obiit pour le Voeu</note>Le Jeudy 17.e Apres Tierces Laudes &amp; la Messe</s></p>
+<p><s xml:id="o.j5.a1671.m12.s017"><lb n="5"/>Le Jeudy 24.e Veille de Noel on mit en closture la basse Cour ou <supplied reason="reliure">est</supplied> le Colombier &amp; le Moulin &amp; on quitta l'ancien lavoir pour se transporter au nouveau qui est dans cette Cour.</s></p>
+<p><s xml:id="o.j5.a1671.m12.s018"><lb n="6"/>Le Lundy 28.e apres disner <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson benit le Lavoir le four la Cour &amp; la grande Porte de Closture qui est de ce costé l<supplied reason="reliure">a</supplied> &amp; le Vestibule qui ne l'avoit point esté,</s>
+<s xml:id="o.j5.a1671.m12.s019">toute la Communauté ass<supplied reason="reliure">ista</supplied> a cette benediction &amp; l'accompagna par tout.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1671.m12">
+<pb n="126r"/>
+<head><s xml:id="m.j5.a1671.m12.s001" corresp="#o.j5.a1671.m12.s001">Décembre</s></head>
+<p><s xml:id="m.j5.a1671.m12.s002" corresp="#o.j5.a1671.m12.s002">Le mardi 1er du mois, après Vêpres, on chanta les Vêpres et les trois nocturnes des morts, avec les répons, pour M. le curé de Magny.</s></p>
+<p><s xml:id="m.j5.a1671.m12.s003" corresp="#o.j5.a1671.m12.s003">[Note marginale : Service pour M. le curé de Magny.] Le mercredi 2, après Tierce, Laudes, la messe et le Libera.</s></p>
+<p><s xml:id="m.j5.a1671.m12.s004" corresp="#o.j5.a1671.m12.s004">Le jeudi 3, notre Mère fit venir au chapitre ma sœur Victoire, à qui elle annonça sa réception à l'habit.</s></p>
+<p><s xml:id="m.j5.a1671.m12.s005" corresp="#o.j5.a1671.m12.s005">Le dimanche 6, ma sœur Marguerite-Luce, pulmonique depuis plus d'un an, qui ne quittait plus l'infirmerie depuis plusieurs mois et empirait toujours peu à peu, se trouva si mal ce jour-là — il lui prit pendant None une très grande oppression avec un râle qui fit craindre qu'elle ne passât sur l'heure — qu'on crut ne pas devoir différer ses sacrements et devoir les lui donner avant Vêpres, sans attendre après, de peur d'être surprises.</s></p>
+<p><s xml:id="m.j5.a1671.m12.s006" corresp="#o.j5.a1671.m12.s006">Le lundi 7, on se releva la nuit, croyant qu'elle allait mourir.</s>
+<s xml:id="m.j5.a1671.m12.s007" corresp="#o.j5.a1671.m12.s007">Mais comme elle parut un peu mieux, on se retira jusqu'à la grand-messe, où l'on rappela celles qui n'y étaient pas pour faire les prières, parce qu'elle tournait tout à fait à la mort.</s>
+<s xml:id="m.j5.a1671.m12.s008" corresp="#o.j5.a1671.m12.s008">Les autres étant venues après la messe, elle dura encore jusqu'à un peu avant onze heures, ayant été tout ce temps à l'agonie.</s></p>
+<p><s xml:id="m.j5.a1671.m12.s009" corresp="#o.j5.a1671.m12.s009">Le soir, à six heures trois quarts, M. de Boisbuisson fit le convoi, puis on chanta ensuite les Vêpres des morts et Complies.</s></p>
+<p><s xml:id="m.j5.a1671.m12.s010" corresp="#o.j5.a1671.m12.s010">Le mardi 8, jour de la Conception de la Sainte Vierge, on joignit Laudes à Matines, que l'on ne chanta pas : on chanta seulement Laudes.</s>
+<s xml:id="m.j5.a1671.m12.s011" corresp="#o.j5.a1671.m12.s011">À six heures, on chanta Prime et Pretiosa, puis M. de Boisbuisson dit une messe basse de Requiem, après laquelle on fit l'enterrement, le premier fait dans le cimetière depuis qu'il a été agrandi et que nous avons un cloître.</s>
+<pb n="126v"/></p>
+<p><s xml:id="m.j5.a1671.m12.s012" corresp="#o.j5.a1671.m12.s012">Le soir, après l'Adoration, on chanta les trois nocturnes et, à la fin, le grand Libera.</s>
+<s xml:id="m.j5.a1671.m12.s013" corresp="#o.j5.a1671.m12.s013">Les autres répons ne furent pas chantés.</s></p>
+<p><s xml:id="m.j5.a1671.m12.s014" corresp="#o.j5.a1671.m12.s014">[Note marginale : Service pour ma sœur Marguerite-Luce.] Le mercredi 9, après Tierce, on chanta Laudes et la messe.</s></p>
+<p><s xml:id="m.j5.a1671.m12.s015" corresp="#o.j5.a1671.m12.s015">Le mercredi 16, après Vêpres, on chanta les Vêpres et un nocturne avec les répons pour l'obit du vœu fait l'année 1658.</s></p>
+<p><s xml:id="m.j5.a1671.m12.s016" corresp="#o.j5.a1671.m12.s016">[Note marginale : Obit pour le vœu.] Le jeudi 17, après Tierce, Laudes et la messe.</s></p>
+<p><s xml:id="m.j5.a1671.m12.s017" corresp="#o.j5.a1671.m12.s017">Le jeudi 24, veille de Noël, on mit en clôture la basse-cour où se trouvent le colombier et le moulin, et l'on quitta l'ancien lavoir pour se transporter au nouveau, qui est dans cette cour.</s></p>
+<p><s xml:id="m.j5.a1671.m12.s018" corresp="#o.j5.a1671.m12.s018">Le lundi 28, après le dîner, M. de Boisbuisson bénit le lavoir, le four, la cour, la grande porte de clôture qui est de ce côté-là, et le vestibule, qui ne l'avait pas encore été.</s>
+<s xml:id="m.j5.a1671.m12.s019" corresp="#o.j5.a1671.m12.s019">Toute la communauté assista à cette bénédiction et l'accompagna partout.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

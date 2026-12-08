@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="j2">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal (1661-1696). Tome II : juillet – décembre 1665</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+      </titleStmt>
+      <publicationStmt><publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability></publicationStmt>
+      <sourceDesc><p>BnF, ms. Français 17775 (ark:/12148/btv1b52509408j).</p></sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <xi:include href="jpr-j2-a1665-m07.xml"/>
+  <xi:include href="jpr-j2-a1665-m08.xml"/>
+  <xi:include href="jpr-j2-a1665-m09.xml"/>
+  <xi:include href="jpr-j2-a1665-m09p.xml"/>
+  <xi:include href="jpr-j2-a1665-m10.xml"/>
+  <xi:include href="jpr-j2-a1665-m11.xml"/>
+  <xi:include href="jpr-j2-a1665-m12.xml"/>
+</teiCorpus>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1693.m12">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : décembre 1693 : service pour Louise, dite la Baronne ; mort de ma sœur Denise (fol. 343r–344r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1693.m12">
+<pb n="343r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f733.item"/>
+<fw type="head" place="top-right">15 et 25 Decemb. 1693</fw>
+<fw type="folio" place="top-right">343</fw>
+<head><s xml:id="o.j6.a1693.m12.s001"><lb n="1"/>Decembre</s></head>
+<p><s xml:id="o.j6.a1693.m12.s002"><lb n="2"/>Le Mardy 15.e L'on chanta vne Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> et le <foreign xml:lang="la" rend="underline">Libera</foreign> en suite pour Louise <del rend="strikethrough">Hus veuue de Baron Marechal et qui tenoit</del> Seruante de Changarnier <del rend="strikethrough">et</del> que l'on nommoit ordinairement la Baronne</s>
+<s xml:id="o.j6.a1693.m12.s003">Elle estoit morte le 9.e du Mois et n'auoit esté que 24 heures malade.</s>
+<s xml:id="o.j6.a1693.m12.s004">Elle a esté enterrée au Mesnil <choice><abbr>S.</abbr><expan>Saint</expan></choice> Denis Auec son</s></p>
+<p><s xml:id="o.j6.a1693.m12.s005"><lb n="3"/>Le Vendredy 25.e Jour de Noel <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace donna les <choice><abbr>S.S.</abbr><expan>Saints Sacremens</expan></choice> a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Denise apres l'Adoration accompagné de <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> des Essarts, le Noir, Marigner et L'hermite.</s></p>
+<p><s xml:id="o.j6.a1693.m12.s006"><lb n="4"/><note place="margin"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Tronchay qui est auec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Tillemont étoit aussi</note></s></p>
+<p><s xml:id="o.j6.a1693.m12.s007"><lb n="5"/>Il y auoit quatre Mois qu'elle estoit a l'Infirmerie ou elle auoit eu diuerses rechutes,</s>
+<s xml:id="o.j6.a1693.m12.s008">Et elle commencoit a se trouuer mieux et a se fortifier comme elle le disoit elle même le Samedy precedent 19.e <del rend="strikethrough">du</del> Mois croyant estre bientôt en état de reprendre son obeissance ou elle alloit <add place="above">deja</add> quelquefois.</s>
+<s xml:id="o.j6.a1693.m12.s009">Le Dimanche 20.e elle alla a l'Eau beniste pour la 1.ere fois depuis 4 Mois.</s>
+<s xml:id="o.j6.a1693.m12.s010">Le lendemain Lundy 21.e elle <del rend="strikethrough">voul</del> prit Medecine apres la premiere Messe sans auoir egard qu'elle commencoit vn frisson.</s>
+<s xml:id="o.j6.a1693.m12.s011">Elle eut ce jour la fieure bien forte et sa teste s'engagea en sorte qu'elle n'étoit point a elle <del rend="strikethrough">et estoit dans vn</del> <add place="above">toute l'apres dinée</add>.</s>
+<s xml:id="o.j6.a1693.m12.s012">Deux saignées qu'on luy fit luy firent reuenir la connoissance,</s>
+<s xml:id="o.j6.a1693.m12.s013">Mais elle demeura dans vn accablement extraordinaire et qui ne luy etoit point naturel</s>
+<s xml:id="o.j6.a1693.m12.s014">Ses crachats étoient fort mauuais elle ne sentoit <choice><abbr>p.t</abbr><expan>point</expan></choice>
+<pb n="343v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f734.item"/><fw type="head" place="top-right">Decembre 1693.</fw><lb n="1"/>neantmoins d'oppression Mais vn peu de mal de côté.</s>
+<s xml:id="o.j6.a1693.m12.s015">La fieure étant tres grande <del rend="strikethrough">elle</del> on ne crut pas deuoir differer ses <choice><abbr>S.S.</abbr><expan>Saints Sacremens</expan></choice> jusques apres Noel, et ainsy on les luy donna le jour même apres l'Adoration comme il a esté dit, et il estoit temps</s></p>
+<p><s xml:id="o.j6.a1693.m12.s016"><lb n="2"/>Le Samedy 26. Jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Estienne Elle entra a l'Agonie vers les 8. heures du Matin</s>
+<s xml:id="o.j6.a1693.m12.s017">Elle auoit vn grand rasle, et crachoit beaucoup comme de la sanie.</s>
+<s xml:id="o.j6.a1693.m12.s018">L'on appella la Communauté et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace pour faire les prieres.</s>
+<s xml:id="o.j6.a1693.m12.s019">Apres auoir dit la Passion l'on se retira pouuant <del rend="strikethrough">encore</del> durer &amp; l'on fut dire Tierces,</s>
+<s xml:id="o.j6.a1693.m12.s020"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace demeura auec <choice><abbr>qq.s</abbr><expan>quelques</expan></choice> <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> jusques a la fin de Sexte qu'elle tourna tout a fait a la mort.</s>
+<s xml:id="o.j6.a1693.m12.s021">On rappella la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> et elle passa aussi tost qu'elle fut arriuée</s></p>
+<p><s xml:id="o.j6.a1693.m12.s022"><lb n="3"/>Le Dimanche 27. On joignit Laudes a Matines</s>
+<s xml:id="o.j6.a1693.m12.s023">A six heures l'on dit Prime &amp; Pretiosa, &amp; puis le Conuoy dans la Galerie.</s>
+<s xml:id="o.j6.a1693.m12.s024">L'on porta le Corps <unclear>dans</unclear> le bas côté de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Laurens deuant la grille de la Chappelle et l'on y dit vne Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> basse pour la defunte a l'intention de laquelle la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> communia</s></p>
+<p><s xml:id="o.j6.a1693.m12.s025"><lb n="4"/>A vne heure 3. quarts l'on sonna None, puis Vespres des Morts chantée &amp; l'enterrement</s>
+<s xml:id="o.j6.a1693.m12.s026"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace y officia <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> des Essarts Marigner L'hermite, son frere &amp; le Curé de Magny y assisterent.</s></p>
+<p><s xml:id="o.j6.a1693.m12.s027"><lb n="5"/><note place="margin"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Noir et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Tronchay y etoient aussy</note></s></p>
+<p><s xml:id="o.j6.a1693.m12.s028"><lb n="6"/>Le temps etoit fort a la pluye et il commencoit a
+<pb n="344r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f735.item"/><fw type="head" place="top-right">Decembre 1693.</fw><fw type="folio" place="top-right">344</fw><lb n="1"/>broüasser, Ce qui fit conclure de faire la fosse au Cloitre pour euiter d'estre aussi mouillées qu'on l'auoit esté a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Benedicte,</s>
+<s xml:id="o.j6.a1693.m12.s029">On la commenca Mais apres la fouille d'vn pied et demy enuiron l'on enfonça dans vn trou plein d'eau de la profondeur d'vn pied et demy, ce qui obligea de refermer et de la faire dans le Cimetiere, <del rend="strikethrough">Lap</del> reseruant a demeurer dans le Cloistre s'il pleuuoit.</s>
+<s xml:id="o.j6.a1693.m12.s030">Ce que l'on fit quoy que la pluye fut peu de chose</s></p>
+<p><s xml:id="o.j6.a1693.m12.s031"><lb n="2"/>Apres vn petit espace l'on chanta Vespres &amp; l'Adoration.</s>
+<s xml:id="o.j6.a1693.m12.s032">Le Seruice fut remis apres l'Octaue</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1693.m12">
+<pb n="343r"/>
+<head><s xml:id="m.j6.a1693.m12.s001" corresp="#o.j6.a1693.m12.s001">Décembre.</s></head>
+<p><s xml:id="m.j6.a1693.m12.s002" corresp="#o.j6.a1693.m12.s002">Le mardi 15, on chanta une messe de Requiem, et le Libera ensuite, pour Louise, servante de Changarnier, qu'on nommait ordinairement la Baronne.</s>
+<s xml:id="m.j6.a1693.m12.s003" corresp="#o.j6.a1693.m12.s003">Elle était morte le 9 du mois, et n'avait été que vingt-quatre heures malade.</s>
+<s xml:id="m.j6.a1693.m12.s004" corresp="#o.j6.a1693.m12.s004">Elle a été enterrée au Mesnil-Saint-Denis avec son […]</s></p>
+<p><s xml:id="m.j6.a1693.m12.s005" corresp="#o.j6.a1693.m12.s005">Le vendredi 25, jour de Noël, M. Eustace donna les saints sacrements à ma sœur Denise après l'adoration, accompagné de MM. des Essarts, Le Noir, Marignier et L'Hermite.</s></p>
+<p><s xml:id="m.j6.a1693.m12.s006" corresp="#o.j6.a1693.m12.s006">[En marge : M. du Tronchay, qui est avec M. de Tillemont, y était aussi.]</s></p>
+<p><s xml:id="m.j6.a1693.m12.s007" corresp="#o.j6.a1693.m12.s007">Il y avait quatre mois qu'elle était à l'infirmerie, où elle avait eu diverses rechutes.</s>
+<s xml:id="m.j6.a1693.m12.s008" corresp="#o.j6.a1693.m12.s008">Et elle commençait à se trouver mieux et à se fortifier, comme elle le disait elle-même le samedi précédent, 19 du mois, croyant être bientôt en état de reprendre son obédience, où elle allait déjà quelquefois.</s>
+<s xml:id="m.j6.a1693.m12.s009" corresp="#o.j6.a1693.m12.s009">Le dimanche 20, elle alla à l'eau bénite pour la première fois depuis quatre mois.</s>
+<s xml:id="m.j6.a1693.m12.s010" corresp="#o.j6.a1693.m12.s010">Le lendemain, lundi 21, elle prit médecine après la première messe, sans avoir égard qu'elle commençait un frisson.</s>
+<s xml:id="m.j6.a1693.m12.s011" corresp="#o.j6.a1693.m12.s011">Elle eut ce jour-là la fièvre bien forte, et sa tête s'engagea, en sorte qu'elle n'eut pas sa connaissance de toute l'après-dînée.</s>
+<s xml:id="m.j6.a1693.m12.s012" corresp="#o.j6.a1693.m12.s012">Deux saignées qu'on lui fit lui firent revenir la connaissance.</s>
+<s xml:id="m.j6.a1693.m12.s013" corresp="#o.j6.a1693.m12.s013">Mais elle demeura dans un accablement extraordinaire, et qui ne lui était point naturel.</s>
+<pb n="343v"/><s xml:id="m.j6.a1693.m12.s014" corresp="#o.j6.a1693.m12.s014">Ses crachats étaient fort mauvais ; elle ne sentait point néanmoins d'oppression, mais un peu de mal de côté.</s>
+<s xml:id="m.j6.a1693.m12.s015" corresp="#o.j6.a1693.m12.s015">La fièvre étant très grande, on ne crut pas devoir différer ses sacrements jusqu'après Noël, et ainsi on les lui donna le jour même, après l'adoration, comme il a été dit, et il était temps.</s></p>
+<p><s xml:id="m.j6.a1693.m12.s016" corresp="#o.j6.a1693.m12.s016">Le samedi 26, jour de saint Étienne, elle entra à l'agonie vers huit heures du matin.</s>
+<s xml:id="m.j6.a1693.m12.s017" corresp="#o.j6.a1693.m12.s017">Elle avait un grand râle, et crachait beaucoup, comme de la sanie.</s>
+<s xml:id="m.j6.a1693.m12.s018" corresp="#o.j6.a1693.m12.s018">On appela la communauté et M. Eustace pour faire les prières.</s>
+<s xml:id="m.j6.a1693.m12.s019" corresp="#o.j6.a1693.m12.s019">Après avoir dit la Passion, on se retira, [comme elle] pouvait durer, et l'on alla dire tierce.</s>
+<s xml:id="m.j6.a1693.m12.s020" corresp="#o.j6.a1693.m12.s020">M. Eustace demeura avec quelques sœurs jusqu'à la fin de sexte, qu'elle tourna tout à fait à la mort.</s>
+<s xml:id="m.j6.a1693.m12.s021" corresp="#o.j6.a1693.m12.s021">On rappela la communauté, et elle passa aussitôt qu'elle fut arrivée.</s></p>
+<p><s xml:id="m.j6.a1693.m12.s022" corresp="#o.j6.a1693.m12.s022">Le dimanche 27, on joignit les laudes à matines.</s>
+<s xml:id="m.j6.a1693.m12.s023" corresp="#o.j6.a1693.m12.s023">À six heures, on dit prime et Pretiosa, et puis le convoi dans la galerie.</s>
+<s xml:id="m.j6.a1693.m12.s024" corresp="#o.j6.a1693.m12.s024">On porta le corps dans le bas-côté de Saint-Laurent, devant la grille de la chapelle, et l'on y dit une messe de Requiem basse pour la défunte, à l'intention de laquelle la communauté communia.</s></p>
+<p><s xml:id="m.j6.a1693.m12.s025" corresp="#o.j6.a1693.m12.s025">À une heure trois quarts, on sonna none, puis les vêpres des morts chantées, et l'enterrement.</s>
+<s xml:id="m.j6.a1693.m12.s026" corresp="#o.j6.a1693.m12.s026">M. Eustace y officia ; MM. des Essarts, Marignier, L'Hermite, son frère, et le curé de Magny y assistèrent.</s></p>
+<p><s xml:id="m.j6.a1693.m12.s027" corresp="#o.j6.a1693.m12.s027">[En marge : M. Le Noir et M. du Tronchay y étaient aussi.]</s></p>
+<p><pb n="344r"/><s xml:id="m.j6.a1693.m12.s028" corresp="#o.j6.a1693.m12.s028">Le temps était fort à la pluie, et il commençait à bruiner, ce qui fit conclure de faire la fosse au cloître, pour éviter d'être aussi mouillées qu'on l'avait été pour ma sœur Bénédicte.</s>
+<s xml:id="m.j6.a1693.m12.s029" corresp="#o.j6.a1693.m12.s029">On la commença ; mais après avoir fouillé un pied et demi environ, on enfonça dans un trou plein d'eau, de la profondeur d'un pied et demi, ce qui obligea de refermer et de la faire dans le cimetière, en se réservant de demeurer dans le cloître s'il pleuvait.</s>
+<s xml:id="m.j6.a1693.m12.s030" corresp="#o.j6.a1693.m12.s030">Ce qu'on fit, quoique la pluie fût peu de chose.</s></p>
+<p><s xml:id="m.j6.a1693.m12.s031" corresp="#o.j6.a1693.m12.s031">Après un petit intervalle, on chanta les vêpres et l'adoration.</s>
+<s xml:id="m.j6.a1693.m12.s032" corresp="#o.j6.a1693.m12.s032">Le service fut remis après l'octave.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

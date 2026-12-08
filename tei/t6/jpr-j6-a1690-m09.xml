@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1690.m09">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : septembre 1690 : sacrements à M. François et à M. Fontenelle (fol. 300r–300v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1690.m09">
+<pb n="300r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f647.item"/>
+<head><s xml:id="o.j6.a1690.m09.s001"><lb n="1"/>Septembre</s></head>
+<p><s xml:id="o.j6.a1690.m09.s002"><lb n="2"/>Le Mardy 5.e A Onze heures du matin <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace donna les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> François qui étoit tombé malade le Dimanche 27.e du Mois precedent d'vne fieure grand mal de reins</s></p>
+<p><s xml:id="o.j6.a1690.m09.s003"><lb n="3"/>Le Vendredy 29.e Jour de S. Michel il les donna a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Fontenelle qui n'estoit allicté que du Mardy precedent qu'il luy auoit pris vn grand
+<pb n="300v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f648.item"/><fw type="head" place="top-right">1690. Septembre Octobre</fw><lb n="1"/><del rend="strikethrough">et</del> frisson accompagné de fluxion sur la poitrine qui estoit la suite d'vn grand rhume qu'il auoit depuis plusieurs jours.</s>
+<s xml:id="o.j6.a1690.m09.s004"><del rend="strikethrough">Des</del> Le lendemain <del rend="strikethrough">Mecredy</del> <add place="above"><del rend="strikethrough">Samedy</del> Mecredy 27.</add> il <add place="above">auoit</add> commencé a cracher le sang &amp; estoit si mal qu'il <del rend="strikethrough">le fallu</del> <add place="above">l'auoit fallu</add> veiller la nuit de ce <del rend="strikethrough">jour</del> <add place="above">Mecredy</add> au Jeudy.</s>
+<s xml:id="o.j6.a1690.m09.s005">La fieure <add place="above">ensuite auoit paru</add> <del rend="strikethrough">paroissoit</del> moindre parce que les forces diminuoient et ce fut ce qui porta <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace a luy donner les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> <add place="margin">come nous venons de dire</add> sans auis de medecin n'y en ayant point a l'heure,</s>
+<s xml:id="o.j6.a1690.m09.s006">Comme l'on attendoit <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bodart le Samedy au soir on enuoya a Versailles le prier d'auancer et venir le matin s'il pouuoit.</s>
+<s xml:id="o.j6.a1690.m09.s007">Ce qu'il fit.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1690.m09">
+<pb n="300r"/>
+<head><s xml:id="m.j6.a1690.m09.s001" corresp="#o.j6.a1690.m09.s001">Septembre.</s></head>
+<p><s xml:id="m.j6.a1690.m09.s002" corresp="#o.j6.a1690.m09.s002">Le mardi 5, à onze heures du matin, M. Eustace donna les sacrements à M. François, qui était tombé malade le dimanche 27 du mois précédent d'une fièvre avec un grand mal de reins.</s></p>
+<p><pb n="300v"/><s xml:id="m.j6.a1690.m09.s003" corresp="#o.j6.a1690.m09.s003">Le vendredi 29, jour de saint Michel, il les donna à M. Fontenelle, qui n'était alité que depuis le mardi précédent, où il lui avait pris un grand frisson accompagné de fluxion de poitrine, suite d'un grand rhume qu'il avait depuis plusieurs jours.</s>
+<s xml:id="m.j6.a1690.m09.s004" corresp="#o.j6.a1690.m09.s004">Le lendemain, mercredi 27, il avait commencé à cracher le sang, et était si mal qu'il avait fallu le veiller la nuit du mercredi au jeudi.</s>
+<s xml:id="m.j6.a1690.m09.s005" corresp="#o.j6.a1690.m09.s005">La fièvre avait ensuite paru moindre, parce que les forces diminuaient, et ce fut ce qui porta M. Eustace à lui donner les sacrements, comme nous venons de le dire, sans avis de médecin, n'y en ayant point à cette heure.</s>
+<s xml:id="m.j6.a1690.m09.s006" corresp="#o.j6.a1690.m09.s006">Comme on attendait M. Bodart le samedi au soir, on envoya à Versailles le prier d'avancer et de venir le matin s'il le pouvait.</s>
+<s xml:id="m.j6.a1690.m09.s007" corresp="#o.j6.a1690.m09.s007">Ce qu'il fit.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

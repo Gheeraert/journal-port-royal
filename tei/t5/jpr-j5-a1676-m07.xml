@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1676.m07">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : juillet 1676 (fol. 210r–210r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1676.m07">
+<pb n="210r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f421.item"/>
+<fw type="head" place="top-right">1676. Juillet</fw>
+<fw type="folio" place="top-right">210</fw>
+<head><s xml:id="o.j5.a1676.m07.s001"><lb n="1"/>Juillet</s></head>
+<p><s xml:id="o.j5.a1676.m07.s002"><lb n="2"/>Le Samedy 4.e du Mois Madame de Cheverny ancienne Abbesse de Gif vint ceans avec <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> sa Niece et une Soeur Converse nommée de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Pierre</s></p>
+<p><s xml:id="o.j5.a1676.m07.s003"><lb n="3"/>Elle s'en retourna le Jeudy suivant 9.e du Mois</s></p>
+<p><s xml:id="o.j5.a1676.m07.s004"><lb n="4"/>Le Vendredy 17.e Nostre Mere parla a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe au Chapitre pour la seconde fois.</s></p>
+<p><s xml:id="o.j5.a1676.m07.s005"><lb n="5"/>Le Mecredy 29.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy donna les Sacremens a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Varet le Docteur.</s>
+<s xml:id="o.j5.a1676.m07.s006">Il estoit venu ceans avec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld le Dimanche 19.e du Mois ne se portant pas deja trop bien, et il avoit dessein d'y passer encore quelque temps,</s>
+<s xml:id="o.j5.a1676.m07.s007">Mais Dieu en disposa autrement</s>
+<s xml:id="o.j5.a1676.m07.s008">il demeura tout d'un coup ce jour cy, et dans la matinée mesme il eut plusieurs foiblesses de suitte jusqu'a perdre entierement connoissance.</s>
+<s xml:id="o.j5.a1676.m07.s009">Ce qui obligea <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon de luy faire donner promptem<supplied reason="reliure">ent</supplied> les Sacremens, ne croyant pas pouvoir repondre d'une seule heure de sa vie avec ces grands accidens.</s>
+<s xml:id="o.j5.a1676.m07.s010">Il les receut a Midy, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld &amp; tous les Messieurs s'y trouverent, &amp; la Communauté cependant se rendit au Choeur pour dire les sept pseaumes &amp; plusieurs autres prieres jusqu'a ce que l'on fut de retour de la Chambre du malad<supplied reason="reliure">e</supplied>.</s>
+<s xml:id="o.j5.a1676.m07.s011">Tout le dehors et le dedans se trouva egalement surpris et affligé de cette extremité impreveue qui faisoit voir si proche la perte d'une personne que l'on ne se seroit jamais imaginé nous devoir estre enlevée si tost, estant si utile et si necessaire a l'Eglise, et le plus jeune de tous ceux qui sont en estat et capables de la servir</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1676.m07">
+<pb n="210r"/>
+<head><s xml:id="m.j5.a1676.m07.s001" corresp="#o.j5.a1676.m07.s001">Juillet.</s></head>
+<p><s xml:id="m.j5.a1676.m07.s002" corresp="#o.j5.a1676.m07.s002">Le samedi 4 du mois, Madame de Cheverny, ancienne abbesse de Gif, vint céans avec Mademoiselle sa nièce et une sœur converse nommée de Saint-Pierre.</s></p>
+<p><s xml:id="m.j5.a1676.m07.s003" corresp="#o.j5.a1676.m07.s003">Elle s'en retourna le jeudi suivant, 9 du mois.</s></p>
+<p><s xml:id="m.j5.a1676.m07.s004" corresp="#o.j5.a1676.m07.s004">Le vendredi 17, notre Mère parla à ma sœur de Sainte-Marthe au chapitre pour la seconde fois.</s></p>
+<p><s xml:id="m.j5.a1676.m07.s005" corresp="#o.j5.a1676.m07.s005">Le mercredi 29, M. de Sacy donna les sacrements à M. Varet, le docteur.</s>
+<s xml:id="m.j5.a1676.m07.s006" corresp="#o.j5.a1676.m07.s006">Il était venu céans avec M. Arnauld le dimanche 19 du mois, ne se portant déjà pas trop bien, et il avait l'intention d'y passer encore quelque temps.</s>
+<s xml:id="m.j5.a1676.m07.s007" corresp="#o.j5.a1676.m07.s007">Mais Dieu en disposa autrement.</s>
+<s xml:id="m.j5.a1676.m07.s008" corresp="#o.j5.a1676.m07.s008">Il [tomba] tout d'un coup ce jour-là, et dans la matinée même il eut plusieurs faiblesses de suite, jusqu'à perdre entièrement connaissance.</s>
+<s xml:id="m.j5.a1676.m07.s009" corresp="#o.j5.a1676.m07.s009">Ce qui obligea M. Hamon à lui faire donner promptement les sacrements, ne croyant pas pouvoir répondre d'une seule heure de sa vie avec de si grands accidents.</s>
+<s xml:id="m.j5.a1676.m07.s010" corresp="#o.j5.a1676.m07.s010">Il les reçut à midi ; M. Arnauld et tous les Messieurs s'y trouvèrent, et la communauté se rendit pendant ce temps au chœur pour dire les sept psaumes et plusieurs autres prières, jusqu'au retour de la chambre du malade.</s>
+<s xml:id="m.j5.a1676.m07.s011" corresp="#o.j5.a1676.m07.s011">Tout le dehors et tout le dedans se trouvèrent également surpris et affligés de cette extrémité imprévue, qui faisait voir si proche la perte d'une personne que l'on ne se serait jamais imaginé devoir nous être enlevée si tôt, étant si utile et si nécessaire à l'Église, et le plus jeune de tous ceux qui sont en état et capables de la servir.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

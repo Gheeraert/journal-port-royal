@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1695.m07">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : juillet 1695 : Dédicace ; bout de l'an de l'abbé du Vallois (fol. 366v–367r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1695.m07">
+<pb n="366v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f782.item"/>
+<head><s xml:id="o.j6.a1695.m07.s001"><lb n="1"/>Juillet</s></head>
+<p><s xml:id="o.j6.a1695.m07.s002"><lb n="2"/>Le Dimanche 3.e Jour de la Dedicace l'on chanta <foreign xml:lang="la" rend="underline">Congregauit</foreign> apres la grande Messe comme a l'ordinaire.</s>
+<s xml:id="o.j6.a1695.m07.s003">L'on remit la Procession du 1.er Dimanche au Dimanche suiuant</s></p>
+<p><s xml:id="o.j6.a1695.m07.s004"><lb n="3"/>Le Jeudy 14.e Apres l'Adoration l'on dit Vespres et vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts pour le bout de l'An de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Vallois decedé le 16. de ce mois de l'Année precedente</s></p>
+<p><s xml:id="o.j6.a1695.m07.s005"><lb n="4"/>Le Vendredy 15.e Apres tierces l'on chanta Laudes
+<pb n="367r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f783.item"/><fw type="head" place="top-right">Juillet 1695</fw><fw type="folio" place="top-right">367</fw><lb n="1"/>La Messe et le <foreign xml:lang="la" rend="underline">Libera</foreign> sur sa sepulture</s>
+<s xml:id="o.j6.a1695.m07.s006">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> des Essarts qui officia, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace Diacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner Soudiacre</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1695.m07">
+<pb n="366v"/>
+<head><s xml:id="m.j6.a1695.m07.s001" corresp="#o.j6.a1695.m07.s001">Juillet.</s></head>
+<p><s xml:id="m.j6.a1695.m07.s002" corresp="#o.j6.a1695.m07.s002">Le dimanche 3, jour de la Dédicace, l'on chanta Congregavit après la grand-messe, comme à l'ordinaire.</s>
+<s xml:id="m.j6.a1695.m07.s003" corresp="#o.j6.a1695.m07.s003">L'on remit la procession du premier dimanche au dimanche suivant.</s></p>
+<p><s xml:id="m.j6.a1695.m07.s004" corresp="#o.j6.a1695.m07.s004">Le jeudi 14, après l'adoration, l'on dit vêpres et un nocturne des morts pour le bout de l'an de M. du Vallois, décédé le 16 de ce mois de l'année précédente.</s></p>
+<p><pb n="367r"/><s xml:id="m.j6.a1695.m07.s005" corresp="#o.j6.a1695.m07.s005">Le vendredi 15, après tierce, l'on chanta laudes, la messe et le Libera sur sa sépulture.</s>
+<s xml:id="m.j6.a1695.m07.s006" corresp="#o.j6.a1695.m07.s006">Ce fut M. des Essarts qui officia, M. Eustace diacre, M. Marigner sous-diacre.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

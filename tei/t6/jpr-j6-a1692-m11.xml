@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1692.m11">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : novembre 1692 : maladie et mort de Mlle de Vertus ; son cœur porté à l'abbaye de Malnoue (fol. 329v–337v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1692.m11">
+<pb n="329v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f706.item"/>
+<head><s xml:id="o.j6.a1692.m11.s001"><lb n="1"/>Nouembre</s></head>
+<p><s xml:id="o.j6.a1692.m11.s002"><lb n="2"/><note place="margin">Le Mecredy 5.e Nouembre <del rend="strikethrough">entre</del> vers onze heures du soir il tonna trois coups fort considerables sur tout le dernier. Ce qui est bien extraordinaire. Il faisoit fort vain depuis quelques jours.</note></s></p>
+<p><s xml:id="o.j6.a1692.m11.s003"><lb n="3"/>Le Samedy 15.e Apres None <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner donna les <choice><abbr>S.S.</abbr><expan>Saints Sacremens</expan></choice> a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Madelene Cecile,</s>
+<s xml:id="o.j6.a1692.m11.s004">Elle étoit tombée malade le Mecredy precedent apres Vespres d'vn mal de côté auec frisson.</s></p>
+<p><s xml:id="o.j6.a1692.m11.s005"><lb n="4"/>Le Dimanche 16.e apres la grande Messe <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace les donna a <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertu.</s>
+<s xml:id="o.j6.a1692.m11.s006">Il luy auoit pris vn rheume dés le Lundy dont elle empira <del rend="strikethrough">toujours</del> beaucoup le Jeudy &amp; la fieure luy prit.</s>
+<s xml:id="o.j6.a1692.m11.s007">On enuoya a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hecquet a Paris <del rend="strikethrough">sans le mander Mais</del> seulement pour luy dire que <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertu étoit mal, &amp; sentoit sa poitrine prise ce qui luy faisoit craindre de hazarder les grains.</s>
+<s xml:id="o.j6.a1692.m11.s008"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hecquet manda de n'en point prendre, Mais de se faire saigner le lendemain Vendredy dés le Matin</s>
+<s xml:id="o.j6.a1692.m11.s009">Ce qu'elle differa contre son ordinaire quoy qu'elle fut encore plus mal <add place="above">que lors qu'on auoit écrit</add>, et que l'on commenca a auoir si mauuaise opinion de <del rend="strikethrough">son</del> cette maladie <add place="above">ce jour la même</add> que l'on fit partir la Chaise incessamment dés le matin pour aller querir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hecquet auec ordre de reuenir le jour même et de louer plustost des cheuaux a Paris s'il en étoit besoin ne croyant pas que les nôtres pussent faire cette diligence.</s>
+<s xml:id="o.j6.a1692.m11.s010">Ils la firent pourtant et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hecquet arriua vers 7 heures du soir <del rend="strikethrough">qui</del> <add place="above">Il</add> fit
+<pb n="330r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f707.item"/><fw type="head" place="top-right">Nouembre 1692.</fw><fw type="folio" place="top-right">330</fw><lb n="1"/>saigner aussi tôt <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertu.</s>
+<s xml:id="o.j6.a1692.m11.s011">Le chirurgien qui est <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Guerbois attendoit icy depuis trois heures apres Midy.</s>
+<s xml:id="o.j6.a1692.m11.s012">L'on l'auoit fait entrer a cette heure pour la saigner Mais se sentant bien accablée elle demanda que l'on differa jusqu'a quatre heures,</s>
+<s xml:id="o.j6.a1692.m11.s013">Et a quatre heures elle voulut que l'on attendit les Medecins, Car <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Dodart deuoit venir <add place="above">aussi</add> s'étant trouué auec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hecquet lors que l'on auoit esté a Paris le Jeudy <del rend="strikethrough">et</del> il auoit temoigné qu'il seroit icy le Vendredy enuiron a cette heure.</s>
+<s xml:id="o.j6.a1692.m11.s014">La fieure cependant redoubla tres considerablement dans ce même temps, et on commenca tout a fait a craindre quoy que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hecquet <add place="above">a son arriuée</add> ne desespera pas tout a fait.</s>
+<s xml:id="o.j6.a1692.m11.s015">Le sang eut assez de peine a se soutenir &amp; elle ne parut plus elle même a cette saignée n'ayant plus sa viuacité et sa gayeté ordinaire lors qu'elle l'étoit.</s>
+<s xml:id="o.j6.a1692.m11.s016">On ne luy tira que deux palettes, et on remit au lendemain <del rend="strikethrough">heures a luy en tirer</del> encore autant,</s>
+<s xml:id="o.j6.a1692.m11.s017">Ce qui se fit sur les onze heures <add place="above">du matin</add>, <del rend="strikethrough">Le <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hecq. demeura aupres d'elle jus</del></s>
+<s xml:id="o.j6.a1692.m11.s018">Le redoublement reuint encore ce jour Samedy apres dinée,</s>
+<s xml:id="o.j6.a1692.m11.s019"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hecquet passa vne partie de la nuit aupres d'elle étant tres mal et ayant la voix toute changée.</s>
+<s xml:id="o.j6.a1692.m11.s020"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Dodart qui étoit arriué ce soir y vint <del rend="strikethrough">le lor</del> a quatre heures <add place="above">du Matin. Il etoit Dimanche ce jour la.</add> <del rend="strikethrough">le lendemain Dimanche, il sortit</del> <add place="above">Ce qui l'obligea de sortir</add> pour la Messe de 7 heures que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson dit a l'Eglise, <del rend="strikethrough">Et</del> <add place="above">Il</add> retourna en suite chez <choice><abbr>M.lle de V.</abbr><expan>Mademoiselle de Vertu</expan></choice> jusqu'a ce que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hecquet eut entendu celle de Prime.</s>
+<s xml:id="o.j6.a1692.m11.s021"><del rend="strikethrough">Au retour de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice></del>
+<pb n="330v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f708.item"/><fw type="head" place="top-right">Nouembre 1692.</fw><lb n="1"/>Ces deux Medecins prirent resolution dés la de luy faire donner les <choice><abbr>S.S.</abbr><expan>Saints Sacremens</expan></choice> apres la <choice><abbr>g.de</abbr><expan>grande</expan></choice> Messe ne pouuant plustost a cause du seruice &amp; que <choice><abbr>M.lle de V.</abbr><expan>Mademoiselle de Vertu</expan></choice> demandoit du repos deuant que de se confesser,</s>
+<s xml:id="o.j6.a1692.m11.s022">Mais au retour de la Messe <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hecquet la trouua si mal qu'il crut que l'on n'auroit pas le temps si l'on ne se hastoit.</s>
+<s xml:id="o.j6.a1692.m11.s023">On fit pour cela bien des allées &amp; des venues, Mais enfin on ne put faire d'autre diligence que de les luy donner apres la Messe comme l'on en auoit pris les mesures d'abord.</s>
+<s xml:id="o.j6.a1692.m11.s024">On ne la chanta point ny l'Eau beniste non plus.</s>
+<s xml:id="o.j6.a1692.m11.s025">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace qui les luy donna, les 3. <choice><abbr>Ecclesiastiq.</abbr><expan>Ecclesiastiques</expan></choice> de la Maison presens auec les deux Medecins,</s>
+<s xml:id="o.j6.a1692.m11.s026">Elle etoit toute a elle.</s>
+<s xml:id="o.j6.a1692.m11.s027">Mais ayant bien de la peine a parler <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <choice><abbr>Eust.</abbr><expan>Eustace</expan></choice> qu'elle en auoit chargé le fit pour elle.</s>
+<s xml:id="o.j6.a1692.m11.s028">En même temps l'on fit diligence pour mettre ordre a ses affaires et a son testament.</s>
+<s xml:id="o.j6.a1692.m11.s029"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Valet que l'on auoit enuoyé querir arriua pendant les <choice><abbr>S.S.</abbr><expan>Saints Sacremens</expan></choice> &amp; <choice><abbr>M.e</abbr><expan>Madame</expan></choice> Housseron que l'on auoit <add place="above">aussi</add> mandée et enuoyé la chaise a Versailles pour l'amener n'arriua qu'apres Midy.</s>
+<s xml:id="o.j6.a1692.m11.s030">Vne partie de l'apres dinée se passa a son Codicile dont furent temoins <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Marigner et L'hermite.</s>
+<s xml:id="o.j6.a1692.m11.s031">Elle continua toujours d'empirer &amp; les Medecins y passoient la plus grande partie du jour et de la Nuit <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hecquet jusqu'a Minuit ou vne heure, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Dodart depuis 4 heures.</s>
+<s xml:id="o.j6.a1692.m11.s032">Les trois dernieres nuits ils les y passerent
+<pb n="331r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f709.item"/><fw type="head" place="top-right">Nouembre 1692.</fw><fw type="folio" place="top-right">331</fw><lb n="1"/>entieres sans luy pouuoir donner aucun soulagement et luy faire aucun remede.</s>
+<s xml:id="o.j6.a1692.m11.s033">Et ce qui estoit plus desolant sans pouuoir même entendre ce qu'elle vouloit dire remuant souuent les leures et s'efforcant de parler,</s>
+<s xml:id="o.j6.a1692.m11.s034">Elle ne temoigna jamais durant tout ce temps aucune impatience et au contraire tâchoit de temoigner de la bonté et de l'agrement autant qu'elle le pouuoit dans cét état a toutes les personnes qui l'approchoient.</s>
+<s xml:id="o.j6.a1692.m11.s035">Elle parut pendant ses trois derniers jours dans vne espece d'agonie.</s>
+<s xml:id="o.j6.a1692.m11.s036"><del rend="strikethrough">Et en effet</del> Dés le Mecredy 19.e apres Pretiosa l'on appella les <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> pour faire les prieres aupres d'elle croyant qu'elle alloit passer.</s>
+<s xml:id="o.j6.a1692.m11.s037">L'on le fit encore le lendemain Jeudy a la même heure Et enfin <del rend="strikethrough">le Ven</del> pour la derniere fois le Vendredy encore a pareille heure <del rend="strikethrough">ou elle</del> C'est a dire entre 8. et 9. du Matin.</s>
+<s xml:id="o.j6.a1692.m11.s038">Il étoit ce jour la Presentation de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Vierge.</s>
+<s xml:id="o.j6.a1692.m11.s039">Les Ecclesiastiques de la Maison s'étoient succedez les vns aux autres toute la nuit &amp; assisterent tous a sa mort auec les deux Medecins <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Dodart et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hecquet.</s></p>
+<p><s xml:id="o.j6.a1692.m11.s040"><lb n="2"/>Le Jour même apres l'Adoration l'on chanta <choice><abbr>Vesp.</abbr><expan>Vespres</expan></choice> et 2. <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts auec les <choice><abbr>R.ons</abbr><expan>Respons</expan></choice>.</s>
+<s xml:id="o.j6.a1692.m11.s041">Les <choice><abbr>Ecclesiast.</abbr><expan>Ecclesiastiques</expan></choice> officierent &amp; dirent les lecons.</s>
+<s xml:id="o.j6.a1692.m11.s042">Le soir apres <del rend="strikethrough">Complies</del> <add place="above">huit heures</add>, l'on fit l'ouuerture du testament.</s>
+<s xml:id="o.j6.a1692.m11.s043">Ce fut les officiers de nôtre justice de <unclear>Germainuille</unclear> sçauoir <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Quenet Preuost, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Valet Procureur <add place="above">fiscal</add> &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Auury Greffier.</s>
+<s xml:id="o.j6.a1692.m11.s044">Il y auoit de la Maison <add place="above">pour temoins</add> <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Marigner
+<pb n="331v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f710.item"/><fw type="head" place="top-right">Nouembre 1692.</fw><lb n="1"/>et L'hermite, <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Dodart &amp; Hecquet et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Fero.</s>
+<s xml:id="o.j6.a1692.m11.s045">Et du dedans <choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice>, la Mere Prieure, <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Francoise Julie, <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Beatrice <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Michelle <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> <unclear>Pitan</unclear> <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> <unclear>Anne de Zie</unclear> et moy.</s>
+<s xml:id="o.j6.a1692.m11.s046">Ce fut dans l'Antichambre de <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertu.</s>
+<s xml:id="o.j6.a1692.m11.s047">Apres la lecture <add place="above">faite par le Greffier du testament et Codiciles</add> la justice mit le seelé a tous les cabinets et armoires tant dans la <choice><abbr>Ch.</abbr><expan>Chambre</expan></choice> d'en haut que dans celle de <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> ou l'on veilloit le corps et en bas a l'armoire noire.</s>
+<s xml:id="o.j6.a1692.m11.s048">Cela dura jusqu'a plus d'vne heure apres Minuit que ces <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> sortirent comme ils étoient entrez par la porte de Closture de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Longueville</s></p>
+<p><s xml:id="o.j6.a1692.m11.s049"><lb n="2"/>Le Samedy 22.e A six heures du Matin les <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> de la justice rentrerent pour inuentorier ce qui n'auoit point esté seelé.</s>
+<s xml:id="o.j6.a1692.m11.s050">Et en même temps <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Guerbois Chirurgien pour faire l'ouuerture du corps dont l'on vouloit tirer le coeur.</s>
+<s xml:id="o.j6.a1692.m11.s051"><choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertu marquant dans son testament qu'elle n'auoit pu le refuser aux instantes prieres que luy en auoit faittes <choice><abbr>M.e</abbr><expan>Madame</expan></choice> sa Soeur l'Abbesse de Malnoue.</s>
+<s xml:id="o.j6.a1692.m11.s052">L'on n'apercent point dans cette ouuerture de vraie cause de mort, le foie estant beau et sain, la rate de même le rein dont elle s'étoit fort plaint en santé point gasté et rien d'aderant.</s>
+<s xml:id="o.j6.a1692.m11.s053">Les paulmons étoient taquez, Mais pas entierement.</s></p>
+<p><s xml:id="o.j6.a1692.m11.s054"><lb n="3"/>Cette ouuerture obligea de faire vne espace entre le Conuoy &amp; Tierces (que l'on n'auoit dit neantmoins qu'a Neuf heures) le Corps n'étant pas encore
+<pb n="332r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f711.item"/><fw type="head" place="top-right">Nouembre 1692.</fw><fw type="folio" place="top-right">332</fw><lb n="1"/>prest.</s>
+<s xml:id="o.j6.a1692.m11.s055">Il n'y assista que les Ecclesiastiques de la Maison et le Curé de Magny,</s>
+<s xml:id="o.j6.a1692.m11.s056">Il se fit dans la Galerie de <unclear>M.</unclear> a l'ordinaire de ces quartiers la,</s>
+<s xml:id="o.j6.a1692.m11.s057">Le Corps fut porté par les <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> Conuerses afin de ne pas diminuer le nombre de celles du Choeur qui est deja bien petit.</s></p>
+<p><s xml:id="o.j6.a1692.m11.s058"><lb n="2"/><note place="margin"><choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertu a esté exposée dans le brancard en habit de postulante sans manteau, on la mit dans la bierre en l'enterrant</note></s></p>
+<p><s xml:id="o.j6.a1692.m11.s059"><lb n="3"/>Apres le Conuoy l'on chanta la <choice><abbr>g.de</abbr><expan>grande</expan></choice> Messe.</s>
+<s xml:id="o.j6.a1692.m11.s060">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace <del rend="strikethrough"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice></del></s></p>
+<p><s xml:id="o.j6.a1692.m11.s061"><lb n="4"/>Apres None que l'on auanca d'vn quart d'heure a cause de <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> les Curez qui vouloient s'en retourner de bonne heure, l'on chanta le 3.e <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> auec les <choice><abbr>R.ons</abbr><expan>Respons</expan></choice> &amp; puis l'enterrement qui se fit comme celuy des <add place="margin"><choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice></add>.</s>
+<s xml:id="o.j6.a1692.m11.s062"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange qui étoit arriué pendant le dernier <add place="above"><choice><abbr>R.</abbr><expan>Respons</expan></choice> du Noct.</add> y officia, et il y eut d'Ecclesiastiques assistans <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de Magny, les deux Curez de Cheureuse l'ancien et le Nouueau, Le Curé de Montigny et son Vicaire, Le Curé de Trappe et son Vicaire.</s>
+<s xml:id="o.j6.a1692.m11.s063">Les Curez de Dampierre, de Milon et de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert.</s>
+<s xml:id="o.j6.a1692.m11.s064"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Eustace, Marigner, L'hermite et Sanson.</s>
+<s xml:id="o.j6.a1692.m11.s065"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Santueil se trouua aussi a l'enterrement étant venu a ce dessein auec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange.</s>
+<s xml:id="o.j6.a1692.m11.s066"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Noir arriua trop tard,</s>
+<s xml:id="o.j6.a1692.m11.s067">On étoit deja au Cimetiere ou elle a souhaitté d'auoir sa sepulture,</s>
+<s xml:id="o.j6.a1692.m11.s068">Elle y a esté mise deuant la Croix aux pieds de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist.</s>
+<s xml:id="o.j6.a1692.m11.s069">Quoy que sa Maladie ait esté assez longue personne ne s'est trouué icy que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Des prez qui arriua dés le Dimanche, et ne s'en retourna qu'apres l'enterrement.</s>
+<s xml:id="o.j6.a1692.m11.s070">L'on donna 10 <choice><abbr>lt</abbr><expan>liures</expan></choice> aux pauures <add place="above">a son enterrement</add>.</s></p>
+<p><s xml:id="o.j6.a1692.m11.s071"><lb n="5"/><del rend="strikethrough">Le Lundy 24.e Apres None l'on dit les 7. pseaumes</del></s>
+<pb n="332v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f712.item"/><fw type="head" place="top-right">Nouembre 1692</fw></p>
+<p><s xml:id="o.j6.a1692.m11.s072"><lb n="1"/>Le Dimanche 23.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Laneret <del rend="strikethrough">enuoya</del> arriua icy de la part de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Malnoue pour faire ses complimens et a dessein d'emporter le coeur selon l'ordre qu'il en auoit.</s>
+<s xml:id="o.j6.a1692.m11.s073">L'on luy temoigna que cela ne se pouuoit, le coeur n'étant point <del rend="strikethrough">encore</del> en état puis qu'il n'estoit point embaumé et que l'on n'auoit point non plus encore le coeur de plomb que l'on auoit commandé a Paris,</s>
+<s xml:id="o.j6.a1692.m11.s074">Que de plus on vouloit faire ce transport auec plus de decence et de Ceremonie, <del rend="strikethrough">et que pt</del> Que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace ou au moins <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson le deuoient accompagner auec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hecquet &amp; <choice><abbr>M.e</abbr><expan>Madame</expan></choice> Housseron.</s>
+<s xml:id="o.j6.a1692.m11.s075">Il se rendit auec assez de peine a ces <del rend="strikethrough">oppositions</del> <add place="above">difficultez</add> et s'en retourna ce jour la apres le disner.</s></p>
+<p><s xml:id="o.j6.a1692.m11.s076"><lb n="2"/>Le Lundy 24.e Apres None l'on dit les 7. pseaumes prosternées pour <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertu</s></p>
+<p><s xml:id="o.j6.a1692.m11.s077"><lb n="3"/>Le Mardy 25.e au soir Il arriua icy vn <del rend="strikethrough">Ecclesiastiq</del> Religieux de Clugny <del rend="strikethrough">qui</del> de la part de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Malnoue qui <del rend="strikethrough">dit</del> <add place="above">apprit</add> qu'il viendroit le lendemain vn Carosse pour <del rend="strikethrough">ap</del> emporter le coeur <add place="above">de <choice><abbr>M.lle de V.</abbr><expan>Mademoiselle de Vertu</expan></choice></add>.</s>
+<s xml:id="o.j6.a1692.m11.s078">Que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Laneret étoit a Paris pour en poursuiure la permission de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice></s>
+<s xml:id="o.j6.a1692.m11.s079">Que l'on auoit cru deuoir prendre ses seuretez parce que n'étant pas aimée de luy <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> cela pourroit faire tort de le faire sans luy en parler.</s>
+<s xml:id="o.j6.a1692.m11.s080">Cét empressement de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Malnoue fit conclure d'enuoyer incessamment a Paris pour haster le coeur de plomb que l'on crut bien n'estre <add place="above">encore</add> pas fait.</s>
+<s xml:id="o.j6.a1692.m11.s081">On fit partir a Neuf heures du soir pour faire sçauoir a <choice><abbr>M.e</abbr><expan>Madame</expan></choice> Housseron
+<pb n="337r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f721.item"/><fw type="head" place="top-right">Nouembre 1692</fw><fw type="folio" place="top-right">337</fw><lb n="1"/>de tenir toutes choses prestes pour le lendemain au soir que le coeur arriueroit a Paris pour estre transporté a Malnoue le Jeudy de grand Matin</s></p>
+<p><s xml:id="o.j6.a1692.m11.s082"><lb n="2"/>Le Mecredy 26.e Le Carosse dont il vient d'estre parlé arriua a Midy,</s>
+<s xml:id="o.j6.a1692.m11.s083"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Puits Chanoine de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jacques de l'hospital étoi<del rend="strikethrough">en</del>t dedans auec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Laneret.</s>
+<s xml:id="o.j6.a1692.m11.s084">Pendant leur disner on disposa le coeur qui auoit esté conserué jusques la dans l'eau de vie, on le mit le plus decemment que l'on pût dans vne boite de bois, et puis sur vne petite credence dans le Choeur deuant la grille ou <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson le vint prendre lors que le Carosse fut prest a partir.</s>
+<s xml:id="o.j6.a1692.m11.s085"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Puits &amp; le <choice><abbr>R.x</abbr><expan>Religieux</expan></choice> de Clugny l'accompagnerent auec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hecquet qui voul<del rend="strikethrough">ut</del><add place="above">oit</add> aller jusqu'a Malnoue le conduire.</s>
+<s xml:id="o.j6.a1692.m11.s086"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Laneret se mit sur le cheual qui auoit amené le Religieux la veille.</s>
+<s xml:id="o.j6.a1692.m11.s087">Ils arriuerent a Paris assez tard Et toutes choses n'étant pas aussi prestes que l'on l'auoit promis cela fut cause que l'on ne put partir de Paris <add place="above">le lendemain</add> si matin que l'on s'y attendoit a Malnoue, <del rend="strikethrough">Ainsi il etoit</del> ou l'on pensoit dire la Messe de tierces en arriuant,</s>
+<s xml:id="o.j6.a1692.m11.s088"><del rend="strikethrough">Comme elle etoit ditte</del> étant deja onze heures on ne laissa pas d'en <del rend="strikethrough">dire</del> <add place="above">chanter</add> vne de <foreign xml:lang="la" rend="underline">Requiem</foreign> sur le Coeur.</s>
+<s xml:id="o.j6.a1692.m11.s089">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson qui presenta le coeur a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Puits apres auoir fait l'exhortation que voicy.</s>
+<s xml:id="o.j6.a1692.m11.s090"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Puits luy ayant repondu on passa le Coeur au dedans par la grille ou <choice><abbr>M.e</abbr><expan>Madame</expan></choice> &amp; toute sa <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> étoient presentes.</s>
+<s xml:id="o.j6.a1692.m11.s091">Il fut receu auec bien des larmes et de la Douleur.</s>
+<s xml:id="o.j6.a1692.m11.s092">Toute la
+<pb n="337v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f722.item"/><fw type="head" place="top-right">Decembre 1692</fw><lb n="1"/>Compagnie s'en reuint le soir a Paris, n'ayant esté la quelques heures, Mais fort bien traittées pour la nourriture.</s>
+<s xml:id="o.j6.a1692.m11.s093">Le Seruice se fit l'apres dinée, Et le lendemain l'on deuoit dire vne 2.de Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> auec les Laudes, &amp; faire en suite l'enterrement</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1692.m11">
+<pb n="329v"/>
+<head><s xml:id="m.j6.a1692.m11.s001" corresp="#o.j6.a1692.m11.s001">Novembre.</s></head>
+<p><s xml:id="m.j6.a1692.m11.s002" corresp="#o.j6.a1692.m11.s002">[En marge : Le mercredi 5 novembre, vers onze heures du soir, il tonna trois coups fort considérables, surtout le dernier, ce qui est bien extraordinaire ; il faisait fort lourd depuis quelques jours.]</s></p>
+<p><s xml:id="m.j6.a1692.m11.s003" corresp="#o.j6.a1692.m11.s003">Le samedi 15, après none, M. Marignier donna les saints sacrements à ma sœur Madeleine-Cécile.</s>
+<s xml:id="m.j6.a1692.m11.s004" corresp="#o.j6.a1692.m11.s004">Elle était tombée malade le mercredi précédent, après vêpres, d'un mal de côté avec frisson.</s></p>
+<p><s xml:id="m.j6.a1692.m11.s005" corresp="#o.j6.a1692.m11.s005">Le dimanche 16, après la grand-messe, M. Eustace les donna à Mlle de Vertus.</s>
+<s xml:id="m.j6.a1692.m11.s006" corresp="#o.j6.a1692.m11.s006">Il lui avait pris un rhume dès le lundi, dont elle empira beaucoup le jeudi, et la fièvre la prit.</s>
+<s xml:id="m.j6.a1692.m11.s007" corresp="#o.j6.a1692.m11.s007">On envoya à Paris chez M. Hecquet, seulement pour lui dire que Mlle de Vertus était mal et sentait sa poitrine prise, ce qui lui faisait craindre de hasarder les grains.</s>
+<s xml:id="m.j6.a1692.m11.s008" corresp="#o.j6.a1692.m11.s008">M. Hecquet manda de n'en point prendre, mais de se faire saigner le lendemain vendredi dès le matin.</s>
+<s xml:id="m.j6.a1692.m11.s009" corresp="#o.j6.a1692.m11.s009">Ce qu'elle différa contre son ordinaire, quoiqu'elle fût encore plus mal que lorsqu'on avait écrit ; et l'on commença ce jour-là même à avoir si mauvaise opinion de cette maladie qu'on fit partir la chaise incessamment dès le matin pour aller quérir M. Hecquet, avec ordre de revenir le jour même et de louer plutôt des chevaux à Paris s'il en était besoin, ne croyant pas que les nôtres pussent faire cette diligence.</s>
+<pb n="330r"/><s xml:id="m.j6.a1692.m11.s010" corresp="#o.j6.a1692.m11.s010">Ils la firent pourtant, et M. Hecquet arriva vers sept heures du soir ; il fit saigner aussitôt Mlle de Vertus.</s>
+<s xml:id="m.j6.a1692.m11.s011" corresp="#o.j6.a1692.m11.s011">Le chirurgien, qui est M. Guerbois, attendait ici depuis trois heures après midi.</s>
+<s xml:id="m.j6.a1692.m11.s012" corresp="#o.j6.a1692.m11.s012">On l'avait fait entrer à cette heure pour la saigner, mais, se sentant bien accablée, elle demanda qu'on différât jusqu'à quatre heures.</s>
+<s xml:id="m.j6.a1692.m11.s013" corresp="#o.j6.a1692.m11.s013">Et à quatre heures, elle voulut qu'on attendît les médecins, car M. Dodart devait venir aussi, s'étant trouvé avec M. Hecquet lorsqu'on avait été à Paris le jeudi, et il avait témoigné qu'il serait ici le vendredi environ à cette heure.</s>
+<s xml:id="m.j6.a1692.m11.s014" corresp="#o.j6.a1692.m11.s014">La fièvre cependant redoubla très considérablement dans ce même temps, et l'on commença tout à fait à craindre, quoique M. Hecquet, à son arrivée, ne désespérât pas tout à fait.</s>
+<s xml:id="m.j6.a1692.m11.s015" corresp="#o.j6.a1692.m11.s015">Le sang eut assez de peine à se soutenir, et elle ne parut plus elle-même à cette saignée, n'ayant plus sa vivacité et sa gaieté ordinaires lorsqu'elle l'était [saignée].</s>
+<s xml:id="m.j6.a1692.m11.s016" corresp="#o.j6.a1692.m11.s016">On ne lui tira que deux palettes, et on remit au lendemain à en tirer encore autant.</s>
+<s xml:id="m.j6.a1692.m11.s017" corresp="#o.j6.a1692.m11.s017">Ce qui se fit sur les onze heures du matin.</s>
+<s xml:id="m.j6.a1692.m11.s018" corresp="#o.j6.a1692.m11.s018">Le redoublement revint encore ce jour, samedi, après dîner.</s>
+<s xml:id="m.j6.a1692.m11.s019" corresp="#o.j6.a1692.m11.s019">M. Hecquet passa une partie de la nuit auprès d'elle, qui était très mal et avait la voix toute changée.</s>
+<s xml:id="m.j6.a1692.m11.s020" corresp="#o.j6.a1692.m11.s020">M. Dodart, qui était arrivé ce soir-là, y vint à quatre heures du matin ; c'était dimanche ce jour-là, ce qui l'obligea de sortir pour la messe de sept heures que M. Sanson dit à l'église ; il retourna ensuite chez Mlle de Vertus jusqu'à ce que M. Hecquet eût entendu celle de prime.</s>
+<pb n="330v"/><s xml:id="m.j6.a1692.m11.s021" corresp="#o.j6.a1692.m11.s021">Ces deux médecins prirent résolution dès lors de lui faire donner les saints sacrements après la grand-messe, ne le pouvant plus tôt à cause du service, et parce que Mlle de Vertus demandait du repos avant de se confesser.</s>
+<s xml:id="m.j6.a1692.m11.s022" corresp="#o.j6.a1692.m11.s022">Mais, au retour de la messe, M. Hecquet la trouva si mal qu'il crut qu'on n'aurait pas le temps si l'on ne se hâtait.</s>
+<s xml:id="m.j6.a1692.m11.s023" corresp="#o.j6.a1692.m11.s023">On fit pour cela bien des allées et venues, mais enfin on ne put faire d'autre diligence que de les lui donner après la messe, comme on en avait pris les mesures d'abord.</s>
+<s xml:id="m.j6.a1692.m11.s024" corresp="#o.j6.a1692.m11.s024">On ne la chanta point, ni l'eau bénite non plus.</s>
+<s xml:id="m.j6.a1692.m11.s025" corresp="#o.j6.a1692.m11.s025">Ce fut M. Eustace qui les lui donna, les trois ecclésiastiques de la maison présents, avec les deux médecins.</s>
+<s xml:id="m.j6.a1692.m11.s026" corresp="#o.j6.a1692.m11.s026">Elle avait toute sa connaissance.</s>
+<s xml:id="m.j6.a1692.m11.s027" corresp="#o.j6.a1692.m11.s027">Mais, comme elle avait bien de la peine à parler, M. Eustace, qu'elle en avait chargé, le fit pour elle.</s>
+<s xml:id="m.j6.a1692.m11.s028" corresp="#o.j6.a1692.m11.s028">En même temps, on fit diligence pour mettre ordre à ses affaires et à son testament.</s>
+<s xml:id="m.j6.a1692.m11.s029" corresp="#o.j6.a1692.m11.s029">M. Valet, qu'on avait envoyé quérir, arriva pendant les saints sacrements ; et Mme Housseron, qu'on avait aussi mandée, et à qui l'on avait envoyé la chaise à Versailles pour l'amener, n'arriva qu'après midi.</s>
+<s xml:id="m.j6.a1692.m11.s030" corresp="#o.j6.a1692.m11.s030">Une partie de l'après-dînée se passa à son codicille, dont furent témoins MM. Marignier et L'Hermite.</s>
+<s xml:id="m.j6.a1692.m11.s031" corresp="#o.j6.a1692.m11.s031">Elle continua toujours d'empirer, et les médecins y passaient la plus grande partie du jour et de la nuit, M. Hecquet jusqu'à minuit ou une heure, M. Dodart depuis quatre heures.</s>
+<pb n="331r"/><s xml:id="m.j6.a1692.m11.s032" corresp="#o.j6.a1692.m11.s032">Les trois dernières nuits, ils les y passèrent entières, sans lui pouvoir donner aucun soulagement ni lui faire aucun remède.</s>
+<s xml:id="m.j6.a1692.m11.s033" corresp="#o.j6.a1692.m11.s033">Et, ce qui était plus désolant, sans pouvoir même entendre ce qu'elle voulait dire, quoiqu'elle remuât souvent les lèvres et s'efforçât de parler.</s>
+<s xml:id="m.j6.a1692.m11.s034" corresp="#o.j6.a1692.m11.s034">Elle ne témoigna jamais durant tout ce temps aucune impatience, et au contraire tâchait de témoigner de la bonté et de l'agrément, autant qu'elle le pouvait dans cet état, à toutes les personnes qui l'approchaient.</s>
+<s xml:id="m.j6.a1692.m11.s035" corresp="#o.j6.a1692.m11.s035">Elle parut pendant ses trois derniers jours dans une espèce d'agonie.</s>
+<s xml:id="m.j6.a1692.m11.s036" corresp="#o.j6.a1692.m11.s036">Dès le mercredi 19, après Pretiosa, on appela les sœurs pour faire les prières auprès d'elle, croyant qu'elle allait passer.</s>
+<s xml:id="m.j6.a1692.m11.s037" corresp="#o.j6.a1692.m11.s037">On le fit encore le lendemain jeudi à la même heure, et enfin pour la dernière fois le vendredi, encore à pareille heure, c'est-à-dire entre huit et neuf heures du matin.</s>
+<s xml:id="m.j6.a1692.m11.s038" corresp="#o.j6.a1692.m11.s038">C'était ce jour-là la Présentation de la sainte Vierge.</s>
+<s xml:id="m.j6.a1692.m11.s039" corresp="#o.j6.a1692.m11.s039">Les ecclésiastiques de la maison s'étaient succédé les uns aux autres toute la nuit, et assistèrent tous à sa mort, avec les deux médecins, M. Dodart et M. Hecquet.</s></p>
+<p><s xml:id="m.j6.a1692.m11.s040" corresp="#o.j6.a1692.m11.s040">Le jour même, après l'adoration, on chanta les vêpres et deux nocturnes des morts avec les répons.</s>
+<s xml:id="m.j6.a1692.m11.s041" corresp="#o.j6.a1692.m11.s041">Les ecclésiastiques officièrent et dirent les leçons.</s>
+<s xml:id="m.j6.a1692.m11.s042" corresp="#o.j6.a1692.m11.s042">Le soir, après huit heures, on fit l'ouverture du testament.</s>
+<s xml:id="m.j6.a1692.m11.s043" corresp="#o.j6.a1692.m11.s043">Ce furent les officiers de notre justice de Germainville [?], à savoir M. Quenet, prévôt, M. Valet, procureur fiscal, et M. Auvry, greffier.</s>
+<pb n="331v"/><s xml:id="m.j6.a1692.m11.s044" corresp="#o.j6.a1692.m11.s044">Il y avait, de la maison, pour témoins, MM. Marignier et L'Hermite, MM. Dodart et Hecquet, et M. Fero.</s>
+<s xml:id="m.j6.a1692.m11.s045" corresp="#o.j6.a1692.m11.s045">Et du dedans, notre mère, la mère prieure, ma sœur Françoise-Julie, ma sœur Béatrice, ma sœur Michelle, ma sœur Pitan [?], ma sœur Anne de Zie [?] et moi.</s>
+<s xml:id="m.j6.a1692.m11.s046" corresp="#o.j6.a1692.m11.s046">Ce fut dans l'antichambre de Mlle de Vertus.</s>
+<s xml:id="m.j6.a1692.m11.s047" corresp="#o.j6.a1692.m11.s047">Après la lecture du testament et des codicilles, faite par le greffier, la justice mit le scellé à tous les cabinets et armoires, tant dans la chambre d'en haut que dans celle de Mademoiselle, où l'on veillait le corps, et en bas à l'armoire noire.</s>
+<s xml:id="m.j6.a1692.m11.s048" corresp="#o.j6.a1692.m11.s048">Cela dura jusqu'à plus d'une heure après minuit, que ces messieurs sortirent comme ils étaient entrés, par la porte de clôture de Mme de Longueville.</s></p>
+<p><s xml:id="m.j6.a1692.m11.s049" corresp="#o.j6.a1692.m11.s049">Le samedi 22, à six heures du matin, ces messieurs de la justice rentrèrent pour inventorier ce qui n'avait point été scellé.</s>
+<s xml:id="m.j6.a1692.m11.s050" corresp="#o.j6.a1692.m11.s050">Et en même temps M. Guerbois, chirurgien, [entra] pour faire l'ouverture du corps, dont on voulait tirer le cœur.</s>
+<s xml:id="m.j6.a1692.m11.s051" corresp="#o.j6.a1692.m11.s051">Mlle de Vertus marquait dans son testament qu'elle n'avait pu le refuser aux instantes prières que lui en avait faites Madame sa sœur, l'abbesse de Malnoue.</s>
+<s xml:id="m.j6.a1692.m11.s052" corresp="#o.j6.a1692.m11.s052">On n'aperçut point dans cette ouverture de vraie cause de mort : le foie était beau et sain, la rate de même, le rein, dont elle s'était fort plainte en santé, point gâté, et rien d'adhérent.</s>
+<s xml:id="m.j6.a1692.m11.s053" corresp="#o.j6.a1692.m11.s053">Les poumons étaient tachés, mais pas entièrement.</s></p>
+<p><pb n="332r"/><s xml:id="m.j6.a1692.m11.s054" corresp="#o.j6.a1692.m11.s054">Cette ouverture obligea de laisser un intervalle entre le convoi et tierce (qu'on n'avait dite néanmoins qu'à neuf heures), le corps n'étant pas encore prêt.</s>
+<s xml:id="m.j6.a1692.m11.s055" corresp="#o.j6.a1692.m11.s055">Il n'y assista que les ecclésiastiques de la maison et le curé de Magny.</s>
+<s xml:id="m.j6.a1692.m11.s056" corresp="#o.j6.a1692.m11.s056">Il se fit dans la galerie de M. [?], à l'ordinaire de ces quartiers-là.</s>
+<s xml:id="m.j6.a1692.m11.s057" corresp="#o.j6.a1692.m11.s057">Le corps fut porté par les sœurs converses, afin de ne pas diminuer le nombre de celles du chœur, qui est déjà bien petit.</s></p>
+<p><s xml:id="m.j6.a1692.m11.s058" corresp="#o.j6.a1692.m11.s058">[En marge : Mlle de Vertus a été exposée sur le brancard en habit de postulante, sans manteau ; on la mit dans la bière en l'enterrant.]</s></p>
+<p><s xml:id="m.j6.a1692.m11.s059" corresp="#o.j6.a1692.m11.s059">Après le convoi, on chanta la grand-messe.</s>
+<s xml:id="m.j6.a1692.m11.s060" corresp="#o.j6.a1692.m11.s060">Ce fut M. Eustace [qui officia].</s></p>
+<p><s xml:id="m.j6.a1692.m11.s061" corresp="#o.j6.a1692.m11.s061">Après none, qu'on avança d'un quart d'heure à cause de messieurs les curés, qui voulaient s'en retourner de bonne heure, on chanta le troisième nocturne avec les répons, et puis l'enterrement, qui se fit comme celui des religieuses.</s>
+<s xml:id="m.j6.a1692.m11.s062" corresp="#o.j6.a1692.m11.s062">M. de La Grange, qui était arrivé pendant le dernier répons du nocturne, y officia ; et il y eut pour ecclésiastiques assistants M. le curé de Magny, les deux curés de Chevreuse, l'ancien et le nouveau, le curé de Montigny et son vicaire, le curé de Trappes et son vicaire.</s>
+<s xml:id="m.j6.a1692.m11.s063" corresp="#o.j6.a1692.m11.s063">Les curés de Dampierre, de Milon et de Saint-Lambert.</s>
+<s xml:id="m.j6.a1692.m11.s064" corresp="#o.j6.a1692.m11.s064">MM. Eustace, Marignier, L'Hermite et Sanson.</s>
+<s xml:id="m.j6.a1692.m11.s065" corresp="#o.j6.a1692.m11.s065">M. de Santeul se trouva aussi à l'enterrement, étant venu à ce dessein avec M. de La Grange.</s>
+<s xml:id="m.j6.a1692.m11.s066" corresp="#o.j6.a1692.m11.s066">M. Le Noir arriva trop tard.</s>
+<s xml:id="m.j6.a1692.m11.s067" corresp="#o.j6.a1692.m11.s067">On était déjà au cimetière, où elle a souhaité d'avoir sa sépulture.</s>
+<s xml:id="m.j6.a1692.m11.s068" corresp="#o.j6.a1692.m11.s068">Elle y a été mise devant la croix, aux pieds de M. de Saint-Benoît.</s>
+<s xml:id="m.j6.a1692.m11.s069" corresp="#o.j6.a1692.m11.s069">Quoique sa maladie ait été assez longue, personne ne s'est trouvé ici que M. Desprez, qui arriva dès le dimanche et ne s'en retourna qu'après l'enterrement.</s>
+<s xml:id="m.j6.a1692.m11.s070" corresp="#o.j6.a1692.m11.s070">On donna dix livres aux pauvres à son enterrement.</s></p>
+<p><s xml:id="m.j6.a1692.m11.s071" corresp="#o.j6.a1692.m11.s071">[Ligne biffée : Le lundi 24, après none, on dit les sept psaumes.]</s>
+<pb n="332v"/></p>
+<p><s xml:id="m.j6.a1692.m11.s072" corresp="#o.j6.a1692.m11.s072">Le dimanche 23, M. Laneret arriva ici de la part de Mme de Malnoue pour faire ses compliments, et à dessein d'emporter le cœur, selon l'ordre qu'il en avait.</s>
+<s xml:id="m.j6.a1692.m11.s073" corresp="#o.j6.a1692.m11.s073">On lui témoigna que cela ne se pouvait, le cœur n'étant point en état, puisqu'il n'était point embaumé, et qu'on n'avait point non plus encore le cœur de plomb qu'on avait commandé à Paris.</s>
+<s xml:id="m.j6.a1692.m11.s074" corresp="#o.j6.a1692.m11.s074">Que de plus on voulait faire ce transport avec plus de décence et de cérémonie ; que M. Eustace, ou au moins M. Sanson, le devaient accompagner avec M. Hecquet et Mme Housseron.</s>
+<s xml:id="m.j6.a1692.m11.s075" corresp="#o.j6.a1692.m11.s075">Il se rendit avec assez de peine à ces difficultés, et s'en retourna ce jour-là après le dîner.</s></p>
+<p><s xml:id="m.j6.a1692.m11.s076" corresp="#o.j6.a1692.m11.s076">Le lundi 24, après none, on dit les sept psaumes prosternées pour Mlle de Vertus.</s></p>
+<p><s xml:id="m.j6.a1692.m11.s077" corresp="#o.j6.a1692.m11.s077">Le mardi 25 au soir, il arriva ici un religieux de Cluny, de la part de Mme de Malnoue, qui apprit qu'il viendrait le lendemain un carrosse pour emporter le cœur de Mlle de Vertus.</s>
+<s xml:id="m.j6.a1692.m11.s078" corresp="#o.j6.a1692.m11.s078">Que M. Laneret était à Paris pour en poursuivre la permission de Monseigneur l'archevêque.</s>
+<s xml:id="m.j6.a1692.m11.s079" corresp="#o.j6.a1692.m11.s079">Qu'on avait cru devoir prendre ses sûretés, parce que, comme elle n'était pas aimée de Monseigneur l'archevêque, cela pourrait faire tort de le faire sans lui en parler.</s>
+<s xml:id="m.j6.a1692.m11.s080" corresp="#o.j6.a1692.m11.s080">Cet empressement de Mme de Malnoue fit conclure d'envoyer incessamment à Paris pour hâter le cœur de plomb, qu'on crut bien n'être pas encore fait.</s>
+<pb n="337r"/><s xml:id="m.j6.a1692.m11.s081" corresp="#o.j6.a1692.m11.s081">On fit partir [quelqu'un] à neuf heures du soir pour faire savoir à Mme Housseron de tenir toutes choses prêtes pour le lendemain au soir, que le cœur arriverait à Paris pour être transporté à Malnoue le jeudi de grand matin.</s></p>
+<p><s xml:id="m.j6.a1692.m11.s082" corresp="#o.j6.a1692.m11.s082">Le mercredi 26, le carrosse dont il vient d'être parlé arriva à midi.</s>
+<s xml:id="m.j6.a1692.m11.s083" corresp="#o.j6.a1692.m11.s083">M. du Puits, chanoine de Saint-Jacques-de-l'Hôpital, était dedans avec M. Laneret.</s>
+<s xml:id="m.j6.a1692.m11.s084" corresp="#o.j6.a1692.m11.s084">Pendant leur dîner, on disposa le cœur, qui avait été conservé jusque-là dans l'eau-de-vie : on le mit le plus décemment qu'on put dans une boîte de bois, et puis sur une petite crédence dans le chœur, devant la grille, où M. Sanson le vint prendre lorsque le carrosse fut prêt à partir.</s>
+<s xml:id="m.j6.a1692.m11.s085" corresp="#o.j6.a1692.m11.s085">M. du Puits et le religieux de Cluny l'accompagnèrent, avec M. Hecquet, qui voulait aller le conduire jusqu'à Malnoue.</s>
+<s xml:id="m.j6.a1692.m11.s086" corresp="#o.j6.a1692.m11.s086">M. Laneret se mit sur le cheval qui avait amené le religieux la veille.</s>
+<s xml:id="m.j6.a1692.m11.s087" corresp="#o.j6.a1692.m11.s087">Ils arrivèrent à Paris assez tard, et toutes choses n'étant pas aussi prêtes qu'on l'avait promis, cela fut cause qu'on ne put partir de Paris le lendemain si matin qu'on s'y attendait à Malnoue, où l'on pensait dire la messe de tierce en arrivant.</s>
+<s xml:id="m.j6.a1692.m11.s088" corresp="#o.j6.a1692.m11.s088">Comme il était déjà onze heures, on ne laissa pas d'en chanter une de Requiem sur le cœur.</s>
+<s xml:id="m.j6.a1692.m11.s089" corresp="#o.j6.a1692.m11.s089">Ce fut M. Sanson qui présenta le cœur à M. du Puits, après avoir fait l'exhortation que voici.</s>
+<s xml:id="m.j6.a1692.m11.s090" corresp="#o.j6.a1692.m11.s090">M. du Puits lui ayant répondu, on passa le cœur au dedans par la grille, où Madame et toute sa communauté étaient présentes.</s>
+<s xml:id="m.j6.a1692.m11.s091" corresp="#o.j6.a1692.m11.s091">Il fut reçu avec bien des larmes et de la douleur.</s>
+<pb n="337v"/><s xml:id="m.j6.a1692.m11.s092" corresp="#o.j6.a1692.m11.s092">Toute la compagnie s'en revint le soir à Paris, n'ayant été là que quelques heures, mais fort bien traitée pour la nourriture.</s>
+<s xml:id="m.j6.a1692.m11.s093" corresp="#o.j6.a1692.m11.s093">Le service se fit l'après-dînée, et le lendemain on devait dire une seconde messe de Requiem avec les laudes, et faire ensuite l'enterrement.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

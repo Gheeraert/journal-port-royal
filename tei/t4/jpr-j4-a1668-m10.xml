@@ -1,0 +1,537 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j4.a1668.m10">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. IV : octobre 1668 (fol. 51r–55v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17777</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509428c</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j4.a1668.m10">
+<pb n="51r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f111.item"/>
+<fw type="head" place="top-right">Octobre 2.</fw>
+<head><s xml:id="o.j4.a1668.m10.s001"><lb n="1"/>Octobre</s></head>
+<p><s xml:id="o.j4.a1668.m10.s002"><lb n="2"/><note place="margin">Relation de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire</note>Le Mardy <choice><abbr>2.d</abbr><expan>deux</expan></choice>.. [J'allay voir] <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>L'Archev.</abbr><expan>l'Archevêque</expan></choice>...</s>
+<s xml:id="o.j4.a1668.m10.s003">Il me dit entre au<lb n="3" break="no"/>tres choses qu'une personne lui avoit escrit de Saumur que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<lb n="4"/>D'Angers avoit tenu son Synode dans cette ville et qu'il y avoit
+<lb n="5"/>fait signer à tous les Ecclesiastiques de son diocese le formulaire
+<lb n="6"/>purement et simplement.</s>
+<s xml:id="o.j4.a1668.m10.s004">Il me montra mesme une copie
+<lb n="7"/>que l'on disoit estre veritable qu'on luy avoit envoyé de Saumur.</s>
+<s xml:id="o.j4.a1668.m10.s005"><lb n="8"/>Je l'asseuray fort que la personne qui lui avoit envoyé cette co<lb n="9" break="no"/>pie estoit tres mal informée.</s>
+<s xml:id="o.j4.a1668.m10.s006">que je sçavois de science certaine que
+<lb n="10"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> D'Angers non plus que <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> les 3. autres Evesques n'avoient signé
+<lb n="11"/>ni fait signer le Formulaire <choice><abbr>purem.t</abbr><expan>purement</expan></choice> et simplement, mais qu'ils
+<lb n="12"/>avoient fait des procez verbaux où ils expliquoient nettement le
+<lb n="13"/>formulaire et faisoient une bonne restriction pour le fait et que
+<lb n="14"/>selon ce que j'en avois entendu parler, ils n'avoient signé autre
+<lb n="15"/>chose que ce qui estoit contenu dans leurs premiers mandemens.</s>
+<s xml:id="o.j4.a1668.m10.s007"><lb n="16"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Paris me dit si cela est le Pape ne sera pas content.</s>
+<s xml:id="o.j4.a1668.m10.s008">Je lui
+<lb n="17"/>dis qu'on m'avoit dit que le Pape estoit bien informé par une
+<lb n="18"/>lettre que ces 4. Evesques avoient escrite à sa sainteté de la ma<lb n="19" break="no"/>niere dont ils avoient fait leurs procez verbaux, et qu'ainsi il
+<lb n="20"/>n'y avoit nullement à douter que le Pape ne fust content, puis<lb n="21" break="no"/>que tout le monde disoit qu'il estoit bien las de toutes ces disputes
+<lb n="22"/>et qu'il voyoit bien que cette affaire n'estoit pas bonne à pousser
+<lb n="23"/>et pourroit avoir des suites fascheuses, qu'il la vouloit finir.</s>
+<s xml:id="o.j4.a1668.m10.s009"><lb n="24"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Paris me dit qu'il estoit à craindre que l'on n'eust surpris
+<lb n="25"/>le Pape et le Roy,</s>
+<s xml:id="o.j4.a1668.m10.s010">Que c'estoit le plus grand affront que l'Eglise
+<lb n="26"/>pust recevoir que de faire ainsi la paix, et qu'avant qu'il fust
+<lb n="27"/>six mois on verroit tous ces troubles recommencer tout de nou<lb n="28" break="no"/>veau et plus que jamais.</s>
+<s xml:id="o.j4.a1668.m10.s011">Je lui dis qu'il n'y avoit point d'appa<lb n="29" break="no"/>rence que cela arrivast, que le Pape et le Roy estoient fort bien
+<lb n="30"/>informez.. et qu'on ne les avoit surpris en façon du monde
+<lb n="31"/>et qu'ils vouloient l'un et l'autre faire cesser tous ces troubles.</s>
+<s xml:id="o.j4.a1668.m10.s012"><lb n="32"/>Il me dit qu'il falloit donc attendre ce qui viendroit de
+<pb n="51v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f112.item"/><fw type="head" place="top-right">Octobre 2.</fw><lb n="1"/>Rome.</s>
+<s xml:id="o.j4.a1668.m10.s013">Je lui dis que je le suppliois au nom de Dieu de se servir
+<lb n="2"/>de cette occasion pour sortir d'une affaire qui lui fait tant de
+<lb n="3"/>peine.... que sa grandeur m'avoit fait l'honneur de me dire
+<lb n="4"/>plusieurs fois qu'il n'avoit entrepris cette affaire que <choice><abbr>parceq.</abbr><expan>parceque</expan></choice>
+<lb n="5"/>le <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Siege l'avoit entrepris et qu'aujourdhuy pour demain si le Pa<lb n="6" break="no"/>pe estoit content et qu'il ne demandast plus la signature il seroit
+<lb n="7"/>aussitost content.</s>
+<s xml:id="o.j4.a1668.m10.s014">Il me dit qu'il estoit vrai.... qu'il ne pouvoit
+<lb n="8"/>se determiner à quoi que ce soit qu'il n'eust veu ce que diroit le
+<lb n="9"/>Pape —</s>
+<s xml:id="o.j4.a1668.m10.s015"><del rend="strikethrough">Je luy</del> Je pris ensuite la liberté de lui dire une chose
+<lb n="10"/>dont j'avois ouy parler en bonne compagnie et que je crus ne luy
+<lb n="11"/>pouvoir <del rend="strikethrough"><gap reason="illisible"/></del> <add place="above">celer</add> sans manquer à ce que je luy dois puisqu'elle le
+<lb n="12"/>touche de pres.</s>
+<s xml:id="o.j4.a1668.m10.s016">Je lui dis que le bruit couroit dans Paris qu'il avoit
+<lb n="13"/>dessein de faire <choice><abbr>M.e</abbr><expan>Madame</expan></choice> sa sœur abbesse de <choice><abbr>P.R.</abbr><expan>Port-Royal</expan></choice> qu'il l'avoit fait venir
+<lb n="14"/>pour cela de la ville de Poitiers et l'avoit fait entrer sourdement
+<lb n="15"/>dans la maison de Paris pendant huit jours, que ce qui donnoit lieu
+<lb n="16"/>de croire cela estoit l'attache qu'il temoignoit à vouloir qu'il restast
+<lb n="17"/>la plus grande partie du bien à la maison de Paris, et que l'on le
+<lb n="18"/>croyoit d'autant plus que sçachant le peu de sujet qu'il avoit
+<lb n="19"/>d'estre content de la conduite de la <choice><abbr>S.r</abbr><expan>Sœur</expan></choice> Dorothée on ne pouvoit croire
+<lb n="20"/>autre chose sinon qu'il avoit quelque dessein sur cette abbaye
+<lb n="21"/>qui estoit cause qu'il maintenoit presentement cette fille dans
+<lb n="22"/>la veüe de la pouvoir garder pour <choice><abbr>M.e</abbr><expan>Madame</expan></choice> sa sœur.</s>
+<s xml:id="o.j4.a1668.m10.s017">Il me dit que cela
+<lb n="23"/>estoit <choice><abbr>entierem.t</abbr><expan>entierement</expan></choice> faux, et que <choice><abbr>M.e</abbr><expan>Madame</expan></choice> sa <choice><abbr>S.r</abbr><expan>sœur</expan></choice> estoit une bonne <choice><abbr>R.se</abbr><expan>Religieuse</expan></choice> agée
+<lb n="24"/>de 60. années et plus, qui ne songeoit plus qu'à mourir et n'avoit
+<lb n="25"/>nulle ambition.</s>
+<s xml:id="o.j4.a1668.m10.s018">Que de plus le Roy ayant donné le brevet de
+<lb n="26"/>l'abbaye à la <choice><abbr>S.r</abbr><expan>Sœur</expan></choice> Dorothée cela ne se pouvoit pas faire quand
+<lb n="27"/>mesme il en auroit <add place="above">le</add> dessein.</s>
+<s xml:id="o.j4.a1668.m10.s019">Je lui dis que s'il n'y avoit que cette
+<lb n="28"/>difficulté elle ne seroit pas grande.</s>
+<s xml:id="o.j4.a1668.m10.s020">Il me repondit qu'elle seroit plus
+<lb n="29"/>grande que je ne pensois.</s>
+<s xml:id="o.j4.a1668.m10.s021">Je lui repliquay que l'affection que j'avois
+<lb n="30"/>pour sa grandeur ne m'avoit pas permis de lui cacher ce que l'on
+<lb n="31"/>disoit de lui qui lui pourroit estre si prejudiciable dans la suitte
+<lb n="32"/>du tems si cela estoit veritable.</s>
+<s xml:id="o.j4.a1668.m10.s022">Il me dit qu'il cesseroit plustost
+<lb n="33"/>d'estre <choice><abbr>Archev.</abbr><expan>Archevesque</expan></choice> de Paris que de consentir à cela.</s>
+<s xml:id="o.j4.a1668.m10.s023">Je luy temoignay
+<lb n="34"/>que j'avois bien de la joye que cela ne fut pas, parce qu'il n'y
+<lb n="35"/>avoit rien au monde qui lui fist plus grand tort dans l'esprit
+<lb n="36"/>de ce qu'il y a d'honnestes gens en France, surtout apres ce
+<fw type="catch" place="bottom">qui s'estoit</fw><pb n="52r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f113.item"/><fw type="folio" place="top-right">52.</fw><fw type="head" place="top-right">Octobre 8. 9. 11.</fw><lb n="1"/>ce qui s'estoit passé...</s></p>
+<p><s xml:id="o.j4.a1668.m10.s024"><lb n="2"/>Le Lundy <choice><abbr>8.e</abbr><expan>huit</expan></choice>... Le Courier qui estoit allé à Rome porter la
+<lb n="3"/>lettre que les Evesques escrivoient au Pape... arriva le soir.</s>
+<s xml:id="o.j4.a1668.m10.s025"><lb n="4"/>Et fut d'abord chez <choice><abbr>Monseig.r</abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> de Sens qui en don<lb n="5" break="no"/>na aussitost avis à <choice><abbr>Monseig.r</abbr><expan>Monseigneur</expan></choice> l'Evesque de Chaalons et en<lb n="6" break="no"/>suite ils furent ensemble mener le Courier à <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Lionne
+<lb n="7"/>....</s>
+<s xml:id="o.j4.a1668.m10.s026">Je me trouvai à leur retour au logis où <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sens descen<lb n="8" break="no"/>dit...</s>
+<s xml:id="o.j4.a1668.m10.s027">Il estoit minuit quand <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sens arriva à cette mai<lb n="9" break="no"/>son.</s>
+<s xml:id="o.j4.a1668.m10.s028">Il y apprit que le Courier avoit apporté deux paquets,
+<lb n="10"/>l'un pour le Roy... et l'autre pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Nonce;</s>
+<s xml:id="o.j4.a1668.m10.s029">Que
+<lb n="11"/>dans le paquet du Roy adressant à <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Lionne il y avoit
+<lb n="12"/>une lettre pour lui dans laquelle on lui mandoit la joye
+<lb n="13"/>que l'on avoit eu à Rome de l'arrivée du Courier....</s>
+<s xml:id="o.j4.a1668.m10.s030">Le
+<lb n="14"/>Courier fut à cette mesme heure de minuit porter le pa<lb n="15" break="no"/>quet à <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Le Nonce.</s></p>
+<p><s xml:id="o.j4.a1668.m10.s031"><lb n="16"/>Le Mardy <choice><abbr>9.me</abbr><expan>neuvième</expan></choice> à six heures du Matin <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Nonce partit pour
+<lb n="17"/>aller trouver <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Lionne à Berni où <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Sens fut aussitost
+<lb n="18"/>pour voir <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> le Nonce à qui il n'avoit point parlé depuis
+<lb n="19"/>les nouvelles.</s>
+<s xml:id="o.j4.a1668.m10.s032">J'appris à son retour que le Pape mandoit <choice><abbr>aud.t</abbr><expan>audit</expan></choice>
+<lb n="20"/>Nonce qu'il estoit presentement content et satisfait de la mani<lb n="21" break="no"/>ere dont les choses s'estoient passées, et que l'on lui donnoit beau<lb n="22" break="no"/>coup de loüanges d'avoir terminé cette affaire.</s>
+<s xml:id="o.j4.a1668.m10.s033">ce qui lui don<lb n="23" break="no"/>noit d'autant plus de joye que durant le voyage le <choice><abbr>P.</abbr><expan>Pere</expan></choice> An<lb n="24" break="no"/>nat et quelques autres lui avoient donné d'estranges allar<lb n="25" break="no"/>mes, lui disant qu'il avoit tout gasté, et le Pere Annat alla
+<lb n="26"/>une fois jusqu'à lui dire qu'il avoit ruiné par la foiblesse
+<lb n="27"/>d'un quart d'heure, l'ouvrage de vint années.</s>
+<s xml:id="o.j4.a1668.m10.s034">J'appris
+<lb n="28"/>aussi qu'il y avoit un Bref adressant au Roy....</s>
+<s xml:id="o.j4.a1668.m10.s035">Sa
+<lb n="29"/>Sainteté faisoit de grands remerciemens au Roy dans ce
+<lb n="30"/>Bref d'avoir donné la paix à l'Eglise...</s>
+<s xml:id="o.j4.a1668.m10.s036">Il y avoit neant<lb n="31" break="no"/>moins quelque chose qui embarassoit et qui faisoit qu'on
+<lb n="32"/>n'osoit se tenir tout à fait asseuré de la paix ny la publier
+<lb n="33"/>que le Roy n'eust ouvert son paquet.</s></p>
+<p><s xml:id="o.j4.a1668.m10.s037"><lb n="34"/>Le Jeudy <choice><abbr>11.me</abbr><expan>onzième</expan></choice> Nos amis me manderent... que la paix
+<lb n="35"/>estoit enfin heureusement <del rend="strikethrough">terminée</del> conclüe... que le
+<lb n="36"/>Pape temoignoit estre <choice><abbr>entierem.t</abbr><expan>entierement</expan></choice> satisfait... qu'il auroit
+<pb n="52v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f114.item"/><fw type="head" place="top-right">Octobre 11. 12.</fw><lb n="1"/>escrit aux 4. Evesques pour répondre à leur lettre n'estoit que l'on n'avoit
+<lb n="2"/>pas voulu retarder le Courier... qu'il ne restoit plus que les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> à tirer d'affaire</s>
+<s xml:id="o.j4.a1668.m10.s038"><lb n="3"/>Qu'il ne falloit point perdre de tems pour voir en quelle disposition estoit <choice><abbr>M.</abbr><expan>Monsieur</expan></choice>
+<lb n="4"/><choice><abbr>L'Archev.</abbr><expan>l'Archevêque</expan></choice> à leur egard dans une telle conjoncture...</s>
+<s xml:id="o.j4.a1668.m10.s039">En arrivant à Paris
+<lb n="5"/>je fus chez <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Meaux...</s>
+<s xml:id="o.j4.a1668.m10.s040">Il apprit en mesme tems que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Paris estoit
+<lb n="6"/>allé de <unclear>Romaine</unclear> à Baville voir <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> le <choice><abbr>p.r</abbr><expan>premier</expan></choice> President, ce qui luy fit prendre la
+<lb n="7"/>resolution d'aller luy mesme les trouver là estant bien aise de lui parler en pre<lb n="8" break="no"/>sence de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> le <choice><abbr>P.</abbr><expan>premier</expan></choice> President.</s></p>
+<p><s xml:id="o.j4.a1668.m10.s041"><lb n="9"/>Cependant les nouvelles de la paix se repandant partout <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> le Nonce
+<lb n="10"/>fut accablé de visites, tout ce qu'il y avoit de bons Evesques à Paris lui furent
+<lb n="11"/>faire compliment, les <choice><abbr>PP.</abbr><expan>Peres</expan></choice> de l'Oratoire, les Benedictins, les Bernardins,
+<lb n="12"/>les Jacobins, les Augustins, les capucins furent aussi lui temoigner leur
+<lb n="13"/>joye.</s>
+<s xml:id="o.j4.a1668.m10.s042"><choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> les curez y vouloient aller en corps, Mais <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> le Nonce les fit
+<lb n="14"/>prier de ne le pas faire de peur de blesser <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> L'Archevesque.</s></p>
+<p><s xml:id="o.j4.a1668.m10.s043"><lb n="15"/>Le Vendredy <choice><abbr>12.me</abbr><expan>douzième</expan></choice> Nostre Mere fit assembler les Sœurs ensuite
+<lb n="16"/>du Chapitre pour leur apprendre les nouvelles de la paix.</s>
+<s xml:id="o.j4.a1668.m10.s044">Elle leur
+<lb n="17"/>parla en cette maniere, je suis bien aise de rapporter ses propres ter<lb n="18" break="no"/>mes escrits par elle mesme.</s>
+<s xml:id="o.j4.a1668.m10.s045">J'ay dit à nos Sœurs que nous les avions
+<lb n="19"/>assemblées pour les avertir qu'on avoit envoyé un exprez pour nous faire
+<lb n="20"/>sçavoir que la paix de l'Eglise estoit faite et qu'on alloit travailler inces<lb n="21" break="no"/>samment à la nostre.</s>
+<s xml:id="o.j4.a1668.m10.s046">Qu'il falloit beaucoup prier Dieu et luy demander qu'il
+<lb n="22"/>donnast sa lumiere aux personnes qui conduisoient cette affaire afin
+<lb n="23"/>qu'ils ne fissent rien qui ne fust selon sa volonté.</s>
+<s xml:id="o.j4.a1668.m10.s047">Que nous avions eu
+<lb n="24"/>pensée de faire les prieres de 40. heures, et que n'ayant pas la liberté de
+<lb n="25"/>faire exposer le <choice><abbr>S.t</abbr><expan>Saint</expan></choice> <choice><abbr>Sacrem.t</abbr><expan>Sacrement</expan></choice> nous exposerions les saintes reliques, que
+<lb n="26"/>l'on regleroit les prieres qu'on feroit en general, et que chacune en particulier
+<lb n="27"/>devoit avoir soin d'attirer la misericorde de Dieu par ses prieres et par
+<lb n="28"/>toutes les bonnes œuvres qu'il lui inspireroit, et la fidelité à celles à
+<lb n="29"/>quoy nous estions deja obligées.</s>
+<s xml:id="o.j4.a1668.m10.s048">Que pour ce qui estoit des <choice><abbr>Evesq.</abbr><expan>Evesques</expan></choice>
+<lb n="30"/>ils n'avoient point revoqué leurs mandemens, mais avoient fait
+<lb n="31"/>chacun un procez verbal qui y estoit conforme et dans lequel tout
+<lb n="32"/>le monde sçavoit qu'ils faisoient la distinction du fait et du droit,
+<lb n="33"/>Mais que le formulaire s'y trouvoit aussi.</s>
+<s xml:id="o.j4.a1668.m10.s049">Que je croyois qu'elles se
+<lb n="34"/>souvenoient bien de ce qu'il contenoit et qu'il faisoit jurer sur les <choice><abbr>S.tes</abbr><expan>Saintes</expan></choice>
+<lb n="35"/>Evangiles et prendre Dieu à temoing qu'on croyoit ce qu'on disoit.</s>
+<s xml:id="o.j4.a1668.m10.s050"><lb n="36"/>Qu'il y avoit une tres grande difference entre les Evesques et nous, par
+<fw type="catch" place="bottom">ceque</fw><pb n="53r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f115.item"/><fw type="folio" place="top-right">53.</fw><fw type="head" place="top-right">Octobre 13.</fw><lb n="1"/>parce qu'outre qu'ils avoient des raisons que nous n'avions pas,
+<lb n="2"/>et que la paix de l'Eglise ne dependoit pas de nostre signature
+<lb n="3"/>comme de la leur, ils avoient expliqué bien plus au long leurs
+<lb n="4"/>sentimens dans les instructions qu'ils avoient inserées dans leurs
+<lb n="5"/>mandemens et procez verbaux, ce que nous ne pouvions pas faire.</s>
+<s xml:id="o.j4.a1668.m10.s051"><lb n="6"/>Qu'ainsi il estoit à souhaiter qu'on nous déchargeast de toute signa<lb n="7" break="no"/>ture, n'y ayant pas d'apparence qu'on se contentast de ce que nous auri<lb n="8" break="no"/>ons pu faire, et que ceux qui traittoient de nostre part avec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de
+<lb n="9"/>Paris travailleroient à lui persuader que le Pape estant content
+<lb n="10"/>qu'on fit des distinctions, il devoit estre satisfait de celles que
+<lb n="11"/>nous avions deja faites.</s>
+<s xml:id="o.j4.a1668.m10.s052">J'exhortay les Sœurs à prier beaucoup
+<lb n="12"/>Dieu qu'il le disposast à nous accorder cette grace....</s></p>
+<p><s xml:id="o.j4.a1668.m10.s053"><lb n="13"/>Je reviens aux Relations de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire escrittes par luy
+<lb n="14"/>mesme..</s>
+<s xml:id="o.j4.a1668.m10.s054">Le Samedy 13. Je fus trouver <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Paris à Romaine.</s>
+<s xml:id="o.j4.a1668.m10.s055"><lb n="15"/>Je luy dis qu'ayant appris que le Courier.... avoit apporté de si
+<lb n="16"/>bonnes nouvelles, j'avois cru me devoir donner l'honneur de le voir
+<lb n="17"/>pour sçavoir s'il n'avoit rien à me commander.</s>
+<s xml:id="o.j4.a1668.m10.s056">Il me dit qu'il
+<lb n="18"/>n'avoit rien à me dire parcequ'il ne sçavoit pas encore ce que portoi<lb n="19" break="no"/>ent les nouvelles... et qu'il falloit voir si le Pape leur ordonnoit
+<lb n="20"/>quelque chose.</s>
+<s xml:id="o.j4.a1668.m10.s057">Je lui dis.. que le Pape ne mandoit rien de
+<lb n="21"/>particulier à chaque Evesque, mais <choice><abbr>seulem.t</abbr><expan>seulement</expan></choice> qu'il estoit satisfait
+<lb n="22"/>des procez verbaux des 4. Evesques sans s'expliquer d'avantage, et
+<lb n="23"/>faisoit de grands remerciemens au Roy et lui donnoit de grandes
+<lb n="24"/>loüanges d'avoir donné la paix à l'Eglise.</s>
+<s xml:id="o.j4.a1668.m10.s058">Il me repondit, je ne
+<lb n="25"/>sçay quelle paix c'est là.</s>
+<s xml:id="o.j4.a1668.m10.s059">Elle est toute à fait au desavantage de
+<lb n="26"/>l'Eglise,</s>
+<s xml:id="o.j4.a1668.m10.s060">Et jamais elle ne receut un plus grand affront....</s>
+<s xml:id="o.j4.a1668.m10.s061"><lb n="27"/>Il me dit que cela n'appaisoit pas les troubles, et qu'il estoit à crain<lb n="28" break="no"/>dre que cette pretendüe paix ne donnast lieu à de nouveaux qui
+<lb n="29"/>seroient plus grands que les premiers...</s>
+<s xml:id="o.j4.a1668.m10.s062">Il me dit que l'on avoit
+<lb n="30"/>trompé le Pape et le Roy et que lors qu'ils seroient informez de
+<lb n="31"/>tout et qu'on leur auroit fait connoistre le dementi que recevoit
+<lb n="32"/>l'Eglise et l'humiliation où on la reduisoit, il seroit impossible
+<lb n="33"/>que les puissances voulussent laisser l'Eglise dans cette humi<lb n="34" break="no"/>liation;...</s>
+<s xml:id="o.j4.a1668.m10.s063">Que cela venoit des Ministres de la Cour de Rome
+<lb n="35"/>qui favorisoient le party de <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> les Jansenistes, et que nos minis<lb n="36" break="no"/>tres y avoient aussi bonne part.</s>
+<s xml:id="o.j4.a1668.m10.s064">Qu'il y avoit à Rome un certain
+<pb n="53v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f116.item"/><fw type="head" place="top-right">Octobre 13.</fw><lb n="1"/>Cardinal Azolin qui ne se soucioit pas beaucoup de l'inte<lb n="2" break="no"/>rest de l'Eglise ni de toutes ces contestations, que c'estoit un grand
+<lb n="3"/>politique... qu'il y avoit aussi un certain Ratabonne, que c'estoit
+<lb n="4"/>ces deux personnes qui avoient fait tourner la chose comme elle
+<lb n="5"/>estoit, et qui avoient mesme empesché que l'on n'en parlast aux
+<lb n="6"/>autres Cardinaux:</s>
+<s xml:id="o.j4.a1668.m10.s065">Que le Pape estoit un bonhomme qui ne se
+<lb n="7"/>mesloit plus de rien à cause qu'il estoit vieux et caduc et qu'il
+<lb n="8"/>estoit entouré de tous ses parens qui faisoient ensorte que l'on
+<lb n="9"/>ne luy parlast d'aucunne affaire qui eust besoin d'application
+<lb n="10"/>ou qui fust penible... qu'ainsi c'estoit ces deux personnes qui
+<lb n="11"/>avoient tourné la chose comme elle estoit, mais que cela n'en
+<lb n="12"/>demeureroit pas là.</s>
+<s xml:id="o.j4.a1668.m10.s066">Je luy demandai s'il y avoit grand avantage
+<lb n="13"/>pour l'Eglise que ces contestations durassent encore, et s'il ne craignoit
+<lb n="14"/>point un schisme...</s>
+<s xml:id="o.j4.a1668.m10.s067">Que sa grandeur n'ignoroit pas que 19. ou
+<lb n="15"/>20. Evesques avoient escrit cy devant au <del rend="strikethrough">Roy</del> Pape et au Roy qu'ils
+<lb n="16"/>estoient dans les mesmes sentimens que ces 4. prelats;</s>
+<s xml:id="o.j4.a1668.m10.s068">Que leurs procez
+<lb n="17"/>verbaux estoient conformes à leurs mandemens,</s>
+<s xml:id="o.j4.a1668.m10.s069">Que outre ces 20.
+<lb n="18"/>prelats qui avoient escrit l'on sçavoit qu'il y en avoit plus de 40. au<lb n="19" break="no"/>tres qui estoient tous prests de se declarer...</s>
+<s xml:id="o.j4.a1668.m10.s070"><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Paris me dit que
+<lb n="20"/>si leurs procez verbaux estoient publiez comme leurs mandemens
+<lb n="21"/>il n'y auroit rien à dire.</s>
+<s xml:id="o.j4.a1668.m10.s071">Je lui repondis que je sçavois que l'on
+<lb n="22"/>avoit eu beaucoup de peine à faire resoudre ces 4. prelats à chan<lb n="23" break="no"/>ger leurs mandemens en des procez verbaux et qu'ils n'avoient accordé
+<lb n="24"/>cela qu'à la priere et à l'instance que leur en avoient faite quelques
+<lb n="25"/>prelats eminens en science et en pieté, et pour le bien de la paix.</s>
+<s xml:id="o.j4.a1668.m10.s072"><lb n="26"/>Que je sçavois aussi qu'ils estoient tout prests de les rendre
+<lb n="27"/>publiques, Mais que l'on les en avoit empeschez, que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> d'Alet
+<lb n="28"/>avoit eu beaucoup de peine à s'y rendre.</s>
+<s xml:id="o.j4.a1668.m10.s073">Il me dit que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> d'Alet
+<lb n="29"/>estoit un bon <choice><abbr>hom̃e</abbr><expan>homme</expan></choice>, mais qu'il avoit fait bien du mal à l'Eglise
+<lb n="30"/>par sa trop grande fermeté.....</s>
+<s xml:id="o.j4.a1668.m10.s074">Il me dit qu'il ne vouloit pas
+<lb n="31"/>s'opposer à la paix, mais qu'estant enfant de l'Eglise il avoit de la
+<lb n="32"/>douleur de luy voir souffrir un si grand affront... mais qu'enfin
+<lb n="33"/>si le Pape et le Roy qui sont les deux puissances imposoient silence
+<lb n="34"/>Il faudroit bien baisser la lance.</s>
+<s xml:id="o.j4.a1668.m10.s075">Je lui repliquay qu'il n'avoit
+<lb n="35"/>qu'à faire à l'egard des personnes qui luy estoient inferieures ce
+<lb n="36"/>que le Pape faisoit à l'egard de ceux qui lui sont soumis
+<fw type="catch" place="bottom">et que l'on diroit</fw><pb n="54r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f117.item"/><fw type="folio" place="top-right">54.</fw><fw type="head" place="top-right">Octobre 13.</fw><lb n="1"/>Et que l'on diroit de sa grandeur ce que l'on disoit de sa sainteté qu'il
+<lb n="2"/>auroit usé de condescendance envers ses enfans.</s>
+<s xml:id="o.j4.a1668.m10.s076">Il respondit qu'il
+<lb n="3"/>falloit voir ce que les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> voudroient faire et me demanda si je
+<lb n="4"/>croyois qu'elles voudroient bien signer la Constitution du Pape sur son
+<lb n="5"/>Mandement au cas qu'il la leur envoyast.</s>
+<s xml:id="o.j4.a1668.m10.s077">Je lui dis que ce n'estoit pas
+<lb n="6"/>son mandement qu'elles avoient peine à signer, Mais le Formulaire
+<lb n="7"/>qui estoit contenu dans les constitutions du Pape et <choice><abbr>principalem.t</abbr><expan>principalement</expan></choice>
+<lb n="8"/>dans celle du dernier où l'on juroit sur les Evangiles et l'on prenoit
+<lb n="9"/>Dieu à tesmoin;</s>
+<s xml:id="o.j4.a1668.m10.s078">que c'estoit ce jurement et ce serment qui estoit la
+<lb n="10"/>male beste et qui leur faisoit si peur.</s>
+<s xml:id="o.j4.a1668.m10.s079">Il me dit qu'il estoit permis de
+<lb n="11"/>jurer d'une chose vraye et de l'asseurer par serment.</s>
+<s xml:id="o.j4.a1668.m10.s080">Je repliqué...
+<lb n="12"/>que je sçavois que la peine des <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> venoit de ce qu'on les obligeoit de
+<lb n="13"/>jurer d'une chose qu'elles ne sçavoient point et dont elles doutoient mesme.</s>
+<s xml:id="o.j4.a1668.m10.s081"><lb n="14"/>Il me dit qu'il faudroit pourtant bien qu'elles fissent quelque signa<lb n="15" break="no"/>ture...</s>
+<s xml:id="o.j4.a1668.m10.s082">Il me dit de leur proposer de signer son mandement et
+<lb n="16"/>qu'il leur permettroit de faire tels procez verbaux et telles interpre<lb n="17" break="no"/>tations et restrictions qu'elles voudroient...</s>
+<s xml:id="o.j4.a1668.m10.s083">Qu'il ne pourroit pas
+<lb n="18"/>souffrir qu'elles missent aucunne interpretation sur son <choice><abbr>mandem.t</abbr><expan>mandement</expan></choice>
+<lb n="19"/>Mais qu'il leur permettroit de faire telles restrictions qu'elles vou<lb n="20" break="no"/>droient par un acte separé.</s>
+<s xml:id="o.j4.a1668.m10.s084">Je lui temoignay... Qu'elles ne fe<lb n="21" break="no"/>roient jamais aucunne signature qui fit entendre autre chose que
+<lb n="22"/>ce qu'elles avoient dans le cœur....</s>
+<s xml:id="o.j4.a1668.m10.s085">Il me temoigna qu'il trouvoit
+<lb n="23"/>cette affaire bien embarassante de tous les costez, Mais qu'un de
+<lb n="24"/>les plus grands embarras estoit les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> de <choice><abbr>P.R.</abbr><expan>Port-Royal</expan></choice> de Paris.</s>
+<s xml:id="o.j4.a1668.m10.s086">Je lui dis....
+<lb n="25"/>Qu'il n'avoit qu'à consentir que l'on donnast une pension honneste
+<lb n="26"/>à la <choice><abbr>S.r</abbr><expan>Sœur</expan></choice> Dorothée et aux autres qui ne voudroient pas demeurer avec
+<lb n="27"/>les Meres.</s>
+<s xml:id="o.j4.a1668.m10.s087">Il me dit qu'il voyoit bien que ce seroit le mieux qui se pust
+<lb n="28"/>faire, Mais qu'il ne croyoit pas que cette fille voulut y consentir
+<lb n="29"/>parcequ'elle avoit une ambition épouventable...</s>
+<s xml:id="o.j4.a1668.m10.s088">Que c'estoit une
+<lb n="30"/>miserable, une orgueilleuse....</s>
+<s xml:id="o.j4.a1668.m10.s089">Que c'estoit une chose épouven<lb n="31" break="no"/>table combien il y avoit là dedans de presomption et d'orgueil,</s>
+<s xml:id="o.j4.a1668.m10.s090"><lb n="32"/>Que les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> avoient plus d'ambition que les gens du monde et que
+<lb n="33"/>l'esprit d'orgueil et de vanité regnoit estrangement dans les couvents.</s>
+<s xml:id="o.j4.a1668.m10.s091"><lb n="34"/>Je voulus luy faire excepter celles cy...</s>
+<s xml:id="o.j4.a1668.m10.s092">Mais il me respondit
+<lb n="35"/>qu'elles estoient tout aussi orgueilleuses que les autres.....</s>
+<s xml:id="o.j4.a1668.m10.s093"><lb n="36"/>Il me dit pour derniere responce qu'il devoit bientost retourner
+<pb n="54v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f118.item"/><fw type="head" place="top-right">Octobre 13. 15. 21. 22. 24.</fw><lb n="1"/>à Paris pour voir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Le Nonce.. que lors qu'il auroit veu
+<lb n="2"/>la disposition des choses et appris de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Nonce ce qu'on luy
+<lb n="3"/>mandoit de Rome, il aviseroit aux moyens de finir l'affaire au
+<lb n="4"/>gré de tout le monde.</s></p>
+<p><s xml:id="o.j4.a1668.m10.s094"><lb n="5"/>Le Lundy <choice><abbr>15.me</abbr><expan>quinzième</expan></choice> <choice><abbr>Mad.e</abbr><expan>Madame</expan></choice> la Marquise de Crevecœur arriva icy
+<lb n="6"/>avec Mesdames ses sœurs <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> dans le dessein de voir ma <choice><abbr>S.r</abbr><expan>Sœur</expan></choice> Char<lb n="7" break="no"/>lote de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Bernard qui est leur sœur.</s>
+<s xml:id="o.j4.a1668.m10.s095">Elles n'avoient point de permissi<lb n="8" break="no"/>on de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <choice><abbr>L'Archev.</abbr><expan>l'Archevêque</expan></choice> et elles s'imaginoient neantmoins que l'on ne
+<lb n="9"/>feroit pas difficulté de les faire aller au Parloir à cause que la paix
+<lb n="10"/>estoit faite à ce qu'elles disoient.</s>
+<s xml:id="o.j4.a1668.m10.s096">Mais nos gardes ne leur voulurent
+<lb n="11"/>pas permettre quelque instance que leur en fit la <choice><abbr>R.se</abbr><expan>Religieuse</expan></choice> qui disoit
+<lb n="12"/>qu'elle ne la verroit peutestre jamais, devant rentrer dans son
+<lb n="13"/>convent ce jour là.</s></p>
+<head><s xml:id="o.j4.a1668.m10.s097"><lb n="14"/>Relation de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Hilaire</s></head>
+<p><s xml:id="o.j4.a1668.m10.s098"><lb n="15"/>Le dimanche 21... <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Meaux... me dit qu'il ne connoissoit
+<lb n="16"/>rien à la maniere dont <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Paris agissoit,</s>
+<s xml:id="o.j4.a1668.m10.s099">qu'il avoit presen<lb n="17" break="no"/>tement dans la pensée de faire trois maisons, c'est à dire de
+<lb n="18"/>donner la maison des Champs à la <choice><abbr>S.r</abbr><expan>Sœur</expan></choice> Dorothée, et celle de Paris
+<lb n="19"/>pour échanger contre le Lis. afin que les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> du Lis vinssent à
+<lb n="20"/><choice><abbr>P.R.</abbr><expan>Port-Royal</expan></choice> de Paris et que celles qui sont <choice><abbr>presentem.t</abbr><expan>presentement</expan></choice> à <choice><abbr>P.R.</abbr><expan>Port-Royal</expan></choice> des champs
+<lb n="21"/>allassent demeurer au Lis.</s></p>
+<p><s xml:id="o.j4.a1668.m10.s100"><lb n="22"/>Le lendemain <choice><abbr>22.me</abbr><expan>vingt-deuxième</expan></choice> je fus trouver <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Paris...</s>
+<s xml:id="o.j4.a1668.m10.s101">Il me dit
+<lb n="23"/>qu'il ne pouvoit rien dire à l'heure,</s>
+<s xml:id="o.j4.a1668.m10.s102">Qu'il avoit donné au Roy
+<lb n="24"/>un memoire de tout le bien de la maison et qu'il avoit dit à sa <choice><abbr>M.té</abbr><expan>Majesté</expan></choice>
+<lb n="25"/>ce qu'il pensoit de toutes ces <choice><abbr>pp.ons</abbr><expan>propositions</expan></choice>...</s></p>
+<p><s xml:id="o.j4.a1668.m10.s103"><lb n="26"/>Le Mercredy 24..</s>
+<s xml:id="o.j4.a1668.m10.s104">Il me dit que les affaires ne s'avançoient
+<lb n="27"/>point..</s>
+<s xml:id="o.j4.a1668.m10.s105">Que je disse aux <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> que si elles faisoient bien elles ne
+<lb n="28"/>quitteroient point leur maison.</s>
+<s xml:id="o.j4.a1668.m10.s106">Je luy dis que cela dependoit
+<lb n="29"/><choice><abbr>uniquem.t</abbr><expan>uniquement</expan></choice> de lui.</s>
+<s xml:id="o.j4.a1668.m10.s107">Il me repondit qu'elles n'avoient qu'à signer, qu'il
+<lb n="30"/>n'y avoit que deux partis à prendre ou signer ou s'en aller dans un
+<lb n="31"/>autre Diocese....</s>
+<s xml:id="o.j4.a1668.m10.s108">Je lui dis que... s'il consentoit à la translation,
+<lb n="32"/>qu'au moins il traittast bien les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> en les laissant aller.</s>
+<s xml:id="o.j4.a1668.m10.s109">Il me repondit
+<lb n="33"/>... qu'il falloit bien que les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> de Paris fussent satisfaites.</s>
+<s xml:id="o.j4.a1668.m10.s110">Je luy dis qu'il
+<lb n="34"/>seroit raisonable de leur donner des pensions honnestes...</s>
+<s xml:id="o.j4.a1668.m10.s111">Qu'en sepa<lb n="35" break="no"/>rant le bien de l'abbaye en tant de parts c'estoit mettre trois communau<lb n="36" break="no"/>tez en estat de souffrir bien de la necessité....</s>
+<lb n="37"/><fw type="catch" place="bottom">Le Jeudy <choice><abbr>25.me</abbr><expan>vingt-cinquième</expan></choice></fw>
+<pb n="55r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f119.item"/><fw type="folio" place="top-right">55.</fw><fw type="head" place="top-right">Octobre 25. 26. 28. 29. 30.</fw></p>
+<p><s xml:id="o.j4.a1668.m10.s112"><lb n="1"/>Le Jeudy <choice><abbr>25.me</abbr><expan>vingt-cinquième</expan></choice> Je fus encore voir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Paris qui me dit que les choses
+<lb n="2"/>n'avançoient pas, mais qu'il voyoit que tout tendoit à la translation.</s></p>
+<p><s xml:id="o.j4.a1668.m10.s113"><lb n="3"/>Le Vendredy 26. <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Meaux fut chez lui où il trouva <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> d'Usez
+<lb n="4"/>et <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Chartre...</s>
+<s xml:id="o.j4.a1668.m10.s114"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Paris lui dit <choice><abbr>seulem.t</abbr><expan>seulement</expan></choice> qu'il devoit voir le
+<lb n="5"/>Roy le lendemain.</s></p>
+<p><s xml:id="o.j4.a1668.m10.s115"><lb n="6"/>Le Dimanche <choice><abbr>28.me</abbr><expan>vingt-huitième</expan></choice>... <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <choice><abbr>L'Archev.</abbr><expan>l'Archevêque</expan></choice>... lui temoigna estre dans le
+<lb n="7"/>dessein formé de <choice><abbr>f.</abbr><expan>faire</expan></choice> trois maisons.</s>
+<s xml:id="o.j4.a1668.m10.s116"><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Meaux lui dit qu'il ne consen<lb n="8" break="no"/>tiroit jamais à aucun partage de biens avec la Communauté de la Sœur
+<lb n="9"/>Dorothée ni à aucunes autres choses à moins que ce ne fust le <choice><abbr>retablissem.t</abbr><expan>retablissement</expan></choice>
+<lb n="10"/>ou au moins l'échange de la maison du Lis avec celle de Paris, et que l'on don<lb n="11" break="no"/>nast une pension honeste à la <choice><abbr>S.r</abbr><expan>Sœur</expan></choice> Dorothée pour aller dans quelque
+<lb n="12"/>couvent avec les autres <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> qui ne voudroient pas demeurer avec leurs
+<lb n="13"/>Meres, à qui on donneroit aussi des pensions..</s>
+<s xml:id="o.j4.a1668.m10.s117">Qu'il se croyoit obligé
+<lb n="14"/>de lui parler encore une fois <choice><abbr>com̃e</abbr><expan>comme</expan></choice> son amy et son confrere... mais qu'a<lb n="15" break="no"/>pres lui avoir ouvert son cœur il demeureroit en repos.</s>
+<s xml:id="o.j4.a1668.m10.s118">Que sa pensée
+<lb n="16"/>estoit donc qu'il ne pouvoit <del rend="strikethrough"><gap reason="illisible"/></del> finir cette affaire comme il
+<lb n="17"/>devoit, qu'en retablissant les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> dans leur maison de Paris et remet<lb n="18" break="no"/>tant toutes choses comme il les avoit trouvées.....</s>
+<s xml:id="o.j4.a1668.m10.s119"><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Paris res<lb n="19" break="no"/>pondit.. qu'il ne pouvoit <del rend="strikethrough"><gap reason="illisible"/></del> du tout abandonner les Religi<lb n="20" break="no"/>euses qui lui avoient rendu toute sorte d'obeïssance.</s>
+<s xml:id="o.j4.a1668.m10.s120">A quoi <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Meaux
+<lb n="21"/>repondit que puisqu'il ne vouloit entrer dans aucunne des propositions
+<lb n="22"/>qu'on lui faisoit pour lui faciliter une voye pour faire sortir les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> de
+<lb n="23"/>l'estat où elles estoient qu'il ne devoit pas trouver mauvais qu'ils se
+<lb n="24"/>pourveussent partout où ils trouveroient bon estre, que jusques à
+<lb n="25"/>cette heure il n'avoit pas voulu agir <choice><abbr>ouvertem.t</abbr><expan>ouvertement</expan></choice> contre lui, et qu'il ne le
+<lb n="26"/>feroit pas encore, Mais qu'il appuyeroit en tout ce qu'il pourroit les
+<lb n="27"/>parens qui tascheroient à tirer leurs parentes de l'estat où elles sont.</s></p>
+<p><s xml:id="o.j4.a1668.m10.s121"><lb n="28"/>Le Jeudy.. <choice><abbr>29.me</abbr><expan>vingt-neuvième</expan></choice> à cinq heures du soir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> et <choice><abbr>M.e</abbr><expan>Madame</expan></choice> Angran arri<lb n="29" break="no"/>verent ici accompagnez de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Brienne et de <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> Cuvillier à
+<lb n="30"/>dessein d'emmener leur fille le lendemain.</s>
+<s xml:id="o.j4.a1668.m10.s122">Ils ne manquerent pas de
+<lb n="31"/>nous <choice><abbr>f.</abbr><expan>faire</expan></choice> un grand triomphe de la paix de l'Eglise qu'ils ne doutoient
+<lb n="32"/>plus qui ne deust estre bientost suivie de la nostre..</s>
+<s xml:id="o.j4.a1668.m10.s123">Ils nous temoignerent
+<lb n="33"/>leur joye de la liberté de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld qui avoit il y avoit peu de
+<lb n="34"/>jours veu le Roy qui l'avoit fort bien receu et estoit <choice><abbr>parfaitem.t</abbr><expan>parfaitement</expan></choice> satisfait
+<lb n="35"/>de lui aussi bien que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <choice><abbr>L'Archev.</abbr><expan>l'Archevêque</expan></choice> qui lui avoit donné sa benediction
+<lb n="36"/>paternelle et temoigné bien de l'amitié.</s></p>
+<p><s xml:id="o.j4.a1668.m10.s124"><lb n="37"/>Le Mardy 30. Madame Angran s'en retourna avec sa compagnie
+<pb n="55v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509428c/f120.item"/><fw type="head" place="top-right">Octobre 31.</fw><lb n="1"/>et <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> sa fille.</s></p>
+<p><s xml:id="o.j4.a1668.m10.s125"><lb n="2"/>Le Mercredy <choice><abbr>31.me</abbr><expan>trente et unième</expan></choice> l'on envoya une personne exprez pour nous
+<lb n="3"/>apprendre que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Sacy estoit sorty de la Bastille le jour mesme
+<lb n="4"/>et que c'estoit <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>L'Archev.</abbr><expan>l'Archevêque</expan></choice> qui avoit obtenu sa liberté l'ayant demandée
+<lb n="5"/>au Roy de fort bonne grace le jour d'auparavant.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j4.a1668.m10">
+<pb n="51r"/>
+<head><s xml:id="m.j4.a1668.m10.s001" corresp="#o.j4.a1668.m10.s001">Octobre.</s></head>
+<p><s xml:id="m.j4.a1668.m10.s002" corresp="#o.j4.a1668.m10.s002">[En marge : Relation de Monsieur Hilaire.] « Le mardi deux… [j'allai voir] Monsieur l'Archevêque…</s>
+<s xml:id="m.j4.a1668.m10.s003" corresp="#o.j4.a1668.m10.s003">Il me dit entre autres choses qu'une personne lui avait écrit de Saumur que Monsieur d'Angers avait tenu son synode dans cette ville, et qu'il y avait fait signer à tous les ecclésiastiques de son diocèse le Formulaire purement et simplement.</s>
+<s xml:id="m.j4.a1668.m10.s004" corresp="#o.j4.a1668.m10.s004">Il me montra même une copie, que l'on disait être véritable, qu'on lui avait envoyée de Saumur.</s>
+<s xml:id="m.j4.a1668.m10.s005" corresp="#o.j4.a1668.m10.s005">Je l'assurai fort que la personne qui lui avait envoyé cette copie était très mal informée.</s>
+<s xml:id="m.j4.a1668.m10.s006" corresp="#o.j4.a1668.m10.s006">Que je savais de science certaine que Monsieur d'Angers, non plus que Messieurs les trois autres évêques, n'avait signé ni fait signer le Formulaire purement et simplement, mais qu'ils avaient fait des procès-verbaux où ils expliquaient nettement le Formulaire et faisaient une bonne restriction pour le fait ; et que, selon ce que j'en avais entendu dire, ils n'avaient signé autre chose que ce qui était contenu dans leurs premiers mandements.</s>
+<s xml:id="m.j4.a1668.m10.s007" corresp="#o.j4.a1668.m10.s007">Monsieur de Paris me dit : « Si cela est, le pape ne sera pas content. »</s>
+<s xml:id="m.j4.a1668.m10.s008" corresp="#o.j4.a1668.m10.s008">Je lui dis qu'on m'avait dit que le pape était bien informé, par une lettre que ces quatre évêques avaient écrite à Sa Sainteté, de la manière dont ils avaient fait leurs procès-verbaux, et qu'ainsi il n'y avait nullement à douter que le pape ne fût content, puisque tout le monde disait qu'il était bien las de toutes ces disputes, qu'il voyait bien que cette affaire n'était pas bonne à pousser et pourrait avoir des suites fâcheuses, et qu'il la voulait finir.</s>
+<s xml:id="m.j4.a1668.m10.s009" corresp="#o.j4.a1668.m10.s009">Monsieur de Paris me dit qu'il était à craindre que l'on n'eût surpris le pape et le roi.</s>
+<s xml:id="m.j4.a1668.m10.s010" corresp="#o.j4.a1668.m10.s010">Que c'était le plus grand affront que l'Église pût recevoir que de faire ainsi la paix, et qu'avant qu'il fût six mois on verrait tous ces troubles recommencer tout de nouveau, et plus que jamais.</s>
+<s xml:id="m.j4.a1668.m10.s011" corresp="#o.j4.a1668.m10.s011">Je lui dis qu'il n'y avait point d'apparence que cela arrivât, que le pape et le roi étaient fort bien informés… qu'on ne les avait surpris en aucune façon, et qu'ils voulaient l'un et l'autre faire cesser tous ces troubles.</s>
+<pb n="51v"/><s xml:id="m.j4.a1668.m10.s012" corresp="#o.j4.a1668.m10.s012">Il me dit qu'il fallait donc attendre ce qui viendrait de Rome.</s>
+<s xml:id="m.j4.a1668.m10.s013" corresp="#o.j4.a1668.m10.s013">Je lui dis que je le suppliais, au nom de Dieu, de se servir de cette occasion pour sortir d'une affaire qui lui fait tant de peine… que Sa Grandeur m'avait fait l'honneur de me dire plusieurs fois qu'il n'avait entrepris cette affaire que parce que le Saint-Siège l'avait entreprise, et que du jour au lendemain, si le pape était content et ne demandait plus la signature, il serait aussitôt content.</s>
+<s xml:id="m.j4.a1668.m10.s014" corresp="#o.j4.a1668.m10.s014">Il me dit que c'était vrai… mais qu'il ne pouvait se déterminer à quoi que ce soit qu'il n'eût vu ce que dirait le pape.</s>
+<s xml:id="m.j4.a1668.m10.s015" corresp="#o.j4.a1668.m10.s015">Je pris ensuite la liberté de lui dire une chose dont j'avais ouï parler en bonne compagnie, et que je crus ne lui pouvoir celer sans manquer à ce que je lui dois, puisqu'elle le touche de près.</s>
+<s xml:id="m.j4.a1668.m10.s016" corresp="#o.j4.a1668.m10.s016">Je lui dis que le bruit courait dans Paris qu'il avait dessein de faire Madame sa sœur abbesse de Port-Royal ; qu'il l'avait fait venir pour cela de la ville de Poitiers et l'avait fait entrer sourdement dans la maison de Paris pendant huit jours ; que ce qui donnait lieu de croire cela était l'attache qu'il témoignait à vouloir que la plus grande partie des biens restât à la maison de Paris ; et que l'on le croyait d'autant plus que, sachant le peu de sujet qu'il avait d'être content de la conduite de la sœur Dorothée, on ne pouvait croire autre chose, sinon qu'il avait quelque dessein sur cette abbaye, qui était cause qu'il maintenait présentement cette fille, dans la vue de la pouvoir garder pour Madame sa sœur.</s>
+<s xml:id="m.j4.a1668.m10.s017" corresp="#o.j4.a1668.m10.s017">Il me dit que cela était entièrement faux, et que Madame sa sœur était une bonne religieuse âgée de soixante ans et plus, qui ne songeait plus qu'à mourir et n'avait nulle ambition.</s>
+<s xml:id="m.j4.a1668.m10.s018" corresp="#o.j4.a1668.m10.s018">Que de plus, le roi ayant donné le brevet de l'abbaye à la sœur Dorothée, cela ne se pouvait pas faire, quand même il en aurait le dessein.</s>
+<s xml:id="m.j4.a1668.m10.s019" corresp="#o.j4.a1668.m10.s019">Je lui dis que, s'il n'y avait que cette difficulté, elle ne serait pas grande.</s>
+<s xml:id="m.j4.a1668.m10.s020" corresp="#o.j4.a1668.m10.s020">Il me répondit qu'elle serait plus grande que je ne pensais.</s>
+<s xml:id="m.j4.a1668.m10.s021" corresp="#o.j4.a1668.m10.s021">Je lui répliquai que l'affection que j'avais pour Sa Grandeur ne m'avait pas permis de lui cacher ce que l'on disait de lui, qui lui pourrait être si préjudiciable dans la suite du temps, si cela était véritable.</s>
+<s xml:id="m.j4.a1668.m10.s022" corresp="#o.j4.a1668.m10.s022">Il me dit qu'il cesserait plutôt d'être archevêque de Paris que de consentir à cela.</s>
+<pb n="52r"/><s xml:id="m.j4.a1668.m10.s023" corresp="#o.j4.a1668.m10.s023">Je lui témoignai que j'avais bien de la joie que cela ne fût pas, parce qu'il n'y avait rien au monde qui lui fît plus grand tort dans l'esprit de ce qu'il y a d'honnêtes gens en France, surtout après ce qui s'était passé… »</s></p>
+<p><s xml:id="m.j4.a1668.m10.s024" corresp="#o.j4.a1668.m10.s024">Le lundi huit… le courrier qui était allé à Rome porter la lettre que les évêques écrivaient au pape… arriva le soir.</s>
+<s xml:id="m.j4.a1668.m10.s025" corresp="#o.j4.a1668.m10.s025">Et il alla d'abord chez Monseigneur l'Archevêque de Sens, qui en donna aussitôt avis à Monseigneur l'Évêque de Châlons, et ensuite ils allèrent ensemble mener le courrier à Monsieur de Lionne…</s>
+<s xml:id="m.j4.a1668.m10.s026" corresp="#o.j4.a1668.m10.s026">Je me trouvai à leur retour au logis où Monsieur de Sens descendit…</s>
+<s xml:id="m.j4.a1668.m10.s027" corresp="#o.j4.a1668.m10.s027">Il était minuit quand Monsieur de Sens arriva dans cette maison.</s>
+<s xml:id="m.j4.a1668.m10.s028" corresp="#o.j4.a1668.m10.s028">Il y apprit que le courrier avait apporté deux paquets, l'un pour le roi… et l'autre pour Monsieur le nonce.</s>
+<s xml:id="m.j4.a1668.m10.s029" corresp="#o.j4.a1668.m10.s029">Que dans le paquet du roi, adressé à Monsieur de Lionne, il y avait une lettre pour lui, dans laquelle on lui mandait la joie que l'on avait eue à Rome de l'arrivée du courrier…</s>
+<s xml:id="m.j4.a1668.m10.s030" corresp="#o.j4.a1668.m10.s030">Le courrier alla à cette même heure de minuit porter le paquet à Monsieur le nonce.</s></p>
+<p><s xml:id="m.j4.a1668.m10.s031" corresp="#o.j4.a1668.m10.s031">Le mardi neuf, à six heures du matin, Monsieur le nonce partit pour aller trouver Monsieur de Lionne à Berny, où Monsieur de Sens alla aussitôt pour voir Monsieur le nonce, à qui il n'avait point parlé depuis les nouvelles.</s>
+<s xml:id="m.j4.a1668.m10.s032" corresp="#o.j4.a1668.m10.s032">J'appris à son retour que le pape mandait audit nonce qu'il était présentement content et satisfait de la manière dont les choses s'étaient passées, et qu'on lui donnait beaucoup de louanges d'avoir terminé cette affaire.</s>
+<s xml:id="m.j4.a1668.m10.s033" corresp="#o.j4.a1668.m10.s033">Ce qui lui donnait d'autant plus de joie que, durant le voyage, le père Annat et quelques autres lui avaient donné d'étranges alarmes, lui disant qu'il avait tout gâté ; et le père Annat alla une fois jusqu'à lui dire qu'il avait ruiné, par la faiblesse d'un quart d'heure, l'ouvrage de vingt années.</s>
+<s xml:id="m.j4.a1668.m10.s034" corresp="#o.j4.a1668.m10.s034">J'appris aussi qu'il y avait un bref adressé au roi…</s>
+<s xml:id="m.j4.a1668.m10.s035" corresp="#o.j4.a1668.m10.s035">Sa Sainteté faisait de grands remerciements au roi dans ce bref d'avoir donné la paix à l'Église…</s>
+<s xml:id="m.j4.a1668.m10.s036" corresp="#o.j4.a1668.m10.s036">Il y avait néanmoins quelque chose qui embarrassait, et qui faisait qu'on n'osait se tenir tout à fait assuré de la paix ni la publier avant que le roi n'eût ouvert son paquet.</s></p>
+<p><pb n="52v"/><s xml:id="m.j4.a1668.m10.s037" corresp="#o.j4.a1668.m10.s037">Le jeudi onze, nos amis me mandèrent… que la paix était enfin heureusement conclue… que le pape témoignait être entièrement satisfait… qu'il aurait écrit aux quatre évêques pour répondre à leur lettre, n'eût été que l'on n'avait pas voulu retarder le courrier… qu'il ne restait plus que les religieuses à tirer d'affaire.</s>
+<s xml:id="m.j4.a1668.m10.s038" corresp="#o.j4.a1668.m10.s038">Qu'il ne fallait point perdre de temps pour voir en quelle disposition était Monsieur l'Archevêque à leur égard dans une telle conjoncture…</s>
+<s xml:id="m.j4.a1668.m10.s039" corresp="#o.j4.a1668.m10.s039">En arrivant à Paris, j'allai chez Monsieur de Meaux…</s>
+<s xml:id="m.j4.a1668.m10.s040" corresp="#o.j4.a1668.m10.s040">Il apprit en même temps que Monsieur de Paris était allé de [Romaine ?] à Bâville voir Monsieur le premier président, ce qui lui fit prendre la résolution d'aller lui-même les trouver là, étant bien aise de lui parler en présence de Monsieur le premier président.</s></p>
+<p><s xml:id="m.j4.a1668.m10.s041" corresp="#o.j4.a1668.m10.s041">Cependant, les nouvelles de la paix se répandant partout, Monsieur le nonce fut accablé de visites : tout ce qu'il y avait de bons évêques à Paris allèrent lui faire compliment ; les pères de l'Oratoire, les bénédictins, les bernardins, les jacobins, les augustins, les capucins allèrent aussi lui témoigner leur joie.</s>
+<s xml:id="m.j4.a1668.m10.s042" corresp="#o.j4.a1668.m10.s042">Messieurs les curés y voulaient aller en corps, mais Monsieur le nonce les fit prier de ne le pas faire, de peur de blesser Monsieur l'Archevêque.</s></p>
+<p><s xml:id="m.j4.a1668.m10.s043" corresp="#o.j4.a1668.m10.s043">Le vendredi douze, notre mère fit assembler les sœurs, à la suite du chapitre, pour leur apprendre les nouvelles de la paix.</s>
+<s xml:id="m.j4.a1668.m10.s044" corresp="#o.j4.a1668.m10.s044">Elle leur parla en cette manière ; je suis bien aise de rapporter ses propres termes, écrits par elle-même.</s>
+<s xml:id="m.j4.a1668.m10.s045" corresp="#o.j4.a1668.m10.s045">« J'ai dit à nos sœurs que nous les avions assemblées pour les avertir qu'on avait envoyé un exprès pour nous faire savoir que la paix de l'Église était faite, et qu'on allait travailler incessamment à la nôtre.</s>
+<s xml:id="m.j4.a1668.m10.s046" corresp="#o.j4.a1668.m10.s046">Qu'il fallait beaucoup prier Dieu et lui demander qu'il donnât sa lumière aux personnes qui conduisaient cette affaire, afin qu'elles ne fissent rien qui ne fût selon sa volonté.</s>
+<s xml:id="m.j4.a1668.m10.s047" corresp="#o.j4.a1668.m10.s047">Que nous avions eu la pensée de faire les prières des quarante heures, et que, n'ayant pas la liberté de faire exposer le saint Sacrement, nous exposerions les saintes reliques ; que l'on réglerait les prières qu'on ferait en général, et que chacune en particulier devait avoir soin d'attirer la miséricorde de Dieu par ses prières et par toutes les bonnes œuvres qu'il lui inspirerait, et par la fidélité à celles auxquelles nous étions déjà obligées.</s>
+<s xml:id="m.j4.a1668.m10.s048" corresp="#o.j4.a1668.m10.s048">Que, pour ce qui était des évêques, ils n'avaient point révoqué leurs mandements, mais avaient fait chacun un procès-verbal qui y était conforme, et dans lequel tout le monde savait qu'ils faisaient la distinction du fait et du droit, mais que le Formulaire s'y trouvait aussi.</s>
+<s xml:id="m.j4.a1668.m10.s049" corresp="#o.j4.a1668.m10.s049">Que je croyais qu'elles se souvenaient bien de ce qu'il contenait, et qu'il faisait jurer sur les saints Évangiles et prendre Dieu à témoin qu'on croyait ce qu'on disait.</s>
+<pb n="53r"/><s xml:id="m.j4.a1668.m10.s050" corresp="#o.j4.a1668.m10.s050">Qu'il y avait une très grande différence entre les évêques et nous, parce qu'outre qu'ils avaient des raisons que nous n'avions pas, et que la paix de l'Église ne dépendait pas de notre signature comme de la leur, ils avaient expliqué bien plus au long leurs sentiments dans les instructions qu'ils avaient insérées dans leurs mandements et procès-verbaux, ce que nous ne pouvions pas faire.</s>
+<s xml:id="m.j4.a1668.m10.s051" corresp="#o.j4.a1668.m10.s051">Qu'ainsi il était à souhaiter qu'on nous déchargeât de toute signature, n'y ayant pas d'apparence qu'on se contentât de ce que nous aurions pu faire ; et que ceux qui traitaient de notre part avec Monsieur de Paris travailleraient à lui persuader que, le pape étant content qu'on fît des distinctions, il devait être satisfait de celles que nous avions déjà faites.</s>
+<s xml:id="m.j4.a1668.m10.s052" corresp="#o.j4.a1668.m10.s052">J'exhortai les sœurs à prier beaucoup Dieu qu'il le disposât à nous accorder cette grâce… »</s></p>
+<p><s xml:id="m.j4.a1668.m10.s053" corresp="#o.j4.a1668.m10.s053">Je reviens aux relations de Monsieur Hilaire, écrites par lui-même…</s>
+<s xml:id="m.j4.a1668.m10.s054" corresp="#o.j4.a1668.m10.s054">« Le samedi 13, j'allai trouver Monsieur de Paris à Romaine.</s>
+<s xml:id="m.j4.a1668.m10.s055" corresp="#o.j4.a1668.m10.s055">Je lui dis qu'ayant appris que le courrier… avait apporté de si bonnes nouvelles, j'avais cru me devoir donner l'honneur de le voir, pour savoir s'il n'avait rien à me commander.</s>
+<s xml:id="m.j4.a1668.m10.s056" corresp="#o.j4.a1668.m10.s056">Il me dit qu'il n'avait rien à me dire, parce qu'il ne savait pas encore ce que portaient les nouvelles… et qu'il fallait voir si le pape leur ordonnait quelque chose.</s>
+<s xml:id="m.j4.a1668.m10.s057" corresp="#o.j4.a1668.m10.s057">Je lui dis… que le pape ne mandait rien de particulier à chaque évêque, mais seulement qu'il était satisfait des procès-verbaux des quatre évêques, sans s'expliquer davantage, et qu'il faisait de grands remerciements au roi et lui donnait de grandes louanges d'avoir donné la paix à l'Église.</s>
+<s xml:id="m.j4.a1668.m10.s058" corresp="#o.j4.a1668.m10.s058">Il me répondit : « Je ne sais quelle paix c'est là.</s>
+<s xml:id="m.j4.a1668.m10.s059" corresp="#o.j4.a1668.m10.s059">Elle est tout à fait au désavantage de l'Église.</s>
+<s xml:id="m.j4.a1668.m10.s060" corresp="#o.j4.a1668.m10.s060">Et jamais elle ne reçut un plus grand affront… »</s>
+<s xml:id="m.j4.a1668.m10.s061" corresp="#o.j4.a1668.m10.s061">Il me dit que cela n'apaisait pas les troubles, et qu'il était à craindre que cette prétendue paix ne donnât lieu à de nouveaux, qui seraient plus grands que les premiers…</s>
+<s xml:id="m.j4.a1668.m10.s062" corresp="#o.j4.a1668.m10.s062">Il me dit que l'on avait trompé le pape et le roi, et que, lorsqu'ils seraient informés de tout, et qu'on leur aurait fait connaître le démenti que recevait l'Église et l'humiliation où on la réduisait, il serait impossible que les puissances voulussent laisser l'Église dans cette humiliation…</s>
+<s xml:id="m.j4.a1668.m10.s063" corresp="#o.j4.a1668.m10.s063">Que cela venait des ministres de la cour de Rome, qui favorisaient le parti de Messieurs les jansénistes, et que nos ministres y avaient aussi bonne part.</s>
+<pb n="53v"/><s xml:id="m.j4.a1668.m10.s064" corresp="#o.j4.a1668.m10.s064">Qu'il y avait à Rome un certain cardinal Azzolino, qui ne se souciait pas beaucoup de l'intérêt de l'Église ni de toutes ces contestations, et que c'était un grand politique… qu'il y avait aussi un certain Ratabonne ; que c'étaient ces deux personnes qui avaient fait tourner la chose comme elle était, et qui avaient même empêché que l'on en parlât aux autres cardinaux.</s>
+<s xml:id="m.j4.a1668.m10.s065" corresp="#o.j4.a1668.m10.s065">Que le pape était un bonhomme qui ne se mêlait plus de rien, à cause qu'il était vieux et caduc, et qu'il était entouré de tous ses parents, qui faisaient en sorte que l'on ne lui parlât d'aucune affaire qui eût besoin d'application ou qui fût pénible… qu'ainsi c'étaient ces deux personnes qui avaient tourné la chose comme elle était, mais que cela n'en demeurerait pas là.</s>
+<s xml:id="m.j4.a1668.m10.s066" corresp="#o.j4.a1668.m10.s066">Je lui demandai s'il y avait grand avantage pour l'Église que ces contestations durassent encore, et s'il ne craignait point un schisme…</s>
+<s xml:id="m.j4.a1668.m10.s067" corresp="#o.j4.a1668.m10.s067">Que Sa Grandeur n'ignorait pas que dix-neuf ou vingt évêques avaient écrit ci-devant au pape et au roi qu'ils étaient dans les mêmes sentiments que ces quatre prélats.</s>
+<s xml:id="m.j4.a1668.m10.s068" corresp="#o.j4.a1668.m10.s068">Que leurs procès-verbaux étaient conformes à leurs mandements.</s>
+<s xml:id="m.j4.a1668.m10.s069" corresp="#o.j4.a1668.m10.s069">Qu'outre ces vingt prélats qui avaient écrit, l'on savait qu'il y en avait plus de quarante autres qui étaient tout prêts à se déclarer…</s>
+<s xml:id="m.j4.a1668.m10.s070" corresp="#o.j4.a1668.m10.s070">Monsieur de Paris me dit que, si leurs procès-verbaux étaient publiés comme leurs mandements, il n'y aurait rien à dire.</s>
+<s xml:id="m.j4.a1668.m10.s071" corresp="#o.j4.a1668.m10.s071">Je lui répondis que je savais que l'on avait eu beaucoup de peine à faire résoudre ces quatre prélats à changer leurs mandements en des procès-verbaux, et qu'ils n'avaient accordé cela qu'à la prière et à l'instance que leur en avaient faites quelques prélats éminents en science et en piété, et pour le bien de la paix.</s>
+<s xml:id="m.j4.a1668.m10.s072" corresp="#o.j4.a1668.m10.s072">Que je savais aussi qu'ils étaient tout prêts à les rendre publics, mais que l'on les en avait empêchés ; que Monsieur d'Alet avait eu beaucoup de peine à s'y rendre.</s>
+<s xml:id="m.j4.a1668.m10.s073" corresp="#o.j4.a1668.m10.s073">Il me dit que Monsieur d'Alet était un bon homme, mais qu'il avait fait bien du mal à l'Église par sa trop grande fermeté…</s>
+<s xml:id="m.j4.a1668.m10.s074" corresp="#o.j4.a1668.m10.s074">Il me dit qu'il ne voulait pas s'opposer à la paix, mais qu'étant enfant de l'Église, il avait de la douleur de lui voir souffrir un si grand affront… mais qu'enfin, si le pape et le roi, qui sont les deux puissances, imposaient silence, il faudrait bien baisser la lance.</s>
+<pb n="54r"/><s xml:id="m.j4.a1668.m10.s075" corresp="#o.j4.a1668.m10.s075">Je lui répliquai qu'il n'avait qu'à faire, à l'égard des personnes qui lui étaient inférieures, ce que le pape faisait à l'égard de ceux qui lui sont soumis, et que l'on dirait de Sa Grandeur ce que l'on disait de Sa Sainteté : qu'il aurait usé de condescendance envers ses enfants.</s>
+<s xml:id="m.j4.a1668.m10.s076" corresp="#o.j4.a1668.m10.s076">Il répondit qu'il fallait voir ce que les religieuses voudraient faire, et me demanda si je croyais qu'elles voudraient bien signer la constitution du pape sur son mandement, au cas qu'il la leur envoyât.</s>
+<s xml:id="m.j4.a1668.m10.s077" corresp="#o.j4.a1668.m10.s077">Je lui dis que ce n'était pas son mandement qu'elles avaient peine à signer, mais le Formulaire, qui était contenu dans les constitutions du pape, et principalement dans celle du dernier, où l'on jurait sur les Évangiles et où l'on prenait Dieu à témoin.</s>
+<s xml:id="m.j4.a1668.m10.s078" corresp="#o.j4.a1668.m10.s078">Que c'étaient ce jurement et ce serment qui étaient la male bête, et qui leur faisaient si peur.</s>
+<s xml:id="m.j4.a1668.m10.s079" corresp="#o.j4.a1668.m10.s079">Il me dit qu'il était permis de jurer d'une chose vraie et de l'assurer par serment.</s>
+<s xml:id="m.j4.a1668.m10.s080" corresp="#o.j4.a1668.m10.s080">Je répliquai… que je savais que la peine des religieuses venait de ce qu'on les obligeait à jurer d'une chose qu'elles ne savaient point, et dont elles doutaient même.</s>
+<s xml:id="m.j4.a1668.m10.s081" corresp="#o.j4.a1668.m10.s081">Il me dit qu'il faudrait pourtant bien qu'elles fissent quelque signature…</s>
+<s xml:id="m.j4.a1668.m10.s082" corresp="#o.j4.a1668.m10.s082">Il me dit de leur proposer de signer son mandement, et qu'il leur permettrait de faire tels procès-verbaux et telles interprétations et restrictions qu'elles voudraient…</s>
+<s xml:id="m.j4.a1668.m10.s083" corresp="#o.j4.a1668.m10.s083">Qu'il ne pourrait pas souffrir qu'elles missent aucune interprétation sur son mandement, mais qu'il leur permettrait de faire telles restrictions qu'elles voudraient par un acte séparé.</s>
+<s xml:id="m.j4.a1668.m10.s084" corresp="#o.j4.a1668.m10.s084">Je lui témoignai… qu'elles ne feraient jamais aucune signature qui fît entendre autre chose que ce qu'elles avaient dans le cœur…</s>
+<s xml:id="m.j4.a1668.m10.s085" corresp="#o.j4.a1668.m10.s085">Il me témoigna qu'il trouvait cette affaire bien embarrassante de tous côtés, mais qu'un des plus grands embarras était les religieuses de Port-Royal de Paris.</s>
+<s xml:id="m.j4.a1668.m10.s086" corresp="#o.j4.a1668.m10.s086">Je lui dis… qu'il n'avait qu'à consentir que l'on donnât une pension honnête à la sœur Dorothée et aux autres qui ne voudraient pas demeurer avec les mères.</s>
+<s xml:id="m.j4.a1668.m10.s087" corresp="#o.j4.a1668.m10.s087">Il me dit qu'il voyait bien que ce serait le mieux qui se pût faire, mais qu'il ne croyait pas que cette fille voulût y consentir, parce qu'elle avait une ambition épouvantable…</s>
+<s xml:id="m.j4.a1668.m10.s088" corresp="#o.j4.a1668.m10.s088">Que c'était une misérable, une orgueilleuse…</s>
+<s xml:id="m.j4.a1668.m10.s089" corresp="#o.j4.a1668.m10.s089">Que c'était une chose épouvantable combien il y avait là-dedans de présomption et d'orgueil.</s>
+<s xml:id="m.j4.a1668.m10.s090" corresp="#o.j4.a1668.m10.s090">Que les religieuses avaient plus d'ambition que les gens du monde, et que l'esprit d'orgueil et de vanité régnait étrangement dans les couvents.</s>
+<s xml:id="m.j4.a1668.m10.s091" corresp="#o.j4.a1668.m10.s091">Je voulus lui faire excepter celles-ci…</s>
+<s xml:id="m.j4.a1668.m10.s092" corresp="#o.j4.a1668.m10.s092">Mais il me répondit qu'elles étaient tout aussi orgueilleuses que les autres…</s>
+<pb n="54v"/><s xml:id="m.j4.a1668.m10.s093" corresp="#o.j4.a1668.m10.s093">Il me dit pour dernière réponse qu'il devait bientôt retourner à Paris pour voir Monsieur le nonce… et que, lorsqu'il aurait vu la disposition des choses, et appris de Monsieur le nonce ce qu'on lui mandait de Rome, il aviserait aux moyens de finir l'affaire au gré de tout le monde. »</s></p>
+<p><s xml:id="m.j4.a1668.m10.s094" corresp="#o.j4.a1668.m10.s094">Le lundi quinze, Madame la marquise de Crèvecœur arriva ici avec Mesdames ses sœurs religieuses, dans le dessein de voir ma sœur Charlotte de Saint-Bernard, qui est leur sœur.</s>
+<s xml:id="m.j4.a1668.m10.s095" corresp="#o.j4.a1668.m10.s095">Elles n'avaient point de permission de Monsieur l'Archevêque, et elles s'imaginaient néanmoins que l'on ne ferait pas difficulté de les faire aller au parloir, à cause que la paix était faite, à ce qu'elles disaient.</s>
+<s xml:id="m.j4.a1668.m10.s096" corresp="#o.j4.a1668.m10.s096">Mais nos gardes ne le leur voulurent pas permettre, quelque instance que leur en fît la religieuse, qui disait qu'elle ne la reverrait peut-être jamais, devant rentrer dans son couvent ce jour-là.</s></p>
+<head><s xml:id="m.j4.a1668.m10.s097" corresp="#o.j4.a1668.m10.s097">Relation de Monsieur Hilaire.</s></head>
+<p><s xml:id="m.j4.a1668.m10.s098" corresp="#o.j4.a1668.m10.s098">« Le dimanche 21… Monsieur de Meaux… me dit qu'il ne comprenait rien à la manière dont Monsieur de Paris agissait.</s>
+<s xml:id="m.j4.a1668.m10.s099" corresp="#o.j4.a1668.m10.s099">Qu'il avait présentement la pensée de faire trois maisons, c'est-à-dire de donner la maison des Champs à la sœur Dorothée, et d'échanger celle de Paris contre le Lys, afin que les religieuses du Lys vinssent à Port-Royal de Paris, et que celles qui sont présentement à Port-Royal des Champs allassent demeurer au Lys.</s></p>
+<p><s xml:id="m.j4.a1668.m10.s100" corresp="#o.j4.a1668.m10.s100">Le lendemain 22, j'allai trouver Monsieur de Paris…</s>
+<s xml:id="m.j4.a1668.m10.s101" corresp="#o.j4.a1668.m10.s101">Il me dit qu'il ne pouvait rien dire pour l'heure.</s>
+<s xml:id="m.j4.a1668.m10.s102" corresp="#o.j4.a1668.m10.s102">Qu'il avait donné au roi un mémoire de tous les biens de la maison, et qu'il avait dit à Sa Majesté ce qu'il pensait de toutes ces propositions…</s></p>
+<p><s xml:id="m.j4.a1668.m10.s103" corresp="#o.j4.a1668.m10.s103">Le mercredi 24…</s>
+<s xml:id="m.j4.a1668.m10.s104" corresp="#o.j4.a1668.m10.s104">Il me dit que les affaires ne s'avançaient point…</s>
+<s xml:id="m.j4.a1668.m10.s105" corresp="#o.j4.a1668.m10.s105">Que je disse aux religieuses que, si elles faisaient bien, elles ne quitteraient point leur maison.</s>
+<s xml:id="m.j4.a1668.m10.s106" corresp="#o.j4.a1668.m10.s106">Je lui dis que cela dépendait uniquement de lui.</s>
+<s xml:id="m.j4.a1668.m10.s107" corresp="#o.j4.a1668.m10.s107">Il me répondit qu'elles n'avaient qu'à signer, qu'il n'y avait que deux partis à prendre : ou signer, ou s'en aller dans un autre diocèse…</s>
+<s xml:id="m.j4.a1668.m10.s108" corresp="#o.j4.a1668.m10.s108">Je lui dis que… s'il consentait à la translation, au moins il traitât bien les religieuses en les laissant aller.</s>
+<s xml:id="m.j4.a1668.m10.s109" corresp="#o.j4.a1668.m10.s109">Il me répondit… qu'il fallait bien que les religieuses de Paris fussent satisfaites.</s>
+<s xml:id="m.j4.a1668.m10.s110" corresp="#o.j4.a1668.m10.s110">Je lui dis qu'il serait raisonnable de leur donner des pensions honnêtes…</s>
+<s xml:id="m.j4.a1668.m10.s111" corresp="#o.j4.a1668.m10.s111">Qu'en séparant les biens de l'abbaye en tant de parts, c'était mettre trois communautés en état de souffrir bien de la nécessité… »</s>
+<pb n="55r"/></p>
+<p><s xml:id="m.j4.a1668.m10.s112" corresp="#o.j4.a1668.m10.s112">Le jeudi vingt-cinq, j'allai encore voir Monsieur de Paris, qui me dit que les choses n'avançaient pas, mais qu'il voyait que tout tendait à la translation.</s></p>
+<p><s xml:id="m.j4.a1668.m10.s113" corresp="#o.j4.a1668.m10.s113">Le vendredi vingt-six, Monsieur de Meaux alla chez lui, où il trouva Monsieur d'Uzès et Monsieur de Chartres…</s>
+<s xml:id="m.j4.a1668.m10.s114" corresp="#o.j4.a1668.m10.s114">Monsieur de Paris lui dit seulement qu'il devait voir le roi le lendemain.</s></p>
+<p><s xml:id="m.j4.a1668.m10.s115" corresp="#o.j4.a1668.m10.s115">Le dimanche vingt-huit… Monsieur l'Archevêque… lui témoigna être dans le dessein formé de faire trois maisons.</s>
+<s xml:id="m.j4.a1668.m10.s116" corresp="#o.j4.a1668.m10.s116">Monsieur de Meaux lui dit qu'il ne consentirait jamais à aucun partage de biens avec la communauté de la sœur Dorothée, ni à aucune autre chose, à moins que ce ne fût le rétablissement, ou au moins l'échange de la maison du Lys avec celle de Paris, et que l'on donnât une pension honnête à la sœur Dorothée pour aller dans quelque couvent avec les autres religieuses qui ne voudraient pas demeurer avec leurs mères, à qui on donnerait aussi des pensions…</s>
+<s xml:id="m.j4.a1668.m10.s117" corresp="#o.j4.a1668.m10.s117">Qu'il se croyait obligé de lui parler encore une fois comme son ami et son confrère… mais qu'après lui avoir ouvert son cœur, il demeurerait en repos.</s>
+<s xml:id="m.j4.a1668.m10.s118" corresp="#o.j4.a1668.m10.s118">Que sa pensée était donc qu'il ne pouvait finir cette affaire comme il le devait qu'en rétablissant les religieuses dans leur maison de Paris et en remettant toutes choses comme il les avait trouvées…</s>
+<s xml:id="m.j4.a1668.m10.s119" corresp="#o.j4.a1668.m10.s119">Monsieur de Paris répondit… qu'il ne pouvait du tout abandonner les religieuses qui lui avaient rendu toute sorte d'obéissance.</s>
+<s xml:id="m.j4.a1668.m10.s120" corresp="#o.j4.a1668.m10.s120">À quoi Monsieur de Meaux répondit que, puisqu'il ne voulait entrer dans aucune des propositions qu'on lui faisait pour lui faciliter une voie de faire sortir les religieuses de l'état où elles étaient, il ne devait pas trouver mauvais qu'ils se pourvussent partout où ils le trouveraient bon ; que jusqu'à cette heure il n'avait pas voulu agir ouvertement contre lui, et qu'il ne le ferait pas encore, mais qu'il appuierait en tout ce qu'il pourrait les parents qui tâcheraient de tirer leurs parentes de l'état où elles sont.</s></p>
+<p><s xml:id="m.j4.a1668.m10.s121" corresp="#o.j4.a1668.m10.s121">Le jeudi [sic] vingt-neuf, à cinq heures du soir, Monsieur et Madame Angran arrivèrent ici, accompagnés de Monsieur de Brienne et de Mademoiselle Cuvillier, à dessein d'emmener leur fille le lendemain.</s>
+<s xml:id="m.j4.a1668.m10.s122" corresp="#o.j4.a1668.m10.s122">Ils ne manquèrent pas de nous faire un grand triomphe de la paix de l'Église, qu'ils ne doutaient plus qui ne dût être bientôt suivie de la nôtre…</s>
+<s xml:id="m.j4.a1668.m10.s123" corresp="#o.j4.a1668.m10.s123">Ils nous témoignèrent leur joie de la liberté de Monsieur Arnauld, qui avait vu, il y avait peu de jours, le roi, lequel l'avait fort bien reçu et était parfaitement satisfait de lui, aussi bien que Monsieur l'Archevêque, qui lui avait donné sa bénédiction paternelle et témoigné bien de l'amitié.</s></p>
+<p><pb n="55v"/><s xml:id="m.j4.a1668.m10.s124" corresp="#o.j4.a1668.m10.s124">Le mardi trente, Madame Angran s'en retourna avec sa compagnie et Mademoiselle sa fille.</s></p>
+<p><s xml:id="m.j4.a1668.m10.s125" corresp="#o.j4.a1668.m10.s125">Le mercredi trente et un, l'on envoya une personne exprès pour nous apprendre que Monsieur de Sacy était sorti de la Bastille le jour même, et que c'était Monsieur l'Archevêque qui avait obtenu sa liberté, l'ayant demandée au roi de fort bonne grâce le jour d'auparavant.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

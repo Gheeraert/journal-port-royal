@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1676.m02">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : février 1676 (fol. 203v–203v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1676.m02">
+<pb n="203v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f408.item"/>
+<fw type="head" place="top-right">1676. Fevrier</fw>
+<head><s xml:id="o.j5.a1676.m02.s001"><lb n="1"/>Fevrier</s></head>
+<p><s xml:id="o.j5.a1676.m02.s002"><lb n="2"/>Le Lundy 10.e On chanta Vespres et les 3. Nocturnes de<supplied reason="reliure">s</supplied> Morts sans les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Fournier Chappelain de la Chappelle mort a Paris le 22.e Janvier.</s></p>
+<p><s xml:id="o.j5.a1676.m02.s003"><lb n="3"/>Le Mardy 11.e Apres tierces on chanta Laudes la Mess<supplied reason="reliure">e</supplied> &amp; le <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi>.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1676.m02">
+<pb n="203v"/>
+<head><s xml:id="m.j5.a1676.m02.s001" corresp="#o.j5.a1676.m02.s001">Février.</s></head>
+<p><s xml:id="m.j5.a1676.m02.s002" corresp="#o.j5.a1676.m02.s002">Le lundi 10, on chanta les Vêpres et les trois nocturnes des morts, sans les répons, pour M. Fournier, chapelain de la Chapelle, mort à Paris le 22 janvier.</s></p>
+<p><s xml:id="m.j5.a1676.m02.s003" corresp="#o.j5.a1676.m02.s003">Le mardi 11, après Tierce, on chanta Laudes, la messe et le Libera.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

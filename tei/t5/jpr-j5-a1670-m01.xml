@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1670.m01">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : janvier 1670 (fol. 84r–85r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1670.m01">
+<pb n="84r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f169.item"/>
+<fw type="head" place="top-right">1670 Janvier</fw>
+<fw type="folio" place="top-right">84</fw>
+<head><s xml:id="o.j5.a1670.m01.s001"><lb n="1"/>Année 1670</s></head>
+<head><s xml:id="o.j5.a1670.m01.s002"><lb n="2"/>Janvier.</s></head>
+<p><s xml:id="o.j5.a1670.m01.s003"><lb n="3"/>Le Jeudy 2.d Monsieur de Boisbuisson donna les
+<lb n="4"/>Sacremens apres None a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Louyse de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Barthelemy
+<lb n="5"/>qui estoit tombée fort malade le jour de Noel.</s></p>
+<p><s xml:id="o.j5.a1670.m01.s004"><lb n="6"/>Le Jeudy 9.e Il les donna apres Complies a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Anne de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Paul
+<lb n="7"/>qui les avoit deja receus au Mois d'Octobre, a une grande maladie
+<lb n="8"/>qu'elle eut en ce temps la dont elle commencoit a revenir lors que
+<lb n="9"/>celle cy luy prit qui estoit une pluresie de quoy elle empira si
+<lb n="10"/>fort tout a coup ce neuvieme du Mois, qu'ayant encore mangé
+<lb n="11"/>le matin un potage parce qu'on ne la pensoit point dans cette
+<lb n="12"/>extremité, le soir elle parut si mal qu'on ne crut pas devoir se
+<lb n="13"/>hazarder d'attendre au lendemain a luy donner ses Sacremens
+<lb n="14"/>craignant qu'elle ne passast pas la nuit, et en effet elle ne fut
+<lb n="15"/>gueres plus loin.</s></p>
+<p><s xml:id="o.j5.a1670.m01.s005"><lb n="16"/>Le Vendredy 10.e A Neuf heures du matin elle entra a l'agonie</s>
+<s xml:id="o.j5.a1670.m01.s006"><lb n="17"/>On appella les Soeurs pour faire les prieres, apres lesquelles elles
+<lb n="18"/>se retirerent pour aller dire Tierces dont il estoit l'heure croyant
+<lb n="19"/>en avoir le temps,</s>
+<s xml:id="o.j5.a1670.m01.s007">Mais incontinent apres la malade abbaissa
+<lb n="20"/>si fort que l'on fut obligé de revenir aussi tost qu'elles furent
+<lb n="21"/>achevées, et ce fut tout ce que les <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> purent faire que d'estre
+<lb n="22"/>assez a temps pour l'assister dans ce dernier besoin, Car elle
+<lb n="23"/>expira dans le moment qu'elles furent arrivées avec une si
+<lb n="24"/>grande tranquilité qu'on ne put quasy s'en appercevoir.</s></p>
+<p><s xml:id="o.j5.a1670.m01.s008"><lb n="25"/>La quantité de malades qu'il y avoit alors reduisit a une
+<lb n="26"/>telle extremité que n'y ayant pas un seul lit de vuide a
+<lb n="27"/>l'Infirmerie on fut contraint une heure apres qu'elle fut morte
+<pb n="84v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f170.item"/><fw type="head" place="top-right">1670. Janvier</fw><lb n="1"/>de la mettre sur un petit lit de repos pour coucher dans le sien
+<lb n="2"/><note place="margin">Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Genevieve de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Thecla</note> Soeur qui avoit esté fort mal toute la nuit d'un grand mal de cost<supplied reason="reliure">é</supplied>
+<lb n="3"/>avec crachement de sang et a qui on n'avoit pû trouver de lit
+<lb n="4"/>que l'on ne fit neantmoins qu'apres en avoir changé la garnit<supplied reason="reliure">ure</supplied>
+<lb n="5"/>&amp; les rideaux</s></p>
+<p><s xml:id="o.j5.a1670.m01.s009"><lb n="6"/>Le soir apres Vespres l'on dit Vespres des Morts, puis <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisb<supplied reason="reliure">uisson</supplied>
+<lb n="7"/>fit le Convoy qui fut suivi des 3. Noct. sans chanter.</s></p>
+<p><s xml:id="o.j5.a1670.m01.s010"><lb n="8"/><note place="margin">Service de Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Anne de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Paul</note></s></p>
+<p><s xml:id="o.j5.a1670.m01.s011"><lb n="9"/>Le Samedy 11.e Apres tierces on chanta Laudes &amp; la Messe de
+<lb n="10"/><foreign xml:lang="la" rend="underline">Requiem</foreign>, Ensuitte de quoy on enterra la defunte dans les bas cost<supplied reason="reliure">ez</supplied>
+<lb n="11"/>parce que l'on croyoit ne pouvoir ouvrir la terre a cause de la
+<lb n="12"/>gelée.</s>
+<s xml:id="o.j5.a1670.m01.s012">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson qui officia</s></p>
+<p><s xml:id="o.j5.a1670.m01.s013"><lb n="13"/>Et le mesme jour apres None il donna les Sacremens a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Mad<supplied reason="reliure">eleine</supplied>
+<lb n="14"/>Oportune Postulante Converse dans la mesme Chambre ou estoi<supplied reason="reliure">t</supplied>
+<lb n="15"/>morte Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Anne de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Paul la veille</s></p>
+<p><s xml:id="o.j5.a1670.m01.s014"><lb n="16"/>Le Dimanche 12.e Nostre Mere proposa aux Soeurs du Chapitre <supplied reason="reliure">le</supplied>
+<lb n="17"/>dessein qu'elle avoit de donner l'habit de Novice Converse a cette <supplied reason="reliure">Soeur</supplied></s>
+<s xml:id="o.j5.a1670.m01.s015"><lb n="18"/>Ce qu'elle fit le mesme jour apres None avec une partie des Ceremonie<supplied reason="reliure">s</supplied>
+<lb n="19"/>ordinaires et mesme l'<hi rend="underline"><foreign xml:lang="la" rend="underline">Ora pro me</foreign></hi> que chaque Soeur fut recevoir en
+<lb n="20"/>l'embrassant dans son lit.</s></p>
+<p><s xml:id="o.j5.a1670.m01.s016"><lb n="21"/>Le Jeudy 16.e A Neuf heures du Matin l'on appella la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> pour <supplied reason="reliure">faire</supplied>
+<lb n="22"/>les prieres aupres de Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Louyse de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Barthelemy qui se mour<supplied reason="reliure">oit</supplied>
+<lb n="23"/>dans la mesme Chambre.</s>
+<s xml:id="o.j5.a1670.m01.s017">Apres qu'elles furent achevées on se retir<supplied reason="reliure">a</supplied>
+<lb n="24"/>pour aller dire Tierces &amp; entendre la Messe, Ensuitte de laquelle l<supplied reason="reliure">es</supplied>
+<lb n="25"/><choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> retournerent a l'Infirmerie ou elles demeurerent toujours a
+<lb n="26"/>prier pour elle, excepté le temps de Sexte et du Reffectoir, jusq<supplied reason="reliure">u'</supplied>
+<lb n="27"/>vers les deux heures qu'elle mourut.</s>
+<s xml:id="o.j5.a1670.m01.s018"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson
+<lb n="28"/>y demeura aussy presque tout ce temps la.</s></p>
+<p><s xml:id="o.j5.a1670.m01.s019"><lb n="29"/>Apres Vespres on dit Vespres des Morts et 2. Nocturnes sa<supplied reason="reliure">ns</supplied>
+<lb n="30"/>chanter.</s>
+<s xml:id="o.j5.a1670.m01.s020">Et le soir a l'heure de la lecture de Complies <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<pb n="85r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f171.item"/><fw type="head" place="top-right">1670. Janvier</fw><fw type="folio" place="top-right">85</fw><lb n="1"/>de Boisbuisson fit le Convoy Apres lequel on dit le 3.e Noct.
+<lb n="2"/>sans chanter.</s></p>
+<p><s xml:id="o.j5.a1670.m01.s021"><lb n="3"/><note place="margin"><supplied reason="reliure">Serv</supplied>ice de Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Louyse <supplied reason="reliure">de St</supplied> Barthelemy</note></s></p>
+<p><s xml:id="o.j5.a1670.m01.s022"><lb n="4"/>Le Vendredy 17. Apres tierces On chanta Laudes &amp; la
+<lb n="5"/>Messe puis <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson fit l'enterrement qui fut
+<lb n="6"/>encore dans les bas costez a cause de la gelée.</s></p>
+<p><s xml:id="o.j5.a1670.m01.s023"><lb n="7"/>Le Samedy 18.e Apres la Messe de Tierces les Soeurs s'assem<lb n="8" break="no"/>blerent a l'Infirmerie pour dire les recommandations de l'ame
+<lb n="9"/>aupres de Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Oportune qui estoit a l'agonie, Et qui mourut
+<lb n="10"/>sur les onze heures, la Communauté encore presente &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<lb n="11"/>de Boisbuisson aussy.</s></p>
+<p><s xml:id="o.j5.a1670.m01.s024"><lb n="12"/>Apres Vespres l'on dit pour elle <choice><abbr>Vesp.</abbr><expan>Vespres</expan></choice> des Morts &amp; 2 Nocturnes
+<lb n="13"/>sans chanter.</s>
+<s xml:id="o.j5.a1670.m01.s025">Et a l'heure de la lecture de Complies <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de
+<lb n="14"/>Boisbuisson fit le Convoy Ensuitte duquel on dit le 3. Nocturne.</s></p>
+<p><s xml:id="o.j5.a1670.m01.s026"><lb n="15"/><note place="margin"><supplied reason="reliure">Serv</supplied>ice de Ma Soeur <supplied reason="reliure">Ma</supplied>deleine Oportune</note></s></p>
+<p><s xml:id="o.j5.a1670.m01.s027"><lb n="16"/>Le Dimanche 19.e Apres Prime et <foreign xml:lang="la" rend="underline">Pretiosa</foreign> on psalmodia
+<lb n="17"/>Laudes des Morts &amp; puis on chanta la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign>
+<lb n="18"/>&amp; l'enterrement en suitte.</s>
+<s xml:id="o.j5.a1670.m01.s028">Ce fut encore <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Bois<lb n="19" break="no"/>buisson <del rend="strikethrough">qui</del> <add place="above">lequel</add> fit tous les encensemens &amp; les Ceremonies qui
+<lb n="20"/>s'observent aux Religieuses Professes,</s>
+<s xml:id="o.j5.a1670.m01.s029">Elle fut mise dans les
+<lb n="21"/>bas costez comme les autres.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1670.m01">
+<pb n="84r"/>
+<head><s xml:id="m.j5.a1670.m01.s001" corresp="#o.j5.a1670.m01.s001">Année 1670.</s></head>
+<head><s xml:id="m.j5.a1670.m01.s002" corresp="#o.j5.a1670.m01.s002">Janvier.</s></head>
+<p><s xml:id="m.j5.a1670.m01.s003" corresp="#o.j5.a1670.m01.s003">Le jeudi 2, M. de Boisbuisson donna les sacrements après None à ma sœur Louise de Saint-Barthélemy, qui était tombée fort malade le jour de Noël.</s></p>
+<p><s xml:id="m.j5.a1670.m01.s004" corresp="#o.j5.a1670.m01.s004">Le jeudi 9, il les donna après Complies à ma sœur Anne de Saint-Paul, qui les avait déjà reçus au mois d'octobre lors d'une grave maladie qu'elle eut en ce temps-là, dont elle commençait à se remettre lorsque celle-ci la prit ; c'était une pleurésie, dont son état empira si fort tout à coup ce neuvième jour du mois que, bien qu'elle eût encore mangé un potage le matin, parce qu'on ne la croyait point dans cette extrémité, le soir elle parut si mal qu'on ne crut pas devoir se hasarder à attendre le lendemain pour lui donner ses sacrements, craignant qu'elle ne passât pas la nuit ; et en effet elle n'alla guère plus loin.</s></p>
+<p><s xml:id="m.j5.a1670.m01.s005" corresp="#o.j5.a1670.m01.s005">Le vendredi 10, à neuf heures du matin, elle entra en agonie.</s>
+<s xml:id="m.j5.a1670.m01.s006" corresp="#o.j5.a1670.m01.s006">On appela les sœurs pour faire les prières, après lesquelles elles se retirèrent pour aller dire Tierce, dont c'était l'heure, croyant en avoir le temps.</s>
+<s xml:id="m.j5.a1670.m01.s007" corresp="#o.j5.a1670.m01.s007">Mais aussitôt après, la malade baissa si fort qu'on fut obligé de revenir dès que Tierce fut achevée, et tout ce que les sœurs purent faire fut d'arriver assez à temps pour l'assister dans ce dernier besoin, car elle expira au moment où elles arrivèrent, avec une si grande tranquillité qu'on put à peine s'en apercevoir.</s></p>
+<p><pb n="84v"/><s xml:id="m.j5.a1670.m01.s008" corresp="#o.j5.a1670.m01.s008">Le grand nombre de malades qu'il y avait alors réduisit à une telle extrémité que, faute d'un seul lit vide à l'infirmerie, on fut contraint, une heure après sa mort, de la mettre sur un petit lit de repos pour coucher dans le sien [Note marginale : Ma sœur Geneviève de Sainte-Thècle] une sœur qui avait été fort mal toute la nuit d'un grand mal de côté avec crachement de sang, et à qui l'on n'avait pu trouver de lit ; on ne le fit néanmoins qu'après en avoir changé la garniture et les rideaux.</s></p>
+<p><s xml:id="m.j5.a1670.m01.s009" corresp="#o.j5.a1670.m01.s009">Le soir, après Vêpres, on dit les Vêpres des morts, puis M. de Boisbuisson fit le convoi, qui fut suivi des trois nocturnes sans chant.</s></p>
+<p><s xml:id="m.j5.a1670.m01.s010" corresp="#o.j5.a1670.m01.s010">[Note marginale :] Service de ma sœur Anne de Saint-Paul.</s></p>
+<p><s xml:id="m.j5.a1670.m01.s011" corresp="#o.j5.a1670.m01.s011">Le samedi 11, après Tierce, on chanta Laudes et la messe de Requiem, à la suite de quoi on enterra la défunte dans les bas-côtés, parce qu'on croyait ne pouvoir ouvrir la terre à cause de la gelée.</s>
+<s xml:id="m.j5.a1670.m01.s012" corresp="#o.j5.a1670.m01.s012">Ce fut M. de Boisbuisson qui officia.</s></p>
+<p><s xml:id="m.j5.a1670.m01.s013" corresp="#o.j5.a1670.m01.s013">Et le même jour, après None, il donna les sacrements à ma sœur Madeleine-Opportune, postulante converse, dans la chambre même où ma sœur Anne de Saint-Paul était morte la veille.</s></p>
+<p><s xml:id="m.j5.a1670.m01.s014" corresp="#o.j5.a1670.m01.s014">Le dimanche 12, notre Mère proposa aux sœurs du chapitre le dessein qu'elle avait de donner l'habit de novice converse à cette sœur.</s>
+<s xml:id="m.j5.a1670.m01.s015" corresp="#o.j5.a1670.m01.s015">Ce qu'elle fit le même jour après None, avec une partie des cérémonies ordinaires, et même l'Ora pro me, que chaque sœur alla recevoir en l'embrassant dans son lit.</s></p>
+<p><s xml:id="m.j5.a1670.m01.s016" corresp="#o.j5.a1670.m01.s016">Le jeudi 16, à neuf heures du matin, on appela la communauté pour faire les prières auprès de ma sœur Louise de Saint-Barthélemy, qui se mourait dans la même chambre.</s>
+<s xml:id="m.j5.a1670.m01.s017" corresp="#o.j5.a1670.m01.s017">Après qu'elles furent achevées, on se retira pour aller dire Tierce et entendre la messe, après laquelle les sœurs retournèrent à l'infirmerie, où elles demeurèrent toujours à prier pour elle, excepté le temps de Sexte et du réfectoire, jusque vers les deux heures, quand elle mourut.</s>
+<s xml:id="m.j5.a1670.m01.s018" corresp="#o.j5.a1670.m01.s018">M. de Boisbuisson y demeura aussi presque tout ce temps-là.</s></p>
+<p><s xml:id="m.j5.a1670.m01.s019" corresp="#o.j5.a1670.m01.s019">Après Vêpres, on dit les Vêpres des morts et deux nocturnes sans chant.</s>
+<pb n="85r"/><s xml:id="m.j5.a1670.m01.s020" corresp="#o.j5.a1670.m01.s020">Et le soir, à l'heure de la lecture de Complies, M. de Boisbuisson fit le convoi, après lequel on dit le troisième nocturne sans chant.</s></p>
+<p><s xml:id="m.j5.a1670.m01.s021" corresp="#o.j5.a1670.m01.s021">[Note marginale :] Service de ma sœur Louise de Saint-Barthélemy.</s></p>
+<p><s xml:id="m.j5.a1670.m01.s022" corresp="#o.j5.a1670.m01.s022">Le vendredi 17, après Tierce, on chanta Laudes et la messe, puis M. de Boisbuisson fit l'enterrement, qui eut lieu encore dans les bas-côtés à cause de la gelée.</s></p>
+<p><s xml:id="m.j5.a1670.m01.s023" corresp="#o.j5.a1670.m01.s023">Le samedi 18, après la messe de Tierce, les sœurs s'assemblèrent à l'infirmerie pour dire les recommandations de l'âme auprès de ma sœur Opportune, qui était à l'agonie et qui mourut vers onze heures, la communauté étant encore présente, et M. de Boisbuisson aussi.</s></p>
+<p><s xml:id="m.j5.a1670.m01.s024" corresp="#o.j5.a1670.m01.s024">Après Vêpres, on dit pour elle les Vêpres des morts et deux nocturnes sans chant.</s>
+<s xml:id="m.j5.a1670.m01.s025" corresp="#o.j5.a1670.m01.s025">Et à l'heure de la lecture de Complies, M. de Boisbuisson fit le convoi, à la suite duquel on dit le troisième nocturne.</s></p>
+<p><s xml:id="m.j5.a1670.m01.s026" corresp="#o.j5.a1670.m01.s026">[Note marginale :] Service de ma sœur Madeleine-Opportune.</s></p>
+<p><s xml:id="m.j5.a1670.m01.s027" corresp="#o.j5.a1670.m01.s027">Le dimanche 19, après Prime et le Pretiosa, on psalmodia les Laudes des morts, puis on chanta la messe de Requiem, et l'enterrement suivit.</s>
+<s xml:id="m.j5.a1670.m01.s028" corresp="#o.j5.a1670.m01.s028">Ce fut encore M. de Boisbuisson qui fit tous les encensements et les cérémonies qui s'observent pour les religieuses professes.</s>
+<s xml:id="m.j5.a1670.m01.s029" corresp="#o.j5.a1670.m01.s029">Elle fut mise dans les bas-côtés comme les autres.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

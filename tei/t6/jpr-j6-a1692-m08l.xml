@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1692.m08l">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : août 1692 : lettre de l'abbesse à l'archevêque de Paris en faveur de Madame de Bellisy (19 août 1692) (fol. 327r–327v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1692.m08l">
+<pb n="327r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f701.item"/>
+<fw type="folio" place="top-right">327</fw>
+<head><s xml:id="o.j6.a1692.m08l.s001"><lb n="1"/>Gloire a Jesus au Saint Sacrement</s></head>
+<head><s xml:id="o.j6.a1692.m08l.s002"><lb n="2"/>Monseigneur</s></head>
+<p type="piece"><s xml:id="o.j6.a1692.m08l.s003"><lb n="3"/>Madame de Bellisy nous ayant fait scauoir qu'elle auoit fait demander a Vôtre Grandeur vne permission pour entrer quelque fois dans ce Monastere, afin d'y passer quelques jours dans la priere et dans la retraite, et que vous vouliez bien, Monseigneur, luy accorder cette grace pourueu qu'elle eust vne lettre de nôtre part pour presenter
+<pb n="327v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f702.item"/><lb n="1"/>a Vôtre Grandeur, j'ay pris la liberté de vous écrire celle cy pour vous assurer que Madame de Bellisy est vne personne de pieté et dont nous ne receuons que de l'edification lors qu'elle nous vient voir.</s>
+<s xml:id="o.j6.a1692.m08l.s004">C'est vne des anciennes amies de nôtre Communauté, Et comme elle est presentement fort incommodée de l'oüie et qu'elle a beaucoup de peine a entendre parler au trauers des Grilles elle ne peut receuoir beaucoup de satisfaction ni de consolation des visites qu'elle nous peut rendre.</s>
+<s xml:id="o.j6.a1692.m08l.s005">Si Vôtre Grandeur trouue bon de luy accorder la permission qu'elle vous demande <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> et dont nous scauons <choice><abbr>q.lle</abbr><expan>qu'elle</expan></choice> vous a fait solliciter aussi par <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de la Grange et par plusieurs personnes nous obeirons a vos ordres auec plaisir, et nous luy ouurirons nos portes.</s>
+<s xml:id="o.j6.a1692.m08l.s006">Ce sera <choice><abbr>touj.rs</abbr><expan>toujours</expan></choice> vn singulier <choice><abbr>p.r</abbr><expan>pour</expan></choice> moy de faire mon deuoir en receuant auec soumission ceux <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> <choice><abbr>v.</abbr><expan>vous</expan></choice> plaira de me donner, et je seray toute ma vie auec vn profond respect</s></p>
+<head><s xml:id="o.j6.a1692.m08l.s007"><lb n="2"/>De <choice><abbr>V. G.</abbr><expan>Vostre Grandeur</expan></choice> <choice><abbr>Mgne</abbr><expan>Monseigneur</expan></choice></s></head>
+<head><s xml:id="o.j6.a1692.m08l.s008"><lb n="3"/>Ce 19. Aoust 1692</s></head>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1692.m08l">
+<pb n="327r"/>
+<head><s xml:id="m.j6.a1692.m08l.s001" corresp="#o.j6.a1692.m08l.s001">Gloire à Jésus au Saint-Sacrement.</s></head>
+<head><s xml:id="m.j6.a1692.m08l.s002" corresp="#o.j6.a1692.m08l.s002">Monseigneur,</s></head>
+<p type="piece"><pb n="327v"/><s xml:id="m.j6.a1692.m08l.s003" corresp="#o.j6.a1692.m08l.s003">Madame de Bellisy nous ayant fait savoir qu'elle avait fait demander à Votre Grandeur une permission pour entrer quelquefois dans ce monastère, afin d'y passer quelques jours dans la prière et dans la retraite, et que vous vouliez bien, Monseigneur, lui accorder cette grâce, pourvu qu'elle eût une lettre de notre part à présenter à Votre Grandeur, j'ai pris la liberté de vous écrire celle-ci pour vous assurer que Madame de Bellisy est une personne de piété, et dont nous ne recevons que de l'édification lorsqu'elle nous vient voir.</s>
+<s xml:id="m.j6.a1692.m08l.s004" corresp="#o.j6.a1692.m08l.s004">C'est une des anciennes amies de notre communauté ; et, comme elle est présentement fort incommodée de l'ouïe et qu'elle a beaucoup de peine à entendre parler au travers des grilles, elle ne peut recevoir beaucoup de satisfaction ni de consolation des visites qu'elle nous peut rendre.</s>
+<s xml:id="m.j6.a1692.m08l.s005" corresp="#o.j6.a1692.m08l.s005">Si Votre Grandeur trouve bon de lui accorder la permission qu'elle vous demande, Monseigneur, et qu'elle vous a fait solliciter, nous le savons, par M. de La Grange et par plusieurs personnes, nous obéirons à vos ordres avec plaisir et nous lui ouvrirons nos portes.</s>
+<s xml:id="m.j6.a1692.m08l.s006" corresp="#o.j6.a1692.m08l.s006">Ce sera toujours un singulier [plaisir] pour moi de faire mon devoir en recevant avec soumission ceux qu'il vous plaira de me donner, et je serai toute ma vie avec un profond respect,</s></p>
+<head><s xml:id="m.j6.a1692.m08l.s007" corresp="#o.j6.a1692.m08l.s007">de Votre Grandeur, Monseigneur,</s></head>
+<head><s xml:id="m.j6.a1692.m08l.s008" corresp="#o.j6.a1692.m08l.s008">ce 19 août 1692.</s></head>
+      </div>
+    </body>
+  </text>
+</TEI>

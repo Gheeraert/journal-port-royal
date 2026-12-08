@@ -1,0 +1,1136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j3.a1664.m11">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. III : novembre 1664 (fol. 34r–49r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17776</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b525094090</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j3.a1664.m11">
+<head><s xml:id="o.j3.a1664.m11.s001"><lb n="1"/>11. Acte Du 18 <choice><abbr>Nov.</abbr><expan>Novembre</expan></choice> 1664.</s></head>
+<p><s xml:id="o.j3.a1664.m11.s002"><lb n="2"/>Aujourd'hui <add place="above">+</add> Mardi dixhuit
+<lb n="3"/>Novembre 1664.</s>
+<s xml:id="o.j3.a1664.m11.s003">Nous Prieure et Religieuses
+<lb n="4"/>de <choice><abbr>P. R.</abbr><expan>Port-Royal</expan></choice> du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement etant au <choice><abbr>P. R.</abbr><expan>Port-Royal</expan></choice>
+<lb n="5"/>des Champs soussignées assemblées Capitu<lb n="6" break="no"/>lairement en nôtre Chapitre <choice><abbr>dud.</abbr><expan>dudit</expan></choice> Monastere
+<lb n="7"/>avons conferé et deliberé entre nous de ce
+<lb n="8"/>que nous avons à faire sur l'Ordonnance
+<lb n="9"/>ou Sentence contre nous rendue le jour
+<lb n="10"/>d'hier par <choice><abbr>Mg<hi rend="sup">r.</hi></abbr><expan>Monseigneur</expan></choice> Hardouin de Perefixe de Beau<lb n="11" break="no"/>mont Archevêque de Paris qui nous a été lue et
+<lb n="12"/>laissée ce jourd'hui matin par <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Guillaume de
+<lb n="13"/>la Brunetiere Prêtre l'un des Vicaires Generaux
+<lb n="14"/>de mondit Seigneur, et après nous être prosternées
+<lb n="15"/>devant Dieu et imploré son secours, nous <choice><abbr>nõ</abbr><expan>nous</expan></choice>
+<lb n="16"/>sommes trouvées obligées en conscience de nous
+<lb n="17"/>porter pour appellantes de ladite sentence ou
+<lb n="18"/>ordonnance tant comme d'abus qu'autrement,
+<lb n="19"/>comme nous apelons par ces presentes en <choice><abbr>adherãt</abbr><expan>adherant</expan></choice>
+<fw type="catch" place="bottom">à</fw><pb n="34r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f73.item"/><fw type="folio" place="top-right">34.</fw><lb n="1"/>à nôtre apel verbal que nous avons fait lors du delais<lb n="2" break="no"/>sement de la copie de ladite Ordonnance ou Sentence
+<lb n="3"/>dudit Seigneur Archevêque pour les causes et raisons
+<lb n="4"/>à deduire en tems et lieu et pour relever nôtre apel
+<lb n="5"/>au Parlement et par tout ailleurs où il apartiendra
+<lb n="6"/>et devant tels tribunaux Ecclesiastiques ou seculiers
+<lb n="7"/>desquels nous esperons justice, faire intimer
+<lb n="8"/>sur icelui qui il appartiendra et poursuivre l'affaire
+<lb n="9"/>jusqu'à Arrêt definitif, plaider, opposer, apeler,
+<lb n="10"/>elire domicile, substituer un ou plusieurs
+<lb n="11"/>procureurs.  Nous avons fait et constitué nôtre
+<lb n="12"/>procureur general et special <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> N. auquel <choice><abbr>nõ</abbr><expan>nous</expan></choice>
+<lb n="13"/>donnons pouvoir de ce faire et de faire en outre
+<lb n="14"/>tout ce qu'audit cas apartiendra, et avons confirmé
+<lb n="15"/>et confirmons entant que besoin seroit l'apel conte<lb n="16" break="no"/>nu en l'acte Capitulaire du 9.e Septembre 1664.
+<lb n="17"/>et les autres actes faits par nous en consequence
+<lb n="18"/>pour nous joindre et approuver de nôtre part
+<lb n="19"/>tout ce qui a été fait par nos Sœurs les <choice><abbr>Relig<hi rend="sup">es</hi></abbr><expan>Religieuses</expan></choice>
+<lb n="20"/>de <choice><abbr>P. R.</abbr><expan>Port-Royal</expan></choice> de <choice><abbr>P.</abbr><expan>Paris</expan></choice> depuis la procedure abusive
+<lb n="21"/>et insoutenable faite contre Nôtre <choice><abbr>M.</abbr><expan>Mere</expan></choice> Abbesse
+<lb n="22"/>et nos Sœurs les Religieuses, et la dureté exercée
+<lb n="23"/>contre elles depuis leur enlevement.</s>
+<s xml:id="o.j3.a1664.m11.s004">Fait et deli<lb n="24" break="no"/>beré en nôtredit Monastere de <choice><abbr>P. R.</abbr><expan>Port-Royal</expan></choice> des <choice><abbr>Ch.</abbr><expan>Champs</expan></choice>
+<lb n="25"/>relu et signé de nos seings dans nôtredit
+<lb n="26"/>Chapitre où nous etions assemblées au son
+<lb n="27"/>de la Cloche ledit jour et an que dessus.</s></p>
+<p><s xml:id="o.j3.a1664.m11.s005"><lb n="28"/>Toutes les Religieuses ont signé.</s>
+<fw type="catch" place="bottom">12.e</fw><pb n="34v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f74.item"/></p>
+<head><s xml:id="o.j3.a1664.m11.s006"><lb n="1"/>12.e Acte Du 29. <choice><abbr>Nov.</abbr><expan>Novembre</expan></choice> 1664.</s></head>
+<p><s xml:id="o.j3.a1664.m11.s007"><lb n="2"/>Ce Jourd'hui Samedi vingt neuf Novembre
+<lb n="3"/>1664.</s>
+<s xml:id="o.j3.a1664.m11.s008">Nous Soussignées Religieuses de l'Abbaïe
+<lb n="4"/>et Monastere de <choice><abbr>P. R.</abbr><expan>Port-Royal</expan></choice> du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement de Paris
+<lb n="5"/>Après la derniere violence que l'on vient de faire
+<lb n="6"/>dans nôtre Monastere de Paris d'où <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'Arch.</abbr><expan>l'Archevêque</expan></choice>
+<lb n="7"/>au prejudice de l'apel comme d'abus par nous
+<lb n="8"/>interjetté, et de toutes les procedures sans exemple
+<lb n="9"/>qu'il a faites en ce Monastere dont la Cour est
+<lb n="10"/>saisie et que nous avons reiteré a encore
+<lb n="11"/>enlevé nos cheres Sœurs françoise de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Claire
+<lb n="12"/>Madeleine de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Melthide et Anne Marie de
+<lb n="13"/><choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Eustoquie.</s>
+<s xml:id="o.j3.a1664.m11.s009">Nous avons cru devoir faire un
+<lb n="14"/>recit fidele de ce qui s'y est passé, et en dresser le
+<lb n="15"/>present Acte en forme de procès verbal pour
+<lb n="16"/>joindre à nos actes precedens, afin d'y avoir recours
+<lb n="17"/>en tems et lieu.</s></p>
+<p><s xml:id="o.j3.a1664.m11.s010"><lb n="18"/><choice><abbr>Mg<hi rend="sup">r.</hi></abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> etant venu le jour d'hier Ven<lb n="19" break="no"/>dredi vint huitieme dudit mois sur les neuf heures
+<lb n="20"/>du matin, ce que l'on tâcha de nous cacher <unclear>aiant</unclear>
+<lb n="21"/>de preparer à diner pour une personne de consi<lb n="22" break="no"/>deration qui etoit avec <choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice> Chamillard sans
+<lb n="23"/>dire que ce fut <choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice> de Paris.</s>
+<s xml:id="o.j3.a1664.m11.s011">Il demeura jus<lb n="24" break="no"/>qu'à près de 4. heures avec les Religieuses
+<lb n="25"/>de Sainte Marie et celles qui ont signé en
+<lb n="26"/>presence desquelles il envoia querir ma Sœur
+<lb n="27"/>de Sainte Melthide et ma <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Angelique de
+<fw type="catch" place="bottom">S^t.</fw><pb n="35r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f75.item"/><fw type="folio" place="top-right">35.</fw><lb n="1"/>Saint Alexis pour verifier diverses choses qu'on lui
+<lb n="2"/>venoit de dire d'elles et d'autres de nos Sœurs.</s>
+<s xml:id="o.j3.a1664.m11.s012">Il parla
+<lb n="3"/>d'abord à la <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Angelique de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Alexis de ce que la
+<lb n="4"/><choice><abbr>S.</abbr><expan>Sœur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Joseph une de celles qui ont signé et qui
+<lb n="5"/>n'est pas associée lui venoit de dire de cette derniere
+<lb n="6"/>savoir qu'elle lui avoit dit que <choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice> de Paris lui
+<lb n="7"/>avoit promis une Abbaïe, si elle signoit, ce qui se
+<lb n="8"/>trouva faux, et ma <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Angelique lui expliqua ce
+<lb n="9"/>qui avoit donné lieu à cette fausseté, dont il fut
+<lb n="10"/>satisfait.</s>
+<s xml:id="o.j3.a1664.m11.s013">Après cela on l'accusa d'avoir parlé à
+<lb n="11"/>ma <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Melthide, pour la porter à se retracter
+<lb n="12"/>ce qu'elle nia en disant, qu'elle prioit Dieu de
+<lb n="13"/>l'abîmer presentement si elle lui en avoit dit
+<lb n="14"/>une seule parole.</s>
+<s xml:id="o.j3.a1664.m11.s014">Ma <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Melthide dit aussi de
+<lb n="15"/>même qu'elle prioit Dieu qu'il la punît, si cela
+<lb n="16"/>n'étoit faux.</s>
+<s xml:id="o.j3.a1664.m11.s015">La <choice><abbr>M.</abbr><expan>Mere</expan></choice> Eugenie soutint ensuite à
+<lb n="17"/>ma <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Melthide que le soir de la veille de ce
+<lb n="18"/>jour elle avoit manqué d'aller au Refectoir, et
+<lb n="19"/>que pendant ce tems là elle avoit parlé à ma
+<lb n="20"/><choice><abbr>S.</abbr><expan>Sœur</expan></choice> Marie Gabrielle.</s>
+<s xml:id="o.j3.a1664.m11.s016">A quoi elle repondit que
+<lb n="21"/>cela ne pouvoit pas être, puisqu'elle savoit bien
+<lb n="22"/>qu'elle avoit servi à la seconde table, et que si
+<lb n="23"/>elle ne l'avoit pas vu à la premiere, c'est qu'on
+<lb n="24"/>avoit voulu qu'elle soupât, parcequ'elle se
+<lb n="25"/>trouvoit mal, et qu'ainsi elle s'étoit mise à la
+<lb n="26"/>table de celles qui soupent.</s>
+<s xml:id="o.j3.a1664.m11.s017">Et pour ma Sœur
+<lb n="27"/>Marie Gabrielle, on verifia qu'étant à l'Infirmerie
+<lb n="28"/>elle n'avoit point été au Refectoire ce jour là.</s>
+<s xml:id="o.j3.a1664.m11.s018"><fw type="catch" place="bottom">On</fw><pb n="35v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f76.item"/><lb n="1"/>On fit d'autres éclaircissemens semblables de divers
+<lb n="2"/>mensonges inventez par celles qui semblent vou<lb n="3" break="no"/>loir contribuer à la ruine de nôtre Maison, et
+<lb n="4"/>qui ont été neanmoins tout le fondement des
+<lb n="5"/>plaintes qu'<del rend="strikethrough">on</del> l'on nous a faites aujourd'hui et que
+<lb n="6"/>l'on a pris pour pretexte des nouvelles violences
+<lb n="7"/>que l'on a faites contre nous.</s>
+<s xml:id="o.j3.a1664.m11.s019">Nous pensions
+<lb n="8"/>qu'après une si longue visite on nous laisseroit
+<lb n="9"/>en repos aumoins quelques jours.</s>
+<s xml:id="o.j3.a1664.m11.s020">Mais aujour<lb n="10" break="no"/>d'hui dès les sept heures et un quart du matin
+<lb n="11"/>avant le jour <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> est venu en nôtredit
+<lb n="12"/>Monastere durant que nous disions Primes,
+<lb n="13"/>dequoi on est venu avertir la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Eugenie, et
+<lb n="14"/>en même tems la Sœur flavie est sortie.</s>
+<s xml:id="o.j3.a1664.m11.s021">Ensuite
+<lb n="15"/>dequoi la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Eugenie a fait sonner le Cha<lb n="16" break="no"/>pitre qu'on avoit apparemment reservé à ce jour
+<lb n="17"/>là, car dans l'ordre on l'auroit du tenir le Ven<lb n="18" break="no"/>dredi.</s>
+<s xml:id="o.j3.a1664.m11.s022">Nous nous y sommes toutes rendues <choice><abbr>comẽ</abbr><expan>comme</expan></choice>
+<lb n="19"/>à l'ordinaire pensant seulement y aller
+<lb n="20"/>pour nous accuser de nos fautes à la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Eugenie
+<lb n="21"/>à laquelle nous rendons ce devoir exterieur,
+<lb n="22"/>quoique nous ne la reconnoissions nullement
+<lb n="23"/>pour Superieure aiant protesté au <choice><abbr>commencem<hi rend="sup">t.</hi></abbr><expan>commencement</expan></choice>
+<lb n="24"/>que c'etoit sans prejudice de nos protestations
+<lb n="25"/>et appels que nous lui laissions faire cette
+<lb n="26"/>fonction.</s>
+<s xml:id="o.j3.a1664.m11.s023">Après nous être ainsi assemblées,
+<lb n="27"/>on a commencé à faire la lecture de nôtre
+<lb n="28"/>Regle selon la Coutume, mais à l'heure même
+<fw type="catch" place="bottom">on y</fw><pb n="36r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f77.item"/><fw type="folio" place="top-right">36.</fw><lb n="1"/>on est venu avertir la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Eugenie que <choice><abbr>Monseig.</abbr><expan>Monseigneur</expan></choice>
+<lb n="2"/><choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> étoit entré.</s>
+<s xml:id="o.j3.a1664.m11.s024">Elle qui <choice><abbr>apparem<hi rend="sup">t.</hi></abbr><expan>apparemment</expan></choice> n'ignoroit
+<lb n="3"/>pas le sujet pour lequel il venoit et qui l'atten<lb n="4" break="no"/>doit n'a pas été pour le recevoir, mais a laissé
+<lb n="5"/>continuer de lire la Regle.</s>
+<s xml:id="o.j3.a1664.m11.s025"><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> qui etoit
+<lb n="6"/>donc entré par la porte de la Clôture; et avec lui <choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice>
+<lb n="7"/>de la Brunetiere son Grand Vicaire, <choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice> Chamillard,
+<lb n="8"/>l'Aumonier de <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> et son portecroix, ma Sœur
+<lb n="9"/>Flavie le conduisant avec une Chandele pour les
+<lb n="10"/>éclairer a été droit au Chœur où il est demeuré un
+<lb n="11"/>peu de tems à genoux avec les Ecclesiastiques <choice><abbr>susd.</abbr><expan>susdits</expan></choice>
+<lb n="12"/>excepté <choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice> Chamillard qui est entré dans le Vesti<lb n="13" break="no"/>bule où il s'est mis en garde à la porte du <choice><abbr>Chap<hi rend="sup">re</hi></abbr><expan>Chapitre</expan></choice>
+<lb n="14"/>pour empecher que pas une de nous ne sortit.</s>
+<s xml:id="o.j3.a1664.m11.s026">Nous
+<lb n="15"/>avons été aussi surprises que l'on peut s'imaginer
+<lb n="16"/>de voir entrer si inopinement celui que nous
+<lb n="17"/>pouvions bien croire ne pas venir comme un bon
+<lb n="18"/>Pasteur pour consoler et fortifier ses brebis, mais
+<lb n="19"/>plutôt comme un Juge severe et inexorable
+<lb n="20"/>pour les disperser et ajouter s'il etoit possible de
+<lb n="21"/>nouvelles chaînes à la captivité où nous sommes
+<lb n="22"/>reduites et retenues.</s>
+<s xml:id="o.j3.a1664.m11.s027">Quelques unes de nous sont
+<lb n="23"/>sorties à l'heure même du Chapitre pour aller
+<lb n="24"/>querir leurs manteaux et leurs grans voiles
+<lb n="25"/>qu'elles n'avoient pas apporté ne s'étant pas
+<lb n="26"/>attendues à une telle occasion.</s>
+<s xml:id="o.j3.a1664.m11.s028"><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Chamillard
+<lb n="27"/>a voulu d'abord les empecher de sortir, mais
+<lb n="28"/>enfin elles ont surmonté sa resistance.</s>
+<s xml:id="o.j3.a1664.m11.s029">Ensuite
+<fw type="catch" place="bottom">l'on</fw><pb n="36v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f78.item"/><lb n="1"/>l'on a fait sortir les Sœurs Converses auxquelles la
+<lb n="2"/><choice><abbr>S.</abbr><expan>Sœur</expan></choice> Marie Dorothée a commandé de la part de <choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice>
+<lb n="3"/><choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> qu'elles eussent à se retirer dans l'avant Chœur
+<lb n="4"/>et à n'en point sortir.</s>
+<s xml:id="o.j3.a1664.m11.s030">Quand toutes les Sœurs
+<lb n="5"/>du Chœur ont été rassemblées dans le Chapitre,
+<lb n="6"/><choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> y est entré avec ses Ecclesiastiques.</s>
+<s xml:id="o.j3.a1664.m11.s031"><lb n="7"/>Quelques unes de nos Sœurs se sont extraordinai<lb n="8" break="no"/>rement effraiées d'un procedé si étrange, et n'en
+<lb n="9"/>pouvant attendre que des suites tres affligeantes
+<lb n="10"/>elles en ont par avance repandu des larmes en
+<lb n="11"/>abondance.</s>
+<s xml:id="o.j3.a1664.m11.s032">Il y en a eu même qui s'en sont si
+<lb n="12"/>fort saisies qu'elles en ont été malades, et une
+<lb n="13"/>entre autres est tombée toute evanouie dans
+<lb n="14"/>le Chapitre.</s>
+<s xml:id="o.j3.a1664.m11.s033">L'on est tout aussitôt accouru au<lb n="15" break="no"/>près d'elle pour la faire revenir, et l'on a été
+<lb n="16"/>plus d'un quart d'heure avant que de la pouvoir
+<lb n="17"/>emmener à l'Infirmerie où la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Eugenie
+<lb n="18"/>l'a été conduire.</s>
+<s xml:id="o.j3.a1664.m11.s034">Ce qui a duré en tout près
+<lb n="19"/>d'une demie heure, pendant laquelle <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice>
+<lb n="20"/><choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> est demeuré assis sur son siege
+<lb n="21"/>sans dire une seule parole sinon qu'il a
+<lb n="22"/>demandé le nom de celle qui s'est évanouie.</s>
+<s xml:id="o.j3.a1664.m11.s035"><lb n="23"/>Aussitôt que la Mere Eugenie a été revenue
+<lb n="24"/>il a commencé à parler ainsi.</s>
+<s xml:id="o.j3.a1664.m11.s036">Mes Sœurs
+<lb n="25"/>c'est avec une douleur extreme que je vous traiterai
+<lb n="26"/>en la maniere que je vais faire: mais je
+<lb n="27"/>suis obligé de mettre ordre aux déreglemens
+<lb n="28"/>de cette Maison, et je crois devoir user de
+<fw type="catch" place="bottom">remedes</fw><pb n="37r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f79.item"/><fw type="folio" place="top-right">37.</fw><lb n="1"/>remedes extrêmes pour remedier aux maux
+<lb n="2"/>extremes qui y sont.</s>
+<s xml:id="o.j3.a1664.m11.s037"><choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> ensuite a representé
+<lb n="3"/>ces pretendus dereglemens qui sont fondés sur
+<lb n="4"/>les soupçons et les raports que la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Eugenie, la
+<lb n="5"/><choice><abbr>S.</abbr><expan>Sœur</expan></choice> Flavie et ses adherantes lui ont fait de nous
+<lb n="6"/>de la fausseté de quelques uns desquels <choice><abbr>Mg<hi rend="sup">r.</hi></abbr><expan>Monseigneur</expan></choice>
+<lb n="7"/><choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> avoit lui même eu des preuves convain<lb n="8" break="no"/>cantes par l'entretien du jour d'hier comme il a
+<lb n="9"/>été dit ci dessus.</s>
+<s xml:id="o.j3.a1664.m11.s038">Une de nos Sœurs anciennes
+<lb n="10"/>a voulu sur cela representer quelques raisons
+<lb n="11"/>à <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> pour nous justifier: mais il
+<lb n="12"/>n'a pas voulu l'écouter, et lui a dit qu'elle diroit
+<lb n="13"/>ce qu'elle voudroit après qu'il auroit parlé.</s>
+<s xml:id="o.j3.a1664.m11.s039">Il
+<lb n="14"/>nous a neanmoins refusé cela tout du long,
+<lb n="15"/>n'aiant pas voulu nous permettre de lui repre<lb n="16" break="no"/>senter aucune raison pour nôtre justification.</s>
+<s xml:id="o.j3.a1664.m11.s040"><lb n="17"/>Il a donc continué son discours sur ce sujet
+<lb n="18"/>disant que, lorsqu'il nous avoit commandé la
+<lb n="19"/>signature du Formulaire, nous nous etions
+<lb n="20"/>excusées d'obeir à cet ordre craignant d'offenser
+<lb n="21"/>Dieu, en quoi il est certain nous a til dit, que
+<lb n="22"/>vous vous conduisez par une maxime d'erreur.</s>
+<s xml:id="o.j3.a1664.m11.s041"><lb n="23"/>Mais enfin vous avez des lumieres toutes
+<lb n="24"/>particulieres la dessus, et vous vous croiez plus
+<lb n="25"/>capables de savoir s'il y a du mal à faire ce
+<lb n="26"/>qu'on vous commande que vos Superieurs legi<lb n="27" break="no"/>times, et tous vos Confesseurs et Directeurs
+<lb n="28"/>qui vous assurent du contraire.</s>
+<s xml:id="o.j3.a1664.m11.s042">Hé bien supposez
+<fw type="catch" place="bottom">qu'il</fw><pb n="37v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f80.item"/><lb n="1"/>qu'il y a du mal à signer le formulaire, vous
+<lb n="2"/>le pretendez ainsi, je vous l'accorde à la bonne
+<lb n="3"/>heure, quoique je ne sois pas de vôtre sentiment
+<lb n="4"/>en cela.</s>
+<s xml:id="o.j3.a1664.m11.s043">Mais pourrez vous dire que lorsque je
+<lb n="5"/>vous commande quelque chose comme d'obser<lb n="6" break="no"/>ver vos Constitutions, vos regles il y a du mal à y
+<lb n="7"/>obeïr.</s>
+<s xml:id="o.j3.a1664.m11.s044">Sur quoi <choice><abbr>Mg<hi rend="sup">r.</hi></abbr><expan>Monseigneur</expan></choice> nous a encore representé
+<lb n="8"/>les mêmes desordres pretendus qui sont les soupçons
+<lb n="9"/>que l'on a que nous entrons quelquefois dans
+<lb n="10"/>les Cellules les unes des autres et que nous nous
+<lb n="11"/>entretenons de matieres de Theologie, dans laquelle
+<lb n="12"/>n'etant pas fondées nous ne pouvons se dit on
+<lb n="13"/>que faire beaucoup de fautes lorsque nous en
+<lb n="14"/>parlons et écrivons, comme l'on nous veut
+<lb n="15"/>faire croire que nous avons fait et que nous
+<lb n="16"/>avons cherché des moyens indignes de <choice><abbr>Relig<hi rend="sup">es</hi></abbr><expan>Religieuses</expan></choice>
+<lb n="17"/>pour passer ces écrits et en recevoir.</s>
+<s xml:id="o.j3.a1664.m11.s045">Ensuite de
+<lb n="18"/>cela <choice><abbr>Mg<hi rend="sup">r.</hi></abbr><expan>Monseigneur</expan></choice> nous a representé comme un
+<lb n="19"/>crime d'avoir taché d'aprendre des nouvelles
+<lb n="20"/>de ce qui regarde nos affaires et les desseins que
+<lb n="21"/>l'on avoit sur nous, et de nous être <choice><abbr>communiq</abbr><expan>communiqué</expan></choice>
+<lb n="22"/>les unes aux autres ce que nous avons sû,
+<lb n="23"/>pour tâcher d'aviser ensemble ce que nous
+<lb n="24"/>devions faire pour nôtre conduite.</s>
+<s xml:id="o.j3.a1664.m11.s046">Car, a t il
+<lb n="25"/>ajouté, ce qui vous fortifie dans vôtre <choice><abbr>desobeiss<hi rend="sup">ce</hi></abbr><expan>desobeissance</expan></choice>,
+<lb n="26"/>et ce qui a donné lieu à ce que la <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Melthide
+<lb n="27"/>a fait, laquelle a eu autant de soin de se
+<lb n="28"/>joindre à vous, comme elle en a eu de se
+<fw type="catch" place="bottom">retirer</fw><pb n="38r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f81.item"/><fw type="folio" place="top-right">38.</fw><lb n="1"/>retirer des Sœurs de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Marie et des autres qui
+<lb n="2"/>ont signé.</s>
+<s xml:id="o.j3.a1664.m11.s047">Après cela il nous a fait des plaintes
+<lb n="3"/>de ce que nous n'obeissions pas à la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Eugenie
+<lb n="4"/>qu'il qualifie toujours de Superieure de <choice><abbr>P. R.</abbr><expan>Port-Royal</expan></choice>
+<lb n="5"/>quoiqu'il sache que nous lui avons protesté
+<lb n="6"/>comme nous faisons encore de ne la point
+<lb n="7"/>reconnoître en cette qualité et être resolues de
+<lb n="8"/>ne lui obeïr que dans les choses exterieures
+<lb n="9"/>qui ne seroient point contraires à nos regles et
+<lb n="10"/>à l'appel comme d'abus que nous avons in<lb n="11" break="no"/>terjetté de la commission qu'il lui a donnée.</s>
+<s xml:id="o.j3.a1664.m11.s048"><lb n="12"/>Puis il nous a dit qu'aiant ôté il y a trois
+<lb n="13"/>mois celles de nous qu'il avoit jugé être plus
+<lb n="14"/>attachées aux sentimens des defenseurs de
+<lb n="15"/>Jansenius, voiant neanmoins que nous
+<lb n="16"/>persistons dans l'attachement aux opinions
+<lb n="17"/>de ces personnes, il se croioit obligé de reme<lb n="18" break="no"/>dier aux dereglemens qu'il avoit reconnu dans
+<lb n="19"/>cette Maison, et qu'il nous a dit être tels que
+<lb n="20"/>l'on n'en pouvoit pas voir de plus grans dans
+<lb n="21"/>une Maison de Religion, et qu'on n'avoit
+<lb n="22"/>jamais oui parler dans l'Eglise de Dieu
+<lb n="23"/>d'une <choice><abbr>desobeiss<hi rend="sup">ce</hi></abbr><expan>desobeissance</expan></choice> pareille à celle dont il nous
+<lb n="24"/>accuse, etant, dit-il, sans exemple que des
+<lb n="25"/>Religieuses se soient mises au dessus des
+<lb n="26"/>Commandemens de leurs Superieurs legiti<lb n="27" break="no"/>mes pour faire en tout ce qu'il leur plaira.</s>
+<s xml:id="o.j3.a1664.m11.s049">Il
+<lb n="28"/>a dit ensuite à son Grand Vicaire de lire
+<fw type="catch" place="bottom">l'Ord^ce</fw><pb n="38v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f82.item"/><lb n="1"/>l'Ordonnance qu'il avoit faite sur cela, dans la<lb n="2" break="no"/>quelle après avoir representé les mêmes <choice><abbr>dereglem<hi rend="sup">s.</hi></abbr><expan>dereglemens</expan></choice>
+<lb n="3"/>pretendus, il ordonna à nos trois Sœurs ci dessus
+<lb n="4"/>nommées de se retirer presentement dans les
+<lb n="5"/>Maisons où on les conduira nous jugeant de
+<lb n="6"/>nouveau incapables de la participation des
+<lb n="7"/>Sacremens, il nous prive aussi de voix active
+<lb n="8"/>et passive.</s>
+<s xml:id="o.j3.a1664.m11.s050">Nous avons à l'heure même inter<lb n="9" break="no"/>rompu cette lecture pour nous porter pour
+<lb n="10"/>apelantes de cette sentence et nous avons dit
+<lb n="11"/>tout d'une voix <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice>, nous en apelons, nous
+<lb n="12"/>en apelons.</s>
+<s xml:id="o.j3.a1664.m11.s051">Mais <choice><abbr>Mg<hi rend="sup">r.</hi></abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> n'a point
+<lb n="13"/>voulu nous entendre non plus qu'il n'avoit
+<lb n="14"/>point voulu un peu auparavant, écouter ce
+<lb n="15"/>que ma <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Melthide avoit taché de lui repre<lb n="16" break="no"/>senter, pour lui temoigner qu'elle ne s'est
+<lb n="17"/>retractée que par le seul mouvement de sa
+<lb n="18"/>conscience, sans induction ni persuasion
+<lb n="19"/>de personne et que pendant les neuf jours
+<lb n="20"/>qu'elle avoit pris pour se resoudre à faire
+<lb n="21"/>cette action, par une retraite qu'elle avoit
+<lb n="22"/>pratiquée à cette intention, elle n'avoit com<lb n="23" break="no"/>muniqué son dessein à pas une de nous.</s>
+<s xml:id="o.j3.a1664.m11.s052"><lb n="24"/><choice><abbr>Mg<hi rend="sup">r.</hi></abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> nous a donc imposé silence,
+<lb n="25"/>pour faire continuer la lecture de son <choice><abbr>Ord<hi rend="sup">ce</hi></abbr><expan>Ordonnance</expan></choice>,
+<lb n="26"/>laquelle etant finie, une Sœur a dit tout
+<lb n="27"/>haut: <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> je vous suplie tres <choice><abbr>humblem<hi rend="sup">t.</hi></abbr><expan>humblement</expan></choice>
+<lb n="28"/>de nous traiter toutes de la même sorte,
+<fw type="catch" place="bottom">puisque</fw><pb n="39r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f83.item"/><fw type="folio" place="top-right">39.</fw><lb n="1"/>puisque nous sommes toutes dans les mêmes
+<lb n="2"/>sentimens et aussi coupables les unes que les
+<lb n="3"/>autres.</s>
+<s xml:id="o.j3.a1664.m11.s053"><choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> repondit: Oui, je vous
+<lb n="4"/>l'accorde fort volontiers, je veux bien vous
+<lb n="5"/>traiter toutes de la même sorte: ce ne pourra
+<lb n="6"/>être neanmoins aujourd'hui, car je n'ai pas
+<lb n="7"/>de lieu; mais je vous assure que si vous persistez
+<lb n="8"/>dans vos sentimens, je vous satisferai bientôt:
+<lb n="9"/>et se retournant vers <choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice> le Grand Vicaire.
+<lb n="10"/>Elles me demandent, a t il ajouté, que je leur
+<lb n="11"/>fasse à toutes un même traitement, et je
+<lb n="12"/>leur accorderai ce qu'elles demandent avant
+<lb n="13"/>qu'il soit peu, si elles ne changent.</s>
+<s xml:id="o.j3.a1664.m11.s054">Quelque
+<lb n="14"/>tems après, Monseigneur nous a encore
+<lb n="15"/>dit deux ou trois fois que nous verrions bientôt
+<lb n="16"/>des preuves de ce qu'il nous avoit dit.</s>
+<s xml:id="o.j3.a1664.m11.s055">Sur quoi
+<lb n="17"/>prevoiant qu'il pourroit peut être abuser de
+<lb n="18"/>ce mouvement de tendresse que nous avons
+<lb n="19"/>temoigné envers nos Sœurs, pour infirmer nos
+<lb n="20"/>actes de protestation et pretendre par là que
+<lb n="21"/>nous avons acquiescé aux violences dont on
+<lb n="22"/>use envers nous et aux changemens que
+<lb n="23"/>l'on fait dans cette Maison, par un <choice><abbr>mouvem<hi rend="sup">t.</hi></abbr><expan>mouvement</expan></choice>
+<lb n="24"/>libre et volontaire, nous nous croïons obligées
+<lb n="25"/>de declarer, que ce n'a été nullement nôtre
+<lb n="26"/>pensée, et qu'encore que nous estimions trop
+<lb n="27"/>le bonheur de celles qui souffrent, pour ne
+<lb n="28"/>pas desirer de participer à leurs souffrances
+<fw type="catch" place="bottom">nous</fw><pb n="39v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f84.item"/><lb n="1"/>nous ne pretendons pas neanmoins deroger
+<lb n="2"/>par là à nos actes de protestation, opposition
+<lb n="3"/>et apel dans lesquels nous persistons et y voulons
+<lb n="4"/>toujours demeurer.</s>
+<s xml:id="o.j3.a1664.m11.s056">La même Sœur qui avoit
+<lb n="5"/>fait cette proposition à <choice><abbr>M. l'archev.</abbr><expan>Monsieur l'Archevêque</expan></choice> lui a dit de
+<lb n="6"/>plus: <choice><abbr>Mg<hi rend="sup">r.</hi></abbr><expan>Monseigneur</expan></choice> il viendra un jour que vous reconnoi<lb n="7" break="no"/>trés nôtre innocence.</s>
+<s xml:id="o.j3.a1664.m11.s057">Ma bonne Sœur, lui a
+<lb n="8"/>repondu <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> l'archevêque, j'aprehende extre<lb n="9" break="no"/>mement ce jour là pour vous.</s>
+<s xml:id="o.j3.a1664.m11.s058"><choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice>, lui a elle dit,
+<lb n="10"/>nous sommes graces à Dieu en repos de consci<lb n="11" break="no"/>ence sur le sujet pour lequel vous <choice><abbr>nõ</abbr><expan>nous</expan></choice> punissez.</s>
+<s xml:id="o.j3.a1664.m11.s059"><lb n="12"/>Ma Sœur, lui a t il repondu 4 ou cinq fois
+<lb n="13"/>croiez moi, je crains bien ce jour là pour vous.</s>
+<s xml:id="o.j3.a1664.m11.s060"><lb n="14"/>Aiant dit cela il a voulu proceder à l'<choice><abbr>enlevem<hi rend="sup">t.</hi></abbr><expan>enlevement</expan></choice>
+<lb n="15"/>de nos cheres Sœurs, que nous pouvons dire
+<lb n="16"/>n'avoir pas été moins violent que celui qui
+<lb n="17"/>fut fait le 26. août dernier: puisque si <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de
+<lb n="18"/>Paris n'a pas amené aujourd'hui une troupe
+<lb n="19"/>d'Archers comme il fit alors pour investir
+<lb n="20"/>nôtre Maison, les filles de Sainte Marie et
+<lb n="21"/>quelques unes de nos Sœurs qui ont signé le
+<lb n="22"/>formulaire ont presque fait contre nous
+<lb n="23"/>tout ce que nous aurions pu attendre des
+<lb n="24"/>ministres de la puissance seculiere.</s>
+<s xml:id="o.j3.a1664.m11.s061">Car ne
+<lb n="25"/>s'étant pas contentées de contribuer au dessein
+<lb n="26"/>qu'il paroit que l'on avoit formé de nous sur<lb n="27" break="no"/>prendre d'une si étrange maniere, elles nous
+<lb n="28"/>ont traittées comme on feroit des criminelles
+<fw type="catch" place="bottom">que</fw><pb n="40r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f85.item"/><fw type="folio" place="top-right">40.</fw><lb n="1"/>que l'on veut arreter, aiant fermé à clef toutes
+<lb n="2"/>les portes du Cloître, excepté une qui étoit gardée
+<lb n="3"/>par la Sœur Jaqueline, outre celle du Chapitre
+<lb n="4"/>à laquelle il y avoit trois Religieuses de Sainte
+<lb n="5"/>Marie qui empêchoient par force qu'aucune
+<lb n="6"/>de nous ne sortit pour aller seulement querir
+<lb n="7"/>les Breviaires de celles qu'on alloit enlever, et
+<lb n="8"/>quelques unes de nous aiant voulu s'oposer
+<lb n="9"/>à une conduite si déraisonnable, une <choice><abbr>Relig<hi rend="sup">se.</hi></abbr><expan>Religieuse</expan></choice>
+<lb n="10"/>de Sainte Marie s'est écriée <unclear>M.</unclear> <choice><abbr>Mg<hi rend="sup">r.</hi></abbr><expan>Monseigneur</expan></choice> mais
+<lb n="11"/><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Paris ne l'a point entendue, car il
+<lb n="12"/>etoit alors fort occupé à soutenir à ma Sœur
+<lb n="13"/>Eustoquie ce qu'il pretendoit qu'elle lui avoit
+<lb n="14"/>dit touchant la signature du formulaire,
+<lb n="15"/>savoir que quand toute l'Eglise l'auroit fait
+<lb n="16"/>elle ne s'y rendroit pas.</s>
+<s xml:id="o.j3.a1664.m11.s062">Elle lui a repondu
+<lb n="17"/>fortement, quoique avec respect, n'avoir jamais
+<lb n="18"/>dit cela, mais seulement l'avoir assuré que
+<lb n="19"/>quand elle verroit la signature de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Arnauld
+<lb n="20"/>et celle de nos Meres qu'elle ne feroit pas au<lb n="21" break="no"/>tre chose que ce qu'elle avoit fait, puisque cela
+<lb n="22"/>ne l'obligeroit pas davantage à la foi humaine
+<lb n="23"/>d'un fait contesté, duquel elle ne croit pas
+<lb n="24"/>qu'on ait droit d'exiger d'elle une <choice><abbr>reconnoiss<hi rend="sup">ce.</hi></abbr><expan>reconnoissance</expan></choice></s>
+<s xml:id="o.j3.a1664.m11.s063"><lb n="25"/><choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice> de Paris est entré en discours sur cela.</s>
+<s xml:id="o.j3.a1664.m11.s064"><lb n="26"/>Il n'a pas beaucoup neanmoins écouté les
+<lb n="27"/>raisons qu'elle tâchoit de lui representer.</s>
+<s xml:id="o.j3.a1664.m11.s065"><lb n="28"/>Enfin elle la suplié tres <choice><abbr>humblem<hi rend="sup">t.</hi></abbr><expan>humblement</expan></choice> de lui
+<fw type="catch" place="bottom">perm.</fw><pb n="40v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f86.item"/><lb n="1"/>permettre de dire quelque chose à toute la Com<lb n="2" break="no"/>munauté, et ayant demandé pardon aux Sœurs
+<lb n="3"/>des sujets de mauvaise edification qu'elle leur
+<lb n="4"/>a pu donner, elle les a assurées en même tems
+<lb n="5"/>qu'elle ne regarde que Dieu seul dans le refus
+<lb n="6"/>qu'elle fait de signer le formulaire, mais on n'a
+<lb n="7"/>pas écouté ce qu'elle vouloit dire.</s>
+<s xml:id="o.j3.a1664.m11.s066">Pendant que
+<lb n="8"/><choice><abbr>Mg<hi rend="sup">r.</hi></abbr><expan>Monseigneur</expan></choice> lui parloit donc ainsi, ma Sœur Melthide
+<lb n="9"/>qui etoit dans une tranquilité et une joie
+<lb n="10"/>qui n'est pas imaginable, s'est approchée
+<lb n="11"/>pour le suplier tres humblement de lui per<lb n="12" break="no"/>mettre d'aller querir son Breviaire à sa
+<lb n="13"/>Cellule, lui disant que s'il se defioit de sa
+<lb n="14"/>fidelité, il la pouvoit faire accompagner
+<lb n="15"/>par qui il lui plairoit.</s>
+<s xml:id="o.j3.a1664.m11.s067"><choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> lui a accordé
+<lb n="16"/>facilement ce qu'elle demandoit et à ma Sœur
+<lb n="17"/>Françoise Claire qui l'a suplié de trouver
+<lb n="18"/>bon qu'elle allât changer d'habits.</s>
+<s xml:id="o.j3.a1664.m11.s068">quelques
+<lb n="19"/>unes de nous les ont suivies quelques resistances
+<lb n="20"/>qu'aient voulu aporter les filles de <choice><abbr>S<hi rend="sup">te.</hi></abbr><expan>Sainte</expan></choice> Marie
+<lb n="21"/>dont il y en a eu une qui les a suivies de loin
+<lb n="22"/>qui voiant qu'il y en avoit qui étoient entrées
+<lb n="23"/>dans les Cellules de celles qui s'en alloient
+<lb n="24"/>pour leur aporter les choses <choice><abbr>absolum<hi rend="sup">t.</hi></abbr><expan>absolument</expan></choice> necessaires
+<lb n="25"/>a été aussitôt dire à <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> l'archevêque: <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice>
+<lb n="26"/>elles sont quatre ou cinq dans les Cellules de
+<lb n="27"/>celles que vous avés nommées pour sortir.</s>
+<s xml:id="o.j3.a1664.m11.s069"><lb n="28"/>Sur quoi une de nous a dit: <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> il est bien
+<fw type="catch" place="bottom">juste que</fw><pb n="41r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f87.item"/><fw type="folio" place="top-right">41.</fw><lb n="1"/>juste que nous rendions ce dernier service à
+<lb n="2"/>nos Sœurs.</s>
+<s xml:id="o.j3.a1664.m11.s070">Vous êtes, lui a t il repondu, des
+<lb n="3"/>désobeïssantes, vous êtes des méchantes Religieuses.</s>
+<s xml:id="o.j3.a1664.m11.s071"><lb n="4"/>Elle s'est retirée pour ne pas donner lieu d'en
+<lb n="5"/>dire davantage, neanmoins un peu après
+<lb n="6"/>comme il vit qu'elle suivoit toujours, il
+<lb n="7"/>lui a dit plusieurs fois retirez vous, je vous le
+<lb n="8"/>commande.</s>
+<s xml:id="o.j3.a1664.m11.s072">Ce qui n'a pas empêché qu'elle
+<lb n="9"/>avec une autre Sœur n'ayent été presentes
+<lb n="10"/>à tout ce qui s'est passé jusqu'à la sortie de
+<lb n="11"/>la porte.</s>
+<s xml:id="o.j3.a1664.m11.s073">Cependant hors ces deux là nous etions
+<lb n="12"/>toutes enfermées dans le Chapitre où <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice>
+<lb n="13"/>l'Archevêque nous avoit commandé de demeu<lb n="14" break="no"/>rer avec <choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice> le Grand Vicaire.</s>
+<s xml:id="o.j3.a1664.m11.s074">Et comme si
+<lb n="15"/>on eut eu peur que nous eussions rompu les
+<lb n="16"/>portes, il y a eu une ou deux Religieuses
+<lb n="17"/>de Sainte Marie qui sont demeurées pour
+<lb n="18"/>les garder.</s>
+<s xml:id="o.j3.a1664.m11.s075">Nos Sœurs étant ensuite descendues
+<lb n="19"/>du Dortoir, comme <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> l'Archevêque les con<lb n="20" break="no"/>duisoit pour les faire sortir par la porte de la
+<lb n="21"/>Clôture, et non par celle des Sacremens <choice><abbr>coẽ</abbr><expan>comme</expan></choice>
+<lb n="22"/>c'est la coutume, quelques unes de nos Sœurs
+<lb n="23"/>Converses qui n'étoient pas demeurées dans
+<lb n="24"/>l'avant-Chœur, sont venues se jetter entre
+<lb n="25"/>les bras de nos pauvres Sœurs pour leur dire
+<lb n="26"/>le dernier adieu avec des cris et des pleurs
+<lb n="27"/>que l'excès de la douleur ne leur permettoit
+<lb n="28"/>pas d'etoufer.</s>
+<s xml:id="o.j3.a1664.m11.s076"><choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> l'Archevêque s'est fort
+<fw type="catch" place="bottom">irrité</fw><pb n="41v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f88.item"/><lb n="1"/>irrité de cela, et leur a dit plusieurs fois allez vous
+<lb n="2"/>en, allez vous en, retirez vous d'ici je vous le com<lb n="3" break="no"/>mande.</s>
+<s xml:id="o.j3.a1664.m11.s077">Il en a même menacé une de lui oter
+<lb n="4"/>son habit si elle n'obeissoit à l'instant.</s>
+<s xml:id="o.j3.a1664.m11.s078">Comme
+<lb n="5"/>il etoit proche de la porte, il a dit à ma Sœur
+<lb n="6"/>Melthide que c'étoit là ce qui lui avoit causé
+<lb n="7"/>sa retractation et qu'elle pouvoit voir si elle
+<lb n="8"/>se trouvoit bien de s'être ainsi retractée se
+<lb n="9"/>plaignant fort d'une telle desobeïssance.</s>
+<s xml:id="o.j3.a1664.m11.s079">Elle
+<lb n="10"/>s'est mise aussitôt à genoux et lui a dit: <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice>
+<lb n="11"/>vous voiez bien que je vous obeïs à cette heure
+<lb n="12"/>avec joie, quand j'ai signé le formulaire je
+<lb n="13"/>vous ai obeï avec beaucoup de repugnance,
+<lb n="14"/>parceque j'etois dans le trouble et que j'agissois
+<lb n="15"/>contre ma conscience, mais apresent je suis
+<lb n="16"/>ravie de pouvoir vous temoigner la disposition
+<lb n="17"/>où je suis et de vous donner des preuves de
+<lb n="18"/>mon respect et de ma soumission dans toutes
+<lb n="19"/>les choses qui ne blesseront point ma conscience
+<lb n="20"/>ni la verité.</s>
+<s xml:id="o.j3.a1664.m11.s080">Etant prête à sortir elle s'est
+<lb n="21"/>encore jettée à ses pieds pour lui demander
+<lb n="22"/>sa benediction, puis elle s'est retournée pour
+<lb n="23"/>voir de quel côté étoit la Sœur Flavie et s'étant
+<lb n="24"/>aprochée d'elle, elle lui a dit en l'embrassant
+<lb n="25"/>avec joie: ma Sœur pour vous temoigner
+<lb n="26"/>que je n'ai nul ressentiment contre vous,
+<lb n="27"/>je vous embrasse de tout mon cœur, et je
+<lb n="28"/>vous assure que je conserverai toujours pour
+<fw type="catch" place="bottom">vous</fw><pb n="42r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f89.item"/><fw type="folio" place="top-right">42.</fw><lb n="1"/>vous la charité que je vous dois.</s>
+<s xml:id="o.j3.a1664.m11.s081">Ma <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Eustoquie
+<lb n="2"/>a fait la même chose, et aiant demandé la bene<lb n="3" break="no"/>diction à <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> l'Archevêque, elle l'a assuré
+<lb n="4"/>qu'elle embrasseroit de bon cœur la solitude
+<lb n="5"/>dans laquelle il l'alloit enfermer, et qu'elle
+<lb n="6"/>esperoit qu'etant plus degagée des occupations
+<lb n="7"/>exterieures et plus appliquée à Dieu elle se
+<lb n="8"/>fortifiroit encore davantage dans l'amour de
+<lb n="9"/>sa verité et la resolution qu'il lui a donnée
+<lb n="10"/>de s'exposer à tout plutôt que de la blesser
+<lb n="11"/>le moins du monde.</s>
+<s xml:id="o.j3.a1664.m11.s082">Nos cheres Sœurs sont
+<lb n="12"/>ainsi sorties toutes deux.</s>
+<s xml:id="o.j3.a1664.m11.s083">Et peu de tems
+<lb n="13"/>après ma Sœur Françoise de Sainte Claire,
+<lb n="14"/>est arrivée, à laquelle <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> a fort recommandé
+<lb n="15"/>de garder le silence qu'il dit n'avoir pu venir
+<lb n="16"/>à bout de lui faire observer dans cette Maison.</s>
+<s xml:id="o.j3.a1664.m11.s084"><lb n="17"/>Et après l'avoir fait sortir, il est revenu au
+<lb n="18"/>Chapitre où nous etions enfermées avec <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>
+<lb n="19"/>le Grand Vicaire, auquel plusieurs ont été
+<lb n="20"/>faire leurs plaintes des accusations que
+<lb n="21"/>l'on fait contre nous, dont elles lui represen<lb n="22" break="no"/>toient la fausseté.</s>
+<s xml:id="o.j3.a1664.m11.s085">Il a eu la bonté de nous
+<lb n="23"/>écouter sans se rebuter de nos importunitez
+<lb n="24"/>quoique neanmoins il ne nous ait dit au<lb n="25" break="no"/>cune parole de consolation, ne nous
+<lb n="26"/>aiant repondu autre chose sinon: obéissez
+<lb n="27"/>et vous vous delivrerez de tout ce que vous
+<lb n="28"/>souffrez.</s>
+<s xml:id="o.j3.a1664.m11.s086">Une Sœur lui a dit, puisque Dieu
+<fw type="catch" place="bottom">permet</fw><pb n="42v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f90.item"/><lb n="1"/>permet qu'on nous accuse faussement nous
+<lb n="2"/>le souffrirons pour l'amour de lui, mais au moins
+<lb n="3"/><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> qu'on ne nous refuse pas la liberté acquise
+<lb n="4"/>à toutes les personnes oprimées, qui est de pou<lb n="5" break="no"/>voir demander justice par la voie d'apel.</s>
+<s xml:id="o.j3.a1664.m11.s087">Vous
+<lb n="6"/>n'avez qu'à poursuivre votre apel tant que
+<lb n="7"/>vous voudrez lui a t il dit.</s>
+<s xml:id="o.j3.a1664.m11.s088">Quoi <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> lui a t elle
+<lb n="8"/>repliqué ne voyez vous pas l'impuissance où
+<lb n="9"/>on nous met de le pouvoir faire.</s>
+<s xml:id="o.j3.a1664.m11.s089"><choice><abbr>Mg<hi rend="sup">r.</hi></abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'archev.</abbr><expan>l'archevêque</expan></choice>
+<lb n="10"/>ne se contente pas de nous traiter contre
+<lb n="11"/>toutes les formes et de n'en garder aucune sur
+<lb n="12"/>nôtre apel, il nous ote encore la liberté de le
+<lb n="13"/>poursuivre, et même celle de faire connoître
+<lb n="14"/>au monde notre opression.</s>
+<s xml:id="o.j3.a1664.m11.s090">Je vous suplie
+<lb n="15"/>tres humblement <choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice> si vous avez pour nous
+<lb n="16"/>quelque bonté de vouloir vous employer
+<lb n="17"/>auprès de <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> pour obtenir qu'il nous
+<lb n="18"/>accorde ce que nous avons si souvent <choice><abbr>dem<hi rend="sup">dé</hi></abbr><expan>demandé</expan></choice>
+<lb n="19"/>qui est d'avoir un parloir libre pour consulter
+<lb n="20"/>et deliberer de nos affaires avec des personnes
+<lb n="21"/>capables et intelligentes puisqu'étant ignorantes
+<lb n="22"/>comme nous sommes nous ne pouvons pas
+<lb n="23"/>satisfaire à ce qui nous est absolument
+<lb n="24"/>necessaire, sans avoir avis de personne
+<lb n="25"/>pour cela.</s>
+<s xml:id="o.j3.a1664.m11.s091">Il lui a dit consultés ceux qui vous
+<lb n="26"/>ont conseillé jusqu'à present, vous avez si
+<lb n="27"/>bien fait vos affaires.</s>
+<s xml:id="o.j3.a1664.m11.s092">Elle lui a encore repre<lb n="28" break="no"/>senté que l'on nous tient dans une captivité
+<fw type="catch" place="bottom">qui</fw><pb n="43r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f91.item"/><fw type="folio" place="top-right">43.</fw><lb n="1"/>qui nous ôte tout moyen de le pouvoir faire.</s>
+<s xml:id="o.j3.a1664.m11.s093"><lb n="2"/>Et comme elle le suplioit toujours d'avoir la
+<lb n="3"/>bonté d'en parler à <choice><abbr>Mg<hi rend="sup">r.</hi></abbr><expan>Monseigneur</expan></choice> l'Archevêque, il lui a
+<lb n="4"/>dit faites le vous même, vôtre demande est rai<lb n="5" break="no"/>sonnable, je n'ai que faire d'etre votre entremet<lb n="6" break="no"/>teur auprès de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'archev.</abbr><expan>l'archevêque</expan></choice> pour cela.</s>
+<s xml:id="o.j3.a1664.m11.s094">En même
+<lb n="7"/>tems on l'a interrompu, et quelques autres lui
+<lb n="8"/>representant que l'on ne detruit notre Maison
+<lb n="9"/>que pour satisfaire la passion de ceux qui s'en
+<lb n="10"/>sont de tout tems declarez les ennemis, il a dit:
+<lb n="11"/>il est bien vrai que vos ennemis ont impatience
+<lb n="12"/>de voir la ruine de vôtre Maison et qu'ils
+<lb n="13"/>pressent tous les jours pour cela.</s>
+<s xml:id="o.j3.a1664.m11.s095">La même <choice><abbr>S<hi rend="sup">r.</hi></abbr><expan>Sœur</expan></choice>
+<lb n="14"/>qui venoit de lui parler l'a suplié très <choice><abbr>humblem<hi rend="sup">t.</hi></abbr><expan>humblement</expan></choice>
+<lb n="15"/>de ne pas trouver mauvais si nous remarqui<lb n="16" break="no"/>ons cette parole de la verité de laquelle nous
+<lb n="17"/>avions des preuves si evidentes.</s>
+<s xml:id="o.j3.a1664.m11.s096">Il lui a dit:
+<lb n="18"/>voila deja que vous allez mettre cela dans
+<lb n="19"/>vos procès verbaux, et puis vous y donnerez
+<lb n="20"/>tel tour qu'il vous plaira.</s>
+<s xml:id="o.j3.a1664.m11.s097">Je veux donc vous expli<lb n="21" break="no"/>quer <choice><abbr>com<hi rend="sup">t.</hi></abbr><expan>comment</expan></choice> je l'entens.</s>
+<s xml:id="o.j3.a1664.m11.s098">Il est bien vrai que vous
+<lb n="22"/>avez beaucoup d'ennemis, qui pressent pour la
+<lb n="23"/>ruine de vôtre Maison, mais je n'entens nulle<lb n="24" break="no"/>ment que vous apliquiez cela à ce que fait <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice>
+<lb n="25"/><choice><abbr>l'archev.</abbr><expan>l'archevêque</expan></choice></s>
+<s xml:id="o.j3.a1664.m11.s099">Car au contraire je vous declare que ce
+<lb n="26"/>n'est que pour le bien de vôtre Maison et par la
+<lb n="27"/>bonté qu'il a pour vous qu'il vous traite <choice><abbr>coẽ</abbr><expan>comme</expan></choice>
+<lb n="28"/>il fait.</s>
+<s xml:id="o.j3.a1664.m11.s100"><choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice> lui a t elle repondu, il faudroit
+<fw type="catch" place="bottom">avoir</fw><pb n="43v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f92.item"/><lb n="1"/>avoir d'autres lumieres que celles que nous avons pour
+<lb n="2"/>juger que ce soit par un effet de bonté que <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice>
+<lb n="3"/>l'Archevêque detruit notre Monastere à cause
+<lb n="4"/>qu'il n'a pu nous inspirer la foi humaine d'un fait
+<lb n="5"/>contesté.</s>
+<s xml:id="o.j3.a1664.m11.s101"><choice><abbr>Mg<hi rend="sup">r.</hi></abbr><expan>Monseigneur</expan></choice> l'Archevêque est entré sur cela, et
+<lb n="6"/><choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice> le <choice><abbr>G. V<hi rend="sup">re.</hi></abbr><expan>Grand Vicaire</expan></choice> lui a dit: <choice><abbr>Mg<hi rend="sup">r.</hi></abbr><expan>Monseigneur</expan></choice> ces Dames ci vont
+<lb n="7"/>verbaliser sur tout ce qui se dit ici.</s>
+<s xml:id="o.j3.a1664.m11.s102">Voilà la Sœur N.
+<lb n="8"/>qui est une verbaliseuse qui auroit voulu me
+<lb n="9"/>demander acte d'une parole que je lui ai dite.</s>
+<s xml:id="o.j3.a1664.m11.s103"><lb n="10"/>Ne doutez point a repondu <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> l'Archevêque
+<lb n="11"/>qu'elles ne fassent procès verbal de tout ce que
+<lb n="12"/>nous ferons et dirons.</s>
+<s xml:id="o.j3.a1664.m11.s104">Elles tiennent <choice><abbr>cõte</abbr><expan>compte</expan></choice> de
+<lb n="13"/>tout.</s>
+<s xml:id="o.j3.a1664.m11.s105">Il s'est ensuite assis sur sa Chaire et a
+<lb n="14"/>commencé à nous dire les raisons ordinaires
+<lb n="15"/>que l'on a coutume de nous rebattre pour nous
+<lb n="16"/>porter à la foi humaine du fait de Jansenius
+<lb n="17"/>et qui sont fondées sur l'examen que l'on dit
+<lb n="18"/>avoir été fait à Rome de son livre, sur les
+<lb n="19"/>eminentes qualitez de capacité, probité et
+<lb n="20"/>suffisance de <choice><abbr>N. S. P.</abbr><expan>Nôtre Saint Pere</expan></choice> le Pape qui a defini
+<lb n="21"/>cette question.</s>
+<s xml:id="o.j3.a1664.m11.s106">Sur ce qu'on assure que les defen<lb n="22" break="no"/>seurs de Jansenius ont été écoutez à Rome
+<lb n="23"/>et sur de semblables choses, qui sont des
+<lb n="24"/>faits qui nous paroissent aussi douteux que
+<lb n="25"/>celui pour lequel on nous commande la foi
+<lb n="26"/>humaine, et qui par consequent sont absolu<lb n="27" break="no"/>ment incapables de donner aucune persuasion
+<lb n="28"/>ou conviction à une personne qui est dans le
+<fw type="catch" place="bottom">doute</fw><pb n="44r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f93.item"/><fw type="folio" place="top-right">44</fw><lb n="1"/>doute et qui souhaiteroit au moins se pouvoir
+<lb n="2"/>instruire de la verité d'une maniere raisonable,
+<lb n="3"/>en ecoutant les parties, ou de demeurer dans la
+<lb n="4"/>suspension d'esprit sans former aucun jugement
+<lb n="5"/>sur une question aussi inutile que celle là à des
+<lb n="6"/>Religieuses qui ne desirent rien tant que de servir
+<lb n="7"/>Dieu en repos, sans se mêler de toutes les contesta<lb n="8" break="no"/>tions qui se peuvent élever dans l'Eglise, et sur
+<lb n="9"/>lesquelles elles ont promis de demeurer dans le
+<lb n="10"/>silence conforme à leur condition et à leur état.</s>
+<s xml:id="o.j3.a1664.m11.s107"><lb n="11"/>C'est ce que nous avons encore temoigné à <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice>
+<lb n="12"/>l'Archevêque lui aiant protesté que nous ne
+<lb n="13"/>voulons point assurer que les Propositions ne
+<lb n="14"/>sont pas dans Jansenius, non plus que nous
+<lb n="15"/>ne voulons pas temoigner qu'elles y soient.</s>
+<s xml:id="o.j3.a1664.m11.s108"><lb n="16"/>Mais il ne le veut pas croire, et il nous accuse,
+<lb n="17"/>nous juge et nous punit selon ses soupçons.</s>
+<s xml:id="o.j3.a1664.m11.s109"><lb n="18"/>Sur quoi il a encore continué à nous dire quel<lb n="19" break="no"/>ques raisons.</s>
+<s xml:id="o.j3.a1664.m11.s110">Et enfin il s'est levé, et une <choice><abbr>S<hi rend="sup">r.</hi></abbr><expan>Sœur</expan></choice>
+<lb n="20"/>lui a dit que la captivité où nous sommes est
+<lb n="21"/>une raison assez puissante pour nous empecher
+<lb n="22"/>de signer, puisque tout ce que nous pourrions
+<lb n="23"/>faire en cet état seroit nul.</s>
+<s xml:id="o.j3.a1664.m11.s111"><choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> l'Archevêque
+<lb n="24"/>a recommencé ensuite à nous reprocher encore
+<lb n="25"/>les pretendus dereglemens de la Maison.</s>
+<s xml:id="o.j3.a1664.m11.s112">Une
+<lb n="26"/>Sœur lui a dit: <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> ayez s'il vous plait la
+<lb n="27"/>bonté de faire envers nous ce que tout juge
+<lb n="28"/>équitable doit faire, qui est d'écouter les deux
+<fw type="catch" place="bottom">parties</fw><pb n="44v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f94.item"/><lb n="1"/>parties, nous sommes prêtes de nous justifier
+<lb n="2"/>devant vous des choses dont on nous accuse.</s>
+<s xml:id="o.j3.a1664.m11.s113">Nous
+<lb n="3"/>vous suplions que ma Sœur Flavie vienne de
+<lb n="4"/>son côté prouver si elle peut la verité des raports
+<lb n="5"/>qu'elle vous a fait de nous.</s>
+<s xml:id="o.j3.a1664.m11.s114">Qu'elle nomme les
+<lb n="6"/>Sœurs qu'elle a vû entrer et sortir des cellules des
+<lb n="7"/>autres, et nous vous prouverons de notre part
+<lb n="8"/>comme nous l'avons vu sortir de sa Cellule
+<lb n="9"/>et de plusieurs autres lieux écartez du Monas<lb n="10" break="no"/>tere à 10 et onze heures du soir avec la Sœur
+<lb n="11"/>Dorothée, et nous ferons voir de plus qu'elle
+<lb n="12"/>est beaucoup davantage que nous dans tous
+<lb n="13"/>les dereglemens et les desordres dont elle nous
+<lb n="14"/>accuse.</s>
+<s xml:id="o.j3.a1664.m11.s115">Cette Sœur insistant toujours que
+<lb n="15"/>la Sœur Flavie comparut, comme elle ne
+<lb n="16"/>venoit point, elle a reprit la parole et a dit à
+<lb n="17"/><choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> l'archevêque.</s>
+<s xml:id="o.j3.a1664.m11.s116"><choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice>, elle n'a garde de venir
+<lb n="18"/>parce qu'elle sent sa mauvaise conscience, autre<lb n="19" break="no"/>ment elle ne demeureroit pas comme vous
+<lb n="20"/>la voiez au bas du Chapitre.</s>
+<s xml:id="o.j3.a1664.m11.s117">Pour nous qui
+<lb n="21"/>avons bonne cause et qui ne sommes point
+<lb n="22"/>coupables, nous voulons bien rendre raison
+<lb n="23"/>de nôtre conduite.</s>
+<s xml:id="o.j3.a1664.m11.s118">Cette Sœur s'étant apro<lb n="24" break="no"/>chée de <choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice> le <choice><abbr>G.</abbr><expan>Grand</expan></choice> Vicaire l'a suplié <choice><abbr>instam<hi rend="sup">t.</hi></abbr><expan>instamment</expan></choice>
+<lb n="25"/>de faire en sorte que <choice><abbr>Mg<hi rend="sup">r.</hi></abbr><expan>Monseigneur</expan></choice> l'archevêque vou<lb n="26" break="no"/>lut ecouter les deux parties.</s>
+<s xml:id="o.j3.a1664.m11.s119">Il lui a repondu
+<lb n="27"/>Ma Sœur qui vous servira de temoin, vous
+<lb n="28"/>dites que <choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice> Chamillard est vôtre partie, que
+<fw type="catch" place="bottom">les Mer</fw><pb n="45r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f95.item"/><fw type="folio" place="top-right">45.</fw><lb n="1"/>les Meres de Sainte Marie et vos Sœurs qui ont
+<lb n="2"/>signé le sont aussi, qui jugera donc de cette
+<lb n="3"/>affaire?</s>
+<s xml:id="o.j3.a1664.m11.s120"><choice><abbr>M<hi rend="sup">r.</hi></abbr><expan>Monsieur</expan></choice> a t elle repliqué <choice><abbr>Mg<hi rend="sup">r.</hi></abbr><expan>Monseigneur</expan></choice> l'archevêque
+<lb n="4"/>sera nôtre arbitre, et si il veut rendre justice
+<lb n="5"/>à qui elle apartient nous serons bientôt d'accord
+<lb n="6"/>mais c'est la pitié nos Sœurs qui nous ont
+<lb n="7"/>abandonnées sont écoutées, mais pour nous on
+<lb n="8"/>nous commande de nous taire.</s>
+<s xml:id="o.j3.a1664.m11.s121">La même Sœur
+<lb n="9"/>quelque tems après s'est mise à genoux devant
+<lb n="10"/><choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> l'archevêque.</s>
+<s xml:id="o.j3.a1664.m11.s122">Il lui a dit avec assez de
+<lb n="11"/>douceur: Levez vous, ma bonne Sœur, que voulez
+<lb n="12"/>vous?</s>
+<s xml:id="o.j3.a1664.m11.s123"><choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice>, lui a t elle dit, nous vous suplions
+<lb n="13"/>tres humblement de nous delivrer de <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>
+<lb n="14"/>Chamillard, car il n'y a plus moïen de souffrir
+<lb n="15"/>sa domination.</s>
+<s xml:id="o.j3.a1664.m11.s124"><choice><abbr>Mg<hi rend="sup">r.</hi></abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'archev.</abbr><expan>l'archevêque</expan></choice> lui a repondu
+<lb n="16"/>en riant. En verité, ma bonne Sœur, vous
+<lb n="17"/>ne l'occupez pas beaucoup, et il ne vous fait
+<lb n="18"/>pas grand mal puisque vous ne parlez plus
+<lb n="19"/>à lui.</s>
+<s xml:id="o.j3.a1664.m11.s125">Comme <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> l'archevêque parloit de
+<lb n="20"/>nouveau de quelques papiers qu'il assuroit
+<lb n="21"/>qu'on avoit passez au dehors et qu'il disoit lui
+<lb n="22"/>être injurieux et offensans. Elle lui a dit:
+<lb n="23"/><choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice>, excepté le procès verbal, nous ne croions
+<lb n="24"/>pas que vous puissiez produire aucun autre
+<lb n="25"/>écrit.</s>
+<s xml:id="o.j3.a1664.m11.s126">Hé bien, ma bonne Sœur, lui a t il dit,
+<lb n="26"/>n'est ce pas assez pour m'en plaindre.</s>
+<s xml:id="o.j3.a1664.m11.s127">Elle lui
+<lb n="27"/>a dit: <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice>, puisque vous avez eu la bonté
+<lb n="28"/>de nous pardonner tout ce qui s'est fait sur ce
+<fw type="catch" place="bottom">sujet</fw><pb n="45v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f96.item"/><lb n="1"/>sujet, nous vous suplions tres humblement de
+<lb n="2"/>ne nous en plus parler.</s>
+<s xml:id="o.j3.a1664.m11.s128">Il lui a reparti je vous
+<lb n="3"/>le pardonne de tout mon cœur, et je vous assure
+<lb n="4"/>que je n'en ai aucun ressentiment.</s>
+<s xml:id="o.j3.a1664.m11.s129">Je le croi, <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice>
+<lb n="5"/>a t elle repondu, mais cependant on nous rebat
+<lb n="6"/>tous les jours sur ce point, et tout ce que l'on
+<lb n="7"/>nous fait depuis la separation de nos Meres
+<lb n="8"/>n'est fondé que sur cela, en quoi l'on fait consis<lb n="9" break="no"/>ter particulierement les pretendus dereglemens
+<lb n="10"/>dont on nous accuse.</s>
+<s xml:id="o.j3.a1664.m11.s130">Après cela une Sœur ancienne
+<lb n="11"/>a suplié tres humblement <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> l'Archevêque
+<lb n="12"/>de nous rendre la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Agnès, mais il ne l'a
+<lb n="13"/>point écoutée non plus que les autres qui <choice><abbr>avoiẽ</abbr><expan>avoient</expan></choice>
+<lb n="14"/>deja fait la même demande.</s>
+<s xml:id="o.j3.a1664.m11.s131">Comme elle conti<lb n="15" break="no"/>nuoit neanmoins de l'importuner pour cela,
+<lb n="16"/>il lui a dit: Que je vous rende la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Agnès,
+<lb n="17"/>ce seroit bien venir à bout de ce que j'ai entrepris.</s>
+<s xml:id="o.j3.a1664.m11.s132"><lb n="18"/>Je pretens detruire le Jansenisme dans cette
+<lb n="19"/>Maison, et j'y ramenerois des Jansenistes.</s>
+<s xml:id="o.j3.a1664.m11.s133">Et
+<lb n="20"/><choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> nous ayant encore reproché que ce n'est
+<lb n="21"/>que par consideration humaine que nous
+<lb n="22"/>refusons de signer le formulaire. La même <choice><abbr>S<hi rend="sup">r.</hi></abbr><expan>Sœur</expan></choice>
+<lb n="23"/>lui a dit qu'elle etoit prête de faire serment
+<lb n="24"/>en sa presence sur les Saints Evangiles que
+<lb n="25"/>ce n'est que par la seule crainte d'offencer
+<lb n="26"/>Dieu et de blesser sa conscience que nous
+<lb n="27"/>faisons ce refus; et comme elle temoignoit
+<lb n="28"/>se vouloir mettre en devoir de faire ce serment,
+<fw type="catch" place="bottom">M. de</fw><pb n="46r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f97.item"/><fw type="folio" place="top-right">46.</fw><lb n="1"/><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Paris lui a dit qu'il n'en avoit que faire.</s>
+<s xml:id="o.j3.a1664.m11.s134"><lb n="2"/><choice><abbr>Mg<hi rend="sup">r.</hi></abbr><expan>Monseigneur</expan></choice> voulant donc s'en aller, toutes se sont apro<lb n="3" break="no"/>chées avec assez de confusion, chacune s'efforçant
+<lb n="4"/>de se faire entendre, et de lui dire quelques paroles
+<lb n="5"/>pour tacher de le toucher.</s>
+<s xml:id="o.j3.a1664.m11.s135">l'une lui representant
+<lb n="6"/>l'etat deplorable où il nous met en nous privant
+<lb n="7"/>de toutes les consolations divines et humaines,
+<lb n="8"/>l'autre le supliant que s'il est vrai qu'il est
+<lb n="9"/>nôtre Pere, il nous traite donc comme des
+<lb n="10"/>Enfans.</s>
+<s xml:id="o.j3.a1664.m11.s136">Il lui a dit: Vous etes mes Enfans,
+<lb n="11"/>mais etant desobeïssantes, vous meritez d'etre
+<lb n="12"/>punies comme telles.</s>
+<s xml:id="o.j3.a1664.m11.s137">D'autres tachoient de
+<lb n="13"/>lui exprimer l'excès de la douleur où il nous
+<lb n="14"/>reduit en nous traitant si severement, par<lb n="15" break="no"/>ceque nous craignons de desobeïr aux comman<lb n="16" break="no"/>demens de Dieu, et à ceux mêmes de <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice>
+<lb n="17"/>l'Archevêque qui nous a ordonné de ne point
+<lb n="18"/>mentir en signant le formulaire sans être
+<lb n="19"/>persuadées des faits qu'il contient.</s>
+<s xml:id="o.j3.a1664.m11.s138">Sur quoi
+<lb n="20"/>nous ne saurions comprendre ni pourquoi
+<lb n="21"/>il a temoigné être satisfait de notre chere
+<lb n="22"/>Sœur Melthide lorsqu'elle a signé sans etre
+<lb n="23"/>persuadée, puisque cela etoit contraire à la de<lb n="24" break="no"/>fense qu'il nous en avoit faite, ni comment
+<lb n="25"/>depuis il a paru si mécontent de ce qu'elle
+<lb n="26"/>s'est cruë obligée de se retracter pour lui
+<lb n="27"/>faire reparation et à toute l'Eglise de la faute
+<lb n="28"/>qu'elle reconnoissoit avoir commise en signant
+<fw type="catch" place="bottom">sans</fw><pb n="46v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f98.item"/><lb n="1"/>sans croire le fait.</s>
+<s xml:id="o.j3.a1664.m11.s139">Nous avons donc fait tout
+<lb n="2"/>nôtre possible pour être entendues mais ç'a été
+<lb n="3"/>en vain car <choice><abbr>Mg<hi rend="sup">r.</hi></abbr><expan>Monseigneur</expan></choice> l'archevêque n'a point eu
+<lb n="4"/>d'egard à nos gemissemens et à nos larmes,
+<lb n="5"/>et il a toujours continué à marcher.</s>
+<s xml:id="o.j3.a1664.m11.s140">Enfin
+<lb n="6"/>une de nos Sœurs s'est aprochée de lui, et a dit:
+<lb n="7"/><choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice>, puisque vous nous traitez sans miseri<lb n="8" break="no"/>corde, et que vous ne voulez garder aucune
+<lb n="9"/>forme sur nôtre apel, accordez nous au moins
+<lb n="10"/>ce qu'on ne refuse pas à des <del rend="strikethrough">criminels</del> <choice><abbr>prisõniers</abbr><expan>prisonniers</expan></choice>,
+<lb n="11"/>qui est d'avoir un conseil libre pour deliberer
+<lb n="12"/>de nos affaires.</s>
+<s xml:id="o.j3.a1664.m11.s141">Il lui a repondu oui fort volon<lb n="13" break="no"/>tiers, je vous ferai assigner au Conseil tant que
+<lb n="14"/>vous voudrez.</s>
+<s xml:id="o.j3.a1664.m11.s142"><choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> lui a t elle repondu: Ce n'est
+<lb n="15"/>pas cela que nous demandons: Nous vous supli<lb n="16" break="no"/>ons tres humblement de nous permettre
+<lb n="17"/>d'avoir un Parloir libre dans lequel nous
+<lb n="18"/>puissions prendre avis de personnes capables
+<lb n="19"/>et intelligentes pour savoir de quelle mani<lb n="20" break="no"/>ere nous devons poursuivre nos affaires.</s>
+<s xml:id="o.j3.a1664.m11.s143">Nous
+<lb n="21"/>nous sommes de nouveau rendues apelantes
+<lb n="22"/>de la sentence que vous venez de faire pro<lb n="23" break="no"/>noncer par laquelle vous enlevez encore
+<lb n="24"/>de nos Sœurs, et vous nous privez de voix
+<lb n="25"/>active et passive.</s>
+<s xml:id="o.j3.a1664.m11.s144">Permettez nous donc <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice>
+<lb n="26"/>de poursuivre nôtre apel.</s>
+<s xml:id="o.j3.a1664.m11.s145">Vous n'avez qu'à
+<lb n="27"/>le faire lui a t il dit, comme en se moquant,
+<lb n="28"/>preparez vous de fournir des moiens pour cela,
+<fw type="catch" place="bottom">et</fw><pb n="47r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f99.item"/><fw type="folio" place="top-right">47.</fw><lb n="1"/>et moi je vous ferai voir tant d'habiles gens que
+<lb n="2"/>vous voudrez.</s>
+<s xml:id="o.j3.a1664.m11.s146">Elle lui a dit: <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice>, si vous nous
+<lb n="3"/>accordez cette demande, ordonnez donc s'il vous
+<lb n="4"/>plait que nous ayons un Parloir libre pour cela.</s>
+<s xml:id="o.j3.a1664.m11.s147"><lb n="5"/>Il n'a point repondu, mais poursuivant son che<lb n="6" break="no"/>min, il nous a encore fait des reproches des pre<lb n="7" break="no"/>tendus dereglemens de notre Maison que l'on ne
+<lb n="8"/>specifie point autrement <del rend="strikethrough"><unclear>sinon</unclear></del> qu'en disant
+<lb n="9"/>que nous n'avons point gardé le silence sur le
+<lb n="10"/>sujet de nos affaires, et que nous avons entré
+<lb n="11"/>dans les Cellules les unes des autres.</s>
+<s xml:id="o.j3.a1664.m11.s148">Enfin,
+<lb n="12"/><choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> etant à la porte, une autre Sœur a taché
+<lb n="13"/>de lui representer les traitemens injustes que
+<lb n="14"/>l'on a fait à nos Sœurs Converses que l'on
+<lb n="15"/>separe fort souvent de la Sainte Communion
+<lb n="16"/>sans sujet, et elle lui a dit, qu'on les en avoit
+<lb n="17"/>encore privées le jour de Sainte Catherine
+<lb n="18"/>parceque elles s'etoient rejouies que ma Sœur
+<lb n="19"/>Melthide s'etoit retractée.</s>
+<s xml:id="o.j3.a1664.m11.s149">Et vous, lui a dit
+<lb n="20"/><choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> l'archevêque, vous en êtes vous rejouie?</s>
+<s xml:id="o.j3.a1664.m11.s150"><lb n="21"/>Oui <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice>, lui a t elle repondu, je m'en suis
+<lb n="22"/>rejouie, je m'en rejouis apresent, et j'espere
+<lb n="23"/>que je m'en rejouirai eternellement, pouvez
+<lb n="24"/>vous dire que ce soit un mal? a t elle ajouté.</s>
+<s xml:id="o.j3.a1664.m11.s151">Oui
+<lb n="25"/>a repondu <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'archev.</abbr><expan>l'archevêque</expan></choice> c'en est un.</s>
+<s xml:id="o.j3.a1664.m11.s152">Une
+<lb n="26"/>Sœur lui a dit: <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice>, est ce par vôtre ordre
+<lb n="27"/>que l'on veut obliger nos Sœurs Converses
+<lb n="28"/>d'aller trois fois la semaine à confesse, et
+<fw type="catch" place="bottom">que</fw><pb n="47v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f100.item"/><lb n="1"/>que l'on nous empêche d'y aller depuis trois mois.</s>
+<s xml:id="o.j3.a1664.m11.s153"><lb n="2"/><choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'archev.</abbr><expan>l'archevêque</expan></choice> ne l'a point voulu écouter, mais
+<lb n="3"/>aiant fait ouvrir la porte, il est sorti assés prompte<lb n="4" break="no"/>ment, et il nous a laissées dans la douleur que l'on
+<lb n="5"/>se peut imaginer.</s>
+<s xml:id="o.j3.a1664.m11.s154">Nous voiant donc ainsi hors
+<lb n="6"/>d'esperance de pouvoir faire entendre nos plaintes
+<lb n="7"/>aux hommes, nous avons eu recours à celui dont
+<lb n="8"/>les oreilles sont toujours ouvertes à la voix des
+<lb n="9"/>pauvres et des affligez.</s>
+<s xml:id="o.j3.a1664.m11.s155">Nous avons donc été
+<lb n="10"/>aussitôt nous prosterner devant le <choice><abbr>S.</abbr><expan>Saint</expan></choice> <choice><abbr>Sacrem<hi rend="sup">t.</hi></abbr><expan>Sacrement</expan></choice>
+<lb n="11"/>où nous avons été apeler au tribunal de <choice><abbr>N. S. J. C.</abbr><expan>Nôtre Seigneur Jesus Christ</expan></choice></s>
+<s xml:id="o.j3.a1664.m11.s156"><lb n="12"/>Une de nous a proferé tout haut ces paroles
+<lb n="13"/>qui sont de nôtre <choice><abbr>P.</abbr><expan>Pere</expan></choice> <choice><abbr>S.</abbr><expan>Saint</expan></choice> Bernard: Nous en
+<lb n="14"/>apelons à vôtre tribunal Seigneur Jesus, nous
+<lb n="15"/>attendons votre Jugement et nous remettons
+<lb n="16"/>nôtre cause entre vos mains Seigneur Dieu
+<lb n="17"/>des Anges et des hommes, qui jugés selon la
+<lb n="18"/>justice, qui penetrez le fond des cœurs et dont
+<lb n="19"/>les yeux ne peuvent se tromper ni être trompez.
+<lb n="20"/>vous voyez qui sont ceux qui cherchent vos
+<lb n="21"/>seuls interêts, ou les leurs propres.</s>
+<s xml:id="o.j3.a1664.m11.s157">Ayant
+<lb n="22"/>repondu, ainsi soit il. Nous avons redoublé
+<lb n="23"/>nos soupirs et nos larmes et dans cette extrême
+<lb n="24"/>affliction nous avons offert à Dieu nos
+<lb n="25"/>vœux et nos instantes prieres, nous fortifiant
+<lb n="26"/>en même tems dans l'esperance que nous
+<lb n="27"/>avons en sa misericorde, qui nous fait dire
+<lb n="28"/>avec confiance: Que quand même il nous
+<fw type="catch" place="bottom">auroit</fw><pb n="48r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f101.item"/><fw type="folio" place="top-right">48.</fw><lb n="1"/>auroit tuées nous espererions en lui, et que nous
+<lb n="2"/>ne cesserons jamais d'attendre de lui le secours
+<lb n="3"/>et le salut, que nous ne pouvons recevoir que de
+<lb n="4"/>sa seule grace, laquelle nous lui demandons
+<lb n="5"/>continuellement, croiant avec certitude qu'il ne
+<lb n="6"/>rejette pas nos très humbles prieres, encore
+<lb n="7"/>qu'il differe de les exaucer, et reconnoissant même
+<lb n="8"/>pour une preuve de sa divine assistance la
+<lb n="9"/>resolution ferme et inébranlable qu'il nous
+<lb n="10"/>donne de lui etre fideles jusqu'à la mort, en
+<lb n="11"/>nous exposant de bon cœur pour l'amour de lui
+<lb n="12"/>à souffrir toutes sortes de mauvais traitemens
+<lb n="13"/>et à etre bannies de notre Monastere plutôt
+<lb n="14"/>que de manquer à sa sainte loy et blesser
+<lb n="15"/>la verité et nôtre conscience par une signature
+<lb n="16"/>qui seroit une reconnoissance d'un fait
+<lb n="17"/>contesté et prejudiciable à l'honneur d'un
+<lb n="18"/>grand Evêque, et dont nous ne sommes point
+<lb n="19"/>obligées de nous informer, ne pouvant en avoir
+<lb n="20"/>aucune connoissance par nous mêmes et aiant
+<lb n="21"/>satisfait par nos actes precedens et qui ont
+<lb n="22"/>été rendus publics à tout ce qui regarde la foi.</s>
+<s xml:id="o.j3.a1664.m11.s158"><lb n="23"/>Mais parceque ce refus que nous faisons de
+<lb n="24"/>cette signature est le pretexte que l'on prend
+<lb n="25"/>pour detruire nôtre Monastere, et d'autant que
+<lb n="26"/>cette violence et voye de fait, marque que le
+<lb n="27"/>dessein de <choice><abbr>Mg<hi rend="sup">r</hi></abbr><expan>Monseigneur</expan></choice> l'Archevêque n'est autre que
+<lb n="28"/>de le ruiner entierement pour satisfaire
+<fw type="catch" place="bottom">la</fw><pb n="48v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f102.item"/><lb n="1"/>la passion de ceux qui s'en sont de tout tems
+<lb n="2"/>declarés les ennemis. Nous avons cru être obligées
+<lb n="3"/>en conscience de nous y opposer, et nous avons
+<lb n="4"/>resolu de nous plaindre à toute l'Eglise, et
+<lb n="5"/>demander justice devant tous les tribunaux
+<lb n="6"/>où nous pourrons être entendues, même <choice><abbr>devãt</abbr><expan>devant</expan></choice>
+<lb n="7"/>celui de <choice><abbr>J. C.</abbr><expan>Jesus Christ</expan></choice> comme nous avons fait et faisons
+<lb n="8"/>par le present apel, voiant qu'on nous veut
+<lb n="9"/>fermer tous ceux de la terre.</s>
+<s xml:id="o.j3.a1664.m11.s159">Entendant nean<lb n="10" break="no"/>moins continuer s'il nous est possible à poursuivre
+<lb n="11"/>nôtre apel comme d'abus, que nous avons fait et
+<lb n="12"/>faisons encore d'abondant de cette derniere <choice><abbr>viol<hi rend="sup">ce.</hi></abbr><expan>violence</expan></choice>
+<lb n="13"/>nous portant de nouveau pour apelantes tant
+<lb n="14"/>comme d'abus qu'autrement.</s>
+<s xml:id="o.j3.a1664.m11.s160">Et pour faire nos
+<lb n="15"/>citations, même poursuivre nôtre apel, nous
+<lb n="16"/>avons fait et constitué nôtre procureur general
+<lb n="17"/>et special <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> N. auquel nous donnons pou<lb n="18" break="no"/>voir et puissance de pour et en nôtre nom
+<lb n="19"/>faire toutes choses contre <choice><abbr>led.</abbr><expan>ledit</expan></choice> <choice><abbr>S<hi rend="sup">gr</hi></abbr><expan>Seigneur</expan></choice> <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice>,
+<lb n="20"/>le Sieur Chamillard, la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Eugenie, la Sœur
+<lb n="21"/>Flavie Religieuse de nôtre Monastere et autres
+<lb n="22"/>que nous voions avec douleur contribuer à la
+<lb n="23"/>ruine de nôtre Maison. Protester, comme
+<lb n="24"/>nous protestons de nullité de tout ce qui s'est
+<lb n="25"/>fait jusqu'à present et de tout ce que l'on pourra
+<lb n="26"/>faire ensuite tant contre nos Meres et Sœurs
+<lb n="27"/>enlevées, que contre nous qui sommes restées
+<lb n="28"/>dans ce Monastere, et même de toute élection
+<fw type="catch" place="bottom">qui pourr</fw><pb n="49r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f103.item"/><fw type="folio" place="top-right">49.</fw><lb n="1"/>qui pourroit être faite de ladite Sœur Flavie ou
+<lb n="2"/>des autres de nos Sœurs qui ont signé le formulaire
+<lb n="3"/>comme n'en pouvant être faite aucune avant
+<lb n="4"/>le retablissement de nos Meres et Sœurs enlevées,
+<lb n="5"/>comme aussi de toute introduction d'autres
+<lb n="6"/>Religieuses soit en qualité d'abbesse, superieure,
+<lb n="7"/>Commissaire ou quelque autre que ce soit.
+<lb n="8"/>Presenter de nouvelles Requêtes au Parlement
+<lb n="9"/>et ailleurs où besoin sera, plaider, oposer, apeler,
+<lb n="10"/>élire domicile, substituer un ou plusieurs
+<lb n="11"/>Procureurs, et généralement faire pour nous
+<lb n="12"/>et en nôtre nom tout ce qu'il jugera necessaire
+<lb n="13"/>pour le retablissement de nôtre Monastere, et
+<lb n="14"/>le retablissement de nos Meres et Sœurs qu'on
+<lb n="15"/>a enlevées.</s>
+<s xml:id="o.j3.a1664.m11.s161">fait et dressé en <choice><abbr>nôtred.</abbr><expan>nôtredit</expan></choice> Monastere
+<lb n="16"/>le même jour et an que dessus.</s>
+<s xml:id="o.j3.a1664.m11.s162">Et relu et signé
+<lb n="17"/>de nos seings le 5. Decembre 1664.</s>
+<s xml:id="o.j3.a1664.m11.s163">Trente cinq
+<lb n="18"/>Religieuses ont signé.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j3.a1664.m11">
+<head><s xml:id="m.j3.a1664.m11.s001" corresp="#o.j3.a1664.m11.s001">Onzième acte, du 18 novembre 1664.</s></head>
+<p><s xml:id="m.j3.a1664.m11.s002" corresp="#o.j3.a1664.m11.s002">Aujourd'hui, mardi dix-huit novembre 1664.</s>
+<pb n="34r"/><s xml:id="m.j3.a1664.m11.s003" corresp="#o.j3.a1664.m11.s003">Nous, prieure et religieuses de Port-Royal du Saint-Sacrement, étant à Port-Royal des Champs, soussignées, assemblées en chapitre en notre chapitre dudit monastère, avons conféré et délibéré entre nous de ce que nous avons à faire au sujet de l'ordonnance ou sentence rendue contre nous hier par Monseigneur Hardouin de Péréfixe de Beaumont, archevêque de Paris, qui nous a été lue et laissée ce matin par M. Guillaume de La Brunetière, prêtre, l'un des vicaires généraux de mondit seigneur ; et après nous être prosternées devant Dieu et avoir imploré son secours, nous nous sommes trouvées obligées en conscience de nous porter appelantes de ladite sentence ou ordonnance, tant comme d'abus qu'autrement, comme nous en appelons par ces présentes, en adhérant à notre appel verbal fait lors de la remise de la copie de ladite ordonnance ou sentence dudit seigneur archevêque, pour les causes et raisons à déduire en temps et lieu ; et pour relever notre appel au Parlement et partout ailleurs où il appartiendra, devant les tribunaux ecclésiastiques ou séculiers dont nous espérons justice, faire intimer sur celui-ci qui il appartiendra et poursuivre l'affaire jusqu'à l'arrêt définitif, plaider, s'opposer, appeler, élire domicile, substituer un ou plusieurs procureurs, nous avons fait et constitué notre procureur général et spécial M. N., auquel nous donnons pouvoir de ce faire et de faire en outre tout ce qu'il appartiendra en pareil cas ; et nous avons confirmé et confirmons, en tant que de besoin, l'appel contenu dans l'acte capitulaire du 9 septembre 1664 et les autres actes faits par nous en conséquence, pour nous joindre à tout ce qui a été fait par nos sœurs les religieuses de Port-Royal de Paris et l'approuver de notre part, depuis la procédure abusive et insoutenable faite contre notre mère abbesse et nos sœurs les religieuses, et la dureté exercée contre elles depuis leur enlèvement.</s>
+<s xml:id="m.j3.a1664.m11.s004" corresp="#o.j3.a1664.m11.s004">Fait et délibéré en notredit monastère de Port-Royal des Champs, relu et signé de nos seings dans notredit chapitre, où nous étions assemblées au son de la cloche, les jour et an que dessus.</s></p>
+<p><s xml:id="m.j3.a1664.m11.s005" corresp="#o.j3.a1664.m11.s005">Toutes les religieuses ont signé.</s>
+<pb n="34v"/></p>
+<head><s xml:id="m.j3.a1664.m11.s006" corresp="#o.j3.a1664.m11.s006">Douzième acte, du 29 novembre 1664.</s></head>
+<p><s xml:id="m.j3.a1664.m11.s007" corresp="#o.j3.a1664.m11.s007">Aujourd'hui, samedi vingt-neuf novembre 1664.</s>
+<s xml:id="m.j3.a1664.m11.s008" corresp="#o.j3.a1664.m11.s008">Nous, soussignées, religieuses de l'abbaye et monastère de Port-Royal du Saint-Sacrement de Paris, après la dernière violence que l'on vient de faire dans notre monastère de Paris, d'où Monseigneur l'archevêque, au préjudice de l'appel comme d'abus que nous avons interjeté et de toutes les procédures sans exemple qu'il a faites en ce monastère, dont la Cour est saisie et que nous avons réitérées, a encore enlevé nos chères sœurs Françoise de Sainte-Claire, Madeleine de Sainte-Mechtilde et Anne-Marie de Sainte-Eustochie.</s>
+<s xml:id="m.j3.a1664.m11.s009" corresp="#o.j3.a1664.m11.s009">Nous avons cru devoir faire un récit fidèle de ce qui s'y est passé, et en dresser le présent acte en forme de procès-verbal pour le joindre à nos actes précédents, afin d'y avoir recours en temps et lieu.</s></p>
+<p><s xml:id="m.j3.a1664.m11.s010" corresp="#o.j3.a1664.m11.s010">Monseigneur l'archevêque étant venu hier, vendredi vingt-huit dudit mois, vers neuf heures du matin, ce que l'on tâcha de nous cacher en faisant préparer à dîner pour une personne de considération qui était avec M. Chamillard, sans dire que c'était Monsieur de Paris.</s>
+<pb n="35r"/><s xml:id="m.j3.a1664.m11.s011" corresp="#o.j3.a1664.m11.s011">Il demeura jusque vers quatre heures avec les religieuses de Sainte-Marie et avec celles qui ont signé, en présence desquelles il envoya quérir ma sœur de Sainte-Mechtilde et ma sœur Angélique de Saint-Alexis, pour vérifier diverses choses qu'on venait de lui dire d'elles et d'autres de nos sœurs.</s>
+<s xml:id="m.j3.a1664.m11.s012" corresp="#o.j3.a1664.m11.s012">Il parla d'abord à la sœur Angélique de Saint-Alexis de ce que la sœur de Saint-Joseph, l'une de celles qui ont signé et qui n'est pas associée, venait de lui dire de cette dernière, à savoir qu'elle lui avait dit que Monsieur de Paris lui avait promis une abbaye si elle signait ; ce qui se trouva faux, et ma sœur Angélique lui expliqua ce qui avait donné lieu à cette fausseté, ce dont il fut satisfait.</s>
+<s xml:id="m.j3.a1664.m11.s013" corresp="#o.j3.a1664.m11.s013">Après cela, on l'accusa d'avoir parlé à ma sœur Mechtilde pour la porter à se rétracter, ce qu'elle nia en disant qu'elle priait Dieu de l'abîmer sur-le-champ si elle lui en avait dit une seule parole.</s>
+<s xml:id="m.j3.a1664.m11.s014" corresp="#o.j3.a1664.m11.s014">Ma sœur Mechtilde dit aussi qu'elle priait Dieu de la punir si cela n'était pas faux.</s>
+<s xml:id="m.j3.a1664.m11.s015" corresp="#o.j3.a1664.m11.s015">La mère Eugénie soutint ensuite à ma sœur Mechtilde que le soir de la veille de ce jour, elle avait manqué d'aller au réfectoire, et que pendant ce temps-là elle avait parlé à ma sœur Marie-Gabrielle.</s>
+<s xml:id="m.j3.a1664.m11.s016" corresp="#o.j3.a1664.m11.s016">À quoi elle répondit que cela ne pouvait pas être, puisqu'elle savait bien qu'elle avait servi à la seconde table, et que si elle ne l'avait pas vue à la première, c'est qu'on avait voulu qu'elle soupât parce qu'elle se trouvait mal, et qu'ainsi elle s'était mise à la table de celles qui soupent.</s>
+<s xml:id="m.j3.a1664.m11.s017" corresp="#o.j3.a1664.m11.s017">Et pour ma sœur Marie-Gabrielle, on vérifia qu'étant à l'infirmerie, elle n'avait point été au réfectoire ce jour-là.</s>
+<pb n="35v"/><s xml:id="m.j3.a1664.m11.s018" corresp="#o.j3.a1664.m11.s018">On fit d'autres éclaircissements semblables sur divers mensonges inventés par celles qui semblent vouloir contribuer à la ruine de notre maison, et qui ont été néanmoins tout le fondement des plaintes que l'on nous a faites aujourd'hui et que l'on a prises pour prétexte des nouvelles violences que l'on a exercées contre nous.</s>
+<s xml:id="m.j3.a1664.m11.s019" corresp="#o.j3.a1664.m11.s019">Nous pensions qu'après une si longue visite on nous laisserait en repos au moins quelques jours.</s>
+<s xml:id="m.j3.a1664.m11.s020" corresp="#o.j3.a1664.m11.s020">Mais aujourd'hui, dès sept heures et quart du matin, avant le jour, Monseigneur l'archevêque est venu en notredit monastère pendant que nous disions prime ; on est venu en avertir la mère Eugénie, et en même temps la sœur Flavie est sortie.</s>
+<s xml:id="m.j3.a1664.m11.s021" corresp="#o.j3.a1664.m11.s021">Après quoi la mère Eugénie a fait sonner le chapitre, qu'on avait apparemment réservé pour ce jour-là, car selon l'ordre on aurait dû le tenir le vendredi.</s>
+<s xml:id="m.j3.a1664.m11.s022" corresp="#o.j3.a1664.m11.s022">Nous nous y sommes toutes rendues comme à l'ordinaire, pensant seulement y aller pour nous accuser de nos fautes à la mère Eugénie, à laquelle nous rendons ce devoir extérieur, quoique nous ne la reconnaissions nullement pour supérieure, ayant protesté au commencement que c'était sans préjudice de nos protestations et appels que nous lui laissions faire cette fonction.</s>
+<pb n="36r"/><s xml:id="m.j3.a1664.m11.s023" corresp="#o.j3.a1664.m11.s023">Une fois ainsi assemblées, on a commencé à faire la lecture de notre règle selon la coutume ; mais au même moment, on est venu avertir la mère Eugénie que Monseigneur l'archevêque était entré.</s>
+<s xml:id="m.j3.a1664.m11.s024" corresp="#o.j3.a1664.m11.s024">Elle, qui apparemment n'ignorait pas le sujet pour lequel il venait et qui l'attendait, n'est pas allée le recevoir, mais a laissé continuer la lecture de la règle.</s>
+<s xml:id="m.j3.a1664.m11.s025" corresp="#o.j3.a1664.m11.s025">Monsieur l'archevêque, qui était donc entré par la porte de la clôture, et avec lui M. de La Brunetière, son grand vicaire, M. Chamillard, l'aumônier de Monseigneur et son porte-croix, ma sœur Flavie les conduisant avec une chandelle pour les éclairer, est allé droit au chœur, où il est demeuré un peu de temps à genoux avec les ecclésiastiques susdits, excepté M. Chamillard, qui est entré dans le vestibule où il s'est posté à la porte du chapitre pour empêcher qu'aucune de nous ne sortît.</s>
+<s xml:id="m.j3.a1664.m11.s026" corresp="#o.j3.a1664.m11.s026">Nous avons été aussi surprises qu'on peut l'imaginer de voir entrer si inopinément celui dont nous pouvions bien croire qu'il ne venait pas comme un bon pasteur pour consoler et fortifier ses brebis, mais plutôt comme un juge sévère et inexorable pour les disperser et ajouter, s'il était possible, de nouvelles chaînes à la captivité où nous sommes réduites et retenues.</s>
+<s xml:id="m.j3.a1664.m11.s027" corresp="#o.j3.a1664.m11.s027">Quelques-unes d'entre nous sont sorties sur-le-champ du chapitre pour aller quérir leurs manteaux et leurs grands voiles, qu'elles n'avaient pas apportés, ne s'étant pas attendues à une telle occasion.</s>
+<s xml:id="m.j3.a1664.m11.s028" corresp="#o.j3.a1664.m11.s028">M. Chamillard a d'abord voulu les empêcher de sortir, mais elles ont enfin surmonté sa résistance.</s>
+<pb n="36v"/><s xml:id="m.j3.a1664.m11.s029" corresp="#o.j3.a1664.m11.s029">Ensuite on a fait sortir les sœurs converses, auxquelles la sœur Marie-Dorothée a commandé, de la part de Monsieur l'archevêque, de se retirer dans l'avant-chœur et de n'en point sortir.</s>
+<s xml:id="m.j3.a1664.m11.s030" corresp="#o.j3.a1664.m11.s030">Quand toutes les sœurs de chœur ont été rassemblées dans le chapitre, Monseigneur l'archevêque y est entré avec ses ecclésiastiques.</s>
+<s xml:id="m.j3.a1664.m11.s031" corresp="#o.j3.a1664.m11.s031">Quelques-unes de nos sœurs ont été extraordinairement effrayées d'un procédé si étrange et, n'en pouvant attendre que des suites très affligeantes, elles en ont par avance répandu des larmes en abondance.</s>
+<s xml:id="m.j3.a1664.m11.s032" corresp="#o.j3.a1664.m11.s032">Il y en a même eu qui en ont été si fort saisies qu'elles en sont tombées malades, et l'une d'entre elles est tombée évanouie dans le chapitre.</s>
+<s xml:id="m.j3.a1664.m11.s033" corresp="#o.j3.a1664.m11.s033">On est aussitôt accouru auprès d'elle pour la faire revenir à elle, et l'on a mis plus d'un quart d'heure avant de pouvoir l'emmener à l'infirmerie, où la mère Eugénie est allée la conduire.</s>
+<s xml:id="m.j3.a1664.m11.s034" corresp="#o.j3.a1664.m11.s034">Ce qui a duré en tout près d'une demi-heure, pendant laquelle Monseigneur l'archevêque est demeuré assis sur son siège sans dire une seule parole, sinon pour demander le nom de celle qui s'était évanouie.</s>
+<s xml:id="m.j3.a1664.m11.s035" corresp="#o.j3.a1664.m11.s035">Aussitôt que la mère Eugénie est revenue, il a commencé à parler ainsi.</s>
+<pb n="37r"/><s xml:id="m.j3.a1664.m11.s036" corresp="#o.j3.a1664.m11.s036">« Mes sœurs, c'est avec une douleur extrême que je vous traiterai de la manière que je vais le faire ; mais je suis obligé de mettre ordre aux dérèglements de cette maison, et je crois devoir user de remèdes extrêmes pour remédier aux maux extrêmes qui s'y trouvent. »</s>
+<s xml:id="m.j3.a1664.m11.s037" corresp="#o.j3.a1664.m11.s037">Monseigneur a ensuite exposé ces prétendus dérèglements, qui sont fondés sur les soupçons et les rapports que la mère Eugénie, la sœur Flavie et ses adhérentes lui ont faits de nous, et de la fausseté de quelques-uns desquels Monseigneur l'archevêque avait lui-même eu des preuves convaincantes par l'entretien de la veille, comme il a été dit ci-dessus.</s>
+<s xml:id="m.j3.a1664.m11.s038" corresp="#o.j3.a1664.m11.s038">L'une de nos sœurs anciennes a voulu là-dessus représenter quelques raisons à Monseigneur l'archevêque pour nous justifier ; mais il n'a pas voulu l'écouter et lui a dit qu'elle dirait ce qu'elle voudrait après qu'il aurait parlé.</s>
+<s xml:id="m.j3.a1664.m11.s039" corresp="#o.j3.a1664.m11.s039">Il nous a néanmoins refusé cela tout du long, n'ayant pas voulu nous permettre de lui représenter aucune raison pour notre justification.</s>
+<s xml:id="m.j3.a1664.m11.s040" corresp="#o.j3.a1664.m11.s040">Il a donc continué son discours sur ce sujet, disant que, lorsqu'il nous avait commandé la signature du Formulaire, nous nous étions excusées d'obéir à cet ordre par crainte d'offenser Dieu : « En quoi il est certain, nous a-t-il dit, que vous vous conduisez par une maxime d'erreur.</s>
+<s xml:id="m.j3.a1664.m11.s041" corresp="#o.j3.a1664.m11.s041">Mais enfin, vous avez des lumières toutes particulières là-dessus, et vous vous croyez plus capables de savoir s'il y a du mal à faire ce qu'on vous commande que vos supérieurs légitimes et tous vos confesseurs et directeurs, qui vous assurent du contraire.</s>
+<pb n="37v"/><s xml:id="m.j3.a1664.m11.s042" corresp="#o.j3.a1664.m11.s042">Eh bien, supposez qu'il y ait du mal à signer le Formulaire ; vous le prétendez ainsi, je vous l'accorde, à la bonne heure, quoique je ne sois pas de votre sentiment en cela.</s>
+<s xml:id="m.j3.a1664.m11.s043" corresp="#o.j3.a1664.m11.s043">Mais pourrez-vous dire que, lorsque je vous commande quelque chose, comme d'observer vos constitutions et vos règles, il y a du mal à y obéir ? »</s>
+<s xml:id="m.j3.a1664.m11.s044" corresp="#o.j3.a1664.m11.s044">Sur quoi Monseigneur nous a encore représenté les mêmes prétendus désordres, qui sont les soupçons que l'on a que nous entrons quelquefois dans les cellules les unes des autres et que nous nous entretenons de matières de théologie, dans laquelle, n'étant pas fondées, nous ne pouvons, dit-on, que faire beaucoup de fautes lorsque nous en parlons et en écrivons, comme on veut nous faire croire que nous l'avons fait, et que nous avons cherché des moyens indignes de religieuses pour faire passer ces écrits et en recevoir.</s>
+<s xml:id="m.j3.a1664.m11.s045" corresp="#o.j3.a1664.m11.s045">Ensuite de cela, Monseigneur nous a représenté comme un crime d'avoir tâché d'apprendre des nouvelles de ce qui regarde nos affaires et des desseins que l'on avait sur nous, et de nous être communiqué les unes aux autres ce que nous avons su, pour tâcher d'aviser ensemble à ce que nous devions faire pour notre conduite.</s>
+<pb n="38r"/><s xml:id="m.j3.a1664.m11.s046" corresp="#o.j3.a1664.m11.s046">« Car, a-t-il ajouté, ce qui vous fortifie dans votre désobéissance, et ce qui a donné lieu à ce qu'a fait la sœur Mechtilde, laquelle a mis autant de soin à se joindre à vous qu'elle en avait mis à se retirer des sœurs de Sainte-Marie et des autres qui ont signé. »</s>
+<s xml:id="m.j3.a1664.m11.s047" corresp="#o.j3.a1664.m11.s047">Après cela, il s'est plaint de ce que nous n'obéissions pas à la mère Eugénie, qu'il qualifie toujours de supérieure de Port-Royal, quoiqu'il sache que nous lui avons protesté, comme nous le faisons encore, que nous ne la reconnaissons point en cette qualité et que nous sommes résolues à ne lui obéir que dans les choses extérieures qui ne seraient point contraires à nos règles et à l'appel comme d'abus que nous avons interjeté de la commission qu'il lui a donnée.</s>
+<s xml:id="m.j3.a1664.m11.s048" corresp="#o.j3.a1664.m11.s048">Puis il nous a dit qu'ayant ôté, il y a trois mois, celles d'entre nous qu'il avait jugées les plus attachées aux sentiments des défenseurs de Jansénius, et voyant néanmoins que nous persistons dans l'attachement aux opinions de ces personnes, il se croyait obligé de remédier aux dérèglements qu'il avait reconnus dans cette maison, dérèglements qu'il nous a dits tels que l'on ne pouvait en voir de plus grands dans une maison de religion ; et qu'on n'avait jamais ouï parler dans l'Église de Dieu d'une désobéissance pareille à celle dont il nous accuse, étant, dit-il, sans exemple que des religieuses se soient mises au-dessus des commandements de leurs supérieurs légitimes pour faire en tout ce qu'il leur plaît.</s>
+<pb n="38v"/><s xml:id="m.j3.a1664.m11.s049" corresp="#o.j3.a1664.m11.s049">Il a ensuite dit à son grand vicaire de lire l'ordonnance qu'il avait faite à ce sujet, dans laquelle, après avoir exposé les mêmes prétendus dérèglements, il ordonnait à nos trois sœurs ci-dessus nommées de se retirer sur-le-champ dans les maisons où on les conduirait ; nous jugeant de nouveau incapables de participer aux sacrements, il nous prive aussi de voix active et passive.</s>
+<s xml:id="m.j3.a1664.m11.s050" corresp="#o.j3.a1664.m11.s050">Nous avons aussitôt interrompu cette lecture pour nous porter appelantes de cette sentence, et nous avons dit tout d'une voix : « Monseigneur, nous en appelons, nous en appelons. »</s>
+<s xml:id="m.j3.a1664.m11.s051" corresp="#o.j3.a1664.m11.s051">Mais Monseigneur l'archevêque n'a point voulu nous entendre, pas plus qu'il n'avait voulu, un peu auparavant, écouter ce que ma sœur Mechtilde avait tâché de lui représenter, pour lui témoigner qu'elle ne s'était rétractée que par le seul mouvement de sa conscience, sans incitation ni persuasion de personne, et que pendant les neuf jours qu'elle avait pris pour se résoudre à cette action, par une retraite qu'elle avait faite à cette intention, elle n'avait communiqué son dessein à aucune de nous.</s>
+<pb n="39r"/><s xml:id="m.j3.a1664.m11.s052" corresp="#o.j3.a1664.m11.s052">Monseigneur l'archevêque nous a donc imposé silence pour faire continuer la lecture de son ordonnance, laquelle étant finie, une sœur a dit tout haut : « Monseigneur, je vous supplie très humblement de nous traiter toutes de la même sorte, puisque nous sommes toutes dans les mêmes sentiments et aussi coupables les unes que les autres. »</s>
+<s xml:id="m.j3.a1664.m11.s053" corresp="#o.j3.a1664.m11.s053">Monseigneur l'archevêque répondit : « Oui, je vous l'accorde fort volontiers, je veux bien vous traiter toutes de la même sorte ; ce ne pourra néanmoins être aujourd'hui, car je n'ai pas de place ; mais je vous assure que si vous persistez dans vos sentiments, je vous satisferai bientôt. » Et se retournant vers M. le grand vicaire : « Elles me demandent, a-t-il ajouté, que je leur fasse à toutes un même traitement, et je leur accorderai ce qu'elles demandent avant peu, si elles ne changent pas. »</s>
+<s xml:id="m.j3.a1664.m11.s054" corresp="#o.j3.a1664.m11.s054">Quelque temps après, Monseigneur nous a encore dit deux ou trois fois que nous verrions bientôt des preuves de ce qu'il nous avait dit.</s>
+<pb n="39v"/><s xml:id="m.j3.a1664.m11.s055" corresp="#o.j3.a1664.m11.s055">Sur quoi, prévoyant qu'il pourrait peut-être abuser de ce mouvement de tendresse que nous avons témoigné envers nos sœurs pour infirmer nos actes de protestation, et prétendre par là que nous avons acquiescé aux violences dont on use envers nous et aux changements que l'on fait dans cette maison par un mouvement libre et volontaire, nous nous croyons obligées de déclarer que ce n'a nullement été notre pensée, et qu'encore que nous estimions trop le bonheur de celles qui souffrent pour ne pas désirer de participer à leurs souffrances, nous ne prétendons pas néanmoins déroger par là à nos actes de protestation, opposition et appel, dans lesquels nous persistons et voulons toujours demeurer.</s>
+<s xml:id="m.j3.a1664.m11.s056" corresp="#o.j3.a1664.m11.s056">La même sœur qui avait fait cette proposition à Monseigneur l'archevêque lui a dit de plus : « Monseigneur, il viendra un jour où vous reconnaîtrez notre innocence. »</s>
+<s xml:id="m.j3.a1664.m11.s057" corresp="#o.j3.a1664.m11.s057">« Ma bonne sœur, lui a répondu Monseigneur l'archevêque, j'appréhende extrêmement ce jour-là pour vous. »</s>
+<s xml:id="m.j3.a1664.m11.s058" corresp="#o.j3.a1664.m11.s058">« Monseigneur, lui a-t-elle dit, nous sommes, grâce à Dieu, en repos de conscience sur le sujet pour lequel vous nous punissez. »</s>
+<s xml:id="m.j3.a1664.m11.s059" corresp="#o.j3.a1664.m11.s059">« Ma sœur, lui a-t-il répondu quatre ou cinq fois, croyez-moi, je crains bien ce jour-là pour vous. »</s>
+<s xml:id="m.j3.a1664.m11.s060" corresp="#o.j3.a1664.m11.s060">Ayant dit cela, il a voulu procéder à l'enlèvement de nos chères sœurs, dont nous pouvons dire qu'il n'a pas été moins violent que celui qui fut fait le 26 août dernier : car si Monsieur de Paris n'a pas amené aujourd'hui une troupe d'archers, comme il fit alors, pour investir notre maison, les filles de Sainte-Marie et quelques-unes de nos sœurs qui ont signé le formulaire ont presque fait contre nous tout ce que nous aurions pu attendre des ministres de la puissance séculière.</s>
+<pb n="40r"/><s xml:id="m.j3.a1664.m11.s061" corresp="#o.j3.a1664.m11.s061">Car, ne s'étant pas contentées de contribuer au dessein qu'il paraît que l'on avait formé de nous surprendre d'une si étrange manière, elles nous ont traitées comme on ferait des criminelles que l'on veut arrêter, ayant fermé à clef toutes les portes du cloître, excepté une, qui était gardée par la sœur Jacqueline, outre celle du chapitre, à laquelle il y avait trois religieuses de Sainte-Marie qui empêchaient par la force qu'aucune de nous ne sortît, fût-ce pour aller chercher les bréviaires de celles qu'on allait enlever ; et quelques-unes de nous ayant voulu s'opposer à une conduite si déraisonnable, une religieuse de Sainte-Marie s'est écriée : « Monseigneur, Monseigneur ! » ; mais Monsieur de Paris ne l'a point entendue, car il était alors fort occupé à soutenir à ma sœur Eustoquie ce qu'il prétendait qu'elle lui avait dit touchant la signature du formulaire, à savoir que, quand toute l'Église l'aurait fait, elle ne s'y rendrait pas.</s>
+<s xml:id="m.j3.a1664.m11.s062" corresp="#o.j3.a1664.m11.s062">Elle lui a répondu fortement, quoique avec respect, qu'elle n'avait jamais dit cela, mais seulement l'avait assuré que, quand elle verrait la signature de M. Arnauld et celle de nos mères, elle ne ferait pas autre chose que ce qu'elle avait fait, puisque cela ne l'obligerait pas davantage à la foi humaine d'un fait contesté, dont elle ne croit pas qu'on ait le droit d'exiger d'elle la reconnaissance.</s>
+<s xml:id="m.j3.a1664.m11.s063" corresp="#o.j3.a1664.m11.s063">Monsieur de Paris est entré en discussion là-dessus.</s>
+<s xml:id="m.j3.a1664.m11.s064" corresp="#o.j3.a1664.m11.s064">Il n'a néanmoins guère écouté les raisons qu'elle tâchait de lui représenter.</s>
+<pb n="40v"/><s xml:id="m.j3.a1664.m11.s065" corresp="#o.j3.a1664.m11.s065">Enfin elle l'a supplié très humblement de lui permettre de dire quelque chose à toute la communauté, et, ayant demandé pardon aux sœurs des sujets de mauvaise édification qu'elle avait pu leur donner, elle les a assurées en même temps qu'elle ne regarde que Dieu seul dans le refus qu'elle fait de signer le formulaire ; mais on n'a pas écouté ce qu'elle voulait dire.</s>
+<s xml:id="m.j3.a1664.m11.s066" corresp="#o.j3.a1664.m11.s066">Pendant que Monseigneur lui parlait ainsi, ma sœur Melthide, qui était dans une tranquillité et une joie inimaginables, s'est approchée pour le supplier très humblement de lui permettre d'aller chercher son bréviaire dans sa cellule, lui disant que, s'il se défiait de sa fidélité, il pouvait la faire accompagner par qui il lui plairait.</s>
+<s xml:id="m.j3.a1664.m11.s067" corresp="#o.j3.a1664.m11.s067">Monseigneur a facilement accordé ce qu'elle demandait, ainsi qu'à ma sœur Françoise-Claire, qui l'a supplié de trouver bon qu'elle allât changer d'habits.</s>
+<s xml:id="m.j3.a1664.m11.s068" corresp="#o.j3.a1664.m11.s068">Quelques-unes de nous les ont suivies, malgré la résistance qu'ont voulu y apporter les filles de Sainte-Marie, dont l'une les a suivies de loin et, voyant que certaines étaient entrées dans les cellules de celles qui s'en allaient pour leur apporter les choses absolument nécessaires, est aussitôt allée dire à Monseigneur l'archevêque : « Monseigneur, elles sont quatre ou cinq dans les cellules de celles que vous avez nommées pour sortir. »</s>
+<pb n="41r"/><s xml:id="m.j3.a1664.m11.s069" corresp="#o.j3.a1664.m11.s069">Sur quoi l'une de nous a dit : « Monseigneur, il est bien juste que nous rendions ce dernier service à nos sœurs. »</s>
+<s xml:id="m.j3.a1664.m11.s070" corresp="#o.j3.a1664.m11.s070">« Vous êtes, lui a-t-il répondu, des désobéissantes, vous êtes de méchantes religieuses. »</s>
+<s xml:id="m.j3.a1664.m11.s071" corresp="#o.j3.a1664.m11.s071">Elle s'est retirée pour ne pas donner lieu d'en dire davantage ; néanmoins, un peu après, comme il vit qu'elle suivait toujours, il lui a dit plusieurs fois : « Retirez-vous, je vous le commande. »</s>
+<s xml:id="m.j3.a1664.m11.s072" corresp="#o.j3.a1664.m11.s072">Ce qui n'a pas empêché qu'elle et une autre sœur ne fussent présentes à tout ce qui s'est passé jusqu'à la sortie par la porte.</s>
+<s xml:id="m.j3.a1664.m11.s073" corresp="#o.j3.a1664.m11.s073">Cependant, hormis ces deux-là, nous étions toutes enfermées dans le chapitre, où Monseigneur l'archevêque nous avait commandé de demeurer avec M. le grand vicaire.</s>
+<s xml:id="m.j3.a1664.m11.s074" corresp="#o.j3.a1664.m11.s074">Et comme si l'on avait eu peur que nous ne rompions les portes, une ou deux religieuses de Sainte-Marie sont demeurées pour les garder.</s>
+<s xml:id="m.j3.a1664.m11.s075" corresp="#o.j3.a1664.m11.s075">Nos sœurs étant ensuite descendues du dortoir, tandis que Monseigneur l'archevêque les conduisait pour les faire sortir par la porte de la clôture, et non par celle des sacrements comme c'est la coutume, quelques-unes de nos sœurs converses qui n'étaient pas demeurées dans l'avant-chœur sont venues se jeter dans les bras de nos pauvres sœurs pour leur dire le dernier adieu, avec des cris et des pleurs que l'excès de la douleur ne leur permettait pas d'étouffer.</s>
+<pb n="41v"/><s xml:id="m.j3.a1664.m11.s076" corresp="#o.j3.a1664.m11.s076">Monseigneur l'archevêque s'est fort irrité de cela et leur a dit plusieurs fois : « Allez-vous-en, allez-vous-en, retirez-vous d'ici, je vous le commande. »</s>
+<s xml:id="m.j3.a1664.m11.s077" corresp="#o.j3.a1664.m11.s077">Il a même menacé l'une d'elles de lui ôter son habit si elle n'obéissait à l'instant.</s>
+<s xml:id="m.j3.a1664.m11.s078" corresp="#o.j3.a1664.m11.s078">Comme il était près de la porte, il a dit à ma sœur Melthide que c'était là ce qui lui avait valu sa rétractation, et qu'elle pouvait voir si elle se trouvait bien de s'être ainsi rétractée, se plaignant fort d'une telle désobéissance.</s>
+<s xml:id="m.j3.a1664.m11.s079" corresp="#o.j3.a1664.m11.s079">Elle s'est aussitôt mise à genoux et lui a dit : « Monseigneur, vous voyez bien que je vous obéis maintenant avec joie ; quand j'ai signé le formulaire, je vous ai obéi avec beaucoup de répugnance, parce que j'étais dans le trouble et que j'agissais contre ma conscience ; mais à présent je suis ravie de pouvoir vous témoigner la disposition où je suis, et de vous donner des preuves de mon respect et de ma soumission dans toutes les choses qui ne blesseront point ma conscience ni la vérité. »</s>
+<pb n="42r"/><s xml:id="m.j3.a1664.m11.s080" corresp="#o.j3.a1664.m11.s080">Étant prête à sortir, elle s'est encore jetée à ses pieds pour lui demander sa bénédiction ; puis elle s'est retournée pour voir de quel côté était la sœur Flavie, et, s'étant approchée d'elle, elle lui a dit en l'embrassant avec joie : « Ma sœur, pour vous témoigner que je n'ai nul ressentiment contre vous, je vous embrasse de tout mon cœur, et je vous assure que je conserverai toujours pour vous la charité que je vous dois. »</s>
+<s xml:id="m.j3.a1664.m11.s081" corresp="#o.j3.a1664.m11.s081">Ma sœur Eustoquie a fait la même chose, et, ayant demandé la bénédiction à Monseigneur l'archevêque, elle l'a assuré qu'elle embrasserait de bon cœur la solitude dans laquelle il allait l'enfermer, et qu'elle espérait qu'étant plus dégagée des occupations extérieures et plus appliquée à Dieu, elle se fortifierait encore davantage dans l'amour de sa vérité et dans la résolution qu'il lui a donnée de s'exposer à tout plutôt que de la blesser le moins du monde.</s>
+<s xml:id="m.j3.a1664.m11.s082" corresp="#o.j3.a1664.m11.s082">Nos chères sœurs sont ainsi sorties toutes deux.</s>
+<s xml:id="m.j3.a1664.m11.s083" corresp="#o.j3.a1664.m11.s083">Et peu de temps après est arrivée ma sœur Françoise de Sainte-Claire, à qui Monseigneur a fort recommandé de garder le silence, qu'il dit n'avoir pu venir à bout de lui faire observer dans cette maison.</s>
+<s xml:id="m.j3.a1664.m11.s084" corresp="#o.j3.a1664.m11.s084">Et après l'avoir fait sortir, il est revenu au chapitre, où nous étions enfermées avec M. le grand vicaire, auprès de qui plusieurs sont allées se plaindre des accusations que l'on porte contre nous, dont elles lui représentaient la fausseté.</s>
+<s xml:id="m.j3.a1664.m11.s085" corresp="#o.j3.a1664.m11.s085">Il a eu la bonté de nous écouter sans se rebuter de nos importunités, quoiqu'il ne nous ait néanmoins dit aucune parole de consolation, ne nous ayant rien répondu d'autre que : « Obéissez, et vous vous délivrerez de tout ce que vous souffrez. »</s>
+<pb n="42v"/><s xml:id="m.j3.a1664.m11.s086" corresp="#o.j3.a1664.m11.s086">Une sœur lui a dit : « Puisque Dieu permet qu'on nous accuse faussement, nous le souffrirons pour l'amour de lui ; mais au moins, Monsieur, qu'on ne nous refuse pas la liberté acquise à toutes les personnes opprimées, qui est de pouvoir demander justice par la voie de l'appel. »</s>
+<s xml:id="m.j3.a1664.m11.s087" corresp="#o.j3.a1664.m11.s087">« Vous n'avez qu'à poursuivre votre appel tant que vous voudrez », lui a-t-il dit.</s>
+<s xml:id="m.j3.a1664.m11.s088" corresp="#o.j3.a1664.m11.s088">« Quoi ! Monsieur, lui a-t-elle répliqué, ne voyez-vous pas l'impuissance où l'on nous met de pouvoir le faire ?</s>
+<s xml:id="m.j3.a1664.m11.s089" corresp="#o.j3.a1664.m11.s089">Monseigneur l'archevêque ne se contente pas de nous traiter contre toutes les formes et de n'en garder aucune sur notre appel, il nous ôte encore la liberté de le poursuivre, et même celle de faire connaître au monde notre oppression.</s>
+<s xml:id="m.j3.a1664.m11.s090" corresp="#o.j3.a1664.m11.s090">Je vous supplie très humblement, Monsieur, si vous avez pour nous quelque bonté, de vouloir bien vous employer auprès de Monseigneur pour obtenir qu'il nous accorde ce que nous avons si souvent demandé, c'est-à-dire un parloir libre pour consulter et délibérer de nos affaires avec des personnes capables et intelligentes, puisque, ignorantes comme nous le sommes, nous ne pouvons satisfaire à ce qui nous est absolument nécessaire sans prendre avis de quelqu'un. »</s>
+<s xml:id="m.j3.a1664.m11.s091" corresp="#o.j3.a1664.m11.s091">Il lui a dit : « Consultez ceux qui vous ont conseillées jusqu'à présent : vous avez si bien fait vos affaires ! »</s>
+<pb n="43r"/><s xml:id="m.j3.a1664.m11.s092" corresp="#o.j3.a1664.m11.s092">Elle lui a encore représenté que l'on nous tient dans une captivité qui nous ôte tout moyen de pouvoir le faire.</s>
+<s xml:id="m.j3.a1664.m11.s093" corresp="#o.j3.a1664.m11.s093">Et comme elle le suppliait toujours d'avoir la bonté d'en parler à Monseigneur l'archevêque, il lui a dit : « Faites-le vous-même ; votre demande est raisonnable, je n'ai que faire d'être votre intermédiaire auprès de Monsieur l'archevêque pour cela. »</s>
+<s xml:id="m.j3.a1664.m11.s094" corresp="#o.j3.a1664.m11.s094">Au même moment on l'a interrompu, et comme quelques autres lui représentaient que l'on ne détruit notre maison que pour satisfaire la passion de ceux qui s'en sont de tout temps déclarés les ennemis, il a dit : « Il est bien vrai que vos ennemis sont impatients de voir la ruine de votre maison, et qu'ils pressent tous les jours pour cela. »</s>
+<s xml:id="m.j3.a1664.m11.s095" corresp="#o.j3.a1664.m11.s095">La même sœur qui venait de lui parler l'a supplié très humblement de ne pas trouver mauvais que nous remarquions cette parole, de la vérité de laquelle nous avions des preuves si évidentes.</s>
+<s xml:id="m.j3.a1664.m11.s096" corresp="#o.j3.a1664.m11.s096">Il lui a dit : « Voilà déjà que vous allez mettre cela dans vos procès-verbaux, et puis vous y donnerez le tour qu'il vous plaira.</s>
+<s xml:id="m.j3.a1664.m11.s097" corresp="#o.j3.a1664.m11.s097">Je veux donc vous expliquer comment je l'entends.</s>
+<s xml:id="m.j3.a1664.m11.s098" corresp="#o.j3.a1664.m11.s098">Il est bien vrai que vous avez beaucoup d'ennemis, qui pressent pour la ruine de votre maison, mais je n'entends nullement que vous appliquiez cela à ce que fait Monseigneur l'archevêque.</s>
+<s xml:id="m.j3.a1664.m11.s099" corresp="#o.j3.a1664.m11.s099">Car, au contraire, je vous déclare que ce n'est que pour le bien de votre maison et par la bonté qu'il a pour vous qu'il vous traite comme il le fait. »</s>
+<pb n="43v"/><s xml:id="m.j3.a1664.m11.s100" corresp="#o.j3.a1664.m11.s100">« Monsieur, lui a-t-elle répondu, il faudrait avoir d'autres lumières que celles que nous avons pour juger que c'est par un effet de bonté que Monseigneur l'archevêque détruit notre monastère, parce qu'il n'a pu nous inspirer la foi humaine d'un fait contesté. »</s>
+<s xml:id="m.j3.a1664.m11.s101" corresp="#o.j3.a1664.m11.s101">Monseigneur l'archevêque est entré là-dessus, et M. le grand vicaire lui a dit : « Monseigneur, ces dames vont dresser procès-verbal de tout ce qui se dit ici.</s>
+<s xml:id="m.j3.a1664.m11.s102" corresp="#o.j3.a1664.m11.s102">Voilà la sœur N., qui est une verbaliseuse, et qui aurait voulu me demander acte d'une parole que je lui ai dite. »</s>
+<s xml:id="m.j3.a1664.m11.s103" corresp="#o.j3.a1664.m11.s103">« Ne doutez point, a répondu Monseigneur l'archevêque, qu'elles ne fassent procès-verbal de tout ce que nous ferons et dirons.</s>
+<s xml:id="m.j3.a1664.m11.s104" corresp="#o.j3.a1664.m11.s104">Elles tiennent compte de tout. »</s>
+<s xml:id="m.j3.a1664.m11.s105" corresp="#o.j3.a1664.m11.s105">Il s'est ensuite assis dans son fauteuil et a commencé à nous dire les raisons ordinaires qu'on a coutume de nous rebattre pour nous porter à la foi humaine sur le fait de Jansénius, et qui sont fondées sur l'examen que l'on dit avoir été fait à Rome de son livre, et sur les éminentes qualités de capacité, de probité et de compétence de notre Saint-Père le pape, qui a défini cette question.</s>
+<pb n="44r"/><s xml:id="m.j3.a1664.m11.s106" corresp="#o.j3.a1664.m11.s106">Il nous a parlé de ce qu'on assure, que les défenseurs de Jansénius ont été écoutés à Rome, et de semblables choses, qui sont des faits qui nous paraissent aussi douteux que celui pour lequel on nous commande la foi humaine, et qui par conséquent sont absolument incapables de donner aucune persuasion ni conviction à une personne qui est dans le doute et qui souhaiterait au moins pouvoir s'instruire de la vérité d'une manière raisonnable en écoutant les parties, ou demeurer dans la suspension d'esprit sans former aucun jugement sur une question aussi inutile que celle-là pour des religieuses qui ne désirent rien tant que de servir Dieu en repos, sans se mêler de toutes les contestations qui peuvent s'élever dans l'Église, et sur lesquelles elles ont promis de demeurer dans le silence, conformément à leur condition et à leur état.</s>
+<s xml:id="m.j3.a1664.m11.s107" corresp="#o.j3.a1664.m11.s107">C'est ce que nous avons encore témoigné à Monseigneur l'archevêque, lui ayant protesté que nous ne voulons point assurer que les propositions ne sont pas dans Jansénius, pas plus que nous ne voulons attester qu'elles y sont.</s>
+<s xml:id="m.j3.a1664.m11.s108" corresp="#o.j3.a1664.m11.s108">Mais il ne veut pas le croire, et il nous accuse, nous juge et nous punit selon ses soupçons.</s>
+<s xml:id="m.j3.a1664.m11.s109" corresp="#o.j3.a1664.m11.s109">Sur quoi il a encore continué à nous donner quelques raisons.</s>
+<s xml:id="m.j3.a1664.m11.s110" corresp="#o.j3.a1664.m11.s110">Et enfin il s'est levé, et une sœur lui a dit que la captivité où nous sommes est une raison assez puissante pour nous empêcher de signer, puisque tout ce que nous pourrions faire en cet état serait nul.</s>
+<s xml:id="m.j3.a1664.m11.s111" corresp="#o.j3.a1664.m11.s111">Monseigneur l'archevêque a ensuite recommencé à nous reprocher les prétendus dérèglements de la maison.</s>
+<pb n="44v"/><s xml:id="m.j3.a1664.m11.s112" corresp="#o.j3.a1664.m11.s112">Une sœur lui a dit : « Monseigneur, ayez, s'il vous plaît, la bonté de faire envers nous ce que tout juge équitable doit faire, c'est-à-dire écouter les deux parties : nous sommes prêtes à nous justifier devant vous des choses dont on nous accuse.</s>
+<s xml:id="m.j3.a1664.m11.s113" corresp="#o.j3.a1664.m11.s113">Nous vous supplions que ma sœur Flavie vienne de son côté prouver, si elle le peut, la vérité des rapports qu'elle vous a faits sur nous.</s>
+<s xml:id="m.j3.a1664.m11.s114" corresp="#o.j3.a1664.m11.s114">Qu'elle nomme les sœurs qu'elle a vues entrer dans les cellules des autres et en sortir, et nous vous prouverons de notre côté que nous l'avons vue sortir de sa cellule et de plusieurs autres lieux écartés du monastère à dix et onze heures du soir avec la sœur Dorothée, et nous ferons voir de plus qu'elle a bien plus de part que nous à tous les dérèglements et les désordres dont elle nous accuse. »</s>
+<s xml:id="m.j3.a1664.m11.s115" corresp="#o.j3.a1664.m11.s115">Cette sœur insistant toujours pour que la sœur Flavie comparût, et celle-ci ne venant point, elle a repris la parole et a dit à Monseigneur l'archevêque :</s>
+<s xml:id="m.j3.a1664.m11.s116" corresp="#o.j3.a1664.m11.s116">« Monseigneur, elle n'a garde de venir, parce qu'elle sent sa mauvaise conscience ; autrement elle ne demeurerait pas, comme vous la voyez, au bas du chapitre.</s>
+<s xml:id="m.j3.a1664.m11.s117" corresp="#o.j3.a1664.m11.s117">Quant à nous, qui avons bonne cause et ne sommes point coupables, nous voulons bien rendre raison de notre conduite. »</s>
+<s xml:id="m.j3.a1664.m11.s118" corresp="#o.j3.a1664.m11.s118">Cette sœur, s'étant approchée de M. le grand vicaire, l'a supplié instamment de faire en sorte que Monseigneur l'archevêque voulût bien écouter les deux parties.</s>
+<pb n="45r"/><s xml:id="m.j3.a1664.m11.s119" corresp="#o.j3.a1664.m11.s119">Il lui a répondu : « Ma sœur, qui vous servira de témoin ? Vous dites que M. Chamillard est votre partie ; les mères de Sainte-Marie et celles de vos sœurs qui ont signé le sont aussi : qui donc jugera de cette affaire ? »</s>
+<s xml:id="m.j3.a1664.m11.s120" corresp="#o.j3.a1664.m11.s120">« Monsieur, a-t-elle répliqué, Monseigneur l'archevêque sera notre arbitre, et s'il veut rendre justice à qui elle appartient, nous serons bientôt d'accord ; mais c'est grand-pitié : nos sœurs qui nous ont abandonnées sont écoutées, et nous, on nous commande de nous taire. »</s>
+<s xml:id="m.j3.a1664.m11.s121" corresp="#o.j3.a1664.m11.s121">La même sœur, quelque temps après, s'est mise à genoux devant Monseigneur l'archevêque.</s>
+<s xml:id="m.j3.a1664.m11.s122" corresp="#o.j3.a1664.m11.s122">Il lui a dit avec assez de douceur : « Levez-vous, ma bonne sœur ; que voulez-vous ? »</s>
+<s xml:id="m.j3.a1664.m11.s123" corresp="#o.j3.a1664.m11.s123">« Monseigneur, lui a-t-elle dit, nous vous supplions très humblement de nous délivrer de M. Chamillard, car il n'y a plus moyen de souffrir sa domination. »</s>
+<s xml:id="m.j3.a1664.m11.s124" corresp="#o.j3.a1664.m11.s124">Monseigneur l'archevêque lui a répondu en riant : « En vérité, ma bonne sœur, vous ne l'occupez pas beaucoup, et il ne vous fait pas grand mal, puisque vous ne lui parlez plus. »</s>
+<s xml:id="m.j3.a1664.m11.s125" corresp="#o.j3.a1664.m11.s125">Comme Monseigneur l'archevêque parlait de nouveau de quelques papiers qu'il assurait qu'on avait fait passer au-dehors, et qu'il disait être injurieux et offensants pour lui, elle lui a dit : « Monseigneur, excepté le procès-verbal, nous ne croyons pas que vous puissiez produire aucun autre écrit. »</s>
+<s xml:id="m.j3.a1664.m11.s126" corresp="#o.j3.a1664.m11.s126">« Eh bien ! ma bonne sœur, lui a-t-il dit, n'est-ce pas assez pour m'en plaindre ? »</s>
+<pb n="45v"/><s xml:id="m.j3.a1664.m11.s127" corresp="#o.j3.a1664.m11.s127">Elle lui a dit : « Monseigneur, puisque vous avez eu la bonté de nous pardonner tout ce qui s'est fait à ce sujet, nous vous supplions très humblement de ne plus nous en parler. »</s>
+<s xml:id="m.j3.a1664.m11.s128" corresp="#o.j3.a1664.m11.s128">Il lui a répliqué : « Je vous le pardonne de tout mon cœur, et je vous assure que je n'en ai aucun ressentiment. »</s>
+<s xml:id="m.j3.a1664.m11.s129" corresp="#o.j3.a1664.m11.s129">« Je le crois, Monseigneur, a-t-elle répondu ; mais cependant on nous rebat tous les jours de ce point, et tout ce que l'on nous fait depuis la séparation de nos mères n'est fondé que là-dessus ; c'est en cela que l'on fait particulièrement consister les prétendus dérèglements dont on nous accuse. »</s>
+<s xml:id="m.j3.a1664.m11.s130" corresp="#o.j3.a1664.m11.s130">Après cela, une sœur ancienne a supplié très humblement Monseigneur l'archevêque de nous rendre la mère Agnès, mais il ne l'a pas plus écoutée que les autres qui avaient déjà fait la même demande.</s>
+<s xml:id="m.j3.a1664.m11.s131" corresp="#o.j3.a1664.m11.s131">Comme elle continuait néanmoins à l'importuner pour cela, il lui a dit : « Que je vous rende la mère Agnès ? Ce serait bien venir à bout de ce que j'ai entrepris !</s>
+<s xml:id="m.j3.a1664.m11.s132" corresp="#o.j3.a1664.m11.s132">Je prétends détruire le jansénisme dans cette maison, et j'y ramènerais des jansénistes. »</s>
+<pb n="46r"/><s xml:id="m.j3.a1664.m11.s133" corresp="#o.j3.a1664.m11.s133">Et Monseigneur nous ayant encore reproché que ce n'est que par considération humaine que nous refusons de signer le formulaire, la même sœur lui a dit qu'elle était prête à faire serment en sa présence sur les saints Évangiles que ce n'est que par la seule crainte d'offenser Dieu et de blesser notre conscience que nous faisons ce refus ; et comme elle témoignait vouloir se mettre en devoir de faire ce serment, Monsieur de Paris lui a dit qu'il n'en avait que faire.</s>
+<s xml:id="m.j3.a1664.m11.s134" corresp="#o.j3.a1664.m11.s134">Monseigneur voulant donc s'en aller, toutes se sont approchées dans une assez grande confusion, chacune s'efforçant de se faire entendre et de lui dire quelques paroles pour tâcher de le toucher.</s>
+<s xml:id="m.j3.a1664.m11.s135" corresp="#o.j3.a1664.m11.s135">L'une lui représentait l'état déplorable où il nous met en nous privant de toutes les consolations divines et humaines, l'autre le suppliait, s'il est vrai qu'il est notre père, de nous traiter donc comme des enfants.</s>
+<s xml:id="m.j3.a1664.m11.s136" corresp="#o.j3.a1664.m11.s136">Il lui a dit : « Vous êtes mes enfants, mais, étant désobéissantes, vous méritez d'être punies comme telles. »</s>
+<s xml:id="m.j3.a1664.m11.s137" corresp="#o.j3.a1664.m11.s137">D'autres tâchaient de lui exprimer l'excès de la douleur où il nous réduit en nous traitant si sévèrement parce que nous craignons de désobéir aux commandements de Dieu, et à ceux-là mêmes de Monseigneur l'archevêque, qui nous a ordonné de ne point mentir en signant le formulaire sans être persuadées des faits qu'il contient.</s>
+<pb n="46v"/><s xml:id="m.j3.a1664.m11.s138" corresp="#o.j3.a1664.m11.s138">Sur quoi nous ne saurions comprendre ni pourquoi il s'est montré satisfait de notre chère sœur Melthide lorsqu'elle a signé sans être persuadée, puisque cela était contraire à la défense qu'il nous en avait faite, ni comment il a paru depuis si mécontent de ce qu'elle s'est crue obligée de se rétracter, pour lui faire réparation, ainsi qu'à toute l'Église, de la faute qu'elle reconnaissait avoir commise en signant sans croire le fait.</s>
+<s xml:id="m.j3.a1664.m11.s139" corresp="#o.j3.a1664.m11.s139">Nous avons donc fait tout notre possible pour être entendues, mais ce fut en vain, car Monseigneur l'archevêque n'a eu aucun égard à nos gémissements et à nos larmes, et il a toujours continué à marcher.</s>
+<s xml:id="m.j3.a1664.m11.s140" corresp="#o.j3.a1664.m11.s140">Enfin une de nos sœurs s'est approchée de lui et a dit : « Monseigneur, puisque vous nous traitez sans miséricorde, et que vous ne voulez garder aucune forme sur notre appel, accordez-nous au moins ce qu'on ne refuse pas à des ⟦criminels⟧ prisonniers, c'est-à-dire un conseil libre pour délibérer de nos affaires. »</s>
+<s xml:id="m.j3.a1664.m11.s141" corresp="#o.j3.a1664.m11.s141">Il lui a répondu : « Oui, fort volontiers, je vous ferai assigner au Conseil autant que vous voudrez. »</s>
+<s xml:id="m.j3.a1664.m11.s142" corresp="#o.j3.a1664.m11.s142">« Monseigneur, lui a-t-elle répondu, ce n'est pas cela que nous demandons : nous vous supplions très humblement de nous permettre d'avoir un parloir libre, dans lequel nous puissions prendre l'avis de personnes capables et intelligentes pour savoir de quelle manière nous devons poursuivre nos affaires.</s>
+<s xml:id="m.j3.a1664.m11.s143" corresp="#o.j3.a1664.m11.s143">Nous nous sommes de nouveau rendues appelantes de la sentence que vous venez de faire prononcer, par laquelle vous enlevez encore de nos sœurs et nous privez de voix active et passive.</s>
+<s xml:id="m.j3.a1664.m11.s144" corresp="#o.j3.a1664.m11.s144">Permettez-nous donc, Monseigneur, de poursuivre notre appel. »</s>
+<pb n="47r"/><s xml:id="m.j3.a1664.m11.s145" corresp="#o.j3.a1664.m11.s145">« Vous n'avez qu'à le faire, lui a-t-il dit comme en se moquant ; préparez-vous à fournir des moyens pour cela, et moi, je vous ferai voir autant d'habiles gens que vous voudrez. »</s>
+<s xml:id="m.j3.a1664.m11.s146" corresp="#o.j3.a1664.m11.s146">Elle lui a dit : « Monseigneur, si vous nous accordez cette demande, ordonnez donc, s'il vous plaît, que nous ayons un parloir libre pour cela. »</s>
+<s xml:id="m.j3.a1664.m11.s147" corresp="#o.j3.a1664.m11.s147">Il n'a point répondu, mais, poursuivant son chemin, il nous a encore fait des reproches sur les prétendus dérèglements de notre maison, que l'on ne spécifie pas autrement ⟦sinon⟧ qu'en disant que nous n'avons pas gardé le silence au sujet de nos affaires et que nous sommes entrées dans les cellules les unes des autres.</s>
+<s xml:id="m.j3.a1664.m11.s148" corresp="#o.j3.a1664.m11.s148">Enfin, Monseigneur étant à la porte, une autre sœur a tâché de lui représenter les traitements injustes que l'on fait à nos sœurs converses, que l'on sépare fort souvent de la sainte communion sans raison, et elle lui a dit qu'on les en avait encore privées le jour de sainte Catherine parce qu'elles s'étaient réjouies que ma sœur Melthide se fût rétractée.</s>
+<s xml:id="m.j3.a1664.m11.s149" corresp="#o.j3.a1664.m11.s149">« Et vous, lui a dit Monseigneur l'archevêque, vous en êtes-vous réjouie ? »</s>
+<s xml:id="m.j3.a1664.m11.s150" corresp="#o.j3.a1664.m11.s150">« Oui, Monseigneur, lui a-t-elle répondu, je m'en suis réjouie, je m'en réjouis à présent, et j'espère que je m'en réjouirai éternellement : pouvez-vous dire que ce soit un mal ? » a-t-elle ajouté.</s>
+<s xml:id="m.j3.a1664.m11.s151" corresp="#o.j3.a1664.m11.s151">« Oui, a répondu Monseigneur l'archevêque, c'en est un. »</s>
+<pb n="47v"/><s xml:id="m.j3.a1664.m11.s152" corresp="#o.j3.a1664.m11.s152">Une sœur lui a dit : « Monseigneur, est-ce par votre ordre que l'on veut obliger nos sœurs converses à aller trois fois par semaine à confesse, et que l'on nous empêche d'y aller depuis trois mois ? »</s>
+<s xml:id="m.j3.a1664.m11.s153" corresp="#o.j3.a1664.m11.s153">Monseigneur l'archevêque n'a point voulu l'écouter, mais, ayant fait ouvrir la porte, il est sorti assez promptement et nous a laissées dans la douleur que l'on peut imaginer.</s>
+<s xml:id="m.j3.a1664.m11.s154" corresp="#o.j3.a1664.m11.s154">Nous voyant donc ainsi sans espérance de pouvoir faire entendre nos plaintes aux hommes, nous avons eu recours à celui dont les oreilles sont toujours ouvertes à la voix des pauvres et des affligés.</s>
+<s xml:id="m.j3.a1664.m11.s155" corresp="#o.j3.a1664.m11.s155">Nous sommes donc allées aussitôt nous prosterner devant le saint sacrement, où nous sommes allées faire appel au tribunal de notre Seigneur Jésus-Christ.</s>
+<s xml:id="m.j3.a1664.m11.s156" corresp="#o.j3.a1664.m11.s156">L'une de nous a proféré tout haut ces paroles, qui sont de notre père saint Bernard : « Nous en appelons à votre tribunal, Seigneur Jésus ; nous attendons votre jugement et nous remettons notre cause entre vos mains, Seigneur Dieu des anges et des hommes, qui jugez selon la justice, qui pénétrez le fond des cœurs et dont les yeux ne peuvent ni se tromper ni être trompés : vous voyez qui sont ceux qui cherchent vos seuls intérêts, ou bien les leurs propres. »</s>
+<pb n="48r"/><s xml:id="m.j3.a1664.m11.s157" corresp="#o.j3.a1664.m11.s157">Ayant répondu « Ainsi soit-il », nous avons redoublé nos soupirs et nos larmes, et dans cette extrême affliction nous avons offert à Dieu nos vœux et nos instantes prières, nous fortifiant en même temps dans l'espérance que nous avons en sa miséricorde, qui nous fait dire avec confiance que, quand même il nous aurait tuées, nous espérerions en lui, et que nous ne cesserons jamais d'attendre de lui le secours et le salut, que nous ne pouvons recevoir que de sa seule grâce, laquelle nous lui demandons continuellement, croyant avec certitude qu'il ne rejette pas nos très humbles prières, encore qu'il diffère de les exaucer ; et nous reconnaissons même pour une preuve de sa divine assistance la résolution ferme et inébranlable qu'il nous donne de lui être fidèles jusqu'à la mort, en nous exposant de bon cœur, pour l'amour de lui, à souffrir toutes sortes de mauvais traitements et à être bannies de notre monastère plutôt que de manquer à sa sainte loi et de blesser la vérité et notre conscience par une signature qui serait la reconnaissance d'un fait contesté et préjudiciable à l'honneur d'un grand évêque, fait dont nous ne sommes point obligées de nous informer, ne pouvant en avoir aucune connaissance par nous-mêmes, et ayant satisfait, par nos actes précédents qui ont été rendus publics, à tout ce qui regarde la foi.</s>
+<pb n="48v"/><s xml:id="m.j3.a1664.m11.s158" corresp="#o.j3.a1664.m11.s158">Mais parce que ce refus que nous faisons de cette signature est le prétexte que l'on prend pour détruire notre monastère, et d'autant que cette violence et voie de fait montre que le dessein de Monseigneur l'archevêque n'est autre que de le ruiner entièrement pour satisfaire la passion de ceux qui s'en sont de tout temps déclarés les ennemis, nous avons cru être obligées en conscience de nous y opposer, et nous avons résolu de nous plaindre à toute l'Église et de demander justice devant tous les tribunaux où nous pourrons être entendues, même devant celui de Jésus-Christ, comme nous l'avons fait et le faisons par le présent appel, voyant qu'on veut nous fermer tous ceux de la terre.</s>
+<s xml:id="m.j3.a1664.m11.s159" corresp="#o.j3.a1664.m11.s159">Nous entendons néanmoins continuer, s'il nous est possible, à poursuivre notre appel comme d'abus, que nous avons interjeté et interjetons encore surabondamment de cette dernière violence, nous portant de nouveau appelantes tant comme d'abus qu'autrement.</s>
+<pb n="49r"/><s xml:id="m.j3.a1664.m11.s160" corresp="#o.j3.a1664.m11.s160">Et pour faire nos citations, et même poursuivre notre appel, nous avons fait et constitué notre procureur général et spécial M. N., auquel nous donnons pouvoir et puissance de faire, pour nous et en notre nom, toutes choses contre ledit seigneur archevêque, le sieur Chamillard, la mère Eugénie, la sœur Flavie, religieuse de notre monastère, et d'autres que nous voyons avec douleur contribuer à la ruine de notre maison ; de protester, comme nous protestons, de la nullité de tout ce qui s'est fait jusqu'à présent et de tout ce que l'on pourra faire ensuite, tant contre nos mères et sœurs enlevées que contre nous qui sommes restées dans ce monastère, et même de toute élection qui pourrait être faite de ladite sœur Flavie ou des autres de nos sœurs qui ont signé le formulaire, aucune ne pouvant être faite avant le rétablissement de nos mères et sœurs enlevées, comme aussi de toute introduction d'autres religieuses, que ce soit en qualité d'abbesse, de supérieure, de commissaire ou de quelque autre titre que ce soit ; de présenter de nouvelles requêtes au Parlement et ailleurs où besoin sera, plaider, former opposition, faire appel, élire domicile, substituer un ou plusieurs procureurs, et généralement faire pour nous et en notre nom tout ce qu'il jugera nécessaire pour le rétablissement de notre monastère et le retour de nos mères et sœurs qu'on a enlevées.</s>
+<s xml:id="m.j3.a1664.m11.s161" corresp="#o.j3.a1664.m11.s161">Fait et dressé en notredit monastère les jour et an que dessus.</s>
+<s xml:id="m.j3.a1664.m11.s162" corresp="#o.j3.a1664.m11.s162">Relu et signé de nos seings le 5 décembre 1664.</s>
+<s xml:id="m.j3.a1664.m11.s163" corresp="#o.j3.a1664.m11.s163">Trente-cinq religieuses ont signé.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

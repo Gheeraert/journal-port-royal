@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1669.m11">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : novembre 1669 (fol. 60v–61v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1669.m11">
+<pb n="60v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f122.item"/>
+<fw type="head" place="top-right">1669. Novembre</fw>
+<head><s xml:id="o.j5.a1669.m11.s001"><lb n="1"/>Novembre</s></head>
+<p><s xml:id="o.j5.a1669.m11.s002"><lb n="2"/>Le Mecredy 6.e Ma Soeur Susanne Cecile qui avoit la
+<lb n="3"/>fievre quarte depuis environ un Mois tomba tout d'un cou<supplied reason="reliure">p</supplied>
+<lb n="4"/>dans une foiblesse et une deffaillance dont elle ne revint poin<supplied reason="reliure">t</supplied>
+<lb n="5"/>et qui fut comme son agonie.</s>
+<s xml:id="o.j5.a1669.m11.s003">Sa fievre avoit paru tout
+<lb n="6"/>d'abord fort mauvaise quoy qu'elle ne laissast pas neantmoin<supplied reason="reliure">s</supplied>
+<lb n="7"/>tousjours d'aller et venir tant qu'elle pust se traisner &amp; dep<supplied reason="reliure">uis</supplied>
+<lb n="8"/>mesme qu'elle fut devenue fort enflée <add place="above">et hidropique</add>.</s>
+<s xml:id="o.j5.a1669.m11.s004">Elle avoit eu la
+<lb n="9"/>veille de ce jour son acces a l'ordinaire &amp; avoit pris en suite
+<lb n="10"/>une medecine qui estoit sa premiere depuis cette maladie</s>
+<s xml:id="o.j5.a1669.m11.s005"><lb n="11"/>S'estant levée la nuit dans son operation comme elle se
+<lb n="12"/>voulut recoucher la Soeur qui estoit dans la Chambre
+<lb n="13"/>et <del rend="strikethrough">qu'elle</del> a qui elle n'avoit pas voulu permettre d'aller a elle
+<lb n="14"/>plustost <del rend="strikethrough">a elle</del> l'assurant qu'elle n'en avoit pas besoin enten<lb n="15" break="no"/>dit <del rend="strikethrough">bien</del> qu'elle ne faisoit que se jetter sur son lit sans se
+<lb n="16"/>mettre dedans comme n'en ayant pas la force.</s>
+<s xml:id="o.j5.a1669.m11.s006">Elle fut incon<lb n="17" break="no"/>tinent a elle &amp; l'ayant trouvée toute froide &amp; enfoiblie
+<lb n="18"/>elle crut que c'estoit peut estre manque de nourriture <del rend="strikethrough">&amp; luy</del>
+<lb n="19"/>de sorte qu'apres avoir tasché a la rechauffer &amp; a la faire
+<lb n="20"/>un peu revenir elle luy voulut faire prendre un bouillon
+<lb n="21"/>Mais elle n'en prit gueres car au lieu d'avaler il ne faisoi<supplied reason="reliure">t</supplied>
+<lb n="22"/>que couler de sa bouche quoy qu'elle assura qu'elle y faisoi<supplied reason="reliure">t</supplied>
+<lb n="23"/>ce qu'elle pouvoit,</s>
+<s xml:id="o.j5.a1669.m11.s007">Apres cela elle retomba dans le mesme
+<lb n="24"/>estat qu'auparavant et demeura tout a fait sans connoissanc<supplied reason="reliure">e</supplied>
+<lb n="25"/>&amp; sans mouvement &amp; avec un froid de mort.</s>
+<s xml:id="o.j5.a1669.m11.s008">Ce qui obligea
+<lb n="26"/>cette Soeur d'aller promptement <add place="above">en</add> avertir.</s>
+<s xml:id="o.j5.a1669.m11.s009">Il estoit quatre ou
+<lb n="27"/>5. heures du Matin,</s>
+<s xml:id="o.j5.a1669.m11.s010">Le medecin l'ayant veue jugea bien <choice><abbr>ql</abbr><expan>qu'il</expan></choice>
+<lb n="28"/>n'y avoit point de remede &amp; qu'il n'y avoit qu'a penser a
+<pb n="61r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f123.item"/><fw type="folio" place="top-right">61</fw><fw type="head" place="top-right">1669 Novembre</fw><lb n="1"/>luy donner l'extreme Onction, Car on ne pouvoit pas la com<lb n="2" break="no"/>munier ne <del rend="strikethrough">paroissant</del> donnant aucun signe de connoissance</s>
+<s xml:id="o.j5.a1669.m11.s011"><lb n="3"/>On se mit en devoir de tout aprester pour cela &amp; immediatem<supplied reason="reliure">ent</supplied>
+<lb n="4"/>apres Prime <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson luy donna les Saintes huiles</s>
+<s xml:id="o.j5.a1669.m11.s012"><lb n="5"/>La Communauté demeura en suitte au Choeur pendant la
+<lb n="6"/>premiere Messe en suitte de laquelle on retourna a la
+<lb n="7"/>malade qui ne revenoit point et en qui il ne paroissoit presque
+<lb n="8"/>plus de vie,</s>
+<s xml:id="o.j5.a1669.m11.s013"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe fit les recommandations de l'ame</s>
+<s xml:id="o.j5.a1669.m11.s014"><lb n="9"/>Depuis quoy les Soeurs demeurerent quasy tousjours aupres
+<lb n="10"/>d'elle (excepté le temps de Tierces et de la grande Messe) jusques
+<lb n="11"/>vers les Onze heures qu'elle expira.</s></p>
+<p><s xml:id="o.j5.a1669.m11.s015"><lb n="12"/><note place="margin"><supplied reason="reliure">Se</supplied>rvice pour Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> <supplied reason="reliure">Su</supplied>sanne Cecile</note></s></p>
+<p><s xml:id="o.j5.a1669.m11.s016"><lb n="13"/>Le Soir a l'heure de la lecture de Complies <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson
+<lb n="14"/>fit le Convoy apres lequel on chanta Vespres des Morts</s>
+<s xml:id="o.j5.a1669.m11.s017">Je ne sçay
+<lb n="15"/>quand on dit les Nocturnes.</s></p>
+<p><s xml:id="o.j5.a1669.m11.s018"><lb n="16"/>Le Jeudy 7.e Apres Tierces Laudes et la Messe suivies de l'enterre<lb n="17" break="no"/>ment qui fut fait par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Burlugay, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe estant
+<lb n="18"/>parti la veille pour aller a Paris.</s></p>
+<p><s xml:id="o.j5.a1669.m11.s019"><lb n="19"/>Le Samedy 16.e A huit heures au Matin, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson donna
+<lb n="20"/>les Sacremens a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Liée qui estoit alictée depuis le jour de <choice><abbr>S.t</abbr><expan>Saint</expan></choice>
+<lb n="21"/>Martin d'une grosse fievre avec rhume</s></p>
+<p><s xml:id="o.j5.a1669.m11.s020"><lb n="22"/>Le Jeudy 21.e Jour de la Presentation Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Anne de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Augustin
+<lb n="23"/>qui avoit receu les <choice><abbr>S.S.</abbr><expan>Saints Sacremens</expan></choice> il y avoit trois Semaines mourut apres la
+<lb n="24"/>grande Messe toute la Communauté y estant.</s></p>
+<p><s xml:id="o.j5.a1669.m11.s021"><lb n="25"/>Le Soir on fit le Convoy</s>
+<s xml:id="o.j5.a1669.m11.s022">Je ne sçay a quelle heure ny quand on dit ses
+<lb n="26"/>Vigiles.</s></p>
+<p><s xml:id="o.j5.a1669.m11.s023"><lb n="27"/><note place="margin"><supplied reason="reliure">Se</supplied>rvice pour Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> <supplied reason="reliure">A</supplied>nne de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Augustin</note></s></p>
+<p><s xml:id="o.j5.a1669.m11.s024"><lb n="28"/>Le Vendredy 22.e Apres Tierces on chanta Laudes &amp; la Messe
+<lb n="29"/>puis l'enterrement</s></p>
+<p><s xml:id="o.j5.a1669.m11.s025"><lb n="30"/>Le Dimanche 24.e Apres Vespres <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Burlugay donna les Sacremen<supplied reason="reliure">s</supplied>
+<lb n="31"/>a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hucqueville son frere qui estoit tombé malade la veille
+<pb n="61v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f124.item"/><fw type="head" place="top-right">1669 Decembre</fw><lb n="1"/>d'un grand mal de costé avec fievre &amp; frisson.</s>
+<s xml:id="o.j5.a1669.m11.s026">Ce mal si
+<lb n="2"/>violent fit d'autant plus de peur tout d'abord qu'il estoit la suit<supplied reason="reliure">e</supplied>
+<lb n="3"/>d'une maladie continuelle qui le rendoit tout mourant depuis q<supplied reason="reliure">uelques</supplied>
+<lb n="4"/>Mois.</s>
+<s xml:id="o.j5.a1669.m11.s027">Il avoit eu premierement la fievre quarte dequoy il estoi<supplied reason="reliure">t</supplied>
+<lb n="5"/>demeuré <add place="above">luy</add> une langueur dont on craignoit fort la suitte &amp; c'estoi<supplied reason="reliure">t</supplied>
+<lb n="6"/>a dessein de la prevenir &amp; pour tascher a le restablir en luy don<supplied reason="reliure">nant</supplied>
+<lb n="7"/>plus de repos <choice><abbr>ql</abbr><expan>qu'il</expan></choice> n'en avoit a <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jean des troux (ou il estoit seul
+<lb n="8"/>chargé de tout le menage) que l'on l'avoit fait venir ceans depuis
+<lb n="9"/>peu croyant aussy que l'air luy seroit meilleur.</s>
+<s xml:id="o.j5.a1669.m11.s028">Dequoy il av<supplied reason="reliure">oit</supplied>
+<lb n="10"/>eu tant de reconnoissance et de joye qu'ayant esté obligé de fai<supplied reason="reliure">re</supplied>
+<lb n="11"/>un petit voyage a Paris comme il se sentit plus mal qu'a son
+<lb n="12"/>ordinaire il pressa fort pour se faire ramener n'ayant point de
+<lb n="13"/>plus grande aprehension que de demeurer tout a fait et de n'es<supplied reason="reliure">tre</supplied>
+<lb n="14"/>plus en estat de revenir ceans ou il vouloit mourir comme il
+<lb n="15"/>arriva.</s>
+<s xml:id="o.j5.a1669.m11.s029">Car ce fut a son retour qu'il tomba dans cette maladie
+<lb n="16"/>qui a esté sa derniere et dont comme nous avons dit il demeura
+<lb n="17"/>tout d'un coup frappé si violemment que jugeant bien qu'il ne la
+<lb n="18"/>porteroit pas longtemps on n'hesita point a luy donner des le
+<lb n="19"/>2.d jour ses Sacremens qu'il receut avec une entiere presence
+<lb n="20"/>d'esprit &amp; dans une disposition aussy chrestienne que meritoi<supplied reason="reliure">t</supplied>
+<lb n="21"/>sa vie passée</s></p>
+<p><s xml:id="o.j5.a1669.m11.s030"><lb n="22"/>Le Samedy 30.e Jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> André Il mourut durant la
+<lb n="23"/>premiere Messe.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1669.m11">
+<pb n="60v"/>
+<head><s xml:id="m.j5.a1669.m11.s001" corresp="#o.j5.a1669.m11.s001">Novembre.</s></head>
+<p><s xml:id="m.j5.a1669.m11.s002" corresp="#o.j5.a1669.m11.s002">Le mercredi six, ma sœur Suzanne-Cécile, qui avait la fièvre quarte depuis environ un mois, tomba tout d'un coup dans une faiblesse et une défaillance dont elle ne revint point et qui fut comme son agonie.</s>
+<s xml:id="m.j5.a1669.m11.s003" corresp="#o.j5.a1669.m11.s003">Sa fièvre avait paru d'emblée fort mauvaise, bien qu'elle ne laissât pas néanmoins d'aller et venir tant qu'elle put se traîner, et même depuis qu'elle était devenue fort enflée et hydropique.</s>
+<s xml:id="m.j5.a1669.m11.s004" corresp="#o.j5.a1669.m11.s004">Elle avait eu la veille de ce jour son accès ordinaire, et avait pris ensuite une médecine, la première depuis le début de cette maladie.</s>
+<s xml:id="m.j5.a1669.m11.s005" corresp="#o.j5.a1669.m11.s005">S'étant levée la nuit pendant que la médecine agissait, comme elle voulut se recoucher, la sœur qui était dans la chambre, et à qui elle n'avait pas voulu permettre de venir à elle plus tôt en l'assurant qu'elle n'en avait pas besoin, entendit qu'elle ne faisait que se jeter sur son lit sans se mettre dedans, comme n'en ayant pas la force.</s>
+<s xml:id="m.j5.a1669.m11.s006" corresp="#o.j5.a1669.m11.s006">Elle alla aussitôt à elle et, l'ayant trouvée toute froide et affaiblie, elle crut que c'était peut-être faute de nourriture, de sorte qu'après avoir tâché de la réchauffer et de la faire un peu revenir, elle voulut lui faire prendre un bouillon ; mais elle n'en prit guère, car au lieu d'être avalé il ne faisait que couler de sa bouche, bien qu'elle assurât qu'elle y faisait ce qu'elle pouvait.</s>
+<s xml:id="m.j5.a1669.m11.s007" corresp="#o.j5.a1669.m11.s007">Après cela, elle retomba dans le même état qu'auparavant et demeura tout à fait sans connaissance, sans mouvement et avec un froid de mort.</s>
+<s xml:id="m.j5.a1669.m11.s008" corresp="#o.j5.a1669.m11.s008">Ce qui obligea cette sœur à aller promptement avertir.</s>
+<s xml:id="m.j5.a1669.m11.s009" corresp="#o.j5.a1669.m11.s009">Il était quatre ou cinq heures du matin.</s>
+<pb n="61r"/><s xml:id="m.j5.a1669.m11.s010" corresp="#o.j5.a1669.m11.s010">Le médecin, l'ayant vue, jugea bien qu'il n'y avait point de remède et qu'il n'y avait plus qu'à penser à lui donner l'extrême-onction, car on ne pouvait lui donner la communion, puisqu'elle ne donnait aucun signe de connaissance.</s>
+<s xml:id="m.j5.a1669.m11.s011" corresp="#o.j5.a1669.m11.s011">On se mit en devoir de tout apprêter pour cela, et immédiatement après prime Monsieur de Boisbuisson lui donna les saintes huiles.</s>
+<s xml:id="m.j5.a1669.m11.s012" corresp="#o.j5.a1669.m11.s012">La communauté demeura ensuite au chœur pendant la première messe, après laquelle on retourna auprès de la malade, qui ne revenait point et en qui il ne paraissait presque plus de vie.</s>
+<s xml:id="m.j5.a1669.m11.s013" corresp="#o.j5.a1669.m11.s013">Monsieur de Sainte-Marthe fit les recommandations de l'âme.</s>
+<s xml:id="m.j5.a1669.m11.s014" corresp="#o.j5.a1669.m11.s014">Après quoi les sœurs demeurèrent presque toujours auprès d'elle (excepté pendant tierce et la grand-messe), jusque vers onze heures, où elle expira.</s></p>
+<p><s xml:id="m.j5.a1669.m11.s015" corresp="#o.j5.a1669.m11.s015">[Note marginale :] Service pour ma sœur Suzanne-Cécile.</s></p>
+<p><s xml:id="m.j5.a1669.m11.s016" corresp="#o.j5.a1669.m11.s016">Le soir, à l'heure de la lecture de complies, Monsieur de Boisbuisson fit le convoi, après lequel on chanta vêpres des morts.</s>
+<s xml:id="m.j5.a1669.m11.s017" corresp="#o.j5.a1669.m11.s017">Je ne sais quand on dit les nocturnes.</s></p>
+<p><s xml:id="m.j5.a1669.m11.s018" corresp="#o.j5.a1669.m11.s018">Le jeudi sept, après tierce, laudes et la messe, suivies de l'enterrement, qui fut fait par Monsieur Burlugay, Monsieur de Sainte-Marthe étant parti la veille pour Paris.</s></p>
+<p><s xml:id="m.j5.a1669.m11.s019" corresp="#o.j5.a1669.m11.s019">Le samedi seize, à huit heures du matin, Monsieur de Boisbuisson donna les sacrements à ma sœur Liée, qui était alitée depuis le jour de la Saint-Martin avec une forte fièvre et un rhume.</s></p>
+<p><s xml:id="m.j5.a1669.m11.s020" corresp="#o.j5.a1669.m11.s020">Le jeudi vingt et un, jour de la Présentation, ma sœur Anne de Saint-Augustin, qui avait reçu les saints sacrements trois semaines auparavant, mourut après la grand-messe, toute la communauté étant présente.</s></p>
+<p><s xml:id="m.j5.a1669.m11.s021" corresp="#o.j5.a1669.m11.s021">Le soir on fit le convoi.</s>
+<s xml:id="m.j5.a1669.m11.s022" corresp="#o.j5.a1669.m11.s022">Je ne sais à quelle heure, ni quand on dit ses vigiles.</s></p>
+<p><s xml:id="m.j5.a1669.m11.s023" corresp="#o.j5.a1669.m11.s023">[Note marginale :] Service pour ma sœur Anne de Saint-Augustin.</s></p>
+<p><s xml:id="m.j5.a1669.m11.s024" corresp="#o.j5.a1669.m11.s024">Le vendredi vingt-deux, après tierce, on chanta laudes et la messe, puis l'enterrement.</s></p>
+<p><pb n="61v"/><s xml:id="m.j5.a1669.m11.s025" corresp="#o.j5.a1669.m11.s025">Le dimanche vingt-quatre, après vêpres, Monsieur Burlugay donna les sacrements à Monsieur Hucqueville, son frère, qui était tombé malade la veille d'un grand mal de côté avec fièvre et frissons.</s>
+<s xml:id="m.j5.a1669.m11.s026" corresp="#o.j5.a1669.m11.s026">Ce mal si violent fit d'autant plus peur d'emblée qu'il était la suite d'une maladie continuelle qui le rendait tout mourant depuis quelques mois.</s>
+<s xml:id="m.j5.a1669.m11.s027" corresp="#o.j5.a1669.m11.s027">Il avait eu d'abord la fièvre quarte, dont il lui était resté une langueur dont on craignait fort les suites ; et c'était à dessein de la prévenir, et pour tâcher de le rétablir en lui donnant plus de repos qu'il n'en avait à Saint-Jean-des-Trous (où il était seul chargé de tout le ménage), qu'on l'avait fait venir céans depuis peu, croyant aussi que l'air lui serait meilleur.</s>
+<s xml:id="m.j5.a1669.m11.s028" corresp="#o.j5.a1669.m11.s028">Il en avait eu tant de reconnaissance et de joie qu'ayant été obligé de faire un petit voyage à Paris, comme il se sentit plus mal qu'à son ordinaire, il insista fort pour se faire ramener, n'ayant point de plus grande appréhension que d'y demeurer tout à fait et de n'être plus en état de revenir céans, où il voulait mourir, comme il arriva.</s>
+<s xml:id="m.j5.a1669.m11.s029" corresp="#o.j5.a1669.m11.s029">Car ce fut à son retour qu'il tomba dans cette maladie, qui a été sa dernière, et dont, comme nous l'avons dit, il fut tout d'un coup frappé si violemment que, jugeant bien qu'il n'y résisterait pas longtemps, on n'hésita point à lui donner dès le second jour ses sacrements, qu'il reçut avec une entière présence d'esprit et dans une disposition aussi chrétienne que le méritait sa vie passée.</s></p>
+<p><s xml:id="m.j5.a1669.m11.s030" corresp="#o.j5.a1669.m11.s030">Le samedi trente, jour de saint André, il mourut pendant la première messe.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

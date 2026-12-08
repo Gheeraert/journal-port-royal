@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1681.m05p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mai 1681 : lettre de l'abbesse à l'archevêque (6 mai) et réponse du 8 mai (fol. 118r–120v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1681.m05p">
+<pb n="118r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f275.item"/>
+<fw type="head" place="top-right">Ce 6. May. 1681.</fw>
+<fw type="folio" place="top-right">118</fw>
+<p><s xml:id="o.j6.a1681.m05p.s001"><lb n="1"/>Monseigneur</s></p>
+<p><s xml:id="o.j6.a1681.m05p.s002"><lb n="2"/>Je me sers auec confiance de la permission que vous nous auez fait l'honneur de nous donner, &amp; je n'employe l'entremise de personne pour vous exposer mes difficultez &amp; vous demander vos ordres afin de les suiure <choice><abbr>Mg.</abbr><expan>Monseigneur</expan></choice> auec toute la soumission que je dois lors j'auray acquitté ma conscience.</s>
+<s xml:id="o.j6.a1681.m05p.s003">D'abord vous me permettez bien <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> de vous faire souuenir que dans peu de jours il y aura deux ans entiers que nous attendons en silence la consolation d'Israel.</s>
+<s xml:id="o.j6.a1681.m05p.s004">Ce temps paroist considerable a des personnes qui sont priuées de toute sorte de soutien &amp; de conduite pour ce qui regarde les besoins de la Conscience.</s>
+<s xml:id="o.j6.a1681.m05p.s005">C'est sur cela <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> que je me croy obligée de vous representer que cette peine qui nous est commune a toutes est plus sensible a quelques vnes qui peuuent auoir plus de foiblesses, ou qui ont plus de repugnance a prendre confiance en des personnes qu'elles ne connoissent point.</s>
+<s xml:id="o.j6.a1681.m05p.s006">J'en voy vne particulierement qui ne se peut vaincre la dessus &amp; qui est dans vne maladie de langueur que les Medecins croyent qui la conduira a la mort.</s>
+<s xml:id="o.j6.a1681.m05p.s007">Je penserois <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> en estre chargée deuant Dieu si je ne vous auois pas representé qu'elle a vn veritable besoin de voir vne personne a qui elle puisse ouurir son coeur auant que de mourir, &amp; qu'elle ne le peut faire a des Confesseurs qui ne la connoissent pas, non pas mesme a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Grenet qui est icy presentement &amp; a qui pour cette raison je n'ay osé en parler, quoy que je n'aye point de reserue pour luy le trouuant remply d'vne charité pour nous a laquelle on ne peut rien ajouster.</s>
+<s xml:id="o.j6.a1681.m05p.s008">Celle dont je parle n'a de confiance qu'en M. de Sacy qui l'a long temps confessée &amp; qui luy seroit tout a fait necessaire dans cette derniere occasion.</s>
+<s xml:id="o.j6.a1681.m05p.s009">Mais je n'ay osé seulement luy temoigner que je pensasse a vous demander pour elle la grace qu'elle le pût voir, de peur d'augmenter son inquietude si elle auoit eu cette petite esperance, &amp; qu'elle n'en obtint pas l'effet.</s>
+<s xml:id="o.j6.a1681.m05p.s010">Vous scauez je croy <choice><abbr>Mgr</abbr><expan>Monseigneur</expan></choice> que M. de Sacy a tant de respect pour vos intentions qu'il en
+<pb n="118v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f276.item"/><lb n="1"/>obserue mesme que vous ne luy auez pas declarées, &amp; qu'il ne se sert point de l<supplied reason="reliure">a</supplied> liberté que vous auez laissée expressement aux Parens de les venir voir a l'ordinaire de peur que vous n'ayez pas eu dessein de le traitter aussy fauorablem<supplied reason="reliure">ent</supplied> que les autres.</s>
+<s xml:id="o.j6.a1681.m05p.s011">C'est neanmoins faire contre la regle du Droit d'estendre les cho<supplied reason="reliure">ses</supplied> de rigueur au dela des termes de la loy, &amp; je croy <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> que c'est agir aussi contr<supplied reason="reliure">e</supplied> vostre inclination qui est si extremement portée a la bonté que vous scauez me<supplied reason="reliure">s</supplied>ler la douceur auec l'autorité &amp; auec la rigueur mesme.</s>
+<s xml:id="o.j6.a1681.m05p.s012">En vous <add place="above">demandant</add> donc vne gra<supplied reason="reliure">ce</supplied> <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> je prends la liberté de vous proposer vn moyen de l'accorder sans consequ<supplied reason="reliure">ence</supplied> si vous ne trouuiez pas a propos qu'on le sceut,</s>
+<s xml:id="o.j6.a1681.m05p.s013">Car il suffiroit de permettre que M. de Sacy vint icy comme pour voir ses parentes, &amp; cette malade qui marche encore vn peu se pourroit seruir de l'occasion pour luy parler de son ame &amp; se con<supplied reason="reliure">fesser</supplied> d'vne maniere qui peût la mettre en estat d'attendre auec paix cette heu<supplied reason="reliure">re</supplied> qui est si redoutable aux plus justes mesme.</s>
+<s xml:id="o.j6.a1681.m05p.s014">Vous estes son pasteur <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> je la re<supplied reason="reliure">mets</supplied> entre vos mains, &amp; je croy m'acquiter deuant Dieu en le faisant.</s>
+<s xml:id="o.j6.a1681.m05p.s015">Par la mesme raison je dois <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> vous faire souuenir que nous sommes aussy vne petite part<supplied reason="reliure">ie</supplied> de vos ouailles,</s>
+<s xml:id="o.j6.a1681.m05p.s016">le nombre en est si grand &amp; vous accable de tant de soins que vou<supplied reason="reliure">s</supplied> pouriez nous oublier sans que nous eussions sujet de nous plaindre pourueu que vous nous eussiez donné quelqu'vn capable de vous soulager de cette part<supplied reason="reliure">ie</supplied> de vostre sollicitude.</s>
+<s xml:id="o.j6.a1681.m05p.s017">M. Grenet nous a temoigné <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> que vous desiriez q<supplied reason="reliure">ue</supplied> nous nous missions en peine de trouuer nous mesme quelque Ecclesiastique a vous presenter pour l'establir nostre Confesseur.</s>
+<s xml:id="o.j6.a1681.m05p.s018">Il y a deux ans que nous esprouuons combien cela est difficile dans les circonstances presentes qui fon<supplied reason="reliure">t</supplied> que la plus part craignent de se faire tort en venant icy &amp; le refusent,</s>
+<s xml:id="o.j6.a1681.m05p.s019">mais d<supplied reason="reliure">e</supplied> nostre costé nous ne sommes pas moins empeschées sur qui jetter les yeux <supplied reason="reliure">ne</supplied> scachant point precisement qui sont ceux dont vous nous laissez le choix,</s>
+<s xml:id="o.j6.a1681.m05p.s020">parce que si on excluoit tous ceux que nous pouuons connoistre, ou par nous mesme ou par des amis en qui nous nous confions, ce nous seroit vne chose tou<supplied reason="reliure">t</supplied>
+<pb n="119r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f277.item"/><fw type="folio" place="top-right">119</fw><lb n="1"/>a fait impossible de choisir pour vn tel employ vne personne dont la probité &amp; la capacité nous seroit inconnue,</s>
+<s xml:id="o.j6.a1681.m05p.s021">&amp; depuis le temps qu'il y a que nous en cherchons, nous auons esté plus de quatre fois sur le point de choisir fort mal.</s>
+<s xml:id="o.j6.a1681.m05p.s022">Il seroit plus facile d'en rencontrer si vous ne donnez <add place="above"><choice><abbr>M.</abbr><expan>Monseigneur</expan></choice></add> l'exclusion qu'a des personnes qui auroient pu estre nommées dans les Contestations du temps ou qui auroient eu quelque employ considerable dans certaines Eglises,</s>
+<s xml:id="o.j6.a1681.m05p.s023">car on nous a fait entendre <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> que c'estoit ce que vous auiez trouué a redire dans la personne de M. le Moine, de ce qu'il auoit esté Superieur du Seminaire d'Alet, car vous n'auiez pas trouué de difficulté sans cela qu'il eut demeuré dans ce Diocese ce que l'on vous auoit dit tout d'abord.</s>
+<s xml:id="o.j6.a1681.m05p.s024">Ainsi <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> si vous trouuez bon de nous faire scauoir vostre intention nous tascherons de la suiure en cela &amp; en toutes choses,</s>
+<s xml:id="o.j6.a1681.m05p.s025">n'ayant point au reste de plus grande ambition que de voir le Calme &amp; la paix si heureusement establie dans l'Eglise par vos soins que nous n'ayons plus qu'a reconnoistre toute nostre vie par nostre profonde obeissance les obligations dont nous vous serons redeuables &amp; en general &amp; en particulier pour vn si grand bien qui s'estendroit sans doute jusques a nous, si l'on publioit de nouueau <add place="above">dans le monde</add> le <add place="above">nouueau</add> commandement de <choice><abbr>J.C.</abbr><expan>Jesus Christ</expan></choice> qui consiste a s'aymer les vns les autres, &amp; qui banniroit toutes les jalousies &amp; les haines qui sont la source des partialitez &amp; des diuisions dont l'Eglise gemit &amp; dont nous souffrons il y a si long temps.</s>
+<s xml:id="o.j6.a1681.m05p.s026">Nous le demandons a Dieu jour &amp; nuit <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> &amp; qu'il vous rende digne par l'abondance de ses benedictions d'estre le ministre d'vn si grand ouurage dont luy seul peut estre l'auteur.</s>
+<s xml:id="o.j6.a1681.m05p.s027">Je suis auec vn profond respect.</s>
+<pb n="119v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f278.item"/><pb n="120r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f279.item"/><fw type="folio" place="top-right">120</fw></p>
+<p><s xml:id="o.j6.a1681.m05p.s028"><lb n="1"/>Madame</s></p>
+<p><s xml:id="o.j6.a1681.m05p.s029"><lb n="2"/>J'ay donné a Monseigneur l'Archeuesque la lettre que vous m'auiés enuoyée pour luy.</s>
+<s xml:id="o.j6.a1681.m05p.s030">comme il alloit tenir l'assemblée generale il m'a dit qu'il la liroit et qu'il vous feroit reponse.</s>
+<s xml:id="o.j6.a1681.m05p.s031">il est presentem<choice><abbr>t</abbr><expan>ent</expan></choice> hors du Logis et il m'est impossible de vous faire vne reponse plus positiue.</s>
+<s xml:id="o.j6.a1681.m05p.s032">Agréés Madame que je profite de cette occasion pour vous assurer que je suis auec tout le respect possible</s></p>
+<p><s xml:id="o.j6.a1681.m05p.s033"><lb n="3"/>Madame Vostre tres humble et tres obeissant seruiteur Morange</s></p>
+<p><s xml:id="o.j6.a1681.m05p.s034"><lb n="4"/>ce huit.<choice><abbr>e</abbr><expan>ieme</expan></choice> May 81</s>
+<pb n="120v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f280.item"/></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1681.m05p">
+<pb n="118r"/>
+<p><s xml:id="m.j6.a1681.m05p.s001" corresp="#o.j6.a1681.m05p.s001">Monseigneur,</s></p>
+<p><s xml:id="m.j6.a1681.m05p.s002" corresp="#o.j6.a1681.m05p.s002">Je me sers avec confiance de la permission que vous nous avez fait l'honneur de nous donner, et je n'emploie l'entremise de personne pour vous exposer mes difficultés et vous demander vos ordres, afin de les suivre, Monseigneur, avec toute la soumission que je dois, quand j'aurai acquitté ma conscience.</s>
+<s xml:id="m.j6.a1681.m05p.s003" corresp="#o.j6.a1681.m05p.s003">D'abord, vous me permettrez bien, Monseigneur, de vous faire souvenir que dans peu de jours il y aura deux ans entiers que nous attendons en silence la consolation d'Israël.</s>
+<s xml:id="m.j6.a1681.m05p.s004" corresp="#o.j6.a1681.m05p.s004">Ce temps paraît considérable à des personnes qui sont privées de toute sorte de soutien et de conduite pour ce qui regarde les besoins de la conscience.</s>
+<s xml:id="m.j6.a1681.m05p.s005" corresp="#o.j6.a1681.m05p.s005">C'est là-dessus, Monseigneur, que je me crois obligée de vous représenter que cette peine, qui nous est commune à toutes, est plus sensible à quelques-unes, qui peuvent avoir plus de faiblesses, ou qui ont plus de répugnance à prendre confiance en des personnes qu'elles ne connaissent point.</s>
+<s xml:id="m.j6.a1681.m05p.s006" corresp="#o.j6.a1681.m05p.s006">J'en vois une en particulier qui ne peut se vaincre là-dessus, et qui est atteinte d'une maladie de langueur dont les médecins croient qu'elle la conduira à la mort.</s>
+<s xml:id="m.j6.a1681.m05p.s007" corresp="#o.j6.a1681.m05p.s007">Je penserais, Monseigneur, en être chargée devant Dieu si je ne vous avais pas représenté qu'elle a un véritable besoin de voir une personne à qui elle puisse ouvrir son cœur avant de mourir, et qu'elle ne peut le faire à des confesseurs qui ne la connaissent pas, pas même à M. Grenet, qui est ici présentement et à qui, pour cette raison, je n'ai osé en parler, quoique je n'aie point de réserve pour lui, le trouvant rempli pour nous d'une charité à laquelle on ne peut rien ajouter.</s>
+<s xml:id="m.j6.a1681.m05p.s008" corresp="#o.j6.a1681.m05p.s008">Celle dont je parle n'a de confiance qu'en M. de Sacy, qui l'a longtemps confessée, et qui lui serait tout à fait nécessaire dans cette dernière occasion.</s>
+<s xml:id="m.j6.a1681.m05p.s009" corresp="#o.j6.a1681.m05p.s009">Mais je n'ai pas même osé lui témoigner que je pensais à vous demander pour elle la grâce de pouvoir le voir, de peur d'augmenter son inquiétude si elle avait eu cette petite espérance et n'en obtenait pas l'effet.</s>
+<pb n="118v"/><s xml:id="m.j6.a1681.m05p.s010" corresp="#o.j6.a1681.m05p.s010">Vous savez, je crois, Monseigneur, que M. de Sacy a tant de respect pour vos intentions qu'il observe même celles que vous ne lui avez pas déclarées, et qu'il ne se sert point de la liberté que vous avez expressément laissée aux parents de venir les voir à l'ordinaire, de peur que vous n'ayez pas eu dessein de le traiter aussi favorablement que les autres.</s>
+<s xml:id="m.j6.a1681.m05p.s011" corresp="#o.j6.a1681.m05p.s011">C'est néanmoins agir contre la règle du droit que d'étendre les choses de rigueur au-delà des termes de la loi, et je crois, Monseigneur, que c'est aller aussi contre votre inclination, qui est si extrêmement portée à la bonté que vous savez mêler la douceur à l'autorité, et à la rigueur même.</s>
+<s xml:id="m.j6.a1681.m05p.s012" corresp="#o.j6.a1681.m05p.s012">En vous demandant donc une grâce, Monseigneur, je prends la liberté de vous proposer un moyen de l'accorder sans conséquence, si vous ne trouviez pas à propos qu'on le sût.</s>
+<s xml:id="m.j6.a1681.m05p.s013" corresp="#o.j6.a1681.m05p.s013">Car il suffirait de permettre que M. de Sacy vînt ici comme pour voir ses parentes, et cette malade, qui marche encore un peu, pourrait se servir de l'occasion pour lui parler de son âme et se confesser d'une manière qui pût la mettre en état d'attendre avec paix cette heure, si redoutable même aux plus justes.</s>
+<s xml:id="m.j6.a1681.m05p.s014" corresp="#o.j6.a1681.m05p.s014">Vous êtes son pasteur, Monseigneur ; je la remets entre vos mains, et je crois m'acquitter devant Dieu en le faisant.</s>
+<s xml:id="m.j6.a1681.m05p.s015" corresp="#o.j6.a1681.m05p.s015">Pour la même raison, je dois, Monseigneur, vous faire souvenir que nous sommes aussi une petite partie de vos ouailles.</s>
+<s xml:id="m.j6.a1681.m05p.s016" corresp="#o.j6.a1681.m05p.s016">Le nombre en est si grand et vous accable de tant de soins que vous pourriez nous oublier sans que nous eussions sujet de nous plaindre, pourvu que vous nous eussiez donné quelqu'un capable de vous soulager de cette partie de votre sollicitude.</s>
+<s xml:id="m.j6.a1681.m05p.s017" corresp="#o.j6.a1681.m05p.s017">M. Grenet nous a témoigné, Monseigneur, que vous désiriez que nous nous missions en peine de trouver nous-mêmes quelque ecclésiastique à vous présenter, pour l'établir notre confesseur.</s>
+<s xml:id="m.j6.a1681.m05p.s018" corresp="#o.j6.a1681.m05p.s018">Il y a deux ans que nous éprouvons combien cela est difficile dans les circonstances présentes, qui font que la plupart craignent de se faire tort en venant ici, et refusent ;</s>
+<s xml:id="m.j6.a1681.m05p.s019" corresp="#o.j6.a1681.m05p.s019">mais de notre côté nous ne sommes pas moins embarrassées sur qui jeter les yeux, ne sachant point précisément quels sont ceux dont vous nous laissez le choix ;</s>
+<pb n="119r"/><s xml:id="m.j6.a1681.m05p.s020" corresp="#o.j6.a1681.m05p.s020">car si l'on excluait tous ceux que nous pouvons connaître, ou par nous-mêmes ou par des amis en qui nous nous fions, il nous serait tout à fait impossible de choisir pour un tel emploi une personne dont la probité et la capacité ne nous seraient pas inconnues ;</s>
+<s xml:id="m.j6.a1681.m05p.s021" corresp="#o.j6.a1681.m05p.s021">et depuis le temps que nous en cherchons, nous avons été plus de quatre fois sur le point de choisir fort mal.</s>
+<s xml:id="m.j6.a1681.m05p.s022" corresp="#o.j6.a1681.m05p.s022">Il serait plus facile d'en trouver si vous ne donniez, Monseigneur, l'exclusion qu'à des personnes qui auraient pu être nommées dans les contestations du temps, ou qui auraient eu quelque emploi considérable dans certaines Églises ;</s>
+<s xml:id="m.j6.a1681.m05p.s023" corresp="#o.j6.a1681.m05p.s023">car on nous a fait entendre, Monseigneur, que ce que vous aviez trouvé à redire dans la personne de M. Le Moine, c'était qu'il avait été supérieur du séminaire d'Alet, et que sans cela vous n'auriez pas fait de difficulté à ce qu'il demeurât dans ce diocèse ; comme on vous l'avait dit tout d'abord.</s>
+<s xml:id="m.j6.a1681.m05p.s024" corresp="#o.j6.a1681.m05p.s024">Ainsi, Monseigneur, si vous trouvez bon de nous faire savoir votre intention, nous tâcherons de la suivre en cela et en toutes choses,</s>
+<s xml:id="m.j6.a1681.m05p.s025" corresp="#o.j6.a1681.m05p.s025">n'ayant d'ailleurs pas de plus grande ambition que de voir le calme et la paix si heureusement établis dans l'Église par vos soins que nous n'ayons plus qu'à reconnaître toute notre vie, par notre profonde obéissance, les obligations que nous vous aurons, en général et en particulier, pour un si grand bien, qui s'étendrait sans doute jusqu'à nous si l'on publiait de nouveau dans le monde le commandement nouveau de Jésus-Christ, qui consiste à s'aimer les uns les autres, et qui bannirait toutes les jalousies et les haines qui sont la source des partialités et des divisions dont l'Église gémit et dont nous souffrons depuis si longtemps.</s>
+<s xml:id="m.j6.a1681.m05p.s026" corresp="#o.j6.a1681.m05p.s026">Nous le demandons à Dieu jour et nuit, Monseigneur, et qu'il vous rende digne, par l'abondance de ses bénédictions, d'être le ministre d'un si grand ouvrage, dont lui seul peut être l'auteur.</s>
+<s xml:id="m.j6.a1681.m05p.s027" corresp="#o.j6.a1681.m05p.s027">Je suis avec un profond respect…</s>
+<pb n="119v"/>
+<pb n="120r"/></p>
+<p><s xml:id="m.j6.a1681.m05p.s028" corresp="#o.j6.a1681.m05p.s028">Madame,</s></p>
+<p><s xml:id="m.j6.a1681.m05p.s029" corresp="#o.j6.a1681.m05p.s029">J'ai remis à Monseigneur l'Archevêque la lettre que vous m'aviez envoyée pour lui.</s>
+<s xml:id="m.j6.a1681.m05p.s030" corresp="#o.j6.a1681.m05p.s030">Comme il allait tenir l'assemblée générale, il m'a dit qu'il la lirait et qu'il vous ferait réponse.</s>
+<s xml:id="m.j6.a1681.m05p.s031" corresp="#o.j6.a1681.m05p.s031">Il est présentement hors du logis, et il m'est impossible de vous faire une réponse plus précise.</s>
+<s xml:id="m.j6.a1681.m05p.s032" corresp="#o.j6.a1681.m05p.s032">Agréez, Madame, que je profite de cette occasion pour vous assurer que je suis, avec tout le respect possible,</s></p>
+<p><s xml:id="m.j6.a1681.m05p.s033" corresp="#o.j6.a1681.m05p.s033">Madame, votre très humble et très obéissant serviteur, Morange.</s></p>
+<p><s xml:id="m.j6.a1681.m05p.s034" corresp="#o.j6.a1681.m05p.s034">Ce 8 mai 1681.</s>
+<pb n="120v"/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

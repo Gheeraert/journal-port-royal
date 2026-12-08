@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1685.m04">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : avril 1685 : semaine sainte et procession de Saint-Lambert (fol. 238r–238r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1685.m04">
+<pb n="238r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f519.item"/>
+<fw type="head" place="top-right">1685. Auril. May</fw>
+<fw type="folio" place="top-right">238</fw>
+<head><s xml:id="o.j6.a1685.m04.s001"><lb n="1"/>Auril</s></head>
+<p><s xml:id="o.j6.a1685.m04.s002"><lb n="2"/>Le Dimanche des Rameaux 15.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange qui étoit arriué le Vendredy precedent officia a tout le seruice</s>
+<s xml:id="o.j6.a1685.m04.s003"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bocquilot Diacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson Soudiacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite Acolite auec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Brun</s>
+<s xml:id="o.j6.a1685.m04.s004">La Procession se fit au dehors comme l'année passée.</s></p>
+<p><s xml:id="o.j6.a1685.m04.s005"><lb n="3"/>Le Mardy 17.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange fit l'exhortation</s>
+<s xml:id="o.j6.a1685.m04.s006">Il officia tous les trois jours saints</s>
+<s xml:id="o.j6.a1685.m04.s007">le Jeudy <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace fut Diacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Boquillot Soudiacre</s>
+<s xml:id="o.j6.a1685.m04.s008">le Vendredy &amp; Samedy <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bocquilot fut Diacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson Soudiacre</s></p>
+<p><s xml:id="o.j6.a1685.m04.s009"><lb n="4"/>Les reproches furent chantez par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace Et les <foreign xml:lang="la" rend="underline">Agios</foreign> par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite</s>
+<s xml:id="o.j6.a1685.m04.s010"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bocquilot Diacre tenoit la Croix au milieu d'eux</s></p>
+<p><s xml:id="o.j6.a1685.m04.s011"><lb n="5"/>Le Lundy <add place="above">de pasques</add> 23.e entre trois et quatre heures apres Midy la procession de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert arriua<del rend="strikethrough">nt</del> chantant en <choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> le <choice><abbr>R.</abbr><expan>Repons</expan></choice> <foreign xml:lang="la" rend="underline">Felix namque es</foreign>.</s>
+<s xml:id="o.j6.a1685.m04.s012">Puis le <choice><abbr>R.</abbr><expan>Repons</expan></choice> <foreign xml:lang="la" rend="underline">Vnus panis</foreign> le verset &amp; l'oraison du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement.</s>
+<s xml:id="o.j6.a1685.m04.s013"><foreign xml:lang="la" rend="underline">Regina coeli</foreign> Et les Litanies de la Vierge en s'en allant</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1685.m04">
+<pb n="238r"/>
+<head><s xml:id="m.j6.a1685.m04.s001" corresp="#o.j6.a1685.m04.s001">Avril.</s></head>
+<p><s xml:id="m.j6.a1685.m04.s002" corresp="#o.j6.a1685.m04.s002">Le dimanche des Rameaux, 15, M. de La Grange, qui était arrivé le vendredi précédent, officia à tout le service.</s>
+<s xml:id="m.j6.a1685.m04.s003" corresp="#o.j6.a1685.m04.s003">M. Bocquillot diacre, M. Sanson sous-diacre, et M. L'Hermite acolyte avec M. Le Brun.</s>
+<s xml:id="m.j6.a1685.m04.s004" corresp="#o.j6.a1685.m04.s004">La procession se fit au dehors, comme l'année passée.</s></p>
+<p><s xml:id="m.j6.a1685.m04.s005" corresp="#o.j6.a1685.m04.s005">Le mardi 17, M. de La Grange fit l'exhortation.</s>
+<s xml:id="m.j6.a1685.m04.s006" corresp="#o.j6.a1685.m04.s006">Il officia les trois jours saints.</s>
+<s xml:id="m.j6.a1685.m04.s007" corresp="#o.j6.a1685.m04.s007">Le jeudi, M. Eustace fut diacre et M. Bocquillot sous-diacre.</s>
+<s xml:id="m.j6.a1685.m04.s008" corresp="#o.j6.a1685.m04.s008">Le vendredi et le samedi, M. Bocquillot fut diacre et M. Sanson sous-diacre.</s></p>
+<p><s xml:id="m.j6.a1685.m04.s009" corresp="#o.j6.a1685.m04.s009">Les impropères furent chantés par M. de La Grange et M. Eustace, et les Agios par M. Sanson et M. L'Hermite.</s>
+<s xml:id="m.j6.a1685.m04.s010" corresp="#o.j6.a1685.m04.s010">M. Bocquillot, diacre, tenait la croix au milieu d'eux.</s></p>
+<p><s xml:id="m.j6.a1685.m04.s011" corresp="#o.j6.a1685.m04.s011">Le lundi de Pâques, 23, entre trois et quatre heures après midi, la procession de Saint-Lambert arriva en chantant pour antienne le répons Felix namque es.</s>
+<s xml:id="m.j6.a1685.m04.s012" corresp="#o.j6.a1685.m04.s012">Puis on chanta le répons Unus panis, le verset et l'oraison du saint Sacrement.</s>
+<s xml:id="m.j6.a1685.m04.s013" corresp="#o.j6.a1685.m04.s013">Le Regina caeli et les litanies de la Vierge en s'en allant.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

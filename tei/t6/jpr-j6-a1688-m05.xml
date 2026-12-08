@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1688.m05">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mai 1688 : mort du bonhomme Humbert ; procession de Montigny (fol. 276r–276v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1688.m05">
+<pb n="276r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f595.item"/>
+<head><s xml:id="o.j6.a1688.m05.s001"><lb n="1"/>May</s></head>
+<p><s xml:id="o.j6.a1688.m05.s002"><lb n="2"/>Le Mecredy 12.e Le bonhomme Humbert mourut a Midy</s>
+<s xml:id="o.j6.a1688.m05.s003">Il y auoit longtemps qu'il étoit malade</s>
+<s xml:id="o.j6.a1688.m05.s004">Il auoit receu les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> dés le Mois de Mars &amp; depuis encore le Viatique le Dimanche 2.d du Mois parce que l'on le voyoit fort baisser comme il a fait jusqu'a ce jour de sa mort qui fut precedé <del rend="strikethrough">seulement</del> du rasle deux jours auparauant.</s>
+<s xml:id="o.j6.a1688.m05.s005">Apres Vespres on dit Vespres &amp; <del rend="strikethrough">vn</del> <add place="above">deux</add> <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans chanter.</s>
+<s xml:id="o.j6.a1688.m05.s006">Apres Complies les <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> firent le Conuoy &amp; la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> <del rend="strikethrough">chanta</del> dit en suite le 3.e <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice></s></p>
+<p><s xml:id="o.j6.a1688.m05.s007"><lb n="3"/>Le Jeudy 13. On auança Primes d'vn quart d'heure suiuies de <foreign xml:lang="la" rend="underline">Pretiosa</foreign> en suite duquel on chanta Laudes &amp; la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> &amp; puis l'enterrement qui fut fait par les <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice></s>
+<s xml:id="o.j6.a1688.m05.s008">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marignier qui officia.</s>
+<s xml:id="o.j6.a1688.m05.s009">On ne laissa pas de faire du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement ce jour cy &amp; ce fut pour cela que l'enterrement se fit apres la <choice><abbr>1.re</abbr><expan>premiere</expan></choice> Messe</s></p>
+<p><s xml:id="o.j6.a1688.m05.s010"><lb n="4"/>Le Mecredy 26. La Procession de Montigny arriua precisement a Cinq heures &amp; demie
+<pb n="276v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f596.item"/><fw type="head" place="top-right">1688. Juin</fw><lb n="1"/>chantant le <choice><abbr>R.</abbr><expan>Repons</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Laurens.</s>
+<s xml:id="o.j6.a1688.m05.s011">L'on commença la nôtre apres qu'ils eurent chanté <foreign xml:lang="la" rend="underline">Regina</foreign></s>
+<s xml:id="o.j6.a1688.m05.s012">Et ils s'en retournerent comme on en reuenoit <del rend="strikethrough">Le</del></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1688.m05">
+<pb n="276r"/>
+<head><s xml:id="m.j6.a1688.m05.s001" corresp="#o.j6.a1688.m05.s001">Mai.</s></head>
+<p><s xml:id="m.j6.a1688.m05.s002" corresp="#o.j6.a1688.m05.s002">Le mercredi 12, le bonhomme Humbert mourut à midi.</s>
+<s xml:id="m.j6.a1688.m05.s003" corresp="#o.j6.a1688.m05.s003">Il y avait longtemps qu'il était malade.</s>
+<s xml:id="m.j6.a1688.m05.s004" corresp="#o.j6.a1688.m05.s004">Il avait reçu les sacrements dès le mois de mars, et depuis encore le viatique le dimanche 2 du mois, parce qu'on le voyait fort baisser, comme il a fait jusqu'au jour de sa mort, qui ne fut précédée du râle que deux jours auparavant.</s>
+<s xml:id="m.j6.a1688.m05.s005" corresp="#o.j6.a1688.m05.s005">Après vêpres, on dit les vêpres et deux nocturnes des morts sans chanter.</s>
+<s xml:id="m.j6.a1688.m05.s006" corresp="#o.j6.a1688.m05.s006">Après complies, ces messieurs firent le convoi, et la communauté dit ensuite le troisième nocturne.</s></p>
+<p><s xml:id="m.j6.a1688.m05.s007" corresp="#o.j6.a1688.m05.s007">Le jeudi 13, on avança prime d'un quart d'heure, suivie de Pretiosa, après quoi on chanta laudes et la messe de Requiem, puis l'enterrement, qui fut fait par ces messieurs.</s>
+<s xml:id="m.j6.a1688.m05.s008" corresp="#o.j6.a1688.m05.s008">Ce fut M. Marignier qui officia.</s>
+<s xml:id="m.j6.a1688.m05.s009" corresp="#o.j6.a1688.m05.s009">On ne laissa pas de faire l'office du Saint-Sacrement ce jour-là, et ce fut pour cela que l'enterrement se fit après la première messe.</s></p>
+<p><pb n="276v"/><s xml:id="m.j6.a1688.m05.s010" corresp="#o.j6.a1688.m05.s010">Le mercredi 26, la procession de Montigny arriva précisément à cinq heures et demie, chantant le répons de saint Laurent.</s>
+<s xml:id="m.j6.a1688.m05.s011" corresp="#o.j6.a1688.m05.s011">On commença la nôtre après qu'ils eurent chanté le Regina.</s>
+<s xml:id="m.j6.a1688.m05.s012" corresp="#o.j6.a1688.m05.s012">Et ils s'en retournèrent comme nous en revenions.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

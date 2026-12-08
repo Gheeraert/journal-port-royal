@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1694.m05">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mai 1694 : sécheresse ; processions et prières à sainte Geneviève ; la pluie obtenue (fol. 351v–353r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1694.m05">
+<pb n="351v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f750.item"/>
+<fw type="head" place="top-right">1694</fw>
+<head><s xml:id="o.j6.a1694.m05.s001"><lb n="1"/>May.</s></head>
+<p><s xml:id="o.j6.a1694.m05.s002"><lb n="2"/>Le Samedy 1.er Jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jacques et de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Philippe l'on fit vne Procession apres Complies <add place="above">au Jardin</add> pour demander de la pluye la secheresse étant excessiue.</s>
+<s xml:id="o.j6.a1694.m05.s003">L'on y chanta les Litanies de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Vierge et en suite des Pseaumes.</s></p>
+<p><s xml:id="o.j6.a1694.m05.s004"><lb n="3"/>Le Lundy 3.e On en fit vne seconde</s></p>
+<p><s xml:id="o.j6.a1694.m05.s005"><lb n="4"/>Le Mardy 4.e vne 3.me aussi au Jardin <del rend="strikethrough">toutes deux</del> et a l'heure de la lecture comme celle de la</s>
+<s xml:id="o.j6.a1694.m05.s006">L'on <del rend="strikethrough">y</del> dit <add place="above">a ces deux</add> les 7. Pseaumes, et entre chaque Pseaume les <choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> marquées dans les liures d'Eglise pour la Procession de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Marc.</s></p>
+<p><s xml:id="o.j6.a1694.m05.s007"><lb n="5"/>Le Lundy 10.e La secheresse continuant on recommença les Processions au Jardin.</s>
+<s xml:id="o.j6.a1694.m05.s008">L'on y dit les grandes Litanies auec les <foreign xml:lang="la" rend="underline">Miserere</foreign> comme elles sont marquées dans les Processionaires.</s>
+<s xml:id="o.j6.a1694.m05.s009">Elles furent deux jours a dire <add place="above">L'on en dit vne partie ce Lundy, et on les acheua le lendemain Mardy 11.e</add> <del rend="strikethrough"><gap reason="illisible"/></del></s></p>
+<p><s xml:id="o.j6.a1694.m05.s010"><lb n="6"/>Le <add place="above">même</add> Mardy 11.e On chanta vne Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> et le <foreign xml:lang="la" rend="underline">Libera</foreign> en suite pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Ariste decedé le 21.e Auril.</s></p>
+<p><s xml:id="o.j6.a1694.m05.s011"><lb n="7"/><note place="margin">Le Mecredy 12.e l'on fit la 3.e en <del rend="strikethrough">chantant</del> <add place="above">disant</add> les <foreign xml:lang="la" rend="underline">Miserere</foreign> et on abregea les Litanies ne disant que des principaux <choice><abbr>S.ts</abbr><expan>Saints</expan></choice></note></s></p>
+<p><s xml:id="o.j6.a1694.m05.s012"><lb n="8"/>Le <del rend="strikethrough">Procession</del> Lundy des Rogations 17.e du Mois &amp; les deux jours suiuans l'on fit a l'ordinaire les Processions au Jardin, Mais ce fut apres la 1.ere Messe parce qu'il ne faisoit pas bien chaud.</s>
+<s xml:id="o.j6.a1694.m05.s013">L'on y dit les Pseaumes &amp; les <choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> marquées pour ces jours la dans les liures d'Eglise.</s>
+<s xml:id="o.j6.a1694.m05.s014"><add place="above">Le Mecredy 19.e</add> La Procession de Montigny arriua
+<pb n="352r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f751.item"/><fw type="head" place="top-right">May 1694.</fw><fw type="folio" place="top-right">352</fw><lb n="1"/>deuant le reueil, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé dit la Messe durant Prime.</s>
+<s xml:id="o.j6.a1694.m05.s015">Ils chantoient en arriuant le <choice><abbr>R.</abbr><expan>Respons</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Laurens puis <foreign xml:lang="la" rend="underline">Regina</foreign>.</s>
+<s xml:id="o.j6.a1694.m05.s016">Apres leur Messe ils s'en retournerent chantant les Litanies</s></p>
+<p><s xml:id="o.j6.a1694.m05.s017"><lb n="2"/>Le Jeudy 20.e Jour de l'Ascension.</s>
+<s xml:id="o.j6.a1694.m05.s018">Vn quart d'heure deuant <del rend="strikethrough">Noel</del> <add place="above">None</add>, l'on s'assembla deuant la Chappelle des <choice><abbr>S.tes</abbr><expan>Saintes</expan></choice> Reliques pour faire vn salut a <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Geneuieue, et se joindre aux prieres <choice><abbr>q.</abbr><expan>que</expan></choice> l'on faisoit a Paris a cette <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> pour obtenir de Dieu de la pluye dont on auoit vn extreme besoin.</s>
+<s xml:id="o.j6.a1694.m05.s019">L'on nous auoit dit que sa Chasse deuoit estre decendue le lendemain Vendredy et <del rend="strikethrough">dans</del> pour ce sujet <choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice> auoit dessein de faire faire de nouueau trois Processions, Mais la solemnité de la feste empêchant de commencer ce jour on fit seulement ce salut hors du Choeur.</s>
+<s xml:id="o.j6.a1694.m05.s020">L'on y chanta l'hymne de Laudes <hi rend="underline">O <unclear>Fe</unclear> Patrona</hi> <choice><abbr>Vers.</abbr><expan>Verset</expan></choice> et Oraison de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice></s></p>
+<p><s xml:id="o.j6.a1694.m05.s021"><lb n="3"/>Le Vendredy 21. que l'on croyoit selon qu'on nous l'auoit dit deuoit estre celuy de la decente de la Chasse l'on fit au Jardin a l'heure de la lecture vne Procession ou l'on chanta les deux hymnes de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> et les deux du commun des Vierges auec le <choice><abbr>Vers.</abbr><expan>Verset</expan></choice> <foreign xml:lang="la" rend="underline">Quaesumus autor</foreign> a chacune, et entremelées des <choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> de <foreign xml:lang="la" rend="underline">Benedictus</foreign> et de <hi rend="underline"><choice><abbr>Mag.</abbr><expan>Magnificat</expan></choice></hi> du même commun des Vierges.</s>
+<s xml:id="o.j6.a1694.m05.s022">Et a la fin celle de Laudes du jour de la feste de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Geneuieue</s></p>
+<p><s xml:id="o.j6.a1694.m05.s023"><lb n="4"/>Le Samedy 22.e l'on fit vne 2.de Procession ou l'on chanta encore les deux hymnes de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Geneuieue, <foreign xml:lang="la" rend="underline">Jesu corona Virginum</foreign>, l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> Inueni, &amp; celle de Laudes <foreign xml:lang="la" rend="underline">Facta est</foreign></s>
+<s xml:id="o.j6.a1694.m05.s024">Ce fut au Cloître parce qu'il auoit plu vn peu.</s>
+<pb n="352v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f752.item"/><fw type="head" place="top-right">May 1694</fw></p>
+<p><s xml:id="o.j6.a1694.m05.s025"><lb n="1"/>La Semaine suiuante l'on apprit que la decente de la Chasse de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Geneuieue n'auoit point esté faite le Vendredy comme on nous l'auoit dit, Mais qu'elle se deuoit faire le Jeudy 27.e Octaue de l'Ascension.</s>
+<s xml:id="o.j6.a1694.m05.s026">Que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> auoit fait vn Mandement qui portoit <choice><abbr>q.</abbr><expan>que</expan></choice> l'on jeuneroit le Mecredy veille de ce jour, Et que toutes les Paroisses iroient en Procession a <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Geneuieue, <del rend="strikethrough">et cet</del> Que pour ce sujet toutes celles qui y auoient esté auparauant y retournoient encore.</s>
+<s xml:id="o.j6.a1694.m05.s027">Pour nous joindre a ces deuotions et a ses prieres, dans le besoin ou nous estions d'obtenir du secours de cette <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> tous les biens de la terre étant au hazard de perir faute de pluye, tout le monde excepté les infirmes fit maigre, et l'on jeuna comme vn jeune de la Regle.</s>
+<s xml:id="o.j6.a1694.m05.s028">Le soir apres la priere des domestiques <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <unclear>Jodoon</unclear> qui étoit venu la veille parce <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> deuoit prescher le jour de la <choice><abbr>Pent.</abbr><expan>Pentecoste</expan></choice> leur fit vne petite exhortation sur la Ceremonie de cette decente, &amp; la disposition ou il falloit estre pour pouuoir esperer <del rend="strikethrough">d'estre</del> le secours et la misericorde de Dieu dans le besoin present et la calamité generale et publique ou étoit toute la France.</s>
+<s xml:id="o.j6.a1694.m05.s029">Il les exhorta a entendre la Messe selon que le desiroit <choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice> et a se joindre a la Procession que nous deuions faire en suite en disant pendant les <del rend="strikethrough">Litanies</del> sept pseaumes</s></p>
+<p><s xml:id="o.j6.a1694.m05.s030"><lb n="2"/>Le Jeudy 27.e Nous fimes apres la 1.ere Messe (qui fut dite de l'Octaue auec <choice><abbr>Mem.</abbr><expan>Memoire</expan></choice> seulement <del rend="strikethrough">de l'Octaue</del> <add place="above">de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Geneuieue</add>), la Procession dont il vient d'estre parlé.</s>
+<s xml:id="o.j6.a1694.m05.s031">L'on y
+<pb n="353r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f753.item"/><fw type="head" place="top-right">May 1694</fw><fw type="folio" place="top-right">353</fw><lb n="1"/>chanta ce qui etoit marqué dans le Mandement de <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archeuesque</expan></choice> sçauoir, l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> <foreign xml:lang="la" rend="underline">Nos alumni</foreign> au lieu d'<hi rend="underline"><unclear>Intret</unclear></hi>.</s>
+<s xml:id="o.j6.a1694.m05.s032">Puis les 7. <choice><abbr>Ps.</abbr><expan>Pseaumes</expan></choice></s>
+<s xml:id="o.j6.a1694.m05.s033">Ensuite l'on reprit l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> qui se trouue dans les Processionnaires, laquelle étant acheuée l'on chanta <foreign xml:lang="la" rend="underline">Subtuum</foreign> et l'Antienne de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Geneuieue.</s></p>
+<p><s xml:id="o.j6.a1694.m05.s034"><lb n="2"/>Dés le Matin de ce jour le temps qui auoit toujours esté froid et sec s'echauffa, et balança tout le jour jusqu'au soir qu'il plut a Paris comme la chasse rentroit dans l'Eglise de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Geneuieue apres la Procession.</s>
+<s xml:id="o.j6.a1694.m05.s035">Ce qui parut vn effet visible de la protection de cette <choice><abbr>S.te</abbr><expan>Sainte</expan></choice></s>
+<s xml:id="o.j6.a1694.m05.s036">Il plut <del rend="strikethrough">hyer</del> <add place="above">icy</add> tout en même temps et encore vne partie de la nuit sans aucun orage ny tonnerre, ce qui est extraordinaire.</s></p>
+<p><s xml:id="o.j6.a1694.m05.s037"><lb n="3"/>Le Dimanche 30.e Jour de la Pentecoste.</s>
+<s xml:id="o.j6.a1694.m05.s038">Le temps parut tout le jour tourné a l'orage Mais aussi tost apres le Sermon et comme l'on commençoit Vespres, vne <del rend="strikethrough">pluy</del> pluye qui paroissoit peu de chose augmenta si fort en moins d'vn <foreign xml:lang="la" rend="underline">Miserere</foreign> que les ruisseaux n'y suffisoient pas</s>
+<s xml:id="o.j6.a1694.m05.s039">Il fallut ouurir nôtre grande porte, et il nous vint par la rauine grande quantité de sable.</s>
+<s xml:id="o.j6.a1694.m05.s040">Cette pluye ne fit aucun mal aux biens de la terre, Mais étoit tres necessaire les precedentes n'ayant pas empêché qu'elle ne fut encore fort alterée.</s>
+<s xml:id="o.j6.a1694.m05.s041">Il tonna tres peu dans cét orage</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1694.m05">
+<pb n="351v"/>
+<head><s xml:id="m.j6.a1694.m05.s001" corresp="#o.j6.a1694.m05.s001">Mai.</s></head>
+<p><s xml:id="m.j6.a1694.m05.s002" corresp="#o.j6.a1694.m05.s002">Le samedi 1er, jour de saint Jacques et de saint Philippe, on fit une procession au jardin après complies pour demander de la pluie, la sécheresse étant excessive.</s>
+<s xml:id="m.j6.a1694.m05.s003" corresp="#o.j6.a1694.m05.s003">On y chanta les litanies de la sainte Vierge, et ensuite des psaumes.</s></p>
+<p><s xml:id="m.j6.a1694.m05.s004" corresp="#o.j6.a1694.m05.s004">Le lundi 3, on en fit une seconde.</s></p>
+<p><s xml:id="m.j6.a1694.m05.s005" corresp="#o.j6.a1694.m05.s005">Le mardi 4, une troisième, aussi au jardin, et à l'heure de la lecture, comme celle de la [veille ?].</s>
+<s xml:id="m.j6.a1694.m05.s006" corresp="#o.j6.a1694.m05.s006">On dit à ces deux-là les sept psaumes, et entre chaque psaume les antiennes marquées dans les livres d'église pour la procession de saint Marc.</s></p>
+<p><s xml:id="m.j6.a1694.m05.s007" corresp="#o.j6.a1694.m05.s007">Le lundi 10, la sécheresse continuant, on recommença les processions au jardin.</s>
+<s xml:id="m.j6.a1694.m05.s008" corresp="#o.j6.a1694.m05.s008">On y dit les grandes litanies avec les Miserere, comme elles sont marquées dans les processionnaux.</s>
+<s xml:id="m.j6.a1694.m05.s009" corresp="#o.j6.a1694.m05.s009">Elles furent deux jours à dire : on en dit une partie ce lundi, et on les acheva le lendemain mardi 11.</s></p>
+<p><s xml:id="m.j6.a1694.m05.s010" corresp="#o.j6.a1694.m05.s010">Le même mardi 11, on chanta une messe de Requiem, et le Libera ensuite, pour M. Ariste, décédé le 21 avril.</s></p>
+<p><s xml:id="m.j6.a1694.m05.s011" corresp="#o.j6.a1694.m05.s011">[En marge : Le mercredi 12, on fit la troisième en disant les Miserere, et on abrégea les litanies, en ne disant que les principaux saints.]</s></p>
+<p><s xml:id="m.j6.a1694.m05.s012" corresp="#o.j6.a1694.m05.s012">Le lundi des Rogations, 17 du mois, et les deux jours suivants, on fit à l'ordinaire les processions au jardin, mais ce fut après la première messe, parce qu'il ne faisait pas bien chaud.</s>
+<s xml:id="m.j6.a1694.m05.s013" corresp="#o.j6.a1694.m05.s013">On y dit les psaumes et les antiennes marqués pour ces jours-là dans les livres d'église.</s>
+<pb n="352r"/><s xml:id="m.j6.a1694.m05.s014" corresp="#o.j6.a1694.m05.s014">Le mercredi 19, la procession de Montigny arriva avant le réveil ; M. le curé dit la messe durant prime.</s>
+<s xml:id="m.j6.a1694.m05.s015" corresp="#o.j6.a1694.m05.s015">Ils chantaient en arrivant le répons de saint Laurent, puis Regina.</s>
+<s xml:id="m.j6.a1694.m05.s016" corresp="#o.j6.a1694.m05.s016">Après leur messe, ils s'en retournèrent en chantant les litanies.</s></p>
+<p><s xml:id="m.j6.a1694.m05.s017" corresp="#o.j6.a1694.m05.s017">Le jeudi 20, jour de l'Ascension.</s>
+<s xml:id="m.j6.a1694.m05.s018" corresp="#o.j6.a1694.m05.s018">Un quart d'heure avant none, on s'assembla devant la chapelle des saintes reliques pour faire un salut à sainte Geneviève, et se joindre aux prières qu'on faisait à Paris à cette sainte pour obtenir de Dieu de la pluie, dont on avait un extrême besoin.</s>
+<s xml:id="m.j6.a1694.m05.s019" corresp="#o.j6.a1694.m05.s019">On nous avait dit que sa châsse devait être descendue le lendemain vendredi, et pour ce sujet notre mère avait dessein de faire faire de nouveau trois processions ; mais la solennité de la fête empêchant de commencer ce jour-là, on fit seulement ce salut hors du chœur.</s>
+<s xml:id="m.j6.a1694.m05.s020" corresp="#o.j6.a1694.m05.s020">On y chanta l'hymne de laudes O … Patrona [?], le verset et l'oraison de la sainte.</s></p>
+<p><s xml:id="m.j6.a1694.m05.s021" corresp="#o.j6.a1694.m05.s021">Le vendredi 21, qu'on croyait, selon ce qu'on nous avait dit, devoir être celui de la descente de la châsse, on fit au jardin, à l'heure de la lecture, une procession où l'on chanta les deux hymnes de la sainte et les deux du commun des vierges, avec le verset Quaesumus auctor à chacune, entremêlées des antiennes de Benedictus et de Magnificat du même commun des vierges.</s>
+<s xml:id="m.j6.a1694.m05.s022" corresp="#o.j6.a1694.m05.s022">Et à la fin celle de laudes du jour de la fête de sainte Geneviève.</s></p>
+<p><s xml:id="m.j6.a1694.m05.s023" corresp="#o.j6.a1694.m05.s023">Le samedi 22, on fit une seconde procession, où l'on chanta encore les deux hymnes de sainte Geneviève, Jesu corona virginum, l'antienne Inveni, et celle de laudes Facta est.</s>
+<s xml:id="m.j6.a1694.m05.s024" corresp="#o.j6.a1694.m05.s024">Ce fut au cloître, parce qu'il avait plu un peu.</s>
+<pb n="352v"/></p>
+<p><s xml:id="m.j6.a1694.m05.s025" corresp="#o.j6.a1694.m05.s025">La semaine suivante, on apprit que la descente de la châsse de sainte Geneviève n'avait point été faite le vendredi, comme on nous l'avait dit, mais qu'elle se devait faire le jeudi 27, octave de l'Ascension.</s>
+<s xml:id="m.j6.a1694.m05.s026" corresp="#o.j6.a1694.m05.s026">Que Monseigneur l'archevêque avait fait un mandement qui portait qu'on jeûnerait le mercredi, veille de ce jour, et que toutes les paroisses iraient en procession à Sainte-Geneviève ; que pour ce sujet toutes celles qui y avaient été auparavant y retournaient encore.</s>
+<s xml:id="m.j6.a1694.m05.s027" corresp="#o.j6.a1694.m05.s027">Pour nous joindre à ces dévotions et à ces prières, dans le besoin où nous étions d'obtenir le secours de cette sainte, tous les biens de la terre étant en danger de périr faute de pluie, tout le monde, excepté les infirmes, fit maigre, et l'on jeûna comme un jeûne de la règle.</s>
+<s xml:id="m.j6.a1694.m05.s028" corresp="#o.j6.a1694.m05.s028">Le soir, après la prière des domestiques, M. Jodoon [?], qui était venu la veille parce qu'il devait prêcher le jour de la Pentecôte, leur fit une petite exhortation sur la cérémonie de cette descente, et la disposition où il fallait être pour pouvoir espérer le secours et la miséricorde de Dieu dans le besoin présent et la calamité générale et publique où était toute la France.</s>
+<s xml:id="m.j6.a1694.m05.s029" corresp="#o.j6.a1694.m05.s029">Il les exhorta à entendre la messe, selon que le désirait notre mère, et à se joindre à la procession que nous devions faire ensuite, en disant pendant ce temps les sept psaumes.</s></p>
+<p><s xml:id="m.j6.a1694.m05.s030" corresp="#o.j6.a1694.m05.s030">Le jeudi 27, nous fîmes après la première messe (qui fut dite de l'octave, avec mémoire seulement de sainte Geneviève) la procession dont il vient d'être parlé.</s>
+<pb n="353r"/><s xml:id="m.j6.a1694.m05.s031" corresp="#o.j6.a1694.m05.s031">On y chanta ce qui était marqué dans le mandement de Monseigneur l'archevêque, à savoir l'antienne Nos alumni, au lieu d'Intret [?].</s>
+<s xml:id="m.j6.a1694.m05.s032" corresp="#o.j6.a1694.m05.s032">Puis les sept psaumes.</s>
+<s xml:id="m.j6.a1694.m05.s033" corresp="#o.j6.a1694.m05.s033">Ensuite on reprit l'antienne qui se trouve dans les processionnaux ; laquelle étant achevée, on chanta Sub tuum et l'antienne de sainte Geneviève.</s></p>
+<p><s xml:id="m.j6.a1694.m05.s034" corresp="#o.j6.a1694.m05.s034">Dès le matin de ce jour, le temps, qui avait toujours été froid et sec, s'échauffa, et balança tout le jour jusqu'au soir, qu'il plut à Paris comme la châsse rentrait dans l'église de Sainte-Geneviève après la procession.</s>
+<s xml:id="m.j6.a1694.m05.s035" corresp="#o.j6.a1694.m05.s035">Ce qui parut un effet visible de la protection de cette sainte.</s>
+<s xml:id="m.j6.a1694.m05.s036" corresp="#o.j6.a1694.m05.s036">Il plut ici en même temps, et encore une partie de la nuit, sans aucun orage ni tonnerre, ce qui est extraordinaire.</s></p>
+<p><s xml:id="m.j6.a1694.m05.s037" corresp="#o.j6.a1694.m05.s037">Le dimanche 30, jour de la Pentecôte.</s>
+<s xml:id="m.j6.a1694.m05.s038" corresp="#o.j6.a1694.m05.s038">Le temps parut tout le jour tourné à l'orage ; mais aussitôt après le sermon, et comme on commençait vêpres, une pluie qui paraissait peu de chose augmenta si fort, en moins d'un Miserere, que les ruisseaux n'y suffisaient pas.</s>
+<s xml:id="m.j6.a1694.m05.s039" corresp="#o.j6.a1694.m05.s039">Il fallut ouvrir notre grande porte, et il nous vint par la ravine une grande quantité de sable.</s>
+<s xml:id="m.j6.a1694.m05.s040" corresp="#o.j6.a1694.m05.s040">Cette pluie ne fit aucun mal aux biens de la terre, mais était très nécessaire, les précédentes n'ayant pas empêché qu'elle ne fût encore fort altérée.</s>
+<s xml:id="m.j6.a1694.m05.s041" corresp="#o.j6.a1694.m05.s041">Il tonna très peu dans cet orage.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1690.m11">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : novembre 1690 : mort de ma sœur Albine ; service pour M. de Luynes et trentain de M. de Sainte-Marthe ; mort de ma sœur Isabelle-Geneviève (fol. 305v–307v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1690.m11">
+<pb n="305v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f658.item"/>
+<head><s xml:id="o.j6.a1690.m11.s001"><lb n="1"/>Nouembre</s></head>
+<p><s xml:id="o.j6.a1690.m11.s002"><lb n="2"/>Le Jeudy 2.d jour des Morts apres Vespres chantée et l'Adoration <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace donna les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Albine qui n'étoit allictée que du Lundy qu'il luy auoit pris vn mal de côté auec vne grande fieure,</s>
+<s xml:id="o.j6.a1690.m11.s003">Il luy y auoit du temps qu'elle trainoit ayant les jambes fort enflées vn tres mauuais visage et depuis peu elle auoit des accés de quarte.</s>
+<s xml:id="o.j6.a1690.m11.s004">Elle ne laissoit pas d'aller et de venir étant seulement a sa Cellule étant trop mal pour estre en obeissance et pas assez ce luy sembloit pour auoir vn lit a l'Infirmerie.</s>
+<s xml:id="o.j6.a1690.m11.s005">On luy auoit pourtant donné les portions grasses du Reffectoir a faire</s></p>
+<p><s xml:id="o.j6.a1690.m11.s006"><lb n="3"/>Le Samedy 4.e Apres la Messe de tierce l'on fit les prieres de l'agonie la malade le souhaittant quoy qu'elle ne fut pas encore en cét etat</s>
+<s xml:id="o.j6.a1690.m11.s007">Durant Vespres elle y entra tout a fait l'on rappella les Soeurs, <del rend="strikethrough">et</del> celles qui n'étoient pas au
+<pb n="306r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f659.item"/><fw type="head" place="top-right">Nouembre 1690</fw><fw type="folio" place="top-right">306</fw><lb n="1"/>Choeur vinrent a l'Infirmerie &amp; les autres aussitôt qu'elles furent dites.</s>
+<s xml:id="o.j6.a1690.m11.s008">Elle dura encore jusqu'a six heures et demie que l'on rappella la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> pour la 3.e fois</s>
+<s xml:id="o.j6.a1690.m11.s009">elle passa bientost apres ayant eu connoissance jusqu'a la fin ce qu'elle temoignoit par ses gestes et ses mouuemens faisant l'inclination de la teste toutes les fois que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace prononcoit le nom de Jesus, Car elle ne pouuoit plus parler.</s>
+<s xml:id="o.j6.a1690.m11.s010">Sept heures sonnerent comme il acheuoit les Oraisons.</s></p>
+<p><s xml:id="o.j6.a1690.m11.s011"><lb n="2"/>Le Dimanche 5. Apres None l'on fit le Conuoy suiui de Vespres des Morts sans chanter &amp; puis l'enterrement</s>
+<s xml:id="o.j6.a1690.m11.s012">Comme il n'y auoit entre le Conuoy et l'enterrement que le temps des Vespres des Morts, les Ecclesiastiques ne sortirent <choice><abbr>p.t</abbr><expan>point</expan></choice> apres le Conuoy, Mais demeurerent dans le Choeur pour estre tous portez pour l'enterrement.</s>
+<s xml:id="o.j6.a1690.m11.s013"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace officia &amp; <del rend="strikethrough">outre</del> il y auoit auec luy <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Marigner Sanson l'hermite et vn <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Laurent Acolite qui est de la connoissance de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Chertemps</s></p>
+<p><s xml:id="o.j6.a1690.m11.s014"><lb n="3"/>L'enterrement fut fait aux trois quarts.</s>
+<s xml:id="o.j6.a1690.m11.s015">De sorte qu'apres vn petit espace on <del rend="strikethrough">dit</del> <add place="above">chanta</add> Vespres a quatre heures a l'ordinaire.</s></p>
+<p><s xml:id="o.j6.a1690.m11.s016"><lb n="4"/>Le Lundy 6. Apres None on dit Vespres &amp; les <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice>.</s></p>
+<p><s xml:id="o.j6.a1690.m11.s017"><lb n="5"/>Le Mardy 7.e Apres tierces on chanta Laudes &amp; la Messe</s>
+<s xml:id="o.j6.a1690.m11.s018">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange qui étoit arriué la veille <add place="above">au soir</add>
+<pb n="306v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f660.item"/><lb n="1"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace Diacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner soudiacre</s></p>
+<p><s xml:id="o.j6.a1690.m11.s019"><lb n="2"/>Le Jeudy 9.e Apres l'Adoration l'on dit Vespres &amp; les 3. <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans chanter pour <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Luines qui etoit mort a Paris le 10. Octobre precedent</s>
+<s xml:id="o.j6.a1690.m11.s020">L'on mit les herses a la representation auec quatre chandeliers</s></p>
+<p><s xml:id="o.j6.a1690.m11.s021"><lb n="3"/>Le Vendredy 10.e Apres tierces l'on chanta Laudes &amp; la Messe</s>
+<s xml:id="o.j6.a1690.m11.s022"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange officia a l'vn et a l'autre</s>
+<s xml:id="o.j6.a1690.m11.s023"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner fut Diacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson soudiacre</s>
+<s xml:id="o.j6.a1690.m11.s024">Apres la Messe l'on chanta Libera pendant lequel l'on ouurit la grille &amp; les Soeurs se rangerent deuant en deux choeurs auec des cierges allumez &amp; les grands voiles</s>
+<s xml:id="o.j6.a1690.m11.s025">l'on ne deuoit pas auoir des cierges, c'est vne faute.</s></p>
+<p><s xml:id="o.j6.a1690.m11.s026"><lb n="4"/>Le Lundy 13.e Apres Vespres l'on dit Vespres et vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> sans chanter pour le trentin de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe</s></p>
+<p><s xml:id="o.j6.a1690.m11.s027"><lb n="5"/>Le Mardy 14. Apres tierces l'on chanta Laudes et la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign></s>
+<s xml:id="o.j6.a1690.m11.s028">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace qui officia <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner Diacre</s>
+<s xml:id="o.j6.a1690.m11.s029">Apres la Messe l'on chanta Libera pendant lequel l'on fut a la <del rend="strikethrough">repre</del> sepulture ou l'on auoit mis dés les vigiles la representation auec les 6. Chandeliers</s>
+<pb n="307r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f661.item"/><fw type="head" place="top-right">1690 Nouembre</fw><fw type="folio" place="top-right">307</fw></p>
+<p><s xml:id="o.j6.a1690.m11.s030"><lb n="1"/>Le Samedy 18. L'on dit Prime &amp; Pretiosa en suite de Laudes, puis la Messe de deuotion apres laquelle <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace donna pour la 2.de fois le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Viatique a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Isabelle Geneuieue.</s></p>
+<p><s xml:id="o.j6.a1690.m11.s031"><lb n="2"/>Le Dimanche 26.e A trois heures et demie du matin elle mourut n'y ayant que les veilleuses aupres d'elle et quelques Soeurs de l'Infirmerie qui arriuerent comme elle acheuoit d'expirer</s>
+<s xml:id="o.j6.a1690.m11.s032">L'on ne pût s'apperceuoir de son changement parce qu'il n'y en eut point et qu'elle mourut <add place="above">comme</add> en dormant sans oppression sans rasle &amp; seulement soufflant comme vne personne qui dort.</s>
+<s xml:id="o.j6.a1690.m11.s033">Elle auoit été tout le jour dans cét etat sans parler sans aucun mouuement de ses membres et neantmoins entendoit faisant des signes pour repondre lors qu'on luy parloit.</s>
+<s xml:id="o.j6.a1690.m11.s034">Il n'y auoit que quand on la changeoit qu'elle crioit et disoit quelques paroles d'vne grosse voix toute extraordinaire</s>
+<s xml:id="o.j6.a1690.m11.s035">On auoit dit les prieres aupres d'elle le <del rend="strikethrough">matin apres la grande Messe</del> <add place="above">soir</add> du Jeudy precedent parce qu'ayant crû qu'elle alloit passer l'on appella la Communauté qui etoit alors au Reffectoir.</s>
+<s xml:id="o.j6.a1690.m11.s036">Comme elle reuint a son etat ordinaire on se retira et elle passa la nuit assez doucement apres cét accident qui parut vn redoublement.</s>
+<s xml:id="o.j6.a1690.m11.s037">Le Samedy baissant beaucoup <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace la vit le Matin &amp; le soir qu'il repetta encore les prieres, Mais l'on n'appella
+<pb n="307v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f662.item"/><fw type="head" place="top-right">1690 Nouembre</fw><lb n="1"/>point la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> n'étant point encore a l'agonie.</s>
+<s xml:id="o.j6.a1690.m11.s038"><del rend="strikethrough">Le</del> Elle ne vint point non plus apres la mort estant passée deuant que les premieres que l'on fut querir fussent arriuées comme il a deja été dit.</s>
+<s xml:id="o.j6.a1690.m11.s039">L'apres dinée on sonna Vespres a trois heures et vn quart.</s>
+<s xml:id="o.j6.a1690.m11.s040">Apres qu'elles furent <del rend="strikethrough">acheuées le</del> <add place="above">chantées</add> et l'adoration faite l'on fit le Conuoy suiui de Vespres des Morts &amp; de deux Nocturnes chantez excepté les <choice><abbr>R.</abbr><expan>Repons</expan></choice>.</s>
+<s xml:id="o.j6.a1690.m11.s041">A l'heure de la lecture l'on dit le 3.e sans chanter</s></p>
+<p><s xml:id="o.j6.a1690.m11.s042"><lb n="2"/>Le Lundy 27. l'on joignit Laudes a Matines</s>
+<s xml:id="o.j6.a1690.m11.s043">A six heures l'on dit Prime la Messe &amp; Pretiosa</s>
+<s xml:id="o.j6.a1690.m11.s044">A huit heures et vn quart Tierces Laudes des Morts &amp; la Messe et l'enterrement.</s>
+<s xml:id="o.j6.a1690.m11.s045">Il n'étoit qu'onze heures quand on reuint</s>
+<s xml:id="o.j6.a1690.m11.s046"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace officia <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson Diacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner seruit d'Acolite a la place de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite qui étoit a Paris.</s>
+<s xml:id="o.j6.a1690.m11.s047"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de Magny assista seul d'extraordinaire a l'enterrement.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1690.m11">
+<pb n="305v"/>
+<head><s xml:id="m.j6.a1690.m11.s001" corresp="#o.j6.a1690.m11.s001">Novembre.</s></head>
+<p><s xml:id="m.j6.a1690.m11.s002" corresp="#o.j6.a1690.m11.s002">Le jeudi 2, jour des Morts, après vêpres chantées et l'adoration, M. Eustace donna les sacrements à ma sœur Albine, qui n'était alitée que depuis le lundi, qu'il lui avait pris un mal de côté avec une grande fièvre.</s>
+<s xml:id="m.j6.a1690.m11.s003" corresp="#o.j6.a1690.m11.s003">Il y avait du temps qu'elle traînait, ayant les jambes fort enflées, un très mauvais visage, et depuis peu elle avait des accès de fièvre quarte.</s>
+<s xml:id="m.j6.a1690.m11.s004" corresp="#o.j6.a1690.m11.s004">Elle ne laissait pas d'aller et de venir, étant seulement à sa cellule, trop mal pour être en obédience et pas assez, lui semblait-il, pour avoir un lit à l'infirmerie.</s>
+<s xml:id="m.j6.a1690.m11.s005" corresp="#o.j6.a1690.m11.s005">On lui avait pourtant donné à faire les portions grasses du réfectoire.</s></p>
+<p><s xml:id="m.j6.a1690.m11.s006" corresp="#o.j6.a1690.m11.s006">Le samedi 4, après la messe de tierce, on fit les prières de l'agonie, la malade le souhaitant, quoiqu'elle ne fût pas encore en cet état.</s>
+<pb n="306r"/><s xml:id="m.j6.a1690.m11.s007" corresp="#o.j6.a1690.m11.s007">Durant vêpres, elle y entra tout à fait ; on rappela les sœurs : celles qui n'étaient pas au chœur vinrent à l'infirmerie, et les autres aussitôt que vêpres furent dites.</s>
+<s xml:id="m.j6.a1690.m11.s008" corresp="#o.j6.a1690.m11.s008">Elle dura encore jusqu'à six heures et demie, que l'on rappela la communauté pour la troisième fois.</s>
+<s xml:id="m.j6.a1690.m11.s009" corresp="#o.j6.a1690.m11.s009">Elle passa bientôt après, ayant eu connaissance jusqu'à la fin, ce qu'elle témoignait par ses gestes et ses mouvements, faisant l'inclination de la tête toutes les fois que M. Eustace prononçait le nom de Jésus, car elle ne pouvait plus parler.</s>
+<s xml:id="m.j6.a1690.m11.s010" corresp="#o.j6.a1690.m11.s010">Sept heures sonnèrent comme il achevait les oraisons.</s></p>
+<p><s xml:id="m.j6.a1690.m11.s011" corresp="#o.j6.a1690.m11.s011">Le dimanche 5, après none, on fit le convoi, suivi des vêpres des morts sans chanter, et puis l'enterrement.</s>
+<s xml:id="m.j6.a1690.m11.s012" corresp="#o.j6.a1690.m11.s012">Comme il n'y avait entre le convoi et l'enterrement que le temps des vêpres des morts, les ecclésiastiques ne sortirent point après le convoi, mais demeurèrent dans le chœur pour être tout portés pour l'enterrement.</s>
+<s xml:id="m.j6.a1690.m11.s013" corresp="#o.j6.a1690.m11.s013">M. Eustace officia, et il y avait avec lui MM. Marignier, Sanson, L'Hermite et un M. Laurent, acolyte, qui est de la connaissance de M. Chertemps.</s></p>
+<p><s xml:id="m.j6.a1690.m11.s014" corresp="#o.j6.a1690.m11.s014">L'enterrement fut fait aux trois quarts.</s>
+<s xml:id="m.j6.a1690.m11.s015" corresp="#o.j6.a1690.m11.s015">De sorte qu'après un petit intervalle on chanta vêpres à quatre heures, à l'ordinaire.</s></p>
+<p><s xml:id="m.j6.a1690.m11.s016" corresp="#o.j6.a1690.m11.s016">Le lundi 6, après none, on dit les vêpres et les nocturnes.</s></p>
+<p><s xml:id="m.j6.a1690.m11.s017" corresp="#o.j6.a1690.m11.s017">Le mardi 7, après tierce, on chanta les laudes et la messe.</s>
+<pb n="306v"/><s xml:id="m.j6.a1690.m11.s018" corresp="#o.j6.a1690.m11.s018">Ce fut M. de La Grange, qui était arrivé la veille au soir, [qui officia] ; M. Eustace, diacre, et M. Marignier, sous-diacre.</s></p>
+<p><s xml:id="m.j6.a1690.m11.s019" corresp="#o.j6.a1690.m11.s019">Le jeudi 9, après l'adoration, on dit les vêpres et les trois nocturnes des morts sans chanter pour M. de Luynes, qui était mort à Paris le 10 octobre précédent.</s>
+<s xml:id="m.j6.a1690.m11.s020" corresp="#o.j6.a1690.m11.s020">On mit les herses à la représentation, avec quatre chandeliers.</s></p>
+<p><s xml:id="m.j6.a1690.m11.s021" corresp="#o.j6.a1690.m11.s021">Le vendredi 10, après tierce, on chanta les laudes et la messe.</s>
+<s xml:id="m.j6.a1690.m11.s022" corresp="#o.j6.a1690.m11.s022">M. de La Grange officia à l'une et à l'autre.</s>
+<s xml:id="m.j6.a1690.m11.s023" corresp="#o.j6.a1690.m11.s023">M. Marignier fut diacre, M. Sanson sous-diacre.</s>
+<s xml:id="m.j6.a1690.m11.s024" corresp="#o.j6.a1690.m11.s024">Après la messe, on chanta le Libera, pendant lequel on ouvrit la grille, et les sœurs se rangèrent devant en deux chœurs avec des cierges allumés et les grands voiles.</s>
+<s xml:id="m.j6.a1690.m11.s025" corresp="#o.j6.a1690.m11.s025">On ne devait pas avoir de cierges : c'est une faute.</s></p>
+<p><s xml:id="m.j6.a1690.m11.s026" corresp="#o.j6.a1690.m11.s026">Le lundi 13, après vêpres, on dit les vêpres et un nocturne sans chanter pour le trentain de M. de Sainte-Marthe.</s></p>
+<p><s xml:id="m.j6.a1690.m11.s027" corresp="#o.j6.a1690.m11.s027">Le mardi 14, après tierce, on chanta les laudes et la messe de Requiem.</s>
+<s xml:id="m.j6.a1690.m11.s028" corresp="#o.j6.a1690.m11.s028">Ce fut M. Eustace qui officia, M. Marignier diacre.</s>
+<s xml:id="m.j6.a1690.m11.s029" corresp="#o.j6.a1690.m11.s029">Après la messe, on chanta le Libera, pendant lequel on alla à la sépulture, où l'on avait mis dès les vigiles la représentation avec les six chandeliers.</s>
+<pb n="307r"/></p>
+<p><s xml:id="m.j6.a1690.m11.s030" corresp="#o.j6.a1690.m11.s030">Le samedi 18, on dit prime et Pretiosa à la suite de laudes, puis la messe de dévotion, après laquelle M. Eustace donna pour la seconde fois le saint viatique à ma sœur Isabelle-Geneviève.</s></p>
+<p><s xml:id="m.j6.a1690.m11.s031" corresp="#o.j6.a1690.m11.s031">Le dimanche 26, à trois heures et demie du matin, elle mourut, n'y ayant auprès d'elle que les veilleuses et quelques sœurs de l'infirmerie, qui arrivèrent comme elle achevait d'expirer.</s>
+<s xml:id="m.j6.a1690.m11.s032" corresp="#o.j6.a1690.m11.s032">On ne put s'apercevoir de son changement, parce qu'il n'y en eut point et qu'elle mourut comme en dormant, sans oppression, sans râle, et seulement soufflant comme une personne qui dort.</s>
+<s xml:id="m.j6.a1690.m11.s033" corresp="#o.j6.a1690.m11.s033">Elle avait été tout le jour dans cet état, sans parler, sans aucun mouvement de ses membres, et néanmoins elle entendait, faisant des signes pour répondre lorsqu'on lui parlait.</s>
+<s xml:id="m.j6.a1690.m11.s034" corresp="#o.j6.a1690.m11.s034">Il n'y avait que quand on la changeait qu'elle criait et disait quelques paroles d'une grosse voix tout extraordinaire.</s>
+<s xml:id="m.j6.a1690.m11.s035" corresp="#o.j6.a1690.m11.s035">On avait dit les prières auprès d'elle le soir du jeudi précédent, parce que, ayant cru qu'elle allait passer, on appela la communauté, qui était alors au réfectoire.</s>
+<s xml:id="m.j6.a1690.m11.s036" corresp="#o.j6.a1690.m11.s036">Comme elle revint à son état ordinaire, on se retira, et elle passa la nuit assez doucement après cet accident, qui parut un redoublement.</s>
+<pb n="307v"/><s xml:id="m.j6.a1690.m11.s037" corresp="#o.j6.a1690.m11.s037">Le samedi, comme elle baissait beaucoup, M. Eustace la vit le matin et le soir, qu'il répéta encore les prières ; mais on n'appela point la communauté, la malade n'étant point encore à l'agonie.</s>
+<s xml:id="m.j6.a1690.m11.s038" corresp="#o.j6.a1690.m11.s038">Elle ne vint point non plus après la mort, la malade étant passée avant que les premières qu'on alla quérir fussent arrivées, comme il a déjà été dit.</s>
+<s xml:id="m.j6.a1690.m11.s039" corresp="#o.j6.a1690.m11.s039">L'après-dînée, on sonna vêpres à trois heures et un quart.</s>
+<s xml:id="m.j6.a1690.m11.s040" corresp="#o.j6.a1690.m11.s040">Après qu'elles furent chantées et l'adoration faite, on fit le convoi, suivi des vêpres des morts et de deux nocturnes chantés, excepté les répons.</s>
+<s xml:id="m.j6.a1690.m11.s041" corresp="#o.j6.a1690.m11.s041">À l'heure de la lecture, on dit le troisième sans chanter.</s></p>
+<p><s xml:id="m.j6.a1690.m11.s042" corresp="#o.j6.a1690.m11.s042">Le lundi 27, on joignit laudes à matines.</s>
+<s xml:id="m.j6.a1690.m11.s043" corresp="#o.j6.a1690.m11.s043">À six heures, on dit prime, la messe et Pretiosa.</s>
+<s xml:id="m.j6.a1690.m11.s044" corresp="#o.j6.a1690.m11.s044">À huit heures et un quart, tierce, les laudes des morts, la messe et l'enterrement.</s>
+<s xml:id="m.j6.a1690.m11.s045" corresp="#o.j6.a1690.m11.s045">Il n'était qu'onze heures quand on revint.</s>
+<s xml:id="m.j6.a1690.m11.s046" corresp="#o.j6.a1690.m11.s046">M. Eustace officia, M. Sanson fut diacre, et M. Marignier servit d'acolyte à la place de M. L'Hermite, qui était à Paris.</s>
+<s xml:id="m.j6.a1690.m11.s047" corresp="#o.j6.a1690.m11.s047">M. le curé de Magny assista seul d'extraordinaire à l'enterrement.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,444 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j3.a1669.m06">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. III : juin 1669 (fol. 293v–300r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17776</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b525094090</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j3.a1669.m06">
+<pb n="293v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f594.item"/>
+<head><s xml:id="o.j3.a1669.m06.s001"><lb n="1"/>49.e Acte Du 8. Juin 1669.</s></head>
+<p><s xml:id="o.j3.a1669.m06.s002"><lb n="2"/>Aujourd'hui huitieme Juin 1669
+<lb n="3"/>Nous Abbesses, Prieures et Religieuses de
+<lb n="4"/><choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice> du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement assemblées composant
+<lb n="5"/>toute la Communauté qui est de present en
+<lb n="6"/>ce Monastere des Champs où sont revenues
+<lb n="7"/>depuis deux mois trois de nos Sœurs Professes
+<lb n="8"/>du Chœur qui ont abandonné la <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Marie
+<lb n="9"/>de Sainte Dorotée soydisante Abbesse de
+<lb n="10"/><choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice> De Paris pour se venir reunir a nous,
+<fw type="catch" place="bottom">avec un</fw><pb n="294r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f595.item"/><fw type="folio" place="top-right">294.</fw><lb n="1"/>avec une <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Converse qui étoit aussi detenue
+<lb n="2"/>depuis long tems en notre <choice><abbr>Susd.</abbr><expan>Susdite</expan></choice> Maison de
+<lb n="3"/>Paris malgré elle par <choice><abbr>lad.</abbr><expan>ladite</expan></choice> <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Marie Dorotée
+<lb n="4"/>le tout montant au nombre de 68. Professes
+<lb n="5"/>du Chœur et 16. Professes Converses que la
+<lb n="6"/>grace de <choice><abbr>J. C.</abbr><expan>Jesus Christ</expan></choice> maintient dans une si parfaite
+<lb n="7"/>union qu'il n'y en a pas une dans ce grand
+<lb n="8"/>nombre qui ne soit dans le meme sentiment
+<lb n="9"/>et qui ne prefere la douceur de la charité et de
+<lb n="10"/>la paix dont nous jouissons entre nous à
+<lb n="11"/>tous les avantages temporels que l'on s'eforce
+<lb n="12"/>de nous faire perdre.</s>
+<s xml:id="o.j3.a1669.m06.s003">Considerant neanmoins
+<lb n="13"/>ce que nous avons a faire ensuite de l'arrêt
+<lb n="14"/>du Conseil qui nous fut hier signifié en
+<lb n="15"/>datte du <choice><abbr>19.e</abbr><expan>dix neuviéme</expan></choice> May de la presente année,
+<lb n="16"/>portant une separation que <choice><abbr>S. M.</abbr><expan>Sa Majesté</expan></choice> ordone
+<lb n="17"/>être faite de nos deux Monasteres pour les
+<lb n="18"/>distinguer en deux Abbayes independantes
+<lb n="19"/>l'une de l'autre dont celle de Paris sera
+<lb n="20"/>gouvernée a perpetuité par une Abbesse
+<lb n="21"/>titulaire a la nomination du Roy et celle
+<lb n="22"/>des Champs par une Abbesse triennale et
+<lb n="23"/>elective, partageant aussi pour cet efet en
+<lb n="24"/>deux lots les biens, fonds et revenus de
+<lb n="25"/>notre abbaïe, dont l'un composé de deux
+<lb n="26"/>tiers des fonds et revenus sera attribué à
+<lb n="27"/>cette Maison des Champs où est le plus
+<lb n="28"/>grand nombre des Religieuses, et l'autre
+<fw type="catch" place="bottom">comp</fw><pb n="294v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f596.item"/><lb n="1"/>composé de l'autre tiers des fonds apartien<lb n="2" break="no"/>dra a la Maison de Paris avec tous les
+<lb n="3"/>batimens meubles, reliques, pierreries
+<lb n="4"/>et argenterie qui etoient dans ladite Maison
+<lb n="5"/>qu'on leur donne par preciput, nonobstant
+<lb n="6"/>que tout ce qui reste de nos Religieuses dans
+<lb n="7"/>cette Maison ne monte qu'au nombre de
+<lb n="8"/>Sept Professes vocales, deux anciennes imbeciles
+<lb n="9"/>et deux Professes Converses qui toutes ensembles
+<lb n="10"/>n'ont pas aporté plus de six mille livres au
+<lb n="11"/>Monastere ou presque toutes ont été reçues
+<lb n="12"/>par une pure charité.</s>
+<s xml:id="o.j3.a1669.m06.s004">Au lieu que notredite
+<lb n="13"/>Maison de Paris qui vaut plus de <choice><abbr>500000.lt</abbr><expan>500000. livres</expan></choice> a
+<lb n="14"/>été fondée et bâtie tant des deniers et aumô<lb n="15" break="no"/>nes qu'y ont aporté les Religieuses qui sont
+<lb n="16"/>presentement en cette Maison cy, que des
+<lb n="17"/>bienfaits de nos amis, qui ont donné du bien
+<lb n="18"/>à ce Monastere, en consideration de la bonne
+<lb n="19"/>conduite qu'ils y voyoient observée et qu'ils
+<lb n="20"/>vouloient contribuer à y maintenir, en <choice><abbr>donnãt</abbr><expan>donnant</expan></choice>
+<lb n="21"/>moyen d'y faire subsister une grande <choice><abbr>Comm.té</abbr><expan>Communauté</expan></choice>,
+<lb n="22"/>qui put être l'azile de plusieurs pauvres filles
+<lb n="23"/>qui viennent chercher Dieu et qui fuient les
+<lb n="24"/>perils du monde.</s>
+<s xml:id="o.j3.a1669.m06.s005">A laquelle intention <choice><abbr>S.te</abbr><expan>Sainte</expan></choice>
+<lb n="25"/>et Chretienne de nos bienfaiteurs, nous
+<lb n="26"/>tenant obligées de satisfaire autant qu'en
+<lb n="27"/>nous est; et sachant que le bien donné pour
+<lb n="28"/>Dieu à des Maisons Religieuses est un depot
+<fw type="catch" place="bottom">Sacré</fw><pb n="295r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f597.item"/><fw type="folio" place="top-right">295.</fw><lb n="1"/>Sacré dont la Communauté qui en est chargée
+<lb n="2"/>lui doit rendre compte sans en pouvoir permettre
+<lb n="3"/>l'anielation et la dissipation par aucune
+<lb n="4"/>consideration humaine, combien que nous <choice><abbr>n̄s</abbr><expan>nous</expan></choice>
+<lb n="5"/>trouvions dans l'impuissance de nous opposer
+<lb n="6"/>presentement à l'injustice qui nous est faite
+<lb n="7"/>contre toutes les loix et sans aucune forme et
+<lb n="8"/>qui n'est qu'une suite de toutes celles que la
+<lb n="9"/>passion des ennemis de cette Maison, nous
+<lb n="10"/>a deja fait souffrir depuis plusieurs années
+<lb n="11"/>sans que nous ayons jamais pu etre écoutées
+<lb n="12"/>dans nos defences, leur credit nous ayant rendu
+<lb n="13"/>tous les tribunaux inaccessibles quoique nous
+<lb n="14"/>y ayons souvent apelé et que nous persistions
+<lb n="15"/>encore à le faire en adherant a nos premieres
+<lb n="16"/>apellations. Neanmoins voulant faire ce qui
+<lb n="17"/>est en nous pour ne meriter pas les reproches
+<lb n="18"/>que celles qui nous succederont nous pourroient
+<lb n="19"/>faire d'avoir laissé perdre par nôtre negligence
+<lb n="20"/>une Maison qui etoit le fruit de notre travail
+<lb n="21"/>et de la pieté de nos bienfaiteurs et qui avoit
+<lb n="22"/>deja nourri et donné a Dieu grand nombre
+<lb n="23"/>de bonnes Religieuses qui y ont vecu dans
+<lb n="24"/>une etroite observance, laquelle auroit pu
+<lb n="25"/>s'y conserver long tems, si elle n'etoit dés à
+<lb n="26"/>present detruite par ce changement de gouver<lb n="27" break="no"/>nement, puisque c'est l'ambition d'une de nos
+<lb n="28"/>Religieuses, savoir la <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Marie de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Dorotée
+<fw type="catch" place="bottom">Perd.</fw><pb n="295v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f598.item"/><lb n="1"/>Perdreau, qui pour usurper le titre d'abesse
+<lb n="2"/>perpetuelle, a trahi l'interêt de la Religion,
+<lb n="3"/>en remettant entre les mains du Roy le droit
+<lb n="4"/>de l'élection d'une abbesse triennale qui
+<lb n="5"/>nous avoit été accordé par la pieté du Roy
+<lb n="6"/>Louis XIII. de glorieuse memoire, auquel droit
+<lb n="7"/>ladite <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Perdreau a renoncé en se demettant
+<lb n="8"/>volontairement pour cet effet de la qualité
+<lb n="9"/>d'abbesse triennale dont elle etoit pourvue
+<lb n="10"/>ci devant, quoique par une election illegitime
+<lb n="11"/>faite sans notre participation par le
+<lb n="12"/>petit nombre de Religieuses qui restoient
+<lb n="13"/>avec elle.</s></p>
+<p><s xml:id="o.j3.a1669.m06.s006"><lb n="14"/>Nous, dis je, pour empêcher que nôtre
+<lb n="15"/>silence ne puisse prejudicier en cette occasion
+<lb n="16"/>ni a nous, ni aux Religieuses qui viendront
+<lb n="17"/>aprés nous, desirant faire nos protestations
+<lb n="18"/>et ne trouvant aucuns Notaires, Procureurs
+<lb n="19"/>ou autres officiers de justice qui veuille
+<lb n="20"/>recevoir nos Actes, ni nous defendre, Nous
+<lb n="21"/>avons resolu de dresser entre nous et en la
+<lb n="22"/>maniere que nous le pouvons, l'acte present,
+<lb n="23"/>signé de nos seings, par lequel nous
+<lb n="24"/>declarons à tous qu'il apartiendra, presens
+<lb n="25"/>et à venir, qu'en renouvelant en tant que
+<lb n="26"/>besoin seroit les protestations par nous
+<lb n="27"/>ci devant faites, et nommement la derniere
+<fw type="catch" place="bottom">du 24 avril</fw><pb n="296r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f599.item"/><fw type="folio" place="top-right">296.</fw><lb n="1"/>du 24. avril de la presente année 1669 nous
+<lb n="2"/>avons de nouveau protesté et protestons de
+<lb n="3"/>de nullité de la presente division et <choice><abbr>separatiõ</abbr><expan>separation</expan></choice>
+<lb n="4"/>qui est faite de <choice><abbr>notred.</abbr><expan>notredite</expan></choice> abbaye, Maisons et
+<lb n="5"/>Monasteres de Paris et des Champs, partage
+<lb n="6"/>de biens, et cassation de notre droit d'election
+<lb n="7"/>d'Abbesse triennale dans nôtre Monastere
+<lb n="8"/>de Paris Et en outre de tout ce qui à l'avenir
+<lb n="9"/>poura etre fait en consequence pour autoriser
+<lb n="10"/>et confirmer le <choice><abbr>Susd.</abbr><expan>Susdit</expan></choice> partage, tant par autorité
+<lb n="11"/>Ecclesiastique que Laïque, comme aussi de
+<lb n="12"/>toutes cessions, transports, pactions, consen<lb n="13" break="no"/>temens, acquiescemens, desistemens, renon<lb n="14" break="no"/>ciations, desaveux et tous autres actes
+<lb n="15"/>quelconques sous quelques termes qu'ils
+<lb n="16"/>puissent être conçus qu'on pourroit ou par
+<lb n="17"/>violence ou par la necessité où nous nous
+<lb n="18"/>trouvons reduites exiger de nous dans la
+<lb n="19"/>suite pour valider <choice><abbr>lad.</abbr><expan>ladite</expan></choice> division des maisons,
+<lb n="20"/>etablissement de <choice><abbr>lad.</abbr><expan>ladite</expan></choice> <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Marie Dorotée Perdreau
+<lb n="21"/>ou autre pour Abbesse perpetuelle et
+<lb n="22"/>partages de biens; Et que nous entendons,
+<lb n="23"/>ainsi que nous l'avons deja declaré en l'acte
+<lb n="24"/>de protestation enoncé ci dessus, nous pourvoir
+<lb n="25"/>contre cette violence et injustice qui nous est
+<lb n="26"/>faite aussitot que la providence de Dieu
+<lb n="27"/>nous en ouvrira le moyen, sans que le
+<lb n="28"/>silence que nous sommes et serons peutetre
+<fw type="catch" place="bottom">necess.</fw><pb n="296v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f600.item"/><lb n="1"/>necessitées de garder une ou plusieurs
+<lb n="2"/>années, ni la jouissance que nous ferons
+<lb n="3"/>des biens qu'on nous laisse par forme de
+<lb n="4"/>partage, ni tous les actes qu'on pourroit
+<lb n="5"/>nous contraindre de passer, ainsi qu'il est
+<lb n="6"/>exprimé ci devant, nous puissent nuire ni
+<lb n="7"/>prejudicier ou puissent passer pour aucun
+<lb n="8"/>consentement ou ratification expresse ou
+<lb n="9"/>tacite, attendu qu'il nous est impossible
+<lb n="10"/>d'agir autrement dans l'état où nous somes,
+<lb n="11"/>nous reservant à cet efet et aux <choice><abbr>Relig.es</abbr><expan>Religieuses</expan></choice>
+<lb n="12"/>qui viendront aprés nous, tous nos droits
+<lb n="13"/>noms et actions pour nous en servir en
+<lb n="14"/>tems et lieu.</s>
+<s xml:id="o.j3.a1669.m06.s007">En foy de quoi nous avons signé
+<lb n="15"/>le present acte.</s>
+<s xml:id="o.j3.a1669.m06.s008">Fait et deliberé en nôtre
+<lb n="16"/>Monastere de <choice><abbr>P. R. D. Ch.</abbr><expan>Port Royal Des Champs</expan></choice> ledit jour et
+<lb n="17"/>an que dessus.</s></p>
+<list>
+<item><s xml:id="o.j3.a1669.m06.s009"><lb n="18"/>Signé de toute la Communauté</s></item>
+<item><s xml:id="o.j3.a1669.m06.s010"><lb n="19"/>Et scellé du Sceau de l'Abbaye</s></item>
+</list>
+<head><s xml:id="o.j3.a1669.m06.s011"><lb n="20"/>50. Acte Du 28 Juin 1669.</s></head>
+<p><s xml:id="o.j3.a1669.m06.s012"><lb n="21"/>Aujourd'huy vint huitieme
+<lb n="22"/>jour de Juin 1669. Nous Soussignées
+<lb n="23"/>Abbesse, Prieures et Religieuses de l'abbaïe
+<lb n="24"/>de Notre Dame de Port Royal du <choice><abbr>S.</abbr><expan>Saint</expan></choice>
+<lb n="25"/>Sacrement, étant de present en notre <choice><abbr>Monast.re</abbr><expan>Monastere</expan></choice>
+<fw type="catch" place="bottom">des Ch.</fw><pb n="297r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f601.item"/><fw type="folio" place="top-right">297.</fw><lb n="1"/>des Champs prés Chevreuse, Capitulairement
+<lb n="2"/>assemblées en la maniere accoutumée pour
+<lb n="3"/>deliberer de nos affaires communes et presentes
+<lb n="4"/>de <choice><abbr>notred.</abbr><expan>notredite</expan></choice> abbaye, avons pour de bonnes
+<lb n="5"/>raisons revoqué et revoquons l'acte Capitulaire
+<lb n="6"/>par nous fait le 4. avril dernier, par lequel
+<lb n="7"/>nous aurions constitué <choice><abbr>M.e</abbr><expan>Maître</expan></choice> Hilaire Charles
+<lb n="8"/>Piet notre Procureur et à lui donné pouvoir
+<lb n="9"/>d'en constituer un autre, pour former les
+<lb n="10"/>oppositions necessaires en Cour de Rome et
+<lb n="11"/>par tout ailleurs a toutes bulles qui pour<lb n="12" break="no"/>roient etre demandées par qui que ce soit de
+<lb n="13"/>ladite abbaye.</s>
+<s xml:id="o.j3.a1669.m06.s013">Et pareillement nous avons
+<lb n="14"/>revoqué tous les pouvoirs donnez par ledit Acte
+<lb n="15"/>desisté et departi, desistons et departons de
+<lb n="16"/>toutes oppositions qui auroient été faites en
+<lb n="17"/>consequence <choice><abbr>dud.</abbr><expan>dudit</expan></choice> Acte en ladite Cour de Rome.</s>
+<s xml:id="o.j3.a1669.m06.s014"><lb n="18"/>Et pour faire dans les formes ordinaires ladite
+<lb n="19"/>revocation et ledit desistement avons constitué
+<lb n="20"/>notre Procureur general et special <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> N. au<lb n="21" break="no"/>quel nous avons donné et donnons plein pouvoir,
+<lb n="22"/>puissance et autorité de constituer tels procu<lb n="23" break="no"/>reurs qu'il jugera bon être pour faire <choice><abbr>lad.</abbr><expan>ladite</expan></choice>
+<lb n="24"/>revocation et desistement et toutes <choice><abbr>au.s</abbr><expan>autres</expan></choice> choses
+<lb n="25"/>a ce requises et necessaires.</s>
+<s xml:id="o.j3.a1669.m06.s015">Fait en notredit
+<lb n="26"/>Monastere et Abbaye les jours et an que
+<lb n="27"/>dessus sous nos Seings et le Sceau de <choice><abbr>notred.</abbr><expan>notredite</expan></choice>
+<lb n="28"/>Maison.</s></p>
+<list>
+<item><s xml:id="o.j3.a1669.m06.s016"><lb n="29"/>Signé de toute la Communauté.</s>
+<fw type="catch" place="bottom">51.</fw><pb n="297v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f602.item"/></item>
+</list>
+<head><s xml:id="o.j3.a1669.m06.s017"><lb n="1"/>51. Acte Du 28. Juin 1669.</s></head>
+<p><s xml:id="o.j3.a1669.m06.s018"><lb n="2"/>Aujourd'hui vint huitieme jour
+<lb n="3"/>de Juin 1669. Nous Soussignées Abbesse, Prieures
+<lb n="4"/>et Religieuses de Nôtre Dame de <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice> du <choice><abbr>S.</abbr><expan>Saint</expan></choice>
+<lb n="5"/>Sacrement etant de present en notre <choice><abbr>Monast.re</abbr><expan>Monastere</expan></choice>
+<lb n="6"/>et Maison des Champs prés Chevreuse, capitu<lb n="7" break="no"/>lairement assemblées au Son de la Cloche
+<lb n="8"/>au lieu et en la maniere accoutumée pour
+<lb n="9"/>deliberer des affaires communes et presentes
+<lb n="10"/>de <choice><abbr>nos.e</abbr><expan>notre</expan></choice>dite abbaïe, nous a été representé que
+<lb n="11"/>le Roy voulant absolument faire executer
+<lb n="12"/>l'arrêt rendu le <choice><abbr>13.e</abbr><expan>treiziéme</expan></choice> May de la presente
+<lb n="13"/>année Et l'acte Capitulaire par nous passé
+<lb n="14"/>le 4. avril dernier se trouvant directement
+<lb n="15"/>contraire aux volontez absolues de <choice><abbr>S. M.</abbr><expan>Sa Majesté</expan></choice>
+<lb n="16"/>prevenue à l'encontre de nous par des <choice><abbr>perso.es</abbr><expan>personnes</expan></choice>
+<lb n="17"/>malintentionnées et ennemies de nos
+<lb n="18"/>personnes et de nôtre abbaye, d'autant qu'il
+<lb n="19"/>porte un pouvoir que nous avons donné au
+<lb n="20"/>Sieur Piet de faire opposition en Cour de
+<lb n="21"/>Rome et par tout ailleurs où besoin sera,
+<lb n="22"/>a la division de nos deux Maisons qui ont
+<lb n="23"/>été toujours et doivent être regies par une
+<lb n="24"/>même abbesse, au partage des biens d'icelles,
+<lb n="25"/>à l'expedition de toutes Bulles de <choice><abbr>lad.</abbr><expan>ladite</expan></choice> abbaye,
+<lb n="26"/>erection de titres, innovation et <choice><abbr>changem.t</abbr><expan>changement</expan></choice>
+<lb n="27"/>de regles, constitutions et discipline, et a
+<fw type="catch" place="bottom">tout</fw><pb n="298r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f603.item"/><fw type="folio" place="top-right">298.</fw><lb n="1"/>tout ce qui seroit prejudice à nos droits, et a nos
+<lb n="2"/>interêts, notamment au droit que nous avons
+<lb n="3"/>et dans lequel nous sommes en paisible possession
+<lb n="4"/>depuis 40. ans d'elire notre Abbesse de trois ans
+<lb n="5"/>en 3. ans, lequel Acte et l'oposition faite en
+<lb n="6"/>consequence aiant été declaré à <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de
+<lb n="7"/>Lionne Secretaire et Ministre d'Etat, auroit
+<lb n="8"/><choice><abbr>led.</abbr><expan>ledit</expan></choice> <choice><abbr>S.r</abbr><expan>Sieur</expan></choice> de Lionne dit qu'il falloit absolument
+<lb n="9"/>revoquer <choice><abbr>led.</abbr><expan>ledit</expan></choice> Acte et se desister de <choice><abbr>lad.</abbr><expan>ladite</expan></choice> oposition
+<lb n="10"/>autrement que ce seroit s'attirer <choice><abbr>entierem.t</abbr><expan>entierement</expan></choice>
+<lb n="11"/>la colere du Roy et causer la ruine de notre
+<lb n="12"/>Monastere, si bien que l'on auroit reconnu
+<lb n="13"/>par ses discours de rigueur qu'il y auroit à
+<lb n="14"/>craindre toute sorte de mal et nul bien à
+<lb n="15"/>esperer de nôtredit Acte et de l'opposition
+<lb n="16"/>formée en vertu d'icelui.</s>
+<s xml:id="o.j3.a1669.m06.s019">Nous sommes
+<lb n="17"/>resolues de le revoquer et de nous desister de
+<lb n="18"/><choice><abbr>lad.</abbr><expan>ladite</expan></choice> opposition.</s>
+<s xml:id="o.j3.a1669.m06.s020">Mais d'autant neanmoins
+<lb n="19"/>que <choice><abbr>led.</abbr><expan>ledit</expan></choice> Acte est plein de justice pour la
+<lb n="20"/>conservation de nôtre Maison et de nos
+<lb n="21"/>droits y enoncez, et tous autres que nous
+<lb n="22"/>voulons avec la grace de Dieu conserver et
+<lb n="23"/>maintenir soigneusement sans y prejudicier
+<lb n="24"/>en aucune maniere; et n'ayant en ce lieu
+<lb n="25"/>aucun Notaire, ni n'en pouvant trouver
+<lb n="26"/>ni faire venir d'ailleurs, qui veuillent
+<lb n="27"/>recevoir nos declarations et nous en donner
+<lb n="28"/>Acte. Nous avons par ces presentes declaré
+<fw type="catch" place="bottom">et</fw><pb n="298v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f604.item"/><lb n="1"/>et declarons que l'acte de revocation que l'on
+<lb n="2"/>nous demande et que l'on nous presse de faire
+<lb n="3"/>dudit acte du <choice><abbr>4.e</abbr><expan>quatriéme</expan></choice> avril et de l'opposition
+<lb n="4"/>formée en vertu d'icelui, se fera par nous
+<lb n="5"/>par pure necessité et contrainte et pour
+<lb n="6"/>eviter de donner occasion a de plus grands
+<lb n="7"/>qui iroient à l'entiere ruine de notre Maison
+<lb n="8"/>et à la destruction de nos regles, reforme et
+<lb n="9"/>discipline reguliere, sans laquelle contrainte
+<lb n="10"/>menaces, force et violence nous ne ferions ledit
+<lb n="11"/>acte de revocation et desistement purs et
+<lb n="12"/>simples de nos opositions.</s>
+<s xml:id="o.j3.a1669.m06.s021">Et en adherant
+<lb n="13"/>à toutes protestations precedentes, <choice><abbr>notam.t</abbr><expan>notamment</expan></choice>
+<lb n="14"/>a celles faites devant et aprés la signification
+<lb n="15"/>dudit Arrêt; nous avons protesté et protestons
+<lb n="16"/>contre <choice><abbr>led.</abbr><expan>ledit</expan></choice> acte de revocation et desistement
+<lb n="17"/>que l'on nous presse et que nous sommes prêtes
+<lb n="18"/>de faire comme contraire a nos justes inten<lb n="19" break="no"/>tions et à nos volontez et que <choice><abbr>led.</abbr><expan>ledit</expan></choice> acte de
+<lb n="20"/>revocation et desistement ne nous pourra
+<lb n="21"/>nuire ni prejudicier comme etant fait par
+<lb n="22"/>necessité et par violence, voulant que le
+<lb n="23"/>present acte de protestation demeure en
+<lb n="24"/>son entiere force et vigueur pour nous servir
+<lb n="25"/>et valoir en tems et lieu, ce que de raison.</s>
+<s xml:id="o.j3.a1669.m06.s022"><lb n="26"/>Fait en <choice><abbr>notred.</abbr><expan>notredit</expan></choice> Monastere les jours et an que
+<lb n="27"/>dessus sous nos Seings manuels et le Sceau
+<lb n="28"/>de Notre Abbaie.</s>
+<fw type="catch" place="bottom">52</fw><pb n="299r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f605.item"/><fw type="folio" place="top-right">299.</fw></p>
+<head><s xml:id="o.j3.a1669.m06.s023"><lb n="1"/>52.e Acte Du 28. Juin 1669.</s></head>
+<p><s xml:id="o.j3.a1669.m06.s024"><lb n="2"/>Aujourd'hui vint huitieme Juin
+<lb n="3"/>1669. Nous Abbesse, Prieures et Religieuses
+<lb n="4"/>de Notre Dame de Port Roial du <choice><abbr>S.</abbr><expan>Saint</expan></choice> <choice><abbr>Sacrem.t</abbr><expan>Sacrement</expan></choice>
+<lb n="5"/>etant de present en nôtre Maison et <choice><abbr>Monast.re</abbr><expan>Monastere</expan></choice>
+<lb n="6"/>des Champs, Capitulairement assemblées
+<lb n="7"/>en la maniere accoutumée pour deliberer des
+<lb n="8"/>affaires communes de ladite abbaye, <choice><abbr>considerãt</abbr><expan>considerant</expan></choice>
+<lb n="9"/>qu'en nos affaires presentes nous ne pouvons
+<lb n="10"/>avoir aucun Notaire pour recevoir nos declara<lb n="11" break="no"/>tions et nous en donner des actes contre les
+<lb n="12"/>violences injustices et usurpations que l'on
+<lb n="13"/>nous fait et que nous ne pouvons nous
+<lb n="14"/>pourvoir en aucune Cour et jurisdiction
+<lb n="15"/>pour la conservation de nos droits, <choice><abbr>notam.t</abbr><expan>notamment</expan></choice>
+<lb n="16"/>contre l'arrêt rendu le <choice><abbr>13.e</abbr><expan>treiziéme</expan></choice> May de la <choice><abbr>pres.te</abbr><expan>presente</expan></choice>
+<lb n="17"/>année portant une division des biens et
+<lb n="18"/>des Maisons à nous apartenans, une
+<lb n="19"/>confirmation de la <choice><abbr>S.</abbr><expan>Sœur</expan></choice> Marie Dorotée Perdreau
+<lb n="20"/>en la qualité d'abbesse perpetuelle de notre
+<lb n="21"/>Monastere de Paris et le droit de nomination
+<lb n="22"/>des autres abbesses perpetuelles apres elle en
+<lb n="23"/>notre <choice><abbr>Susd.</abbr><expan>Susdite</expan></choice> Maison, une innovation et un
+<lb n="24"/>renversement entier et contre toutes les formes
+<lb n="25"/>de nos regles, constitutions et discipline
+<lb n="26"/>reguliere. Nous avions fait un acte <choice><abbr>Capitul.re</abbr><expan>Capitulaire</expan></choice>
+<lb n="27"/>le <choice><abbr>4.e</abbr><expan>quatriéme</expan></choice> avril dernier par lequel nous aurions
+<fw type="catch" place="bottom">constit.</fw><pb n="299v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f606.item"/><lb n="1"/>constitué nôtre Procureur general et Special
+<lb n="2"/><choice><abbr>M.e</abbr><expan>Maître</expan></choice> Hilaire Charles Piet et a lui donné pouvoir
+<lb n="3"/>de constituer tel autre Procureur qu'il verroit
+<lb n="4"/>bon être pour en nos noms former les <choice><abbr>oppositiõs</abbr><expan>oppositions</expan></choice>
+<lb n="5"/>necessaires en Cour de Rome a tout ce qui pourroit
+<lb n="6"/>y être demandé et poursuivi conforme audit
+<lb n="7"/>Arrêt, particulierement à toutes Bulles qui
+<lb n="8"/>seroient demandées de <choice><abbr>notred.</abbr><expan>notredite</expan></choice> Abbaye en <choice><abbr>quelq.</abbr><expan>quelque</expan></choice>
+<lb n="9"/>maniere que ce soit, à toutes erections de titres,
+<lb n="10"/>division de Maisons et de biens, innovation de
+<lb n="11"/>regle et de discipline, division de Maisons et
+<lb n="12"/>generalement a tout ce qui pourroit faire <choice><abbr>p̃judice</abbr><expan>prejudice</expan></choice>
+<lb n="13"/>a nos interets et à nos droits que nous voulons
+<lb n="14"/>avec l'aide de Dieu conserver soigneusement.</s>
+<s xml:id="o.j3.a1669.m06.s025"><lb n="15"/>Mais ayant apris que l'opposition faite en Cour
+<lb n="16"/>de Rome en consequence dudit Acte, ayant été
+<lb n="17"/>declaré à <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Lionne Ministre et <choice><abbr>Secret.re</abbr><expan>Secretaire</expan></choice>
+<lb n="18"/>d'Etat, animoit les puissances contre nous et
+<lb n="19"/>notre Maison, et qu'au lieu de nous conserver
+<lb n="20"/>dans le tems present, elle nous attireroit la ruine
+<lb n="21"/>de <choice><abbr>notred.</abbr><expan>notredite</expan></choice> Abbaye et celle de nos droits laquelle
+<lb n="22"/>étoit inévitable, si nous ne revoquions ledit
+<lb n="23"/>Acte et ne nous desistions de <choice><abbr>lad.</abbr><expan>ladite</expan></choice> opposition,
+<lb n="24"/>Nous avons declaré et declarons comme nous
+<lb n="25"/>avons ci devant fait que nous avons revoqué <choice><abbr>led.</abbr><expan>ledit</expan></choice>
+<lb n="26"/>Acte et desisté de ladite opposition, par force,
+<lb n="27"/>violence et crainte, et pour ne pas sembler avoir
+<lb n="28"/>donné occasion à l'entiere ruine de nôtre <choice><abbr>Monast.re</abbr><expan>Monastere</expan></choice>
+<fw type="catch" place="bottom">dont on no</fw><pb n="300r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f607.item"/><fw type="folio" place="top-right">300.</fw><lb n="1"/>dont on nous menace, et au renversement de
+<lb n="2"/>nôtre reforme et discipline reguliere, sans la<lb n="3" break="no"/>quelle force, violence et crainte nous n'aurions
+<lb n="4"/>fait <choice><abbr>lad.</abbr><expan>ladite</expan></choice> revocation et <choice><abbr>led.</abbr><expan>ledit</expan></choice> desistement,</s>
+<s xml:id="o.j3.a1669.m06.s026">et ce adherant
+<lb n="5"/>et continuant nos precedentes protestations, <choice><abbr>notam.t</abbr><expan>notamment</expan></choice>
+<lb n="6"/>celle faite avant <choice><abbr>led.</abbr><expan>ledit</expan></choice> Acte. Nous avons protesté
+<lb n="7"/>et protestons contre icelui, voulant qu'à l'avenir
+<lb n="8"/>il ne nous puisse porter prejudice, comme aiant
+<lb n="9"/>été fait par pure contrainte et ne devant en
+<lb n="10"/>nulle maniere etre pris pour aucune marque
+<lb n="11"/>de consentement exprés ou tacite à toutes les
+<lb n="12"/>susdites innovations contre nous entreprises
+<lb n="13"/>sans vouloir en aucune maniere nous departir
+<lb n="14"/>de la presente protestation et des <choice><abbr>au.s</abbr><expan>autres</expan></choice> precedentes,
+<lb n="15"/>non plus que de toutes nos autres precedentes
+<lb n="16"/>opositions et apellations que nous entendons
+<lb n="17"/>poursuivre en tems et lieu et lorsque nous en
+<lb n="18"/>aurons lieu et justice.</s>
+<s xml:id="o.j3.a1669.m06.s027">Fait en notre d. Monastere
+<lb n="19"/>les jours et an que dessus sous nos Seings
+<lb n="20"/>manuels et le Seau de notredite Abbaïe.</s></p>
+<list>
+<item><s xml:id="o.j3.a1669.m06.s028"><lb n="21"/>Signé de toute la Communauté</s></item>
+</list>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j3.a1669.m06">
+<pb n="293v"/>
+<head><s xml:id="m.j3.a1669.m06.s001" corresp="#o.j3.a1669.m06.s001">Quarante-neuvième acte, du 8 juin 1669.</s></head>
+<p><pb n="294r"/><s xml:id="m.j3.a1669.m06.s002" corresp="#o.j3.a1669.m06.s002">Aujourd'hui, huitième jour de juin 1669, nous, abbesse, prieures et religieuses de Port-Royal du Saint-Sacrement, assemblées et composant toute la communauté qui se trouve présentement en ce monastère des Champs, où sont revenues depuis deux mois trois de nos sœurs professes de chœur, qui ont abandonné sœur Marie de Sainte-Dorothée, soi-disant abbesse de Port-Royal de Paris, pour venir se réunir à nous, avec une sœur converse qui était aussi détenue depuis longtemps contre son gré dans notre susdite maison de Paris par ladite sœur Marie-Dorothée, le tout montant au nombre de soixante-huit professes de chœur et seize professes converses, que la grâce de Jésus-Christ maintient dans une union si parfaite qu'il n'y en a pas une seule, dans ce grand nombre, qui ne soit dans le même sentiment et qui ne préfère la douceur de la charité et de la paix dont nous jouissons entre nous à tous les avantages temporels que l'on s'efforce de nous faire perdre.</s>
+<pb n="294v"/><s xml:id="m.j3.a1669.m06.s003" corresp="#o.j3.a1669.m06.s003">Nous considérons néanmoins ce que nous avons à faire à la suite de l'arrêt du Conseil qui nous fut signifié hier, daté du 19 mai de la présente année, portant une séparation de nos deux monastères que Sa Majesté ordonne de faire pour les distinguer en deux abbayes indépendantes l'une de l'autre, dont celle de Paris sera gouvernée à perpétuité par une abbesse titulaire à la nomination du roi, et celle des Champs par une abbesse triennale et élective, et partageant aussi à cet effet en deux lots les biens, fonds et revenus de notre abbaye, dont l'un, composé des deux tiers des fonds et revenus, sera attribué à cette maison des Champs, où se trouve le plus grand nombre des religieuses, et l'autre, composé du dernier tiers des fonds, appartiendra à la maison de Paris, avec tous les bâtiments, meubles, reliques, pierreries et argenterie qui étaient dans ladite maison, qu'on lui donne par préciput, bien que tout ce qui reste de nos religieuses dans cette maison ne monte qu'au nombre de sept professes vocales, deux anciennes affaiblies d'esprit et deux professes converses, qui toutes ensemble n'ont pas apporté plus de six mille livres au monastère, où presque toutes ont été reçues par pure charité.</s>
+<s xml:id="m.j3.a1669.m06.s004" corresp="#o.j3.a1669.m06.s004">Au contraire, notre maison de Paris, qui vaut plus de 500 000 livres, a été fondée et bâtie tant des deniers et aumônes qu'y ont apportés les religieuses qui sont présentement en cette maison-ci que des bienfaits de nos amis, qui ont donné du bien à ce monastère en considération de la bonne conduite qu'ils y voyaient observée et qu'ils voulaient contribuer à y maintenir, en donnant les moyens d'y faire subsister une grande communauté qui pût être l'asile de plusieurs pauvres filles venant chercher Dieu et fuyant les périls du monde.</s>
+<pb n="295r"/><pb n="295v"/><s xml:id="m.j3.a1669.m06.s005" corresp="#o.j3.a1669.m06.s005">À cette intention sainte et chrétienne de nos bienfaiteurs, nous nous tenons obligées de satisfaire autant qu'il est en nous ; et, sachant que le bien donné pour Dieu à des maisons religieuses est un dépôt sacré dont la communauté qui en est chargée doit lui rendre compte, sans pouvoir en permettre l'anéantissement et la dissipation pour aucune considération humaine, bien que nous nous trouvions dans l'impuissance de nous opposer présentement à l'injustice qui nous est faite contre toutes les lois et sans aucune forme, et qui n'est qu'une suite de toutes celles que la passion des ennemis de cette maison nous a déjà fait souffrir depuis plusieurs années, sans que nous ayons jamais pu être écoutées dans nos défenses, leur crédit nous ayant rendu tous les tribunaux inaccessibles, quoique nous y ayons souvent appelé et que nous persistions encore à le faire en adhérant à nos premiers appels, nous voulons néanmoins faire ce qui est en nous pour ne pas mériter les reproches que celles qui nous succéderont pourraient nous faire d'avoir laissé perdre par notre négligence une maison qui était le fruit de notre travail et de la piété de nos bienfaiteurs, et qui avait déjà nourri et donné à Dieu un grand nombre de bonnes religieuses ayant vécu dans une étroite observance, laquelle aurait pu s'y conserver longtemps si elle n'était dès à présent détruite par ce changement de gouvernement ; car c'est l'ambition de l'une de nos religieuses, à savoir sœur Marie de Sainte-Dorothée Perdreau, qui, pour usurper le titre d'abbesse perpétuelle, a trahi l'intérêt de la religion en remettant entre les mains du roi le droit d'élire une abbesse triennale, qui nous avait été accordé par la piété du roi Louis XIII de glorieuse mémoire ; droit auquel ladite sœur Perdreau a renoncé en se démettant volontairement à cet effet de la qualité d'abbesse triennale dont elle était pourvue auparavant, quoique par une élection illégitime faite sans notre participation par le petit nombre de religieuses qui restaient avec elle.</s></p>
+<p><pb n="296r"/><pb n="296v"/><s xml:id="m.j3.a1669.m06.s006" corresp="#o.j3.a1669.m06.s006">Nous, dis-je, pour empêcher que notre silence ne puisse porter préjudice en cette occasion, ni à nous, ni aux religieuses qui viendront après nous, désirant faire nos protestations et ne trouvant ni notaires, ni procureurs, ni autres officiers de justice qui veuillent recevoir nos actes ni nous défendre, avons résolu de dresser entre nous, de la manière que nous le pouvons, le présent acte, signé de nos seings, par lequel nous déclarons à tous ceux qu'il appartiendra, présents et à venir, que, renouvelant en tant que besoin serait les protestations que nous avons faites ci-devant, et nommément la dernière, du 24 avril de la présente année 1669, nous avons de nouveau protesté et protestons de la nullité de la présente division et séparation qui est faite de notre abbaye et de nos maisons et monastères de Paris et des Champs, du partage des biens et de la cassation de notre droit d'élire une abbesse triennale dans notre monastère de Paris, et en outre de tout ce qui pourra être fait à l'avenir en conséquence pour autoriser et confirmer ledit partage, tant par l'autorité ecclésiastique que par la laïque, comme aussi de toutes cessions, transports, pactions, consentements, acquiescements, désistements, renonciations, désaveux et tous autres actes quelconques, en quelques termes qu'ils puissent être conçus, qu'on pourrait exiger de nous par la suite, soit par violence, soit par la nécessité où nous nous trouvons réduites, pour valider ladite division des maisons, l'établissement de ladite sœur Marie-Dorothée Perdreau ou d'une autre comme abbesse perpétuelle et le partage des biens ; et que nous entendons, ainsi que nous l'avons déjà déclaré dans l'acte de protestation mentionné ci-dessus, nous pourvoir contre cette violence et cette injustice qui nous est faite aussitôt que la providence de Dieu nous en ouvrira le moyen, sans que le silence que nous sommes et serons peut-être obligées de garder une ou plusieurs années, ni la jouissance que nous ferons des biens qu'on nous laisse par forme de partage, ni tous les actes qu'on pourrait nous contraindre à passer, ainsi qu'il est exprimé ci-devant, puissent nous nuire ni nous porter préjudice, ni passer pour aucun consentement ou ratification expresse ou tacite, attendu qu'il nous est impossible d'agir autrement dans l'état où nous sommes, nous réservant à cet effet, à nous et aux religieuses qui viendront après nous, tous nos droits, noms et actions, pour nous en servir en temps et lieu.</s>
+<s xml:id="m.j3.a1669.m06.s007" corresp="#o.j3.a1669.m06.s007">En foi de quoi nous avons signé le présent acte.</s>
+<s xml:id="m.j3.a1669.m06.s008" corresp="#o.j3.a1669.m06.s008">Fait et délibéré en notre monastère de Port-Royal-des-Champs, lesdits jour et an que dessus.</s></p>
+<list>
+<item><s xml:id="m.j3.a1669.m06.s009" corresp="#o.j3.a1669.m06.s009">Signé de toute la communauté.</s></item>
+<item><s xml:id="m.j3.a1669.m06.s010" corresp="#o.j3.a1669.m06.s010">Et scellé du sceau de l'abbaye.</s></item>
+</list>
+<head><s xml:id="m.j3.a1669.m06.s011" corresp="#o.j3.a1669.m06.s011">Cinquantième acte, du 28 juin 1669.</s></head>
+<p><pb n="297r"/><s xml:id="m.j3.a1669.m06.s012" corresp="#o.j3.a1669.m06.s012">Aujourd'hui, vingt-huitième jour de juin 1669, nous soussignées, abbesse, prieures et religieuses de l'abbaye de Notre-Dame de Port-Royal du Saint-Sacrement, étant présentement en notre monastère des Champs, près de Chevreuse, capitulairement assemblées en la manière accoutumée pour délibérer de nos affaires communes et présentes de notre abbaye, avons, pour de bonnes raisons, révoqué et révoquons l'acte capitulaire que nous avons fait le 4 avril dernier, par lequel nous avions constitué pour notre procureur maître Hilaire-Charles Piet et lui avions donné pouvoir d'en constituer un autre pour former les oppositions nécessaires, en cour de Rome et partout ailleurs, à toutes bulles qui pourraient être demandées par qui que ce soit pour ladite abbaye.</s>
+<s xml:id="m.j3.a1669.m06.s013" corresp="#o.j3.a1669.m06.s013">Et pareillement nous avons révoqué tous les pouvoirs donnés par ledit acte, nous sommes désistées et départies, et nous désistons et départons de toutes les oppositions qui auraient été faites en conséquence dudit acte en ladite cour de Rome.</s>
+<s xml:id="m.j3.a1669.m06.s014" corresp="#o.j3.a1669.m06.s014">Et pour faire dans les formes ordinaires ladite révocation et ledit désistement, nous avons constitué pour notre procureur général et spécial Monsieur N., auquel nous avons donné et donnons plein pouvoir, puissance et autorité de constituer tels procureurs qu'il jugera bon pour faire ladite révocation et ledit désistement, et toutes autres choses à ce requises et nécessaires.</s>
+<s xml:id="m.j3.a1669.m06.s015" corresp="#o.j3.a1669.m06.s015">Fait en notre monastère et abbaye les jour et an que dessus, sous nos seings et le sceau de notre maison.</s></p>
+<list>
+<item><s xml:id="m.j3.a1669.m06.s016" corresp="#o.j3.a1669.m06.s016">Signé de toute la communauté.</s>
+<pb n="297v"/></item>
+</list>
+<head><s xml:id="m.j3.a1669.m06.s017" corresp="#o.j3.a1669.m06.s017">Cinquante et unième acte, du 28 juin 1669.</s></head>
+<p><pb n="298r"/><s xml:id="m.j3.a1669.m06.s018" corresp="#o.j3.a1669.m06.s018">Aujourd'hui, vingt-huitième jour de juin 1669, nous soussignées, abbesse, prieures et religieuses de Notre-Dame de Port-Royal du Saint-Sacrement, étant présentement en notre monastère et maison des Champs, près de Chevreuse, capitulairement assemblées au son de la cloche, au lieu et en la manière accoutumés, pour délibérer des affaires communes et présentes de notre abbaye, il nous a été représenté que, le roi voulant absolument faire exécuter l'arrêt rendu le 13 mai de la présente année, et l'acte capitulaire que nous avons passé le 4 avril dernier se trouvant directement contraire aux volontés absolues de Sa Majesté, prévenue contre nous par des personnes malintentionnées et ennemies de nos personnes et de notre abbaye, en tant qu'il porte un pouvoir donné par nous au sieur Piet de faire opposition, en cour de Rome et partout ailleurs où besoin sera, à la division de nos deux maisons, qui ont toujours été et doivent être régies par une même abbesse, au partage de leurs biens, à l'expédition de toutes bulles pour ladite abbaye, à l'érection de titres, à l'innovation et au changement des règles, constitutions et discipline, et à tout ce qui porterait préjudice à nos droits et à nos intérêts, notamment au droit que nous avons, et dont nous sommes en paisible possession depuis quarante ans, d'élire notre abbesse de trois ans en trois ans, ledit acte et l'opposition faite en conséquence ayant été déclarés à Monsieur de Lionne, secrétaire et ministre d'État, ledit sieur de Lionne aurait dit qu'il fallait absolument révoquer ledit acte et se désister de ladite opposition, faute de quoi ce serait s'attirer entièrement la colère du roi et causer la ruine de notre monastère ; si bien que l'on aurait reconnu, par ses discours de rigueur, qu'il y aurait à craindre toute sorte de maux et nul bien à espérer de notre dit acte et de l'opposition formée en vertu de celui-ci.</s>
+<s xml:id="m.j3.a1669.m06.s019" corresp="#o.j3.a1669.m06.s019">Nous sommes résolues à le révoquer et à nous désister de ladite opposition.</s>
+<pb n="298v"/><s xml:id="m.j3.a1669.m06.s020" corresp="#o.j3.a1669.m06.s020">Mais, d'autant que ledit acte est plein de justice pour la conservation de notre maison et des droits qui y sont énoncés, et de tous autres, que nous voulons avec la grâce de Dieu conserver et maintenir soigneusement sans y porter préjudice en aucune manière, et n'ayant en ce lieu aucun notaire, et ne pouvant en trouver ni en faire venir d'ailleurs qui veuillent recevoir nos déclarations et nous en donner acte, nous avons par les présentes déclaré et déclarons que l'acte de révocation dudit acte du 4 avril et de l'opposition formée en vertu de celui-ci, que l'on nous demande et que l'on nous presse de faire, sera fait par nous par pure nécessité et contrainte, et pour éviter de donner occasion à de plus grands [maux], qui iraient à l'entière ruine de notre maison et à la destruction de nos règles, de notre réforme et de notre discipline régulière ; sans cette contrainte, ces menaces, cette force et cette violence, nous ne ferions pas ledit acte de révocation et de désistement pur et simple de nos oppositions.</s>
+<s xml:id="m.j3.a1669.m06.s021" corresp="#o.j3.a1669.m06.s021">Et, adhérant à toutes les protestations précédentes, notamment à celles faites avant et après la signification dudit arrêt, nous avons protesté et protestons contre ledit acte de révocation et de désistement que l'on nous presse de faire et que nous sommes prêtes à faire, comme contraire à nos justes intentions et à nos volontés, et déclarons que ledit acte de révocation et de désistement ne pourra nous nuire ni nous porter préjudice, comme étant fait par nécessité et par violence, voulant que le présent acte de protestation demeure en son entière force et vigueur pour nous servir et valoir en temps et lieu ce que de raison.</s>
+<s xml:id="m.j3.a1669.m06.s022" corresp="#o.j3.a1669.m06.s022">Fait en notre monastère les jour et an que dessus, sous nos seings manuels et le sceau de notre abbaye.</s>
+<pb n="299r"/></p>
+<head><s xml:id="m.j3.a1669.m06.s023" corresp="#o.j3.a1669.m06.s023">Cinquante-deuxième acte, du 28 juin 1669.</s></head>
+<p><pb n="299v"/><s xml:id="m.j3.a1669.m06.s024" corresp="#o.j3.a1669.m06.s024">Aujourd'hui, vingt-huitième jour de juin 1669, nous, abbesse, prieures et religieuses de Notre-Dame de Port-Royal du Saint-Sacrement, étant présentement en notre maison et monastère des Champs, capitulairement assemblées en la manière accoutumée pour délibérer des affaires communes de ladite abbaye, considérant que, dans nos affaires présentes, nous ne pouvons avoir aucun notaire pour recevoir nos déclarations et nous en donner acte contre les violences, injustices et usurpations que l'on nous fait, et que nous ne pouvons nous pourvoir devant aucune cour ni juridiction pour la conservation de nos droits, notamment contre l'arrêt rendu le 13 mai de la présente année, portant division des biens et des maisons qui nous appartiennent, confirmation de sœur Marie-Dorothée Perdreau dans la qualité d'abbesse perpétuelle de notre monastère de Paris, et droit de nomination des autres abbesses perpétuelles après elle dans notre dite maison, innovation et renversement entier, et contre toutes les formes, de nos règles, constitutions et discipline régulière : nous avions fait le 4 avril dernier un acte capitulaire par lequel nous avions constitué pour notre procureur général et spécial maître Hilaire-Charles Piet, et lui avions donné pouvoir de constituer tel autre procureur qu'il jugerait bon pour former en nos noms les oppositions nécessaires en cour de Rome à tout ce qui pourrait y être demandé et poursuivi conformément audit arrêt, particulièrement à toutes bulles qui seraient demandées pour notre abbaye de quelque manière que ce soit, à toutes érections de titres, divisions des maisons et des biens, innovations de règle et de discipline, et généralement à tout ce qui pourrait porter préjudice à nos intérêts et à nos droits, que nous voulons avec l'aide de Dieu conserver soigneusement.</s>
+<pb n="300r"/><s xml:id="m.j3.a1669.m06.s025" corresp="#o.j3.a1669.m06.s025">Mais, ayant appris que l'opposition faite en cour de Rome en conséquence dudit acte, ayant été déclarée à Monsieur de Lionne, ministre et secrétaire d'État, animait les puissances contre nous et contre notre maison, et qu'au lieu de nous conserver dans le temps présent elle nous attirerait la ruine de notre abbaye et celle de nos droits, laquelle était inévitable si nous ne révoquions ledit acte et ne nous désistions de ladite opposition, nous avons déclaré et déclarons, comme nous l'avons fait ci-devant, que nous avons révoqué ledit acte et nous sommes désistées de ladite opposition par force, violence et crainte, et pour ne pas sembler avoir donné occasion à l'entière ruine de notre monastère, dont on nous menace, et au renversement de notre réforme et discipline régulière ; sans cette force, cette violence et cette crainte, nous n'aurions pas fait ladite révocation ni ledit désistement.</s>
+<s xml:id="m.j3.a1669.m06.s026" corresp="#o.j3.a1669.m06.s026">Et, adhérant à nos précédentes protestations et les continuant, notamment celle faite avant ledit acte, nous avons protesté et protestons contre celui-ci, voulant qu'à l'avenir il ne puisse nous porter préjudice, comme ayant été fait par pure contrainte, et ne devant en nulle manière être pris pour une marque de consentement exprès ou tacite à toutes les susdites innovations entreprises contre nous, sans vouloir en aucune manière nous départir de la présente protestation et des autres précédentes, non plus que de toutes nos autres oppositions et appels précédents, que nous entendons poursuivre en temps et lieu, lorsque nous en aurons l'occasion et la justice.</s>
+<s xml:id="m.j3.a1669.m06.s027" corresp="#o.j3.a1669.m06.s027">Fait en notre dit monastère les jour et an que dessus, sous nos seings manuels et le sceau de notre abbaye.</s></p>
+<list>
+<item><s xml:id="m.j3.a1669.m06.s028" corresp="#o.j3.a1669.m06.s028">Signé de toute la communauté.</s></item>
+</list>
+      </div>
+    </body>
+  </text>
+</TEI>

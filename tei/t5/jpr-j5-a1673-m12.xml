@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1673.m12">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : décembre 1673 (fol. 154v–154v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1673.m12">
+<pb n="154v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f310.item"/>
+<fw type="head" place="top-right">1673 Decembre</fw>
+<head><s xml:id="o.j5.a1673.m12.s001"><lb n="1"/>Decembre</s></head>
+<p><s xml:id="o.j5.a1673.m12.s002"><lb n="2"/>Le Lundy 18.e Nostre Mere proposa au Chapitre Ma <supplied reason="reliure">{S.r|Soeur}</supplied> Marie Oportune &amp; <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Françoise Catherine pour es<supplied reason="reliure">tre</supplied> Novices <del rend="strikethrough">du Choeur</del> Converses</s></p>
+<p><s xml:id="o.j5.a1673.m12.s003"><lb n="3"/>Le Jeudy 28 Elle les fit venir au Chapitre pour leur a<supplied reason="reliure">nnoncer</supplied> leur reception</s>
+<s xml:id="o.j5.a1673.m12.s004">Et en suitte proposa pour estre Novices a<supplied reason="reliure">u</supplied> Choeur <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Madeleine Sophie <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Elizabeth Marcelline &amp; <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Louyse Anastasie</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1673.m12">
+<pb n="154v"/>
+<head><s xml:id="m.j5.a1673.m12.s001" corresp="#o.j5.a1673.m12.s001">Décembre</s></head>
+<p><s xml:id="m.j5.a1673.m12.s002" corresp="#o.j5.a1673.m12.s002">Le lundi 18, notre Mère proposa au chapitre ma sœur Marie-Opportune et ma sœur Françoise-Catherine pour être novices converses.</s></p>
+<p><s xml:id="m.j5.a1673.m12.s003" corresp="#o.j5.a1673.m12.s003">Le jeudi 28, elle les fit venir au chapitre pour leur annoncer leur réception.</s>
+<s xml:id="m.j5.a1673.m12.s004" corresp="#o.j5.a1673.m12.s004">Ensuite elle proposa pour être novices au chœur ma sœur Madeleine-Sophie, ma sœur Élisabeth-Marcelline et ma sœur Louise-Anastasie.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

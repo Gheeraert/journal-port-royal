@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j1.a1662.m02">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. I : février 1662 (fol. 66r–68v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17774</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b9063803w</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j1.a1662.m02">
+<pb n="66r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f72.item"/>
+<p><s xml:id="o.j1.a1662.m02.s001"><lb n="1"/>Le 6. Fevrier <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Evesq.</abbr><expan>l'Evesque</expan></choice> de Meaux estant venu voir <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> lui dit
+<lb n="2"/>qu'il avoit esté voir <choice><abbr>M<hi rend="sup">rs</hi></abbr><expan>Messieurs</expan></choice> du Conseil de Conscience pour voir où en estoient
+<lb n="3"/>nos affaires, et pour leur parler en notre faveur.</s>
+<s xml:id="o.j1.a1662.m02.s002">Qu'il avoit vu <choice><abbr>premierem<hi rend="sup">t</hi></abbr><expan>premierement</expan></choice>
+<lb n="4"/><choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de Thoulouse qui lui avoit bien asseuré que le Roy ne souffriroit pas
+<lb n="5"/>que les <choice><abbr>R<hi rend="sup">ses</hi></abbr><expan>Religieuses</expan></choice> de <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> en demeurassent là, et qu'on les pousseroit à bout,
+<lb n="6"/>qu'elles avoient une estrange opiniastreté, et qu'il croyoit qu'on pourroit
+<lb n="7"/><choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> excommunier.</s>
+<s xml:id="o.j1.a1662.m02.s003"><choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de Meaux fut surpris d'une si injuste menace et
+<lb n="8"/>lui dit, comment, <choice><abbr>Mons<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>, on les excommuniera et avec quelle raison, est
+<lb n="9"/>ce là un sujet d'excommunier des filles ?</s>
+<s xml:id="o.j1.a1662.m02.s004">à quoi <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de Toulouse repon<lb n="10" break="no"/>dit assez <choice><abbr>seichem<hi rend="sup">t</hi></abbr><expan>seichement</expan></choice>.</s>
+<s xml:id="o.j1.a1662.m02.s005">Ouy, <choice><abbr>Mons<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>, on ne les en quittera pas là.</s>
+<s xml:id="o.j1.a1662.m02.s006">Ensuite
+<lb n="11"/><choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de Meaux lui ayant parlé de cette adjonction que le Roi nous
+<lb n="12"/>avoit envoyée pour joindre à notre signature, il l'asseura qu'il
+<lb n="13"/>ne sçavoit ce que c'estoit et que le Conseil n'en avoit rien sçu ; mais <choice><abbr>q<hi rend="sup">e</hi></abbr><expan>que</expan></choice>
+<lb n="14"/>tout cela avoit <choice><abbr>seulem<hi rend="sup">t</hi></abbr><expan>seulement</expan></choice> passé par les mains du <choice><abbr>P.</abbr><expan>Pere</expan></choice> Anat et de <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le
+<lb n="15"/>Tellier, ce que <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de Rodez qu'il vit ensuite lui confirma de nou<lb n="16" break="no"/>veau et lui parla avec assez de moderation, ne lui temoignant
+<lb n="17"/>pas d'animosité contre <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice>, au contraire lui promettant même de
+<lb n="18"/>faire ce qu'il pourroit pour <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice>, quoi qu'il crut asseurement
+<lb n="19"/>qu'on <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> causeroit de nouvelles afflictions.</s>
+<s xml:id="o.j1.a1662.m02.s007"><choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de Meaux vit aussi
+<lb n="20"/>le <choice><abbr>P.</abbr><expan>Pere</expan></choice> Anat qui lui dit, Vraiment, <choice><abbr>Mons<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>, les filles de <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> veulent
+<lb n="21"/>passer pour ignorantes, mais il est bien clair qu'elles ne le sont pas
+<lb n="22"/>et qu'elles sont bien instruites.</s>
+<s xml:id="o.j1.a1662.m02.s008">Car elles ont signé le <choice><abbr>p<hi rend="sup">r</hi></abbr><expan>premier</expan></choice> mandement
+<lb n="23"/>tout simplement, mais elles n'ont jamais voulu signer le second
+<lb n="24"/>sans <choice><abbr>explica<hi rend="sup">on</hi></abbr><expan>explication</expan></choice> ; cela fait bien voir qu'elles sont bien instruites
+<lb n="25"/>dans ces matieres ; mais on demeurera pas là :</s>
+<s xml:id="o.j1.a1662.m02.s009">On les poussera
+<lb n="26"/>plus avant.</s></p>
+<p><s xml:id="o.j1.a1662.m02.s010"><lb n="27"/>J'ay cru qu'il estoit à propos de raporter ceci parceque cela fait
+<lb n="28"/>mieux connoitre l'extreme injustice avec laquelle on <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> traitte, et
+<lb n="29"/>l'estrange irregularité de ces signatures, qui regardant une cause
+<pb n="66v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f73.item"/><lb n="1"/>ecclesiastique sont batties, ordonnées, et conduites sans le <choice><abbr>jugem<hi rend="sup">t</hi></abbr><expan>jugement</expan></choice> des Evesques
+<lb n="2"/>par la puissance seculiere, et selon la fantaisie de ceux qui sont tout ensemble
+<lb n="3"/>et juges et parties.</s>
+<s xml:id="o.j1.a1662.m02.s011">De sorte que ce n'est point l'Eglise qui agit contre nous
+<lb n="4"/>et qui regle toutes ces affaires, mais la Cour, et ceux qui se sont declarez hau<lb n="5" break="no"/>tement depuis tant d'années nos ennemis.</s>
+<s xml:id="o.j1.a1662.m02.s012">Ce qui paroit encore clairement
+<lb n="6"/>par ce que dit <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Doyen qui vint quelques jours aprés voir <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> pour
+<lb n="7"/>d'autres affaires.</s>
+<s xml:id="o.j1.a1662.m02.s013">Car elle lui dit ce qu'elle avoit appris que les Evesques du
+<lb n="8"/>Conseil n'avoient point du tout vu le papier qu'il nous avoit apporté, et qu'ils
+<lb n="9"/>avoient asseuré que c'estoit le <choice><abbr>P.</abbr><expan>Pere</expan></choice> Anat seul et <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Tellier qui conduisoit tout
+<lb n="10"/>cela le priant de faire voir à <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Tellier (qui est son ami) l'injustice de ce
+<lb n="11"/>procedé.</s>
+<s xml:id="o.j1.a1662.m02.s014"><choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Doyen lui repondit que <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Tellier n'agissoit point la
+<lb n="12"/>dedans par lui mesme, qu'il ne faisoit que ce qu'on lui faisoit faire, mais
+<lb n="13"/>que c'estoit le <choice><abbr>P.</abbr><expan>Pere</expan></choice> Anat qui faisoit tout.</s>
+<s xml:id="o.j1.a1662.m02.s015">A quoi <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> luy ayant repondu
+<lb n="14"/>que le <choice><abbr>P.</abbr><expan>Pere</expan></choice> Anat ordonnoit et que <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Tellier l'approuvoit.</s>
+<s xml:id="o.j1.a1662.m02.s016">Elle ajouta que
+<lb n="15"/>pouvons <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> esperer, <choice><abbr>Mons<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>, puisque <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> sommes en de telles mains et que ce
+<lb n="16"/>pere se mesle de nos affaires, il lui dit, je ne croi pas à present qu'on
+<lb n="17"/>vous fasse tant de mal.</s>
+<s xml:id="o.j1.a1662.m02.s017">Le <choice><abbr>P.</abbr><expan>Pere</expan></choice> Anat et les Jesuites n'agissent pas sans doute
+<lb n="18"/>avec tant de liberté, car ils sont bien embarassez de leurs affaires, et le Roy
+<lb n="19"/>a parlé <choice><abbr>fortem<hi rend="sup">t</hi></abbr><expan>fortement</expan></choice> au <choice><abbr>P.</abbr><expan>Pere</expan></choice> Anat, et lui a temoigné desaprouver sa conduite.</s></p>
+<p><s xml:id="o.j1.a1662.m02.s018"><lb n="20"/>Cette affaire qui empesche tant les Jesuites, c'est la these qu'ils ont sou<lb n="21" break="no"/>tenüe de l'infaillibilité du Pape, qui est la mesme selon leur doctrine que
+<lb n="22"/>celle de <choice><abbr>N.S.J.C.</abbr><expan>Nostre Seigneur Jesus Christ</expan></choice> parcequ'en montant au ciel, il l'a laissée à <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Pierre
+<lb n="23"/>et à ses successeurs, qui a esté <choice><abbr>tellem<hi rend="sup">t</hi></abbr><expan>tellement</expan></choice> condamnée de tout le monde qu'on
+<lb n="24"/>l'a censurée <choice><abbr>publiquem<hi rend="sup">t</hi></abbr><expan>publiquement</expan></choice> d'heresie et d'une heresie qui peut aller jusqu'à
+<lb n="25"/>ruiner la foy de la divinité de <choice><abbr>J.C.</abbr><expan>Jesus Christ</expan></choice> <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> sçavons que des docteurs et des
+<lb n="26"/>personnes de merite l'ont jugé.</s></p>
+<p><s xml:id="o.j1.a1662.m02.s019"><lb n="27"/>Mais on peut dire en ce rencontre <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Paul que tout coopere au
+<lb n="28"/>bien et au salut de ceux qui aiment Dieu.</s>
+<s xml:id="o.j1.a1662.m02.s020">Car y a-t-il rien qui justifie
+<lb n="29"/>d'avantage le refus que nous avons fait de signer <choice><abbr>simplem<hi rend="sup">t</hi></abbr><expan>simplement</expan></choice> que de voir
+<lb n="30"/>qu'au mesme tems qu'on nous asseure que cette signature n'est qu'une
+<lb n="31"/>marque de soumission et de respect, les mesmes personnes soutiennent
+<lb n="32"/><choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> une verité constante que le Pape est infaillible <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> <choice><abbr>J.C.</abbr><expan>Jesus Christ</expan></choice> et qu'ainsi
+<lb n="33"/>on doit avoir pour toutes ses paroles non <choice><abbr>seulem<hi rend="sup">t</hi></abbr><expan>seulement</expan></choice> le respect, mais une
+<lb n="34"/>creance parfaite telle qu'on a pour les points de foi :</s>
+<s xml:id="o.j1.a1662.m02.s021">qui est en effet ce qu'ils
+<lb n="35"/>veulent nous faire confesser en <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> obligeant de professer <choice><abbr>publiquem<hi rend="sup">t</hi></abbr><expan>publiquement</expan></choice>
+<lb n="36"/>cela quoiqu'en une maniere plus couverte et plus subtile.</s></p>
+<p><s xml:id="o.j1.a1662.m02.s022"><lb n="37"/>Le 16. fevrier <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> ayant envoyé une personne amie de la
+<fw type="catch" place="bottom">maison</fw><pb n="67r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f73.item"/><fw type="folio" place="top-right">67.</fw><lb n="1"/>maison à <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Doyen pour lui demander quelque permission, ce gentil<lb n="2" break="no"/>homme le trouva tout chagrin, disant qu'on lui faisoit toujours de nou<lb n="3" break="no"/>velles affaires à la Cour à cause de nous.</s>
+<s xml:id="o.j1.a1662.m02.s023">Et lui dit ensuite qu'estant allé
+<lb n="4"/>depuis peu au Louvre pour des affaires, le Roy lui avoit demandé, si les
+<lb n="5"/>filles de <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> avoient signé le papier qu'il leur avoit donné, il lui
+<lb n="6"/>avoit repondu que non ; et que <choice><abbr>S. M<hi rend="sup">té</hi></abbr><expan>Sa Majesté</expan></choice> lui demanda quelles raisons ap<lb n="7" break="no"/>portent elles de ce refus ?</s>
+<s xml:id="o.j1.a1662.m02.s024">à quoi il avoit repondu, que <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> disions que
+<lb n="8"/>notre Sexe et notre profession nous mettant dans l'ignorance de tout
+<lb n="9"/>cela, <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> dispensoit d'y prendre part ; mais que le Roy ne recevant pas
+<lb n="10"/>ces raisons lui avoit dit, Elles sont dans l'ignorance, mais ne les pouvez
+<lb n="11"/>vous pas faire obeïr.</s>
+<s xml:id="o.j1.a1662.m02.s025">O bien cela n'en demeurera pas là.</s>
+<s xml:id="o.j1.a1662.m02.s026"><choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Doyen
+<lb n="12"/>en ayant oüi cette menace tascha d'adoucir le Roy en lui disant,
+<lb n="13"/>qu'il pouvoit l'asseurer qu'il n'y avoit point de monastere dans son
+<lb n="14"/>royaume mieux reglé, et qui fut plus dans l'union que celui de <choice><abbr>P.</abbr><expan>Port</expan></choice>
+<lb n="15"/><choice><abbr>R.</abbr><expan>Royal</expan></choice></s>
+<s xml:id="o.j1.a1662.m02.s027">Surquoi <choice><abbr>S. M.</abbr><expan>Sa Majesté</expan></choice> luy avoit repondu ; Je le croy, mais quand le prin<lb n="16" break="no"/>cipe manque le reste ne sert de rien, puis se retournant vers les
+<lb n="17"/>personnes qui estoient autour de lui, il dit encore, Nous verrons,
+<lb n="18"/>cela n'en demeurera pas là.</s></p>
+<p><s xml:id="o.j1.a1662.m02.s028"><lb n="19"/>Le mesme jour <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> ecrivit à <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> Bail pour le supplier de pren<lb n="20" break="no"/>dre <add place="above">la</add> peine d'executer lui même la <choice><abbr>propo<hi rend="sup">on</hi></abbr><expan>proposition</expan></choice> qu'il lui avoit faite,
+<lb n="21"/><choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> servant de confesseur extraordinaire, croyant qu'il estoit plus
+<lb n="22"/>à propos que ce fust lui qui a deja connoissance et meme estime <choice><abbr>p<hi rend="sup">r</hi></abbr><expan>pour</expan></choice>
+<lb n="23"/>la maison, <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> il le temoigne publiquement, nonobstant les soupçons
+<lb n="24"/>qu'il a quelque fois, que non pas une autre personne inconnüe, qui
+<lb n="25"/>pourroit troubler d'avantage les consciences.</s>
+<s xml:id="o.j1.a1662.m02.s029"><choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> Bail ayant receu
+<lb n="26"/>cette lettre vint deux jours aprés voir <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> pour l'asseurer qu'il lui
+<lb n="27"/>accordoit de bon cœur ce qu'elle lui avoit demandé, mais qu'il estoit
+<lb n="28"/>engagé à faire une visite de Religieuses, neanmoins qu'il feroit
+<lb n="29"/>son possible pour cela, et qu'au cas qu'il ne le pust <choice><abbr>absolum<hi rend="sup">t</hi></abbr><expan>absolument</expan></choice> il nous
+<lb n="30"/>donneroit une personne qui ne <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> inquieteroit pas plus que lui.</s>
+<s xml:id="o.j1.a1662.m02.s030">Elle
+<lb n="31"/>le remercia, et lui témoigna qu'elle souhaitoit bien fort qu'il prit
+<lb n="32"/>lui mesme cette peine sans s'en décharger sur un autre, connoissant
+<lb n="33"/>qu'il avoit de la bonté pour nous.</s>
+<s xml:id="o.j1.a1662.m02.s031">Ensuite <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> Bail luy dit fort
+<lb n="34"/><choice><abbr>bonnem<hi rend="sup">t</hi></abbr><expan>bonnement</expan></choice> J'ay esté un peu fasché contre vous, de ce que vous n'avez
+<lb n="35"/>pas signé tout à fait bien <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> je voulois, neanmoins je ne vous en
+<lb n="36"/>dirai plus rien.</s>
+<s xml:id="o.j1.a1662.m02.s032">Je laisserai cela pourveu qu'on ne vous en fasse <choice><abbr>p<hi rend="sup">t</hi></abbr><expan>point</expan></choice>
+<pb n="67v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f74.item"/><lb n="1"/>de mal, et qu'on ne vous inquiete pas de nouveau.</s>
+<s xml:id="o.j1.a1662.m02.s033">Cette visitte se passa bien
+<lb n="2"/><choice><abbr>doucem<hi rend="sup">t</hi></abbr><expan>doucement</expan></choice>.</s>
+<s xml:id="o.j1.a1662.m02.s034"><choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> Bail temoigna de la bonté, donnant lieu de croire qu'il n'est
+<lb n="3"/>contre <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> que parce qu'on le pousse, et qu'on lui en donne de mauvaises
+<lb n="4"/>impressions lesquelles il ne prendroit pas par lui mesme.</s></p>
+<p><s xml:id="o.j1.a1662.m02.s035"><lb n="5"/>Le 26. <choice><abbr>fev.</abbr><expan>fevrier</expan></choice> <choice><abbr>M<hi rend="sup">e</hi></abbr><expan>Madame</expan></choice> la Princesse de Guemené qui temoigne dans ce tems
+<lb n="6"/>d'affliction que son affection pour la maison n'est pas moins genereuse
+<lb n="7"/>qu'elle est sincere, et qui ne craint pas de rabaisser en quelque sorte
+<lb n="8"/>la grandeur de sa <del rend="strikethrough">naissance</del> condition pour relever celle de sa charité
+<lb n="9"/>et de sa tendresse pour ses amis, fut voir <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Tellier pour lui parler
+<lb n="10"/>de nos affaires, mais elle le trouva tres peu disposé à rien faire en no<lb n="11" break="no"/>tre faveur, et il lui dit qu'il falloit avoüer que les <choice><abbr>R<hi rend="sup">ses</hi></abbr><expan>Religieuses</expan></choice> de <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> avoi<lb n="12" break="no"/>ent un estrange arrest d'esprit, de ne vouloir pas se soumettre à signer
+<lb n="13"/>ce que le Roy leur ordonnoit.</s>
+<s xml:id="o.j1.a1662.m02.s036"><choice><abbr>M<hi rend="sup">e</hi></abbr><expan>Madame</expan></choice> de Guemené lui repondit que ce n'estoit
+<lb n="14"/>point par opiniatreté, mais par tendresse de conscience, qui nous
+<lb n="15"/>faisoit craindre d'offenser Dieu en le faisant.</s>
+<s xml:id="o.j1.a1662.m02.s037">Il lui repondit, Hé
+<lb n="16"/>bien si elles craignent d'offenser Dieu, qu'elles mettent par escrit et en
+<lb n="17"/>secret leur sentiment pour décharger leur conscience, comme
+<lb n="18"/>a fait <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Doyen, et puis qu'elles obeïssent au Roy.</s>
+<s xml:id="o.j1.a1662.m02.s038"><choice><abbr>Mad<hi rend="sup">e</hi></abbr><expan>Madame</expan></choice>
+<lb n="19"/>de Guemené lui faisant voir combien cette <choice><abbr>propo<hi rend="sup">on</hi></abbr><expan>proposition</expan></choice> estoit
+<lb n="20"/>contraire à la droiture et à la sincerité, et que <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> ne la pou<lb n="21" break="no"/>vions pas suivre, il lui dit, <choice><abbr>Mad<hi rend="sup">e</hi></abbr><expan>Madame</expan></choice> on n'en demeurera pas là
+<lb n="22"/>on leur apprendra à obeïr, et on en ostera un bon nombre.</s></p>
+<p><s xml:id="o.j1.a1662.m02.s039"><lb n="23"/>Le 28. du mesme mois <choice><abbr>M<hi rend="sup">e</hi></abbr><expan>Madame</expan></choice> la Princesse de Guemené prit en<lb n="24" break="no"/>core la peine d'aller voir <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Tellier et en parlant de nos
+<lb n="25"/>affaires elle lui dit, Enfin, <choice><abbr>Mons<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>, le Roy fait tout ce qu'il veut.</s>
+<s xml:id="o.j1.a1662.m02.s040"><lb n="26"/>Il fait des princes du sang, il fait des <choice><abbr>Archev.</abbr><expan>Archevesques</expan></choice> et des Evesques,
+<lb n="27"/>et il fera aussi des Martyrs.</s>
+<s xml:id="o.j1.a1662.m02.s041">A quoi <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Tellier repondit,
+<lb n="28"/>l'on ne doute pas qu'elles ne tirassent de cela un <choice><abbr>g<hi rend="sup">d</hi></abbr><expan>grand</expan></choice> avantage
+<lb n="29"/>et qu'elles n'en prissent un <choice><abbr>g<hi rend="sup">d</hi></abbr><expan>grand</expan></choice> sujet de gloire, mais il n'acheva
+<lb n="30"/>point ce qu'il vouloit dire, faisant comprendre neanmoins
+<lb n="31"/>par son geste, qu'on ne <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> mettroit pas dans la derniere ex<lb n="32" break="no"/>tremité, pour ne nous pas donner la gloire de pouvoir dire
+<lb n="33"/>que nous souffrons, que nous mourons pour la verité,
+<lb n="34"/>qui est l'invention dont les Empereurs ennemis de l'Egli<lb n="35" break="no"/>se usoient autrefois pour ébranler la constance des saints
+<lb n="36"/>qui deffendoient l'Eglise.</s>
+<s xml:id="o.j1.a1662.m02.s042">Mais par la grace de Dieu
+<fw type="catch" place="bottom">nous nous</fw><pb n="68r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f74.item"/><fw type="folio" place="top-right">68.</fw><lb n="1"/>nous <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> mettons peu en peine des jugements que les <choice><abbr>ho<hi rend="sup">es</hi></abbr><expan>hommes</expan></choice> font de <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice>, il <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice>
+<lb n="2"/>suffit, et <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> serons <del rend="strikethrough">tres</del> <add place="above">trop</add> heureuses si Dieu qui est le temoin fidelle des cœurs
+<lb n="3"/>de ses Elus, voit dans le notre un amour sincere et qui domine sur tous les
+<lb n="4"/>autres de sa verité et de sa justice.</s>
+<s xml:id="o.j1.a1662.m02.s043">Nous <choice><abbr>so<hi rend="sup">es</hi></abbr><expan>sommes</expan></choice> trop peu de chose <choice><abbr>p<hi rend="sup">r</hi></abbr><expan>pour</expan></choice> aspirer
+<lb n="5"/>à une gloire aussi éminente que celle de mourir pour lui, mais au moins
+<lb n="6"/><choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> souhaitons que sa bonté <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> accorde cette faveur <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> à ses petites servan<lb n="7" break="no"/>tes et à ses humbles filles, que <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> l'aimions toujours au dessus de toutes choses,
+<lb n="8"/>et que notre foiblesse demeure toujours à l'ombre de sa misericorde et de
+<lb n="9"/>sa verité.</s></p>
+<p><s xml:id="o.j1.a1662.m02.s044"><lb n="10"/>Le meme jour <choice><abbr>M<hi rend="sup">e</hi></abbr><expan>Madame</expan></choice> de Guemené fut encore au Louvre, où elle trou<lb n="11" break="no"/>va <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> l'Evesque d'Amiens, et <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> quelques personnes se rejoüissoient
+<lb n="12"/>de ce que le Roy avoit nommé <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de Marca <choice><abbr>Archev.</abbr><expan>Archevesque</expan></choice> de Toulouse à
+<lb n="13"/>l'Archevesché de Paris, ensuite de la demission qu'en a faite entre
+<lb n="14"/>les mains <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le <choice><abbr>Card.</abbr><expan>Cardinal</expan></choice> de Retz, disant que ce Prelat estoit des plus
+<lb n="15"/>capables et des plus sçavans du Royaume : La Reyne Mere d'un
+<lb n="16"/>air qui disoit plus que ses paroles, dit, nous aurons aussi d'autres
+<lb n="17"/>grands Vicaires, temoignant que la Cour ne faisoit pas tout ce qu'
+<lb n="18"/>elle vouloit de ceux qui le sont maintenant, qui sont <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de Contes
+<lb n="19"/>Doyen de l'Eglise de Paris, et <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> Hodencq archiprestre et curé
+<lb n="20"/>de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Severin.</s>
+<s xml:id="o.j1.a1662.m02.s045">Dans la suite du discours une Dame disant à la
+<lb n="21"/>Reine quelques calomnies qu'on avoit faites autrefois de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Therese
+<lb n="22"/>que <choice><abbr>S. M.</abbr><expan>Sa Majesté</expan></choice> avoit peine à croire, <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Evesq.</abbr><expan>l'Evesque</expan></choice> d'Amiens lui dit que cela
+<lb n="23"/>estoit bien croyable, puis qu'on avoit voulu faire passer cette sainte
+<lb n="24"/>pour sorciere et pour heretique ; qu'il n'y avoit point de saints
+<lb n="25"/>qui n'eussent souffert durant leur vie des <choice><abbr>persecu<hi rend="sup">ons</hi></abbr><expan>persecutions</expan></choice>, des outrages,
+<lb n="26"/>et des calomnies.</s>
+<s xml:id="o.j1.a1662.m02.s046"><choice><abbr>Mad<hi rend="sup">e</hi></abbr><expan>Madame</expan></choice> de Guemené qui voyoit que cette these
+<lb n="27"/>lui estoit favorable et qui vouloit tourner la carte en passant
+<lb n="28"/>du passé au present, lui dit quoy, <choice><abbr>Mons<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>, tous les Saints ont
+<lb n="29"/>souffert ?</s>
+<s xml:id="o.j1.a1662.m02.s047">Ouy, <choice><abbr>Mad<hi rend="sup">e</hi></abbr><expan>Madame</expan></choice>, dit <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> d'Amiens, tous, nul n'en a esté exem<supplied reason="reliure">pt</supplied>
+<lb n="30"/>et ne le peut estre.</s>
+<s xml:id="o.j1.a1662.m02.s048">Ceux qui sont les plus saints sont ceux qui
+<lb n="31"/>souffrent d'avantage et à qui le monde fait une plus cruelle per<lb n="32" break="no"/>secution.</s>
+<s xml:id="o.j1.a1662.m02.s049">Le voyez vous pas dans la <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> dont nous parlons, dans
+<lb n="33"/><choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Athanase, <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Chrysostome, et les autres grands saints.</s>
+<s xml:id="o.j1.a1662.m02.s050"><choice><abbr>M<hi rend="sup">e</hi></abbr><expan>Madame</expan></choice> de
+<lb n="34"/>Guemené lui dit alors d'un air qui se faisoit assez entendre, en<lb n="35" break="no"/>fin donc la persecution et la calomnie sont le caractere de la sain<lb n="36" break="no"/>teté, et plus les personnes sont saintes, plus on les fait souffrir.</s>
+<s xml:id="o.j1.a1662.m02.s051"><lb n="37"/>La Reine Mere comprenant aussi tost ce qu'elle vouloit par<pb n="68v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f75.item"/><lb n="1" break="no"/>ler, baissa les yeux et ne repondit pas un seul mot, mais on changea
+<lb n="2"/>aussitost de discours.</s></p>
+<p><s xml:id="o.j1.a1662.m02.s052"><lb n="3"/>Quelques jours aprés <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevesque</expan></choice> de Sens (Gondrin) fut voir <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de
+<lb n="4"/>Toulouse qui est son ami particulier pour lui faire compliment sur sa
+<lb n="5"/><choice><abbr>nomina<hi rend="sup">on</hi></abbr><expan>nomination</expan></choice> à l'Archevesché de Paris et lui parla d'une maniere tres forte
+<lb n="6"/>sur les injustices qui se font en ce tems contre les personnes innocentes.</s>
+<s xml:id="o.j1.a1662.m02.s053"><lb n="7"/>Il lui dit, qu'il y alloit tout à fait de son honneur de ne pas souffrir
+<lb n="8"/>qu'on sacrifiast ainsi tous les gens de bien dans son Diocese, qu'il ne
+<lb n="9"/>pouvoit faire une action plus digne de lui ni plus glorieuse que de
+<lb n="10"/>proteger les innocens et de pacifier toutes choses, et que surtout il
+<lb n="11"/>devoit se rendre le protecteur des filles de <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> et ne pas souffrir qu'on
+<lb n="12"/>leur fist rien de nouveau jusqu'à ce qu'il eut ses bulles.</s>
+<s xml:id="o.j1.a1662.m02.s054">Il paroit que
+<lb n="13"/>ce discours avoit fait quelque impression sur son esprit, car peu de
+<lb n="14"/>jours aprés le conseil estant assemblé, <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> on parloit de nos affai<lb n="15" break="no"/>res le Roy ayant regardé <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de Toulouse dit, voila un <choice><abbr>ho<hi rend="sup">e</hi></abbr><expan>homme</expan></choice> qui
+<lb n="16"/>y mettra ordre ;</s>
+<s xml:id="o.j1.a1662.m02.s055">il repondit à <choice><abbr>Sa M<hi rend="sup">té</hi></abbr><expan>Sa Majesté</expan></choice> avec assez de <choice><abbr>modera<hi rend="sup">on</hi></abbr><expan>moderation</expan></choice>, Sire,
+<lb n="17"/>j'espere que quand je les aurai toutes veües, elles feront ce que je
+<lb n="18"/>leur diray.</s>
+<s xml:id="o.j1.a1662.m02.s056">Et le Lundy suivant 5. Mars <del rend="strikethrough"><gap reason="illisible"/></del> <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> lui ayant
+<lb n="19"/>envoyé faire <choice><abbr>complim<hi rend="sup">t</hi></abbr><expan>compliment</expan></choice> par une personne amie de la maison, il
+<lb n="20"/>fit paroitre un visage tout gai lorsqu'il entendit parler de <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice>
+<lb n="21"/>quoi qu'il fust alors occupé à des affaires qui le rendoient assez chagrin,
+<lb n="22"/>et il dit à ce gentilhomme avec douceur, Dites leur que je suis leur
+<lb n="23"/>serviteur, et qu'elles prient bien Dieu pour moi.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j1.a1662.m02">
+<pb n="66r"/>
+<p><s xml:id="m.j1.a1662.m02.s001" corresp="#o.j1.a1662.m02.s001">Le 6 février, M. l'évêque de Meaux, étant venu voir notre Mère, lui dit qu'il avait été voir MM. du Conseil de conscience pour voir où en étaient nos affaires et pour leur parler en notre faveur.</s>
+<s xml:id="m.j1.a1662.m02.s002" corresp="#o.j1.a1662.m02.s002">Qu'il avait vu premièrement M. de Toulouse, qui lui avait bien assuré que le roi ne souffrirait pas que les religieuses de Port-Royal en demeurassent là, et qu'on les pousserait à bout ; qu'elles avaient une étrange opiniâtreté, et qu'il croyait qu'on pourrait nous excommunier.</s>
+<s xml:id="m.j1.a1662.m02.s003" corresp="#o.j1.a1662.m02.s003">M. de Meaux fut surpris d'une si injuste menace, et lui dit : « Comment, Monsieur, on les excommuniera ? Et avec quelle raison ? Est-ce là un sujet d'excommunier des filles ? »</s>
+<s xml:id="m.j1.a1662.m02.s004" corresp="#o.j1.a1662.m02.s004">À quoi M. de Toulouse répondit assez sèchement :</s>
+<s xml:id="m.j1.a1662.m02.s005" corresp="#o.j1.a1662.m02.s005">« Oui, Monsieur, on ne les en quittera pas là. »</s>
+<s xml:id="m.j1.a1662.m02.s006" corresp="#o.j1.a1662.m02.s006">Ensuite, M. de Meaux lui ayant parlé de cette adjonction que le roi nous avait envoyée pour joindre à notre signature, il l'assura qu'il ne savait ce que c'était et que le Conseil n'en avait rien su, mais que tout cela avait seulement passé par les mains du P. Annat et de M. Le Tellier ; ce que M. de Rodez, qu'il vit ensuite, lui confirma de nouveau ; et il lui parla avec assez de modération, ne lui témoignant pas d'animosité contre nous, au contraire lui promettant même de faire ce qu'il pourrait pour nous, quoiqu'il crût assurément qu'on nous causerait de nouvelles afflictions.</s>
+<s xml:id="m.j1.a1662.m02.s007" corresp="#o.j1.a1662.m02.s007">M. de Meaux vit aussi le P. Annat, qui lui dit : « Vraiment, Monsieur, les filles de Port-Royal veulent passer pour ignorantes, mais il est bien clair qu'elles ne le sont pas et qu'elles sont bien instruites.</s>
+<s xml:id="m.j1.a1662.m02.s008" corresp="#o.j1.a1662.m02.s008">Car elles ont signé le premier mandement tout simplement, mais elles n'ont jamais voulu signer le second sans explication ; cela fait bien voir qu'elles sont bien instruites dans ces matières ; mais on n'en demeurera pas là.</s>
+<s xml:id="m.j1.a1662.m02.s009" corresp="#o.j1.a1662.m02.s009">On les poussera plus avant. »</s></p>
+<p><pb n="66v"/><s xml:id="m.j1.a1662.m02.s010" corresp="#o.j1.a1662.m02.s010">J'ai cru qu'il était à propos de rapporter ceci, parce que cela fait mieux connaître l'extrême injustice avec laquelle on nous traite, et l'étrange irrégularité de ces signatures, qui, regardant une cause ecclésiastique, sont bâties, ordonnées et conduites sans le jugement des évêques, par la puissance séculière, et selon la fantaisie de ceux qui sont tout ensemble et juges et parties.</s>
+<s xml:id="m.j1.a1662.m02.s011" corresp="#o.j1.a1662.m02.s011">De sorte que ce n'est point l'Église qui agit contre nous et qui règle toutes ces affaires, mais la cour, et ceux qui se sont déclarés hautement depuis tant d'années nos ennemis.</s>
+<s xml:id="m.j1.a1662.m02.s012" corresp="#o.j1.a1662.m02.s012">Ce qui paraît encore clairement par ce que dit M. le doyen, qui vint quelques jours après voir notre Mère pour d'autres affaires.</s>
+<s xml:id="m.j1.a1662.m02.s013" corresp="#o.j1.a1662.m02.s013">Car elle lui dit ce qu'elle avait appris, que les évêques du Conseil n'avaient point du tout vu le papier qu'il nous avait apporté, et qu'ils avaient assuré que c'étaient le P. Annat seul et M. Le Tellier qui conduisaient tout cela, le priant de faire voir à M. Le Tellier (qui est son ami) l'injustice de ce procédé.</s>
+<s xml:id="m.j1.a1662.m02.s014" corresp="#o.j1.a1662.m02.s014">M. le doyen lui répondit que M. Le Tellier n'agissait point là-dedans par lui-même, qu'il ne faisait que ce qu'on lui faisait faire, mais que c'était le P. Annat qui faisait tout.</s>
+<s xml:id="m.j1.a1662.m02.s015" corresp="#o.j1.a1662.m02.s015">À quoi notre Mère lui ayant répondu que le P. Annat ordonnait et que M. Le Tellier l'approuvait.</s>
+<s xml:id="m.j1.a1662.m02.s016" corresp="#o.j1.a1662.m02.s016">Elle ajouta : « Que pouvons-nous espérer, Monsieur, puisque nous sommes en de telles mains, et que ce père se mêle de nos affaires ? » Il lui dit : « Je ne crois pas à présent qu'on vous fasse tant de mal.</s>
+<s xml:id="m.j1.a1662.m02.s017" corresp="#o.j1.a1662.m02.s017">Le P. Annat et les jésuites n'agissent pas sans doute avec tant de liberté, car ils sont bien embarrassés de leurs affaires, et le roi a parlé fortement au P. Annat et lui a témoigné désapprouver sa conduite. »</s></p>
+<p><s xml:id="m.j1.a1662.m02.s018" corresp="#o.j1.a1662.m02.s018">Cette affaire qui empêche tant les jésuites, c'est la thèse qu'ils ont soutenue de l'infaillibilité du pape, qui est la même, selon leur doctrine, que celle de Notre-Seigneur Jésus-Christ, parce qu'en montant au ciel il l'a laissée à saint Pierre et à ses successeurs ; laquelle a été tellement condamnée de tout le monde qu'on l'a censurée publiquement d'hérésie, et d'une hérésie qui peut aller jusqu'à ruiner la foi de la divinité de Jésus-Christ, comme nous savons que des docteurs et des personnes de mérite l'ont jugé.</s></p>
+<p><s xml:id="m.j1.a1662.m02.s019" corresp="#o.j1.a1662.m02.s019">Mais on peut dire en cette rencontre, comme saint Paul, que tout coopère au bien et au salut de ceux qui aiment Dieu.</s>
+<s xml:id="m.j1.a1662.m02.s020" corresp="#o.j1.a1662.m02.s020">Car y a-t-il rien qui justifie davantage le refus que nous avons fait de signer simplement que de voir qu'au même temps qu'on nous assure que cette signature n'est qu'une marque de soumission et de respect, les mêmes personnes soutiennent comme une vérité constante que le pape est infaillible comme Jésus-Christ, et qu'ainsi on doit avoir pour toutes ses paroles non seulement le respect, mais une créance parfaite, telle qu'on l'a pour les points de foi ?</s>
+<s xml:id="m.j1.a1662.m02.s021" corresp="#o.j1.a1662.m02.s021">C'est en effet ce qu'ils veulent nous faire confesser, en nous obligeant de professer publiquement cela, quoique d'une manière plus couverte et plus subtile.</s></p>
+<p><pb n="67r"/><s xml:id="m.j1.a1662.m02.s022" corresp="#o.j1.a1662.m02.s022">Le 16 février, notre Mère ayant envoyé une personne amie de la maison à M. le doyen pour lui demander quelque permission, ce gentilhomme le trouva tout chagrin, disant qu'on lui faisait toujours de nouvelles affaires à la cour à cause de nous.</s>
+<s xml:id="m.j1.a1662.m02.s023" corresp="#o.j1.a1662.m02.s023">Et il lui dit ensuite qu'étant allé depuis peu au Louvre pour des affaires, le roi lui avait demandé si les filles de Port-Royal avaient signé le papier qu'il leur avait donné ; il lui avait répondu que non ; et Sa Majesté lui demanda : « Quelles raisons apportent-elles de ce refus ? »</s>
+<s xml:id="m.j1.a1662.m02.s024" corresp="#o.j1.a1662.m02.s024">À quoi il avait répondu que nous disions que notre sexe et notre profession, nous mettant dans l'ignorance de tout cela, nous dispensaient d'y prendre part ; mais que le roi, ne recevant pas ces raisons, lui avait dit : « Elles sont dans l'ignorance, mais ne les pouvez-vous pas faire obéir ?</s>
+<s xml:id="m.j1.a1662.m02.s025" corresp="#o.j1.a1662.m02.s025">Eh bien, cela n'en demeurera pas là. »</s>
+<s xml:id="m.j1.a1662.m02.s026" corresp="#o.j1.a1662.m02.s026">M. le doyen, ayant ouï cette menace, tâcha d'adoucir le roi en lui disant qu'il pouvait l'assurer qu'il n'y avait point de monastère dans son royaume mieux réglé, et qui fût plus dans l'union, que celui de Port-Royal.</s>
+<s xml:id="m.j1.a1662.m02.s027" corresp="#o.j1.a1662.m02.s027">Sur quoi Sa Majesté lui avait répondu : « Je le crois, mais quand le principe manque, le reste ne sert de rien » ; puis, se retournant vers les personnes qui étaient autour de lui, il dit encore : « Nous verrons, cela n'en demeurera pas là. »</s></p>
+<p><s xml:id="m.j1.a1662.m02.s028" corresp="#o.j1.a1662.m02.s028">Le même jour, notre Mère écrivit à M. Bail pour le supplier de prendre la peine d'exécuter lui-même la proposition qu'il lui avait faite, en nous servant de confesseur extraordinaire, croyant qu'il était plus à propos que ce fût lui, qui a déjà connaissance et même estime pour la maison, comme il le témoigne publiquement, nonobstant les soupçons qu'il a quelquefois, plutôt qu'une autre personne inconnue, qui pourrait troubler davantage les consciences.</s>
+<s xml:id="m.j1.a1662.m02.s029" corresp="#o.j1.a1662.m02.s029">M. Bail, ayant reçu cette lettre, vint deux jours après voir notre Mère pour l'assurer qu'il lui accordait de bon cœur ce qu'elle lui avait demandé, mais qu'il était engagé à faire une visite de religieuses ; néanmoins qu'il ferait son possible pour cela, et qu'au cas qu'il ne le pût absolument, il nous donnerait une personne qui ne nous inquiéterait pas plus que lui.</s>
+<s xml:id="m.j1.a1662.m02.s030" corresp="#o.j1.a1662.m02.s030">Elle le remercia, et lui témoigna qu'elle souhaitait bien fort qu'il prît lui-même cette peine sans s'en décharger sur un autre, connaissant qu'il avait de la bonté pour nous.</s>
+<s xml:id="m.j1.a1662.m02.s031" corresp="#o.j1.a1662.m02.s031">Ensuite M. Bail lui dit fort bonnement : « J'ai été un peu fâché contre vous de ce que vous n'avez pas signé tout à fait bien comme je voulais ; néanmoins je ne vous en dirai plus rien.</s>
+<pb n="67v"/><s xml:id="m.j1.a1662.m02.s032" corresp="#o.j1.a1662.m02.s032">Je laisserai cela, pourvu qu'on ne vous en fasse point de mal, et qu'on ne vous inquiète pas de nouveau. »</s>
+<s xml:id="m.j1.a1662.m02.s033" corresp="#o.j1.a1662.m02.s033">Cette visite se passa bien doucement.</s>
+<s xml:id="m.j1.a1662.m02.s034" corresp="#o.j1.a1662.m02.s034">M. Bail témoigna de la bonté, donnant lieu de croire qu'il n'est contre nous que parce qu'on le pousse, et qu'on lui en donne de mauvaises impressions, lesquelles il ne prendrait pas par lui-même.</s></p>
+<p><s xml:id="m.j1.a1662.m02.s035" corresp="#o.j1.a1662.m02.s035">Le 26 février, Mme la princesse de Guéméné, qui témoigne dans ce temps d'affliction que son affection pour la maison n'est pas moins généreuse qu'elle est sincère, et qui ne craint pas de rabaisser en quelque sorte la grandeur de sa condition pour relever celle de sa charité et de sa tendresse pour ses amis, alla voir M. Le Tellier pour lui parler de nos affaires ; mais elle le trouva très peu disposé à rien faire en notre faveur, et il lui dit qu'il fallait avouer que les religieuses de Port-Royal avaient un étrange arrêt d'esprit de ne vouloir pas se soumettre à signer ce que le roi leur ordonnait.</s>
+<s xml:id="m.j1.a1662.m02.s036" corresp="#o.j1.a1662.m02.s036">Mme de Guéméné lui répondit que ce n'était point par opiniâtreté, mais par tendresse de conscience, qui nous faisait craindre d'offenser Dieu en le faisant.</s>
+<s xml:id="m.j1.a1662.m02.s037" corresp="#o.j1.a1662.m02.s037">Il lui répondit : « Eh bien, si elles craignent d'offenser Dieu, qu'elles mettent par écrit et en secret leur sentiment pour décharger leur conscience, comme a fait M. le doyen, et puis qu'elles obéissent au roi. »</s>
+<s xml:id="m.j1.a1662.m02.s038" corresp="#o.j1.a1662.m02.s038">Mme de Guéméné lui faisant voir combien cette proposition était contraire à la droiture et à la sincérité, et que nous ne la pouvions pas suivre, il lui dit : « Madame, on n'en demeurera pas là ; on leur apprendra à obéir, et on en ôtera un bon nombre. »</s></p>
+<p><s xml:id="m.j1.a1662.m02.s039" corresp="#o.j1.a1662.m02.s039">Le 28 du même mois, Mme la princesse de Guéméné prit encore la peine d'aller voir M. Le Tellier, et en parlant de nos affaires elle lui dit : « Enfin, Monsieur, le roi fait tout ce qu'il veut.</s>
+<s xml:id="m.j1.a1662.m02.s040" corresp="#o.j1.a1662.m02.s040">Il fait des princes du sang, il fait des archevêques et des évêques, et il fera aussi des martyrs. »</s>
+<s xml:id="m.j1.a1662.m02.s041" corresp="#o.j1.a1662.m02.s041">À quoi M. Le Tellier répondit : « L'on ne doute pas qu'elles ne tirassent de cela un grand avantage, et qu'elles n'en prissent un grand sujet de gloire » ; mais il n'acheva point ce qu'il voulait dire, faisant comprendre néanmoins par son geste qu'on ne nous mettrait pas dans la dernière extrémité, pour ne nous pas donner la gloire de pouvoir dire que nous souffrons, que nous mourons pour la vérité ; qui est l'invention dont les empereurs ennemis de l'Église usaient autrefois pour ébranler la constance des saints qui défendaient l'Église.</s>
+<pb n="68r"/><s xml:id="m.j1.a1662.m02.s042" corresp="#o.j1.a1662.m02.s042">Mais par la grâce de Dieu nous nous mettons peu en peine des jugements que les hommes font de nous ; il nous suffit, et nous serons trop heureuses, si Dieu, qui est le témoin fidèle des cœurs de ses élus, voit dans le nôtre un amour sincère, et qui domine sur tous les autres, de sa vérité et de sa justice.</s>
+<s xml:id="m.j1.a1662.m02.s043" corresp="#o.j1.a1662.m02.s043">Nous sommes trop peu de chose pour aspirer à une gloire aussi éminente que celle de mourir pour lui ; mais au moins nous souhaitons que sa bonté nous accorde cette faveur, comme à ses petites servantes et à ses humbles filles, que nous l'aimions toujours au-dessus de toutes choses, et que notre faiblesse demeure toujours à l'ombre de sa miséricorde et de sa vérité.</s></p>
+<p><s xml:id="m.j1.a1662.m02.s044" corresp="#o.j1.a1662.m02.s044">Le même jour, Mme de Guéméné alla encore au Louvre, où elle trouva M. l'évêque d'Amiens ; et comme quelques personnes se réjouissaient de ce que le roi avait nommé M. de Marca, archevêque de Toulouse, à l'archevêché de Paris, ensuite de la démission qu'en a faite entre ses mains M. le cardinal de Retz, disant que ce prélat était des plus capables et des plus savants du royaume, la reine mère, d'un air qui disait plus que ses paroles, dit : « Nous aurons aussi d'autres grands vicaires », témoignant que la cour ne faisait pas tout ce qu'elle voulait de ceux qui le sont maintenant, qui sont M. de Contes, doyen de l'Église de Paris, et M. Hodencq, archiprêtre et curé de Saint-Séverin.</s>
+<s xml:id="m.j1.a1662.m02.s045" corresp="#o.j1.a1662.m02.s045">Dans la suite du discours, une dame disant à la reine quelques calomnies qu'on avait faites autrefois de sainte Thérèse, que Sa Majesté avait peine à croire, M. l'évêque d'Amiens lui dit que cela était bien croyable, puisqu'on avait voulu faire passer cette sainte pour sorcière et pour hérétique ; qu'il n'y avait point de saints qui n'eussent souffert durant leur vie des persécutions, des outrages et des calomnies.</s>
+<s xml:id="m.j1.a1662.m02.s046" corresp="#o.j1.a1662.m02.s046">Mme de Guéméné, qui voyait que cette thèse lui était favorable, et qui voulait tourner la carte en passant du passé au présent, lui dit : « Quoi, Monsieur, tous les saints ont souffert ? »</s>
+<s xml:id="m.j1.a1662.m02.s047" corresp="#o.j1.a1662.m02.s047">« Oui, Madame, dit M. d'Amiens, tous ; nul n'en a été exempt et ne le peut être.</s>
+<s xml:id="m.j1.a1662.m02.s048" corresp="#o.j1.a1662.m02.s048">Ceux qui sont les plus saints sont ceux qui souffrent davantage, et à qui le monde fait une plus cruelle persécution.</s>
+<s xml:id="m.j1.a1662.m02.s049" corresp="#o.j1.a1662.m02.s049">Ne le voyez-vous pas dans la sainte dont nous parlons, dans saint Athanase, saint Chrysostome et les autres grands saints ? »</s>
+<s xml:id="m.j1.a1662.m02.s050" corresp="#o.j1.a1662.m02.s050">Mme de Guéméné lui dit alors, d'un air qui se faisait assez entendre : « Enfin donc la persécution et la calomnie sont le caractère de la sainteté, et plus les personnes sont saintes, plus on les fait souffrir. »</s>
+<pb n="68v"/><s xml:id="m.j1.a1662.m02.s051" corresp="#o.j1.a1662.m02.s051">La reine mère, comprenant aussitôt ce qu'elle voulait dire, baissa les yeux et ne répondit pas un seul mot ; mais on changea aussitôt de discours.</s></p>
+<p><s xml:id="m.j1.a1662.m02.s052" corresp="#o.j1.a1662.m02.s052">Quelques jours après, M. l'archevêque de Sens (Gondrin) alla voir M. de Toulouse, qui est son ami particulier, pour lui faire compliment sur sa nomination à l'archevêché de Paris, et lui parla d'une manière très forte sur les injustices qui se font en ce temps contre les personnes innocentes.</s>
+<s xml:id="m.j1.a1662.m02.s053" corresp="#o.j1.a1662.m02.s053">Il lui dit qu'il y allait tout à fait de son honneur de ne pas souffrir qu'on sacrifiât ainsi tous les gens de bien dans son diocèse ; qu'il ne pouvait faire une action plus digne de lui ni plus glorieuse que de protéger les innocents et de pacifier toutes choses ; et que surtout il devait se rendre le protecteur des filles de Port-Royal, et ne pas souffrir qu'on leur fît rien de nouveau jusqu'à ce qu'il eût ses bulles.</s>
+<s xml:id="m.j1.a1662.m02.s054" corresp="#o.j1.a1662.m02.s054">Il paraît que ce discours avait fait quelque impression sur son esprit, car peu de jours après, le Conseil étant assemblé, comme on parlait de nos affaires, le roi, ayant regardé M. de Toulouse, dit : « Voilà un homme qui y mettra ordre. »</s>
+<s xml:id="m.j1.a1662.m02.s055" corresp="#o.j1.a1662.m02.s055">Il répondit à Sa Majesté avec assez de modération : « Sire, j'espère que, quand je les aurai toutes vues, elles feront ce que je leur dirai. »</s>
+<s xml:id="m.j1.a1662.m02.s056" corresp="#o.j1.a1662.m02.s056">Et le lundi suivant, 5 mars, notre Mère lui ayant envoyé faire compliment par une personne amie de la maison, il fit paraître un visage tout gai lorsqu'il entendit parler de Port-Royal, quoiqu'il fût alors occupé à des affaires qui le rendaient assez chagrin ; et il dit à ce gentilhomme avec douceur : « Dites-leur que je suis leur serviteur, et qu'elles prient bien Dieu pour moi. »</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

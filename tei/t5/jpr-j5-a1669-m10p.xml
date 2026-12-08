@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1669.m10p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : octobre 1669, lettre insérée (fol. 54r–59v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1669.m10p">
+<pb n="54r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f109.item"/>
+<fw type="folio" place="top-right">54</fw>
+<head><s xml:id="o.j5.a1669.m10p.s001"><lb n="1"/>Gloire a Jesus au tres Saint Sacrement.</s></head>
+<p><s xml:id="o.j5.a1669.m10p.s002"><lb n="2"/>Monseigneur</s></p>
+<p><s xml:id="o.j5.a1669.m10p.s003"><lb n="3"/>Nous ne meriterions pas les graces que nous recevons de Dieu, &amp; de la
+<lb n="4"/>bonté que vostre Grandeur daigne avoir pour nous, si nous n'avions pas soin
+<lb n="5"/>dans toutes les rencontres, de faire monter nostre reconnoissance jusqu'a la source
+<lb n="6"/>d'ou se repandent sur nous les biens &amp; les consolations dont cette Communauté
+<lb n="7"/>se trouve comblée, depuis qu'il vous a pleu la regarder favorablement.</s>
+<s xml:id="o.j5.a1669.m10p.s004">C'est
+<lb n="8"/>la raison qui nous oblige, Monseigneur, de ne pas passer cette occasion, sans
+<lb n="9"/>tesmoigner a vostre Grandeur combien nous luy sommes redevables, de ce
+<lb n="10"/>qu'elle nous a mises en estat qu'en augmentant le nombre de cette famille,
+<lb n="11"/>nous augmentons le nombre des personnes qui seront appliquées toute leur vie
+<lb n="12"/>a luy rendre avec nous, soit auprès de Dieu par leurs prieres, ou envers elle par
+<pb n="54v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f110.item"/><lb n="1"/>la soumission de leur conduite, tous les devoirs de respect &amp; d'obeissance
+<lb n="2"/>qu'elle peut attendre des plus humbles de ses filles, &amp; des plus reconnoissantes
+<lb n="3"/>de toutes les faveurs qu'elles recevront jamais de sa main.</s>
+<s xml:id="o.j5.a1669.m10p.s005">On nous en fait
+<lb n="4"/>esperer une, Monseigneur, qui manque encore a nostre entiere satisfaction,
+<lb n="5"/>&amp; si vostre Grandeur qui a tesmoigné aux personnes de qui nous le sçavons,
+<lb n="6"/>qu'elle vouloit honorer nostre solitude d'une visitte, nous fait cette grace,
+<lb n="7"/>comme nous l'en supplions <add place="above">tres humblement</add>, j'espere qu'elle se persuadera par experience, d'une
+<lb n="8"/>verité dont je me rends caution pour toutes nos Soeurs, en vous assurant,
+<lb n="9"/>Monseigneur, qu'elles meritent toutes par leur soumission &amp; leur respect la
+<lb n="10"/>qualité que j'ose prendre en me disant</s></p>
+<p><s xml:id="o.j5.a1669.m10p.s006"><lb n="11"/>Monseigneur</s></p>
+<p><s xml:id="o.j5.a1669.m10p.s007"><lb n="12"/>De Port Royal des Champs
+<lb n="13"/>Ce 3. Octobre 1669.</s></p>
+<p><s xml:id="o.j5.a1669.m10p.s008"><lb n="14"/>Vostre tres humble &amp; tres obeissante fille &amp; servante
+<lb n="15"/>Soeur Catherine Agnes de Saint Paul <choice><abbr>R.se</abbr><expan>Religieuse</expan></choice> <choice><abbr>In.</abbr><expan>Indigne</expan></choice></s>
+<pb n="59r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f119.item"/><fw type="folio" place="top-right">59</fw></p>
+<head><s xml:id="o.j5.a1669.m10p.s009"><lb n="1"/>* Ce <unclear>27</unclear>. Octobre 1669</s></head>
+<p><s xml:id="o.j5.a1669.m10p.s010"><lb n="2"/>Sans doute que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Taumas vous aura dit ce qu'il
+<lb n="3"/>nous mande de la mauvaise humeur de M. de <choice><abbr>P.</abbr><expan>Paris</expan></choice>
+<lb n="4"/>sur nos novices.</s>
+<s xml:id="o.j5.a1669.m10p.s011">Mais <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist qui luy a
+<lb n="5"/>parlé en dit davantage Car il adjouste que M. de <choice><abbr>P.</abbr><expan>Paris</expan></choice>
+<lb n="6"/>luy a dit que le Roy sçavoit que l'on se rassembloit icy
+<lb n="7"/>comme auparavant.</s>
+<s xml:id="o.j5.a1669.m10p.s012">Il luy repondit fort bien pour
+<lb n="8"/>l'asurer du contraire mais il ne laisse pas de nous
+<lb n="9"/>dire qu'il nous donne cet avis afin que nous nous
+<lb n="10"/>en servions &amp; que nous fassions estat que nous
+<lb n="11"/>sommes espiées autant que jamais.</s>
+<s xml:id="o.j5.a1669.m10p.s013">Dans cette
+<lb n="12"/>conjoncture qui est facheuse j'ay bien peur qu'il
+<lb n="13"/>faille nous priver de la consolation que nous atten<lb n="14" break="no"/>dions avec impatience de voir tous les saints a leur
+<lb n="15"/>feste Commune.</s>
+<s xml:id="o.j5.a1669.m10p.s014">Car il semble qu'il y auroit
+<lb n="16"/>de l'imprudence a se commettre sur le point que
+<lb n="17"/>les choses commencent de se brouiller &amp; ayant
+<lb n="18"/>peut estre a attendre quelque ordre ou de la Cour
+<lb n="19"/>ou de M. l'<choice><abbr>Arch.</abbr><expan>Archevesque</expan></choice> il ne faudroit pas que ceux
+<lb n="20"/>qui pourroient venir le signifier trouvassent icy
+<lb n="21"/>des personnes dont on peut parler.</s>
+<s xml:id="o.j5.a1669.m10p.s015">Il faudra que
+<lb n="22"/>vous ayez la bonté d'aviser s'il y aura quelque chose
+<lb n="23"/>a faire quand <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire vous aura esté trouver pour
+<lb n="24"/>vous informer de tout ce que nous en sçavons &amp; ce que nous
+<pb n="59v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f120.item"/><lb n="1"/>en apprendrons entre cy &amp; Lundy qu'il sera a Paris.</s>
+<s xml:id="o.j5.a1669.m10p.s016"><lb n="2"/>Nos malades vont de mieux en mieux</s>
+<s xml:id="o.j5.a1669.m10p.s017">Je ne puis
+<lb n="3"/>vous en dire davantage Car nous faisons le Service
+<lb n="4"/>de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilerin &amp; il faut aller a la Messe.</s></p>
+<p><s xml:id="o.j5.a1669.m10p.s018"><lb n="5"/>Nous tenons encore cette nouvelle tout a fait secrette
+<lb n="6"/>pour ne point alarmer le monde qu'on ne voye si
+<lb n="7"/>cela aura quelque suitte</s>
+<s xml:id="o.j5.a1669.m10p.s019">Nous croyons qu'il est a propos
+<lb n="8"/>aussy de ne le point répandre au dehors.</s>
+<s xml:id="o.j5.a1669.m10p.s020">Ces bruits
+<lb n="9"/>faisant tousjours du tort &amp; avisant quelque fois
+<lb n="10"/>les ennemis de faire le mal a quoy ils voyent
+<lb n="11"/>qu'on s'attend</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1669.m10p">
+<pb n="54r"/>
+<head><s xml:id="m.j5.a1669.m10p.s001" corresp="#o.j5.a1669.m10p.s001">Gloire à Jésus au très saint sacrement.</s></head>
+<p><s xml:id="m.j5.a1669.m10p.s002" corresp="#o.j5.a1669.m10p.s002">Monseigneur,</s></p>
+<p><s xml:id="m.j5.a1669.m10p.s003" corresp="#o.j5.a1669.m10p.s003">Nous ne mériterions pas les grâces que nous recevons de Dieu, ni la bonté que Votre Grandeur daigne avoir pour nous, si nous n'avions soin en toute rencontre de faire remonter notre reconnaissance jusqu'à la source d'où se répandent sur nous les biens et les consolations dont cette communauté se trouve comblée depuis qu'il vous a plu de la regarder favorablement.</s>
+<pb n="54v"/><s xml:id="m.j5.a1669.m10p.s004" corresp="#o.j5.a1669.m10p.s004">C'est la raison qui nous oblige, Monseigneur, à ne pas laisser passer cette occasion sans témoigner à Votre Grandeur combien nous lui sommes redevables de ce qu'elle nous a mises en état, en augmentant le nombre de cette famille, d'augmenter le nombre des personnes qui seront appliquées toute leur vie à lui rendre avec nous, soit auprès de Dieu par leurs prières, soit envers elle par la soumission de leur conduite, tous les devoirs de respect et d'obéissance qu'elle peut attendre des plus humbles de ses filles et des plus reconnaissantes de toutes les faveurs qu'elles recevront jamais de sa main.</s>
+<s xml:id="m.j5.a1669.m10p.s005" corresp="#o.j5.a1669.m10p.s005">On nous en fait espérer une, Monseigneur, qui manque encore à notre entière satisfaction ; et si Votre Grandeur, qui a témoigné aux personnes de qui nous le savons qu'elle voulait honorer notre solitude d'une visite, nous fait cette grâce, comme nous l'en supplions très humblement, j'espère qu'elle se persuadera par expérience d'une vérité dont je me porte garante pour toutes nos sœurs, en vous assurant, Monseigneur, qu'elles méritent toutes, par leur soumission et leur respect, la qualité que j'ose prendre en me disant,</s></p>
+<p><s xml:id="m.j5.a1669.m10p.s006" corresp="#o.j5.a1669.m10p.s006">Monseigneur,</s></p>
+<p><s xml:id="m.j5.a1669.m10p.s007" corresp="#o.j5.a1669.m10p.s007">De Port-Royal des Champs, ce 3 octobre 1669.</s></p>
+<p><s xml:id="m.j5.a1669.m10p.s008" corresp="#o.j5.a1669.m10p.s008">votre très humble et très obéissante fille et servante, sœur Catherine-Agnès de Saint-Paul, religieuse indigne.</s>
+<pb n="59r"/></p>
+<head><s xml:id="m.j5.a1669.m10p.s009" corresp="#o.j5.a1669.m10p.s009">Ce 27 [lecture incertaine] octobre 1669.</s></head>
+<p><s xml:id="m.j5.a1669.m10p.s010" corresp="#o.j5.a1669.m10p.s010">Sans doute Monsieur Taumas vous aura-t-il dit ce qu'il nous écrit de la mauvaise humeur de Monsieur de Paris au sujet de nos novices.</s>
+<s xml:id="m.j5.a1669.m10p.s011" corresp="#o.j5.a1669.m10p.s011">Mais Monsieur de Saint-Benoît, qui lui a parlé, en dit davantage, car il ajoute que Monsieur de Paris lui a dit que le roi savait que l'on se rassemblait ici comme auparavant.</s>
+<s xml:id="m.j5.a1669.m10p.s012" corresp="#o.j5.a1669.m10p.s012">Il lui répondit fort bien pour l'assurer du contraire, mais il ne laisse pas de nous dire qu'il nous donne cet avis afin que nous en fassions usage et que nous tenions pour certain que nous sommes épiées autant que jamais.</s>
+<s xml:id="m.j5.a1669.m10p.s013" corresp="#o.j5.a1669.m10p.s013">Dans cette conjoncture, qui est fâcheuse, j'ai bien peur qu'il faille nous priver de la consolation que nous attendions avec impatience de voir tous les saints à leur fête commune.</s>
+<s xml:id="m.j5.a1669.m10p.s014" corresp="#o.j5.a1669.m10p.s014">Car il semble qu'il y aurait de l'imprudence à se commettre au moment où les choses commencent à se brouiller ; et comme nous avons peut-être à attendre quelque ordre, soit de la cour, soit de Monsieur l'archevêque, il ne faudrait pas que ceux qui pourraient venir le signifier trouvassent ici des personnes dont on peut parler.</s>
+<pb n="59v"/><s xml:id="m.j5.a1669.m10p.s015" corresp="#o.j5.a1669.m10p.s015">Il faudra que vous ayez la bonté d'aviser s'il y aura quelque chose à faire, quand Monsieur Hilaire sera allé vous trouver pour vous informer de tout ce que nous en savons et de ce que nous en apprendrons d'ici à lundi, où il sera à Paris.</s>
+<s xml:id="m.j5.a1669.m10p.s016" corresp="#o.j5.a1669.m10p.s016">Nos malades vont de mieux en mieux.</s>
+<s xml:id="m.j5.a1669.m10p.s017" corresp="#o.j5.a1669.m10p.s017">Je ne puis vous en dire davantage, car nous faisons le service de Monsieur Hillerin et il faut aller à la messe.</s></p>
+<p><s xml:id="m.j5.a1669.m10p.s018" corresp="#o.j5.a1669.m10p.s018">Nous tenons encore cette nouvelle tout à fait secrète, pour ne point alarmer le monde, jusqu'à ce qu'on voie si cela aura quelque suite.</s>
+<s xml:id="m.j5.a1669.m10p.s019" corresp="#o.j5.a1669.m10p.s019">Nous croyons qu'il est à propos aussi de ne point la répandre au dehors.</s>
+<s xml:id="m.j5.a1669.m10p.s020" corresp="#o.j5.a1669.m10p.s020">Ces bruits font toujours du tort et donnent quelquefois aux ennemis l'idée de faire le mal auquel ils voient qu'on s'attend.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

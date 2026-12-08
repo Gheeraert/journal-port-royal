@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1675.m01">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : janvier 1675 (fol. 182r–183r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1675.m01">
+<pb n="182r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f365.item"/>
+<fw type="head" place="top-right">Janvier . 3. 17. 18.</fw>
+<fw type="folio" place="top-right">182</fw>
+<head><s xml:id="o.j5.a1675.m01.s001"><lb n="1"/>Année 1675.</s></head>
+<head><s xml:id="o.j5.a1675.m01.s002"><lb n="2"/>Janvier</s></head>
+<p><s xml:id="o.j5.a1675.m01.s003"><lb n="3"/>Le Mecredy 2.d Jour du Mois l'on prit les voix pour Mes Soeurs Madeleine Sophie, Louyse Anastasie &amp; Elizabeth Marcelline</s>
+<s xml:id="o.j5.a1675.m01.s004">On les avoit proposées un des jours de la semaine de devant Noel</s></p>
+<p><s xml:id="o.j5.a1675.m01.s005"><lb n="4"/>Le Jeudy 3.e Jour de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Genevieve Nostre Mere fit assembler extraordinairement la Communauté apres None pour avertir ces trois Novices de leur reception.</s></p>
+<p><s xml:id="o.j5.a1675.m01.s006"><lb n="5"/>Le Jeudy 17.e Nostre Mere proposa aux <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> a l'assemblée la pensée qu'elle avoit que l'on fit trois Jeudis de suitte une Procession apres None en recitant les sept pseaumes pour reparer l'outrage fait au <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement dans l'Eglise Cathedrale de Chartres ou le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Ciboire avoit esté pris avec deux Cent hosties qui y estoient.</s>
+<s xml:id="o.j5.a1675.m01.s007">Ce qui avoit mis cette Eglise en interdit et toute la ville en consternation.</s>
+<s xml:id="o.j5.a1675.m01.s008">Cette devotion se commenca le jour mesme, Mais au lieu de dire les 7. pseaumes <del rend="strikethrough">prosterné</del> en procession, on les dit cette premiere fois prosternées devant le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement.</s></p>
+<p><s xml:id="o.j5.a1675.m01.s009"><lb n="6"/>Le Vendredy 18.e Apres la grande Messe <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson donna les Sacremens a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Francoise Marthe Converse</s>
+<s xml:id="o.j5.a1675.m01.s010">Elle n'estoit alitée que du Lundy quoy qu'elle fut mal des le Samedy precedent d'une herisipelle a l'oeil qui diminua, lors que la fievre commenca a paroistre ce jour cy Lundy.</s>
+<s xml:id="o.j5.a1675.m01.s011">Des le lendemain Mardy <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon qui ne l'avoit point encore veue la jugea en peril <del rend="strikethrough">des cet abord</del> son poulx estant mauvais &amp; ayant de l'oppression accompagnée de douleurs de teste tres violentes avec un mal d'espaule qu'elle appelloit rhumatisme.</s>
+<s xml:id="o.j5.a1675.m01.s012">Les seignées dont il luy fit faire deux
+<pb n="182v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f366.item"/><fw type="head" place="top-right">1675 Janu. 19. 20. 21.</fw><lb n="1"/>par jour ne la soulagerent en aucune sorte.</s>
+<s xml:id="o.j5.a1675.m01.s013">Elle commen<supplied reason="reliure">ca</supplied> a rasler des le Mecredy ou Jeudy, Mais par intervale &amp; <supplied reason="reliure">plus</supplied> la nuit que le jour.</s></p>
+<p><s xml:id="o.j5.a1675.m01.s014"><lb n="2"/>Le Samedy 19.e Nostre Mere proposa aux Soeurs du Cha<supplied reason="reliure">pitre</supplied> de donner l'habit a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Maxime postulante Converse</s></p>
+<p><s xml:id="o.j5.a1675.m01.s015"><lb n="3"/>Le Dimanche 20.e Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Francoise Marthe passa tout<supplied reason="reliure">e la</supplied> nuit avec un grand rasle qui augmenta a quatre heure<supplied reason="reliure">s du</supplied> Matin,</s>
+<s xml:id="o.j5.a1675.m01.s016">Et a huit environ elle entra tout a fait a l'agon<supplied reason="reliure">ie</supplied></s>
+<s xml:id="o.j5.a1675.m01.s017">Encore qu'on ne la crut pas si pressée on ne laissa pas d'a<supplied reason="reliure">ssembler</supplied> les Soeurs afin de faire les prieres aupres d'elle auparavan<supplied reason="reliure">t</supplied> d'aller a l'office qui devoit estre long.</s>
+<s xml:id="o.j5.a1675.m01.s018">Et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Ma<supplied reason="reliure">rthe</supplied> s'estant trouvé au dedans a l'heure parce qu'il estoit en<supplied reason="reliure">tré pour</supplied> une autre malade alitée dans une autre Chambre on <supplied reason="reliure">le</supplied> suplia de vouloir assister la mourante et de dire les p<supplied reason="reliure">rieres</supplied> ou toute la <choice><abbr>Com.té</abbr><expan>Communauté</expan></choice> assista jusqu'a Neuf heures qu'elle <supplied reason="reliure">se</supplied> retira pour aller chanter Tierces au Choeur.</s>
+<s xml:id="o.j5.a1675.m01.s019">Au comme<supplied reason="reliure">ncement</supplied> de la Messe Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Francoise tourna entierement a la m<supplied reason="reliure">ort</supplied></s>
+<s xml:id="o.j5.a1675.m01.s020">on fut a l'Eglise donner la tablette pour faire venir celle<supplied reason="reliure">s qui</supplied> ne chantoient point qui a peine furent <del rend="strikethrough">venues</del> <add place="above">arrivées</add> qu'elle exp<supplied reason="reliure">ira</supplied> auparavant que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson que l'on estoit a<supplied reason="reliure">ussy</supplied> allé avertir fut entré</s>
+<s xml:id="o.j5.a1675.m01.s021">Il estoit environ l'Evangile <supplied reason="reliure">de la</supplied> Messe.</s>
+<s xml:id="o.j5.a1675.m01.s022">En arrivant dans la Chambre il donna <supplied reason="reliure">de</supplied> l'eau beniste a la defunte &amp; dit les prieres d'apres l<supplied reason="reliure">a</supplied> mort.</s></p>
+<p><s xml:id="o.j5.a1675.m01.s023"><lb n="4"/>Apres Vespres &amp; l'Adoration qui ne furent point avan<supplied reason="reliure">cées</supplied> l'on dit Vespres et 2. <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts pour elle sans chan<supplied reason="reliure">ter</supplied>.</s>
+<s xml:id="o.j5.a1675.m01.s024">A l'heure de la lecture <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe fit le Convoy qui fut suivy du 3.e Nocturne aussy sans chanter.</s></p>
+<p><s xml:id="o.j5.a1675.m01.s025"><lb n="5"/>Le Lundy 21. Jour de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Agnes Apres Prime &amp; <foreign xml:lang="la" rend="underline">Pret<supplied reason="reliure">iosa</supplied></foreign>
+<pb n="183r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f367.item"/><fw type="head" place="top-right">1675 Janvier 22.</fw><fw type="folio" place="top-right">183</fw><lb n="1"/>l'on chanta Laudes &amp; la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> puis l'enterrement dont l'on sortit a Neuf heures.</s>
+<s xml:id="o.j5.a1675.m01.s026">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe qui officia, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson estant Diacre <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Tillemont Sousdiacre &amp; <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Bureau &amp; Constant assistans</s></p>
+<p><s xml:id="o.j5.a1675.m01.s027"><lb n="2"/>Apres une demie heure d'espace on ne laissa pas de chanter Tierces &amp; la Messe de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Agnes,</s>
+<s xml:id="o.j5.a1675.m01.s028">Mais ce fut les voiles blancs comme le dessein en avoit esté pris auparavant.</s></p>
+<p><s xml:id="o.j5.a1675.m01.s029"><lb n="3"/>Le Mardy 22.e Nostre Mere fit venir Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Maxime au Chapitre pour luy dire sa reception a l'habit</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1675.m01">
+<pb n="182r"/>
+<head><s xml:id="m.j5.a1675.m01.s001" corresp="#o.j5.a1675.m01.s001">Année 1675.</s></head>
+<head><s xml:id="m.j5.a1675.m01.s002" corresp="#o.j5.a1675.m01.s002">Janvier.</s></head>
+<p><s xml:id="m.j5.a1675.m01.s003" corresp="#o.j5.a1675.m01.s003">Le mercredi 2 du mois, on prit les voix pour mes sœurs Madeleine-Sophie, Louise-Anastasie et Élisabeth-Marcelline.</s>
+<s xml:id="m.j5.a1675.m01.s004" corresp="#o.j5.a1675.m01.s004">On les avait proposées un des jours de la semaine d'avant Noël.</s></p>
+<p><s xml:id="m.j5.a1675.m01.s005" corresp="#o.j5.a1675.m01.s005">Le jeudi 3, jour de sainte Geneviève, notre Mère fit assembler extraordinairement la communauté après None pour avertir ces trois novices de leur réception.</s></p>
+<p><s xml:id="m.j5.a1675.m01.s006" corresp="#o.j5.a1675.m01.s006">Le jeudi 17, notre Mère proposa aux sœurs, à l'assemblée, la pensée qu'elle avait de faire trois jeudis de suite une procession après None en récitant les sept psaumes, pour réparer l'outrage fait au saint sacrement dans l'église cathédrale de Chartres, où le saint ciboire avait été volé avec deux cents hosties qu'il contenait.</s>
+<s xml:id="m.j5.a1675.m01.s007" corresp="#o.j5.a1675.m01.s007">Ce qui avait mis cette église en interdit et toute la ville dans la consternation.</s>
+<s xml:id="m.j5.a1675.m01.s008" corresp="#o.j5.a1675.m01.s008">Cette dévotion commença le jour même ; mais au lieu de dire les sept psaumes en procession, on les dit cette première fois prosternées devant le saint sacrement.</s></p>
+<p><s xml:id="m.j5.a1675.m01.s009" corresp="#o.j5.a1675.m01.s009">Le vendredi 18, après la grand-messe, M. de Boisbuisson donna les sacrements à ma sœur Françoise-Marthe, converse.</s>
+<s xml:id="m.j5.a1675.m01.s010" corresp="#o.j5.a1675.m01.s010">Elle n'était alitée que depuis le lundi, bien qu'elle fût mal dès le samedi précédent d'un érysipèle à l'œil, qui diminua quand la fièvre commença à paraître, ce lundi.</s>
+<s xml:id="m.j5.a1675.m01.s011" corresp="#o.j5.a1675.m01.s011">Dès le lendemain mardi, M. Hamon, qui ne l'avait pas encore vue, la jugea en péril, son pouls étant mauvais et elle ayant de l'oppression, accompagnée de très violents maux de tête et d'un mal d'épaule qu'elle appelait rhumatisme.</s>
+<pb n="182v"/><s xml:id="m.j5.a1675.m01.s012" corresp="#o.j5.a1675.m01.s012">Les saignées, dont il lui fit faire deux par jour, ne la soulagèrent en aucune façon.</s>
+<s xml:id="m.j5.a1675.m01.s013" corresp="#o.j5.a1675.m01.s013">Elle commença à râler dès le mercredi ou le jeudi, mais par intervalles, et plus la nuit que le jour.</s></p>
+<p><s xml:id="m.j5.a1675.m01.s014" corresp="#o.j5.a1675.m01.s014">Le samedi 19, notre Mère proposa aux sœurs du chapitre de donner l'habit à ma sœur Maxime, postulante converse.</s></p>
+<p><s xml:id="m.j5.a1675.m01.s015" corresp="#o.j5.a1675.m01.s015">Le dimanche 20, ma sœur Françoise-Marthe passa toute la nuit avec un grand râle, qui augmenta à quatre heures du matin.</s>
+<s xml:id="m.j5.a1675.m01.s016" corresp="#o.j5.a1675.m01.s016">Et vers huit heures, elle entra tout à fait en agonie.</s>
+<s xml:id="m.j5.a1675.m01.s017" corresp="#o.j5.a1675.m01.s017">Bien qu'on ne la crût pas si pressée, on ne laissa pas d'assembler les sœurs pour faire les prières auprès d'elle avant d'aller à l'office, qui devait être long.</s>
+<s xml:id="m.j5.a1675.m01.s018" corresp="#o.j5.a1675.m01.s018">Et M. de Sainte-Marthe se trouvant au-dedans à cette heure, parce qu'il était entré pour une autre malade alitée dans une autre chambre, on le supplia de bien vouloir assister la mourante et de dire les prières, auxquelles toute la communauté assista jusqu'à neuf heures, où elle se retira pour aller chanter Tierce au chœur.</s>
+<s xml:id="m.j5.a1675.m01.s019" corresp="#o.j5.a1675.m01.s019">Au commencement de la messe, ma sœur Françoise tourna entièrement à la mort.</s>
+<s xml:id="m.j5.a1675.m01.s020" corresp="#o.j5.a1675.m01.s020">On alla à l'église donner la tablette pour faire venir celles qui ne chantaient pas, et à peine furent-elles arrivées qu'elle expira, avant que M. de Boisbuisson, qu'on était aussi allé avertir, fût entré.</s>
+<s xml:id="m.j5.a1675.m01.s021" corresp="#o.j5.a1675.m01.s021">C'était vers l'Évangile de la messe.</s>
+<s xml:id="m.j5.a1675.m01.s022" corresp="#o.j5.a1675.m01.s022">En arrivant dans la chambre, il donna de l'eau bénite à la défunte et dit les prières d'après la mort.</s></p>
+<p><s xml:id="m.j5.a1675.m01.s023" corresp="#o.j5.a1675.m01.s023">Après Vêpres et l'adoration, qui ne furent point avancées, on dit sans chanter les Vêpres et deux nocturnes des morts pour elle.</s>
+<s xml:id="m.j5.a1675.m01.s024" corresp="#o.j5.a1675.m01.s024">À l'heure de la lecture, M. de Sainte-Marthe fit le convoi, qui fut suivi du troisième nocturne, aussi sans chanter.</s></p>
+<p><pb n="183r"/><s xml:id="m.j5.a1675.m01.s025" corresp="#o.j5.a1675.m01.s025">Le lundi 21, jour de sainte Agnès, après Prime et le Pretiosa, on chanta Laudes et la messe de Requiem, puis l'enterrement, d'où l'on sortit à neuf heures.</s>
+<s xml:id="m.j5.a1675.m01.s026" corresp="#o.j5.a1675.m01.s026">Ce fut M. de Sainte-Marthe qui officia, M. de Boisbuisson étant diacre, M. de Tillemont sous-diacre, et MM. Bureau et Constant assistants.</s></p>
+<p><s xml:id="m.j5.a1675.m01.s027" corresp="#o.j5.a1675.m01.s027">Après une demi-heure d'intervalle, on ne laissa pas de chanter Tierce et la messe de sainte Agnès.</s>
+<s xml:id="m.j5.a1675.m01.s028" corresp="#o.j5.a1675.m01.s028">Mais ce furent les voiles blancs, comme on en avait pris le dessein auparavant.</s></p>
+<p><s xml:id="m.j5.a1675.m01.s029" corresp="#o.j5.a1675.m01.s029">Le mardi 22, notre Mère fit venir ma sœur Maxime au chapitre pour lui annoncer sa réception à l'habit.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

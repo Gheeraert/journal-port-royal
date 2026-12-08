@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1691.m01p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : janvier 1691 : harangue de M. Ravechet, docteur de Sorbonne, en apportant le corps de Madame Hippolyte (9 janvier 1691) (fol. 308r–309v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1691.m01p">
+<pb n="308r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f663.item"/>
+<fw type="folio" place="top-right">308</fw>
+<head><s xml:id="o.j6.a1691.m01p.s001"><lb n="1"/>Harangue prononcée par <choice><abbr>Mons.r</abbr><expan>Monsieur</expan></choice> Ravechet Docteur de Sorbonne en apportant le Corps de <choice><abbr>Mad.e</abbr><expan>Madame</expan></choice> Hypolite</s></head>
+<p type="piece"><s xml:id="o.j6.a1691.m01p.s002"><lb n="2"/>Voicy Monsieur vn depost precieux que j'ay l'honeur de vous presenter pour estre conserué dans cette maison jusqu'au jour de la manifestation de la gloire de Jesus Christ &amp; de ses Elus.</s>
+<s xml:id="o.j6.a1691.m01p.s003">C'est ce qui nous reste icy bas de l'incomparable Madame Hypolyte, cette Vierge Sage qui estant allée toute sa vie au deuant de l'Epoux a enfin eu le bonheur comme nous l'esperons d'entrer auec luy dans ce lieu ou se celebrent les noces eternelles.</s></p>
+<p type="piece"><s xml:id="o.j6.a1691.m01p.s004"><lb n="3"/>Il y a lontems que Madame Hypolite apartenoit toute entiere a cette Maison.</s>
+<s xml:id="o.j6.a1691.m01p.s005">C'estoit l'ouurage de la charité des personnes qui l'ont cy deuant gouuernée &amp; formée sur la pieté des Religieuses qui la composent, c'estoit vne terre cultiuée par leurs soins, &amp; en qui les benedictions du Ciel que ces Saintes ames y ont attirées par leurs prieres ont merueilleusement fait fructifier pour la vie eternelle les exemples qu'elle y a veuës &amp; les instructions qu'elle y a entenduës</s></p>
+<p type="piece"><s xml:id="o.j6.a1691.m01p.s006"><lb n="4"/>Son extreme reconnoissance pour des faueurs si particulieres l'a tres longtems appliquée a rendre a la Communauté tous les seruices dont elle estoit capable tandis que les ordres de la prouidence le luy ont permis.</s>
+<s xml:id="o.j6.a1691.m01p.s007">Sa grande passion estoit de passer en ce lieu le reste de ses jours, c'estoit la l'objet de ses voeux et le sujet de ses larmes.</s>
+<s xml:id="o.j6.a1691.m01p.s008">Elle
+<pb n="308v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f664.item"/><lb n="1"/>s'est toujours promis de votre Charité qu'au moins apres sa mort son Corps seroit reunis a ceux de tant de Saintes personnes qu'elle y a connû admiré &amp; toujours imité du depuis pour participer ensemble a vos prieres &amp; resusciter auec vous a l'immortalité bien heureuse.</s></p>
+<p type="piece"><s xml:id="o.j6.a1691.m01p.s009"><lb n="2"/>Je m'assure que la confiance auec la quelle je parle de cette vertueuse defunte ne paroistra pas temeraire a qui conque aura eu l'auantage de la connoistre.</s>
+<s xml:id="o.j6.a1691.m01p.s010">Si ceux qui se font violence rauissent le Royaume des Cieux: quelle violence a esté plus estenduë &amp; plus perseuerante que la sienne?</s>
+<s xml:id="o.j6.a1691.m01p.s011">Toujours <add place="above">dans</add> des mortifications non interrompues dans des jeunes frequents, dans vn renoncement general a tout dans vne entiere abnegation de soy mesme, dans toutes les austeritez de la penitence</s>
+<s xml:id="o.j6.a1691.m01p.s012">Si le Royaume des Cieux est preparé a vne charité bien faisante, si Jesus Christ la doit beatifier de sa propre bouche deuant ses Anges &amp; tous les hommes, s'il doit en la consideration de cette vertu inuiter ceux qui l'auront pratiquée a venir prendre possession des biens eternels; quelle charité pouuons nous nous representer plus actiue plus laborieuse, plus genereuse que celle de Madame Hypolite?</s>
+<s xml:id="o.j6.a1691.m01p.s013">Combien de pauures a t elle nourris &amp; entretenus?</s>
+<s xml:id="o.j6.a1691.m01p.s014">Elle estoit l'oeil de ceux qui auoient besoin de conseil; Le soutient des foibles, la consolation des Veuues &amp; des Orphelins.</s>
+<s xml:id="o.j6.a1691.m01p.s015">Sans sortir des bornes dans les quelles doiuent se renfermer les personnes de son Sexe elle ne laissoit point de s'interresser a tout ce qui regardoit l'Eglise, estant sensiblement touchée des biens ou des maux <choice><abbr>q.lle</abbr><expan>qu'elle</expan></choice> <del rend="strikethrough">luy</del> voioit arriuer.</s></p>
+<p type="piece"><s xml:id="o.j6.a1691.m01p.s016"><lb n="3"/>Son assiduité a la priere, son amour pour la solitude, son exactitude aux exercices de pieté, c'est a dire a suiure autant que ces occu
+<pb n="309r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f665.item"/><fw type="folio" place="top-right">309</fw><lb n="1"/>pations charitables le luy permettoient, les exercices de cette Communauté, pourroient seruir de modele aux Religieuses les plus regulieres &amp; les plus parfaites.</s>
+<s xml:id="o.j6.a1691.m01p.s017">Pleine de confiance en Dieu a la veuë de ses misericordes sur elle, elle entroit continuellement dans des sentimens <add place="above">d'vne</add> humilité tres profonde &amp; de defiance sur ses forces a la consideration des infirmitez qui nous enuironnent de toutes parts.</s>
+<s xml:id="o.j6.a1691.m01p.s018">Elle ne repetoit au lit de la mort aucunes paroles plus volontiers ny plus souuent que celles par les quelles elle temoignoit a Dieu ce double sentiment de son coeur &amp; son ardent amour pour luy.</s></p>
+<p type="piece"><s xml:id="o.j6.a1691.m01p.s019"><lb n="2"/>Vne vie si sainte, si pure, si pleine de bonnes oeuures n'a pû estre suiuie que d'vne mort tres pretieuse aux yeux de Dieu.</s>
+<s xml:id="o.j6.a1691.m01p.s020">Comme elle auoit toujours esté attentiue a secourir les pauures &amp; les mendians nous croyons que le Seigneur selon la promesse du prophete a pris plaisir a remuer le lit de sa douleur pour le luy rendre plus doux &amp; qu'il l'a puissament assistée contre l'ennemy commun de notre salut.</s></p>
+<p type="piece"><s xml:id="o.j6.a1691.m01p.s021"><lb n="3"/>Nous auons souuent esté temoin &amp; recemment admirateur de l'empressement auec le quel elle desiroit la dissolution de son corps pour estre plustost auec Jesus Christ, de la paix profonde et de la joie auec la la quelle elle a vû approcher la mort comme la fin des miseres humaines &amp; le commencement d'vn bon heur eternel.</s></p>
+<p type="piece"><s xml:id="o.j6.a1691.m01p.s022"><lb n="4"/>Sa maladie qui a esté presque toujours tres violente &amp; son agonie tres longue n'ont pas interrompû d'vn moment ses prieres qu'elle continuoit nuits &amp; jours dans sa santé</s></p>
+<p type="piece"><s xml:id="o.j6.a1691.m01p.s023"><lb n="5"/>Jusqu'au dernier moment &amp; dans la mort meme ce ne furent que joie, reconnoissances, actions de graces anneantissement, <choice><abbr>am.r</abbr><expan>amour</expan></choice>
+<pb n="309v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f666.item"/><lb n="1"/>tendresse, soumissions effusions de coeur vnions a Jesus Christ souffrant agonisant, mourant, &amp; affections a ce meme Sauueur resuscité triomphant &amp; glorieux <del rend="strikethrough">selon la remarque de S. Augustin</del>.</s></p>
+<p type="piece"><s xml:id="o.j6.a1691.m01p.s024"><lb n="2"/>Si donc <add place="above">selon la remarq. de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Augustin</add> on ne peut auoir du mepris ou de l'indifference pour les corps des fideles qui sont morts dans le sein de l'Eglise sans manquer aux deuoirs de la religion, mepris &amp; indifference dont cette Communauté ne peut estre capable: Je ne doute point que celuy que nous vous confions ne vous doiue estre en vne consideration singuliere puis que pour me seruir des paroles de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Augustin, le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Esprit s'en est serui si longtems comme d'instrumens a toute sortes de bonnes oeuures</s></p>
+<p type="piece"><s xml:id="o.j6.a1691.m01p.s025"><lb n="3"/>Priez donc Monsieur, prions aussi nous autres pour le repos de son ame encore qu'il soit bien plus <del rend="strikethrough">raison</del> vray semblable que c'est maintenant a elle a prier pour nous.</s>
+<s xml:id="o.j6.a1691.m01p.s026">Ne nous contentons <choice><abbr>p.t</abbr><expan>pas</expan></choice> de la regretter ou de l'auoir admirée, tachons encore de l'imiter &amp; de la suiure.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1691.m01p">
+<pb n="308r"/>
+<head><s xml:id="m.j6.a1691.m01p.s001" corresp="#o.j6.a1691.m01p.s001">Harangue prononcée par M. Ravechet, docteur de Sorbonne, en apportant le corps de Madame Hippolyte.</s></head>
+<p type="piece"><s xml:id="m.j6.a1691.m01p.s002" corresp="#o.j6.a1691.m01p.s002">Voici, Monsieur, un dépôt précieux que j'ai l'honneur de vous présenter pour être conservé dans cette maison jusqu'au jour de la manifestation de la gloire de Jésus-Christ et de ses élus.</s>
+<s xml:id="m.j6.a1691.m01p.s003" corresp="#o.j6.a1691.m01p.s003">C'est ce qui nous reste ici-bas de l'incomparable Madame Hippolyte, cette vierge sage qui, étant allée toute sa vie au-devant de l'Époux, a enfin eu le bonheur, comme nous l'espérons, d'entrer avec lui dans ce lieu où se célèbrent les noces éternelles.</s></p>
+<p type="piece"><s xml:id="m.j6.a1691.m01p.s004" corresp="#o.j6.a1691.m01p.s004">Il y a longtemps que Madame Hippolyte appartenait tout entière à cette maison.</s>
+<s xml:id="m.j6.a1691.m01p.s005" corresp="#o.j6.a1691.m01p.s005">C'était l'ouvrage de la charité des personnes qui l'ont ci-devant gouvernée, et formée sur la piété des religieuses qui la composent ; c'était une terre cultivée par leurs soins, et en qui les bénédictions du ciel, que ces saintes âmes y ont attirées par leurs prières, ont merveilleusement fait fructifier pour la vie éternelle les exemples qu'elle y a vus et les instructions qu'elle y a entendues.</s></p>
+<p type="piece"><s xml:id="m.j6.a1691.m01p.s006" corresp="#o.j6.a1691.m01p.s006">Son extrême reconnaissance pour des faveurs si particulières l'a très longtemps appliquée à rendre à la communauté tous les services dont elle était capable, tandis que les ordres de la Providence le lui ont permis.</s>
+<s xml:id="m.j6.a1691.m01p.s007" corresp="#o.j6.a1691.m01p.s007">Sa grande passion était de passer en ce lieu le reste de ses jours : c'était là l'objet de ses vœux et le sujet de ses larmes.</s>
+<pb n="308v"/><s xml:id="m.j6.a1691.m01p.s008" corresp="#o.j6.a1691.m01p.s008">Elle s'est toujours promis de votre charité qu'au moins après sa mort son corps serait réuni à ceux de tant de saintes personnes qu'elle y a connues, admirées et toujours imitées depuis, pour participer ensemble à vos prières et ressusciter avec vous à l'immortalité bienheureuse.</s></p>
+<p type="piece"><s xml:id="m.j6.a1691.m01p.s009" corresp="#o.j6.a1691.m01p.s009">Je m'assure que la confiance avec laquelle je parle de cette vertueuse défunte ne paraîtra pas téméraire à quiconque aura eu l'avantage de la connaître.</s>
+<s xml:id="m.j6.a1691.m01p.s010" corresp="#o.j6.a1691.m01p.s010">Si ceux qui se font violence ravissent le royaume des cieux, quelle violence a été plus étendue et plus persévérante que la sienne ?</s>
+<s xml:id="m.j6.a1691.m01p.s011" corresp="#o.j6.a1691.m01p.s011">Toujours dans des mortifications non interrompues, dans des jeûnes fréquents, dans un renoncement général à tout, dans une entière abnégation de soi-même, dans toutes les austérités de la pénitence.</s>
+<s xml:id="m.j6.a1691.m01p.s012" corresp="#o.j6.a1691.m01p.s012">Si le royaume des cieux est préparé à une charité bienfaisante, si Jésus-Christ la doit béatifier de sa propre bouche devant ses anges et tous les hommes, s'il doit, en considération de cette vertu, inviter ceux qui l'auront pratiquée à venir prendre possession des biens éternels, quelle charité pouvons-nous nous représenter plus active, plus laborieuse, plus généreuse que celle de Madame Hippolyte ?</s>
+<s xml:id="m.j6.a1691.m01p.s013" corresp="#o.j6.a1691.m01p.s013">Combien de pauvres a-t-elle nourris et entretenus ?</s>
+<s xml:id="m.j6.a1691.m01p.s014" corresp="#o.j6.a1691.m01p.s014">Elle était l'œil de ceux qui avaient besoin de conseil, le soutien des faibles, la consolation des veuves et des orphelins.</s>
+<s xml:id="m.j6.a1691.m01p.s015" corresp="#o.j6.a1691.m01p.s015">Sans sortir des bornes dans lesquelles doivent se renfermer les personnes de son sexe, elle ne laissait point de s'intéresser à tout ce qui regardait l'Église, étant sensiblement touchée des biens ou des maux qu'elle voyait arriver.</s></p>
+<p type="piece"><pb n="309r"/><s xml:id="m.j6.a1691.m01p.s016" corresp="#o.j6.a1691.m01p.s016">Son assiduité à la prière, son amour pour la solitude, son exactitude aux exercices de piété, c'est-à-dire à suivre, autant que ces occupations charitables le lui permettaient, les exercices de cette communauté, pourraient servir de modèle aux religieuses les plus régulières et les plus parfaites.</s>
+<s xml:id="m.j6.a1691.m01p.s017" corresp="#o.j6.a1691.m01p.s017">Pleine de confiance en Dieu à la vue de ses miséricordes sur elle, elle entrait continuellement dans des sentiments d'une humilité très profonde et de défiance de ses forces, à la considération des infirmités qui nous environnent de toutes parts.</s>
+<s xml:id="m.j6.a1691.m01p.s018" corresp="#o.j6.a1691.m01p.s018">Elle ne répétait au lit de la mort aucunes paroles plus volontiers ni plus souvent que celles par lesquelles elle témoignait à Dieu ce double sentiment de son cœur et son ardent amour pour lui.</s></p>
+<p type="piece"><s xml:id="m.j6.a1691.m01p.s019" corresp="#o.j6.a1691.m01p.s019">Une vie si sainte, si pure, si pleine de bonnes œuvres n'a pu être suivie que d'une mort très précieuse aux yeux de Dieu.</s>
+<s xml:id="m.j6.a1691.m01p.s020" corresp="#o.j6.a1691.m01p.s020">Comme elle avait toujours été attentive à secourir les pauvres et les mendiants, nous croyons que le Seigneur, selon la promesse du prophète, a pris plaisir à remuer le lit de sa douleur pour le lui rendre plus doux, et qu'il l'a puissamment assistée contre l'ennemi commun de notre salut.</s></p>
+<p type="piece"><s xml:id="m.j6.a1691.m01p.s021" corresp="#o.j6.a1691.m01p.s021">Nous avons souvent été témoin, et récemment admirateur, de l'empressement avec lequel elle désirait la dissolution de son corps pour être plus tôt avec Jésus-Christ, de la paix profonde et de la joie avec laquelle elle a vu approcher la mort comme la fin des misères humaines et le commencement d'un bonheur éternel.</s></p>
+<p type="piece"><s xml:id="m.j6.a1691.m01p.s022" corresp="#o.j6.a1691.m01p.s022">Sa maladie, qui a été presque toujours très violente, et son agonie très longue n'ont pas interrompu d'un moment les prières qu'elle continuait nuit et jour dans sa santé.</s></p>
+<p type="piece"><pb n="309v"/><s xml:id="m.j6.a1691.m01p.s023" corresp="#o.j6.a1691.m01p.s023">Jusqu'au dernier moment et dans la mort même, ce ne furent que joie, reconnaissances, actions de grâces, anéantissement, amour, tendresse, soumissions, effusions de cœur, unions à Jésus-Christ souffrant, agonisant, mourant, et affections à ce même Sauveur ressuscité, triomphant et glorieux.</s></p>
+<p type="piece"><s xml:id="m.j6.a1691.m01p.s024" corresp="#o.j6.a1691.m01p.s024">Si donc, selon la remarque de saint Augustin, on ne peut avoir du mépris ou de l'indifférence pour les corps des fidèles qui sont morts dans le sein de l'Église sans manquer aux devoirs de la religion, mépris et indifférence dont cette communauté ne peut être capable, je ne doute point que celui que nous vous confions ne vous doive être en une considération singulière, puisque, pour me servir des paroles de saint Augustin, le Saint-Esprit s'en est servi si longtemps comme d'instrument à toutes sortes de bonnes œuvres.</s></p>
+<p type="piece"><s xml:id="m.j6.a1691.m01p.s025" corresp="#o.j6.a1691.m01p.s025">Priez donc, Monsieur ; prions aussi, nous autres, pour le repos de son âme, encore qu'il soit bien plus vraisemblable que c'est maintenant à elle à prier pour nous.</s>
+<s xml:id="m.j6.a1691.m01p.s026" corresp="#o.j6.a1691.m01p.s026">Ne nous contentons pas de la regretter ou de l'avoir admirée : tâchons encore de l'imiter et de la suivre.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

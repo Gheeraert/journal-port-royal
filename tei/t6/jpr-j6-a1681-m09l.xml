@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1681.m09l">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : septembre 1681 : lettre de l'abbesse à l'archevêque proposant trois confesseurs (1er septembre) (fol. 137r–138v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1681.m09l">
+<pb n="137r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f313.item"/>
+<fw type="head" place="top-right">La Mere Abbesse de Port Royal a Monseigneur l'Archeuesq. 1 Septembre 1681.</fw>
+<fw type="folio" place="top-right">137</fw>
+<p><s xml:id="o.j6.a1681.m09l.s001"><lb n="1"/><choice><abbr>M.</abbr><expan>Monseigneur</expan></choice></s></p>
+<p><s xml:id="o.j6.a1681.m09l.s002"><lb n="2"/>Nous receuons trop de marques de la bonté qui vous applique a penser a nous, pour n'y prendre pas la confience que vous <supplied reason="reliure">n</supplied>ous faittes l'honneur de vouloir que nous y ayons, sans ap<supplied reason="reliure">p</supplied>rehender que le soin d'vne si petite partie de vostre troupeau <supplied reason="reliure">a</supplied>jouste beaucoup au poids de toutes les grandes affaires que vous <supplied reason="reliure">so</supplied>ustenez seul &amp; qui en accableroient tant d'autres.</s>
+<s xml:id="o.j6.a1681.m09l.s003">Ayant <supplied reason="reliure">es</supplied>té appris, Monseigneur, par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Duc de Roüanes qu'il <supplied reason="reliure">v</supplied>ous a fait l'honneur de vous parler de nous, &amp; que vous ayant <supplied reason="reliure">e</supplied>ntretenu de l'estat ou il auoit trouué presentement cette <supplied reason="reliure">m</supplied>aison a comparaison de celuy ou il l'auoit vûe autre fois <supplied reason="reliure">es</supplied>tant toujours sans Confesseur &amp; pouuant a peine auoir <supplied reason="reliure">l</supplied>es Messes autant qu'il est necessaire pour vne grande Com<supplied reason="reliure">m</supplied>unauté vous luy auiez temoigné auec beaucoup de bon<supplied reason="reliure">t</supplied>é que vous y vouliez pouruoir, &amp; que vous nous permettiez <supplied reason="reliure">d</supplied>e vous proposer quelques personnes qui ne vous pussent <supplied reason="reliure">p</supplied>oint estre desagreables, mais en qui nous pussions aussy <supplied reason="reliure">a</supplied>uoir de la confience.</s>
+<s xml:id="o.j6.a1681.m09l.s004">Nous auons receu, Monseigneur, auec <supplied reason="reliure">b</supplied>eaucoup de reconnoissance vne proposition qui nous est si <supplied reason="reliure">a</supplied>uantageuse, &amp; en attendant que vous trouuiez a propos de nous rendre au moins vne partie de ce que nous auons perdu
+<pb n="137v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f314.item"/><lb n="1"/>nous vsons de la permission que vous nous faittes l'honneur de nous donner, en vous proposant trois personnes dont nous connoissons le merite &amp; la capacité quoy que nous n'ayons pas par nous mesmes d'experience de leur conduitte.</s>
+<s xml:id="o.j6.a1681.m09l.s005">L'vn est <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Burlugay Docteur en Theologie &amp; Theologal de Sens.</s>
+<s xml:id="o.j6.a1681.m09l.s006">Il a sa Soeur Religieuse parmy nous, &amp; comme cela l'engage a auoir de l'affection pour cette Communauté peut estre qu'il prefereroit dans le besoin ou nous sommes la charité qu'il nous pourroit faire a la charge qu'il exerce, quoy qu'il soit aimé &amp; estimé ou il est.</s>
+<s xml:id="o.j6.a1681.m09l.s007">Mais il se peut bien faire aussy que nous presumons trop de luy.</s>
+<s xml:id="o.j6.a1681.m09l.s008">C'est pourquoy j'appuye moins sur celuy la.</s>
+<s xml:id="o.j6.a1681.m09l.s009">Il y en a vn autre nommé <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Beaupuis qui est vn Ecclesiastique de Beauuais qui n'a jamais eu de benefice, mais qui a esté long temps superieur &amp; Confesseur d'vn Conuent d'Vrsulines dans la ville, &amp; les dernieres années, il auoit quelque employ dans le Seminaire ou je croy qu'il confessoit.</s>
+<s xml:id="o.j6.a1681.m09l.s010">Il est presentement retiré dans sa famille ou il vit dans son particulier sans se mesler de rien com<choice><abbr>e</abbr><expan>me</expan></choice> il a fait toute sa vie.</s>
+<s xml:id="o.j6.a1681.m09l.s011">Le troisieme est vn nommé <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace que nous connoissons moins, mais dont nous auons ouy parler comme d'vn homme qui a du merite &amp; beaucoup de pieté.</s>
+<s xml:id="o.j6.a1681.m09l.s012">Il est Curé de Fresne dans le Vexin du grand Vicariat de Pontoise.</s>
+<s xml:id="o.j6.a1681.m09l.s013">L'on nous a dit qu'il quitte sa Cure</s>
+<s xml:id="o.j6.a1681.m09l.s014">C'est ce qui nous a donné lieu de penser a luy, quelqu'vn
+<pb n="138r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f315.item"/><fw type="folio" place="top-right">138</fw><lb n="1"/>nous a dit depuis qu'il a esté au Seminaire de Vallogne</s>
+<s xml:id="o.j6.a1681.m09l.s015">C'est ce que je scay de ces personnes.</s>
+<s xml:id="o.j6.a1681.m09l.s016">Et s'il vous plaist de vous en informer je croy que vous le trouuerez exactement veritable</s>
+<s xml:id="o.j6.a1681.m09l.s017">Les Apostres apres auoir jetté les yeux sur deux personnes qu'ils croyoient dignes de remplir vne place de leur nombre sacré ne s'addresserent plus qu'a Dieu qui connoist seul le coeur des hommes, afin qu'il monstrast celuy qu'il auoit luy mesme choisy.</s>
+<s xml:id="o.j6.a1681.m09l.s018">Il y a deja plusieurs jours que nous faisons continuellement la priere qu'ils firent alors.</s>
+<s xml:id="o.j6.a1681.m09l.s019">Et c'est pour vous, Monseigneur, que nous demandons cette lumiere du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Esprit, puisque ce sera de vostre main que nous receurons la personne qu'il veut nous donner &amp; vne assistance qui nous est si necessaire.</s>
+<s xml:id="o.j6.a1681.m09l.s020">Nous ne cherchons ce secours d'vn bon Directeur que pour trauailler de jour en jour auec plus de soin a nostre sanctification, &amp; nous rendre ainsy plus dignes d'attirer les graces du Ciel sur l'Eglise &amp; sur ses Ministres.</s>
+<s xml:id="o.j6.a1681.m09l.s021">Mais principalement sur vostre personne, Monseigneur, en qui reside pour nous la puissance &amp; l'autorité de Dieu mesme.</s>
+<s xml:id="o.j6.a1681.m09l.s022">Nous ferons toujours nostre gloire d'y estre parfaittement soumises &amp; personne ne peut estre auec vn plus profond respect que je suis.</s></p>
+<p><s xml:id="o.j6.a1681.m09l.s023"><lb n="2"/><choice><abbr>M.</abbr><expan>Monseigneur</expan></choice></s></p>
+<p><s xml:id="o.j6.a1681.m09l.s024"><lb n="3"/><choice><abbr>S.</abbr><expan>Soeur</expan></choice></s>
+<pb n="138v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f316.item"/></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1681.m09l">
+<pb n="137r"/>
+<p><s xml:id="m.j6.a1681.m09l.s001" corresp="#o.j6.a1681.m09l.s001">Monseigneur,</s></p>
+<p><s xml:id="m.j6.a1681.m09l.s002" corresp="#o.j6.a1681.m09l.s002">Nous recevons trop de marques de la bonté qui vous applique à penser à nous pour ne pas prendre la confiance que vous nous faites l'honneur de vouloir que nous ayons, sans craindre que le soin d'une si petite partie de votre troupeau ajoute beaucoup au poids de toutes les grandes affaires que vous soutenez seul, et qui en accableraient tant d'autres.</s>
+<s xml:id="m.j6.a1681.m09l.s003" corresp="#o.j6.a1681.m09l.s003">Ayant appris, Monseigneur, par M. le duc de Roannez, qu'il vous a fait l'honneur de vous parler de nous, et que, vous ayant entretenu de l'état où il avait trouvé à présent cette maison, en comparaison de celui où il l'avait vue autrefois, toujours sans confesseur et pouvant à peine avoir les messes autant qu'il est nécessaire pour une grande communauté, vous lui aviez témoigné avec beaucoup de bonté que vous vouliez y pourvoir, et que vous nous permettiez de vous proposer quelques personnes qui ne pussent vous être désagréables, mais en qui nous pussions aussi avoir confiance.</s>
+<pb n="137v"/><s xml:id="m.j6.a1681.m09l.s004" corresp="#o.j6.a1681.m09l.s004">Nous avons reçu, Monseigneur, avec beaucoup de reconnaissance une proposition qui nous est si avantageuse ; et en attendant que vous trouviez à propos de nous rendre au moins une partie de ce que nous avons perdu, nous usons de la permission que vous nous faites l'honneur de nous donner en vous proposant trois personnes dont nous connaissons le mérite et la capacité, quoique nous n'ayons pas par nous-mêmes l'expérience de leur conduite.</s>
+<s xml:id="m.j6.a1681.m09l.s005" corresp="#o.j6.a1681.m09l.s005">L'un est M. Burlugay, docteur en théologie et théologal de Sens.</s>
+<s xml:id="m.j6.a1681.m09l.s006" corresp="#o.j6.a1681.m09l.s006">Il a sa sœur religieuse parmi nous, et comme cela l'engage à avoir de l'affection pour cette communauté, peut-être préférerait-il, dans le besoin où nous sommes, la charité qu'il pourrait nous faire à la charge qu'il exerce, quoiqu'il soit aimé et estimé là où il est.</s>
+<s xml:id="m.j6.a1681.m09l.s007" corresp="#o.j6.a1681.m09l.s007">Mais il se peut bien aussi que nous présumions trop de lui.</s>
+<s xml:id="m.j6.a1681.m09l.s008" corresp="#o.j6.a1681.m09l.s008">C'est pourquoi j'insiste moins sur celui-là.</s>
+<s xml:id="m.j6.a1681.m09l.s009" corresp="#o.j6.a1681.m09l.s009">Il y en a un autre, nommé M. de Beaupuis, ecclésiastique de Beauvais qui n'a jamais eu de bénéfice, mais qui a été longtemps supérieur et confesseur d'un couvent d'Ursulines de cette ville ; et ces dernières années, il avait quelque emploi au séminaire, où je crois qu'il confessait.</s>
+<s xml:id="m.j6.a1681.m09l.s010" corresp="#o.j6.a1681.m09l.s010">Il est présentement retiré dans sa famille, où il vit en particulier sans se mêler de rien, comme il l'a fait toute sa vie.</s>
+<s xml:id="m.j6.a1681.m09l.s011" corresp="#o.j6.a1681.m09l.s011">Le troisième est un nommé M. Eustace, que nous connaissons moins, mais dont nous avons entendu parler comme d'un homme qui a du mérite et beaucoup de piété.</s>
+<s xml:id="m.j6.a1681.m09l.s012" corresp="#o.j6.a1681.m09l.s012">Il est curé de Fresnes, dans le Vexin, du grand vicariat de Pontoise.</s>
+<s xml:id="m.j6.a1681.m09l.s013" corresp="#o.j6.a1681.m09l.s013">On nous a dit qu'il quitte sa cure.</s>
+<pb n="138r"/><s xml:id="m.j6.a1681.m09l.s014" corresp="#o.j6.a1681.m09l.s014">C'est ce qui nous a donné lieu de penser à lui ; quelqu'un nous a dit depuis qu'il a été au séminaire de Valognes.</s>
+<s xml:id="m.j6.a1681.m09l.s015" corresp="#o.j6.a1681.m09l.s015">C'est ce que je sais de ces personnes.</s>
+<s xml:id="m.j6.a1681.m09l.s016" corresp="#o.j6.a1681.m09l.s016">Et s'il vous plaît de vous en informer, je crois que vous le trouverez exactement véritable.</s>
+<s xml:id="m.j6.a1681.m09l.s017" corresp="#o.j6.a1681.m09l.s017">Les apôtres, après avoir jeté les yeux sur deux personnes qu'ils croyaient dignes de remplir une place de leur nombre sacré, ne s'adressèrent plus qu'à Dieu, qui seul connaît le cœur des hommes, afin qu'il montrât celui qu'il avait lui-même choisi.</s>
+<s xml:id="m.j6.a1681.m09l.s018" corresp="#o.j6.a1681.m09l.s018">Il y a déjà plusieurs jours que nous faisons continuellement la prière qu'ils firent alors.</s>
+<s xml:id="m.j6.a1681.m09l.s019" corresp="#o.j6.a1681.m09l.s019">Et c'est pour vous, Monseigneur, que nous demandons cette lumière du Saint-Esprit, puisque c'est de votre main que nous recevrons la personne qu'il veut nous donner, et une assistance qui nous est si nécessaire.</s>
+<s xml:id="m.j6.a1681.m09l.s020" corresp="#o.j6.a1681.m09l.s020">Nous ne cherchons ce secours d'un bon directeur que pour travailler de jour en jour avec plus de soin à notre sanctification, et nous rendre ainsi plus dignes d'attirer les grâces du ciel sur l'Église et sur ses ministres,</s>
+<s xml:id="m.j6.a1681.m09l.s021" corresp="#o.j6.a1681.m09l.s021">mais principalement sur votre personne, Monseigneur, en qui réside pour nous la puissance et l'autorité de Dieu même.</s>
+<s xml:id="m.j6.a1681.m09l.s022" corresp="#o.j6.a1681.m09l.s022">Nous ferons toujours notre gloire d'y être parfaitement soumises, et personne ne peut être avec un plus profond respect que je suis,</s></p>
+<p><s xml:id="m.j6.a1681.m09l.s023" corresp="#o.j6.a1681.m09l.s023">Monseigneur,</s></p>
+<p><s xml:id="m.j6.a1681.m09l.s024" corresp="#o.j6.a1681.m09l.s024">Sœur…</s>
+<pb n="138v"/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

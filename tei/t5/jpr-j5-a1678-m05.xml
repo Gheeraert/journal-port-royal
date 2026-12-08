@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1678.m05">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : mai 1678 (fol. 239r–240r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1678.m05">
+<pb n="239r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f479.item"/>
+<fw type="head" place="top-right">1678. May.</fw>
+<fw type="folio" place="top-right">239</fw>
+<head><s xml:id="o.j5.a1678.m05.s001"><lb n="1"/>May.</s></head>
+<p><s xml:id="o.j5.a1678.m05.s002"><lb n="2"/>Le Vendredy 6.e Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Anne Geneuieue fut receue aux voix Et le mesme jour elle vint au Chapitre.</s></p>
+<p><s xml:id="o.j5.a1678.m05.s003"><lb n="3"/>Le Lundy, le Mardy et le Mecredy des Rogations les Processions se firent au Jardin comme a l'ordinaire, Mais plus longues que de coustume, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> François par son trauail et les grandes reparations qu'il a faittes a la Solitude nous ayant donné moyen de les faire en plusieurs endroits inabordables auparauant.</s></p>
+<p><s xml:id="o.j5.a1678.m05.s004"><lb n="4"/>Je mettray icy l'ordre que l'on y obserua qui pourra seruir de regle pour les autres années en changeant neantmoins ce que l'on voudra.</s></p>
+<p><s xml:id="o.j5.a1678.m05.s005"><lb n="5"/>L'heure de la Procession de tous ces trois jours fut Cinq heures &amp; demie.</s></p>
+<p><s xml:id="o.j5.a1678.m05.s006"><lb n="6"/>Le Lundy 16.e On entra dans le Jardin par la Cour et on fut gagner la porte de la Solitude ou estant entrées on alla vis a vis de soy monter a la grande Croix, et de la on tourna a gauche dans l'allée haute proche le mur que l'on poursuiuit tout jusqu'au bout, d'ou l'on decendit embas <del rend="strikethrough">par</del> des degrez pour gagner <add place="above">le</add> <del rend="strikethrough">la</del> Jardin par le pont qui est vis a vis de la porte a barreaux par laquelle on entra pour prendre le chemin ordinaire proche la Fanerie et au dessus du Canal jusqu'a l'allée des groscillers par ou on reuint dans la Cour comme de coutume.</s></p>
+<p><s xml:id="o.j5.a1678.m05.s007"><lb n="7"/>Les Litanies ne suffirent pas il fallut ajouter <hi rend="underline"><foreign xml:lang="la" rend="underline">Exaudi</foreign></hi>, <hi rend="underline"><foreign xml:lang="la" rend="underline">Ad te</foreign></hi>
+<lb n="8"/><hi rend="underline"><foreign xml:lang="la" rend="underline">leuaui</foreign></hi>, <hi rend="underline"><foreign xml:lang="la" rend="underline">Regina coeli</foreign></hi>, &amp; <hi rend="underline"><foreign xml:lang="la" rend="underline">Aue Regina coelorum</foreign></hi>.</s></p>
+<p><s xml:id="o.j5.a1678.m05.s008"><lb n="9"/>Le Mardy 17.e La procession se fit en haut par le chemin de <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertus comme a l'ordinaire, Mais au lieu de prendre selon la coutume l'allée qu'on appelle des crapeaux on entra dans la Solitude par la porte a barreaux et on tourna <del rend="strikethrough">auec</del> tout en entrant dans la grande allée tout proche ou est l'espalier.</s>
+<s xml:id="o.j5.a1678.m05.s009">On poursuiuit cette allée jusqu'a la grille de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Anthoine
+<pb n="239v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f480.item"/><fw type="head" place="top-right">1678. May.</fw><lb n="1"/>et de cette grille <add place="above">on entra</add> dans le Jardin, dans l'allée vis a vis du gr<supplied reason="reliure">and</supplied> degré par lequel on <del rend="strikethrough">entra</del> <add place="above">fut</add> dans la basse Cour et de la au Vest<supplied reason="reliure">ibule</supplied>.</s></p>
+<p><s xml:id="o.j5.a1678.m05.s010"><lb n="2"/>On commenca ce jour a chanter les grandes Litanies auec <supplied reason="reliure">le</supplied> <hi rend="underline"><foreign xml:lang="la" rend="underline">Miserere</foreign></hi> &amp; <hi rend="underline"><foreign xml:lang="la" rend="underline">Exaudi</foreign></hi>, On acheua les <choice><abbr>S.ts</abbr><expan>Saints</expan></choice> en entrant a <choice><abbr>S.</abbr><expan>Saint</expan></choice> A<supplied reason="reliure">nthoine</supplied> et on commenca <hi rend="underline"><foreign xml:lang="la" rend="underline">Regina</foreign></hi> en arriuant au Choeur.</s></p>
+<p><s xml:id="o.j5.a1678.m05.s011"><lb n="3"/>Le Mecredy 18.e On decendit <del rend="strikethrough">par</del> dans la Cour a l'ordinaire et en entrant dans le Jardin on tourna droit dans l'allée des groscillers d'ou l'on alla gagner la porte a barreaux par laqu<supplied reason="reliure">elle</supplied> on entra dans la Solitude et ayant monté le pont vis a vis de<supplied reason="reliure">{gap}</supplied> on prit l'allée de l'ormois jusqu'a l'autre pont proche la glaci<supplied reason="reliure">ere</supplied> par ou on reuint gagner la porte rouge pour entrer dans le Jardin &amp; tourner a main gauche dans l'allée des mouches, et de cette allée dans le petit Jardin de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Paulin jusqu'a la port<supplied reason="reliure">e</supplied> qui entre dans le costé du Cloistre appellé l'allée des Morts <supplied reason="reliure">et</supplied> qui monte au Vestibule.</s></p>
+<p><s xml:id="o.j5.a1678.m05.s012"><lb n="4"/>On chanta les mesmes Litanies que la Veille.</s>
+<s xml:id="o.j5.a1678.m05.s013">On disoit <hi rend="underline"><foreign xml:lang="la" rend="underline">Felix Dei</foreign></hi> en entrant au Choeur.</s></p>
+<p><s xml:id="o.j5.a1678.m05.s014"><lb n="5"/>La Procession de Montigny arriua ce jour la un peu deuant que la nostre fut commencée, Et elle s'en retourna pendan<supplied reason="reliure">t</supplied> que nous la faisions.</s></p>
+<p><s xml:id="o.j5.a1678.m05.s015"><lb n="6"/>Celle de Magny ne vint point, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé s'en estant excusé pour l'auenir, A quoy on a consenti.</s></p>
+<p><s xml:id="o.j5.a1678.m05.s016"><lb n="7"/>Le Samedy 21.e Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marie Geneuieue fut proposée pour la profession.</s></p>
+<p><s xml:id="o.j5.a1678.m05.s017"><lb n="8"/>Le Vendredy 27.e Elle fut receue, Et elle ne vint que le lendemain au Chapitre parce qu'il estoit tard.</s></p>
+<p><s xml:id="o.j5.a1678.m05.s018"><lb n="9"/>Le Mardy de la Pentecoste 31.e La Procession de Poissy arri<supplied reason="reliure">ua</supplied> a une heure apres Midy chantant le <choice><abbr>R.</abbr><expan>Repons</expan></choice> <hi rend="underline"><foreign xml:lang="la" rend="underline">Felix namque e<supplied reason="reliure">s</supplied></foreign></hi> qu'ils continuerent tout du long auec le verset &amp; l'oraison
+<pb n="240r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f481.item"/><fw type="head" place="top-right">1678. May.</fw><fw type="folio" place="top-right">240</fw><lb n="1"/>Puis dirent <hi rend="underline"><foreign xml:lang="la" rend="underline">Regina</foreign></hi> auec encore le verset l'oraison, &amp; en suitte des Litanies Je ne scay lesquelles, n'ayant dit que <hi rend="underline"><foreign xml:lang="la" rend="underline">Sancta</foreign></hi>
+<lb n="2"/><hi rend="underline"><foreign xml:lang="la" rend="underline">Maria</foreign></hi> dans l'Eglise et estant partis disant <hi rend="underline"><foreign xml:lang="la" rend="underline">Sancta Dei</foreign></hi>
+<lb n="3"/><hi rend="underline"><foreign xml:lang="la" rend="underline">genitrix</foreign></hi>.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1678.m05">
+<pb n="239r"/>
+<head><s xml:id="m.j5.a1678.m05.s001" corresp="#o.j5.a1678.m05.s001">MAI</s></head>
+<p><s xml:id="m.j5.a1678.m05.s002" corresp="#o.j5.a1678.m05.s002">Le vendredi 6, ma sœur Anne-Geneviève fut reçue aux voix, et le même jour elle vint au chapitre.</s></p>
+<p><s xml:id="m.j5.a1678.m05.s003" corresp="#o.j5.a1678.m05.s003">Le lundi, le mardi et le mercredi des Rogations, les processions se firent au jardin comme à l'ordinaire, mais plus longues que de coutume, M. François, par son travail et les grandes réparations qu'il a faites à la Solitude, nous ayant donné le moyen de les faire en plusieurs endroits inabordables auparavant.</s></p>
+<p><s xml:id="m.j5.a1678.m05.s004" corresp="#o.j5.a1678.m05.s004">Je mettrai ici l'ordre que l'on y observa, qui pourra servir de règle pour les autres années, en changeant néanmoins ce que l'on voudra.</s></p>
+<p><s xml:id="m.j5.a1678.m05.s005" corresp="#o.j5.a1678.m05.s005">L'heure de la procession, ces trois jours, fut cinq heures et demie.</s></p>
+<p><s xml:id="m.j5.a1678.m05.s006" corresp="#o.j5.a1678.m05.s006">Le lundi 16, on entra dans le jardin par la cour, et l'on alla gagner la porte de la Solitude ; une fois entrées, on alla droit devant soi monter à la grande croix, et de là on tourna à gauche dans l'allée haute, le long du mur, que l'on suivit jusqu'au bout, d'où l'on descendit par des degrés pour gagner le jardin par le pont qui est vis-à-vis de la porte à barreaux, par laquelle on entra pour prendre le chemin ordinaire près de la fanerie et au-dessus du canal, jusqu'à l'allée des groseilliers, par où l'on revint dans la cour comme de coutume.</s></p>
+<p><s xml:id="m.j5.a1678.m05.s007" corresp="#o.j5.a1678.m05.s007">Les litanies ne suffirent pas ; il fallut ajouter Exaudi, Ad te levavi, Regina caeli et Ave Regina caelorum.</s></p>
+<p><s xml:id="m.j5.a1678.m05.s008" corresp="#o.j5.a1678.m05.s008">Le mardi 17, la procession se fit en haut par le chemin de Mlle de Vertus comme à l'ordinaire, mais au lieu de prendre selon la coutume l'allée qu'on appelle des Crapauds, on entra dans la Solitude par la porte à barreaux et l'on tourna, dès l'entrée, dans la grande allée tout proche, où est l'espalier.</s>
+<pb n="239v"/><s xml:id="m.j5.a1678.m05.s009" corresp="#o.j5.a1678.m05.s009">On poursuivit cette allée jusqu'à la grille de Saint-Antoine, et de cette grille on entra dans le jardin, dans l'allée qui fait face au grand degré, par lequel on alla dans la basse-cour, et de là au vestibule.</s></p>
+<p><s xml:id="m.j5.a1678.m05.s010" corresp="#o.j5.a1678.m05.s010">On commença ce jour-là à chanter les grandes litanies avec le Miserere et l'Exaudi ; on acheva les litanies des saints en entrant à Saint-Antoine, et on commença le Regina en arrivant au chœur.</s></p>
+<p><s xml:id="m.j5.a1678.m05.s011" corresp="#o.j5.a1678.m05.s011">Le mercredi 18, on descendit dans la cour à l'ordinaire, et en entrant dans le jardin on tourna droit dans l'allée des groseilliers, d'où l'on alla gagner la porte à barreaux, par laquelle on entra dans la Solitude ; après avoir monté le pont qui est en face, on prit l'allée de l'ormaie jusqu'à l'autre pont, près de la glacière, par où l'on revint gagner la porte rouge pour entrer dans le jardin et tourner à main gauche dans l'allée des mouches, et de cette allée dans le petit jardin de Saint-Paulin, jusqu'à la porte qui donne dans le côté du cloître appelé l'allée des Morts, et qui monte au vestibule.</s></p>
+<p><s xml:id="m.j5.a1678.m05.s012" corresp="#o.j5.a1678.m05.s012">On chanta les mêmes litanies que la veille.</s>
+<s xml:id="m.j5.a1678.m05.s013" corresp="#o.j5.a1678.m05.s013">On disait Felix Dei [genitrix] en entrant au chœur.</s></p>
+<p><s xml:id="m.j5.a1678.m05.s014" corresp="#o.j5.a1678.m05.s014">La procession de Montigny arriva ce jour-là un peu avant que la nôtre fût commencée, et elle s'en retourna pendant que nous la faisions.</s></p>
+<p><s xml:id="m.j5.a1678.m05.s015" corresp="#o.j5.a1678.m05.s015">Celle de Magny ne vint point, M. le curé s'en étant excusé pour l'avenir, à quoi l'on a consenti.</s></p>
+<p><s xml:id="m.j5.a1678.m05.s016" corresp="#o.j5.a1678.m05.s016">Le samedi 21, ma sœur Marie-Geneviève fut proposée pour la profession.</s></p>
+<p><s xml:id="m.j5.a1678.m05.s017" corresp="#o.j5.a1678.m05.s017">Le vendredi 27, elle fut reçue, et elle ne vint que le lendemain au chapitre, parce qu'il était tard.</s></p>
+<p><pb n="240r"/><s xml:id="m.j5.a1678.m05.s018" corresp="#o.j5.a1678.m05.s018">Le mardi de la Pentecôte, 31, la procession de Poissy arriva à une heure après midi en chantant le répons Felix namque es, qu'ils continuèrent tout du long, avec le verset et l'oraison ; puis ils dirent le Regina, avec encore le verset et l'oraison, et ensuite des litanies, je ne sais lesquelles, n'ayant dit que Sancta Maria dans l'église, et étant repartis en disant Sancta Dei genitrix.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

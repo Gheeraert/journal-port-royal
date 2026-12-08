@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1670.m07">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : juillet 1670 (fol. 100r–100v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1670.m07">
+<pb n="100r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f201.item"/>
+<fw type="head" place="top-right">1670 Juillet</fw>
+<fw type="folio" place="top-right">100</fw>
+<head><s xml:id="o.j5.a1670.m07.s001"><lb n="1"/>Juillet.</s></head>
+<p><s xml:id="o.j5.a1670.m07.s002"><lb n="2"/>Le Mardy 1.er du Mois il prit une grande oppression a la Mere
+<lb n="3"/>Agnes qui obligea a luy donner les Sacremens sur les 6. heures du
+<lb n="4"/>matin, la Mere le souhaittant beaucoup &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon la jugeant
+<lb n="5"/>en peril.</s>
+<s xml:id="o.j5.a1670.m07.s003">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy qui estoit arrivé ceans la veille, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<lb n="6"/>de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe y assista &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Giroust aussy a son ordinaire</s>
+<s xml:id="o.j5.a1670.m07.s004"><lb n="7"/>Cet accident ayant fort effrayé et n'en sçachant pas la suitte on
+<lb n="8"/>envoya sur l'heure un homme expres a Paris pour le faire sçavoir
+<lb n="9"/>a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld qui partit a l'instant pour venir icy &amp; amena
+<lb n="10"/>avec luy <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Brayer,</s>
+<s xml:id="o.j5.a1670.m07.s005">Mais graces a Dieu ils le trouverent
+<lb n="11"/>entierement passé, &amp; la Mere beaucoup mieux et quasy a son ordinaire</s></p>
+<p><s xml:id="o.j5.a1670.m07.s006"><lb n="12"/>Le Jeudy 3.e qui est l'Anniversaire de nostre arrivée en cette
+<lb n="13"/>Maison <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy chanta la <choice><abbr>g.de</abbr><expan>grande</expan></choice> Messe pour se joindre a
+<lb n="14"/>nostre action de grace.</s>
+<s xml:id="o.j5.a1670.m07.s007">En suitte de laquelle le Choeur chanta
+<lb n="15"/><hi rend="underline"><foreign xml:lang="la" rend="underline">Congregavit</foreign></hi> comme nous avons avons fait toutes les années qui se
+<lb n="16"/>sont passées depuis.</s></p>
+<p><s xml:id="o.j5.a1670.m07.s008"><lb n="17"/><note place="margin">2.de Interrogatoire des 4 Novices</note>Le Vendredy 4.e Nostre Mere fit venir au Chapitre pour la
+<lb n="18"/>seconde fois Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Demetriade &amp; Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Perpetue</s>
+<s xml:id="o.j5.a1670.m07.s009"><lb n="19"/>Le Samedy 5.e Ce fut Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marie Eugenie &amp; Ma Soeur
+<lb n="20"/>Marie Michelle.</s>
+<s xml:id="o.j5.a1670.m07.s010">Pour Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Anastasie elle n'y alla
+<lb n="21"/>point parce que l'on avoit dessein de la renvoyer.</s></p>
+<p><s xml:id="o.j5.a1670.m07.s011"><lb n="22"/>Le Lundy 21.e l'on commenca a travailler aux arcades qui
+<lb n="23"/>appuyent le Dortoir et a en creuser les fondemens pour faire
+<lb n="24"/>en suitte ce second costé du <del rend="strikethrough">Dortoir</del> Cloistre</s></p>
+<p><s xml:id="o.j5.a1670.m07.s012"><lb n="25"/>Le Mardy 22.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe accompagné de <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice>
+<lb n="26"/>Giroust, Hamon, Guays &amp; Hilaire fit la benediction de <del rend="strikethrough">cette</del>
+<lb n="27"/>la premiere pierre de cette reparation du Dortoir c'est a dire de
+<lb n="28"/>ces arcades qui le soutiennent.</s>
+<s xml:id="o.j5.a1670.m07.s013">Ce fut Nostre Mere Abbesse qui
+<pb n="100v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f202.item"/><fw type="head" place="top-right">1670. Juillet</fw><lb n="1"/>la mit et elle fut posée au bas du degré qui decendoit
+<lb n="2"/>autrefois du Chapitre au Cloistre proche de l'endroit ou <supplied reason="reliure">estoit</supplied>
+<lb n="3"/>l'ancienne porte de la Cave et ou il y a a present une fen<supplied reason="reliure">estre</supplied></s>
+<s xml:id="o.j5.a1670.m07.s014"><lb n="4"/>La plus part des Soeurs assisterent a cette Ceremonie s'esta<supplied reason="reliure">nt</supplied>
+<lb n="5"/>rencontrée a l'heure que l'on sortoit de graces du Reffecto<supplied reason="reliure">ir</supplied>
+<lb n="6"/>du soir.</s></p>
+<p><s xml:id="o.j5.a1670.m07.s015"><lb n="7"/>Il fallut beaucoup estayer pour faire ces Arcades parc<supplied reason="reliure">e</supplied>
+<lb n="8"/>que les anciens fondemens du Dortoir n'ayant que <gap reason="illisible"/>
+<lb n="9"/>il fallut en donner <gap reason="illisible"/> pieds a cette nouvelle fondation<supplied reason="reliure">,</supplied>
+<lb n="10"/>n'auroit rien vallu autrement</s></p>
+<p><s xml:id="o.j5.a1670.m07.s016"><lb n="11"/>En fouillant on trouva les deux plus petites tombes qu<supplied reason="reliure">i</supplied>
+<lb n="12"/>sont a present de ce costé la vis a vis la Cave</s>
+<s xml:id="o.j5.a1670.m07.s017">Elles estoie<supplied reason="reliure">nt</supplied>
+<lb n="13"/>toutes enterrées avec celle que l'on a mise au bas du degr<supplied reason="reliure">é</supplied>
+<lb n="14"/>du Chapitre, qui n'est pas entiere parce qu'apres avoir bie<supplied reason="reliure">n</supplied>
+<lb n="15"/>cherché nous ne trouvasmes que cela l'autre partie s'en
+<lb n="16"/>estant allée en pourriture dans la terre.</s></p>
+<p><s xml:id="o.j5.a1670.m07.s018"><lb n="17"/>Le Dimanche 27.e Apres la premiere Messe <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de
+<lb n="18"/>Boisbuisson donna les Sacremens a <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> Bourneau qui
+<lb n="19"/>estoit tombée malade la surveille de la Madeleine.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1670.m07">
+<pb n="100r"/>
+<head><s xml:id="m.j5.a1670.m07.s001" corresp="#o.j5.a1670.m07.s001">Juillet.</s></head>
+<p><s xml:id="m.j5.a1670.m07.s002" corresp="#o.j5.a1670.m07.s002">Le mardi 1er du mois, la Mère Agnès fut prise d'une grande oppression, ce qui obligea à lui donner les sacrements vers six heures du matin, la Mère le souhaitant beaucoup et M. Hamon la jugeant en péril.</s>
+<s xml:id="m.j5.a1670.m07.s003" corresp="#o.j5.a1670.m07.s003">Ce fut M. de Sacy, qui était arrivé céans la veille ; M. de Sainte-Marthe y assista, et M. Giroust aussi, à son ordinaire.</s>
+<s xml:id="m.j5.a1670.m07.s004" corresp="#o.j5.a1670.m07.s004">Cet accident ayant fort effrayé, et ne sachant pas ce qui s'ensuivrait, on envoya sur l'heure un homme exprès à Paris pour le faire savoir à M. Arnauld, qui partit à l'instant pour venir ici et amena avec lui M. Brayer.</s>
+<s xml:id="m.j5.a1670.m07.s005" corresp="#o.j5.a1670.m07.s005">Mais, grâce à Dieu, ils trouvèrent l'accès entièrement passé, et la Mère beaucoup mieux et presque dans son état ordinaire.</s></p>
+<p><s xml:id="m.j5.a1670.m07.s006" corresp="#o.j5.a1670.m07.s006">Le jeudi 3, qui est l'anniversaire de notre arrivée en cette maison, M. de Sacy chanta la grand-messe pour se joindre à notre action de grâces.</s>
+<s xml:id="m.j5.a1670.m07.s007" corresp="#o.j5.a1670.m07.s007">À la suite de quoi le chœur chanta le Congregavit, comme nous l'avons fait toutes les années qui se sont passées depuis.</s></p>
+<p><s xml:id="m.j5.a1670.m07.s008" corresp="#o.j5.a1670.m07.s008">[Note marginale : Deuxième interrogatoire des quatre novices.] Le vendredi 4, notre Mère fit venir au chapitre pour la seconde fois ma sœur Démétriade et ma sœur Perpétue.</s>
+<s xml:id="m.j5.a1670.m07.s009" corresp="#o.j5.a1670.m07.s009">Le samedi 5, ce fut le tour de ma sœur Marie-Eugénie et de ma sœur Marie-Michelle.</s>
+<s xml:id="m.j5.a1670.m07.s010" corresp="#o.j5.a1670.m07.s010">Quant à ma sœur Anastasie, elle n'y alla point, parce qu'on avait dessein de la renvoyer.</s></p>
+<p><s xml:id="m.j5.a1670.m07.s011" corresp="#o.j5.a1670.m07.s011">Le lundi 21, on commença à travailler aux arcades qui soutiennent le dortoir et à en creuser les fondations, pour faire ensuite ce second côté du cloître.</s></p>
+<p><s xml:id="m.j5.a1670.m07.s012" corresp="#o.j5.a1670.m07.s012">Le mardi 22, M. de Sainte-Marthe, accompagné de MM. Giroust, Hamon, Guays et Hilaire, fit la bénédiction de la première pierre de cette réparation du dortoir, c'est-à-dire de ces arcades qui le soutiennent.</s>
+<pb n="100v"/><s xml:id="m.j5.a1670.m07.s013" corresp="#o.j5.a1670.m07.s013">Ce fut notre Mère abbesse qui la posa, et elle fut placée au bas de l'escalier qui descendait autrefois du chapitre au cloître, près de l'endroit où était l'ancienne porte de la cave et où il y a à présent une fenêtre.</s>
+<s xml:id="m.j5.a1670.m07.s014" corresp="#o.j5.a1670.m07.s014">La plupart des sœurs assistèrent à cette cérémonie, qui tomba à l'heure où l'on sortait des grâces du réfectoire du soir.</s></p>
+<p><s xml:id="m.j5.a1670.m07.s015" corresp="#o.j5.a1670.m07.s015">Il fallut beaucoup étayer pour faire ces arcades, parce que, les anciennes fondations du dortoir n'ayant que […], il fallut en donner […] pieds à cette nouvelle fondation, qui n'aurait rien valu autrement.</s></p>
+<p><s xml:id="m.j5.a1670.m07.s016" corresp="#o.j5.a1670.m07.s016">En creusant, on trouva les deux plus petites tombes qui sont à présent de ce côté-là, vis-à-vis de la cave.</s>
+<s xml:id="m.j5.a1670.m07.s017" corresp="#o.j5.a1670.m07.s017">Elles étaient toutes enterrées, avec celle qu'on a mise au bas de l'escalier du chapitre, qui n'est pas entière, parce qu'après avoir bien cherché nous ne trouvâmes que cela, l'autre partie étant tombée en pourriture dans la terre.</s></p>
+<p><s xml:id="m.j5.a1670.m07.s018" corresp="#o.j5.a1670.m07.s018">Le dimanche 27, après la première messe, M. de Boisbuisson donna les sacrements à Mlle Bourneau, qui était tombée malade l'avant-veille de la Madeleine.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

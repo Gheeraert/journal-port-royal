@@ -1,0 +1,400 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j1.a1661.m09">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. I : septembre 1661 (fol. 40v–44r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17774</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b9063803w</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j1.a1661.m09">
+<pb n="40v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f47.item"/>
+<p><s xml:id="o.j1.a1661.m09.s001"><lb n="1"/>Le Vendredy 2. septembre Ils vinrent ensemble sur les 7. h.
+<lb n="2"/>et demie du Matin et entrerent au chapitre pour achever la
+<lb n="3"/>visite.</s>
+<s xml:id="o.j1.a1661.m09.s002"><choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Doyen parla le <choice><abbr>p<hi rend="sup">r</hi></abbr><expan>premier</expan></choice> en ces termes.</s></p>
+<p type="piece"><s xml:id="o.j1.a1661.m09.s003"><lb n="4"/>Mes <choice><abbr>T.C.</abbr><expan>tres cheres</expan></choice> Sœurs ayant par la grace de Dieu achevé la visite
+<lb n="5"/>que nous avions commencée en ce monastere icy et en celui des
+<lb n="6"/>Champs, je me rejouis de n'avoir qu'à loüer Dieu et le remercie<supplied reason="reliure">r</supplied>
+<lb n="7"/>de les avoir trouvez dans l'estat où nous pensions bien qu'ils
+<lb n="8"/>estoient, et en mon particulier je me sens obligé de le loüer de
+<lb n="9"/>tout mon cœur de ce que nous n'y avons trouvé que des sujets
+<lb n="10"/>d'edification.</s>
+<s xml:id="o.j1.a1661.m09.s004">Nous vous avons toutes trouvées dans un grand
+<lb n="11"/>desir de plaire à Dieu, et dans une grande exactitude à
+<lb n="12"/>pratiquer vos regles et vos constitutions, dans une grande sou<lb n="13" break="no"/>mission à vos superieures, et sur tout nous y avons trouvé
+<lb n="14"/>une grande union les unes avec les autres et une grande
+<lb n="15"/>Charité.</s>
+<s xml:id="o.j1.a1661.m09.s005">Nous n'y avons trouvé aucune Religieuse qui ne
+<lb n="16"/>nous ait temoigné les unes aprés les autres de l'amour pour sa
+<lb n="17"/>vocation, et qui ne soit dans le desir de s'avancer, et si nous
+<lb n="18"/>avions quelque chose à vous dire, ce ne seroit que pour
+<lb n="19"/>vous exhorter de continuer et de perseverer dans toutes le<supplied reason="reliure">s</supplied>
+<fw type="catch" place="bottom">bonnes</fw><pb n="41r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f47.item"/><fw type="folio" place="top-right">41.</fw><lb n="1"/>bonnes pratiques où vous estes, et dans les bonnes instructions qu'on
+<lb n="2"/>vous a données.</s>
+<s xml:id="o.j1.a1661.m09.s006">Pource qui est des soupçons qu'on avoit contre <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice>
+<lb n="3"/><choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> avons trouvé qu'ils estoient sans fondement, qu'il n'y en avoit
+<lb n="4"/>plus qui ne fust bien establie dans la vraie foy.</s>
+<s xml:id="o.j1.a1661.m09.s007">Car nous croyons que
+<lb n="5"/>vous <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> avez informé avec toute sorte de sincerité de vos sentiments,
+<lb n="6"/>et que vous n'aurez pas voulu trahir vos consciences et faire un men<lb n="7" break="no"/>songe pour eviter de tomber dans le soupçon.</s>
+<s xml:id="o.j1.a1661.m09.s008">Ainsi croyant que <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice>
+<lb n="8"/><choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> avez parlé dans une verité toute entiere, <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> pouvons asseurer
+<lb n="9"/>qu'il n'en est rien de toutes les choses dont on vous a accusées.</s>
+<s xml:id="o.j1.a1661.m09.s009"><choice><abbr>N<hi rend="sup">s</hi></abbr><expan>Nous</expan></choice> avions
+<lb n="10"/>bien ce <choice><abbr>sentim<hi rend="sup">t</hi></abbr><expan>sentiment</expan></choice> de la pureté de vostre foi, mais il estoit <unclear>necessaire</unclear> de
+<lb n="11"/>faire cette visite <choice><abbr>p<hi rend="sup">r</hi></abbr><expan>pour</expan></choice> vous purger des soupçons mal fondez qu'on
+<lb n="12"/>en avoit.</s>
+<s xml:id="o.j1.a1661.m09.s010">J'espere qu'elle sera utile.</s>
+<s xml:id="o.j1.a1661.m09.s011">Pource qui est des personnes
+<lb n="13"/>au sujet desquels on avoit pris ces soupçons de vous, j'en ay dit en
+<lb n="14"/>particulier aux personnes qui ont icy soin de vostre conduitte, ce
+<lb n="15"/>que j'en ai cru devoir dire.</s>
+<s xml:id="o.j1.a1661.m09.s012">Il n'est pas necessaire d'en parler à vous
+<lb n="16"/>autres ici.</s>
+<s xml:id="o.j1.a1661.m09.s013">Tout ce que j'ay <choice><abbr>p<hi rend="sup">ntem^t</hi></abbr><expan>presentement</expan></choice> à vous dire, c'est que vous conti<lb n="17" break="no"/>nuiez d'estimer la conduitte que vous avez eüe, et que vous vous
+<lb n="18"/>mainteniez dans la pratique des choses dont on vous a instru<lb n="19" break="no"/>ites, <del rend="strikethrough">et que</del> pour <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> avancer de jour en jour, et vous rendre plus
+<lb n="20"/>agreables à Dieu.</s></p>
+<p><s xml:id="o.j1.a1661.m09.s014"><lb n="21"/>Aprés que <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Doyen eut cessé de parler, il fit signe à <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>
+<lb n="22"/>Bail de dire ce qu'il <choice><orig>à</orig><reg>avoit à</reg></choice> nous dire, ce qu'il fit en cette sorte.</s></p>
+<p type="piece"><s xml:id="o.j1.a1661.m09.s015"><lb n="23"/><choice><abbr>M. T. C.</abbr><expan>Mes tres cheres</expan></choice> Sœurs en la charité de <del rend="strikethrough">N</del> <choice><abbr>N.S.J.C.</abbr><expan>Nostre Seigneur Jesus Christ</expan></choice> je vous parlai
+<lb n="24"/>à l'ouverture de cette visite des chefs principaux de cette mau<lb n="25" break="no"/>vaise doctrine de laquelle on vous accusoit, et j'y fus contraint
+<lb n="26"/>parce qu'ayant à repondre de vostre foy, nous ne le pouvions faire
+<lb n="27"/>qu'aprés avoir fait un examen le plus exact qu'il nous seroit
+<lb n="28"/>possible de toutes choses, et l'examen ne pouvoit estre exact, si
+<lb n="29"/>on ne vous avoit informé des choses sur lesquelles on vous devoit
+<lb n="30"/>examiner, et desquelles vous estiez soupçonnées avec raison.</s>
+<s xml:id="o.j1.a1661.m09.s016">Cela
+<lb n="31"/>m'obligea à vous parler de la maniere que je fis : Mais mainte<lb n="32" break="no"/>nant que <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> avons fait cet examen dans toutes les formes et l'ex<lb n="33" break="no"/>actitude qu'on pouvoit desirer, je suis obligé de rendre graces
+<lb n="34"/>à Dieu de vous avoir trouvées exemtes des opinions qu'on vous
+<lb n="35"/>avoit imputées.</s>
+<s xml:id="o.j1.a1661.m09.s017">Nous n'avons rien trouvé dans vos examens qui
+<lb n="36"/>ait pu vous rendre coupables sur ce sujet, et mesme vous avez
+<lb n="37"/>toutes paru effrayées, et avez abhorré une si dangereuse doctrine
+<pb n="41v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f48.item"/><lb n="1"/>aussitost que je vous en <add place="above">ay</add> <del rend="strikethrough">a</del> parlé.</s>
+<s xml:id="o.j1.a1661.m09.s018">Je loüe Dieu de tout mon cœur, et lu<supplied reason="reliure">i</supplied>
+<lb n="2"/>en rens des actions de graces infinies, je vous en congratule, je vous en
+<lb n="3"/>felicite ; Car quelle plus grande merveille qu'ayant esté environnées
+<lb n="4"/>depuis si long temps de personnes suspectes et soupçonnées non sans su<lb n="5" break="no"/>jet d'estre dans ces mauvais sentiments, vous vous soyez conservées dans la
+<lb n="6"/>pureté de la foi de l'Eglise.</s>
+<s xml:id="o.j1.a1661.m09.s019">Dieu <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> a protegées, il vous a preservées d<supplied reason="reliure">e</supplied>
+<lb n="7"/>tomber par un miracle plus <choice><abbr>g<hi rend="sup">d</hi></abbr><expan>grand</expan></choice> que tous ceux qu'il a fait en ce lieu par la <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice>
+<lb n="8"/>Epine.</s>
+<s xml:id="o.j1.a1661.m09.s020">Que Dieu qui vous a fait une si grande grace soit <choice><abbr>excellem<hi rend="sup">t</hi></abbr><expan>excellemment</expan></choice> loüé,
+<lb n="9"/>que tous les anges du ciel lui en donnent millions mille benedictions, que tou<supplied reason="reliure">s</supplied>
+<lb n="10"/>les Saints l'en glorifient, et nous aident à l'en remercier.</s>
+<s xml:id="o.j1.a1661.m09.s021">Il nous a delivré en
+<lb n="11"/>cela d'une grande peine ; Car s'il eust esté vrai que quelques unes de vous
+<lb n="12"/>eussent esté dans ces sentiments, qu'eust esté<choice><abbr><hi rend="sup">ce</hi></abbr><expan>-ce</expan></choice> au lieu d'avoir à faire à
+<lb n="13"/>des epouses de <choice><abbr>J.C.</abbr><expan>Jesus Christ</expan></choice> nous eussions trouvé des personnes aliénées de Dieu,
+<lb n="14"/>c'est à dire engagées au diable, et de plus il eust esté tres difficile de vous
+<lb n="15"/>remettre dans la bonne voye.</s>
+<s xml:id="o.j1.a1661.m09.s022">Car l'une eust dit, je tiens <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> <choice><abbr>Augus.</abbr><expan>Augustin</expan></choice> <choice><abbr>p<hi rend="sup">r</hi></abbr><expan>pour</expan></choice>
+<lb n="16"/>mon docteur, l'autre j'ay <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Paul pour mon deffenseur.</s>
+<s xml:id="o.j1.a1661.m09.s023">Une autre auroit
+<lb n="17"/>trouvé quelque autre raison, et ainsi vous <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> seriez rebellées.</s>
+<s xml:id="o.j1.a1661.m09.s024">Et que seroit il
+<lb n="18"/>arrivé de tout cela.</s>
+<s xml:id="o.j1.a1661.m09.s025">Il eust fallu proceder à des peines canoniques ; il eust
+<lb n="19"/>fallu oster le voile à l'une ; il eust fallu sequestrer l'autre, enfermer les
+<lb n="20"/>autres dans d'autres lieux, enfin faire des choses estranges.</s>
+<s xml:id="o.j1.a1661.m09.s026">Dieu soit donc
+<lb n="21"/>loüé qui <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> a delivrez de ces grandes peines et <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> aussi : Car cela ne nous
+<lb n="22"/>eut pas esté plus agreable qu'à vous, et nous n'avons que des actions de
+<lb n="23"/>graces à lui rendre de ce que vostre foi est pure et ortodoxe.</s>
+<s xml:id="o.j1.a1661.m09.s027">Mais ne<lb n="24" break="no"/>anmoins l'<choice><abbr>obliga<hi rend="sup">on</hi></abbr><expan>obligation</expan></choice> que nous avons de travailler autant qu'il nous est
+<lb n="25"/>possible à vous élever au plus haut <del rend="strikethrough">point</del> comble de la perfection m'o<lb n="26" break="no"/>blige à vous donner quelques avis importans dans cette action capi<lb n="27" break="no"/>tulaire.</s>
+<s xml:id="o.j1.a1661.m09.s028">J'ay remarqué dans vos examens et par vos reponses qui
+<lb n="28"/>sont encore par écrit et que vous avez toutes signées, deux choses en
+<lb n="29"/>quoi <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> avez besoin d'estre redressées, l'une qui regarde la doctrine et
+<lb n="30"/>l'autre les mœurs.</s></p>
+<p><s xml:id="o.j1.a1661.m09.s029"><lb n="31"/>La <choice><abbr>p<hi rend="sup">re</hi></abbr><expan>premiere</expan></choice> qui regarde la doctrine, c'est que <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> ayant demandé presque
+<lb n="32"/>à toutes dans vos examens particuliers, si Dieu donnoit sa grace à
+<lb n="33"/>tous les <choice><abbr>ho<hi rend="sup">es</hi></abbr><expan>hommes</expan></choice>, votre reponse la plus commune a esté ; qu'il la donne
+<lb n="34"/>à tous ceux qui la lui demandent.</s>
+<s xml:id="o.j1.a1661.m09.s030">Or cette reponse est veritable en
+<lb n="35"/>un sens, mais non pas en tous les sens.</s>
+<s xml:id="o.j1.a1661.m09.s031">Je veux croire que vous l'avez
+<lb n="36"/>prise dans le bon sens ; mais cependant il faut <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> en instruire, pou<supplied reason="reliure">r</supplied>
+<lb n="37"/>une autre fois si on vous interrogeoit.</s>
+<s xml:id="o.j1.a1661.m09.s032">Car <choice><abbr>premierem<hi rend="sup">t</hi></abbr><expan>premierement</expan></choice> Il faudroit
+<lb n="38"/>demander, de quelle grace on entend parler, sçavoir si c'est de la
+<fw type="catch" place="bottom">grace</fw><pb n="42r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f48.item"/><fw type="folio" place="top-right">42.</fw><lb n="1"/>grace prevenante et excitante, ou de la grace actuelle, car il y a bien
+<lb n="2"/>de la difference.</s>
+<s xml:id="o.j1.a1661.m09.s033"><choice><abbr>Premierem<hi rend="sup">t</hi></abbr><expan>Premierement</expan></choice> Si vous parlez de la grace excitante, c'est
+<lb n="3"/>une reponse qui favorise l'heresie Semipelagienne que des prestres
+<lb n="4"/>de Marseille avoient semé par la France, par laquelle ils don<lb n="5" break="no"/>noient à l'homme les principes de son salut ; Ce n'est pas nous qui
+<lb n="6"/>commençons à <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> sauver, c'est Dieu qui commence nostre salut par
+<lb n="7"/>ses graces prevenantes par lesquelles il attire à lui, non seulement
+<lb n="8"/>ceux qui le prient, mais ceux qui ne pensent point à lui, et convertit
+<lb n="9"/>les plus grands pecheurs selon cette parole d'Isaïe <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> l'explique
+<lb n="10"/><choice><abbr>S.</abbr><expan>Saint</expan></choice> Augustin, <foreign xml:lang="la" rend="underline">Inventus sum à non quærentibus me</foreign>, J'ai esté trouvé
+<lb n="11"/>de ceux qui ne me cherchoient pas, je me suis découvert à ceux qui
+<lb n="12"/>ne pensoient pas à moi.</s></p>
+<p><s xml:id="o.j1.a1661.m09.s034"><lb n="13"/><choice><abbr>Secondem<hi rend="sup">t</hi></abbr><expan>Secondement</expan></choice> Cette reponse traine aprés soi <unclear>je ne sçais</unclear> quoi qui
+<lb n="14"/>favorise l'heresie du temps, parce qu'en disant que Dieu donne sa grace
+<lb n="15"/>à ceux qui le prient, cela ne s'entend pas d'une priere telle qu'elle, mais
+<lb n="16"/>d'une priere ardente et fervente dont peu de personnes sont capables,
+<lb n="17"/>dont il s'ensuit que Dieu ne donne sa grace qu'à peu de personnes, qui
+<lb n="18"/>est ce que ces docteurs enseignent.</s>
+<s xml:id="o.j1.a1661.m09.s035">Enfin cette reponse peut avoir aussi
+<lb n="19"/>un sens veritable, et je veux croire que c'est celui que vous avez eu, qui
+<lb n="20"/>est que Dieu donne sa grace à tous ceux qui la lui demandent pour
+<lb n="21"/>faire le bien, resister au mal, et s'avancer dans la vertu ; et qu'ainsi
+<lb n="22"/>c'est notre faute lorsque nous ne <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> avançons pas dans les grandes vertus.</s>
+<s xml:id="o.j1.a1661.m09.s036"><lb n="23"/>Neanmoins cette reponse ayant des sens qui favorisent l'erreur, il n'en
+<lb n="24"/>faut point user ; Mais ce qu'il faut croire et repondre en semblable occa<lb n="25" break="no"/>sion, c'est que Dieu donne sa grace à tous les adultes, si ce n'est qu'ils
+<lb n="26"/>y mettent opposition, suivant le sentiment de l'Eglise.</s></p>
+<p><s xml:id="o.j1.a1661.m09.s037"><lb n="27"/>Quant à l'autre point qui touche vostre conduitte, c'est qu'il me semble
+<lb n="28"/>qu'au lieu de faire bon usage de cette <choice><abbr>occa<hi rend="sup">on</hi></abbr><expan>occasion</expan></choice>, il se glisse dans vos cœurs de
+<lb n="29"/>petites semences d'animosité, de haine, de ressentiment, qui pourroient
+<lb n="30"/>aller peu à peu jusqu'à la malveillance contre les personnes que vous
+<lb n="31"/>croyez avoir part à ce qui se passe.</s>
+<s xml:id="o.j1.a1661.m09.s038">Pardonnez moi <choice><abbr>M.C.S.</abbr><expan>mes cheres Sœurs</expan></choice> en la
+<lb n="32"/>charité de <choice><abbr>N.S.</abbr><expan>Nostre Seigneur</expan></choice> si je vous dis cecy, mais c'est l'affection et le desir de <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice>
+<lb n="33"/>porter au comble de la perfection qui m'y porte : Vous estes <choice><abbr>Relig<hi rend="sup">ses</hi></abbr><expan>Religieuses</expan></choice>
+<lb n="34"/><choice><abbr>M.C.S.</abbr><expan>mes cheres Sœurs</expan></choice> et par consequent obligées de tendre à la perfection et mes<lb n="35" break="no"/>me à la sainteté.</s>
+<s xml:id="o.j1.a1661.m09.s039">Nostre <choice><abbr>S.</abbr><expan>Seigneur</expan></choice> dit dans l'Evangile à tous les chresti<lb n="36" break="no"/>ens ; <foreign xml:lang="la" rend="underline">diligite inimicos vestros, benefacite his qui oderunt vos, orate</foreign>
+<lb n="37"/><foreign xml:lang="la" rend="underline">pro persequentibus vos</foreign> ; aimez vos ennemis, faites bien à ceux qui
+<pb n="42v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f49.item"/><lb n="1"/>vous persecutent.</s>
+<s xml:id="o.j1.a1661.m09.s040">Mais vous estes bien plus obligées à pratiquer ce precepte, pui<supplied reason="reliure">s</supplied>
+<lb n="2"/>que <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> devez vous exercer à toute sorte de vertus.</s>
+<s xml:id="o.j1.a1661.m09.s041">Ainsi au lieu de ces petites a<lb n="3" break="no"/>nimositez que je vois qui se glissent dans vos cœurs, je voudrois que vous
+<lb n="4"/>priassiez beaucoup Dieu pour ces personnes, et que vous leur portas<lb n="5" break="no"/>siez toute sorte de respect.</s></p>
+<p><s xml:id="o.j1.a1661.m09.s042"><lb n="6"/>Vous <del rend="strikethrough">deviez</del> deviez avoir joye de cette rencontre <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> d'une
+<lb n="7"/>épreuve que Dieu vous envoye pour exercer votre vertu.</s>
+<s xml:id="o.j1.a1661.m09.s043">Ne sçave<supplied reason="reliure">z</supplied>
+<lb n="8"/>vous pas que pour estre couronné il faut vaincre, que pour vaincr<supplied reason="reliure">e</supplied>
+<lb n="9"/>il faut combatre et pour combatre il faut estre attaqué.</s></p>
+<p><s xml:id="o.j1.a1661.m09.s044"><lb n="10"/>Il n'y a point de juste qui n'ait souffert, et qui ne se soit monstré
+<lb n="11"/>doux, debonnaire, et mansuet dans ses souffrances.</s>
+<s xml:id="o.j1.a1661.m09.s045">Qui est celui des
+<lb n="12"/>Saints dit <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jerosme qui ait esté couronné sans avoir esté éprouvé par
+<lb n="13"/>une infinité de persecutions, et accravanté sous le poid d'une infinité de
+<lb n="14"/>souffrances ; fais en la recherche tant que tu voudras, tu n'en trouve<lb n="15" break="no"/>ras pas un qui n'ait eu de grandes peines, et de grands demeslez.</s>
+<s xml:id="o.j1.a1661.m09.s046">Il
+<lb n="16"/>n'y a que Salomon qui ait esté <choice><abbr>parfaitem<hi rend="sup">t</hi></abbr><expan>parfaitement</expan></choice> heureux en ce monde et <choice><abbr>p<hi rend="sup">r</hi></abbr><expan>pour</expan></choice>
+<lb n="17"/>cela, dit <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Jerome, il est peut estre damné dans les Enfers.</s>
+<s xml:id="o.j1.a1661.m09.s047">Abraham
+<lb n="18"/>a esté tenté pour estre trouvé juste.</s>
+<s xml:id="o.j1.a1661.m09.s048">Job a esté affligé, et de quels ma<supplied reason="reliure">ux</supplied>
+<lb n="19"/>jusqu'à estre persecuté de ses amis mesmes ; mais puisque nous en somme<supplied reason="reliure">s</supplied>
+<lb n="20"/>sur Job, il faut que je vous fasse remarquer que Dieu ne commença
+<lb n="21"/>à le restituer dans sa <choice><abbr>p<hi rend="sup">re</hi></abbr><expan>premiere</expan></choice> bonne fortune que lors qu'il eut offert des
+<lb n="22"/>sacrifices pour ses amis <unclear>onereux</unclear>.</s>
+<s xml:id="o.j1.a1661.m09.s049">Les Apostres et les martyrs que
+<lb n="23"/>n'ont ils point soufferts ? et comment ont ils souffert avec patience,
+<lb n="24"/>avec mansuetude, et debonnaireté.</s>
+<s xml:id="o.j1.a1661.m09.s050">Et le saint des saints <choice><abbr>N.S.J.C.</abbr><expan>Nostre Seigneur Jesus Christ</expan></choice>
+<lb n="25"/>que n'a t il point souffert.</s>
+<s xml:id="o.j1.a1661.m09.s051">Il est mort sur une croix entre deux mechan<supplied reason="reliure">s</supplied>.</s>
+<s xml:id="o.j1.a1661.m09.s052"><lb n="26"/>Voila la voie par où il le faut suivre par celle de la croix bien porté<supplied reason="reliure">e</supplied>.</s>
+<s xml:id="o.j1.a1661.m09.s053"><lb n="27"/>Rien n'arrive par cas fortuit ; <foreign xml:lang="la" rend="underline">nihil in terra sine causa fit, et de hum<supplied reason="reliure">o</supplied></foreign>
+<lb n="28"/><foreign xml:lang="la" rend="underline">non egredietur dolor</foreign>.</s>
+<s xml:id="o.j1.a1661.m09.s054">Rien ne se fait sans cause, dit Job, nos affli<lb n="29" break="no"/>ctions ne sont pas <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> les exhalaisons qui sortent de la terre : Ell<supplied reason="reliure">es</supplied>
+<lb n="30"/>ont une cause plus haute qui est la providence de Dieu qui nous
+<lb n="31"/>veut éprouver.</s>
+<s xml:id="o.j1.a1661.m09.s055">Ainsi <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> ne devez point chercher d'autre cause de
+<lb n="32"/>tout ce qui se passe que la volonté de Dieu ; vous devez excuse<supplied reason="reliure">r</supplied>
+<lb n="33"/>les intentions de ceux qui agissent et presupposer qu'ils n'ont au<lb n="34" break="no"/>tre dessein que de <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> tirer du mal si vous y estes, ou <choice><abbr>f.</abbr><expan>faire</expan></choice> connoistr<supplied reason="reliure">e</supplied>
+<lb n="35"/>vostre innocence à ceux qui <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> y croyent.</s>
+<s xml:id="o.j1.a1661.m09.s056">Cela n'empesche pas
+<lb n="36"/>qu'en souffrant ainsi avec mansuetude vous ne puissiez faire
+<lb n="37"/>ce qui se peut <choice><abbr>raisonnablem<hi rend="sup">t</hi></abbr><expan>raisonnablement</expan></choice> et avec prudence pour <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> restablir
+<fw type="catch" place="bottom">et que nous</fw><pb n="43r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f49.item"/><fw type="folio" place="top-right">43.</fw><lb n="1"/>et que nous ne le faisions aussi en levant tous les soupçons qu'on a de
+<lb n="2"/>vous.</s></p>
+<p><s xml:id="o.j1.a1661.m09.s057"><lb n="3"/>Aprés qu'il eut achevé il presenta à <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Doyen les articles de la
+<lb n="4"/>visite dont <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Doyen fit la lecture, ensuite de quoi il <add place="above"><choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice></add> dit ; J'ay eu
+<lb n="5"/>peu de choses à ordonner dans cette visite, ayant égard à la precedente
+<lb n="6"/>qui <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> a esté faite, dont je vous exhorte de continuer d'observer les re<lb n="7" break="no"/>glemens si vous l'avez desja fait, ou de les embrasser avec ferveur, si <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice>
+<lb n="8"/>connoissez estre tombées dans la negligence à l'egard de quelques uns.</s>
+<s xml:id="o.j1.a1661.m09.s058"><lb n="9"/>Ce qui me reste à <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> dire, c'est d'oublier tout le passé, estimant que
+<lb n="10"/>Dieu l'a permis, puisque, <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> vous a dit <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> Bail, rien ne se fait sans
+<lb n="11"/>sa volonté : un cheveu ne tombe pas <choice><abbr>seulem<hi rend="sup">t</hi></abbr><expan>seulement</expan></choice> de votre teste sans qu'il
+<lb n="12"/>le veüille, à plus forte raison devons <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> croire que les rencontres im<lb n="13" break="no"/>portantes n'arrivent que par son ordre : Vous estes donc obligées de
+<lb n="14"/>vous y soumettre avec humilité et soumission.</s></p>
+<p><s xml:id="o.j1.a1661.m09.s059"><lb n="15"/>Peut estre a t il permis ce qui est arrivé pour le bien de cette mai<lb n="16" break="no"/>son, afin d'en donner encore une meilleure odeur au public, et
+<lb n="17"/>de <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> mettre en meilleure estime quand toutes les choses seront paci<lb n="18" break="no"/>fiées.</s>
+<s xml:id="o.j1.a1661.m09.s060">C'est à quoi j'espere que cette persecution servira quoique je
+<lb n="19"/>ne veüille pas appeller ce qui se passe de ce nom, et que vous ne
+<lb n="20"/>deviez pas l'appeller aussi, et estimer des persecuteurs ceux qui
+<lb n="21"/>ont agi, au contraire <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> devez croire qu'ils ont bonne intention.</s>
+<s xml:id="o.j1.a1661.m09.s061"><lb n="22"/>Il y auroit à redire que <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> eussiez ce sentiment <choice><abbr>principalem<hi rend="sup">t</hi></abbr><expan>principalement</expan></choice> des
+<lb n="23"/>puissances, et il est certain que le Roy et ceux du conseil ne veulent point
+<lb n="24"/>persecuter des filles <choice><abbr>R<hi rend="sup">ses</hi></abbr><expan>Religieuses</expan></choice>, au contraire ils souhaiteroient de les pro<lb n="25" break="no"/>teger et de les defendre <choice><abbr>hautem<hi rend="sup">t</hi></abbr><expan>hautement</expan></choice>.</s>
+<s xml:id="o.j1.a1661.m09.s062">Ils ont voulu <choice><abbr>seulem<hi rend="sup">t</hi></abbr><expan>seulement</expan></choice> s'eclaircir
+<lb n="26"/>sur le soupçon qu'on avoit de vous ; nous leur devons cet éclairciss<lb n="27" break="no"/>ment, et vous le leur devez aussi.</s>
+<s xml:id="o.j1.a1661.m09.s063">Vous vivez sous leur gouvernement,
+<lb n="28"/>c'est pourquoi vous leur devez soumission et respect.</s>
+<s xml:id="o.j1.a1661.m09.s064"><unclear>Quoi si</unclear> les choses
+<lb n="29"/>n'ont pu estre sans affliction, il ne faut point que vos cœurs en
+<lb n="30"/>demeurent ulcerez contre personne.</s>
+<s xml:id="o.j1.a1661.m09.s065">Il faut mettre tout cela
+<lb n="31"/>au pied de la croix.</s>
+<s xml:id="o.j1.a1661.m09.s066">Dieu l'a voulu, si ç'a esté pour sa plus grande
+<lb n="32"/>gloire à la bonne heure aussi.</s>
+<s xml:id="o.j1.a1661.m09.s067">Je croi que vous devez <choice><abbr>principalem<hi rend="sup">t</hi></abbr><expan>principalement</expan></choice>
+<lb n="33"/>prendre garde de ne point temoigner de plaintes et de <choice><abbr>ressentim<hi rend="sup">t</hi></abbr><expan>ressentiment</expan></choice>
+<lb n="34"/>au dehors aux personnes qui <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> peuvent venir voir, <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> vos parens
+<lb n="35"/>et les autres.</s>
+<s xml:id="o.j1.a1661.m09.s068">On peut bien temoigner de la douleur, mais sans
+<lb n="36"/>aversion contre personne.</s>
+<s xml:id="o.j1.a1661.m09.s069">Voila <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> je croi que vous en devez
+<lb n="37"/>user.</s>
+<s xml:id="o.j1.a1661.m09.s070"><fw type="catch" place="bottom">L'aprés</fw><pb n="43v" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f50.item"/><lb n="1"/>L'aprés dinée <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice> pria <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Doyen de prendre la peine de voir les
+<lb n="2"/>Reliques qu'on nous a données depuis peu avec les attestations, afin de les
+<lb n="3"/>confirmer, afin qu'on put ensuite les honorer en public.</s>
+<s xml:id="o.j1.a1661.m09.s071">Il en fit dresse<supplied reason="reliure">r</supplied>
+<lb n="4"/>un procez verbal par <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> Roger qu'il avoit fait venir exprez, et demeu<lb n="5" break="no"/>ra 3. h. entieres dans notre avant chœur avec beaucoup de charité,
+<lb n="6"/>de bonté, et de patience pour <choice><abbr>f.</abbr><expan>faire</expan></choice> une <choice><abbr>atesta<hi rend="sup">on</hi></abbr><expan>atestation</expan></choice> <choice><abbr>g<hi rend="sup">nale</hi></abbr><expan>generale</expan></choice> de toutes.</s></p>
+<p><s xml:id="o.j1.a1661.m09.s072"><lb n="7"/>Cependant <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> Bail estant entré dans le Chœur, voulut voir la grill<supplied reason="reliure">e</supplied>
+<lb n="8"/>de <choice><abbr>M<hi rend="sup">e</hi></abbr><expan>Madame</expan></choice> de Sablé qu'on avoit murée, de quoi il témoigna estre fort sa<lb n="9" break="no"/>tisfait, et qu'on avoit eu raison de donner cet ordre, et repeta plusieurs
+<lb n="10"/>fois que cette ouverture sur nous estoit bien particuliere.</s>
+<s xml:id="o.j1.a1661.m09.s073">On lui repre<lb n="11" break="no"/>senta l'incommodité de <choice><abbr>M<hi rend="sup">e</hi></abbr><expan>Madame</expan></choice> la Marquise, qu'elle avoit obtenu cette
+<lb n="12"/>permission de <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> l'Evesque de Toul pour lors grand vicaire et nostr<supplied reason="reliure">e</supplied>
+<lb n="13"/>Superieur, et que de plus elle ne la faisoit jamais ouvrir que pour elle
+<lb n="14"/>seule, ou pour des personnes qui avoient droit d'entrer dans le Monas<lb n="15" break="no"/>tere, <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> Mademoiselle pour qui elle l'avoit fait ouvrir deux fois,
+<lb n="16"/>et pour <choice><abbr>M<hi rend="sup">e</hi></abbr><expan>Madame</expan></choice> de Longueville, ce qu'elle n'a pas mesme fait sans la
+<lb n="17"/>permission de <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice>.</s>
+<s xml:id="o.j1.a1661.m09.s074">A tout cela il ne donna que la mesme reponse, que
+<lb n="18"/>c'estoit une chose bien particuliere.</s>
+<s xml:id="o.j1.a1661.m09.s075">Pour celle de <choice><abbr>M<hi rend="sup">e</hi></abbr><expan>Madame</expan></choice> de Guemené
+<lb n="19"/>il dit qu'il n'y avoit pas une grande necessité de la murer.</s>
+<s xml:id="o.j1.a1661.m09.s076">Il est à
+<lb n="20"/>remarquer que <choice><abbr>co<hi rend="sup">e</hi></abbr><expan>comme</expan></choice> <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> parlions une fois à <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> Bail de ce qui <del rend="strikethrough">se passoit</del>
+<lb n="21"/>s'estoit passé à notre egard, il dit qu'il ne falloit pas manquer de
+<lb n="22"/>mettre cela dans nos annales.</s></p>
+<p><s xml:id="o.j1.a1661.m09.s077"><lb n="23"/>Le 9. de <choice><abbr>Sept<hi rend="sup">e</hi></abbr><expan>Septembre</expan></choice> il vint ici un <choice><abbr>ho<hi rend="sup">e</hi></abbr><expan>homme</expan></choice> se disant estre envoyé de la part
+<lb n="24"/>de <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Tellier, et ayant demandé des nouvelles de la santé de <choice><abbr>N. M.</abbr><expan>Nostre Mere</expan></choice>
+<lb n="25"/>Il pria qu'on lui ouvrit la grille du Chœur selon l'ordre qu'il en
+<lb n="26"/>avoit receu de <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Tellier, <choice><abbr>p<hi rend="sup">r</hi></abbr><expan>pour</expan></choice> voir si rien n'y manquoit.</s>
+<s xml:id="o.j1.a1661.m09.s078">Il voulut
+<lb n="27"/>parler à la Sacristine, et lui demanda un memoire de toutes les
+<lb n="28"/>choses qu'on avoit besoin pour l'Eglise, parceque <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> et <choice><abbr>Mad<hi rend="sup">e</hi></abbr><expan>Madame</expan></choice> le Tell<supplied reason="reliure">ier</supplied>
+<lb n="29"/>lui avoient donné charge d'y pourvoir.</s>
+<s xml:id="o.j1.a1661.m09.s079">On lui repondit qu'il se mes<lb n="30" break="no"/>prenoit, et <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> prenoit <choice><abbr>asseurem<hi rend="sup">t</hi></abbr><expan>asseurement</expan></choice> pour d'autres.</s>
+<s xml:id="o.j1.a1661.m09.s080">Il dit que non et qu<supplied reason="reliure">e</supplied>
+<lb n="31"/>c'estoit en l'honneur de la <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Epine ; et qu'il y avoit peu de jours
+<lb n="32"/>que <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Prince entretenant le Roy des miracles qui se faisoient
+<lb n="33"/>par cette <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Relique, et lui disant qu'elle devoit estre conservée
+<lb n="34"/>avec grande decence, le Roi donna charge à <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> le Tellier de s'in<lb n="35" break="no"/>former si elle l'estoit ainsi et de donner pour cela ce qui seroit neces<lb n="36" break="no"/>saire.</s></p>
+<p><s xml:id="o.j1.a1661.m09.s081"><lb n="37"/>On le remercia en disant que nous n'avions besoin de rien et esti<fw type="catch" place="bottom">ons conte</fw><pb n="44r" facs="https://gallica.bnf.fr/ark:/12148/btv1b9063803w/f50.item"/><fw type="folio" place="top-right">44.</fw><lb n="1" break="no"/>ons contentes de <choice><abbr>n<hi rend="sup">re</hi></abbr><expan>nostre</expan></choice> pauvreté, mais que s'il plaisoit à <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> et <choice><abbr>M<hi rend="sup">e</hi></abbr><expan>Madame</expan></choice> le Tellier de
+<lb n="2"/>s'employer pour <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice> faire avoir la paix, que ce seroit une grande charité.</s>
+<s xml:id="o.j1.a1661.m09.s082">Cet
+<lb n="3"/><choice><abbr>ho<hi rend="sup">e</hi></abbr><expan>homme</expan></choice> répondit, la paix, hé quoi ne l'avez <choice><abbr>v<hi rend="sup">s</hi></abbr><expan>vous</expan></choice> pas.</s>
+<s xml:id="o.j1.a1661.m09.s083">Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Angelique qui
+<lb n="4"/>lui parloit lui dit, Hé quoi, <add place="above"><choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice></add> vous estes le seul qui ignoriez ce qui se passe.</s>
+<s xml:id="o.j1.a1661.m09.s084"><lb n="5"/>Il repondit alors qu'il <add place="above">en</add> avoit bien entendu dire quelque chose au Val de
+<lb n="6"/>Grace ; et aprés cela s'en retourna sans que l'on comprit à quel dessein
+<lb n="7"/>il venoit.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j1.a1661.m09">
+<pb n="40v"/>
+<p><s xml:id="m.j1.a1661.m09.s001" corresp="#o.j1.a1661.m09.s001">Le vendredi 2 septembre, ils vinrent ensemble sur les sept heures et demie du matin et entrèrent au chapitre pour achever la visite.</s>
+<s xml:id="m.j1.a1661.m09.s002" corresp="#o.j1.a1661.m09.s002">M. le doyen parla le premier en ces termes.</s></p>
+<p type="piece"><s xml:id="m.j1.a1661.m09.s003" corresp="#o.j1.a1661.m09.s003">Mes très chères sœurs, ayant par la grâce de Dieu achevé la visite que nous avions commencée en ce monastère-ci et en celui des Champs, je me réjouis de n'avoir qu'à louer Dieu et à le remercier de les avoir trouvés dans l'état où nous pensions bien qu'ils étaient ; et en mon particulier je me sens obligé de le louer de tout mon cœur de ce que nous n'y avons trouvé que des sujets d'édification.</s>
+<s xml:id="m.j1.a1661.m09.s004" corresp="#o.j1.a1661.m09.s004">Nous vous avons toutes trouvées dans un grand désir de plaire à Dieu, dans une grande exactitude à pratiquer vos règles et vos constitutions, dans une grande soumission à vos supérieures ; et surtout nous y avons trouvé une grande union les unes avec les autres et une grande charité.</s>
+<pb n="41r"/><s xml:id="m.j1.a1661.m09.s005" corresp="#o.j1.a1661.m09.s005">Nous n'y avons trouvé aucune religieuse qui ne nous ait témoigné, les unes après les autres, de l'amour pour sa vocation, et qui ne soit dans le désir de s'avancer ; et si nous avions quelque chose à vous dire, ce ne serait que pour vous exhorter à continuer et à persévérer dans toutes les bonnes pratiques où vous êtes, et dans les bonnes instructions qu'on vous a données.</s>
+<s xml:id="m.j1.a1661.m09.s006" corresp="#o.j1.a1661.m09.s006">Pour ce qui est des soupçons qu'on avait contre vous, nous avons trouvé qu'ils étaient sans fondement, et qu'il n'y en avait aucune qui ne fût bien établie dans la vraie foi.</s>
+<s xml:id="m.j1.a1661.m09.s007" corresp="#o.j1.a1661.m09.s007">Car nous croyons que vous nous avez informés avec toute sorte de sincérité de vos sentiments, et que vous n'aurez pas voulu trahir vos consciences et faire un mensonge pour éviter de tomber dans le soupçon.</s>
+<s xml:id="m.j1.a1661.m09.s008" corresp="#o.j1.a1661.m09.s008">Ainsi, croyant que vous nous avez parlé dans une vérité tout entière, nous pouvons assurer qu'il n'en est rien de toutes les choses dont on vous a accusées.</s>
+<s xml:id="m.j1.a1661.m09.s009" corresp="#o.j1.a1661.m09.s009">Nous avions bien ce sentiment de la pureté de votre foi, mais il était nécessaire [?] de faire cette visite pour vous purger des soupçons mal fondés qu'on en avait.</s>
+<s xml:id="m.j1.a1661.m09.s010" corresp="#o.j1.a1661.m09.s010">J'espère qu'elle sera utile.</s>
+<s xml:id="m.j1.a1661.m09.s011" corresp="#o.j1.a1661.m09.s011">Pour ce qui est des personnes au sujet desquelles on avait pris ces soupçons de vous, j'en ai dit en particulier aux personnes qui ont ici soin de votre conduite ce que j'en ai cru devoir dire.</s>
+<s xml:id="m.j1.a1661.m09.s012" corresp="#o.j1.a1661.m09.s012">Il n'est pas nécessaire d'en parler à vous autres ici.</s>
+<s xml:id="m.j1.a1661.m09.s013" corresp="#o.j1.a1661.m09.s013">Tout ce que j'ai présentement à vous dire, c'est que vous continuiez d'estimer la conduite que vous avez eue, et que vous vous mainteniez dans la pratique des choses dont on vous a instruites, pour vous avancer de jour en jour et vous rendre plus agréables à Dieu.</s></p>
+<p><s xml:id="m.j1.a1661.m09.s014" corresp="#o.j1.a1661.m09.s014">Après que M. le doyen eut cessé de parler, il fit signe à M. Bail de dire ce qu'il avait à nous dire, ce qu'il fit en cette sorte.</s></p>
+<p type="piece"><s xml:id="m.j1.a1661.m09.s015" corresp="#o.j1.a1661.m09.s015">Mes très chères sœurs en la charité de Notre-Seigneur Jésus-Christ, je vous parlai à l'ouverture de cette visite des chefs principaux de cette mauvaise doctrine de laquelle on vous accusait, et j'y fus contraint, parce qu'ayant à répondre de votre foi, nous ne le pouvions faire qu'après avoir fait un examen le plus exact qu'il nous serait possible de toutes choses ; et l'examen ne pouvait être exact si on ne vous avait informées des choses sur lesquelles on vous devait examiner, et desquelles vous étiez soupçonnées avec raison.</s>
+<s xml:id="m.j1.a1661.m09.s016" corresp="#o.j1.a1661.m09.s016">Cela m'obligea à vous parler de la manière que je fis ; mais maintenant que nous avons fait cet examen dans toutes les formes et avec l'exactitude qu'on pouvait désirer, je suis obligé de rendre grâces à Dieu de vous avoir trouvées exemptes des opinions qu'on vous avait imputées.</s>
+<pb n="41v"/><s xml:id="m.j1.a1661.m09.s017" corresp="#o.j1.a1661.m09.s017">Nous n'avons rien trouvé dans vos examens qui ait pu vous rendre coupables sur ce sujet ; et même vous avez toutes paru effrayées, et avez abhorré une si dangereuse doctrine aussitôt que je vous en ai parlé.</s>
+<s xml:id="m.j1.a1661.m09.s018" corresp="#o.j1.a1661.m09.s018">Je loue Dieu de tout mon cœur et lui en rends des actions de grâces infinies ; je vous en congratule, je vous en félicite ; car quelle plus grande merveille, qu'ayant été environnées depuis si longtemps de personnes suspectes et soupçonnées, non sans sujet, d'être dans ces mauvais sentiments, vous vous soyez conservées dans la pureté de la foi de l'Église !</s>
+<s xml:id="m.j1.a1661.m09.s019" corresp="#o.j1.a1661.m09.s019">Dieu vous a protégées, il vous a préservées de tomber par un miracle plus grand que tous ceux qu'il a faits en ce lieu par la sainte Épine.</s>
+<s xml:id="m.j1.a1661.m09.s020" corresp="#o.j1.a1661.m09.s020">Que Dieu, qui vous a fait une si grande grâce, soit excellemment loué ; que tous les anges du ciel lui en donnent des millions de bénédictions, que tous les saints l'en glorifient et nous aident à l'en remercier.</s>
+<s xml:id="m.j1.a1661.m09.s021" corresp="#o.j1.a1661.m09.s021">Il nous a délivrés en cela d'une grande peine ; car, s'il eût été vrai que quelques-unes de vous eussent été dans ces sentiments, qu'eût-ce été ? Au lieu d'avoir affaire à des épouses de Jésus-Christ, nous eussions trouvé des personnes aliénées de Dieu, c'est-à-dire engagées au diable ; et de plus il eût été très difficile de vous remettre dans la bonne voie.</s>
+<s xml:id="m.j1.a1661.m09.s022" corresp="#o.j1.a1661.m09.s022">Car l'une eût dit : « Je tiens saint Augustin pour mon docteur » ; l'autre : « J'ai saint Paul pour mon défenseur. »</s>
+<s xml:id="m.j1.a1661.m09.s023" corresp="#o.j1.a1661.m09.s023">Une autre aurait trouvé quelque autre raison, et ainsi vous vous seriez rebellées.</s>
+<s xml:id="m.j1.a1661.m09.s024" corresp="#o.j1.a1661.m09.s024">Et que serait-il arrivé de tout cela ?</s>
+<s xml:id="m.j1.a1661.m09.s025" corresp="#o.j1.a1661.m09.s025">Il eût fallu procéder à des peines canoniques ; il eût fallu ôter le voile à l'une, séquestrer l'autre, enfermer les autres dans d'autres lieux, enfin faire des choses étranges.</s>
+<s xml:id="m.j1.a1661.m09.s026" corresp="#o.j1.a1661.m09.s026">Dieu soit donc loué, qui nous a délivrés de ces grandes peines, et vous aussi ; car cela ne nous eût pas été plus agréable qu'à vous, et nous n'avons que des actions de grâces à lui rendre de ce que votre foi est pure et orthodoxe.</s>
+<s xml:id="m.j1.a1661.m09.s027" corresp="#o.j1.a1661.m09.s027">Mais néanmoins l'obligation que nous avons de travailler autant qu'il nous est possible à vous élever au plus haut comble de la perfection m'oblige à vous donner quelques avis importants dans cette action capitulaire.</s>
+<s xml:id="m.j1.a1661.m09.s028" corresp="#o.j1.a1661.m09.s028">J'ai remarqué dans vos examens, et par vos réponses qui sont encore par écrit et que vous avez toutes signées, deux choses en quoi vous avez besoin d'être redressées : l'une qui regarde la doctrine, et l'autre les mœurs.</s></p>
+<p><s xml:id="m.j1.a1661.m09.s029" corresp="#o.j1.a1661.m09.s029">La première, qui regarde la doctrine, c'est que, vous ayant demandé presque à toutes dans vos examens particuliers si Dieu donnait sa grâce à tous les hommes, votre réponse la plus commune a été qu'il la donne à tous ceux qui la lui demandent.</s>
+<s xml:id="m.j1.a1661.m09.s030" corresp="#o.j1.a1661.m09.s030">Or cette réponse est véritable en un sens, mais non pas en tous les sens.</s>
+<s xml:id="m.j1.a1661.m09.s031" corresp="#o.j1.a1661.m09.s031">Je veux croire que vous l'avez prise dans le bon sens ; mais cependant il faut vous en instruire pour une autre fois, si on vous interrogeait.</s>
+<pb n="42r"/><s xml:id="m.j1.a1661.m09.s032" corresp="#o.j1.a1661.m09.s032">Car premièrement il faudrait demander de quelle grâce on entend parler, savoir si c'est de la grâce prévenante et excitante, ou de la grâce actuelle, car il y a bien de la différence.</s>
+<s xml:id="m.j1.a1661.m09.s033" corresp="#o.j1.a1661.m09.s033">Premièrement, si vous parlez de la grâce excitante, c'est une réponse qui favorise l'hérésie semi-pélagienne que des prêtres de Marseille avaient semée par la France, par laquelle ils donnaient à l'homme les principes de son salut ; ce n'est pas nous qui commençons à nous sauver, c'est Dieu qui commence notre salut par ses grâces prévenantes, par lesquelles il attire à lui non seulement ceux qui le prient, mais ceux qui ne pensent point à lui, et convertit les plus grands pécheurs, selon cette parole d'Isaïe, comme l'explique saint Augustin : Inventus sum a non quaerentibus me, « J'ai été trouvé de ceux qui ne me cherchaient pas, je me suis découvert à ceux qui ne pensaient pas à moi. »</s></p>
+<p><s xml:id="m.j1.a1661.m09.s034" corresp="#o.j1.a1661.m09.s034">Secondement, cette réponse traîne après soi je ne sais quoi [?] qui favorise l'hérésie du temps, parce qu'en disant que Dieu donne sa grâce à ceux qui le prient, cela ne s'entend pas d'une prière telle quelle, mais d'une prière ardente et fervente, dont peu de personnes sont capables ; d'où il s'ensuit que Dieu ne donne sa grâce qu'à peu de personnes, qui est ce que ces docteurs enseignent.</s>
+<s xml:id="m.j1.a1661.m09.s035" corresp="#o.j1.a1661.m09.s035">Enfin, cette réponse peut avoir aussi un sens véritable, et je veux croire que c'est celui que vous avez eu, qui est que Dieu donne sa grâce à tous ceux qui la lui demandent pour faire le bien, résister au mal et s'avancer dans la vertu, et qu'ainsi c'est notre faute lorsque nous ne nous avançons pas dans les grandes vertus.</s>
+<s xml:id="m.j1.a1661.m09.s036" corresp="#o.j1.a1661.m09.s036">Néanmoins, cette réponse ayant des sens qui favorisent l'erreur, il n'en faut point user ; mais ce qu'il faut croire et répondre en semblable occasion, c'est que Dieu donne sa grâce à tous les adultes, si ce n'est qu'ils y mettent opposition, suivant le sentiment de l'Église.</s></p>
+<p><s xml:id="m.j1.a1661.m09.s037" corresp="#o.j1.a1661.m09.s037">Quant à l'autre point, qui touche votre conduite, c'est qu'il me semble qu'au lieu de faire bon usage de cette occasion, il se glisse dans vos cœurs de petites semences d'animosité, de haine, de ressentiment, qui pourraient aller peu à peu jusqu'à la malveillance contre les personnes que vous croyez avoir part à ce qui se passe.</s>
+<s xml:id="m.j1.a1661.m09.s038" corresp="#o.j1.a1661.m09.s038">Pardonnez-moi, mes chères sœurs en la charité de Notre-Seigneur, si je vous dis ceci, mais c'est l'affection et le désir de vous porter au comble de la perfection qui m'y porte : vous êtes religieuses, mes chères sœurs, et par conséquent obligées de tendre à la perfection et même à la sainteté.</s>
+<pb n="42v"/><s xml:id="m.j1.a1661.m09.s039" corresp="#o.j1.a1661.m09.s039">Notre-Seigneur dit dans l'Évangile à tous les chrétiens : Diligite inimicos vestros, benefacite his qui oderunt vos, orate pro persequentibus vos ; « aimez vos ennemis, faites du bien à ceux qui vous persécutent ».</s>
+<s xml:id="m.j1.a1661.m09.s040" corresp="#o.j1.a1661.m09.s040">Mais vous êtes bien plus obligées à pratiquer ce précepte, puisque vous devez vous exercer à toute sorte de vertus.</s>
+<s xml:id="m.j1.a1661.m09.s041" corresp="#o.j1.a1661.m09.s041">Ainsi, au lieu de ces petites animosités que je vois qui se glissent dans vos cœurs, je voudrais que vous priassiez beaucoup Dieu pour ces personnes, et que vous leur portassiez toute sorte de respect.</s></p>
+<p><s xml:id="m.j1.a1661.m09.s042" corresp="#o.j1.a1661.m09.s042">Vous deviez avoir joie de cette rencontre comme d'une épreuve que Dieu vous envoie pour exercer votre vertu.</s>
+<s xml:id="m.j1.a1661.m09.s043" corresp="#o.j1.a1661.m09.s043">Ne savez-vous pas que, pour être couronné, il faut vaincre ; que, pour vaincre, il faut combattre ; et que, pour combattre, il faut être attaqué ?</s></p>
+<p><s xml:id="m.j1.a1661.m09.s044" corresp="#o.j1.a1661.m09.s044">Il n'y a point de juste qui n'ait souffert, et qui ne se soit montré doux, débonnaire et mansuet dans ses souffrances.</s>
+<s xml:id="m.j1.a1661.m09.s045" corresp="#o.j1.a1661.m09.s045">« Qui est celui des saints, dit saint Jérôme, qui ait été couronné sans avoir été éprouvé par une infinité de persécutions et accablé sous le poids d'une infinité de souffrances ? Fais-en la recherche tant que tu voudras, tu n'en trouveras pas un qui n'ait eu de grandes peines et de grands démêlés. »</s>
+<s xml:id="m.j1.a1661.m09.s046" corresp="#o.j1.a1661.m09.s046">« Il n'y a que Salomon qui ait été parfaitement heureux en ce monde, et pour cela, dit saint Jérôme, il est peut-être damné dans les enfers. »</s>
+<s xml:id="m.j1.a1661.m09.s047" corresp="#o.j1.a1661.m09.s047">Abraham a été tenté pour être trouvé juste.</s>
+<s xml:id="m.j1.a1661.m09.s048" corresp="#o.j1.a1661.m09.s048">Job a été affligé, et de quels maux ! jusqu'à être persécuté de ses amis mêmes ; mais, puisque nous en sommes sur Job, il faut que je vous fasse remarquer que Dieu ne commença à le rétablir dans sa première bonne fortune que lorsqu'il eut offert des sacrifices pour ses amis [?].</s>
+<s xml:id="m.j1.a1661.m09.s049" corresp="#o.j1.a1661.m09.s049">Les apôtres et les martyrs, que n'ont-ils point souffert ? Et comment ont-ils souffert ? Avec patience, avec mansuétude et débonnaireté.</s>
+<s xml:id="m.j1.a1661.m09.s050" corresp="#o.j1.a1661.m09.s050">Et le saint des saints, Notre-Seigneur Jésus-Christ, que n'a-t-il point souffert ?</s>
+<s xml:id="m.j1.a1661.m09.s051" corresp="#o.j1.a1661.m09.s051">Il est mort sur une croix entre deux méchants.</s>
+<s xml:id="m.j1.a1661.m09.s052" corresp="#o.j1.a1661.m09.s052">Voilà la voie par où il le faut suivre : par celle de la croix bien portée.</s>
+<s xml:id="m.j1.a1661.m09.s053" corresp="#o.j1.a1661.m09.s053">Rien n'arrive par cas fortuit : Nihil in terra sine causa fit, et de humo non egredietur dolor.</s>
+<s xml:id="m.j1.a1661.m09.s054" corresp="#o.j1.a1661.m09.s054">« Rien ne se fait sans cause, dit Job ; nos afflictions ne sont pas comme les exhalaisons qui sortent de la terre » : elles ont une cause plus haute, qui est la providence de Dieu, qui nous veut éprouver.</s>
+<s xml:id="m.j1.a1661.m09.s055" corresp="#o.j1.a1661.m09.s055">Ainsi vous ne devez point chercher d'autre cause de tout ce qui se passe que la volonté de Dieu ; vous devez excuser les intentions de ceux qui agissent, et présupposer qu'ils n'ont autre dessein que de vous tirer du mal si vous y êtes, ou de faire connaître votre innocence à ceux qui vous y croient.</s>
+<pb n="43r"/><s xml:id="m.j1.a1661.m09.s056" corresp="#o.j1.a1661.m09.s056">Cela n'empêche pas qu'en souffrant ainsi avec mansuétude vous ne puissiez faire ce qui se peut raisonnablement et avec prudence pour vous rétablir, et que nous ne le fassions aussi en levant tous les soupçons qu'on a de vous.</s></p>
+<p><s xml:id="m.j1.a1661.m09.s057" corresp="#o.j1.a1661.m09.s057">Après qu'il eut achevé, il présenta à M. le doyen les articles de la visite, dont M. le doyen fit la lecture ; ensuite de quoi il nous dit : « J'ai eu peu de choses à ordonner dans cette visite, ayant égard à la précédente qui vous a été faite ; aussi je vous exhorte à continuer d'observer les règlements, si vous l'avez déjà fait, ou à les embrasser avec ferveur, si vous vous connaissez être tombées dans la négligence à l'égard de quelques-uns.</s>
+<s xml:id="m.j1.a1661.m09.s058" corresp="#o.j1.a1661.m09.s058">Ce qui me reste à vous dire, c'est d'oublier tout le passé, estimant que Dieu l'a permis, puisque, comme vous a dit M. Bail, rien ne se fait sans sa volonté : un cheveu ne tombe pas seulement de votre tête sans qu'il le veuille ; à plus forte raison devons-nous croire que les rencontres importantes n'arrivent que par son ordre ; vous êtes donc obligées de vous y soumettre avec humilité et soumission.</s></p>
+<p><s xml:id="m.j1.a1661.m09.s059" corresp="#o.j1.a1661.m09.s059">Peut-être a-t-il permis ce qui est arrivé pour le bien de cette maison, afin d'en donner encore une meilleure odeur au public, et de vous mettre en meilleure estime quand toutes les choses seront pacifiées.</s>
+<s xml:id="m.j1.a1661.m09.s060" corresp="#o.j1.a1661.m09.s060">C'est à quoi j'espère que cette persécution servira, quoique je ne veuille pas appeler ce qui se passe de ce nom, et que vous ne deviez pas l'appeler ainsi non plus, ni estimer persécuteurs ceux qui ont agi ; au contraire, vous devez croire qu'ils ont bonne intention.</s>
+<s xml:id="m.j1.a1661.m09.s061" corresp="#o.j1.a1661.m09.s061">Il y aurait à redire que vous eussiez ce sentiment, principalement des puissances ; et il est certain que le roi et ceux du conseil ne veulent point persécuter des filles religieuses ; au contraire, ils souhaiteraient de les protéger et de les défendre hautement.</s>
+<s xml:id="m.j1.a1661.m09.s062" corresp="#o.j1.a1661.m09.s062">Ils ont voulu seulement s'éclaircir sur le soupçon qu'on avait de vous ; nous leur devons cet éclaircissement, et vous le leur devez aussi.</s>
+<s xml:id="m.j1.a1661.m09.s063" corresp="#o.j1.a1661.m09.s063">Vous vivez sous leur gouvernement, c'est pourquoi vous leur devez soumission et respect.</s>
+<s xml:id="m.j1.a1661.m09.s064" corresp="#o.j1.a1661.m09.s064">Que si [?] les choses n'ont pu être sans affliction, il ne faut point que vos cœurs en demeurent ulcérés contre personne.</s>
+<s xml:id="m.j1.a1661.m09.s065" corresp="#o.j1.a1661.m09.s065">Il faut mettre tout cela au pied de la croix.</s>
+<s xml:id="m.j1.a1661.m09.s066" corresp="#o.j1.a1661.m09.s066">Dieu l'a voulu ; si ç'a été pour sa plus grande gloire, à la bonne heure aussi.</s>
+<s xml:id="m.j1.a1661.m09.s067" corresp="#o.j1.a1661.m09.s067">Je crois que vous devez principalement prendre garde de ne point témoigner de plaintes et de ressentiment au dehors aux personnes qui vous peuvent venir voir, comme vos parents et les autres.</s>
+<s xml:id="m.j1.a1661.m09.s068" corresp="#o.j1.a1661.m09.s068">On peut bien témoigner de la douleur, mais sans aversion contre personne.</s>
+<s xml:id="m.j1.a1661.m09.s069" corresp="#o.j1.a1661.m09.s069">Voilà comme je crois que vous en devez user. »</s>
+<pb n="43v"/><s xml:id="m.j1.a1661.m09.s070" corresp="#o.j1.a1661.m09.s070">L'après-dînée, notre Mère pria M. le doyen de prendre la peine de voir les reliques qu'on nous a données depuis peu avec les attestations, afin de les confirmer, et qu'on pût ensuite les honorer en public.</s>
+<s xml:id="m.j1.a1661.m09.s071" corresp="#o.j1.a1661.m09.s071">Il en fit dresser un procès-verbal par M. Roger, qu'il avait fait venir exprès, et demeura trois heures entières dans notre avant-chœur avec beaucoup de charité, de bonté et de patience pour faire une attestation générale de toutes.</s></p>
+<p><s xml:id="m.j1.a1661.m09.s072" corresp="#o.j1.a1661.m09.s072">Cependant M. Bail, étant entré dans le chœur, voulut voir la grille de Mme de Sablé qu'on avait murée, de quoi il témoigna être fort satisfait, disant qu'on avait eu raison de donner cet ordre ; et il répéta plusieurs fois que cette ouverture sur nous était bien particulière.</s>
+<s xml:id="m.j1.a1661.m09.s073" corresp="#o.j1.a1661.m09.s073">On lui représenta l'incommodité de Mme la marquise ; qu'elle avait obtenu cette permission de M. l'évêque de Toul, pour lors grand vicaire et notre supérieur ; et que de plus elle ne la faisait jamais ouvrir que pour elle seule, ou pour des personnes qui avaient droit d'entrer dans le monastère, comme Mademoiselle, pour qui elle l'avait fait ouvrir deux fois, et pour Mme de Longueville, ce qu'elle n'a pas même fait sans la permission de notre Mère.</s>
+<s xml:id="m.j1.a1661.m09.s074" corresp="#o.j1.a1661.m09.s074">À tout cela il ne donna que la même réponse, que c'était une chose bien particulière.</s>
+<s xml:id="m.j1.a1661.m09.s075" corresp="#o.j1.a1661.m09.s075">Pour celle de Mme de Guémené, il dit qu'il n'y avait pas une grande nécessité de la murer.</s>
+<s xml:id="m.j1.a1661.m09.s076" corresp="#o.j1.a1661.m09.s076">Il est à remarquer que, comme nous parlions une fois à M. Bail de ce qui s'était passé à notre égard, il dit qu'il ne fallait pas manquer de mettre cela dans nos annales.</s></p>
+<p><s xml:id="m.j1.a1661.m09.s077" corresp="#o.j1.a1661.m09.s077">Le 9 de septembre, il vint ici un homme se disant envoyé de la part de M. le Tellier ; et, ayant demandé des nouvelles de la santé de notre Mère, il pria qu'on lui ouvrît la grille du chœur, selon l'ordre qu'il en avait reçu de M. le Tellier, pour voir si rien n'y manquait.</s>
+<s xml:id="m.j1.a1661.m09.s078" corresp="#o.j1.a1661.m09.s078">Il voulut parler à la sacristine et lui demanda un mémoire de toutes les choses dont on avait besoin pour l'église, parce que M. et Mme le Tellier lui avaient donné charge d'y pourvoir.</s>
+<s xml:id="m.j1.a1661.m09.s079" corresp="#o.j1.a1661.m09.s079">On lui répondit qu'il se méprenait, et nous prenait assurément pour d'autres.</s>
+<s xml:id="m.j1.a1661.m09.s080" corresp="#o.j1.a1661.m09.s080">Il dit que non, et que c'était en l'honneur de la sainte Épine ; et qu'il y avait peu de jours que M. le Prince, entretenant le roi des miracles qui se faisaient par cette sainte relique et lui disant qu'elle devait être conservée avec grande décence, le roi avait donné charge à M. le Tellier de s'informer si elle l'était ainsi, et de donner pour cela ce qui serait nécessaire.</s></p>
+<p><pb n="44r"/><s xml:id="m.j1.a1661.m09.s081" corresp="#o.j1.a1661.m09.s081">On le remercia en disant que nous n'avions besoin de rien et étions contentes de notre pauvreté, mais que, s'il plaisait à M. et à Mme le Tellier de s'employer pour nous faire avoir la paix, ce serait une grande charité.</s>
+<s xml:id="m.j1.a1661.m09.s082" corresp="#o.j1.a1661.m09.s082">Cet homme répondit : « La paix ? Hé quoi, ne l'avez-vous pas ? »</s>
+<s xml:id="m.j1.a1661.m09.s083" corresp="#o.j1.a1661.m09.s083">Ma sœur Angélique, qui lui parlait, lui dit : « Hé quoi, monsieur, vous êtes le seul qui ignoriez ce qui se passe ! »</s>
+<s xml:id="m.j1.a1661.m09.s084" corresp="#o.j1.a1661.m09.s084">Il répondit alors qu'il en avait bien entendu dire quelque chose au Val-de-Grâce ; et après cela il s'en retourna, sans que l'on comprît à quel dessein il venait.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

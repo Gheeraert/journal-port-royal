@@ -1,0 +1,1705 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j3.a1666.m10">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. III : octobre 1666 (fol. 220v–244r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17776</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b525094090</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j3.a1666.m10">
+<pb n="220v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f446.item"/>
+<head><s xml:id="o.j3.a1666.m10.s001"><lb n="1"/>39. Acte Du 28 Oct. 1666.</s></head>
+<p><s xml:id="o.j3.a1666.m10.s002"><lb n="2"/>Nous Soussignées Abbesse et Religieuses
+<lb n="3"/>de l'Abbaye et Monastere de <choice><abbr>P.R.</abbr><expan>Port-Royal</expan></choice> du Saint
+<lb n="4"/>Sacrement, aiant representé par notre acte
+<lb n="5"/>du 31. Juillet dernier ce qui s'est passé au sujet
+<lb n="6"/>de la mort de feue notre Sœur Marguerite de
+<lb n="7"/><choice><abbr>S<hi rend="sup">te.</hi></abbr><expan>Sainte</expan></choice> Gertrude, croions encor devoir informer de
+<lb n="8"/>ce qui vient d'arriver au sujet de celle d'une
+<lb n="9"/>autre de nos Sœurs nommée <choice><abbr>S<hi rend="sup">r.</hi></abbr><expan>Sœur</expan></choice> Françoise de
+<lb n="10"/><choice><abbr>S<hi rend="sup">te.</hi></abbr><expan>Sainte</expan></choice> Ludgarde, sachant que nous sommes
+<lb n="11"/>en cela redevables à l'Eglise, qui auroit sujet de
+<lb n="12"/>se plaindre si nous n'avions fait ce qui depend
+<lb n="13"/>de nous pour lui donner à connoître au moins
+<lb n="14"/>quelque jour la pieté et la crainte de Dieu
+<lb n="15"/>avec laquelle sont decedées des personnes
+<lb n="16"/>qui étant reduites dans la derniere captivité
+<lb n="17"/>sont enfin demeurées opprimées par la violence
+<lb n="18"/>de leurs ennemis, qui s'efforcent pendant
+<lb n="19"/>qu'ils les tiennent ainsi renfermées de les
+<lb n="20"/>decrier par les plus cruelles calomnies en les
+<lb n="21"/>faisant passer dans l'esprit des simples pour des
+<lb n="22"/>desobeissantes, des rebelles et des heretiques.</s>
+<s xml:id="o.j3.a1666.m10.s003"><lb n="23"/>Or pour ce faire et aussi demander justice et
+<lb n="24"/>reparation, nous ne nous arreterons point à
+<lb n="25"/>chercher des termes exagerans.</s>
+<s xml:id="o.j3.a1666.m10.s004">Ce que nous avons
+<lb n="26"/>à dire sont des faits si extraordinaires qu'ils parlent
+<fw type="catch" place="bottom">d'eux</fw><pb n="221r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f447.item"/><fw type="folio" place="top-right">221.</fw><lb n="1"/>d'eux mêmes et nous sommes persuadées que le
+<lb n="2"/>simple recit que nous en ferons sera plus que
+<lb n="3"/>suffisant pour attirer sur nous la compassion de
+<lb n="4"/>toutes les personnes équitables.</s>
+<s xml:id="o.j3.a1666.m10.s005">Nous ne doutons
+<lb n="5"/>point que si l'on a été touché en aprenant l'aban<lb n="6" break="no"/>donnement où notre <choice><abbr>susd.</abbr><expan>susdite</expan></choice> Sœur Marguerite
+<lb n="7"/>de Sainte Gertrude a été reduite, on ne le soit
+<lb n="8"/>beaucoup davantage en voyant le recit de ce
+<lb n="9"/>qui s'est passé en la mort de notre susditte <choice><abbr>S<hi rend="sup">r.</hi></abbr><expan>Sœur</expan></choice>
+<lb n="10"/>Françoise de <choice><abbr>S<hi rend="sup">te.</hi></abbr><expan>Sainte</expan></choice> Ludgarde dont l'extremité
+<lb n="11"/>de la maladie ayant été de plusieurs jours
+<lb n="12"/>n'a pas servi par sa durée à lui procurer
+<lb n="13"/>plus de graces, mais au contraire ne lui a donné
+<lb n="14"/>et à nous aussi qu'un sujet de ressentir plus
+<lb n="15"/>vivement la conduite que l'on tenoit envers
+<lb n="16"/>elle et qui a été telle qu'elle pourroit passer
+<lb n="17"/>pour incroïable.</s></p>
+<p><s xml:id="o.j3.a1666.m10.s006"><lb n="18"/>Pour donc commencer <add place="above">en</add> informer nous
+<lb n="19"/>dirons premierement que Dieu ayant fait
+<lb n="20"/>la grace à notre ditte Sœur de naître de
+<lb n="21"/>parens fort chretiens et qui menoient dans le
+<lb n="22"/>monde une vie aussi reglée que des religieuses,
+<lb n="23"/>elle est entrée en ce Monastere à l'âge de 17.
+<lb n="24"/>ans, où elle a toujours donné beaucoup de
+<lb n="25"/>sujets d'edification par l'exacte observance
+<lb n="26"/>de toutes les regles qu'elle pratiquoit avec
+<lb n="27"/>une parfaite simplicité et droiture de
+<lb n="28"/>cœur.</s>
+<s xml:id="o.j3.a1666.m10.s007">Mais Dieu la voulant apeler à lui
+<fw type="catch" place="bottom">a</fw><pb n="221v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f448.item"/><lb n="1"/>a permis qu'elle soit tombée malade le Jeudi
+<lb n="2"/>26. Août dernier, et lui a donné dès lors le
+<lb n="3"/>mouvement de se preparer à la mort.</s>
+<s xml:id="o.j3.a1666.m10.s008">Nean<lb n="4" break="no"/>moins elle n'a point demandé qu'on envoyât
+<lb n="5"/>exprès pour elle à <choice><abbr>Mgr</abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> sachant bien
+<lb n="6"/>qu'elle n'avoit pas sujet de rien attendre de
+<lb n="7"/>lui, après le refus qu'il avoit fait depuis peu
+<lb n="8"/>d'envoier un Confesseur pour une de nos <choice><abbr>S<hi rend="sup">rs.</hi></abbr><expan>Sœurs</expan></choice>
+<lb n="9"/>extremement malade.</s>
+<s xml:id="o.j3.a1666.m10.s009">C'est pourquoi jugeant
+<lb n="10"/>bien qu'elle ne se pouvoit pas promettre qu'il
+<lb n="11"/>lui fut plus favorable, elle temoigna à <choice><abbr>N.M.</abbr><expan>Notre Mere</expan></choice>
+<lb n="12"/>Abbesse qu'elle étoit prête de parler au Sieur
+<lb n="13"/>Soupiche tant pour lui demander de recevoir
+<lb n="14"/>les <choice><abbr>SS.</abbr><expan>Saints</expan></choice> Sacremens quoiqu'elle fut assurée
+<lb n="15"/>de son refus que pour avoir en lui un temoin
+<lb n="16"/>de sa disposition qu'elle vouloit lui declarer
+<lb n="17"/>afin que regardant toute l'Eglise en sa personne
+<lb n="18"/>elle l'assurât qu'elle mouroit dans son union
+<lb n="19"/>et dans sa foy et dans la resolution de preferer
+<lb n="20"/>la crainte de Dieu à celle des hommes.</s>
+<s xml:id="o.j3.a1666.m10.s010"><lb n="21"/>La fievre de <choice><abbr>notred.</abbr><expan>notredite</expan></choice> Sœur étant beaucoup
+<lb n="22"/>augmentée le septieme jour de sa maladie
+<lb n="23"/>qui étoit le <choice><abbr>1<hi rend="sup">er.</hi></abbr><expan>premier</expan></choice> du present mois de Septembre,
+<lb n="24"/>notre Mere fit entrer ledit Sieur Soupiche
+<lb n="25"/>qui l'aiant trouvée dans l'assoupissement
+<lb n="26"/>et sans connoissance ne put lui parler et
+<lb n="27"/>prit pour pretexte de ce qu'il lui refusoit les
+<lb n="28"/><choice><abbr>SS.</abbr><expan>Saints</expan></choice> Sacremens qu'on l'avoit apellé trop tard.</s>
+<s xml:id="o.j3.a1666.m10.s011"><fw type="catch" place="bottom">On</fw><pb n="222r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f449.item"/><fw type="folio" place="top-right">222.</fw><lb n="1"/><supplied reason="reliure">O</supplied>n lui fit voir celle de nos Sœurs pour laquelle
+<lb n="2"/>nous venons de dire que <choice><abbr>led.</abbr><expan>ledit</expan></choice> <choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice> avoit
+<lb n="3"/>refusé un Confesseur, et qui étoit encore bien mal,
+<lb n="4"/>comme aussi une autre malade à chacune
+<lb n="5"/>desquelles il refusa les <choice><abbr>SS.</abbr><expan>Saints</expan></choice> Sacremens, après
+<lb n="6"/>qu'il les eut exhortées à la signature et qu'elles
+<lb n="7"/>eurent declaré les raisons de conscience qui les
+<lb n="8"/>empechoient de la pouvoir faire.</s>
+<s xml:id="o.j3.a1666.m10.s012">La Mere
+<lb n="9"/>Prieure qui l'accompagnoit lui demanda
+<lb n="10"/>sur quelle autorité il se fondoit pour faire ce
+<lb n="11"/>refus; vû qu'il nous avoit dit au Parloir quel<lb n="12" break="no"/>ques jours auparavant savoir le 23 Août en
+<lb n="13"/>presence du Sieur du Saugey d'un des
+<lb n="14"/>Gardes et du Sieur Hilaire, qu'il n'avoit reçu
+<lb n="15"/>aucun ordre immediat de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> ni de
+<lb n="16"/>vive voix ni par écrit de quelle sorte il se
+<lb n="17"/>devoit conduire, et qu'il disoit même n'avoir
+<lb n="18"/>pas eu permission d'entrer dans le Monastere
+<lb n="19"/>ni d'exercer aucune fonction envers nous,
+<lb n="20"/>sinon depuis un mois que <choice><abbr>led.</abbr><expan>ledit</expan></choice> <choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice>
+<lb n="21"/>lui avoit fait dire par un des gardes du Roi
+<lb n="22"/>qu'il lui donnoit tout le pouvoir qu'il avoit
+<lb n="23"/>lui même pour assister les Religieuses saines
+<lb n="24"/>et malades, qui le demanderoient, à quoi le
+<lb n="25"/><choice><abbr>S.</abbr><expan>Sieur</expan></choice> du Saugey avoit ajouté, que c'étoit par la
+<lb n="26"/>même voye que le <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Soupiche avoit été
+<lb n="27"/>suffisamment instruit de la conduite qu'il
+<lb n="28"/>devoit tenir, le même Garde aiant ajouté
+<fw type="catch" place="bottom">q</fw><pb n="222v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f450.item"/><lb n="1"/>que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> lui donnoit le pouvoir d'admi<lb n="2" break="no"/>nistrer les Sacremens a condition qu'il lui
+<lb n="3"/>raportât une belle et bonne Signature de
+<lb n="4"/>toutes celles qui les demanderoient.</s>
+<s xml:id="o.j3.a1666.m10.s013"><choice><abbr>Led.</abbr><expan>Ledit</expan></choice> <choice><abbr>S.</abbr><expan>Sieur</expan></choice>
+<lb n="5"/>Soupiche avoua a la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Prieure qu'il n'avoit
+<lb n="6"/>point reçu d'autre ordre <choice><abbr>dud.</abbr><expan>dudit</expan></choice> <choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> Archeveque
+<lb n="7"/>que celui là qu'il lui avoit mandé par un
+<lb n="8"/>Garde, mais qu'il etoit tres suffisant et qu'il
+<lb n="9"/>n'en avoit pas besoin d'autre.</s>
+<s xml:id="o.j3.a1666.m10.s014">Nous lui
+<lb n="10"/>representames combien il etoit étrange
+<lb n="11"/>qu'il pût avoir ce sentiment et qu'il ne
+<lb n="12"/>vit pas quel renversement c'étoit dans l'ordre
+<lb n="13"/>Ecclesiastique qu'un Pretre reçût le pouvoir
+<lb n="14"/>d'absoudre ou de condaner les ames par
+<lb n="15"/>l'entremise d'un homme de guerre et que
+<lb n="16"/>dans une chose aussi importante qu'étoit
+<lb n="17"/>celle de refuser les Sacremens à des
+<lb n="18"/>Religieuses, il se contentât de l'instruction
+<lb n="19"/>que lui avoit donné un Garde du Roy,
+<lb n="20"/>sans s'informer de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> lui même
+<lb n="21"/>de quelle sorte il s'y devoit conduire.</s>
+<s xml:id="o.j3.a1666.m10.s015">Il
+<lb n="22"/>repliqua qu'il le savoit de la bouche dudit
+<lb n="23"/>Seigneur <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice>, l'aiant oui dans la Cour
+<lb n="24"/>de notre Maison de Paris qui en parloit
+<lb n="25"/>à d'autres Ecclesiastiques.</s>
+<s xml:id="o.j3.a1666.m10.s016">Nous eumes beau
+<lb n="26"/>lui representer tout ce qu'il y avoit de deraison<lb n="27" break="no"/>nable dans ce procedé de se fonder sur
+<lb n="28"/>des oui-dire pour agir comme il faisoit dans
+<fw type="catch" place="bottom">la</fw><pb n="223r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f451.item"/><fw type="folio" place="top-right">223.</fw><lb n="1"/>la fonction la plus redoutable et la plus
+<lb n="2"/>importante de son ministere, telle qu'est
+<lb n="3"/>celle de refuser les assistances de l'Eglise à
+<lb n="4"/>des personnes qui ont vecu dans la pieté et
+<lb n="5"/>qui meurent dans sa communion.</s>
+<s xml:id="o.j3.a1666.m10.s017">Il n'eut
+<lb n="6"/>que la meme chose a dire et dit qu'il avoit
+<lb n="7"/>des ordres suffisans et qu'il agissoit avec
+<lb n="8"/>autant d'autorité que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> en avoit
+<lb n="9"/>lui même, parce qu'il lui avoit mandé qu'il
+<lb n="10"/>lui donnoit tout son pouvoir.</s></p>
+<p><s xml:id="o.j3.a1666.m10.s018"><lb n="11"/>Le lendemain matin <choice><abbr>2e</abbr><expan>second</expan></choice> du même mois
+<lb n="12"/>notre susdite Sœur Françoise de Sainte
+<lb n="13"/>Ludgarde étant revenue de son <choice><abbr>assoupissemt.</abbr><expan>assoupissement</expan></choice>
+<lb n="14"/>et se trouvant dans une parfaite liberté
+<lb n="15"/>d'esprit, elle demanda à parler audit Sieur
+<lb n="16"/>auquel elle declara en peu de mots ses
+<lb n="17"/>sentimens, le supliant ensuite de lui
+<lb n="18"/>accorder les Sacremens qu'il lui refusa, disa<supplied reason="reliure">nt</supplied>
+<lb n="19"/>qu'elle n'avoit pas la disposition necessaire
+<lb n="20"/>pour les recevoir.</s>
+<s xml:id="o.j3.a1666.m10.s019">A quoi elle repartit qu'elle
+<lb n="21"/><supplied reason="reliure">ne</supplied> croioit ni pouvoir aporter une meilleure
+<lb n="22"/>disposition que celle de ne vouloir point
+<lb n="23"/><supplied reason="reliure">o</supplied>ffenser Dieu, et que pour ce qui étoit de la
+<lb n="24"/>signature qu'on lui demandoit elle etoit
+<lb n="25"/>persuadée ne la pouvoir faire sans commettre
+<lb n="26"/>trois pechez mortels, et que d'ailleurs elle savoit
+<lb n="27"/>qu'on ne pouvoit sans injustice lui denier
+<lb n="28"/>les <choice><abbr>SS.</abbr><expan>Saints</expan></choice> Sacremens pour ce sujet aiant rendu
+<fw type="catch" place="bottom">dans</fw><pb n="223v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f452.item"/><lb n="1"/>dans tous nos actes qui sont publics un
+<lb n="2"/>temoignage plus que suffisant de la sincerité
+<lb n="3"/>de notre foy, aussi bien que de notre soumis<lb n="4" break="no"/>sion à l'Eglise et meme à nos Superieurs
+<lb n="5"/>dans toutes les choses où notre conscience n'est
+<lb n="6"/>pas blessée.</s>
+<s xml:id="o.j3.a1666.m10.s020"><choice><abbr>Ledt</abbr><expan>Ledit</expan></choice> <choice><abbr>S.</abbr><expan>Sieur</expan></choice> persista a lui refuser
+<lb n="7"/>les <choice><abbr>S.</abbr><expan>Saints</expan></choice> Sacremens si elle ne vouloit signer et
+<lb n="8"/>fit ce qu'il put pour la troubler et lui faire
+<lb n="9"/>croire que le refus qu'il lui faisoit la priveroit
+<lb n="10"/>de la misericorde de Dieu.</s>
+<s xml:id="o.j3.a1666.m10.s021">Mais elle lui
+<lb n="11"/>repondit dans une grande tranquilité que la
+<lb n="12"/>disposition où elle se trouvoit par la grace de
+<lb n="13"/>Dieu de ne le vouloir point offenser la mettoit
+<lb n="14"/>dans un grand repos, puisqu'aiant desiré et
+<lb n="15"/>demandé de tout son cœur les <choice><abbr>SS.</abbr><expan>Saints</expan></choice> Sacremens
+<lb n="16"/>elle avoit fait de son côté tout ce qui dependoit
+<lb n="17"/>d'elle, que pour lui il avoit bien plus de
+<lb n="18"/>sujet de craindre le comte qu'il seroit obligé
+<lb n="19"/>de rendre à Dieu pour ce refus, duquel elle lui
+<lb n="20"/>declara qu'elle apeloit au tribunal de <choice><abbr>J. C.</abbr><expan>Jesus Christ</expan></choice> où
+<lb n="21"/>elle le citoit pour comparoitre après elle,
+<lb n="22"/>prenant a temoins de son apel celles d'entre
+<lb n="23"/>nous qui etoient presentes.</s>
+<s xml:id="o.j3.a1666.m10.s022"><choice><abbr>Ledt</abbr><expan>Ledit</expan></choice> <choice><abbr>S.</abbr><expan>Sieur</expan></choice> repondit
+<lb n="24"/>avec assurance qu'il seroit prêt d'y comparoitre
+<lb n="25"/>quand il plairoit a Dieu de l'y apeler, puis
+<lb n="26"/>il voulut commencer a dire a la malade les
+<lb n="27"/>mêmes choses qu'il lui avoit deja dites; mais
+<lb n="28"/>la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Prieure qui étoit auprès d'elle et à qui
+<fw type="catch" place="bottom">N.e</fw><pb n="224r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f453.item"/><fw type="folio" place="top-right">224.</fw><lb n="1"/>Notre Mere Abbesse qui se trouvoit mal avoit
+<lb n="2"/>donné charge d'accompagner <choice><abbr>Led.</abbr><expan>Ledit</expan></choice> <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Soupiche
+<lb n="3"/>le suplia que puisqu'il ne vouloit accorder
+<lb n="4"/>aucune grace a notre Sœur, aumoins il
+<lb n="5"/>n'augmentât pas son mal en l'obligeant de
+<lb n="6"/>parler davantage avec la peine extreme qu'il
+<lb n="7"/>voioit qu'elle y avoit.</s>
+<s xml:id="o.j3.a1666.m10.s023">+ Et ensuite on le pria de
+<lb n="8"/>declarer positivement la raison de son refus,
+<lb n="9"/>et si en nous commandant la Signature
+<lb n="10"/>on exigeoit aussi la creance du fait contesté,
+<lb n="11"/>ou si on nous vouloit obliger de mentir à l'Eglise
+<lb n="12"/>et a prendre le nom de Dieu et les Saints
+<lb n="13"/>Evangiles a temoins du faux serment que
+<lb n="14"/>nous ferions en l'attestant sans le croire.</s>
+<s xml:id="o.j3.a1666.m10.s024">A quoi
+<lb n="15"/>il repondit, Selon qu'il est porté par l'acte ci<lb n="16" break="no"/>joint qui fut dressé à l'heure même pour être
+<lb n="17"/>par lui confirmé ou desavoué (voyez l'acte
+<lb n="18"/>precedent jusque et compris la <gap reason="illisible"/> ligne.)</s>
+<s xml:id="o.j3.a1666.m10.s025">cet
+<lb n="19"/>Acte aiant été écrit pendant que <choice><abbr>led.</abbr><expan>ledit</expan></choice> <choice><abbr>Ecclesiast.</abbr><expan>Ecclesiastique</expan></choice>
+<lb n="20"/>etoit encore aupres du lit de la malade, on lui
+<lb n="21"/>en fit aussitôt la lecture afin qu'il le confir<lb n="22" break="no"/>mât s'il ne vouloit point donner d'explication
+<lb n="23"/>ou retracter ce qu'il avoit dit.</s>
+<s xml:id="o.j3.a1666.m10.s026">Il demeura d'accord
+<lb n="24"/>de tout et persista dans le refus qu'il faisoit
+<lb n="25"/>à la malade.</s>
+<s xml:id="o.j3.a1666.m10.s027">La <choice><abbr>M.</abbr><expan>Mere</expan></choice> Prieure et Souprieure
+<lb n="26"/>lui representerent que puisqu'il n'avoit point
+<lb n="27"/>reçu d'ordre exprès de <choice><abbr>Mr</abbr><expan>Monsieur</expan></choice> de Paris pour
+<lb n="28"/>nous refuser les Sacremens à la mort, et que
+<fw type="catch" place="bottom">led.</fw><pb n="224v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f454.item"/><lb n="1"/>ledit <choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> lui avoit donné (à ce qu'il disoit) autant
+<lb n="2"/>de pouvoir qu'il en a lui meme il lui etoit
+<lb n="3"/>donc libre d'user plus equitablement de ce
+<lb n="4"/>pouvoir, et d'accorder quelque grace à notre <choice><abbr>S.</abbr><expan>Sœur</expan></choice>
+<lb n="5"/>malade.</s>
+<s xml:id="o.j3.a1666.m10.s028">Mais il repondit que cela seroit
+<lb n="6"/>contraire aux intentions <choice><abbr>dud.</abbr><expan>dudit</expan></choice> <choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice>, et refusa
+<lb n="7"/>encore de les lui demander disant que ses
+<lb n="8"/>ordres etoient suffisans, et qu'il n'avoit point
+<lb n="9"/>besoin d'en avoir de nouveaux.</s>
+<s xml:id="o.j3.a1666.m10.s029">Il quitta ainsi
+<lb n="10"/>notredite Sœur et s'en alla voir notre chere
+<lb n="11"/>Mere Agnés, laquelle aiant eu la nuit un
+<lb n="12"/>accés de fievre, nous craignions qu'il ne
+<lb n="13"/>commençat de maladie, et il n'y en a point
+<lb n="14"/>de petite a son grand age.</s>
+<s xml:id="o.j3.a1666.m10.s030">Elle avoit demandé
+<lb n="15"/>a le voir pour savoir de lui s'il ne lui
+<lb n="16"/>accorderoit aucune grace, s'il arrivoit qu'elle
+<lb n="17"/>vint a etre plus mal.</s>
+<s xml:id="o.j3.a1666.m10.s031">Or ledit <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Soupiche
+<lb n="18"/>n'eut non plus d'egard a sa vertu et a son
+<lb n="19"/>merite qu'a tout le reste.</s>
+<s xml:id="o.j3.a1666.m10.s032">Il prit pour
+<lb n="20"/>pretexte de son refus que nous étions
+<lb n="21"/>interdites, et quoique notre Mere lui
+<lb n="22"/>representât qu'il n'etoit pas vrai que nous
+<lb n="23"/>le fussions, et qu'on lui dit que quand meme
+<lb n="24"/>nous l'aurions eté ce pretendu interdit n'auroit
+<lb n="25"/>eté que pour un tems, les Sentences du<lb n="26" break="no"/>dit <choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> <choice><abbr>Arch.</abbr><expan>Archevêque</expan></choice> ne portant point que nous
+<lb n="27"/>serions privées des Sacremens à la vie, et à
+<lb n="28"/>la mort. Il continua de dire qu'il ne les
+<fw type="catch" place="bottom">accorderoit</fw><pb n="225r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f455.item"/><fw type="folio" place="top-right">225.</fw><lb n="1"/>accorderoit point sans la Signature.</s>
+<s xml:id="o.j3.a1666.m10.s033">Surquoy on le
+<lb n="2"/>pressa encore de s'expliquer après qu'on eut fait la
+<lb n="3"/>lecture a la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Agnes du 2 septembre dont il étoit
+<lb n="4"/>demeuré d'accord, et auquel il ne trouva encore
+<lb n="5"/>rien a redire, sinon qu'il s'excusa du refus qu'il
+<lb n="6"/>avoit fait a <choice><abbr>lad.</abbr><expan>ladite</expan></choice> <choice><abbr>Sr</abbr><expan>Sœur</expan></choice> malade d'aller trouver <choice><abbr>Mr</abbr><expan>Monsieur</expan></choice>
+<lb n="7"/>de Paris, en disant qu'il ne le pouvoit pas,
+<lb n="8"/><choice><abbr>led.</abbr><expan>ledit</expan></choice> <choice><abbr>S.</abbr><expan>Sieur</expan></choice> du Saugey étant alors absent.</s>
+<s xml:id="o.j3.a1666.m10.s034">Nous
+<lb n="9"/>suprimerons ici pour abreger tout ce qui fut
+<lb n="10"/>dit de part et d'autre en cette rencontre dont
+<lb n="11"/>nous avons dressé une plus ample relation, quoi<lb n="12" break="no"/>qu'il fut tres propre a faire voir l'injustice de
+<lb n="13"/>cette exaction de Signature, que ceux mêmes
+<lb n="14"/>qui en sont les ministres ne sçauroient apuier
+<lb n="15"/>sur aucun principe où ils se puissent <choice><abbr>seulemt</abbr><expan>seulement</expan></choice>
+<lb n="16"/>tenir avec quelque fermeté étant contraints
+<lb n="17"/>d'en changer et de ceder souvent aux raisons
+<lb n="18"/>qu'on leur oppose parce qu'ils ne savent qu'y
+<lb n="19"/>repliquer, et ne laissent pas de demeurer
+<lb n="20"/>aveuglement attachez a cette obeissance
+<lb n="21"/>aveugle, qu'ils veulent être un motif suffi<lb n="22" break="no"/>sant pour nous obliger a étoufer toutes les
+<lb n="23"/>lumieres de la conscience et de la raison.</s>
+<s xml:id="o.j3.a1666.m10.s035">Or le
+<lb n="24"/><choice><abbr>S.</abbr><expan>Sieur</expan></choice> Soupiche ayant demeuré environ une
+<lb n="25"/>demie heure auprès de nôtre Mere Agnés:
+<lb n="26"/>la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Prieure lui dit: <choice><abbr>Mr</abbr><expan>Monsieur</expan></choice> etes vous donc
+<lb n="27"/>resolu en quelque état que la Mere ou nos
+<lb n="28"/>Malades puissent être de leur refuser toute
+<fw type="catch" place="bottom">sorte</fw><pb n="225v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f456.item"/><lb n="1"/>toute sorte de graces?</s>
+<s xml:id="o.j3.a1666.m10.s036">Oui, ma Mere, repondit il,
+<lb n="2"/>tant qu'elles ne voudront point signer, on ne leur
+<lb n="3"/>donnera point les sacremens.</s>
+<s xml:id="o.j3.a1666.m10.s037"><choice><abbr>Mr</abbr><expan>Monsieur</expan></choice>, repondirent
+<lb n="4"/>la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Prieure et Souprieure, nous vous
+<lb n="5"/>declarons que nous en apelons au Tribunal
+<lb n="6"/>de <choice><abbr>J. C.</abbr><expan>Jesus Christ</expan></choice> et a tous les autres où nous pourons
+<lb n="7"/>etre entendues, et que comme filles de l'Eglise
+<lb n="8"/>et de la Mere Agnés nous demandons justice
+<lb n="9"/>au nom de ces deux Meres et que nous apelons
+<lb n="10"/>de la part de <choice><abbr>n. M. Abb.</abbr><expan>notre Mere Abbesse</expan></choice> et de toutes nos
+<lb n="11"/>Sœurs principalement au tribunal de <choice><abbr>J. C.</abbr><expan>Jesus Christ</expan></choice>
+<lb n="12"/>où notre malade vous vient de citer.</s>
+<s xml:id="o.j3.a1666.m10.s038">Ayant
+<lb n="13"/>dit cela elles attendirent un peu pour voir
+<lb n="14"/>s'il ne repondroit pas mais il ne disoit mot.</s>
+<s xml:id="o.j3.a1666.m10.s039"><lb n="15"/>La <choice><abbr>M. P.</abbr><expan>Mere Prieure</expan></choice> ajouta: <choice><abbr>Mr</abbr><expan>Monsieur</expan></choice> je vous demande acte
+<lb n="16"/>de notre apel.</s>
+<s xml:id="o.j3.a1666.m10.s040">Ma Mere, repondit il, je ne
+<lb n="17"/>vous le donnerai pas.</s>
+<s xml:id="o.j3.a1666.m10.s041">Ensuite elle lui dit que
+<lb n="18"/>puisqu'il etoit absolument determiné a
+<lb n="19"/>refuser tout ce qu'on lui demandoit, on ne lui
+<lb n="20"/>donneroit point la peine d'entrer s'il arrivoit
+<lb n="21"/>que notre Malade vint a mourir.</s>
+<s xml:id="o.j3.a1666.m10.s042">Il repartit
+<lb n="22"/>que cela ne devoit point empecher, que l'on
+<lb n="23"/>changeoit quelque fois sur tout à l'extremité.</s>
+<s xml:id="o.j3.a1666.m10.s043"><lb n="24"/>On lui dit que s'il ne changeoit lui meme,
+<lb n="25"/>il ne devoit point attendre de changement
+<lb n="26"/>de notre part sur un sujet où il n'y a que
+<lb n="27"/>la conscience qui nous retient, et que l'aproche
+<lb n="28"/>de la mort ne pouvoit qu'augmenter <del rend="strikethrough">l'horreur</del>
+<fw type="catch" place="bottom">l'horreur</fw><pb n="226r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f457.item"/><fw type="folio" place="top-right">226.</fw><lb n="1"/>l'horreur du peché, et par consequent de la
+<lb n="2"/>Signature en des personnes qui ne craignent
+<lb n="3"/>que d'offenser Dieu, qu'ainsi nous ne croions
+<lb n="4"/>pas le devoir faire venir quand nous verrions
+<lb n="5"/>notre malade à l'extremité s'il n'avoit point
+<lb n="6"/>d'autre dessein que de l'inquieter, puis qu'en
+<lb n="7"/>cette derniere heure on a besoin d'etre exhortée
+<lb n="8"/>et fortifiée, et non d'avoir auprés de soy des
+<lb n="9"/>personnes dont la dureté et les menaces ne sont
+<lb n="10"/>propres qu'à exposer une ame ou au ressen<lb n="11" break="no"/>timent ou au desespoir, si Dieu ne la
+<lb n="12"/>soutenoit par une grace particuliere.</s>
+<s xml:id="o.j3.a1666.m10.s044">Il
+<lb n="13"/>repartit que nous ferions notre devoir de l'avertir
+<lb n="14"/>lorsqu'il y auroit des malades à l'extremité
+<lb n="15"/>et que pour lui il seroit toujours prêt
+<lb n="16"/>d'entrer pour les voir.</s>
+<s xml:id="o.j3.a1666.m10.s045">Ensuite on le suplia
+<lb n="17"/>de mander a <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> l'état de notre
+<lb n="18"/><choice><abbr>M.</abbr><expan>Mere</expan></choice> Agnes et des malades susdites, ce qu'il
+<lb n="19"/>promit alors quoiqu'il l'eut absolument
+<lb n="20"/>refusé peu auparavant.</s>
+<s xml:id="o.j3.a1666.m10.s046">Neanmoins il ne
+<lb n="21"/>se hata pas d'executer cette promesse.</s></p>
+<p><s xml:id="o.j3.a1666.m10.s047"><lb n="22"/>Le Dimanche suivant <choice><abbr>5e</abbr><expan>cinquième</expan></choice> du mois
+<lb n="23"/>la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Prieure et Souprieure <del rend="strikethrough">lui</del> demanderent
+<lb n="24"/>a lui parler de la part de notre <choice><abbr>M.</abbr><expan>Mere</expan></choice> Abbesse
+<lb n="25"/>en presence d'un des gardes pour savoir
+<lb n="26"/>s'il s'étoit donné la peine de mander a
+<lb n="27"/><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> l'état de nos malades.</s>
+<s xml:id="o.j3.a1666.m10.s048">Il
+<lb n="28"/>repondit que non, et que cela n'étoit pas
+<fw type="catch" place="bottom">nec</fw><pb n="226v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f458.item"/><lb n="1"/>necessaire.</s>
+<s xml:id="o.j3.a1666.m10.s049">La <choice><abbr>M.</abbr><expan>Mere</expan></choice> Prieure repliqua que rien
+<lb n="2"/>ne le pouvoit etre davantage, et que l'occasion
+<lb n="3"/>étoit assez importante, qu'il savoit que notre
+<lb n="4"/>Sœur qui se mouroit l'en avoit conjuré
+<lb n="5"/>instamment, et qu'encore qu'il le lui eut
+<lb n="6"/>refusé, il s'étoit depuis engagé à le faire
+<lb n="7"/>de sorte que nous nous étions reposées sur sa
+<lb n="8"/>parole.</s>
+<s xml:id="o.j3.a1666.m10.s050">Il desavoua fortement que la malade
+<lb n="9"/>l'eut prié d'ecrire a <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> de son état
+<lb n="10"/>et pour l'en convaincre on fut obligé de
+<lb n="11"/>faire relire encore en sa presence l'acte qui
+<lb n="12"/>avoit été dressé devant lui sur ce sujet
+<lb n="13"/>et qu'on lui avoit deja lu deux fois comme
+<lb n="14"/>nous avons dit ci dessus sans qu'il l'eût osé
+<lb n="15"/>contredire.</s>
+<s xml:id="o.j3.a1666.m10.s051">Il ne put pas repliquer à cela.</s>
+<s xml:id="o.j3.a1666.m10.s052">Mais
+<lb n="16"/>le <choice><abbr>S.</abbr><expan>Sieur</expan></choice> du Saugey qui etoit present sans que
+<lb n="17"/>nous le seussions, parceque nous parlions les
+<lb n="18"/>grilles fermées, s'étant avancé pour parler
+<lb n="19"/>à la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Prieure et faire quelque offre de ses
+<lb n="20"/>services elle le remercia sans lui donner le
+<lb n="21"/>tems de s'expliquer, et l'on se retira de la
+<lb n="22"/>sorte, le <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Soupiche étant demeuré arreté
+<lb n="23"/>a refuser d'ecrire a <choice><abbr>Mgr</abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'Arch.</abbr><expan>l'Archevêque</expan></choice> assurant
+<lb n="24"/>qu'il savoit fort bien ses intentions et que
+<lb n="25"/>cela seroit superflu.</s>
+<s xml:id="o.j3.a1666.m10.s053">Neanmoins il changea
+<lb n="26"/>d'avis peu aprés et aiant fait demander la
+<lb n="27"/><choice><abbr>M. P.</abbr><expan>Mere Prieure</expan></choice> au parloir l'apresdiner, elle le fut
+<lb n="28"/>trouver accompagnée de la Souprieure.</s>
+<s xml:id="o.j3.a1666.m10.s054"><fw type="catch" place="bottom">Il</fw><pb n="227r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f459.item"/><fw type="folio" place="top-right">227.</fw><lb n="1"/>Il lui dit que depuis l'avoir quittée il avoit
+<lb n="2"/>ecrit a <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> et qu'il lui feroit voir ce
+<lb n="3"/>qu'il mandoit.</s>
+<s xml:id="o.j3.a1666.m10.s055">Il lut donc une partie de sa Lettre
+<lb n="4"/>dans laquelle il mandoit audit Seigneur, qu'il
+<lb n="5"/>n'auroit pas osé importuner sa Grandeur,
+<lb n="6"/>si les Religieuses ne l'avoient fort pressé de
+<lb n="7"/>lui faire savoir l'etat des malades, qu'il
+<lb n="8"/>les avoit vuës le Mecredy precedent, et en
+<lb n="9"/>avoit trouvé une tout à fait dans le delire;
+<lb n="10"/>mais que la connoissance lui étant <choice><abbr>entieremt.</abbr><expan>entierement</expan></choice>
+<lb n="11"/>revenuë le lendemain matin elle avoit
+<lb n="12"/>demandé à lui parler, et lui avoit declaré
+<lb n="13"/>tout d'abord qu'elle etoit resolue à ne point
+<lb n="14"/>signer, voiant clairement qu'elle ne le
+<lb n="15"/>pouvoit faire sans commettre trois pechez
+<lb n="16"/>mortels; qu'il s'etoit efforcé de lui persu<lb n="17" break="no"/>ader le contraire et de lui faire aprehender
+<lb n="18"/>de mourir sans Sacremens, mais qu'elle
+<lb n="19"/>lui avoit repondu qu'elle n'avoit point de
+<lb n="20"/>peur, puis qu'elle desiroit de les recevoir et
+<lb n="21"/>ne craignoit que d'offenser Dieu, et que
+<lb n="22"/>c'étoit lui Sieur Soupiche qui devoit bien
+<lb n="23"/>craindre le comte qu'il auroit a rendre de
+<lb n="24"/>ce refus devant le tribunal de <choice><abbr>J. C.</abbr><expan>Jesus Christ</expan></choice> Qu'ainsi
+<lb n="25"/>voiant qu'elle faisoit retomber sur lui tout
+<lb n="26"/>ce qu'il lui pouvoit dire, il l'avoit laissée
+<lb n="27"/>sans en avoir pu tirer autre chose et
+<lb n="28"/>n'avoit pas cru lui devoir accorder les <choice><abbr>Sacremēs.</abbr><expan>Sacremens.</expan></choice></s>
+<s xml:id="o.j3.a1666.m10.s056"><fw type="catch" place="bottom">C'est</fw><pb n="227v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f460.item"/><lb n="1"/>C'est à peu prés ce qu'il lui <choice><orig>put</orig><reg>plut</reg></choice> de lire sur
+<lb n="2"/>quoy la <choice><abbr>M. P.</abbr><expan>Mere Prieure</expan></choice> et <choice><abbr>Soup.</abbr><expan>Souprieure</expan></choice> lui representerent,
+<lb n="3"/>qu'elles l'avoient en outre prié de s'informer
+<lb n="4"/>dudit <choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice> sur l'exaction de la <choice><abbr>signatre.</abbr><expan>signature</expan></choice>
+<lb n="5"/>que lui <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Soupiche disoit ne nous etre point
+<lb n="6"/>commandée en la disposition où nous sommes;
+<lb n="7"/>mais seulement en certaine disposition qu'il
+<lb n="8"/>apparoit que lui même ne sait pas et qui
+<lb n="9"/>n'est pas comprise dans les ordres qu'il pretend
+<lb n="10"/>avoir reçus par les Gardes du Roy, et aussi
+<lb n="11"/>peu dans les Mandemens de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Paris.</s>
+<s xml:id="o.j3.a1666.m10.s057"><lb n="12"/>Mais quoi qu'on lui put dire il persista
+<lb n="13"/>deraisonnablement dans son refus et dit <choice><abbr>toujrs</abbr><expan>toujours</expan></choice>
+<lb n="14"/>qu'il n'avoit que faire de savoir de nouveau
+<lb n="15"/>les intentions dudit Seigneur dont il etoit assez
+<lb n="16"/>instruit, et avoit des ordres suffisans, a quoi il
+<lb n="17"/>ajouta enfin qu'outre cela il lui seroit inutile
+<lb n="18"/>de s'en informer a present, puisque nous lui
+<lb n="19"/>avions deja donné son congé, et qu'a l'avenir
+<lb n="20"/>ce seroit à ceux qui viendroient a sa place de
+<lb n="21"/>s'instruire de ce qu'ils auroient a faire.</s>
+<s xml:id="o.j3.a1666.m10.s058">On
+<lb n="22"/>lui repartit que l'état de <choice><abbr>n. S.</abbr><expan>notre Sœur</expan></choice> Françoise de
+<lb n="23"/><choice><abbr>S.</abbr><expan>Sainte</expan></choice> Ludgarde donnant sujet d'aprehender
+<lb n="24"/>quelque accident si promt qu'il ne permettroit
+<lb n="25"/>pas d'aller jusqu'à Paris pour savoir les
+<lb n="26"/>intentions <choice><abbr>dud.</abbr><expan>dudit</expan></choice> <choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice>, que cependant
+<lb n="27"/>lui <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Soupiche qui etoit encore ici seroit
+<lb n="28"/>coupable de l'avoir laissée mourir sans <choice><abbr>Sacremēs.</abbr><expan>Sacremens.</expan></choice></s>
+<s xml:id="o.j3.a1666.m10.s059"><fw type="catch" place="bottom">Il</fw><pb n="228r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f461.item"/><fw type="folio" place="top-right">228.</fw><lb n="1"/>Il demeura inflexible à tout cela.</s></p>
+<p><s xml:id="o.j3.a1666.m10.s060"><lb n="2"/>Le Lendemain Lundy notre <choice><abbr>susd.</abbr><expan>susdite</expan></choice> Sœur
+<lb n="3"/>qui avoit été tout le jour precedent dans l'assou<lb n="4" break="no"/>pissement commença d'avoir de la <choice><abbr>connoissce.</abbr><expan>connoissance</expan></choice>
+<lb n="5"/>et quoiqu'elle ne put parler de suite, elle ne
+<lb n="6"/>laissa pas de donner encore des preuves qu'elle
+<lb n="7"/>alloit a Dieu avec un sincere regret de ses
+<lb n="8"/>pechez, une parfaite confiance en sa mise<lb n="9" break="no"/>ricorde, et une veritable disposition de par<lb n="10" break="no"/>donner de tout son cœur a tous nos ennemis.</s>
+<s xml:id="o.j3.a1666.m10.s061"><lb n="11"/>Deplus elle rendit encore temoignage de
+<lb n="12"/>l'eloignement qu'elle avoit de la Signature
+<lb n="13"/>car aiant toujours repondu oui a plusieurs
+<lb n="14"/>choses qu'on lui avoit demandées, comme on
+<lb n="15"/>doutoit si elle ne disoit point cela par habitude
+<lb n="16"/>plutôt que par discernement pour voir ce qui
+<lb n="17"/>en etoit on lui demanda aussi si elle vouloit
+<lb n="18"/>bien signer, et aussitôt elle repondit avec
+<lb n="19"/>exclamation: <hi rend="underline">O que non</hi>.</s>
+<s xml:id="o.j3.a1666.m10.s062">Enfin le jour
+<lb n="20"/>arriva auquel Dieu la vouloit retirer de
+<lb n="21"/>ce monde, et couronner en elle les dons de sa
+<lb n="22"/>misericorde, comme nous avons sujet de le
+<lb n="23"/>croire.</s>
+<s xml:id="o.j3.a1666.m10.s063">Ce fut le Mardy <choice><abbr>7e</abbr><expan>septième</expan></choice> de ce mois.</s>
+<s xml:id="o.j3.a1666.m10.s064">Elle
+<lb n="24"/>entra en agonie à une heure apres minuit.</s>
+<s xml:id="o.j3.a1666.m10.s065"><lb n="25"/>On fut aussitot avertir nôtre <choice><abbr>M.</abbr><expan>Mere</expan></choice> Abbesse
+<lb n="26"/>qui se transporta auprès d'elle avec toute
+<lb n="27"/>la Communauté pour faire les prieres, et
+<lb n="28"/>notre Mere ne pouvant elle même les reciter
+<fw type="catch" place="bottom">tout</fw><pb n="228v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f462.item"/><lb n="1"/>tout haut a cause de son indisposition donna
+<lb n="2"/>charge à la <choice><abbr>M. P.</abbr><expan>Mere Prieure</expan></choice> de le faire, et en même tems
+<lb n="3"/>envoya la <choice><abbr>Soup.</abbr><expan>Souprieure</expan></choice> avertir le <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Soupiche de l'état
+<lb n="4"/>où etoit notre <choice><abbr>S.</abbr><expan>Sœur</expan></choice> pour savoir de lui s'il avoit
+<lb n="5"/>eu reponse de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Paris et s'il ne lui
+<lb n="6"/>accorderoit aucune grace.</s>
+<s xml:id="o.j3.a1666.m10.s066">Ledit <choice><abbr>S.</abbr><expan>Sieur</expan></choice> étant donc
+<lb n="7"/>venu au Tour demanda a entrer pour voir
+<lb n="8"/>notre <choice><abbr>S.</abbr><expan>Sœur</expan></choice> malade.</s>
+<s xml:id="o.j3.a1666.m10.s067">La <choice><abbr>Soup.</abbr><expan>Souprieure</expan></choice> lui demanda s'il
+<lb n="9"/>ne lui donneroit point l'extreme onction.</s>
+<s xml:id="o.j3.a1666.m10.s068"><lb n="10"/>Il dit qu'il la vouloit voir auparavant.</s>
+<s xml:id="o.j3.a1666.m10.s069">Elle le
+<lb n="11"/>suplia d'aporter les Saintes huiles en entrant,
+<lb n="12"/>ce qu'il ne voulut jamais faire, quoiqu'elle
+<lb n="13"/>lui representat qu'il ne lui nuiroit de rien
+<lb n="14"/>de les avoir aportées, quand même il ne
+<lb n="15"/>voudroit pas les lui donner, et qu'au cas qu'il
+<lb n="16"/>voulut bien lui accorder cette grace, il se
+<lb n="17"/>mettroit au hazard de ne le pouvoir faire s'il
+<lb n="18"/>falloit retourner à l'Eglise les querir, la malade
+<lb n="19"/>etant si bas qu'elle pouvoit expirer a tout
+<lb n="20"/>moment.</s>
+<s xml:id="o.j3.a1666.m10.s070">Il persista à les refuser et demanda
+<lb n="21"/>avec empressement qu'on le fit entrer.</s>
+<s xml:id="o.j3.a1666.m10.s071">Il
+<lb n="22"/>vint à la porte avec son surplis et étant
+<lb n="23"/>entré on lui presenta une etole laquelle il
+<lb n="24"/>ne voulut point mettre et l'aiant prise en
+<lb n="25"/>sa main il la remit sur une table</s>
+<s xml:id="o.j3.a1666.m10.s072">aussitot
+<lb n="26"/>qu'il arriva dans la Chambre de la Malade
+<lb n="27"/>on lui demanda s'il n'avoit aucune grace
+<lb n="28"/>a lui accorder!</s>
+<s xml:id="o.j3.a1666.m10.s073">Non, repondit il d'un ton severe
+<fw type="catch" place="bottom">on ne</fw><pb n="229r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f463.item"/><fw type="folio" place="top-right">229.</fw><lb n="1"/>on ne vous relâchera rien, et si vous ne rendez
+<lb n="2"/>votre soumission à l'Eglise, vous mourrez
+<lb n="3"/>sans Sacremens.</s>
+<s xml:id="o.j3.a1666.m10.s074">On lui demanda quels ordres
+<lb n="4"/>il avoit reçus de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'Archevêque, il dit qu'il
+<lb n="5"/>n'avoit pas sa Lettre et qu'il nous la liroit quand
+<lb n="6"/>nous voudrions.</s>
+<s xml:id="o.j3.a1666.m10.s075">Il s'aprocha de la malade
+<lb n="7"/>et lui prit la main qu'elle avoit dans le lit.</s>
+<s xml:id="o.j3.a1666.m10.s076"><lb n="8"/>Ma Sœur, lui cria t il, dites moi, à quoi pensez
+<lb n="9"/>vous, <add place="above">ne</add> pensez vous point à la mort de <choice><abbr>N. S. J. Ch.</abbr><expan>Notre Seigneur Jesus Christ</expan></choice>
+<lb n="10"/>donnez un mot de sa Passion, donnez moi des
+<lb n="11"/>marques de soumission à l'Eglise, dites moy
+<lb n="12"/>que vous vous repentez, donnez moy des marques
+<lb n="13"/>de penitence, dites moi que vous voulez vous
+<lb n="14"/>soumettre, serrez moi la main.</s>
+<s xml:id="o.j3.a1666.m10.s077">Ce qu'il <choice><abbr>recōm</abbr><expan>recom</expan></choice><lb n="15" break="no"/>mença plusieurs fois, quoique <choice><abbr>N. M.</abbr><expan>notre Mere</expan></choice> lui dit
+<lb n="16"/>qu'elle n'entendoit point, et que pour ce qui
+<lb n="17"/>etoit de savoir sa disposition, il pouvoit
+<lb n="18"/>s'assurer qu'elle n'en avoit point d'autre
+<lb n="19"/>que celle qu'elle avoit temoignée à lui même
+<lb n="20"/>dont elle avoit encore donné des preuves le
+<lb n="21"/>jour precedent.</s>
+<s xml:id="o.j3.a1666.m10.s078">Mais il ne cessa point de crier
+<lb n="22"/>aux oreilles de la malade disant qu'il ne
+<lb n="23"/>falloit qu'un moment, et se plaignant de
+<lb n="24"/>ce qu'on ne l'avoit point laissé seul quand
+<lb n="25"/>il lui avoit parlé.</s>
+<s xml:id="o.j3.a1666.m10.s079">Notre Mere le suplia
+<lb n="26"/>de lui donner l'extreme onction, et nous
+<lb n="27"/>joignimes toutes nos soupirs et nos larmes
+<lb n="28"/>pour l'en conjurer, et enfin nous lui
+<fw type="catch" place="bottom">rep.</fw><pb n="229v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f464.item"/><lb n="1"/>representâmes que s'il ne vouloit point accorder
+<lb n="2"/>cette grace, il feroit mieux de se retirer que de
+<lb n="3"/>demeurer là pour etre un sujet de tentation
+<lb n="4"/>a notre chere Sœur qu'il exposeroit, si elle
+<lb n="5"/>avoit de la connoissance, à avoir quelque ressen<lb n="6" break="no"/>timent de la dureté qu'il exerçoit contre elle.</s>
+<s xml:id="o.j3.a1666.m10.s080">Il
+<lb n="7"/>repondit qu'il n'y avoit point de dureté a la
+<lb n="8"/>conduite de l'Eglise, et que ce seroit une bonne
+<lb n="9"/>tentation que celle d'obeir à l'Eglise.</s>
+<s xml:id="o.j3.a1666.m10.s081">Notre Mere
+<lb n="10"/>lui presenta le Rituel et le suplia de faire
+<lb n="11"/>les prieres de l'agonie que nous avions deja
+<lb n="12"/>dites une fois.</s>
+<s xml:id="o.j3.a1666.m10.s082">Il le refusa absolument.</s>
+<s xml:id="o.j3.a1666.m10.s083">Elle
+<lb n="13"/>lui dit qu'il n'étoit donc pas necessaire qu'il se
+<lb n="14"/>donnât la peine de demeurer plus long tems.</s>
+<s xml:id="o.j3.a1666.m10.s084"><lb n="15"/>Il dit qu'il y vouloit être jusqu'à la fin, qu'il
+<lb n="16"/>ne faloit qu'un bon moment.</s>
+<s xml:id="o.j3.a1666.m10.s085">Ce qui ne
+<lb n="17"/>nous auroit pas peu incommodé, le respect que
+<lb n="18"/>nous portons a son caractere otant a nos
+<lb n="19"/>Meres la liberté de reciter toutes les prieres
+<lb n="20"/>que lui même auroit du dire, s'il ne leur
+<lb n="21"/>en avoit donné la permission, disant qu'
+<lb n="22"/>elles pouvoient prier Dieu tant qu'elles
+<lb n="23"/>voudroient, et leur cedant ainsi sa place pour
+<lb n="24"/>en prendre une qu'on n'oseroit exprimer
+<lb n="25"/>et que lui même ne marquoit que trop
+<lb n="26"/>clairement, aiant dit plusieurs fois qu'il
+<lb n="27"/>n'étoit là que pour attendre le moment
+<lb n="28"/>qu'il put tirer de la malade ce qu'il en desiroit,
+<fw type="catch" place="bottom">qui</fw><pb n="230r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f465.item"/><fw type="folio" place="top-right">230.</fw><lb n="1"/>qui n'etoit autre chose que de lui faire dire
+<lb n="2"/>qu'elle se repentoit de n'avoir pas signé: ce que
+<lb n="3"/>nous sommes persuadées qui feroit notre perte,
+<lb n="4"/>ne pouvant sans blesser la loi de Dieu et
+<lb n="5"/>trahir notre conscience faire cette Signature
+<lb n="6"/>pour toutes les raisons que nous avons <choice><abbr>amplemt.</abbr><expan>amplement</expan></choice>
+<lb n="7"/>declarées dans tous nos Actes qui sont publics.</s>
+<s xml:id="o.j3.a1666.m10.s086"><lb n="8"/>Nous fimes donc toutes les prieres accoutumées
+<lb n="9"/>sans qu'il voulut seulement se mettre à
+<lb n="10"/>genoux de peur de paroitre y prendre part.</s>
+<s xml:id="o.j3.a1666.m10.s087"><lb n="11"/>Neanmoins aprés être demeuré debout <choice><abbr>cōme</abbr><expan>comme</expan></choice>
+<lb n="12"/>une statue trois quarts d'heure ou une
+<lb n="13"/>heure durant, il s'agenouilla et se tint de
+<lb n="14"/>meme dans cette immobilité sans dire ni
+<lb n="15"/>faire autre chose que de regarder souvent
+<lb n="16"/>la mourante.</s>
+<s xml:id="o.j3.a1666.m10.s088">Tout le reste du tems qu'il
+<lb n="17"/>fut la present, ce qui dura plus de 4 heures,
+<lb n="18"/>il ne fit aucune benediction sur la malade
+<lb n="19"/>n'invoqua pas seulement une fois le <choice><abbr>St</abbr><expan>Saint</expan></choice>
+<lb n="20"/>nom de Jesus, ne recita aucune priere, ne
+<lb n="21"/>lui presenta jamais la Croix, ne lui donna
+<lb n="22"/>point d'eau benite, et en quelque maniere
+<lb n="23"/>que ce puisse être ne fit paroitre aucune
+<lb n="24"/>marque de religion et de pieté, et nous
+<lb n="25"/>ne doutons point que si des personnes qui
+<lb n="26"/>ignoreroient la conduite qu'on a tenue jus<lb n="27" break="no"/>qu'ici envers nous, qui rend tout croiable à
+<lb n="28"/>ceux qui la savent, avoient vu ce qui se
+<fw type="catch" place="bottom">passa</fw><pb n="230v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f466.item"/><lb n="1"/>passa en cette derniere occasion, ils
+<lb n="2"/>n'eussent jugé certainement en voiant
+<lb n="3"/>les prieres humbles et ferventes que faisoit
+<lb n="4"/>toute la Communauté auprés de cette
+<lb n="5"/>mourante la pieté avec laquelle les Meres
+<lb n="6"/>l'exhortoient et la fortifioient dans ce dernier
+<lb n="7"/>combat, la tendresse et les larmes avec lesquelles
+<lb n="8"/>toutes la recommandoient à Dieu, et d'un
+<lb n="9"/>autre côté ce Prêtre qu'on ne connoissoit
+<lb n="10"/>qu'à son habit etre là aussi froid et aussi
+<lb n="11"/>stupide qu'une pierre, ne temoignant ni
+<lb n="12"/>humanité ni pieté par aucun signe que ce
+<lb n="13"/>put être, ils n'eussent, dis je, jugé d'abord que
+<lb n="14"/>cet homme auroit été d'une autre Religion
+<lb n="15"/>et que se trouvant parmi tant de Catholiques
+<lb n="16"/>il épioit l'occasion de surprendre et de trom<lb n="17" break="no"/>per une personne mourante.</s>
+<s xml:id="o.j3.a1666.m10.s089">C'est toute
+<lb n="18"/>l'idée qu'on en pouvoit naturellement avoir;
+<lb n="19"/>mais ceux qui en savent la verité ont sujet
+<lb n="20"/>d'en avoir encore plus d'horreur, puisque l'igno<lb n="21" break="no"/>rance d'un heretique ou d'un infidele qui
+<lb n="22"/>leur donne du zéle pour leur fausse religion
+<lb n="23"/>n'est pas si surprenante que la conduite d'un
+<lb n="24"/>Ministre de <choice><abbr>J. C.</abbr><expan>Jesus Christ</expan></choice> qui refuse la paix a ses
+<lb n="25"/>enfans et les regarde mourir sans pitié et
+<lb n="26"/>sans les secourir, en insultant même a
+<lb n="27"/>leur misere comme il le fit ensuite ainsi
+<lb n="28"/>que nous le dirons ci-aprés.</s>
+<s xml:id="o.j3.a1666.m10.s090">Au defaut dudit
+<fw type="catch" place="bottom">Sieur</fw><pb n="231r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f467.item"/><fw type="folio" place="top-right">231.</fw><lb n="1"/><choice><abbr>S.</abbr><expan>Sieur</expan></choice> Soupiche nous lui supleames en tout ce qui
+<lb n="2"/>dependoit de nous à ce qu'il denioit à cette ame
+<lb n="3"/>et pour entrer nous memes en la disposition
+<lb n="4"/>en laquelle nous savions que notre Sœur
+<lb n="5"/>desiroit de paroître devant Dieu.</s>
+<s xml:id="o.j3.a1666.m10.s091">Nous lui
+<lb n="6"/>offrimes pour elle le sacrifice d'un cœur
+<lb n="7"/>contrit et humilié et lui demandames par
+<lb n="8"/>nos plus ferventes prieres le secours de sa
+<lb n="9"/>misericorde et de sa grace que nous <choice><abbr>invoquiōs</abbr><expan>invoquions</expan></choice>
+<lb n="10"/>par le secours de la <choice><abbr>Ste</abbr><expan>Sainte</expan></choice> Vierge et de tous
+<lb n="11"/>les Saints.</s>
+<s xml:id="o.j3.a1666.m10.s092">C'est pourquoi nous recitâmes
+<lb n="12"/>les sept Pseaumes de la penitence et
+<lb n="13"/>quantité d'autres semblables avec les
+<lb n="14"/>Litanies du Saint Nom de Jesus, de la
+<lb n="15"/>Vierge et de tous les Saints, et encore <choice><abbr>bcp.</abbr><expan>beaucoup</expan></choice>
+<lb n="16"/>d'autres prieres que nos Meres <choice><abbr>interompoiēt</abbr><expan>interompoient</expan></choice>
+<lb n="17"/>quelquefois pour dire quelques paroles a la
+<lb n="18"/>malade que l'on croioit qu'elle pouvoit
+<lb n="19"/>peut etre entendre, parce qu'elle regardoit
+<lb n="20"/>quoiqu'elle ne parlat pas et que de plus elle
+<lb n="21"/>avoit donné une fois quelques marques qu'elle
+<lb n="22"/>adoroit la Croix.</s>
+<s xml:id="o.j3.a1666.m10.s093">De sorte que nos Meres
+<lb n="23"/>l'exhortoient de renouveler la confiance
+<lb n="24"/>qu'elle avoit aux merites infinis de la
+<lb n="25"/>Passion de <choice><abbr>J. C.</abbr><expan>Jesus Christ</expan></choice>, de remettre son ame
+<lb n="26"/>entre les mains de ce bon Pasteur, de s'aban<lb n="27" break="no"/>donner toute à lui, d'adorer les ordres de sa
+<lb n="28"/>providence, et de ne se point lasser de soufrir,
+<fw type="catch" place="bottom">l'ass.</fw><pb n="231v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f468.item"/><lb n="1"/>l'assurant que nous ne nous lasserions point
+<lb n="2"/>de prier pour elle.</s>
+<s xml:id="o.j3.a1666.m10.s094">Et comme nous avons de
+<lb n="3"/>coutume lorsqu'une de nos Sœurs est à l'agonie
+<lb n="4"/>de lire tout haut la passion de notre Seigneur
+<lb n="5"/>si le tems nous le permet, nos Meres presente<lb n="6" break="no"/>rent pour cela le livre audit <choice><abbr>Sr</abbr><expan>Sieur</expan></choice> Soupiche,
+<lb n="7"/>lequel le refusa.</s>
+<s xml:id="o.j3.a1666.m10.s095">Elles lui dirent que nous
+<lb n="8"/>croions que <choice><abbr>J. C.</abbr><expan>Jesus Christ</expan></choice> etoit mort pour tous les <choice><abbr>hōmes</abbr><expan>hommes</expan></choice>
+<lb n="9"/>et que lui au contraire sembloit nous vouloir
+<lb n="10"/>exclure de la part que nous esperions avoir
+<lb n="11"/>à cette redemption.</s>
+<s xml:id="o.j3.a1666.m10.s096">Il ne repondit point et
+<lb n="12"/>persista dans son refus.</s>
+<s xml:id="o.j3.a1666.m10.s097">La Mere Prieure lut
+<lb n="13"/>tout haut la Passion de <choice><abbr>N. S.</abbr><expan>Notre Seigneur</expan></choice> et l'oraison
+<lb n="14"/>qu'il fit a son Pere avant d'aller à la mort
+<lb n="15"/>et encore la profession de foi du Concile de
+<lb n="16"/>Trente que nous avons jurée sur les Saints
+<lb n="17"/>Evangiles et signée de nos seings le <choice><abbr>11e</abbr><expan>onzième</expan></choice> d'Août
+<lb n="18"/>1664.</s>
+<s xml:id="o.j3.a1666.m10.s098">Et quelques unes de nous aiant temoigné
+<lb n="19"/>a <choice><abbr>N. M. Abb.</abbr><expan>notre Mere Abbesse</expan></choice> que la malade avoit prié lors
+<lb n="20"/>qu'elle seroit a l'article de la Mort qu'on
+<lb n="21"/>lût auprés d'elle, l'acte du 28 Août de la
+<lb n="22"/>precedente année 1665 que nous desirons
+<lb n="23"/>etre quelque jour rendu public, l'aiant dressé
+<lb n="24"/>dans la vue que nous pourions peut etre mourir
+<lb n="25"/>en l'etat où nous sommes, et même dans
+<lb n="26"/>un plus grand abandonnement, afin de
+<lb n="27"/>desavouer tout consentement qu'on pouvoit
+<lb n="28"/>extorquer de nous, ou que nous donnerions
+<fw type="catch" place="bottom">nous</fw><pb n="232r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f469.item"/><fw type="folio" place="top-right">232.</fw><lb n="1"/>nous mêmes étant accablées par la violence de
+<lb n="2"/>la maladie, et des rigueurs et des menaces
+<lb n="3"/>qu'on nous feroit.</s>
+<s xml:id="o.j3.a1666.m10.s099">En outre y declarer pour
+<lb n="4"/>l'edification de l'Eglise quelle est notre dispo<lb n="5" break="no"/>sition et la confiance que Dieu nous donne
+<lb n="6"/>de trouver dans le sein de sa misericorde
+<lb n="7"/>l'effet de toutes les graces qu'il accorde à tous
+<lb n="8"/>les fideles, et dont les hommes qui en sont
+<lb n="9"/>les dispensateurs nous avoient privez <choice><abbr>injustemt.</abbr><expan>injustement</expan></choice>
+<lb n="10"/>pour avoir perseveré dans l'accomplissement
+<lb n="11"/>de sa Loi.</s>
+<s xml:id="o.j3.a1666.m10.s100">Lequel dit Acte notre Sœur ne s'étoit
+<lb n="12"/>pas contentée de souscrire avec nous, mais
+<lb n="13"/>l'avoit encore signé de son sang en temoi<lb n="14" break="no"/>gnage qu'il ne contenoit rien que ses veritables
+<lb n="15"/>sentimens et la disposition sincere où elle
+<lb n="16"/>étoit devant Dieu.</s>
+<s xml:id="o.j3.a1666.m10.s101">La <choice><abbr>M.</abbr><expan>Mere</expan></choice> Prieure lut donc
+<lb n="17"/>encore une partie de cet Acte.</s>
+<s xml:id="o.j3.a1666.m10.s102">Toute la Com<lb n="18" break="no"/>munauté recita le Simbole, et on ne cessa
+<lb n="19"/>point cinq heures durant de prier pour elle
+<lb n="20"/>jusque sur les 6 <choice><abbr>h.</abbr><expan>heures</expan></choice> du matin qu'elle expira
+<lb n="21"/>sans que jamais en tout ce tems le Sieur
+<lb n="22"/>Soupiche donnât un seul signe de douleur
+<lb n="23"/>de compassion, de pieté, ni d'humanité.</s>
+<s xml:id="o.j3.a1666.m10.s103"><lb n="24"/>Son immobilité meme aussi bien que
+<lb n="25"/>son insensibilité étoit cause qu'il s'assou<lb n="26" break="no"/>pissoit comme quelques unes de celles de
+<lb n="27"/>nous qui étoient les plus proches le <choice><abbr>remarquerēt</abbr><expan>remarquerent</expan></choice>,
+<lb n="28"/>et enfin on a sujet de douter si depuis qu'il
+<fw type="catch" place="bottom">y</fw><pb n="232v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f470.item"/><lb n="1"/>y a des Prêtres dans l'Eglise, on n'en a jamais
+<lb n="2"/>vû qui aient eu l'ame aussi dure que celui ci le
+<lb n="3"/>fit paroître en cette occasion.</s>
+<s xml:id="o.j3.a1666.m10.s104">Comme on vit
+<lb n="4"/>que la malade alloit passer, on recommença
+<lb n="5"/>pour la seconde fois les recommandations de
+<lb n="6"/>l'ame.</s>
+<s xml:id="o.j3.a1666.m10.s105">Et cependant qu'on chantoit le Répons
+<lb n="7"/><hi rend="underline"><foreign xml:lang="la" rend="underline">Subvenite Sancti Dei</foreign></hi>, elle rendit l'esprit.</s>
+<s xml:id="o.j3.a1666.m10.s106"><lb n="8"/>Aussitôt <choice><abbr>n. M.</abbr><expan>notre Mere</expan></choice> presenta le livre au <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Soupiche
+<lb n="9"/>pour y dire les oraisons marquées, mais au lieu
+<lb n="10"/>de le prendre il le repoussa, disant: Je ne dis
+<lb n="11"/>point d'oraisons pour des personnes mortes
+<lb n="12"/>dans la desobeissance à l'Eglise, puis il se leva
+<lb n="13"/>promtement, et ajouta d'un ton rude et fort
+<lb n="14"/>haut et en menaçant de la main: Voyez vous,
+<lb n="15"/>mes Sœurs, voilà vôtre exemple.</s>
+<s xml:id="o.j3.a1666.m10.s107">Je vous declare
+<lb n="16"/>de la part de <choice><abbr>Mrs</abbr><expan>Messieurs</expan></choice> vos Superieurs que tout
+<lb n="17"/>tant que vous êtes qui ne voulez point vous
+<lb n="18"/>soumettre au <choice><abbr>S.</abbr><expan>Saint</expan></choice> Siege et à vos Superieurs,
+<lb n="19"/>vous mourrez comme cela sans Sacremens
+<lb n="20"/>et on ne priera point Dieu pour vous.</s>
+<s xml:id="o.j3.a1666.m10.s108">En
+<lb n="21"/>achevant ces paroles il voulut sortir en
+<lb n="22"/>grande hâte, et ne sachant par où il alloit,
+<lb n="23"/>Notre Mere lui dit: <choice><abbr>Mr</abbr><expan>Monsieur</expan></choice>, nous obeissons aux
+<lb n="24"/>Commandemens de Dieu, et nous sommes
+<lb n="25"/>soumises à la Sainte Eglise.</s>
+<s xml:id="o.j3.a1666.m10.s109">Il repartit
+<lb n="26"/>brusquement et d'une maniere qui paroissoit
+<lb n="27"/>fort émue, A l'Eglise?</s>
+<s xml:id="o.j3.a1666.m10.s110">Qu'est ce que vôtre
+<lb n="28"/>Eglise?</s>
+<s xml:id="o.j3.a1666.m10.s111">C'est donc une Eglise particuliere.</s>
+<s xml:id="o.j3.a1666.m10.s112"><fw type="catch" place="bottom">Notre</fw><pb n="233r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f471.item"/><fw type="folio" place="top-right">233.</fw><lb n="1"/>Nôtre Mere repondit que nous n'en <choice><abbr>cōnoissions</abbr><expan>connoissions</expan></choice>
+<lb n="2"/>point d'autre que l'Eglise Catholique a la<lb n="3" break="no"/>quelle nous etions inseparablement unies.</s>
+<s xml:id="o.j3.a1666.m10.s113"><lb n="4"/>Ensuite elle lui declara au nom de toute la
+<lb n="5"/>Communauté que nous apelions au tribunal
+<lb n="6"/>de <choice><abbr>J. C.</abbr><expan>Jesus Christ</expan></choice> de toute la conduite qu'il avoit tenue
+<lb n="7"/>envers notre chere Sœur, et du refus qu'il lui
+<lb n="8"/>avoit fait des Sacremens, et qu'en adherant
+<lb n="9"/>a nos premieres apellations, nous apelions à
+<lb n="10"/>tous les tribunaux où nous pourrions être
+<lb n="11"/>entendues.</s>
+<s xml:id="o.j3.a1666.m10.s114">Aprés qu'on l'eut conduit à la porte
+<lb n="12"/>notre Mere alla au tour accompagnée de
+<lb n="13"/>nos Meres Prieure et <choice><abbr>Soupr.</abbr><expan>Souprieure</expan></choice> et de quelques
+<lb n="14"/>Sœurs.</s>
+<s xml:id="o.j3.a1666.m10.s115">Elle fit apeler <choice><abbr>Mr</abbr><expan>Monsieur</expan></choice> Hilaire qui devoit
+<lb n="15"/>partir ce même jour pour aller trouver <choice><abbr>M.</abbr><expan>Monsieur</expan></choice>
+<lb n="16"/>de Paris.</s>
+<s xml:id="o.j3.a1666.m10.s116">Elle le chargea de faire savoir
+<lb n="17"/>aux parens de notre Sœur qu'elle étoit
+<lb n="18"/>decedée et aussi d'en informer <choice><abbr>led.</abbr><expan>ledit</expan></choice> Seigneur
+<lb n="19"/>Archevêque, quoique nous n'eussions pas
+<lb n="20"/>lieu d'esperer ni d'attendre de lui aucune
+<lb n="21"/>grace.</s>
+<s xml:id="o.j3.a1666.m10.s117">Ensuite elle pria un des gardes qui
+<lb n="22"/>etoit present de faire venir le Sieur Soupiche
+<lb n="23"/>afin qu'il nous fit lecture de la Lettre qu'il
+<lb n="24"/>avoit reçu dudit <choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice> selon qu'il
+<lb n="25"/>l'avoit promis.</s>
+<s xml:id="o.j3.a1666.m10.s118">Ledit Sieur vint donc et
+<lb n="26"/>aiant refusé de nous passer la Lettre aussi
+<lb n="27"/>bien que de la faire lire par <choice><abbr>Mr</abbr><expan>Monsieur</expan></choice> Hilaire
+<lb n="28"/>il la lut lui même.</s>
+<s xml:id="o.j3.a1666.m10.s119">Voici a peu pres ce qu'elle
+<fw type="catch" place="bottom">cont</fw><pb n="233v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f472.item"/><lb n="1"/>contenoit: On ne peut etre plus satisfait
+<lb n="2"/>de vôtre conduite que je le suis: vous avez
+<lb n="3"/>agi de vôtre coté comme un bon Catholique
+<lb n="4"/>et cette pauvre fille qui est malade comme
+<lb n="5"/>une Religieuse opiniatrement aveugle et
+<lb n="6"/>d'autant plus à plaindre qu'elle meprise les
+<lb n="7"/>lumieres de ses veritables Superieurs pour
+<lb n="8"/>demeurer attachée aux impressions qu'elle a
+<lb n="9"/>reçues de ses anciens Directeurs.</s>
+<s xml:id="o.j3.a1666.m10.s120">Vous ne
+<lb n="10"/>me sauriez plus obliger que de continuer
+<lb n="11"/>et vous pouvez etre assuré qu'en toute occasion
+<lb n="12"/>je seray <choice><abbr>&amp;c.</abbr><expan>et cetera</expan></choice></s>
+<s xml:id="o.j3.a1666.m10.s121">On le suplia de la lire une <choice><abbr>2e</abbr><expan>seconde</expan></choice>
+<lb n="13"/>fois, il en fit beaucoup de difficulté, nean<lb n="14" break="no"/>moins il s'y rendit: mais comme il eut lu
+<lb n="15"/>environ la moitié il s'aperçut qu'on ecrivoit
+<lb n="16"/>entendant le bruit de la plume, c'est pourquoi
+<lb n="17"/>il cessa aussitot et ne voulut jamais continuer
+<lb n="18"/>quelque instance qu'on lui en fit.</s>
+<s xml:id="o.j3.a1666.m10.s122">Il <choice><abbr>demāda</abbr><expan>demanda</expan></choice>
+<lb n="19"/>si c'étoit là tout ce qu'on desiroit de lui.</s>
+<s xml:id="o.j3.a1666.m10.s123">Notre
+<lb n="20"/><choice><abbr>M.</abbr><expan>Mere</expan></choice> Abbesse lui dit au nom de toutes: <choice><abbr>Mr</abbr><expan>Monsieur</expan></choice> je
+<lb n="21"/>vous declare qu'en adherant a nos premieres
+<lb n="22"/>apellations, nous apelons tant au tribunal
+<lb n="23"/>de <choice><abbr>J. C.</abbr><expan>Jesus Christ</expan></choice> qu'en tous les autres des ordres de
+<lb n="24"/><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Paris et de la conduite que vous
+<lb n="25"/>avez tenue jusqu'ici envers nous refusant
+<lb n="26"/>les <choice><abbr>SS.</abbr><expan>Saints</expan></choice> Sacremens a notre Sœur et <choice><abbr>n'aiāt</abbr><expan>n'aiant</expan></choice>
+<lb n="27"/>voulu faire pour elle aucune priere.</s>
+<s xml:id="o.j3.a1666.m10.s124">Ensuite
+<lb n="28"/>on se plaignit encore de cette dureté et du
+<fw type="catch" place="bottom">refus</fw><pb n="234r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f473.item"/><fw type="folio" place="top-right">234.</fw><lb n="1"/>refus qu'on nous fait de nous declarer <choice><abbr>expressemt.</abbr><expan>expressement</expan></choice>
+<lb n="2"/>en quoi on pretend que nous sommes coupables.</s>
+<s xml:id="o.j3.a1666.m10.s125"><lb n="3"/>Mais il ne fit que recommencer ce qu'il a
+<lb n="4"/>accoutumé de dire, qu'il faut signer pour se
+<lb n="5"/>soumettre à l'Eglise que c'est elle qui le
+<lb n="6"/>commande, et que nous ne recevrons aucune
+<lb n="7"/>grace que nous n'ayons rendu <del rend="strikethrough">cette</del> <add place="above">notre</add> obeissance.</s>
+<s xml:id="o.j3.a1666.m10.s126"><lb n="8"/>Il dit cela en peu de paroles, et se retira le plus
+<lb n="9"/>promtement qu'il put disant qu'il ne vouloit
+<lb n="10"/>point entrer en discours.</s>
+<s xml:id="o.j3.a1666.m10.s127">On lui declara
+<lb n="11"/>neanmoins en presence de quelques uns
+<lb n="12"/>des Gardes que ce que nous venions de voir
+<lb n="13"/>de sa conduite et qui auroit été incroiable,
+<lb n="14"/>parcequ'il étoit sans exemple, nous mettoit
+<lb n="15"/>en droit de n'apeler plus en de semblables
+<lb n="16"/>occasions des personnes qui sont si eloignées
+<lb n="17"/>d'y agir selon l'esprit de l'Eglise, qu'au lieu
+<lb n="18"/>qu'on a recours aux prêtres dans ces rencon<lb n="19" break="no"/>tres pour assister les ames dans le dernier
+<lb n="20"/>et le plus grand peril où elles puissent
+<lb n="21"/>être reduites, ils ne travaillent au contraire
+<lb n="22"/>qu'à les y exposer davantage, ou en les
+<lb n="23"/>persuadant de faire une action qu'elles
+<lb n="24"/>croyent certainement criminelle pour
+<lb n="25"/>obtenir les Sacremens, ou en tâchant a
+<lb n="26"/>les desesperer par les menaces terribles qu'on
+<lb n="27"/>leur fait, qu'elles sont separées de Dieu
+<lb n="28"/>et de l'Eglise par ce refus, et qu'elles le vont
+<fw type="catch" place="bottom">être</fw><pb n="234v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f474.item"/><lb n="1"/>etre eternellement, comme le susdit Sieur
+<lb n="2"/>Soupiche le fit assez entendre, lorsque
+<lb n="3"/>voiant nôtre pauvre Sœur qui souffroit
+<lb n="4"/>beaucoup dans sa violente agonie il dit en
+<lb n="5"/>parlant tout haut devant elle: que c'étoit le
+<lb n="6"/>commencement de ses peines.</s>
+<s xml:id="o.j3.a1666.m10.s128">Or <choice><abbr>n. M.</abbr><expan>notre Mere</expan></choice>
+<lb n="7"/>jugeant bien qu'il n'y avoit plus lieu de rien
+<lb n="8"/>esperer de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Paris non plus que de ses
+<lb n="9"/>Ministres, elle crut que nous ne devions
+<lb n="10"/>pas attendre le retour de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Hilaire pour
+<lb n="11"/>rendre les derniers devoirs a notre <choice><abbr>ch.</abbr><expan>chere</expan></choice> Sœur.</s>
+<s xml:id="o.j3.a1666.m10.s129"><lb n="12"/>C'est pourquoi ce meme jour aprés avoir
+<lb n="13"/>chanté Vêpres de la Nativité de la Sainte
+<lb n="14"/>Vierge dans notre Eglise comme nous le
+<lb n="15"/>faisons à present, nous fimes le Convoy
+<lb n="16"/>selon nôtre coutume, et le corps fut porté
+<lb n="17"/>en notre Chœur où nous chantâmes solennel<lb n="18" break="no"/>lement Vêpres des morts.</s>
+<s xml:id="o.j3.a1666.m10.s130">Ce même jour au
+<lb n="19"/>soir le Sieur du Saugey demanda à la
+<lb n="20"/>Sacristine par le petit Tour de l'Eglise
+<lb n="21"/>et encore à la Celleriere par le Tour, si <choice><abbr>n.</abbr><expan>notre</expan></choice>
+<lb n="22"/><choice><abbr>M.</abbr><expan>Mere</expan></choice> avoit dessein de faire ouvrir la grille
+<lb n="23"/>du Chœur pendant la <choice><abbr>1ere</abbr><expan>premiere</expan></choice> Messe qui se
+<lb n="24"/>devoit dire avant l'enterrement, bienque
+<lb n="25"/>le <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Soupiche et lui ne la voulussent
+<lb n="26"/>pas dire pour la defunte: mais <choice><abbr>nō</abbr><expan>nous</expan></choice> savions
+<lb n="27"/>bien qu'elle y devoit avoir part étant de
+<lb n="28"/>ceux dont l'Eglise y fait memoire qui
+<fw type="catch" place="bottom">dorm</fw><pb n="235r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f475.item"/><fw type="folio" place="top-right">235.</fw><lb n="1"/>dorment en <choice><abbr>J. C.</abbr><expan>Jesus Christ</expan></choice> d'un sommeil de paix.</s>
+<s xml:id="o.j3.a1666.m10.s131"><lb n="2"/>On lui repondit que <choice><abbr>N. M.</abbr><expan>notre Mere</expan></choice> feroit ce qu'elle
+<lb n="3"/>jugeroit à propos.</s>
+<s xml:id="o.j3.a1666.m10.s132">Ce qui ne le satisfit pas.</s>
+<s xml:id="o.j3.a1666.m10.s133"><lb n="4"/>Il dit que si on ouvroit la grille il fermeroit
+<lb n="5"/>à clef les portes de l'Eglise jusqu'aprés
+<lb n="6"/>l'enterrement, et ne permettroit qu'aucun
+<lb n="7"/>de nos Gens entendissent la premiere Messe
+<lb n="8"/>ce qui auroit pu etre cause que quelques
+<lb n="9"/>uns ne l'auroient pas entendue en cette
+<lb n="10"/>fête.</s>
+<s xml:id="o.j3.a1666.m10.s134">Ledit Sieur du Saugey dit de plus à
+<lb n="11"/>la Celleriere en presence des Gardes du
+<lb n="12"/>Roy qu'il avoit ordre du susdit <choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice>
+<lb n="13"/>pour se comporter en la presente occasion
+<lb n="14"/>de même qu'il avoit fait en celle de notre
+<lb n="15"/><choice><abbr>S.</abbr><expan>Sœur</expan></choice> Marguerite de <choice><abbr>Ste</abbr><expan>Sainte</expan></choice> Gertrude, ajoutant
+<lb n="16"/>que la raison pour laquelle on nous
+<lb n="17"/>traite de la sorte, est qu'on a sujet (à ce
+<lb n="18"/>qu'il pretend) de croire que nous errons
+<lb n="19"/>dans la foi.</s>
+<s xml:id="o.j3.a1666.m10.s135">Ce que <choice><abbr>lad.</abbr><expan>ladite</expan></choice> Celleriere lui
+<lb n="20"/>representa etre tres faux puisque ledit
+<lb n="21"/><choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice> a rendu temoignage public
+<lb n="22"/>à la pureté de nôtre foy.</s>
+<s xml:id="o.j3.a1666.m10.s136">Surquoi ledit
+<lb n="23"/><choice><abbr>S.</abbr><expan>Sieur</expan></choice> du Saugey voulut soutenir le contraire
+<lb n="24"/>avec affirmation, disant même qu'il
+<lb n="25"/>étoit prêt de signer de son sang que <choice><abbr>led.</abbr><expan>ledit</expan></choice>
+<lb n="26"/><choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice> a nôtre foy suspecte, et
+<lb n="27"/>que ce n'est qu'à cause de cela qu'il nous
+<lb n="28"/>prive des Sacremens et de tout le reste.</s>
+<s xml:id="o.j3.a1666.m10.s137"><fw type="catch" place="bottom">En</fw><pb n="235v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f476.item"/><lb n="1"/>En quoi il est visible que le Sieur du Saugey
+<lb n="2"/>contredit tout ensemble et lui même et le Sieur
+<lb n="3"/>Soupiche aussi bien que ledit <choice><abbr>Seigr</abbr><expan>Seigneur</expan></choice> <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice></s>
+<s xml:id="o.j3.a1666.m10.s138"><lb n="4"/>Mais il ne faut pas s'en etonner.</s>
+<s xml:id="o.j3.a1666.m10.s139">Ce n'est pas
+<lb n="5"/>d'aujourd'hui que ceux qui nous affligent
+<lb n="6"/>agissent ainsi.</s>
+<s xml:id="o.j3.a1666.m10.s140">Ils n'ont encore pu tout tant
+<lb n="7"/>qu'ils sont s'accorder à nous imputer un même
+<lb n="8"/>crime pour lequel nous aurions merité ce
+<lb n="9"/>que nous souffrons, et cependant que l'un
+<lb n="10"/>accuse nôtre conduite et reconnoit la pureté
+<lb n="11"/>de notre foy, l'autre loue nôtre vie et nous
+<lb n="12"/>soupçonne d'erreur, de sorte qu'encore que
+<lb n="13"/>les maux que nous endurons soient réels et
+<lb n="14"/>effectifs, le sujet neanmoins pour lequel
+<lb n="15"/>on nous punit est encore vague et indeter<lb n="16" break="no"/>miné.</s>
+<s xml:id="o.j3.a1666.m10.s141">Pour ce qui est donc de ce que ledit Sieur
+<lb n="17"/>du Saugey desiroit savoir, notre Mere
+<lb n="18"/>ordonna qu'on ouvriroit la grille à <choice><abbr>l'ordre.</abbr><expan>l'ordinaire</expan></choice>
+<lb n="19"/>durant l'élevation de la Messe seulement
+<lb n="20"/>et que le corps demeureroit exposé selon la
+<lb n="21"/>coutume.</s>
+<s xml:id="o.j3.a1666.m10.s142">Ce qui fut fait.</s>
+<s xml:id="o.j3.a1666.m10.s143">Nous chantames
+<lb n="22"/>Laudes des morts aprés cette premiere Messe
+<lb n="23"/>puis nous fimes la Ceremonie de l'enterre<lb n="24" break="no"/>ment en la maniere que nous avions faite
+<lb n="25"/>à notre susdite Sœur Marguerite de <choice><abbr>Ste</abbr><expan>Sainte</expan></choice>
+<lb n="26"/>Gertrude et qui est specifiée en l'acte
+<lb n="27"/>susmentionné du 31 Juillet.</s>
+<s xml:id="o.j3.a1666.m10.s144">Les Sieurs du
+<lb n="28"/>Saugey et Soupiche nous aiant denié de faire
+<fw type="catch" place="bottom">aucune</fw><pb n="236r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f477.item"/><fw type="folio" place="top-right">236.</fw><lb n="1"/>aucune priere pour l'une ni pour l'autre, et
+<lb n="2"/>même nous aiant encore refusé quelques jours
+<lb n="3"/>aprés de dire une Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> que
+<lb n="4"/><choice><abbr>n. M.</abbr><expan>notre Mere</expan></choice> leur avoit fait demander pour les <choice><abbr>Religx</abbr><expan>Religieux</expan></choice>
+<lb n="5"/>et Religieuses de nôtre Ordre, ledit Sieur du
+<lb n="6"/>Saugey aiant allegué pour toute raison
+<lb n="7"/>qu'il y avoit trop peu de tems que notre
+<lb n="8"/>Sœur étoit decedée, et aiant fait dire a la
+<lb n="9"/>Sacristine par le <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Soupiche, qu'il feroit
+<lb n="10"/>ce qu'on lui demandoit quand il faudroit, mais
+<lb n="11"/>non pas sitôt, parceque cela étoit trop proche
+<lb n="12"/>de la mort de nôtre Sœur.</s></p>
+<p><s xml:id="o.j3.a1666.m10.s145"><lb n="13"/>Ce que dessus a été fait et dressé le 20
+<lb n="14"/>Septembre de la presente année 1666.</s>
+<s xml:id="o.j3.a1666.m10.s146"><lb n="15"/>Mais il est arrivé qu'avant que nous
+<lb n="16"/>aions eu la commodité de nous assembler
+<lb n="17"/>pour signer le present Acte, il s'est fait encore
+<lb n="18"/>plusieurs choses contre nous non moins <choice><abbr>necesres</abbr><expan>necessaires</expan></choice>
+<lb n="19"/>a donner a connoître que les precedentes <choice><abbr>susd.</abbr><expan>susdites</expan></choice></s>
+<s xml:id="o.j3.a1666.m10.s147"><lb n="20"/>Nous avons cru que pour ne pas multiplier
+<lb n="21"/>inutilement les Signatures, nous ferions
+<lb n="22"/>mieux d'ajouter ici la Relation suivante
+<lb n="23"/>pour aprés faire nos oppositions, protesta<lb n="24" break="no"/>tions et apels ainsi qu'à l'ordinaire, encore que
+<lb n="25"/>ce que nous venons de raporter ne suffise que
+<lb n="26"/>trop pour faire connoître à ceux qui liront
+<lb n="27"/>ceci de quel zele sont animez ceux qui
+<fw type="catch" place="bottom">exer</fw><pb n="236v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f478.item"/><lb n="1"/>exercent sur les ames une tyrannie si oposée
+<lb n="2"/>a la charité tendre et compatissante des Pasteurs
+<lb n="3"/>de l'Eglise qui ne croient pas se rabaisser en
+<lb n="4"/>s'accommodant a l'infirmité de ceux
+<lb n="5"/>qu'ils conduisent, mais qui mettoient leur gloire
+<lb n="6"/>a se rendre foibles avec les foibles.</s>
+<s xml:id="o.j3.a1666.m10.s148">On reconoitra
+<lb n="7"/>neanmoins encore mieux combien la conduite
+<lb n="8"/>de <choice><abbr>Mgr</abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> dans cette affaire est differente
+<lb n="9"/>de la leur en faisant voir quels sont ceux qu'il
+<lb n="10"/>revet ici de toute son autorité, comme le
+<lb n="11"/><choice><abbr>S.</abbr><expan>Sieur</expan></choice> Soupiche s'est vanté à nous mêmes qu'il
+<lb n="12"/>le lui avoit mandé, et l'on ne pourra pas
+<lb n="13"/>douter qu'il ne veuille employer toute cette
+<lb n="14"/>autorité a la destruction et non à l'édification
+<lb n="15"/>des ames, en la mettant entre les mains de
+<lb n="16"/>personnes qui savent si peu les devoirs de
+<lb n="17"/>leur ministere, qu'on aura de la peine a
+<lb n="18"/>croire ce que nous allons raporter avec une
+<lb n="19"/>exacte fidelité.</s></p>
+<p><s xml:id="o.j3.a1666.m10.s149"><lb n="20"/>Depuis que toute la Communauté
+<lb n="21"/>eut vû dans l'occasion que nous avons rapor<lb n="22" break="no"/>tée ci-dessus l'etrange dureté du <choice><abbr>susd.</abbr><expan>susdit</expan></choice> Sieur
+<lb n="23"/>Soupiche envers nôtre chere Sœur, nos
+<lb n="24"/>Sœurs Converses en eurent tant d'horreur
+<lb n="25"/>qu'elles temoignerent toutes qu'encore
+<lb n="26"/>qu'elles n'eussent pas a craindre que ledit
+<lb n="27"/><choice><abbr>Sr</abbr><expan>Sieur</expan></choice> Soupiche leur fit le même traitement,
+<fw type="catch" place="bottom">parc</fw><pb n="237r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f479.item"/><fw type="folio" place="top-right">237.</fw><lb n="1"/>parceque <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> les a distinguées d'avec
+<lb n="2"/>nous, et ne leur demande rien, il ne leur seroit
+<lb n="3"/>jamais possible neanmoins de prendre
+<lb n="4"/>confiance et de se confesser à un homme
+<lb n="5"/>qu'elles avoient vû agir de la sorte.</s>
+<s xml:id="o.j3.a1666.m10.s150"><choice><abbr>Cependt</abbr><expan>Cependant</expan></choice>
+<lb n="6"/>il arriva qu'une d'entre elles nommée la
+<lb n="7"/><choice><abbr>S.</abbr><expan>Sœur</expan></choice> Michel de <choice><abbr>Ste</abbr><expan>Sainte</expan></choice> <del rend="strikethrough">Madeleine</del> Melanie tomba
+<lb n="8"/>fort malade quelques jours aprés:</s>
+<s xml:id="o.j3.a1666.m10.s151">Notre Mere
+<lb n="9"/>envoia le <choice><abbr>Sr</abbr><expan>Sieur</expan></choice> Hilaire en donner avis à <choice><abbr>Mgr</abbr><expan>Monseigneur</expan></choice>
+<lb n="10"/><choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice>, et le suplier tres humblement de
+<lb n="11"/>vouloir envoyer quelque bon Ecclesiastique
+<lb n="12"/>qui put ouir les Confessions tant de la
+<lb n="13"/>malade que de toutes les autres Sœurs Converses
+<lb n="14"/>qui n'avoient point eu de confesseur depuis
+<lb n="15"/>six mois et qui ne s'étoient encore confessées
+<lb n="16"/>qu'une seule fois savoir le Carême dernier
+<lb n="17"/>depuis plus d'un an. Quelques sollicitations
+<lb n="18"/>continuelles que nous ayons employées
+<lb n="19"/>pour obtenir dudit <choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> Archeveque qu'il leur
+<lb n="20"/>donnât un Confesseur non prevenu, ou au
+<lb n="21"/>moins qu'il leur envoyât quelque <choice><abbr>Ecclesiastiq.</abbr><expan>Ecclesiastique</expan></choice>
+<lb n="22"/>de pieté tous les trois mois pour confesseur
+<lb n="23"/>extraordinaire, selon que le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Concile de
+<lb n="24"/>Trente l'ordonne pour toutes les Religieuses.</s>
+<s xml:id="o.j3.a1666.m10.s152"><lb n="25"/>Ledit <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Hilaire ne trouva pas <choice><abbr>Mgr</abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice>
+<lb n="26"/>mais en son absence il parla a <choice><abbr>Mr</abbr><expan>Monsieur</expan></choice> l'Abbé
+<lb n="27"/>du Plessis son Grand Vicaire, et lui fit ins<lb n="28" break="no"/>tance de notre part de donner ordre au
+<fw type="catch" place="bottom">plutôt</fw><pb n="237v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f480.item"/><lb n="1"/>plutôt d'envoier quelqu'un parce que la
+<lb n="2"/>malade pressoit.</s>
+<s xml:id="o.j3.a1666.m10.s153">Ledit <choice><abbr>S. G. V.</abbr><expan>Sieur Grand Vicaire</expan></choice> donna cette
+<lb n="3"/>commission au <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Vicaire de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Medard <choice><orig>en qu'il</orig><reg>en qui il</reg></choice>
+<lb n="4"/>savoit que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Paris se confioit, et
+<lb n="5"/>qui étoit deja venu ici par ses ordres en sem<lb n="6" break="no"/>blables occasions.</s>
+<s xml:id="o.j3.a1666.m10.s154">Mais ledit <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Vicaire de <choice><abbr>St</abbr><expan>Saint</expan></choice>
+<lb n="7"/>Medard n'ayant pu quitter sa Paroisse le
+<lb n="8"/>Dimanche et le jour de la fete de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Mathieu
+<lb n="9"/>qui etoit le mardi suivant a raison que le Curé
+<lb n="10"/>étoit absent, la malade empira si fort le
+<lb n="11"/>Dimanche au Lundy que l'on aprehenda
+<lb n="12"/>qu'elle ne fut plus en état de se confesser
+<lb n="13"/>si on differoit davantage.</s>
+<s xml:id="o.j3.a1666.m10.s155">Dans cette necessité
+<lb n="14"/>l'on ne put faire autre chose que d'apeler le
+<lb n="15"/><choice><abbr>S.</abbr><expan>Sieur</expan></choice> Soupiche a quoi la malade se resolut quoi
+<lb n="16"/>qu'avec repugnance.</s>
+<s xml:id="o.j3.a1666.m10.s156">Il entra donc le Lundi
+<lb n="17"/>au matin pour la confesser et lui donner
+<lb n="18"/>ensuite l'extreme onction et le Viatique par
+<lb n="19"/>ce que le Medecin étoit pressé de lui faire un
+<lb n="20"/>remede, et qu'il ne le vouloit pas hazarder
+<lb n="21"/>avant qu'elle eut reçu les <choice><abbr>SS.</abbr><expan>Saints</expan></choice> Sacremens.</s>
+<s xml:id="o.j3.a1666.m10.s157">On
+<lb n="22"/>le dit donc ainsi au <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Soupiche.</s>
+<s xml:id="o.j3.a1666.m10.s158">Quand il fut
+<lb n="23"/>aproché de la malade, elle lui temoigna
+<lb n="24"/>qu'elle auroit bien souhaité en l'état où elle
+<lb n="25"/>se trouvoit d'avoir une personne de confiance
+<lb n="26"/>a qui elle put ouvrir son cœur avec plus de
+<lb n="27"/>liberté, mais que Dieu n'aiant pas permis
+<lb n="28"/>qu'elle eut cette consolation, elle ne regardoit
+<fw type="catch" place="bottom">que</fw><pb n="238r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f481.item"/><fw type="folio" place="top-right">238.</fw><lb n="1"/>que <choice><abbr>J. C.</abbr><expan>Jesus Christ</expan></choice> en lui et ne laisseroit pas de se confesser
+<lb n="2"/>comme à Dieu même.</s>
+<s xml:id="o.j3.a1666.m10.s159">Pendant qu'elle se confes<lb n="3" break="no"/>soit on preparoit tout ce qui etoit necessaire
+<lb n="4"/>pour lui donner les <choice><abbr>SS.</abbr><expan>Saints</expan></choice> Sacremens: mais on ne
+<lb n="5"/>peut être plus surpris que nous le fumes, lors
+<lb n="6"/>que ledit <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Soupiche se leva d'auprés la
+<lb n="7"/>malade, et nous dit qu'il n'y avoit rien a faire,
+<lb n="8"/>et qu'il ne pouvoit pas lui administrer les <choice><abbr>sacremēs</abbr><expan>sacremens</expan></choice>
+<lb n="9"/>parce qu'elle n'avoit nulle confiance en lui, et
+<lb n="10"/>qu'il falloit attendre que le Confesseur qu'on
+<lb n="11"/>avoit mandé fut venu.</s>
+<s xml:id="o.j3.a1666.m10.s160">On lui demanda si
+<lb n="12"/>c'etoit qu'elle ne se fut pas confessée, il ne
+<lb n="13"/>repondit que la même chose, qu'elle n'avoit
+<lb n="14"/>point de confiance en lui sans s'expliquer.</s>
+<s xml:id="o.j3.a1666.m10.s161">Cela
+<lb n="15"/>nous obligea de nous aprocher de la malade
+<lb n="16"/>pour savoir d'elle ce qui en étoit.</s>
+<s xml:id="o.j3.a1666.m10.s162">nous la
+<lb n="17"/>trouvames opressée et échaufée <choice><abbr>extraordinairemt.</abbr><expan>extraordinairement</expan></choice>
+<lb n="18"/>de l'effort qu'elle s'étoit fait pour lui parler
+<lb n="19"/>et de cette contestation.</s>
+<s xml:id="o.j3.a1666.m10.s163">Elle nous dit qu'elle
+<lb n="20"/>s'étoit entierement confessée, et qu'elle l'avoit
+<lb n="21"/>assuré que pour ce qui regardoit ses pechés, elle ne
+<lb n="22"/>se seroit pas accusée d'autres choses à quelque
+<lb n="23"/>Confesseur que ce fut, mais qu'il n'avoit jamais
+<lb n="24"/>voulu l'absoudre, aiant toujours dit qu'elle ne lui
+<lb n="25"/>disoit rien et qu'il n'y avoit pas matiere d'absolution
+<lb n="26"/>a tout ce qu'elle disoit.</s>
+<s xml:id="o.j3.a1666.m10.s164">Nous temoignames ensuite
+<lb n="27"/>au <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Soupiche que nous étions etonnées qu'il en
+<lb n="28"/>usât de la sorte, et qu'il refusa l'absolution et
+<fw type="catch" place="bottom">les</fw><pb n="238v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f482.item"/><lb n="1"/>les Sacremens sous ce pretexte à une <choice><abbr>persōne</abbr><expan>personne</expan></choice>
+<lb n="2"/>si malade que le Medecin n'avoit pas voulu
+<lb n="3"/>qu'on differat a les lui donner jusqu'au <choice><abbr>lendem.</abbr><expan>lendemain</expan></choice>
+<lb n="4"/>et que si elle venoit a mourir il en repondroit
+<lb n="5"/>devant Dieu et devant les hommes.</s>
+<s xml:id="o.j3.a1666.m10.s165">Il repondit
+<lb n="6"/>froidement, qu'il ne pouvoit faire autre chose
+<lb n="7"/>et que s'il lui donnoit les Sacremens en cet état
+<lb n="8"/>il s'exposoit à lui faire faire un sacrilege,
+<lb n="9"/>parcequ'elle n'avoit pas eu de confiance en lui.
+<lb n="10"/>et qu'y aiant si long tems qu'elle ne s'étoit
+<lb n="11"/>confessée, il ne se pouvoit pas faire qu'elle
+<lb n="12"/>n'eut commis des pechez depuis cela et que
+<lb n="13"/>cependant elle ne lui disoit rien.</s>
+<s xml:id="o.j3.a1666.m10.s166">On repliqua
+<lb n="14"/>qu'aprés qu'on l'avoit assuré qu'elle n'avoit
+<lb n="15"/>rien autre chose sur la conscience que ce
+<lb n="16"/>qu'elle lui accusoit, tout le monde sait
+<lb n="17"/>qu'aucun Confesseur n'est en droit de
+<lb n="18"/>juger temerairement que le Penitent
+<lb n="19"/>n'est pas sincere quand il n'en a pas d'autre
+<lb n="20"/>marque sinon que les fautes qu'on lui
+<lb n="21"/>accuse sont legeres, et qu'il a encore beaucoup
+<lb n="22"/>moins de droit de refuser d'absoudre sur un
+<lb n="23"/>tel soupçon, qui detruiroit, s'il avoit lieu,
+<lb n="24"/>le Sacrement de la penitence, puisque la
+<lb n="25"/>Confession ne serviroit plus de rien, s'il
+<lb n="26"/>etoit vrai que le Confesseur ne dut plus
+<lb n="27"/>former son jugement sur les pechez qu'on
+<lb n="28"/>lui accuse, mais sur ceux qu'il veut penetrer
+<fw type="catch" place="bottom">qu'on</fw><pb n="239r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f483.item"/><fw type="folio" place="top-right">239.</fw><lb n="1"/>qu'on retient dans le cœur.</s>
+<s xml:id="o.j3.a1666.m10.s167">Il repliqua qu'il ne
+<lb n="2"/>pouvoit pas confesser une personne qui ne lui
+<lb n="3"/>donnoit pas matiere d'absolution.</s>
+<s xml:id="o.j3.a1666.m10.s168">On repartit
+<lb n="4"/>qu'elle même n'avoit pas ce sentiment des
+<lb n="5"/>fautes qu'elle lui accusoit; mais que quand
+<lb n="6"/>il seroit vrai que sa vie eut été si pure qu'il
+<lb n="7"/>n'y eut pas eu matiere de l'absoudre à la mort,
+<lb n="8"/>ce seroit plutôt une excellente disposition a
+<lb n="9"/>recevoir le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Viatique qu'un sujet de le lui
+<lb n="10"/>refuser.</s>
+<s xml:id="o.j3.a1666.m10.s169">Il persista à soutenir qu'il ne pou<lb n="11" break="no"/>voit pas communier une personne qu'il ne
+<lb n="12"/>pouvoit absoudre, jusque là nous fumes obli<lb n="13" break="no"/>gées de lui dire qu'à l'entendre parler de la
+<lb n="14"/>sorte il feroit conclure, qu'il falloit com<lb n="15" break="no"/>mettre exprés des fautes importantes pour se
+<lb n="16"/>rendre digne de recevoir les <choice><abbr>SS.</abbr><expan>Saints</expan></choice> Sacremens
+<lb n="17"/>a la mort, et qu'il sembloit qu'il eut dessein
+<lb n="18"/>par une conduite si inouie de nous consoler
+<lb n="19"/>de ce qu'il nous laisse mourir nous autres
+<lb n="20"/>sans Sacremens à cause du defaut de la
+<lb n="21"/>Signature puisqu'il paroitroit par le refus
+<lb n="22"/>qu'il en faisoit encore à celle cy pour un autre
+<lb n="23"/>sujet que ce ne sont que les personnes trop
+<lb n="24"/>innocentes qui meritent en ce tems ci ce
+<lb n="25"/>traitement là.</s>
+<s xml:id="o.j3.a1666.m10.s170">Il écouta tout ce que nous
+<lb n="26"/>lui dimes sans y repondre que les memes
+<lb n="27"/>choses.</s>
+<s xml:id="o.j3.a1666.m10.s171">Et enfin quoi qu'on lui put alleguer
+<lb n="28"/>de raisons et d'exemples pour le persuader
+<fw type="catch" place="bottom">qu'il</fw><pb n="239v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f484.item"/><lb n="1"/>qu'il faisoit une chose qui seroit <choice><abbr>condānée</abbr><expan>condannée</expan></choice> de tout
+<lb n="2"/>le monde, il n'eut jamais assez de lumiere pour
+<lb n="3"/>le comprendre.</s>
+<s xml:id="o.j3.a1666.m10.s172">mais il eut assez de resolution
+<lb n="4"/>pour conclure qu'il abandonneroit cette ame et
+<lb n="5"/>la laissa en effet dans cette <unclear>creance</unclear>, ce que Dieu
+<lb n="6"/>lui fit la grace de porter avec beaucoup de paix.</s>
+<s xml:id="o.j3.a1666.m10.s173"><lb n="7"/>Comme l'ignorance de cet Ecclesiastique étoit
+<lb n="8"/>trop grossiere pour pouvoir être soutenue
+<lb n="9"/>par ceux qui le font agir, nous nous doutâmes
+<lb n="10"/>bien qu'il se raviseroit quand il auroit pris
+<lb n="11"/>conseil, ainsi qu'il nous avoit dit qu'il le
+<lb n="12"/>vouloit faire, et en tout cas il nous étoit
+<lb n="13"/>utile de savoir encore de lui meme s'il
+<lb n="14"/>persevereroit dans la même resolution.</s>
+<s xml:id="o.j3.a1666.m10.s174"><lb n="15"/>C'est pourquoi voiant que la malade étoit
+<lb n="16"/>toujours fort mal, la Mere Prieure <choice><abbr>demāda</abbr><expan>demanda</expan></choice>
+<lb n="17"/>l'apresdiner de la part de <choice><abbr>N. M. Abb.</abbr><expan>notre Mere Abbesse</expan></choice> audit
+<lb n="18"/>Sieur Soupiche s'il n'avoit point repensé
+<lb n="19"/>à ce qu'il avoit a faire et s'il lui plairoit
+<lb n="20"/>de venir administrer les Sacremens a
+<lb n="21"/>notre Sœur malade.</s>
+<s xml:id="o.j3.a1666.m10.s175">Il dit sans autre
+<lb n="22"/>éclaircissement que ce seroit à l'heure
+<lb n="23"/>que nous voudrions et qu'il iroit a la porte
+<lb n="24"/>aussitôt que nous le ferions apeler.</s>
+<s xml:id="o.j3.a1666.m10.s176">Et
+<lb n="25"/>en éfet il lui donna les Sacremens le meme
+<lb n="26"/>soir.</s>
+<s xml:id="o.j3.a1666.m10.s177">On peut juger par cet exemple de la
+<lb n="27"/>suffisance des Ministres que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice>
+<lb n="28"/>employe, et en quelles mains il confie
+<fw type="catch" place="bottom">le</fw><pb n="240r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f485.item"/><fw type="folio" place="top-right">240.</fw><lb n="1"/>le salut des ames, et le Sang de <choice><abbr>J. C.</abbr><expan>Jesus Christ</expan></choice> qui en
+<lb n="2"/>est le prix dont il les établit les dispensateurs.</s>
+<s xml:id="o.j3.a1666.m10.s178"><lb n="3"/>Mais comme ils le doivent être aussi de sa
+<lb n="4"/>parole, nous croions devoir encore informer
+<lb n="5"/>par occasion de ce qui se passa en une autre
+<lb n="6"/>rencontre, où ledit <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Soupiche administrât
+<lb n="7"/>les derniers Sacremens à l'une de nos Sœurs
+<lb n="8"/>Converses le 20 Juillet de la presente année
+<lb n="9"/>qui étoit la premiere fois qu'il avoit fait
+<lb n="10"/>cette fonction dans ce Monastere.</s>
+<s xml:id="o.j3.a1666.m10.s179">Il lui
+<lb n="11"/>parla a plusieurs reprises, quoiqu'il paroisse
+<lb n="12"/>y avoir assez peu d'usage et qu'il ne fut pas
+<lb n="13"/>fort necessaire, nos Sœurs étant, graces à
+<lb n="14"/>Dieu, assez instruites.</s>
+<s xml:id="o.j3.a1666.m10.s180">Mais on auroit taché
+<lb n="15"/>d'ecouter avec respect ce qu'il disoit dans sa
+<lb n="16"/>simplicité si son ignorance n'eut paru
+<lb n="17"/>inexcusable en ce qu'il mêla des heresies
+<lb n="18"/>formelles dans la profession de foi qu'il
+<lb n="19"/>faisoit faire à la malade.</s>
+<s xml:id="o.j3.a1666.m10.s181">Car aprés qu'il
+<lb n="20"/>l'eut interrogé mot à mot sur tous les
+<lb n="21"/>articles qui sont portés dans le Rituel sans
+<lb n="22"/>excepter même quelques uns qui ne convi<lb n="23" break="no"/>ennent point à des personnes de nôtre
+<lb n="24"/>Profession, quand il eut pris le Saint
+<lb n="25"/>Sacrement pour communier la malade
+<lb n="26"/>en Viatique, avant que de le lui donner
+<lb n="27"/>il lui parla en ces termes: Ma Sœur, ne
+<lb n="28"/>croyez vous pas fermement que ce pain
+<fw type="catch" place="bottom">que</fw><pb n="240v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f486.item"/><lb n="1"/>que je tiens et que vous allez recevoir est
+<lb n="2"/>vraiment Notre Seigneur, sa vraie ame et
+<lb n="3"/>son vrai corps, comme il est decendu du
+<lb n="4"/>Ciel dans le ventre de la Sainte Vierge, qui
+<lb n="5"/>a vecu trente trois ans sur la terre, qui
+<lb n="6"/>est mort a la Croix <choice><abbr>&amp;c.</abbr><expan>et cetera</expan></choice></s>
+<s xml:id="o.j3.a1666.m10.s182">La malade qui
+<lb n="7"/>etoit abattue ne prit pas garde à une si
+<lb n="8"/>importante meprise qui auroit pu la
+<lb n="9"/>mettre en peine de ce qu'elle y devoit repondre.</s>
+<s xml:id="o.j3.a1666.m10.s183"><lb n="10"/>Mais elle nous sert à justifier que les
+<lb n="11"/>restrictions peuvent être necessaires dans
+<lb n="12"/>les formulaires et les professions de foy que
+<lb n="13"/><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> nous presente par lui même
+<lb n="14"/>ou par ses ministres.</s>
+<s xml:id="o.j3.a1666.m10.s184">Puisque lui même
+<lb n="15"/>nous condaneroit sans doute si nous avions
+<lb n="16"/>voulu rendre une soumission si aveugle
+<lb n="17"/>à un Prêtre qu'il a revetu de tout son
+<lb n="18"/>pouvoir que d'avouer en presence de <choice><abbr>J. C.</abbr><expan>Jesus Christ</expan></choice>
+<lb n="19"/>et en faisant la derniere profession de
+<lb n="20"/>nôtre foy avant de mourir, que son corps
+<lb n="21"/>et son ame sont decendus du Ciel et qu'il
+<lb n="22"/>n'a pas pris nôtre nature dans le sein
+<lb n="23"/>de la Vierge et de sa propre substance.</s>
+<s xml:id="o.j3.a1666.m10.s185"><lb n="24"/>Ce qui seroit un blasphême qui detruiroit
+<lb n="25"/>la foi et l'esperance chretienne et qu'il y a
+<lb n="26"/>tant de siecles que l'Eglise a anatematisé.</s>
+<s xml:id="o.j3.a1666.m10.s186"><lb n="27"/>On etoit si eloigné de consulter ses regles
+<lb n="28"/>et sa conduite dans celle qu'on tient envers <supplied reason="reliure">nous</supplied>
+<fw type="catch" place="bottom">qu'i</fw><pb n="241r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f487.item"/><fw type="folio" place="top-right">241.</fw><lb n="1"/>qu'il semble au contraire qu'il soit permis
+<lb n="2"/>de les violer toutes pourvû que cela contribue
+<lb n="3"/>a notre opression.</s>
+<s xml:id="o.j3.a1666.m10.s187">L'exemple que nous allons
+<lb n="4"/>raporter en convaincra sans doute tout le
+<lb n="5"/>monde, et il paroitroit si incroyable que ce
+<lb n="6"/>nous est un bonheur d'avoir des temoins
+<lb n="7"/>qui pourront apuier le recit que nous en
+<lb n="8"/>allons faire.</s></p>
+<p><s xml:id="o.j3.a1666.m10.s188"><lb n="9"/>Lundi <choice><abbr>21e</abbr><expan>vingt et unième</expan></choice> du susdit mois de Septembre
+<lb n="10"/>de la presente année le Sieur Vicaire de
+<lb n="11"/><choice><abbr>S.</abbr><expan>Saint</expan></choice> Medard auquel nous avons dit ci dessus
+<lb n="12"/>que <choice><abbr>Mr</abbr><expan>Monsieur</expan></choice> de la Brunetiere Grand Vicaire
+<lb n="13"/>de <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> avoit donné ordre à notre
+<lb n="14"/>priere de venir assister la susdite Sœur
+<lb n="15"/>Michelle fort malade, et entendre les
+<lb n="16"/>Confessions des autres Sœurs Converses,
+<lb n="17"/>arriva ici la nuit par une pluie si étrange
+<lb n="18"/>qu'il pensa être noyé dans les chemins.</s>
+<s xml:id="o.j3.a1666.m10.s189">Le
+<lb n="19"/>lendemain matin l'un des Gardes du Roi
+<lb n="20"/>savoir le <choice><abbr>Sr</abbr><expan>Sieur</expan></choice> Dauteforge en la place de
+<lb n="21"/>l'Exemt qui étoit malade fit demander la
+<lb n="22"/>Mere Prieure au Tour, notre <choice><abbr>M.</abbr><expan>Mere</expan></choice> n'y
+<lb n="23"/>pouvant aller parcequ'elle étoit malade.</s>
+<s xml:id="o.j3.a1666.m10.s190"><lb n="24"/>Il lui dit que le <choice><abbr>susd.</abbr><expan>susdit</expan></choice> Sieur Vicaire de <choice><abbr>St</abbr><expan>Saint</expan></choice>
+<lb n="25"/>Medard étoit arrivé et que <choice><abbr>Mr</abbr><expan>Monsieur</expan></choice> le <choice><abbr>G. Vic.</abbr><expan>Grand Vicaire</expan></choice>
+<lb n="26"/>avoit envoié un ordre a l'Exemt de le
+<lb n="27"/>laisser entrer dans le Couvent pour confesser,
+<lb n="28"/>mais a condition qu'un des Ecclesiastiques
+<fw type="catch" place="bottom">de</fw><pb n="241v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f488.item"/><lb n="1"/>de la Maison l'accompagneroit partout.</s>
+<s xml:id="o.j3.a1666.m10.s191">Ce
+<lb n="2"/>qui nous aiant fort surprises, la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Prieure
+<lb n="3"/>suplia le susdit <choice><abbr>Sr</abbr><expan>Sieur</expan></choice> Dauteforge de nous
+<lb n="4"/>vouloir faire voir cet ordre.</s>
+<s xml:id="o.j3.a1666.m10.s192">Il s'en excusa <choice><abbr>cōme</abbr><expan>comme</expan></choice>
+<lb n="5"/>ils font toujours ne voulant nous passer
+<lb n="6"/>aucun papier, mais il s'offrit de nous lire
+<lb n="7"/>cette Lettre de <choice><abbr>Mr</abbr><expan>Monsieur</expan></choice> le <choice><abbr>G. V.</abbr><expan>Grand Vicaire</expan></choice> que nous ecrivimes
+<lb n="8"/>mot à mot telle que la voici.</s>
+<s xml:id="o.j3.a1666.m10.s193">Elle est dattée
+<lb n="9"/>du <choice><abbr>7e</abbr><expan>septième</expan></choice> Septembre:</s>
+<s xml:id="o.j3.a1666.m10.s194">En l'absence de <choice><abbr>Mgr</abbr><expan>Monseigneur</expan></choice>
+<lb n="10"/><choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> qui est a <unclear>Romaine</unclear> <choice><abbr>presentemt.</abbr><expan>presentement</expan></choice>
+<lb n="11"/>Je vous suplie tres humblement de permettre
+<lb n="12"/>a <choice><abbr>Mr</abbr><expan>Monsieur</expan></choice> le Vicaire de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Medard d'entrer
+<lb n="13"/>dans le Monastere de <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice> pour y entendre
+<lb n="14"/>les Confessions de quelques Sœurs Converses
+<lb n="15"/>malades, et même des autres Converses qui
+<lb n="16"/>se portent bien, suivant l'ordre que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice>
+<lb n="17"/><choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> en a donné ci devant audit Sieur
+<lb n="18"/>Vicaire.</s>
+<s xml:id="o.j3.a1666.m10.s195">S'il y a même quelques unes des
+<lb n="19"/>Sœurs du Chœur qui sont malades qui
+<lb n="20"/>veuille se mettre à son devoir par une
+<lb n="21"/>obeissance sincere, on lui permet de se
+<lb n="22"/>confesser.</s>
+<s xml:id="o.j3.a1666.m10.s196">Ce que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> permet à
+<lb n="23"/>toutes celles dont <choice><abbr>Mr</abbr><expan>Monsieur</expan></choice> le Vicaire raportera
+<lb n="24"/>la Signature, lequel sera accompagné d'un
+<lb n="25"/>Ecclesiastique de la Maison.</s>
+<s xml:id="o.j3.a1666.m10.s197">Je suis <choice><abbr>&amp;c.</abbr><expan>et cetera</expan></choice></s>
+<s xml:id="o.j3.a1666.m10.s198">Le
+<lb n="26"/>susdit Garde nous fit entendre que <choice><abbr>Mr</abbr><expan>Monsieur</expan></choice>
+<lb n="27"/>l'Exemt étoit lui meme étonné d'un ordre
+<fw type="catch" place="bottom">si</fw><pb n="242r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f489.item"/><fw type="folio" place="top-right">242.</fw><lb n="1"/>si nouveau, et qu'il l'avoit chargé de nous
+<lb n="2"/>assurer que ni lui ni pas un des gardes du roy
+<lb n="3"/>n'y avoient rien contribué, et n'y prenoient
+<lb n="4"/>aucune part sinon qu'ils étoient obligez de
+<lb n="5"/>tenir la main à le faire executer.</s>
+<s xml:id="o.j3.a1666.m10.s199">La <choice><abbr>M.</abbr><expan>Mere</expan></choice> Prieure
+<lb n="6"/>representa qu'il etoit etrange que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> le <choice><abbr>G. V.</abbr><expan>Grand Vicaire</expan></choice>
+<lb n="7"/>donna des ordres qui alloient au dela de ce
+<lb n="8"/>que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> avoit jamais exigé.</s>
+<s xml:id="o.j3.a1666.m10.s200">Que
+<lb n="9"/><choice><abbr>led.</abbr><expan>ledit</expan></choice> <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Vicaire de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Medard etoit deja venu
+<lb n="10"/>deux fois ici pour de semblables occasions
+<lb n="11"/>et que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'Archeveque qui nous l'avoit
+<lb n="12"/>envoié, nous avoit toujours assuré et même
+<lb n="13"/>par écrit qu'il avoit une entiere confiance
+<lb n="14"/>en lui et qu'il n'avoit point d'Ecclesiastique
+<lb n="15"/>dans son Diocese dont il fut plus satisfait
+<lb n="16"/>qu'aprés cela c'etoit le traiter d'une maniere
+<lb n="17"/>fort etrange que de lui donner un garde
+<lb n="18"/>et ne s'en fier pas a lui: que de notre part
+<lb n="19"/>nous croions nous devoir oposer à une si
+<lb n="20"/>extraordinaire introduction, et que vû que
+<lb n="21"/>ladite malade pour laquelle on l'avoit plus
+<lb n="22"/>particulierement demandé avoit reçu les
+<lb n="23"/><choice><abbr>SS.</abbr><expan>Saints</expan></choice> Sacremens la veille pour les raisons
+<lb n="24"/>que nous avons dites, qu'elle étoit fort empirée,
+<lb n="25"/>on ne le feroit plutôt point entrer bien qu'il
+<lb n="26"/>y eut une autre malade moins pressée
+<lb n="27"/>qui eut fort souhaité de le voir et qu'on se
+<lb n="28"/>contenteroit qu'il confessât au Parloir les
+<fw type="catch" place="bottom">aut</fw><pb n="242v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f490.item"/><lb n="1"/>les <choice><abbr>aut</abbr><expan>autres</expan></choice> Sœurs Converses qui l'attendoient depuis
+<lb n="2"/>long tems.</s>
+<s xml:id="o.j3.a1666.m10.s201">Le Garde repliqua que l'ordre ne
+<lb n="3"/>permettoit point qu'il confessat au Parloir,
+<lb n="4"/>mais qu'il verroit au dedans toutes celles qui le
+<lb n="5"/>demanderoient en presence de l'un des Ecclesias<lb n="6" break="no"/>tiques.</s>
+<s xml:id="o.j3.a1666.m10.s202">La <choice><abbr>M.</abbr><expan>Mere</expan></choice> Prieure repondit fortement
+<lb n="7"/>que cela étoit inoui, et que l'ordre ne se
+<lb n="8"/>devoit pas assurement entendre en cette
+<lb n="9"/>maniere, mais que quand il seroit mieux
+<lb n="10"/>expliqué, nous n'y consentirions jamais.</s>
+<s xml:id="o.j3.a1666.m10.s203"><lb n="11"/>Elle le pria d'aller trouver <choice><abbr>Mr</abbr><expan>Monsieur</expan></choice> de <choice><abbr>St</abbr><expan>Saint</expan></choice> Laurent
+<lb n="12"/>a sa Chambre et lui dire ses difficultez et
+<lb n="13"/>que nous le suplions de permettre que
+<lb n="14"/><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> le Vicaire vint confesser a la grille.</s>
+<s xml:id="o.j3.a1666.m10.s204"><lb n="15"/>Il fut parler a lui et raporta sa reponse
+<lb n="16"/>aussitôt, qui étoit qu'il ne pouvoit pas
+<lb n="17"/>consentir que le susdit Confesseur vint
+<lb n="18"/>entendre les Confessions au Parloir s'il
+<lb n="19"/>n'étoit accompagné d'un des Ecclesiastiques,
+<lb n="20"/>parceque l'ordre étoit exprés que l'un deux
+<lb n="21"/>l'accompagneroit toujours, qu'il étoit
+<lb n="22"/>bien faché que cela nous fit de la peine
+<lb n="23"/>mais qu'il nous suplioit de trouver bon
+<lb n="24"/>qu'il ne se fit point d'affaires, et qu'il
+<lb n="25"/>executa ses ordres ponctuellement.</s>
+<s xml:id="o.j3.a1666.m10.s205">On
+<lb n="26"/>ne put pas dissimuler le nouvel etonne<lb n="27" break="no"/>ment où nous mettoit une proposition si
+<lb n="28"/>surprenante, et on dit sur ce sujet toutes
+<fw type="catch" place="bottom">les</fw><pb n="243r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f491.item"/><fw type="folio" place="top-right">243.</fw><lb n="1"/>les raisons que la discipline de l'Eglise et la
+<lb n="2"/>pratique universelle qu'elle observe dans
+<lb n="3"/>l'administration du Sacrement de penitence
+<lb n="4"/>nous donnoit lieu d'alleguer contre une entre<lb n="5" break="no"/>prise si nouvelle dont les Gardes mêmes ne
+<lb n="6"/>paroissoient gueres moins surpris <choice><abbr>q̄</abbr><expan>que</expan></choice> nous.</s>
+<s xml:id="o.j3.a1666.m10.s206"><lb n="7"/>Cela se termina à les suplier de trouver
+<lb n="8"/>bon seulement que le susdit Vicaire de
+<lb n="9"/><choice><abbr>S.</abbr><expan>Saint</expan></choice> Medard vint au Parloir avec l'un d'eux
+<lb n="10"/>et que la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Prieure lui parleroit en sa <choice><abbr>presce.</abbr><expan>presence</expan></choice></s>
+<s xml:id="o.j3.a1666.m10.s207"><lb n="11"/>Cela fut fait et la <choice><abbr>M. P.</abbr><expan>Mere Prieure</expan></choice>, la <choice><abbr>Soup.</abbr><expan>Souprieure</expan></choice> et <choice><abbr>quelq.</abbr><expan>quelques</expan></choice>
+<lb n="12"/>Sœurs y étant allées, elle fit de grandes
+<lb n="13"/>excuses au susdit Sieur Vicaire de la peine
+<lb n="14"/>qu'il avoit prise à nôtre consideration, et
+<lb n="15"/>de celle qu'il avoit sujet d'avoir de toutes
+<lb n="16"/>les conditions qu'on mettoit pour nous
+<lb n="17"/>empêcher de recevoir les éfets de sa charité.</s>
+<s xml:id="o.j3.a1666.m10.s208"><lb n="18"/>Il temoigna qu'il savoit bien que l'ordre
+<lb n="19"/>de <choice><abbr>Mr</abbr><expan>Monsieur</expan></choice> le <choice><abbr>G. V.</abbr><expan>Grand Vicaire</expan></choice> portoit qu'un <choice><abbr>Ecclesiastiq.</abbr><expan>Ecclesiastique</expan></choice>
+<lb n="20"/>entreroit avec lui dans le Monastere, et
+<lb n="21"/>qu'il lui avoit ainsi dit de bouche.</s>
+<s xml:id="o.j3.a1666.m10.s209">Mais
+<lb n="22"/>lorsqu'il aprit que cela alloit jusqu'à luy
+<lb n="23"/>donner un temoin quand il confesseroit
+<lb n="24"/>à la grille, il dit nettement qu'il remontoit
+<lb n="25"/>à cheval a l'heure meme, et s'en retournoit
+<lb n="26"/>sur ses pas, et qu'il étoit assez instruit de
+<lb n="27"/>la dignité de son Caractere pour ne se pas
+<lb n="28"/>rabaisser jusqu'à une telle servitude.</s>
+<s xml:id="o.j3.a1666.m10.s210"><fw type="catch" place="bottom">Qu'il</fw><pb n="243v" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f492.item"/><lb n="1"/>Qu'il se tenoit assuré que ce ne pouvoit être
+<lb n="2"/>l'intention de <choice><abbr>Mr</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> et qu'il lui en feroit
+<lb n="3"/>ses justes plaintes.</s>
+<s xml:id="o.j3.a1666.m10.s211">La chose effectivement en
+<lb n="4"/>demeura là, et <choice><abbr>led.</abbr><expan>ledit</expan></choice> <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Vicaire partit aussitot
+<lb n="5"/>qu'il eut diné sans avoir fait ici autre chose que
+<lb n="6"/>d'avoir pris beaucoup de peine de venir ici tout
+<lb n="7"/>à fait inutilement par un si mauvais tems
+<lb n="8"/>qu'il en fut plusieurs jours incommodé.</s></p>
+<p><s xml:id="o.j3.a1666.m10.s212"><lb n="9"/>Et d'autant que, comme nous l'avons dit
+<lb n="10"/>ci dessus, la conduite si injuste et si oposée à
+<lb n="11"/>l'esprit de l'Eglise et à la Charité qu'elle a
+<lb n="12"/>pour ses enfans que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Archev.</abbr><expan>l'Archevêque</expan></choice> et ses Minis<lb n="13" break="no"/>tres tiennent à nôtre égard a porté nôtre
+<lb n="14"/><choice><abbr>susd.</abbr><expan>susdite</expan></choice> Sœur Françoise de <choice><abbr>Ste</abbr><expan>Sainte</expan></choice> Ludgarde a
+<lb n="15"/>apeler au tribunal supreme de <choice><abbr>J. C.</abbr><expan>Jesus Christ</expan></choice> et meme
+<lb n="16"/><unclear>d'</unclear>y citer le Sieur Soupiche pour comparoître
+<lb n="17"/>aprés elle: nous nous sommes aussi trouvées
+<lb n="18"/>obligées a joindre nos appellations à celles
+<lb n="19"/>de nôtre susdite Sœur pour apeler devant
+<lb n="20"/>ce Souverain Juge de l'abandonnement où
+<lb n="21"/>elle a été delaissée par le deni de justice et
+<lb n="22"/>de tous les secours de l'Eglise que lui a faits
+<lb n="23"/>le susdit <choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice> et les <choice><abbr>Srs</abbr><expan>Sieurs</expan></choice> du Saugey
+<lb n="24"/>et Soupiche, apelant en outre du susdit <choice><abbr>Sr</abbr><expan>Sieur</expan></choice>
+<lb n="25"/>de la Brunetiere <choice><abbr>G. V.</abbr><expan>Grand Vicaire</expan></choice> pour raison de ce qu'il
+<lb n="26"/>entreprend faire en son <del rend="strikethrough">nom</del> propre nom
+<lb n="27"/>contre nous.</s>
+<s xml:id="o.j3.a1666.m10.s213">En attendant poursuivre
+<lb n="28"/><choice><abbr>lesd.</abbr><expan>lesdites</expan></choice> apellations par tout où nous pourions
+<fw type="catch" place="bottom">avoir</fw><pb n="244r" facs="https://gallica.bnf.fr/ark:/12148/btv1b525094090/f493.item"/><fw type="folio" place="top-right">244.</fw><lb n="1"/>avoir accés, donnant pour ce pleine puissance
+<lb n="2"/>et pouvoir à <choice><abbr>M. N.</abbr><expan>M. N.</expan></choice> que par nous toutes
+<lb n="3"/>ensemble avons fait et constitué nôtre Procu<lb n="4" break="no"/>reur général et special <choice><abbr>&amp;c.</abbr><expan>et cetera</expan></choice> et generalement
+<lb n="5"/>faire tout ce qu'il jugera necessaire tant à
+<lb n="6"/>l'encontre dudit <choice><abbr>Sgr</abbr><expan>Seigneur</expan></choice> <choice><abbr>Archev.</abbr><expan>Archevêque</expan></choice> et desdits Sieurs
+<lb n="7"/>de la Brunetiere, du Saugey et Soupiche
+<lb n="8"/>qu'à l'encontre du <choice><abbr>S.</abbr><expan>Sieur</expan></choice> Chamillard, des Sœurs
+<lb n="9"/>Dorothée et Flavie, comme aussi de tous
+<lb n="10"/>autres qui conspirent à abolir nôtre Maison,
+<lb n="11"/>et à effacer s'ils pouvoient nôtre nom de
+<lb n="12"/>dessus la terre, et meme du livre des vivans
+<lb n="13"/>où nous esperons toutefois que leur injustice
+<lb n="14"/>ne servira qu'à nous procurer une place
+<lb n="15"/>plus assurée et plus certaine, puisque c'est
+<lb n="16"/><choice><abbr>J. C.</abbr><expan>Jesus Christ</expan></choice> qui est la verité même et qui a promis
+<lb n="17"/>son royaume a ceux qui sont pauvres et qui
+<lb n="18"/>souffrent pour la justice, ne peut <choice><abbr>abandoner</abbr><expan>abandonner</expan></choice>
+<lb n="19"/>pour toujours celles qu'il permet qui soient
+<lb n="20"/>haïes du monde pour son nom et qui aiant
+<lb n="21"/>été depouillées de tout ne possedent plus
+<lb n="22"/>d'autre tresor sur la terre que celui de
+<lb n="23"/>ses opprobres et de sa Croix a laquelle il
+<lb n="24"/>les tient inseparablement attachez par
+<lb n="25"/>son amour.</s>
+<s xml:id="o.j3.a1666.m10.s214">Fait et dressé en nôtre Mo<lb n="26" break="no"/>nastere de <choice><abbr>P. R.</abbr><expan>Port Royal</expan></choice> des <choice><abbr>Ch.</abbr><expan>Champs</expan></choice> Relu et signé
+<lb n="27"/>de nos seings le 28 <choice><abbr>Oct.</abbr><expan>Octobre</expan></choice> de la presente <choice><abbr>ann.</abbr><expan>année</expan></choice> 1666.</s></p>
+<p><s xml:id="o.j3.a1666.m10.s215"><lb n="28"/>Signé de toute la Communauté.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j3.a1666.m10">
+<pb n="220v"/>
+<head><s xml:id="m.j3.a1666.m10.s001" corresp="#o.j3.a1666.m10.s001">Trente-neuvième acte, du 28 octobre 1666.</s></head>
+<p><s xml:id="m.j3.a1666.m10.s002" corresp="#o.j3.a1666.m10.s002">Nous soussignées, Abbesse et Religieuses de l'abbaye et monastère de Port-Royal du Saint-Sacrement, ayant représenté par notre acte du 31 juillet dernier ce qui s'est passé au sujet de la mort de feu notre sœur Marguerite de Sainte-Gertrude, croyons devoir encore informer de ce qui vient d'arriver au sujet de celle d'une autre de nos sœurs, nommée sœur Françoise de Sainte-Ludgarde, sachant que nous en sommes redevables à l'Église, qui aurait sujet de se plaindre si nous n'avions fait ce qui dépend de nous pour lui faire connaître, au moins quelque jour, la piété et la crainte de Dieu avec lesquelles sont décédées des personnes qui, réduites à la dernière captivité, sont enfin demeurées opprimées par la violence de leurs ennemis, lesquels s'efforcent, pendant qu'ils les tiennent ainsi renfermées, de les décrier par les plus cruelles calomnies, en les faisant passer dans l'esprit des simples pour des désobéissantes, des rebelles et des hérétiques.</s>
+<s xml:id="m.j3.a1666.m10.s003" corresp="#o.j3.a1666.m10.s003">Or, pour ce faire, et aussi pour demander justice et réparation, nous ne nous arrêterons point à chercher des termes qui exagèrent.</s>
+<pb n="221r"/><s xml:id="m.j3.a1666.m10.s004" corresp="#o.j3.a1666.m10.s004">Ce que nous avons à dire, ce sont des faits si extraordinaires qu'ils parlent d'eux-mêmes, et nous sommes persuadées que le simple récit que nous en ferons sera plus que suffisant pour attirer sur nous la compassion de toutes les personnes équitables.</s>
+<s xml:id="m.j3.a1666.m10.s005" corresp="#o.j3.a1666.m10.s005">Nous ne doutons point que, si l'on a été touché en apprenant l'abandon où notre susdite sœur Marguerite de Sainte-Gertrude a été réduite, on ne le soit beaucoup davantage en lisant le récit de ce qui s'est passé à la mort de notre susdite sœur Françoise de Sainte-Ludgarde, dont l'agonie, ayant duré plusieurs jours, n'a pas servi par sa durée à lui procurer plus de grâces, mais au contraire ne lui a donné, et à nous aussi, qu'un sujet de ressentir plus vivement la conduite que l'on tenait envers elle, et qui a été telle qu'elle pourrait passer pour incroyable.</s></p>
+<p><s xml:id="m.j3.a1666.m10.s006" corresp="#o.j3.a1666.m10.s006">Pour commencer donc à en informer, nous dirons premièrement que, Dieu ayant fait à notredite sœur la grâce de naître de parents fort chrétiens, qui menaient dans le monde une vie aussi réglée que des religieuses, elle est entrée en ce monastère à l'âge de dix-sept ans, où elle a toujours donné beaucoup de sujets d'édification par l'exacte observance de toutes les règles, qu'elle pratiquait avec une parfaite simplicité et droiture de cœur.</s>
+<pb n="221v"/><s xml:id="m.j3.a1666.m10.s007" corresp="#o.j3.a1666.m10.s007">Mais Dieu, voulant l'appeler à lui, a permis qu'elle tombât malade le jeudi 26 août dernier, et lui a donné dès lors le mouvement de se préparer à la mort.</s>
+<s xml:id="m.j3.a1666.m10.s008" corresp="#o.j3.a1666.m10.s008">Néanmoins elle n'a point demandé qu'on envoyât exprès pour elle à Monseigneur l'Archevêque, sachant bien qu'elle n'avait aucun sujet d'attendre quoi que ce soit de lui, après le refus qu'il avait fait depuis peu d'envoyer un confesseur à l'une de nos sœurs extrêmement malade.</s>
+<s xml:id="m.j3.a1666.m10.s009" corresp="#o.j3.a1666.m10.s009">C'est pourquoi, jugeant bien qu'elle ne pouvait pas se promettre qu'il lui fût plus favorable, elle témoigna à notre Mère Abbesse qu'elle était prête à parler au sieur Soupiche, tant pour lui demander à recevoir les saints sacrements, quoiqu'elle fût assurée de son refus, que pour avoir en lui un témoin de sa disposition, qu'elle voulait lui déclarer, afin que, regardant toute l'Église en sa personne, elle l'assurât qu'elle mourait dans son union et dans sa foi, et dans la résolution de préférer la crainte de Dieu à celle des hommes.</s>
+<s xml:id="m.j3.a1666.m10.s010" corresp="#o.j3.a1666.m10.s010">La fièvre de notredite sœur ayant beaucoup augmenté le septième jour de sa maladie, qui était le premier du présent mois de septembre, notre Mère fit entrer ledit sieur Soupiche, qui, l'ayant trouvée assoupie et sans connaissance, ne put lui parler, et prit pour prétexte, pour lui refuser les saints sacrements, qu'on l'avait appelé trop tard.</s>
+<pb n="222r"/><s xml:id="m.j3.a1666.m10.s011" corresp="#o.j3.a1666.m10.s011">On lui fit voir celle de nos sœurs pour laquelle, comme nous venons de le dire, ledit seigneur Archevêque avait refusé un confesseur, et qui était encore bien mal, ainsi qu'une autre malade ; et il refusa à chacune d'elles les saints sacrements, après les avoir exhortées à la signature et qu'elles lui eurent déclaré les raisons de conscience qui les empêchaient de pouvoir la faire.</s>
+<pb n="222v"/><s xml:id="m.j3.a1666.m10.s012" corresp="#o.j3.a1666.m10.s012">La Mère Prieure, qui l'accompagnait, lui demanda sur quelle autorité il se fondait pour faire ce refus, vu qu'il nous avait dit au parloir quelques jours auparavant, à savoir le 23 août, en présence du sieur du Sauget, d'un des gardes et du sieur Hilaire, qu'il n'avait reçu aucun ordre immédiat de Monsieur l'Archevêque, ni de vive voix ni par écrit, sur la manière dont il devait se conduire, et qu'il disait même n'avoir eu la permission d'entrer dans le monastère ni d'exercer aucune fonction envers nous que depuis un mois, lorsque ledit seigneur Archevêque lui avait fait dire par un des gardes du Roi qu'il lui donnait tout le pouvoir qu'il avait lui-même pour assister les religieuses, saines et malades, qui le demanderaient ; à quoi le sieur du Sauget avait ajouté que c'était par la même voie que le sieur Soupiche avait été suffisamment instruit de la conduite qu'il devait tenir, le même garde ayant ajouté que Monsieur l'Archevêque lui donnait le pouvoir d'administrer les sacrements à condition qu'il lui rapportât une belle et bonne signature de toutes celles qui les demanderaient.</s>
+<s xml:id="m.j3.a1666.m10.s013" corresp="#o.j3.a1666.m10.s013">Ledit sieur Soupiche avoua à la Mère Prieure qu'il n'avait point reçu d'autre ordre dudit seigneur Archevêque que celui qu'il lui avait mandé par un garde, mais que celui-là était très suffisant et qu'il n'en avait pas besoin d'autre.</s>
+<s xml:id="m.j3.a1666.m10.s014" corresp="#o.j3.a1666.m10.s014">Nous lui représentâmes combien il était étrange qu'il pût avoir ce sentiment et qu'il ne vît pas quel renversement c'était dans l'ordre ecclésiastique qu'un prêtre reçût le pouvoir d'absoudre ou de condamner les âmes par l'entremise d'un homme de guerre, et que, dans une chose aussi importante que celle de refuser les sacrements à des religieuses, il se contentât de l'instruction que lui avait donnée un garde du Roi, sans s'informer auprès de Monsieur l'Archevêque lui-même de la manière dont il devait s'y conduire.</s>
+<s xml:id="m.j3.a1666.m10.s015" corresp="#o.j3.a1666.m10.s015">Il répliqua qu'il le savait de la bouche dudit seigneur Archevêque, l'ayant entendu dans la cour de notre maison de Paris, qui en parlait à d'autres ecclésiastiques.</s>
+<pb n="223r"/><s xml:id="m.j3.a1666.m10.s016" corresp="#o.j3.a1666.m10.s016">Nous eûmes beau lui représenter tout ce qu'il y avait de déraisonnable dans ce procédé, qui consistait à se fonder sur des ouï-dire pour agir comme il le faisait dans la fonction la plus redoutable et la plus importante de son ministère, comme l'est celle de refuser les secours de l'Église à des personnes qui ont vécu dans la piété et qui meurent dans sa communion.</s>
+<s xml:id="m.j3.a1666.m10.s017" corresp="#o.j3.a1666.m10.s017">Il n'eut que la même chose à dire, et déclara qu'il avait des ordres suffisants et qu'il agissait avec autant d'autorité que Monsieur l'Archevêque en avait lui-même, parce que celui-ci lui avait mandé qu'il lui donnait tout son pouvoir.</s></p>
+<p><s xml:id="m.j3.a1666.m10.s018" corresp="#o.j3.a1666.m10.s018">Le lendemain matin, second jour du même mois, notre susdite sœur Françoise de Sainte-Ludgarde, revenue de son assoupissement et se trouvant dans une parfaite liberté d'esprit, demanda à parler audit sieur, auquel elle déclara en peu de mots ses sentiments, le suppliant ensuite de lui accorder les sacrements, qu'il lui refusa, disant qu'elle n'avait pas la disposition nécessaire pour les recevoir.</s>
+<pb n="223v"/><s xml:id="m.j3.a1666.m10.s019" corresp="#o.j3.a1666.m10.s019">À quoi elle répartit qu'elle ne croyait pas pouvoir apporter une meilleure disposition que celle de ne vouloir point offenser Dieu ; que, pour ce qui était de la signature qu'on lui demandait, elle était persuadée de ne pouvoir la faire sans commettre trois péchés mortels ; et que d'ailleurs elle savait qu'on ne pouvait sans injustice lui refuser les saints sacrements pour ce sujet, puisque nous avions rendu dans tous nos actes, qui sont publics, un témoignage plus que suffisant de la sincérité de notre foi, aussi bien que de notre soumission à l'Église, et même à nos supérieurs, dans toutes les choses où notre conscience n'est pas blessée.</s>
+<s xml:id="m.j3.a1666.m10.s020" corresp="#o.j3.a1666.m10.s020">Ledit sieur persista à lui refuser les saints sacrements si elle ne voulait pas signer, et fit ce qu'il put pour la troubler et lui faire croire que le refus qu'il lui faisait la priverait de la miséricorde de Dieu.</s>
+<s xml:id="m.j3.a1666.m10.s021" corresp="#o.j3.a1666.m10.s021">Mais elle lui répondit avec une grande tranquillité que la disposition où elle se trouvait, par la grâce de Dieu, de ne vouloir point l'offenser la mettait dans un grand repos, puisque, ayant désiré et demandé de tout son cœur les saints sacrements, elle avait fait de son côté tout ce qui dépendait d'elle ; que lui, en revanche, avait bien plus sujet de craindre le compte qu'il serait obligé de rendre à Dieu pour ce refus, dont elle lui déclara qu'elle appelait au tribunal de Jésus-Christ, où elle le citait à comparaître après elle, prenant à témoin de son appel celles d'entre nous qui étaient présentes.</s>
+<pb n="224r"/><s xml:id="m.j3.a1666.m10.s022" corresp="#o.j3.a1666.m10.s022">Ledit sieur répondit avec assurance qu'il serait prêt à y comparaître quand il plairait à Dieu de l'y appeler ; puis il voulut commencer à redire à la malade les mêmes choses qu'il lui avait déjà dites ; mais la Mère Prieure, qui était auprès d'elle et à qui notre Mère Abbesse, qui se trouvait mal, avait donné charge d'accompagner ledit sieur Soupiche, le supplia, puisqu'il ne voulait accorder aucune grâce à notre sœur, de ne pas au moins augmenter son mal en l'obligeant à parler davantage, avec la peine extrême qu'il voyait qu'elle y avait.</s>
+<s xml:id="m.j3.a1666.m10.s023" corresp="#o.j3.a1666.m10.s023">Ensuite on le pria de déclarer positivement la raison de son refus, et de dire si, en nous commandant la signature, on exigeait aussi la croyance du fait contesté, ou si l'on voulait nous obliger à mentir à l'Église et à prendre le nom de Dieu et les saints Évangiles à témoin du faux serment que nous ferions en l'attestant sans le croire.</s>
+<s xml:id="m.j3.a1666.m10.s024" corresp="#o.j3.a1666.m10.s024">À quoi il répondit selon ce qui est porté par l'acte ci-joint, qui fut dressé à l'heure même pour être confirmé ou désavoué par lui (voyez l'acte précédent, jusqu'à la ligne … incluse).</s>
+<s xml:id="m.j3.a1666.m10.s025" corresp="#o.j3.a1666.m10.s025">Cet acte ayant été écrit pendant que ledit ecclésiastique était encore auprès du lit de la malade, on lui en fit aussitôt la lecture, afin qu'il le confirmât, s'il ne voulait point donner d'explication ou rétracter ce qu'il avait dit.</s>
+<s xml:id="m.j3.a1666.m10.s026" corresp="#o.j3.a1666.m10.s026">Il demeura d'accord de tout et persista dans le refus qu'il faisait à la malade.</s>
+<pb n="224v"/><s xml:id="m.j3.a1666.m10.s027" corresp="#o.j3.a1666.m10.s027">La Mère Prieure et la Sous-Prieure lui représentèrent que, puisqu'il n'avait point reçu d'ordre exprès de Monsieur de Paris pour nous refuser les sacrements à la mort, et que ledit seigneur lui avait donné, à ce qu'il disait, autant de pouvoir qu'il en avait lui-même, il lui était donc libre d'user plus équitablement de ce pouvoir et d'accorder quelque grâce à notre sœur malade.</s>
+<s xml:id="m.j3.a1666.m10.s028" corresp="#o.j3.a1666.m10.s028">Mais il répondit que cela serait contraire aux intentions dudit seigneur, et refusa encore de les lui demander, disant que ses ordres étaient suffisants et qu'il n'avait point besoin d'en avoir de nouveaux.</s>
+<s xml:id="m.j3.a1666.m10.s029" corresp="#o.j3.a1666.m10.s029">Il quitta ainsi notredite sœur et s'en alla voir notre chère Mère Agnès, qui avait eu la nuit un accès de fièvre, de sorte que nous craignions que ce ne fût un commencement de maladie ; et il n'y en a point de petite à son grand âge.</s>
+<s xml:id="m.j3.a1666.m10.s030" corresp="#o.j3.a1666.m10.s030">Elle avait demandé à le voir pour savoir de lui s'il ne lui accorderait aucune grâce, au cas où elle viendrait à être plus mal.</s>
+<s xml:id="m.j3.a1666.m10.s031" corresp="#o.j3.a1666.m10.s031">Or ledit sieur Soupiche n'eut pas plus d'égard à sa vertu et à son mérite qu'à tout le reste.</s>
+<pb n="225r"/><s xml:id="m.j3.a1666.m10.s032" corresp="#o.j3.a1666.m10.s032">Il prit pour prétexte de son refus que nous étions interdites ; et quoique notre Mère lui représentât qu'il n'était pas vrai que nous le fussions, et qu'on lui dît que, quand même nous l'aurions été, ce prétendu interdit n'aurait été que pour un temps, les sentences dudit seigneur Archevêque ne portant point que nous serions privées des sacrements à la vie et à la mort, il continua de dire qu'il ne les accorderait point sans la signature.</s>
+<s xml:id="m.j3.a1666.m10.s033" corresp="#o.j3.a1666.m10.s033">Sur quoi on le pressa encore de s'expliquer, après qu'on eut lu à la Mère Agnès l'acte du 2 septembre, dont il était demeuré d'accord et auquel il ne trouva encore rien à redire, sinon qu'il s'excusa du refus qu'il avait fait à ladite sœur malade d'aller trouver Monsieur de Paris, en disant qu'il ne le pouvait pas, ledit sieur du Sauget étant alors absent.</s>
+<s xml:id="m.j3.a1666.m10.s034" corresp="#o.j3.a1666.m10.s034">Nous supprimerons ici, pour abréger, tout ce qui fut dit de part et d'autre en cette rencontre, dont nous avons dressé une relation plus ample, quoique cela fût très propre à faire voir l'injustice de cette exaction de signature, que ceux mêmes qui en sont les ministres ne sauraient appuyer sur aucun principe auquel ils puissent seulement se tenir avec quelque fermeté : ils sont contraints d'en changer et de céder souvent aux raisons qu'on leur oppose, parce qu'ils ne savent qu'y répliquer, et ne laissent pas de demeurer aveuglément attachés à cette obéissance aveugle, dont ils veulent faire un motif suffisant pour nous obliger à étouffer toutes les lumières de la conscience et de la raison.</s>
+<pb n="225v"/><s xml:id="m.j3.a1666.m10.s035" corresp="#o.j3.a1666.m10.s035">Or, le sieur Soupiche étant demeuré environ une demi-heure auprès de notre Mère Agnès, la Mère Prieure lui dit : « Monsieur, êtes-vous donc résolu, en quelque état que la Mère ou nos malades puissent être, de leur refuser toute sorte de grâces ? »</s>
+<s xml:id="m.j3.a1666.m10.s036" corresp="#o.j3.a1666.m10.s036">« Oui, ma Mère, répondit-il ; tant qu'elles ne voudront point signer, on ne leur donnera point les sacrements. »</s>
+<s xml:id="m.j3.a1666.m10.s037" corresp="#o.j3.a1666.m10.s037">« Monsieur, répondirent la Mère Prieure et la Sous-Prieure, nous vous déclarons que nous en appelons au tribunal de Jésus-Christ et à tous les autres où nous pourrons être entendues ; et que, comme filles de l'Église et de la Mère Agnès, nous demandons justice au nom de ces deux mères, et que nous appelons, de la part de notre Mère Abbesse et de toutes nos sœurs, principalement au tribunal de Jésus-Christ, où notre malade vient de vous citer. »</s>
+<s xml:id="m.j3.a1666.m10.s038" corresp="#o.j3.a1666.m10.s038">Ayant dit cela, elles attendirent un peu pour voir s'il ne répondrait pas, mais il ne disait mot.</s>
+<s xml:id="m.j3.a1666.m10.s039" corresp="#o.j3.a1666.m10.s039">La Mère Prieure ajouta : « Monsieur, je vous demande acte de notre appel. »</s>
+<s xml:id="m.j3.a1666.m10.s040" corresp="#o.j3.a1666.m10.s040">« Ma Mère, répondit-il, je ne vous le donnerai pas. »</s>
+<s xml:id="m.j3.a1666.m10.s041" corresp="#o.j3.a1666.m10.s041">Ensuite elle lui dit que, puisqu'il était absolument déterminé à refuser tout ce qu'on lui demandait, on ne lui donnerait point la peine d'entrer s'il arrivait que notre malade vînt à mourir.</s>
+<s xml:id="m.j3.a1666.m10.s042" corresp="#o.j3.a1666.m10.s042">Il repartit que cela ne devait point l'empêcher, et que l'on changeait quelquefois, surtout à l'extrémité.</s>
+<pb n="226r"/><s xml:id="m.j3.a1666.m10.s043" corresp="#o.j3.a1666.m10.s043">On lui dit que, s'il ne changeait pas lui-même, il ne devait point attendre de changement de notre part sur un sujet où il n'y a que la conscience qui nous retient, et que l'approche de la mort ne pouvait qu'augmenter l'horreur du péché, et par conséquent de la signature, chez des personnes qui ne craignent que d'offenser Dieu ; qu'ainsi nous ne croyions pas devoir le faire venir quand nous verrions notre malade à l'extrémité, s'il n'avait point d'autre dessein que de l'inquiéter, puisqu'en cette dernière heure on a besoin d'être exhortée et fortifiée, et non d'avoir auprès de soi des personnes dont la dureté et les menaces ne sont propres qu'à exposer une âme au ressentiment ou au désespoir, si Dieu ne la soutenait par une grâce particulière.</s>
+<s xml:id="m.j3.a1666.m10.s044" corresp="#o.j3.a1666.m10.s044">Il repartit que nous ferions notre devoir en l'avertissant lorsqu'il y aurait des malades à l'extrémité, et que, pour lui, il serait toujours prêt à entrer pour les voir.</s>
+<s xml:id="m.j3.a1666.m10.s045" corresp="#o.j3.a1666.m10.s045">Ensuite on le supplia de mander à Monsieur l'Archevêque l'état de notre Mère Agnès et des malades susdites, ce qu'il promit alors, quoiqu'il l'eût absolument refusé peu auparavant.</s>
+<s xml:id="m.j3.a1666.m10.s046" corresp="#o.j3.a1666.m10.s046">Néanmoins il ne se hâta pas d'exécuter cette promesse.</s></p>
+<p><s xml:id="m.j3.a1666.m10.s047" corresp="#o.j3.a1666.m10.s047">Le dimanche suivant, cinquième du mois, la Mère Prieure et la Sous-Prieure demandèrent à lui parler de la part de notre Mère Abbesse, en présence d'un des gardes, pour savoir s'il s'était donné la peine de mander à Monsieur l'Archevêque l'état de nos malades.</s>
+<pb n="226v"/><s xml:id="m.j3.a1666.m10.s048" corresp="#o.j3.a1666.m10.s048">Il répondit que non, et que cela n'était pas nécessaire.</s>
+<s xml:id="m.j3.a1666.m10.s049" corresp="#o.j3.a1666.m10.s049">La Mère Prieure répliqua que rien ne pouvait l'être davantage, que l'occasion était assez importante, qu'il savait que notre sœur qui se mourait l'en avait instamment conjuré, et que, bien qu'il le lui eût refusé, il s'était depuis engagé à le faire, de sorte que nous nous étions reposées sur sa parole.</s>
+<s xml:id="m.j3.a1666.m10.s050" corresp="#o.j3.a1666.m10.s050">Il nia fortement que la malade l'eût prié d'écrire à Monsieur l'Archevêque au sujet de son état ; et, pour l'en convaincre, on fut obligé de faire relire encore en sa présence l'acte qui avait été dressé devant lui sur ce sujet, et qu'on lui avait déjà lu deux fois, comme nous l'avons dit ci-dessus, sans qu'il eût osé le contredire.</s>
+<s xml:id="m.j3.a1666.m10.s051" corresp="#o.j3.a1666.m10.s051">Il ne put rien répliquer à cela.</s>
+<s xml:id="m.j3.a1666.m10.s052" corresp="#o.j3.a1666.m10.s052">Mais le sieur du Sauget, qui était présent sans que nous le sussions, parce que nous parlions les grilles fermées, s'étant avancé pour parler à la Mère Prieure et lui faire quelque offre de services, elle le remercia sans lui donner le temps de s'expliquer, et l'on se retira ainsi, le sieur Soupiche restant décidé à refuser d'écrire à Monseigneur l'Archevêque, assurant qu'il savait fort bien ses intentions et que cela serait superflu.</s>
+<s xml:id="m.j3.a1666.m10.s053" corresp="#o.j3.a1666.m10.s053">Néanmoins il changea d'avis peu après, et, ayant fait demander la Mère Prieure au parloir l'après-dînée, elle alla le trouver, accompagnée de la Sous-Prieure.</s>
+<pb n="227r"/><s xml:id="m.j3.a1666.m10.s054" corresp="#o.j3.a1666.m10.s054">Il lui dit que, depuis qu'il l'avait quittée, il avait écrit à Monsieur l'Archevêque, et qu'il lui ferait voir ce qu'il lui mandait.</s>
+<s xml:id="m.j3.a1666.m10.s055" corresp="#o.j3.a1666.m10.s055">Il lut donc une partie de sa lettre, dans laquelle il mandait audit seigneur « qu'il n'aurait pas osé importuner Sa Grandeur si les religieuses ne l'avaient fort pressé de lui faire savoir l'état des malades ; qu'il les avait vues le mercredi précédent et en avait trouvé une tout à fait dans le délire ; mais que, la connaissance lui étant entièrement revenue le lendemain matin, elle avait demandé à lui parler, et lui avait déclaré d'emblée qu'elle était résolue à ne point signer, voyant clairement qu'elle ne pouvait le faire sans commettre trois péchés mortels ; qu'il s'était efforcé de lui persuader le contraire et de lui faire appréhender de mourir sans sacrements, mais qu'elle lui avait répondu qu'elle n'avait point peur, puisqu'elle désirait les recevoir et ne craignait que d'offenser Dieu, et que c'était lui, sieur Soupiche, qui devait bien craindre le compte qu'il aurait à rendre de ce refus devant le tribunal de Jésus-Christ ; qu'ainsi, voyant qu'elle faisait retomber sur lui tout ce qu'il pouvait lui dire, il l'avait laissée sans en avoir pu tirer autre chose, et n'avait pas cru devoir lui accorder les sacrements ».</s>
+<pb n="227v"/><s xml:id="m.j3.a1666.m10.s056" corresp="#o.j3.a1666.m10.s056">C'est à peu près ce qu'il lui plut de lire ; sur quoi la Mère Prieure et la Sous-Prieure lui représentèrent qu'elles l'avaient en outre prié de s'informer auprès dudit seigneur Archevêque sur l'exaction de la signature, que lui, sieur Soupiche, disait ne point nous être commandée dans la disposition où nous sommes, mais seulement dans une certaine disposition qu'il paraît ignorer lui-même, et qui n'est comprise ni dans les ordres qu'il prétend avoir reçus par les gardes du Roi, ni davantage dans les mandements de Monsieur de Paris.</s>
+<s xml:id="m.j3.a1666.m10.s057" corresp="#o.j3.a1666.m10.s057">Mais quoi qu'on pût lui dire, il persista déraisonnablement dans son refus, et dit toujours qu'il n'avait que faire de connaître de nouveau les intentions dudit seigneur, dont il était assez instruit, et qu'il avait des ordres suffisants ; à quoi il ajouta enfin qu'outre cela il lui serait inutile de s'en informer à présent, puisque nous lui avions déjà donné son congé, et qu'à l'avenir ce serait à ceux qui viendraient à sa place de s'instruire de ce qu'ils auraient à faire.</s>
+<s xml:id="m.j3.a1666.m10.s058" corresp="#o.j3.a1666.m10.s058">On lui repartit que, l'état de notre sœur Françoise de Sainte-Ludgarde donnant sujet d'appréhender quelque accident si prompt qu'il ne permettrait pas d'aller jusqu'à Paris pour connaître les intentions dudit seigneur Archevêque, lui, sieur Soupiche, qui était encore ici, serait cependant coupable de l'avoir laissée mourir sans sacrements.</s>
+<pb n="228r"/><s xml:id="m.j3.a1666.m10.s059" corresp="#o.j3.a1666.m10.s059">Il demeura inflexible à tout cela.</s></p>
+<p><s xml:id="m.j3.a1666.m10.s060" corresp="#o.j3.a1666.m10.s060">Le lendemain lundi, notre susdite sœur, qui avait été tout le jour précédent dans l'assoupissement, commença à reprendre connaissance ; et quoiqu'elle ne pût parler de suite, elle ne laissa pas de donner encore des preuves qu'elle allait à Dieu avec un sincère regret de ses péchés, une parfaite confiance en sa miséricorde et une véritable disposition à pardonner de tout son cœur à tous nos ennemis.</s>
+<s xml:id="m.j3.a1666.m10.s061" corresp="#o.j3.a1666.m10.s061">De plus, elle rendit encore témoignage de l'éloignement qu'elle avait pour la signature : car, comme elle avait toujours répondu oui à plusieurs choses qu'on lui avait demandées, et qu'on doutait si elle ne le disait point par habitude plutôt que par discernement, on lui demanda aussi, pour voir ce qui en était, si elle voulait bien signer ; et aussitôt elle répondit avec exclamation : « Oh ! que non. »</s>
+<s xml:id="m.j3.a1666.m10.s062" corresp="#o.j3.a1666.m10.s062">Enfin arriva le jour où Dieu voulait la retirer de ce monde et couronner en elle les dons de sa miséricorde, comme nous avons sujet de le croire.</s>
+<s xml:id="m.j3.a1666.m10.s063" corresp="#o.j3.a1666.m10.s063">Ce fut le mardi septième de ce mois.</s>
+<s xml:id="m.j3.a1666.m10.s064" corresp="#o.j3.a1666.m10.s064">Elle entra en agonie à une heure après minuit.</s>
+<pb n="228v"/><s xml:id="m.j3.a1666.m10.s065" corresp="#o.j3.a1666.m10.s065">On alla aussitôt avertir notre Mère Abbesse, qui se rendit auprès d'elle avec toute la communauté pour faire les prières ; et notre Mère, ne pouvant les réciter elle-même tout haut à cause de son indisposition, chargea la Mère Prieure de le faire, et en même temps envoya la Sous-Prieure avertir le sieur Soupiche de l'état où était notre sœur, pour savoir de lui s'il avait eu réponse de Monsieur de Paris et s'il ne lui accorderait aucune grâce.</s>
+<s xml:id="m.j3.a1666.m10.s066" corresp="#o.j3.a1666.m10.s066">Ledit sieur, étant donc venu au tour, demanda à entrer pour voir notre sœur malade.</s>
+<s xml:id="m.j3.a1666.m10.s067" corresp="#o.j3.a1666.m10.s067">La Sous-Prieure lui demanda s'il ne lui donnerait point l'extrême-onction.</s>
+<s xml:id="m.j3.a1666.m10.s068" corresp="#o.j3.a1666.m10.s068">Il dit qu'il voulait la voir auparavant.</s>
+<s xml:id="m.j3.a1666.m10.s069" corresp="#o.j3.a1666.m10.s069">Elle le supplia d'apporter les saintes huiles en entrant, ce qu'il ne voulut jamais faire, quoiqu'elle lui représentât qu'il ne lui nuirait en rien de les avoir apportées, quand même il ne voudrait pas les lui donner, et qu'au cas où il voudrait bien lui accorder cette grâce, il se mettrait en danger de ne pouvoir le faire s'il fallait retourner les chercher à l'église, la malade étant si bas qu'elle pouvait expirer à tout moment.</s>
+<s xml:id="m.j3.a1666.m10.s070" corresp="#o.j3.a1666.m10.s070">Il persista à les refuser, et demanda avec empressement qu'on le fît entrer.</s>
+<s xml:id="m.j3.a1666.m10.s071" corresp="#o.j3.a1666.m10.s071">Il vint à la porte avec son surplis ; et, une fois entré, on lui présenta une étole, qu'il ne voulut point mettre, et, l'ayant prise en main, il la posa sur une table.</s>
+<s xml:id="m.j3.a1666.m10.s072" corresp="#o.j3.a1666.m10.s072">Aussitôt qu'il arriva dans la chambre de la malade, on lui demanda s'il n'avait aucune grâce à lui accorder.</s>
+<pb n="229r"/><s xml:id="m.j3.a1666.m10.s073" corresp="#o.j3.a1666.m10.s073">« Non, répondit-il d'un ton sévère, on ne vous relâchera rien, et si vous ne rendez votre soumission à l'Église, vous mourrez sans sacrements. »</s>
+<s xml:id="m.j3.a1666.m10.s074" corresp="#o.j3.a1666.m10.s074">On lui demanda quels ordres il avait reçus de Monsieur l'Archevêque ; il dit qu'il n'avait pas sa lettre et qu'il nous la lirait quand nous voudrions.</s>
+<s xml:id="m.j3.a1666.m10.s075" corresp="#o.j3.a1666.m10.s075">Il s'approcha de la malade et lui prit la main qu'elle avait dans le lit.</s>
+<s xml:id="m.j3.a1666.m10.s076" corresp="#o.j3.a1666.m10.s076">« Ma sœur, lui cria-t-il, dites-moi à quoi vous pensez ; ne pensez-vous point à la mort de Notre-Seigneur Jésus-Christ ? Dites un mot de sa Passion, donnez-moi des marques de soumission à l'Église, dites-moi que vous vous repentez, donnez-moi des marques de pénitence, dites-moi que vous voulez vous soumettre, serrez-moi la main. »</s>
+<s xml:id="m.j3.a1666.m10.s077" corresp="#o.j3.a1666.m10.s077">Ce qu'il recommença plusieurs fois, quoique notre Mère lui dît qu'elle n'entendait point, et que, pour ce qui était de connaître sa disposition, il pouvait s'assurer qu'elle n'en avait point d'autre que celle qu'elle lui avait témoignée à lui-même, et dont elle avait encore donné des preuves le jour précédent.</s>
+<s xml:id="m.j3.a1666.m10.s078" corresp="#o.j3.a1666.m10.s078">Mais il ne cessa point de crier aux oreilles de la malade, disant qu'il ne fallait qu'un moment, et se plaignant de ce qu'on ne l'avait point laissé seul quand il lui avait parlé.</s>
+<pb n="229v"/><s xml:id="m.j3.a1666.m10.s079" corresp="#o.j3.a1666.m10.s079">Notre Mère le supplia de lui donner l'extrême-onction, et nous joignîmes toutes nos soupirs et nos larmes pour l'en conjurer ; et enfin nous lui représentâmes que, s'il ne voulait point accorder cette grâce, il ferait mieux de se retirer que de demeurer là pour être un sujet de tentation à notre chère sœur, qu'il exposerait, si elle avait sa connaissance, à concevoir quelque ressentiment de la dureté qu'il exerçait contre elle.</s>
+<s xml:id="m.j3.a1666.m10.s080" corresp="#o.j3.a1666.m10.s080">Il répondit qu'il n'y avait point de dureté dans la conduite de l'Église, et que ce serait une bonne tentation que celle d'obéir à l'Église.</s>
+<s xml:id="m.j3.a1666.m10.s081" corresp="#o.j3.a1666.m10.s081">Notre Mère lui présenta le rituel et le supplia de faire les prières de l'agonie, que nous avions déjà dites une fois.</s>
+<s xml:id="m.j3.a1666.m10.s082" corresp="#o.j3.a1666.m10.s082">Il le refusa absolument.</s>
+<s xml:id="m.j3.a1666.m10.s083" corresp="#o.j3.a1666.m10.s083">Elle lui dit qu'il n'était donc pas nécessaire qu'il se donnât la peine de demeurer plus longtemps.</s>
+<s xml:id="m.j3.a1666.m10.s084" corresp="#o.j3.a1666.m10.s084">Il dit qu'il voulait y être jusqu'à la fin, et qu'il ne fallait qu'un bon moment.</s>
+<pb n="230r"/><s xml:id="m.j3.a1666.m10.s085" corresp="#o.j3.a1666.m10.s085">Ce qui ne nous aurait pas peu incommodées, le respect que nous portons à son caractère ôtant à nos Mères la liberté de réciter toutes les prières que lui-même aurait dû dire, s'il ne leur en avait donné la permission, en disant qu'elles pouvaient prier Dieu tant qu'elles voudraient, et en leur cédant ainsi sa place pour en prendre une qu'on n'oserait nommer, et que lui-même ne marquait que trop clairement, ayant dit plusieurs fois qu'il n'était là que pour attendre le moment où il pourrait tirer de la malade ce qu'il en désirait, qui n'était autre chose que de lui faire dire qu'elle se repentait de n'avoir pas signé : ce qui, nous en sommes persuadées, ferait notre perte, puisque nous ne pouvons faire cette signature sans blesser la loi de Dieu et trahir notre conscience, pour toutes les raisons que nous avons amplement déclarées dans tous nos actes, qui sont publics.</s>
+<s xml:id="m.j3.a1666.m10.s086" corresp="#o.j3.a1666.m10.s086">Nous fîmes donc toutes les prières accoutumées sans qu'il voulût seulement se mettre à genoux, de peur de paraître y prendre part.</s>
+<s xml:id="m.j3.a1666.m10.s087" corresp="#o.j3.a1666.m10.s087">Néanmoins, après être demeuré debout comme une statue trois quarts d'heure ou une heure durant, il s'agenouilla et se tint de même dans cette immobilité, sans dire ni faire autre chose que de regarder souvent la mourante.</s>
+<pb n="230v"/><s xml:id="m.j3.a1666.m10.s088" corresp="#o.j3.a1666.m10.s088">Tout le reste du temps qu'il fut là présent, ce qui dura plus de quatre heures, il ne fit aucune bénédiction sur la malade, n'invoqua pas une seule fois le saint nom de Jésus, ne récita aucune prière, ne lui présenta jamais la croix, ne lui donna point d'eau bénite et ne fit paraître, de quelque manière que ce soit, aucune marque de religion et de piété ; et nous ne doutons point que, si des personnes ignorant la conduite qu'on a tenue jusqu'ici envers nous, qui rend tout croyable à ceux qui la connaissent, avaient vu ce qui se passa en cette dernière occasion, voyant d'un côté les prières humbles et ferventes que faisait toute la communauté auprès de cette mourante, la piété avec laquelle les Mères l'exhortaient et la fortifiaient dans ce dernier combat, la tendresse et les larmes avec lesquelles toutes la recommandaient à Dieu, et de l'autre ce prêtre, qu'on ne reconnaissait qu'à son habit, demeurer là aussi froid et aussi insensible qu'une pierre, sans témoigner ni humanité ni piété par aucun signe que ce fût, elles n'eussent, dis-je, jugé d'abord que cet homme était d'une autre religion et que, se trouvant parmi tant de catholiques, il épiait l'occasion de surprendre et de tromper une personne mourante.</s>
+<s xml:id="m.j3.a1666.m10.s089" corresp="#o.j3.a1666.m10.s089">C'est toute l'idée qu'on pouvait naturellement en avoir ; mais ceux qui en savent la vérité ont sujet d'en avoir encore plus d'horreur, puisque l'ignorance d'un hérétique ou d'un infidèle, qui leur donne du zèle pour leur fausse religion, n'est pas si surprenante que la conduite d'un ministre de Jésus-Christ qui refuse la paix à ses enfants et les regarde mourir sans pitié et sans les secourir, en insultant même à leur misère, comme il le fit ensuite, ainsi que nous le dirons ci-après.</s>
+<pb n="231r"/><s xml:id="m.j3.a1666.m10.s090" corresp="#o.j3.a1666.m10.s090">Au défaut dudit sieur Soupiche, nous suppléâmes en tout ce qui dépendait de nous à ce qu'il refusait à cette âme, et aussi pour entrer nous-mêmes dans la disposition en laquelle nous savions que notre sœur désirait paraître devant Dieu.</s>
+<s xml:id="m.j3.a1666.m10.s091" corresp="#o.j3.a1666.m10.s091">Nous lui offrîmes pour elle le sacrifice d'un cœur contrit et humilié, et nous lui demandâmes par nos plus ferventes prières le secours de sa miséricorde et de sa grâce, que nous invoquions par l'intercession de la Sainte Vierge et de tous les saints.</s>
+<s xml:id="m.j3.a1666.m10.s092" corresp="#o.j3.a1666.m10.s092">C'est pourquoi nous récitâmes les sept psaumes de la pénitence et quantité d'autres semblables, avec les litanies du saint nom de Jésus, de la Vierge et de tous les saints, et encore beaucoup d'autres prières que nos Mères interrompaient quelquefois pour dire à la malade quelques paroles que l'on croyait qu'elle pouvait peut-être entendre, parce qu'elle regardait, quoiqu'elle ne parlât pas, et que de plus elle avait donné une fois quelques marques qu'elle adorait la croix.</s>
+<pb n="231v"/><s xml:id="m.j3.a1666.m10.s093" corresp="#o.j3.a1666.m10.s093">De sorte que nos Mères l'exhortaient à renouveler la confiance qu'elle avait dans les mérites infinis de la Passion de Jésus-Christ, à remettre son âme entre les mains de ce bon Pasteur, à s'abandonner toute à lui, à adorer les ordres de sa providence et à ne point se lasser de souffrir, l'assurant que nous ne nous lasserions point de prier pour elle.</s>
+<s xml:id="m.j3.a1666.m10.s094" corresp="#o.j3.a1666.m10.s094">Et comme nous avons coutume, lorsqu'une de nos sœurs est à l'agonie, de lire tout haut la Passion de Notre-Seigneur si le temps nous le permet, nos Mères présentèrent pour cela le livre audit sieur Soupiche, qui le refusa.</s>
+<s xml:id="m.j3.a1666.m10.s095" corresp="#o.j3.a1666.m10.s095">Elles lui dirent que nous croyions que Jésus-Christ était mort pour tous les hommes, et que lui, au contraire, semblait vouloir nous exclure de la part que nous espérions avoir à cette rédemption.</s>
+<s xml:id="m.j3.a1666.m10.s096" corresp="#o.j3.a1666.m10.s096">Il ne répondit point et persista dans son refus.</s>
+<s xml:id="m.j3.a1666.m10.s097" corresp="#o.j3.a1666.m10.s097">La Mère Prieure lut tout haut la Passion de Notre-Seigneur et l'oraison qu'il fit à son Père avant d'aller à la mort, et encore la profession de foi du concile de Trente, que nous avons jurée sur les saints Évangiles et signée de nos seings le onzième d'août 1664.</s>
+<pb n="232r"/><s xml:id="m.j3.a1666.m10.s098" corresp="#o.j3.a1666.m10.s098">Et quelques-unes d'entre nous ayant fait savoir à notre Mère Abbesse que la malade avait demandé que, lorsqu'elle serait à l'article de la mort, on lût auprès d'elle l'acte du 28 août de l'année précédente 1665, que nous désirons voir un jour rendu public, et que nous avions dressé dans la pensée que nous pourrions peut-être mourir dans l'état où nous sommes, et même dans un plus grand abandon, afin de désavouer tout consentement qu'on pourrait extorquer de nous, ou que nous donnerions nous-mêmes, accablées par la violence de la maladie et par les rigueurs et les menaces qu'on nous ferait.</s>
+<s xml:id="m.j3.a1666.m10.s099" corresp="#o.j3.a1666.m10.s099">Nous voulions en outre y déclarer, pour l'édification de l'Église, quelle est notre disposition et la confiance que Dieu nous donne de trouver dans le sein de sa miséricorde l'effet de toutes les grâces qu'il accorde à tous les fidèles, et dont les hommes qui en sont les dispensateurs nous avaient injustement privées pour avoir persévéré dans l'accomplissement de sa loi.</s>
+<s xml:id="m.j3.a1666.m10.s100" corresp="#o.j3.a1666.m10.s100">Notre sœur ne s'était pas contentée de souscrire cet acte avec nous, mais l'avait encore signé de son sang, en témoignage qu'il ne contenait rien que ses véritables sentiments et la disposition sincère où elle était devant Dieu.</s>
+<s xml:id="m.j3.a1666.m10.s101" corresp="#o.j3.a1666.m10.s101">La Mère Prieure lut donc encore une partie de cet acte.</s>
+<s xml:id="m.j3.a1666.m10.s102" corresp="#o.j3.a1666.m10.s102">Toute la communauté récita le Symbole, et on ne cessa point cinq heures durant de prier pour elle, jusque vers six heures du matin, où elle expira, sans que jamais, en tout ce temps, le sieur Soupiche donnât un seul signe de douleur, de compassion, de piété ni d'humanité.</s>
+<pb n="232v"/><s xml:id="m.j3.a1666.m10.s103" corresp="#o.j3.a1666.m10.s103">Son immobilité même, aussi bien que son insensibilité, était cause qu'il s'assoupissait, comme quelques-unes d'entre nous qui étaient les plus proches le remarquèrent ; et enfin on a sujet de douter si, depuis qu'il y a des prêtres dans l'Église, on en a jamais vu qui aient eu l'âme aussi dure que celui-ci le fit paraître en cette occasion.</s>
+<s xml:id="m.j3.a1666.m10.s104" corresp="#o.j3.a1666.m10.s104">Comme on vit que la malade allait passer, on recommença pour la seconde fois les recommandations de l'âme.</s>
+<s xml:id="m.j3.a1666.m10.s105" corresp="#o.j3.a1666.m10.s105">Et pendant qu'on chantait le répons Subvenite Sancti Dei, elle rendit l'esprit.</s>
+<s xml:id="m.j3.a1666.m10.s106" corresp="#o.j3.a1666.m10.s106">Aussitôt notre Mère présenta le livre au sieur Soupiche pour qu'il y dît les oraisons marquées ; mais au lieu de le prendre, il le repoussa en disant : « Je ne dis point d'oraisons pour des personnes mortes dans la désobéissance à l'Église » ; puis il se leva promptement et ajouta d'un ton rude et fort haut, en menaçant de la main : « Voyez-vous, mes sœurs, voilà votre exemple.</s>
+<s xml:id="m.j3.a1666.m10.s107" corresp="#o.j3.a1666.m10.s107">Je vous déclare de la part de Messieurs vos supérieurs que, tout autant que vous êtes, vous qui ne voulez point vous soumettre au Saint-Siège et à vos supérieurs, vous mourrez comme cela sans sacrements, et on ne priera point Dieu pour vous. »</s>
+<s xml:id="m.j3.a1666.m10.s108" corresp="#o.j3.a1666.m10.s108">En achevant ces paroles, il voulut sortir en grande hâte, et comme il ne savait par où il allait, notre Mère lui dit : « Monsieur, nous obéissons aux commandements de Dieu, et nous sommes soumises à la sainte Église. »</s>
+<s xml:id="m.j3.a1666.m10.s109" corresp="#o.j3.a1666.m10.s109">Il repartit brusquement, d'une manière qui paraissait fort émue : « À l'Église ?</s>
+<s xml:id="m.j3.a1666.m10.s110" corresp="#o.j3.a1666.m10.s110">Qu'est-ce que votre Église ?</s>
+<s xml:id="m.j3.a1666.m10.s111" corresp="#o.j3.a1666.m10.s111">C'est donc une Église particulière. »</s>
+<pb n="233r"/><s xml:id="m.j3.a1666.m10.s112" corresp="#o.j3.a1666.m10.s112">Notre Mère répondit que nous n'en connaissions point d'autre que l'Église catholique, à laquelle nous étions inséparablement unies.</s>
+<s xml:id="m.j3.a1666.m10.s113" corresp="#o.j3.a1666.m10.s113">Ensuite elle lui déclara, au nom de toute la communauté, que nous appelions au tribunal de Jésus-Christ de toute la conduite qu'il avait tenue envers notre chère sœur et du refus qu'il lui avait fait des sacrements, et qu'en adhérant à nos premiers appels nous appelions à tous les tribunaux où nous pourrions être entendues.</s>
+<s xml:id="m.j3.a1666.m10.s114" corresp="#o.j3.a1666.m10.s114">Après qu'on l'eut conduit à la porte, notre Mère alla au tour, accompagnée de nos Mères Prieure et Sous-Prieure et de quelques sœurs.</s>
+<s xml:id="m.j3.a1666.m10.s115" corresp="#o.j3.a1666.m10.s115">Elle fit appeler Monsieur Hilaire, qui devait partir ce même jour pour aller trouver Monsieur de Paris.</s>
+<s xml:id="m.j3.a1666.m10.s116" corresp="#o.j3.a1666.m10.s116">Elle le chargea de faire savoir aux parents de notre sœur qu'elle était décédée, et aussi d'en informer ledit seigneur Archevêque, quoique nous n'eussions pas lieu d'espérer ni d'attendre de lui aucune grâce.</s>
+<s xml:id="m.j3.a1666.m10.s117" corresp="#o.j3.a1666.m10.s117">Ensuite elle pria un des gardes qui était présent de faire venir le sieur Soupiche, afin qu'il nous fît lecture de la lettre qu'il avait reçue dudit seigneur Archevêque, comme il l'avait promis.</s>
+<s xml:id="m.j3.a1666.m10.s118" corresp="#o.j3.a1666.m10.s118">Ledit sieur vint donc, et, ayant refusé de nous passer la lettre, aussi bien que de la faire lire par Monsieur Hilaire, il la lut lui-même.</s>
+<pb n="233v"/><s xml:id="m.j3.a1666.m10.s119" corresp="#o.j3.a1666.m10.s119">Voici à peu près ce qu'elle contenait : « On ne peut être plus satisfait de votre conduite que je le suis : vous avez agi de votre côté comme un bon catholique, et cette pauvre fille qui est malade comme une religieuse opiniâtrement aveugle, et d'autant plus à plaindre qu'elle méprise les lumières de ses véritables supérieurs pour demeurer attachée aux impressions qu'elle a reçues de ses anciens directeurs.</s>
+<s xml:id="m.j3.a1666.m10.s120" corresp="#o.j3.a1666.m10.s120">Vous ne sauriez m'obliger davantage qu'en continuant, et vous pouvez être assuré qu'en toute occasion je serai, etc. »</s>
+<s xml:id="m.j3.a1666.m10.s121" corresp="#o.j3.a1666.m10.s121">On le supplia de la lire une seconde fois ; il en fit beaucoup de difficulté, mais néanmoins il s'y rendit ; mais quand il en eut lu environ la moitié, il s'aperçut qu'on écrivait, en entendant le bruit de la plume ; c'est pourquoi il s'arrêta aussitôt et ne voulut jamais continuer, quelque instance qu'on lui en fît.</s>
+<s xml:id="m.j3.a1666.m10.s122" corresp="#o.j3.a1666.m10.s122">Il demanda si c'était là tout ce qu'on désirait de lui.</s>
+<s xml:id="m.j3.a1666.m10.s123" corresp="#o.j3.a1666.m10.s123">Notre Mère Abbesse lui dit au nom de toutes : « Monsieur, je vous déclare qu'en adhérant à nos premiers appels nous appelons, tant au tribunal de Jésus-Christ qu'à tous les autres, des ordres de Monsieur de Paris et de la conduite que vous avez tenue jusqu'ici envers nous, en refusant les saints sacrements à notre sœur et en n'ayant voulu faire pour elle aucune prière. »</s>
+<pb n="234r"/><s xml:id="m.j3.a1666.m10.s124" corresp="#o.j3.a1666.m10.s124">Ensuite on se plaignit encore de cette dureté et du refus qu'on nous fait de nous déclarer expressément en quoi l'on prétend que nous sommes coupables.</s>
+<s xml:id="m.j3.a1666.m10.s125" corresp="#o.j3.a1666.m10.s125">Mais il ne fit que répéter ce qu'il a coutume de dire : qu'il faut signer pour se soumettre à l'Église, que c'est elle qui le commande, et que nous ne recevrons aucune grâce que nous n'ayons rendu notre obéissance.</s>
+<s xml:id="m.j3.a1666.m10.s126" corresp="#o.j3.a1666.m10.s126">Il dit cela en peu de mots, et se retira le plus promptement qu'il put, disant qu'il ne voulait point entrer en discussion.</s>
+<pb n="234v"/><s xml:id="m.j3.a1666.m10.s127" corresp="#o.j3.a1666.m10.s127">On lui déclara néanmoins, en présence de quelques-uns des gardes, que ce que nous venions de voir de sa conduite, et qui aurait été incroyable parce que c'était sans exemple, nous mettait en droit de ne plus appeler, en de semblables occasions, des personnes si éloignées d'y agir selon l'esprit de l'Église, puisqu'au lieu qu'on a recours aux prêtres dans ces rencontres pour assister les âmes dans le dernier et le plus grand péril où elles puissent être réduites, ils ne travaillent au contraire qu'à les y exposer davantage, soit en les persuadant de faire une action qu'elles croient certainement criminelle pour obtenir les sacrements, soit en tâchant de les désespérer par les menaces terribles qu'on leur fait qu'elles sont séparées de Dieu et de l'Église par ce refus, et qu'elles vont l'être éternellement, comme le susdit sieur Soupiche le fit assez entendre lorsque, voyant notre pauvre sœur qui souffrait beaucoup dans sa violente agonie, il dit tout haut devant elle que c'était le commencement de ses peines.</s>
+<s xml:id="m.j3.a1666.m10.s128" corresp="#o.j3.a1666.m10.s128">Or notre Mère, jugeant bien qu'il n'y avait plus rien à espérer de Monsieur de Paris, non plus que de ses ministres, crut que nous ne devions pas attendre le retour de Monsieur Hilaire pour rendre les derniers devoirs à notre chère sœur.</s>
+<s xml:id="m.j3.a1666.m10.s129" corresp="#o.j3.a1666.m10.s129">C'est pourquoi, ce même jour, après avoir chanté les vêpres de la Nativité de la Sainte Vierge dans notre église, comme nous le faisons à présent, nous fîmes le convoi selon notre coutume, et le corps fut porté dans notre chœur, où nous chantâmes solennellement les vêpres des morts.</s>
+<pb n="235r"/><s xml:id="m.j3.a1666.m10.s130" corresp="#o.j3.a1666.m10.s130">Ce même jour au soir, le sieur du Sauget demanda à la sacristine par le petit tour de l'église, et encore à la cellérière par le tour, si notre Mère avait dessein de faire ouvrir la grille du chœur pendant la première messe, qui devait se dire avant l'enterrement, bien que le sieur Soupiche et lui ne voulussent pas la dire pour la défunte ; mais nous savions bien qu'elle devait y avoir part, étant du nombre de ceux dont l'Église y fait mémoire, qui dorment en Jésus-Christ d'un sommeil de paix.</s>
+<s xml:id="m.j3.a1666.m10.s131" corresp="#o.j3.a1666.m10.s131">On lui répondit que notre Mère ferait ce qu'elle jugerait à propos.</s>
+<s xml:id="m.j3.a1666.m10.s132" corresp="#o.j3.a1666.m10.s132">Ce qui ne le satisfit pas.</s>
+<s xml:id="m.j3.a1666.m10.s133" corresp="#o.j3.a1666.m10.s133">Il dit que, si l'on ouvrait la grille, il fermerait à clef les portes de l'église jusqu'après l'enterrement et ne permettrait à aucun de nos gens d'entendre la première messe, ce qui aurait pu être cause que quelques-uns ne l'auraient pas entendue en cette fête.</s>
+<s xml:id="m.j3.a1666.m10.s134" corresp="#o.j3.a1666.m10.s134">Ledit sieur du Sauget dit de plus à la cellérière, en présence des gardes du Roi, qu'il avait ordre du susdit seigneur Archevêque de se comporter en la présente occasion de la même manière qu'il l'avait fait en celle de notre sœur Marguerite de Sainte-Gertrude, ajoutant que la raison pour laquelle on nous traite de la sorte est qu'on a sujet, à ce qu'il prétend, de croire que nous errons dans la foi.</s>
+<s xml:id="m.j3.a1666.m10.s135" corresp="#o.j3.a1666.m10.s135">Ce que ladite cellérière lui représenta être très faux, puisque ledit seigneur Archevêque a rendu un témoignage public à la pureté de notre foi.</s>
+<s xml:id="m.j3.a1666.m10.s136" corresp="#o.j3.a1666.m10.s136">Sur quoi ledit sieur du Sauget voulut soutenir le contraire avec force, disant même qu'il était prêt à signer de son sang que ledit seigneur Archevêque tient notre foi pour suspecte, et que ce n'est qu'à cause de cela qu'il nous prive des sacrements et de tout le reste.</s>
+<pb n="235v"/><s xml:id="m.j3.a1666.m10.s137" corresp="#o.j3.a1666.m10.s137">En quoi il est visible que le sieur du Sauget contredit tout ensemble et lui-même, et le sieur Soupiche, aussi bien que ledit seigneur Archevêque.</s>
+<s xml:id="m.j3.a1666.m10.s138" corresp="#o.j3.a1666.m10.s138">Mais il ne faut pas s'en étonner.</s>
+<s xml:id="m.j3.a1666.m10.s139" corresp="#o.j3.a1666.m10.s139">Ce n'est pas d'aujourd'hui que ceux qui nous affligent agissent ainsi.</s>
+<s xml:id="m.j3.a1666.m10.s140" corresp="#o.j3.a1666.m10.s140">Tous tant qu'ils sont, ils n'ont pas encore pu s'accorder pour nous imputer un même crime pour lequel nous aurions mérité ce que nous souffrons ; et tandis que l'un accuse notre conduite et reconnaît la pureté de notre foi, l'autre loue notre vie et nous soupçonne d'erreur ; de sorte que, bien que les maux que nous endurons soient réels et effectifs, le motif pour lequel on nous punit est encore vague et indéterminé.</s>
+<s xml:id="m.j3.a1666.m10.s141" corresp="#o.j3.a1666.m10.s141">Pour ce qui est donc de ce que ledit sieur du Sauget désirait savoir, notre Mère ordonna qu'on ouvrirait la grille comme à l'ordinaire, durant l'élévation de la messe seulement, et que le corps demeurerait exposé selon la coutume.</s>
+<s xml:id="m.j3.a1666.m10.s142" corresp="#o.j3.a1666.m10.s142">Ce qui fut fait.</s>
+<s xml:id="m.j3.a1666.m10.s143" corresp="#o.j3.a1666.m10.s143">Nous chantâmes les laudes des morts après cette première messe, puis nous fîmes la cérémonie de l'enterrement de la manière que nous l'avions faite pour notre susdite sœur Marguerite de Sainte-Gertrude, et qui est spécifiée dans l'acte susmentionné du 31 juillet.</s>
+<pb n="236r"/><s xml:id="m.j3.a1666.m10.s144" corresp="#o.j3.a1666.m10.s144">Les sieurs du Sauget et Soupiche nous ont refusé de faire aucune prière pour l'une comme pour l'autre ; ils ont même encore refusé, quelques jours après, de dire une messe de Requiem que notre Mère leur avait fait demander pour les religieux et religieuses de notre ordre, ledit sieur du Sauget ayant allégué pour toute raison qu'il y avait trop peu de temps que notre sœur était décédée, et ayant fait dire à la sacristine par le sieur Soupiche qu'il ferait ce qu'on lui demandait quand il le faudrait, mais pas si tôt, parce que c'était trop proche de la mort de notre sœur.</s></p>
+<p><s xml:id="m.j3.a1666.m10.s145" corresp="#o.j3.a1666.m10.s145">Ce que dessus a été fait et dressé le 20 septembre de la présente année 1666.</s>
+<s xml:id="m.j3.a1666.m10.s146" corresp="#o.j3.a1666.m10.s146">Mais il est arrivé qu'avant que nous ayons eu la commodité de nous assembler pour signer le présent acte, il s'est encore fait contre nous plusieurs choses non moins nécessaires à faire connaître que les précédentes.</s>
+<pb n="236v"/><s xml:id="m.j3.a1666.m10.s147" corresp="#o.j3.a1666.m10.s147">Nous avons cru que, pour ne pas multiplier inutilement les signatures, nous ferions mieux d'ajouter ici la relation suivante, pour faire ensuite nos oppositions, protestations et appels comme à l'ordinaire, bien que ce que nous venons de rapporter ne suffise que trop pour faire connaître à ceux qui liront ceci de quel zèle sont animés ceux qui exercent sur les âmes une tyrannie si opposée à la charité tendre et compatissante des pasteurs de l'Église, qui ne croient pas s'abaisser en s'accommodant à l'infirmité de ceux qu'ils conduisent, mais mettent leur gloire à se rendre faibles avec les faibles.</s>
+<s xml:id="m.j3.a1666.m10.s148" corresp="#o.j3.a1666.m10.s148">On reconnaîtra néanmoins encore mieux combien la conduite de Monseigneur l'Archevêque dans cette affaire est différente de la leur, en faisant voir quels sont ceux qu'il revêt ici de toute son autorité, comme le sieur Soupiche s'est vanté devant nous-mêmes qu'il le lui avait mandé ; et l'on ne pourra pas douter qu'il ne veuille employer toute cette autorité à la destruction, et non à l'édification, des âmes, en la mettant entre les mains de personnes qui connaissent si peu les devoirs de leur ministère qu'on aura de la peine à croire ce que nous allons rapporter avec une exacte fidélité.</s></p>
+<p><pb n="237r"/><s xml:id="m.j3.a1666.m10.s149" corresp="#o.j3.a1666.m10.s149">Depuis que toute la communauté eut vu, dans l'occasion que nous avons rapportée ci-dessus, l'étrange dureté du susdit sieur Soupiche envers notre chère sœur, nos sœurs converses en eurent tant d'horreur qu'elles témoignèrent toutes que, bien qu'elles n'eussent pas à craindre que ledit sieur Soupiche leur fît le même traitement, parce que Monsieur l'Archevêque les a distinguées d'avec nous et ne leur demande rien, il ne leur serait néanmoins jamais possible de prendre confiance en un homme qu'elles avaient vu agir de la sorte, ni de se confesser à lui.</s>
+<s xml:id="m.j3.a1666.m10.s150" corresp="#o.j3.a1666.m10.s150">Cependant il arriva que l'une d'entre elles, nommée sœur Michel de Sainte-Mélanie, tomba fort malade quelques jours après.</s>
+<s xml:id="m.j3.a1666.m10.s151" corresp="#o.j3.a1666.m10.s151">Notre Mère envoya le sieur Hilaire en donner avis à Monseigneur l'Archevêque et le supplier très humblement de bien vouloir envoyer quelque bon ecclésiastique qui pût entendre les confessions tant de la malade que de toutes les autres sœurs converses, qui n'avaient point eu de confesseur depuis six mois et ne s'étaient confessées qu'une seule fois, à savoir au carême dernier, depuis plus d'un an, quelques sollicitations continuelles que nous ayons employées pour obtenir dudit seigneur Archevêque qu'il leur donnât un confesseur non prévenu, ou du moins qu'il leur envoyât tous les trois mois quelque ecclésiastique pieux comme confesseur extraordinaire, ainsi que le saint concile de Trente l'ordonne pour toutes les religieuses.</s>
+<pb n="237v"/><s xml:id="m.j3.a1666.m10.s152" corresp="#o.j3.a1666.m10.s152">Ledit sieur Hilaire ne trouva pas Monseigneur l'Archevêque, mais en son absence il parla à Monsieur l'abbé du Plessis, son grand vicaire, et le pressa de notre part de donner ordre au plus tôt d'envoyer quelqu'un, parce que l'état de la malade pressait.</s>
+<s xml:id="m.j3.a1666.m10.s153" corresp="#o.j3.a1666.m10.s153">Ledit sieur grand vicaire donna cette commission au sieur vicaire de Saint-Médard, en qui il savait que Monsieur de Paris avait confiance, et qui était déjà venu ici par ses ordres en semblables occasions.</s>
+<s xml:id="m.j3.a1666.m10.s154" corresp="#o.j3.a1666.m10.s154">Mais ledit sieur vicaire de Saint-Médard n'ayant pu quitter sa paroisse le dimanche ni le jour de la fête de saint Matthieu, qui était le mardi suivant, parce que le curé était absent, la malade empira si fort du dimanche au lundi que l'on appréhenda qu'elle ne fût plus en état de se confesser si l'on différait davantage.</s>
+<s xml:id="m.j3.a1666.m10.s155" corresp="#o.j3.a1666.m10.s155">Dans cette nécessité, l'on ne put faire autre chose que d'appeler le sieur Soupiche, à quoi la malade se résolut, quoique avec répugnance.</s>
+<s xml:id="m.j3.a1666.m10.s156" corresp="#o.j3.a1666.m10.s156">Il entra donc le lundi au matin pour la confesser et lui donner ensuite l'extrême-onction et le viatique, parce que le médecin était pressé de lui faire un remède et ne voulait pas le hasarder avant qu'elle eût reçu les saints sacrements.</s>
+<s xml:id="m.j3.a1666.m10.s157" corresp="#o.j3.a1666.m10.s157">On le dit donc ainsi au sieur Soupiche.</s>
+<pb n="238r"/><s xml:id="m.j3.a1666.m10.s158" corresp="#o.j3.a1666.m10.s158">Quand il se fut approché de la malade, elle lui fit savoir qu'elle aurait bien souhaité, dans l'état où elle se trouvait, avoir une personne de confiance à qui elle pût ouvrir son cœur avec plus de liberté, mais que, Dieu n'ayant pas permis qu'elle eût cette consolation, elle ne regardait que Jésus-Christ en lui et ne laisserait pas de se confesser comme à Dieu même.</s>
+<s xml:id="m.j3.a1666.m10.s159" corresp="#o.j3.a1666.m10.s159">Pendant qu'elle se confessait, on préparait tout ce qui était nécessaire pour lui donner les saints sacrements ; mais on ne peut être plus surpris que nous le fûmes lorsque ledit sieur Soupiche se leva d'auprès de la malade et nous dit qu'il n'y avait rien à faire, qu'il ne pouvait pas lui administrer les sacrements parce qu'elle n'avait nulle confiance en lui, et qu'il fallait attendre que le confesseur qu'on avait mandé fût venu.</s>
+<s xml:id="m.j3.a1666.m10.s160" corresp="#o.j3.a1666.m10.s160">On lui demanda si c'était qu'elle ne s'était pas confessée ; il ne répondit que la même chose, qu'elle n'avait point de confiance en lui, sans s'expliquer.</s>
+<s xml:id="m.j3.a1666.m10.s161" corresp="#o.j3.a1666.m10.s161">Cela nous obligea à nous approcher de la malade pour savoir d'elle ce qui en était.</s>
+<s xml:id="m.j3.a1666.m10.s162" corresp="#o.j3.a1666.m10.s162">Nous la trouvâmes oppressée et extraordinairement échauffée par l'effort qu'elle avait fait pour lui parler et par cette contestation.</s>
+<s xml:id="m.j3.a1666.m10.s163" corresp="#o.j3.a1666.m10.s163">Elle nous dit qu'elle s'était entièrement confessée, et qu'elle l'avait assuré que, pour ce qui regardait ses péchés, elle ne se serait pas accusée d'autres choses à quelque confesseur que ce fût ; mais qu'il n'avait jamais voulu l'absoudre, ayant toujours dit qu'elle ne lui disait rien et qu'il n'y avait pas matière à absolution dans tout ce qu'elle disait.</s>
+<pb n="238v"/><s xml:id="m.j3.a1666.m10.s164" corresp="#o.j3.a1666.m10.s164">Nous fîmes savoir ensuite au sieur Soupiche que nous étions étonnées qu'il en usât de la sorte, et qu'il refusât l'absolution et les sacrements, sous ce prétexte, à une personne si malade que le médecin n'avait pas voulu qu'on différât de les lui donner jusqu'au lendemain, et que, si elle venait à mourir, il en répondrait devant Dieu et devant les hommes.</s>
+<s xml:id="m.j3.a1666.m10.s165" corresp="#o.j3.a1666.m10.s165">Il répondit froidement qu'il ne pouvait faire autre chose, et que, s'il lui donnait les sacrements en cet état, il s'exposait à lui faire commettre un sacrilège, parce qu'elle n'avait pas eu confiance en lui, et que, comme il y avait si longtemps qu'elle ne s'était confessée, il ne se pouvait pas qu'elle n'eût commis des péchés depuis ce temps, et que cependant elle ne lui disait rien.</s>
+<pb n="239r"/><s xml:id="m.j3.a1666.m10.s166" corresp="#o.j3.a1666.m10.s166">On répliqua que, puisqu'elle l'avait assuré qu'elle n'avait rien d'autre sur la conscience que ce dont elle s'accusait, tout le monde sait qu'aucun confesseur n'est en droit de juger témérairement que le pénitent n'est pas sincère quand il n'en a pas d'autre marque que la légèreté des fautes dont on s'accuse, et qu'il a encore beaucoup moins le droit de refuser l'absolution sur un tel soupçon, qui, s'il avait lieu, détruirait le sacrement de pénitence, puisque la confession ne servirait plus de rien s'il était vrai que le confesseur dût former son jugement non plus sur les péchés dont on s'accuse, mais sur ceux qu'il prétend pénétrer et qu'on retient dans le cœur.</s>
+<s xml:id="m.j3.a1666.m10.s167" corresp="#o.j3.a1666.m10.s167">Il répliqua qu'il ne pouvait pas confesser une personne qui ne lui donnait pas matière à absolution.</s>
+<s xml:id="m.j3.a1666.m10.s168" corresp="#o.j3.a1666.m10.s168">On repartit qu'elle-même n'avait pas ce sentiment des fautes dont elle s'accusait ; mais que, quand il serait vrai que sa vie eût été si pure qu'il n'y eût pas matière à l'absoudre à la mort, ce serait plutôt une excellente disposition pour recevoir le saint viatique qu'un motif de le lui refuser.</s>
+<s xml:id="m.j3.a1666.m10.s169" corresp="#o.j3.a1666.m10.s169">Il persista à soutenir qu'il ne pouvait pas donner la communion à une personne qu'il ne pouvait absoudre, au point que nous fûmes obligées de lui dire qu'à l'entendre parler de la sorte on conclurait qu'il fallait commettre exprès des fautes importantes pour se rendre digne de recevoir les saints sacrements à la mort, et qu'il semblait avoir dessein, par une conduite si inouïe, de nous consoler de ce qu'il nous laisse mourir, nous autres, sans sacrements à cause du défaut de signature, puisqu'il paraîtrait, par le refus qu'il en faisait encore à celle-ci pour un autre motif, que ce ne sont que les personnes trop innocentes qui méritent en ce temps-ci ce traitement-là.</s>
+<s xml:id="m.j3.a1666.m10.s170" corresp="#o.j3.a1666.m10.s170">Il écouta tout ce que nous lui dîmes sans y répondre autre chose que les mêmes choses.</s>
+<pb n="239v"/><s xml:id="m.j3.a1666.m10.s171" corresp="#o.j3.a1666.m10.s171">Et enfin, quelques raisons et exemples qu'on pût lui alléguer pour le persuader qu'il faisait une chose qui serait condamnée de tout le monde, il n'eut jamais assez de lumière pour le comprendre.</s>
+<s xml:id="m.j3.a1666.m10.s172" corresp="#o.j3.a1666.m10.s172">Mais il eut assez de résolution pour décider qu'il abandonnerait cette âme, et il la laissa en effet dans cet état, ce que Dieu lui fit la grâce de supporter avec beaucoup de paix.</s>
+<s xml:id="m.j3.a1666.m10.s173" corresp="#o.j3.a1666.m10.s173">Comme l'ignorance de cet ecclésiastique était trop grossière pour pouvoir être soutenue par ceux qui le font agir, nous nous doutâmes bien qu'il se raviserait quand il aurait pris conseil, comme il nous avait dit qu'il voulait le faire ; et en tout cas il nous était utile de savoir encore de lui-même s'il persévérerait dans la même résolution.</s>
+<s xml:id="m.j3.a1666.m10.s174" corresp="#o.j3.a1666.m10.s174">C'est pourquoi, voyant que la malade était toujours fort mal, la Mère Prieure demanda l'après-dînée, de la part de notre Mère Abbesse, audit sieur Soupiche s'il n'avait point repensé à ce qu'il avait à faire, et s'il lui plairait de venir administrer les sacrements à notre sœur malade.</s>
+<s xml:id="m.j3.a1666.m10.s175" corresp="#o.j3.a1666.m10.s175">Il dit, sans autre éclaircissement, que ce serait à l'heure que nous voudrions et qu'il irait à la porte aussitôt que nous le ferions appeler.</s>
+<s xml:id="m.j3.a1666.m10.s176" corresp="#o.j3.a1666.m10.s176">Et en effet il lui donna les sacrements le même soir.</s>
+<pb n="240r"/><s xml:id="m.j3.a1666.m10.s177" corresp="#o.j3.a1666.m10.s177">On peut juger par cet exemple de la capacité des ministres que Monsieur l'Archevêque emploie, et en quelles mains il confie le salut des âmes et le sang de Jésus-Christ, qui en est le prix, dont il les établit dispensateurs.</s>
+<s xml:id="m.j3.a1666.m10.s178" corresp="#o.j3.a1666.m10.s178">Mais comme ils doivent l'être aussi de sa parole, nous croyons devoir encore rapporter à cette occasion ce qui se passa en une autre rencontre, où ledit sieur Soupiche administra les derniers sacrements à l'une de nos sœurs converses, le 20 juillet de la présente année, ce qui était la première fois qu'il faisait cette fonction dans ce monastère.</s>
+<s xml:id="m.j3.a1666.m10.s179" corresp="#o.j3.a1666.m10.s179">Il lui parla à plusieurs reprises, quoiqu'il paraisse en avoir assez peu l'usage, et que cela ne fût pas fort nécessaire, nos sœurs étant, grâce à Dieu, assez instruites.</s>
+<s xml:id="m.j3.a1666.m10.s180" corresp="#o.j3.a1666.m10.s180">Mais on aurait tâché d'écouter avec respect ce qu'il disait dans sa simplicité, si son ignorance n'eût paru inexcusable en ce qu'il mêla des hérésies formelles à la profession de foi qu'il faisait faire à la malade.</s>
+<pb n="240v"/><s xml:id="m.j3.a1666.m10.s181" corresp="#o.j3.a1666.m10.s181">Car après qu'il l'eut interrogée mot à mot sur tous les articles qui sont portés dans le rituel, sans même excepter quelques-uns qui ne conviennent point à des personnes de notre profession, quand il eut pris le saint sacrement pour communier la malade en viatique, avant de le lui donner, il lui parla en ces termes : « Ma sœur, ne croyez-vous pas fermement que ce pain que je tiens et que vous allez recevoir est vraiment Notre-Seigneur, sa vraie âme et son vrai corps, comme il est descendu du ciel dans le ventre de la Sainte Vierge, qui a vécu trente-trois ans sur la terre, qui est mort à la croix, etc. »</s>
+<s xml:id="m.j3.a1666.m10.s182" corresp="#o.j3.a1666.m10.s182">La malade, qui était abattue, ne prit pas garde à une méprise si importante, qui aurait pu la mettre en peine de ce qu'elle devait y répondre.</s>
+<s xml:id="m.j3.a1666.m10.s183" corresp="#o.j3.a1666.m10.s183">Mais elle nous sert à justifier que les restrictions peuvent être nécessaires dans les formulaires et les professions de foi que Monsieur l'Archevêque nous présente par lui-même ou par ses ministres.</s>
+<s xml:id="m.j3.a1666.m10.s184" corresp="#o.j3.a1666.m10.s184">Car lui-même nous condamnerait sans doute si nous avions voulu rendre une soumission assez aveugle à un prêtre qu'il a revêtu de tout son pouvoir pour avouer, en présence de Jésus-Christ et en faisant la dernière profession de notre foi avant de mourir, que son corps et son âme sont descendus du ciel et qu'il n'a pas pris notre nature dans le sein de la Vierge et de sa propre substance.</s>
+<s xml:id="m.j3.a1666.m10.s185" corresp="#o.j3.a1666.m10.s185">Ce qui serait un blasphème qui détruirait la foi et l'espérance chrétiennes, et que l'Église a anathématisé depuis tant de siècles.</s>
+<pb n="241r"/><s xml:id="m.j3.a1666.m10.s186" corresp="#o.j3.a1666.m10.s186">On était si éloigné de consulter les règles et la conduite de l'Église dans celle qu'on tient envers nous qu'il semble au contraire qu'il soit permis de les violer toutes, pourvu que cela contribue à notre oppression.</s>
+<s xml:id="m.j3.a1666.m10.s187" corresp="#o.j3.a1666.m10.s187">L'exemple que nous allons rapporter en convaincra sans doute tout le monde, et il paraîtrait si incroyable que c'est pour nous un bonheur d'avoir des témoins qui pourront appuyer le récit que nous allons en faire.</s></p>
+<p><s xml:id="m.j3.a1666.m10.s188" corresp="#o.j3.a1666.m10.s188">Le lundi vingt et unième du susdit mois de septembre de la présente année, le sieur vicaire de Saint-Médard, à qui, comme nous l'avons dit ci-dessus, Monsieur de La Brunetière, grand vicaire de Monsieur l'Archevêque, avait donné ordre, à notre prière, de venir assister la susdite sœur Michelle, fort malade, et entendre les confessions des autres sœurs converses, arriva ici la nuit par une pluie si étrange qu'il pensa être noyé dans les chemins.</s>
+<s xml:id="m.j3.a1666.m10.s189" corresp="#o.j3.a1666.m10.s189">Le lendemain matin, l'un des gardes du Roi, à savoir le sieur Dauteforge, qui remplaçait l'exempt, lequel était malade, fit demander la Mère Prieure au tour, notre Mère ne pouvant y aller parce qu'elle était malade.</s>
+<pb n="241v"/><s xml:id="m.j3.a1666.m10.s190" corresp="#o.j3.a1666.m10.s190">Il lui dit que le susdit sieur vicaire de Saint-Médard était arrivé, et que Monsieur le grand vicaire avait envoyé à l'exempt un ordre de le laisser entrer dans le couvent pour confesser, mais à condition qu'un des ecclésiastiques de la maison l'accompagnerait partout.</s>
+<s xml:id="m.j3.a1666.m10.s191" corresp="#o.j3.a1666.m10.s191">Ce qui nous ayant fort surprises, la Mère Prieure supplia le susdit sieur Dauteforge de bien vouloir nous faire voir cet ordre.</s>
+<s xml:id="m.j3.a1666.m10.s192" corresp="#o.j3.a1666.m10.s192">Il s'en excusa, comme ils le font toujours, ne voulant nous remettre aucun papier ; mais il offrit de nous lire cette lettre de Monsieur le grand vicaire, que nous écrivîmes mot à mot telle que la voici.</s>
+<s xml:id="m.j3.a1666.m10.s193" corresp="#o.j3.a1666.m10.s193">Elle est datée du sept septembre.</s>
+<s xml:id="m.j3.a1666.m10.s194" corresp="#o.j3.a1666.m10.s194">« En l'absence de Monseigneur l'Archevêque, qui est présentement à Romaine, je vous supplie très humblement de permettre à Monsieur le vicaire de Saint-Médard d'entrer dans le monastère de Port-Royal pour y entendre les confessions de quelques sœurs converses malades, et même des autres converses qui se portent bien, suivant l'ordre que Monsieur l'Archevêque en a donné ci-devant audit sieur vicaire.</s>
+<s xml:id="m.j3.a1666.m10.s195" corresp="#o.j3.a1666.m10.s195">S'il y a même quelques-unes des sœurs de chœur, parmi les malades, qui veuillent se mettre en leur devoir par une obéissance sincère, on leur permet de se confesser.</s>
+<s xml:id="m.j3.a1666.m10.s196" corresp="#o.j3.a1666.m10.s196">Ce que Monsieur l'Archevêque permet à toutes celles dont Monsieur le vicaire rapportera la signature ; lequel sera accompagné d'un ecclésiastique de la maison.</s>
+<s xml:id="m.j3.a1666.m10.s197" corresp="#o.j3.a1666.m10.s197">Je suis, etc. »</s>
+<pb n="242r"/><s xml:id="m.j3.a1666.m10.s198" corresp="#o.j3.a1666.m10.s198">Le susdit garde nous fit entendre que Monsieur l'exempt était lui-même étonné d'un ordre si nouveau, et qu'il l'avait chargé de nous assurer que ni lui ni aucun des gardes du Roi n'y avaient contribué en rien et n'y prenaient aucune part, sinon qu'ils étaient obligés de tenir la main à le faire exécuter.</s>
+<s xml:id="m.j3.a1666.m10.s199" corresp="#o.j3.a1666.m10.s199">La Mère Prieure représenta qu'il était étrange que Monsieur le grand vicaire donnât des ordres qui allaient au-delà de ce que Monsieur l'Archevêque avait jamais exigé.</s>
+<pb n="242v"/><s xml:id="m.j3.a1666.m10.s200" corresp="#o.j3.a1666.m10.s200">Elle ajouta que ledit sieur vicaire de Saint-Médard était déjà venu deux fois ici pour de semblables occasions, et que Monsieur l'Archevêque, qui nous l'avait envoyé, nous avait toujours assuré, et même par écrit, qu'il avait une entière confiance en lui et qu'il n'avait point d'ecclésiastique dans son diocèse dont il fût plus satisfait ; qu'après cela c'était le traiter d'une manière fort étrange que de lui donner un garde et de ne pas se fier à lui ; que, de notre part, nous croyions devoir nous opposer à une si extraordinaire nouveauté ; et que, vu que ladite malade, pour laquelle on l'avait plus particulièrement demandé, avait reçu les saints sacrements la veille pour les raisons que nous avons dites, bien qu'elle eût fort empiré, on préférerait ne point le faire entrer, quoiqu'il y eût une autre malade, moins pressée, qui aurait fort souhaité le voir, et qu'on se contenterait qu'il confessât au parloir les autres sœurs converses, qui l'attendaient depuis longtemps.</s>
+<s xml:id="m.j3.a1666.m10.s201" corresp="#o.j3.a1666.m10.s201">Le garde répliqua que l'ordre ne permettait point qu'il confessât au parloir, mais qu'il verrait au-dedans toutes celles qui le demanderaient, en présence de l'un des ecclésiastiques.</s>
+<s xml:id="m.j3.a1666.m10.s202" corresp="#o.j3.a1666.m10.s202">La Mère Prieure répondit fortement que cela était inouï, que l'ordre ne devait assurément pas s'entendre de cette manière, mais que, même s'il était mieux expliqué, nous n'y consentirions jamais.</s>
+<s xml:id="m.j3.a1666.m10.s203" corresp="#o.j3.a1666.m10.s203">Elle le pria d'aller trouver Monsieur de Saint-Laurent dans sa chambre, de lui dire ses difficultés et que nous le suppliions de permettre que Monsieur le vicaire vînt confesser à la grille.</s>
+<s xml:id="m.j3.a1666.m10.s204" corresp="#o.j3.a1666.m10.s204">Il alla lui parler et rapporta aussitôt sa réponse, qui était qu'il ne pouvait pas consentir que le susdit confesseur vînt entendre les confessions au parloir s'il n'était accompagné d'un des ecclésiastiques, parce que l'ordre était exprès que l'un d'eux l'accompagnerait toujours ; qu'il était bien fâché que cela nous fît de la peine, mais qu'il nous suppliait de trouver bon qu'il ne se fît point d'affaires et qu'il exécutât ses ordres ponctuellement.</s>
+<pb n="243r"/><s xml:id="m.j3.a1666.m10.s205" corresp="#o.j3.a1666.m10.s205">On ne put dissimuler le nouvel étonnement où nous mettait une proposition si surprenante, et l'on dit sur ce sujet toutes les raisons que la discipline de l'Église et la pratique universelle qu'elle observe dans l'administration du sacrement de pénitence nous permettaient d'alléguer contre une entreprise si nouvelle, dont les gardes eux-mêmes ne paraissaient guère moins surpris que nous.</s>
+<s xml:id="m.j3.a1666.m10.s206" corresp="#o.j3.a1666.m10.s206">Cela se termina par la prière que nous leur fîmes de trouver bon seulement que le susdit vicaire de Saint-Médard vînt au parloir avec l'un d'eux, et que la Mère Prieure lui parlerait en sa présence.</s>
+<s xml:id="m.j3.a1666.m10.s207" corresp="#o.j3.a1666.m10.s207">Cela fut fait ; et la Mère Prieure, la Sous-Prieure et quelques sœurs y étant allées, elle fit de grandes excuses au susdit sieur vicaire de la peine qu'il avait prise par égard pour nous, et de celle qu'il avait sujet de ressentir de toutes les conditions qu'on mettait pour nous empêcher de recevoir les effets de sa charité.</s>
+<s xml:id="m.j3.a1666.m10.s208" corresp="#o.j3.a1666.m10.s208">Il fit savoir qu'il savait bien que l'ordre de Monsieur le grand vicaire portait qu'un ecclésiastique entrerait avec lui dans le monastère, et que celui-ci le lui avait dit ainsi de vive voix.</s>
+<s xml:id="m.j3.a1666.m10.s209" corresp="#o.j3.a1666.m10.s209">Mais lorsqu'il apprit que cela allait jusqu'à lui donner un témoin quand il confesserait à la grille, il dit nettement qu'il remontait à cheval à l'heure même et s'en retournait sur ses pas, et qu'il était assez instruit de la dignité de son caractère pour ne pas s'abaisser jusqu'à une telle servitude.</s>
+<pb n="243v"/><s xml:id="m.j3.a1666.m10.s210" corresp="#o.j3.a1666.m10.s210">Il ajouta qu'il se tenait assuré que ce ne pouvait être l'intention de Monsieur l'Archevêque, et qu'il lui en ferait ses justes plaintes.</s>
+<s xml:id="m.j3.a1666.m10.s211" corresp="#o.j3.a1666.m10.s211">La chose en demeura effectivement là, et ledit sieur vicaire partit aussitôt qu'il eut dîné, sans avoir fait ici autre chose que de s'être donné beaucoup de peine pour venir tout à fait inutilement, par un si mauvais temps qu'il en fut incommodé plusieurs jours.</s></p>
+<p><s xml:id="m.j3.a1666.m10.s212" corresp="#o.j3.a1666.m10.s212">Et d'autant que, comme nous l'avons dit ci-dessus, la conduite si injuste et si opposée à l'esprit de l'Église et à la charité qu'elle a pour ses enfants, que Monsieur l'Archevêque et ses ministres tiennent à notre égard, a porté notre susdite sœur Françoise de Sainte-Ludgarde à en appeler au tribunal suprême de Jésus-Christ, et même à y citer le sieur Soupiche pour comparaître après elle, nous nous sommes aussi trouvées obligées de joindre nos appels à ceux de notre susdite sœur, pour appeler devant ce souverain juge de l'abandon où elle a été délaissée, par le déni de justice et de tous les secours de l'Église que lui ont infligé le susdit seigneur Archevêque et les sieurs du Sauget et Soupiche, en appelant en outre du susdit sieur de La Brunetière, grand vicaire, en raison de ce qu'il entreprend de faire en son propre nom contre nous.</s>
+<pb n="244r"/><s xml:id="m.j3.a1666.m10.s213" corresp="#o.j3.a1666.m10.s213">En attendant, nous entendons poursuivre lesdits appels partout où nous pourrons avoir accès, donnant pour cela pleine puissance et pouvoir à M. N., que nous avons toutes ensemble fait et constitué notre procureur général et spécial, etc., et généralement de faire tout ce qu'il jugera nécessaire, tant à l'encontre dudit seigneur Archevêque et desdits sieurs de La Brunetière, du Sauget et Soupiche, qu'à l'encontre du sieur Chamillard, des sœurs Dorothée et Flavie, comme aussi de tous autres qui conspirent à abolir notre maison et à effacer, s'ils le pouvaient, notre nom de dessus la terre, et même du livre des vivants, où nous espérons toutefois que leur injustice ne servira qu'à nous procurer une place plus assurée et plus certaine, puisque Jésus-Christ, qui est la vérité même et qui a promis son royaume à ceux qui sont pauvres et qui souffrent pour la justice, ne peut abandonner pour toujours celles qu'il permet qui soient haïes du monde pour son nom, et qui, ayant été dépouillées de tout, ne possèdent plus d'autre trésor sur la terre que celui de ses opprobres et de sa croix, à laquelle il les tient inséparablement attachées par son amour.</s>
+<s xml:id="m.j3.a1666.m10.s214" corresp="#o.j3.a1666.m10.s214">Fait et dressé en notre monastère de Port-Royal des Champs, relu et signé de nos seings le 28 octobre de la présente année 1666.</s></p>
+<p><s xml:id="m.j3.a1666.m10.s215" corresp="#o.j3.a1666.m10.s215">Signé de toute la communauté.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

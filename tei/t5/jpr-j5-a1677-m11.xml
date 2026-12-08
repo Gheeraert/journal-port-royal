@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1677.m11">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : novembre 1677 (fol. 231v–231v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1677.m11">
+<pb n="231v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f464.item"/>
+<fw type="head" place="top-right">1677 Nouembre</fw>
+<head><s xml:id="o.j5.a1677.m11.s001"><lb n="1"/>Nouembre</s></head>
+<p><s xml:id="o.j5.a1677.m11.s002"><lb n="2"/>Le Mecredy 3.e Jour de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Marceau L'on sonna tierces a h<supplied reason="reliure">uit</supplied> heures, Apres la grande Messe Nostre Mere donna l'habit aux quatre postulantes Conuerses, scauoir, Mes Soeurs Agnes Blandine, Denise Basilisse, Madeleine Aurelie &amp; Catherine Tarsile.</s></p>
+<p><s xml:id="o.j5.a1677.m11.s003"><lb n="3"/>Le Vendredy 26.e apres Vespres on dit Vespres et un <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts sans chanter pour le bout de l'an de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Nointel, <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> ses parens l'ayant demandé quoy que pas un ne vint pour y assister.</s></p>
+<p><s xml:id="o.j5.a1677.m11.s004"><lb n="4"/>Le Samedy 27.e Apres tierces on chanta Laudes &amp; la Messe auec la Prose &amp; <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi> a la fin pendant lequel les Ecclesiastiques de la Maison entrerent pour aller a la representation qui estoit sur la fo<supplied reason="reliure">sse</supplied> de la defunte.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1677.m11">
+<pb n="231v"/>
+<head><s xml:id="m.j5.a1677.m11.s001" corresp="#o.j5.a1677.m11.s001">NOVEMBRE</s></head>
+<p><s xml:id="m.j5.a1677.m11.s002" corresp="#o.j5.a1677.m11.s002">Le mercredi 3, jour de saint Marceau, on sonna tierce à huit heures ; après la grand-messe, notre Mère donna l'habit aux quatre postulantes converses, à savoir mes sœurs Agnès-Blandine, Denise-Basilisse, Madeleine-Aurélie et Catherine-Tarsile.</s></p>
+<p><s xml:id="m.j5.a1677.m11.s003" corresp="#o.j5.a1677.m11.s003">Le vendredi 26, après vêpres, on dit les vêpres et un nocturne des morts sans chanter pour le bout de l'an de Mme de Nointel, Messieurs ses parents l'ayant demandé, quoique aucun d'eux ne vînt pour y assister.</s></p>
+<p><s xml:id="m.j5.a1677.m11.s004" corresp="#o.j5.a1677.m11.s004">Le samedi 27, après tierce, on chanta laudes et la messe, avec la prose et le Libera à la fin, pendant lequel les ecclésiastiques de la maison entrèrent pour aller à la représentation, qui était sur la fosse de la défunte.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

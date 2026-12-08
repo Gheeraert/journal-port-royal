@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1678.m10">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : octobre 1678 (fol. 245v–246v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1678.m10">
+<pb n="245v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f492.item"/>
+<fw type="head" place="top-right">1678 Octobre</fw>
+<head><s xml:id="o.j5.a1678.m10.s001"><lb n="1"/>Octobre</s></head>
+<p><s xml:id="o.j5.a1678.m10.s002"><lb n="2"/>Le Mardy 11.e Apres tierces <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'Euesque de Beauvais qui estoit arriué la veille confirma icy dedans Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Celestine Niece de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Constant, &amp; Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Mariane de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe.</s></p>
+<p><s xml:id="o.j5.a1678.m10.s003"><lb n="3"/>Nostre Mere nomma Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Celestine, &amp; la Mere Prieure Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe.</s></p>
+<p><s xml:id="o.j5.a1678.m10.s004"><lb n="4"/>Le mesme Jour on dit Vespres &amp; les trois Nocturnes des Morts sans chanter pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Brayer qui estoit mort le 6.e du Mois.</s></p>
+<p><s xml:id="o.j5.a1678.m10.s005"><lb n="5"/>Le Mecredy 12.e Apres tierces on psalmodia Laudes et on chanta en suitte la Messe &amp; le <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi>.</s></p>
+<p><s xml:id="o.j5.a1678.m10.s006"><lb n="6"/>Le mesme Jour Nostre Mere proposa pour la profession les deux Nouices du Choeur Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marie Catherine &amp; Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> <choice><abbr>Mad.</abbr><expan>Madeleine</expan></choice> Gertrude Et trois des Nouices Conuerses Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Blandine, Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Aurelie, Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Tarsile.</s>
+<s xml:id="o.j5.a1678.m10.s007">Et elle dit que l'on donneroit du temps a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Louyse Madeleine &amp; a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Basilisse.</s></p>
+<p><s xml:id="o.j5.a1678.m10.s008"><lb n="7"/>Le Lundy 17.e Apres la grande Messe <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe donna les Sacremens a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Angelique de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Alexis, Elle estoit malade des l<supplied reason="reliure">e</supplied> commencement d'Aoust que la fieure luy auoit pris, &amp; en suitte elle estoit deuenue hydropique.</s>
+<s xml:id="o.j5.a1678.m10.s009">Cette nuit cy du Lundy 17. elle fut for<supplied reason="reliure">t</supplied> mal, Elle eut un grand frisson auec tremblement et conuulsion, &amp; la gangrene commenca a paroistre a sa jambe, Ce qui fit croire qu'elle n'iroit plus gueres loin.</s></p>
+<p><s xml:id="o.j5.a1678.m10.s010"><lb n="8"/>Le mesme Jour apres None on prit les voix pour les deux Nouices du Choeur que Nostre Mere fit venir en suite au Chapitre.</s></p>
+<p><s xml:id="o.j5.a1678.m10.s011"><lb n="9"/>Le Vendredy 21.e A une heure et un quart Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Angelique de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Alex<supplied reason="reliure">is</supplied> entra a l'agonie &amp; perdit la parole, On appella la <choice><abbr>Com.té</abbr><expan>Communauté</expan></choice> pour faire les prieres que Nostre Mere commenca toujours en attendant <choice><abbr>Mons.r</abbr><expan>Monsieur</expan></choice> <del rend="strikethrough">Ange</del> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe qu'on estoit allé querir.</s>
+<pb n="246r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f493.item"/><fw type="head" place="top-right">1678. Octobre</fw><fw type="folio" place="top-right">246</fw></p>
+<p><s xml:id="o.j5.a1678.m10.s012"><lb n="1"/>A deux heures et un quart on alla dire Matines croyant qu'elle pourroit encore durer, En effet on eust encore le temps de les dire et de reuenir aupres d'elle ou les <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> demeurerent jusqu'a un quart deuant six heures qu'elle mourut.</s>
+<s xml:id="o.j5.a1678.m10.s013">On dit deux fois les <choice><abbr>R.ons</abbr><expan>Recommandations</expan></choice> de l'ame, la Passion une fois en latin, &amp; une fois en francois, <choice><abbr>plus.rs</abbr><expan>plusieurs</expan></choice> Pseaumes et diuerses autres prieres, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe parla aussi a la Communauté pendant ce temps la.</s></p>
+<p><s xml:id="o.j5.a1678.m10.s014"><lb n="2"/>L'apresdinée on ne fit point l'Adoration et on ne chanta point Vespres comme on l'auroit du ce jour la.</s>
+<s xml:id="o.j5.a1678.m10.s015">Apres Vespres on chanta Vespres des Morts &amp; un <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> en <del rend="strikethrough">estant</del> attendant que la defunte fut decendue a<supplied reason="reliure">{gap}</supplied> qu'on auoit esté obligé de faire une bierre, ce qui auoit beaucoup retardé parce qu'on s'en estoit auisé tard, Apres ce <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe fit le Conuoy puis on chanta le 2.d Nocturne sur le Corps, &amp; ensuite l'enterrement qui dura jusqu'a sept heures que l'on fut au Reffectoir.</s>
+<s xml:id="o.j5.a1678.m10.s016"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe enterra la defunte accompagné de <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> de Sacy Bourgeois, Borel, Rutdens de Montguibert, &amp; un Ecclesiastique a qui <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thiboust a resigné son benefice qui se trouua icy par occasion ce jour la.</s></p>
+<p><s xml:id="o.j5.a1678.m10.s017"><lb n="3"/>Le Samedy 22.e Apres tierces on chanta Laudes &amp; la Messe Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe qui la dit &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy seruit de Diacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Borel de Sousdiacre.</s></p>
+<p><s xml:id="o.j5.a1678.m10.s018"><lb n="4"/>A Une heure et demie on chanta le 3.e Nocturne auec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> Mais on ne dit pas <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi> entier l'ayant dit la veille apres ce Nocturne on dit les Sept Pseaumes.</s></p>
+<p><s xml:id="o.j5.a1678.m10.s019"><lb n="5"/>Le Samedy 29.e On prit les voix pour les quatre Nouices Conuer<supplied reason="reliure">ses</supplied> et on fit venir le mesme jour les deux plus anciennes.</s></p>
+<p><s xml:id="o.j5.a1678.m10.s020"><lb n="6"/>Le Dimanche 30.e apres Vespres on dit Vigiles entieres sans chanter pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Angran, le fils de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Preuue.</s></p>
+<p><s xml:id="o.j5.a1678.m10.s021"><lb n="7"/>Le Lundy 31. Apres tierces on chanta Laudes la Messe
+<pb n="246v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f494.item"/><fw type="head" place="top-right">1678. Octobre.</fw><lb n="1"/>et le <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi> en suitte.</s></p>
+<p><s xml:id="o.j5.a1678.m10.s022"><lb n="2"/>Le mesme Jour les deux autres Nouices Conuerses allerent au Chapitre.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1678.m10">
+<pb n="245v"/>
+<head><s xml:id="m.j5.a1678.m10.s001" corresp="#o.j5.a1678.m10.s001">OCTOBRE</s></head>
+<p><s xml:id="m.j5.a1678.m10.s002" corresp="#o.j5.a1678.m10.s002">Le mardi 11, après tierce, Monsieur l'évêque de Beauvais, arrivé la veille, confirma ici, au-dedans, ma sœur Célestine, nièce de M. Constant, et ma sœur Marianne de Sainte-Marthe.</s></p>
+<p><s xml:id="m.j5.a1678.m10.s003" corresp="#o.j5.a1678.m10.s003">Notre Mère fut marraine de ma sœur Célestine, et la Mère prieure de ma sœur de Sainte-Marthe.</s></p>
+<p><s xml:id="m.j5.a1678.m10.s004" corresp="#o.j5.a1678.m10.s004">Le même jour, on dit les vêpres et les trois nocturnes des morts sans chanter pour M. Brayer, mort le 6 du mois.</s></p>
+<p><s xml:id="m.j5.a1678.m10.s005" corresp="#o.j5.a1678.m10.s005">Le mercredi 12, après tierce, on psalmodia laudes, et l'on chanta ensuite la messe et le Libera.</s></p>
+<p><s xml:id="m.j5.a1678.m10.s006" corresp="#o.j5.a1678.m10.s006">Le même jour, notre Mère proposa pour la profession les deux novices du chœur, ma sœur Marie-Catherine et ma sœur Madeleine-Gertrude, et trois des novices converses, ma sœur Blandine, ma sœur Aurélie et ma sœur Tarsile.</s>
+<s xml:id="m.j5.a1678.m10.s007" corresp="#o.j5.a1678.m10.s007">Et elle dit que l'on donnerait du temps à ma sœur Louise-Madeleine et à ma sœur Basilisse.</s></p>
+<p><s xml:id="m.j5.a1678.m10.s008" corresp="#o.j5.a1678.m10.s008">Le lundi 17, après la grand-messe, M. de Sainte-Marthe donna les sacrements à ma sœur Angélique de Saint-Alexis ; elle était malade depuis le commencement d'août, où la fièvre l'avait prise, et elle était ensuite devenue hydropique.</s>
+<s xml:id="m.j5.a1678.m10.s009" corresp="#o.j5.a1678.m10.s009">Cette nuit-ci du lundi 17, elle fut fort mal : elle eut un grand frisson avec tremblement et convulsions, et la gangrène commença à paraître à sa jambe, ce qui fit croire qu'elle n'irait plus guère loin.</s></p>
+<p><s xml:id="m.j5.a1678.m10.s010" corresp="#o.j5.a1678.m10.s010">Le même jour, après none, on prit les voix pour les deux novices du chœur, que notre Mère fit venir ensuite au chapitre.</s></p>
+<p><s xml:id="m.j5.a1678.m10.s011" corresp="#o.j5.a1678.m10.s011">Le vendredi 21, à une heure et quart, ma sœur Angélique de Saint-Alexis entra en agonie et perdit la parole ; on appela la communauté pour faire les prières, que notre Mère commença en attendant M. de Sainte-Marthe, qu'on était allé chercher.</s>
+<pb n="246r"/></p>
+<p><s xml:id="m.j5.a1678.m10.s012" corresp="#o.j5.a1678.m10.s012">À deux heures et quart, on alla dire matines, croyant qu'elle pourrait encore durer ; en effet, on eut encore le temps de les dire et de revenir auprès d'elle, où les sœurs demeurèrent jusqu'à six heures moins le quart, où elle mourut.</s>
+<s xml:id="m.j5.a1678.m10.s013" corresp="#o.j5.a1678.m10.s013">On dit deux fois les recommandations de l'âme, la Passion une fois en latin et une fois en français, plusieurs psaumes et diverses autres prières ; M. de Sainte-Marthe parla aussi à la communauté pendant ce temps-là.</s></p>
+<p><s xml:id="m.j5.a1678.m10.s014" corresp="#o.j5.a1678.m10.s014">L'après-dînée, on ne fit point l'adoration et on ne chanta point vêpres, comme on aurait dû le faire ce jour-là.</s>
+<s xml:id="m.j5.a1678.m10.s015" corresp="#o.j5.a1678.m10.s015">Après vêpres, on chanta les vêpres des morts et un nocturne, en attendant que la défunte fût descendue, car on avait été obligé de faire une bière, ce qui avait beaucoup retardé, parce qu'on s'en était avisé tard ; après ce nocturne, M. de Sainte-Marthe fit le convoi, puis on chanta le deuxième nocturne sur le corps, et ensuite l'enterrement, qui dura jusqu'à sept heures, où l'on alla au réfectoire.</s>
+<s xml:id="m.j5.a1678.m10.s016" corresp="#o.j5.a1678.m10.s016">M. de Sainte-Marthe enterra la défunte, accompagné de MM. de Sacy, Bourgeois, Borel, Rutdens, de Montguibert, et d'un ecclésiastique à qui M. Thiboust a résigné son bénéfice et qui se trouva ici par occasion ce jour-là.</s></p>
+<p><s xml:id="m.j5.a1678.m10.s017" corresp="#o.j5.a1678.m10.s017">Le samedi 22, après tierce, on chanta laudes et la messe ; ce fut M. de Sainte-Marthe qui la dit, et M. de Sacy servit de diacre et M. Borel de sous-diacre.</s></p>
+<p><s xml:id="m.j5.a1678.m10.s018" corresp="#o.j5.a1678.m10.s018">À une heure et demie, on chanta le troisième nocturne avec les répons, mais on ne dit pas le Libera entier, l'ayant dit la veille ; après ce nocturne, on dit les sept psaumes.</s></p>
+<p><s xml:id="m.j5.a1678.m10.s019" corresp="#o.j5.a1678.m10.s019">Le samedi 29, on prit les voix pour les quatre novices converses, et l'on fit venir le même jour les deux plus anciennes.</s></p>
+<p><s xml:id="m.j5.a1678.m10.s020" corresp="#o.j5.a1678.m10.s020">Le dimanche 30, après vêpres, on dit les vigiles entières sans chanter pour M. Angran, fils de Mme de Sainte-Preuve.</s></p>
+<p><pb n="246v"/><s xml:id="m.j5.a1678.m10.s021" corresp="#o.j5.a1678.m10.s021">Le lundi 31, après tierce, on chanta laudes, la messe et ensuite le Libera.</s></p>
+<p><s xml:id="m.j5.a1678.m10.s022" corresp="#o.j5.a1678.m10.s022">Le même jour, les deux autres novices converses allèrent au chapitre.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

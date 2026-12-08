@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1687.m12">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : décembre 1687 : maladie et mort de la sœur Agnès de la Mère de Dieu (fol. 272r–273r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1687.m12">
+<pb n="272r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f587.item"/>
+<head><s xml:id="o.j6.a1687.m12.s001"><lb n="1"/>Decembre</s></head>
+<p><s xml:id="o.j6.a1687.m12.s002"><lb n="2"/>Le Mardy 16. <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange donna les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Agnes de la Mere de Dieu apres la premiere Messe.</s>
+<s xml:id="o.j6.a1687.m12.s003">On ne la jugeoit pas si pressée.</s>
+<s xml:id="o.j6.a1687.m12.s004">Mais <choice><abbr>co~e</abbr><expan>comme</expan></choice> il partoit on souhaitta qu'elle les luy donna auparauant voyant bien qu'elle étoit en peril.</s>
+<s xml:id="o.j6.a1687.m12.s005">Il y auoit du temps qu'elle diminuoit &amp; paroissoit mal.</s>
+<s xml:id="o.j6.a1687.m12.s006">Elle étoit <choice><abbr>extraordinairem.t</abbr><expan>extraordinairement</expan></choice> courbée, et si oppressée qu'elle perdoit presque l'haleine quand elle montoit.</s>
+<s xml:id="o.j6.a1687.m12.s007"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Dodart l'auoit veue le <choice><abbr>Dim.</abbr><expan>Dimanche</expan></choice> 7.e pour vn grand rhume qu'elle auoit et luy auoit ordonné d'estre purgée le lendemain auec de la casse, comme elle fit.</s>
+<s xml:id="o.j6.a1687.m12.s008">Mais en ayant esté plus mal &amp; la fieure luy ayant pris elle s'étoit allictée le <gap reason="illisible"/> et depuis auoit continué a estre toujours mal, quoy qu'elle se leuast quelque fois ayant encore esté vne partie du jour le Samedy suiuant dans <choice><abbr>S.</abbr><expan>Saint</expan></choice> Luc a trauailler a des Croix qui étoient son ouurage.</s>
+<s xml:id="o.j6.a1687.m12.s009">Le Dimanche <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <choice><abbr>D.</abbr><expan>Dodart</expan></choice> la vit encore qui luy ordonna Medecine pour le lendemain et les deux jours suiuans Mardy &amp; Mecredy.</s>
+<s xml:id="o.j6.a1687.m12.s010">Elle la prit le Lundy Mais en étant beaucoup empirée on ne continua pas, et au lieu
+<pb n="272v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f588.item"/><fw type="head" place="top-right">1687. Decembre</fw><lb n="1"/>on luy donna les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> comme il a esté dit.</s>
+<s xml:id="o.j6.a1687.m12.s011">Elle parut toujours abbaisser depuis, son poulx étant mechant ses mains toute bleues &amp; le visage et les yeux extraordinairement bouffis.</s>
+<s xml:id="o.j6.a1687.m12.s012">Elle auoit la respiration fort courte &amp; bien de la peine a parler a cause de l'oppression.</s>
+<s xml:id="o.j6.a1687.m12.s013">Depuis 9. ou 10. heures elle se plaignit de colique &amp; enfin le soir elle parut baisser tout a fait.</s>
+<s xml:id="o.j6.a1687.m12.s014">On luy parla de voir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Mar<supplied reason="reliure">ignier</supplied> pour prier aupres d'elle.</s>
+<s xml:id="o.j6.a1687.m12.s015">Elle demanda si c'est qu'on croyoit qu'elle ne deut pas passer la nuit</s>
+<s xml:id="o.j6.a1687.m12.s016">La Mere <choice><abbr>P.</abbr><expan>Prieure</expan></choice> luy temoigna qu'elle le craignoit et en même temps l'on fit auertir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marignier.</s>
+<s xml:id="o.j6.a1687.m12.s017">Il étoit enuiron huit heures.</s>
+<s xml:id="o.j6.a1687.m12.s018">Comme il s'approcha d'elle pour luy parler elle ne put luy repondre ayant perdu la parole dans ce moment ou elle se <add place="above">rejetta</add> <del rend="strikethrough">la teste</del> <add place="above">toute plate</add> <del rend="strikethrough">plate</del> sur ses oreillers au lieu qu'auparauant elle l'auoit <add place="above">la teste</add> toute courbée <del rend="strikethrough">sur</del> en sorte qu'a peine luy voyoit l'on le visage.</s>
+<s xml:id="o.j6.a1687.m12.s019">On commença les prieres &amp; elle expira <del rend="strikethrough">incontinent</del> presque aussitost</s></p>
+<p><s xml:id="o.j6.a1687.m12.s020"><lb n="2"/>Le Mecredy 17.e Apres tierces <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace fit le Conuoy suiui de Laudes des Morts et de la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign>.</s>
+<s xml:id="o.j6.a1687.m12.s021">Il étoit les quatre temps.</s>
+<s xml:id="o.j6.a1687.m12.s022">On disna a Midy.</s>
+<s xml:id="o.j6.a1687.m12.s023">Et vn quart deuant deux heures on sonna None Apres lesquelles on chanta Vespres &amp; 2. <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> des Morts sans les <choice><abbr>R.</abbr><expan>Repons</expan></choice> &amp; puis l'enterrement qui se fit au Cloitre pleuuant a verse depuis Midy</s></p>
+<p><s xml:id="o.j6.a1687.m12.s024"><lb n="3"/>Le Jeudy 18. On joignit Laudes a Matines et a six heures l'on chanta le 3.e <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts sans les <choice><abbr>R.</abbr><expan>Repons</expan></choice></s>
+<s xml:id="o.j6.a1687.m12.s025"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marignier dit en suite vne Messe bas<supplied reason="reliure">se</supplied>
+<pb n="273r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f589.item"/><fw type="head" place="top-right">1688.</fw><fw type="folio" place="top-right">273</fw><lb n="1"/>de <foreign xml:lang="la" rend="underline">Requiem</foreign> ou communierent les <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> infirmes qui n'auoient pû attendre la grande le jour precedent.</s>
+<s xml:id="o.j6.a1687.m12.s026">Il n'y eut a l'enterrement de la defunte que les quatre prestres de la Maison.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1687.m12">
+<pb n="272r"/>
+<head><s xml:id="m.j6.a1687.m12.s001" corresp="#o.j6.a1687.m12.s001">Décembre.</s></head>
+<p><s xml:id="m.j6.a1687.m12.s002" corresp="#o.j6.a1687.m12.s002">Le mardi 16, M. de La Grange donna les sacrements à ma sœur Agnès de la Mère de Dieu après la première messe.</s>
+<s xml:id="m.j6.a1687.m12.s003" corresp="#o.j6.a1687.m12.s003">On ne la jugeait pas si pressée.</s>
+<s xml:id="m.j6.a1687.m12.s004" corresp="#o.j6.a1687.m12.s004">Mais comme il partait, on souhaita qu'il les lui donnât auparavant, voyant bien qu'elle était en péril.</s>
+<s xml:id="m.j6.a1687.m12.s005" corresp="#o.j6.a1687.m12.s005">Il y avait du temps qu'elle diminuait et paraissait mal.</s>
+<s xml:id="m.j6.a1687.m12.s006" corresp="#o.j6.a1687.m12.s006">Elle était extraordinairement courbée, et si oppressée qu'elle perdait presque l'haleine quand elle montait.</s>
+<s xml:id="m.j6.a1687.m12.s007" corresp="#o.j6.a1687.m12.s007">M. Dodart l'avait vue le dimanche 7 pour un grand rhume qu'elle avait, et lui avait ordonné d'être purgée le lendemain avec de la casse, comme elle le fit.</s>
+<s xml:id="m.j6.a1687.m12.s008" corresp="#o.j6.a1687.m12.s008">Mais s'en étant trouvée plus mal, et la fièvre l'ayant prise, elle s'était alitée le […], et depuis avait continué d'être toujours mal, quoiqu'elle se levât quelquefois, ayant encore passé une partie du jour, le samedi suivant, dans Saint-Luc à travailler à des croix, qui étaient son ouvrage.</s>
+<s xml:id="m.j6.a1687.m12.s009" corresp="#o.j6.a1687.m12.s009">Le dimanche, M. Dodart la vit encore et lui ordonna une médecine pour le lendemain et les deux jours suivants, mardi et mercredi.</s>
+<pb n="272v"/><s xml:id="m.j6.a1687.m12.s010" corresp="#o.j6.a1687.m12.s010">Elle la prit le lundi ; mais comme elle en était beaucoup empirée, on ne continua pas, et au lieu de cela on lui donna les sacrements, comme on l'a dit.</s>
+<s xml:id="m.j6.a1687.m12.s011" corresp="#o.j6.a1687.m12.s011">Elle parut toujours baisser depuis, son pouls étant mauvais, ses mains toutes bleues, et le visage et les yeux extraordinairement bouffis.</s>
+<s xml:id="m.j6.a1687.m12.s012" corresp="#o.j6.a1687.m12.s012">Elle avait la respiration fort courte et bien de la peine à parler, à cause de l'oppression.</s>
+<s xml:id="m.j6.a1687.m12.s013" corresp="#o.j6.a1687.m12.s013">Depuis neuf ou dix heures, elle se plaignit de colique, et enfin le soir elle parut baisser tout à fait.</s>
+<s xml:id="m.j6.a1687.m12.s014" corresp="#o.j6.a1687.m12.s014">On lui parla de faire venir M. Marignier pour prier auprès d'elle.</s>
+<s xml:id="m.j6.a1687.m12.s015" corresp="#o.j6.a1687.m12.s015">Elle demanda si c'est qu'on croyait qu'elle ne dût pas passer la nuit.</s>
+<s xml:id="m.j6.a1687.m12.s016" corresp="#o.j6.a1687.m12.s016">La Mère prieure lui témoigna qu'elle le craignait, et en même temps on fit avertir M. Marignier.</s>
+<s xml:id="m.j6.a1687.m12.s017" corresp="#o.j6.a1687.m12.s017">Il était environ huit heures.</s>
+<s xml:id="m.j6.a1687.m12.s018" corresp="#o.j6.a1687.m12.s018">Comme il s'approcha d'elle pour lui parler, elle ne put lui répondre, ayant perdu la parole au moment où elle se rejeta toute à plat sur ses oreillers, au lieu qu'auparavant elle avait la tête toute courbée, en sorte qu'à peine lui voyait-on le visage.</s>
+<s xml:id="m.j6.a1687.m12.s019" corresp="#o.j6.a1687.m12.s019">On commença les prières, et elle expira presque aussitôt.</s></p>
+<p><s xml:id="m.j6.a1687.m12.s020" corresp="#o.j6.a1687.m12.s020">Le mercredi 17, après tierce, M. Eustace fit le convoi, suivi des laudes des morts et de la messe de Requiem.</s>
+<s xml:id="m.j6.a1687.m12.s021" corresp="#o.j6.a1687.m12.s021">C'étaient les Quatre-Temps.</s>
+<s xml:id="m.j6.a1687.m12.s022" corresp="#o.j6.a1687.m12.s022">On dîna à midi.</s>
+<s xml:id="m.j6.a1687.m12.s023" corresp="#o.j6.a1687.m12.s023">Et un quart d'heure avant deux heures on sonna none, après laquelle on chanta les vêpres et deux nocturnes des morts sans les répons, puis l'enterrement, qui se fit au cloître, car il pleuvait à verse depuis midi.</s></p>
+<p><s xml:id="m.j6.a1687.m12.s024" corresp="#o.j6.a1687.m12.s024">Le jeudi 18, on joignit laudes à matines, et à six heures on chanta le troisième nocturne des morts sans les répons.</s>
+<pb n="273r"/><s xml:id="m.j6.a1687.m12.s025" corresp="#o.j6.a1687.m12.s025">M. Marignier dit ensuite une messe basse de Requiem, où communièrent les sœurs infirmes qui n'avaient pu attendre la grand-messe le jour précédent.</s>
+<s xml:id="m.j6.a1687.m12.s026" corresp="#o.j6.a1687.m12.s026">Il n'y eut à l'enterrement de la défunte que les quatre prêtres de la maison.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

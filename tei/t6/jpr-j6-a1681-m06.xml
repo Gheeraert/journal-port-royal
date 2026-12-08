@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1681.m06">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : juin 1681 (fol. 121v–124v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1681.m06">
+<pb n="121v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f282.item"/>
+<fw type="head" place="top-right">1681. Juin</fw>
+<head><s xml:id="o.j6.a1681.m06.s001"><lb n="1"/>Juin</s></head>
+<p><s xml:id="o.j6.a1681.m06.s002"><lb n="2"/>Le Lundy dans l'octaue du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement 9.e du Mois Le Mardy 10.e &amp; le Mecredy 11.e l'on fit encore chaque jour vne procession dans le Jardin pour demander de la pluye n'ayant point plu depuis le jour de la trinité,</s>
+<s xml:id="o.j6.a1681.m06.s003">l'on y dit les Sept pseaumes auec les Litanies des <choice><abbr>S.ts</abbr><expan>Saints</expan></choice> &amp; ce fut apres Complies</s></p>
+<p><s xml:id="o.j6.a1681.m06.s004"><lb n="3"/>Le Jeudy 5.e Jour du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Beaupuits chanta la grande Messe &amp; porta le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement a la procession, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist estant encore malade.</s>
+<s xml:id="o.j6.a1681.m06.s005"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Januier furent Diacre &amp; Soudiacre et porterent le daix auec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Valet <add place="above">ecclesiastique</add> qui demeuroit lors a Magny &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Courcelles qui est de la connoissance de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Loup qui l'auoit fait venir ceans</s>
+<s xml:id="o.j6.a1681.m06.s006">Il n'a que les quatre Mineurs.</s>
+<s xml:id="o.j6.a1681.m06.s007">Vn Ecclesiastique nommé <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Boyer encensa.</s>
+<s xml:id="o.j6.a1681.m06.s008">Il a esté autrefois au Mont Valerien &amp; presentement dit les Messes a <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jacq<supplied reason="reliure">ues</supplied> de la Boucherie.</s>
+<s xml:id="o.j6.a1681.m06.s009">C'estoit <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> <unclear>Cuuilier</unclear> qui l'auoit adressé croyant qu'il pourroit chanter &amp; seruir a cette feste du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sa<supplied reason="reliure">crement</supplied> et dans l'Octaue,</s>
+<s xml:id="o.j6.a1681.m06.s010">Mais il dit en arriuant la Veille de la trinité qu'il ne scauoit point les Ceremonies &amp; ne chantoit point</s>
+<s xml:id="o.j6.a1681.m06.s011">Et il voulut s'en aller le lendemain de cette feste.</s>
+<s xml:id="o.j6.a1681.m06.s012">Outre les quatre qui portoient le daix il n'y eust d'Ecclesiastiques que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thiboust &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Montguibert auec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <unclear>Fosperthuis</unclear></s></p>
+<p><s xml:id="o.j6.a1681.m06.s013"><lb n="4"/>Le Jeudy 12.e Jour de l'Octaue Ce fut encore <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Beaup<supplied reason="reliure">uits</supplied> qui officia, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Januier Diacre &amp; Soudiacre</s>
+<s xml:id="o.j6.a1681.m06.s014">Ils porterent le daix auec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Courcelles, &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Leonar<supplied reason="reliure">d</supplied> que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Loup auoit aussy fait venir,</s>
+<s xml:id="o.j6.a1681.m06.s015"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lam<supplied reason="reliure">bert</supplied> encensa, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de Magny &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Thiboust port<supplied reason="reliure">erent</supplied> des Cierges &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Montguibert seruit d'Ac<supplied reason="reliure">olyte</supplied></s>
+<pb n="124r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f287.item"/><fw type="head" place="top-right">1681. Juin</fw><fw type="folio" place="top-right">124</fw></p>
+<p><s xml:id="o.j6.a1681.m06.s016"><lb n="1"/>Le Dimanche 15.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert amena sa parroisse en procession dans nostre Eglise pour demander de la pluye</s>
+<s xml:id="o.j6.a1681.m06.s017">La secheresse estoit si grande dans toute la Campagne, que tous les villages d'icy autour en faisoient de tous les costez et quelques vns furent jusques a <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Geneuieue a Paris.</s>
+<s xml:id="o.j6.a1681.m06.s018"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert arriua vers six heures du soir,</s>
+<s xml:id="o.j6.a1681.m06.s019">Ils auoient fait vne lieue et ils furent deux heures en chemin.</s>
+<s xml:id="o.j6.a1681.m06.s020">Ils chanterent apres estre entrez dans nostre Eglise le <choice><abbr>R.</abbr><expan>Repons</expan></choice> du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement <foreign xml:lang="la" rend="underline">Vnus panis</foreign> le verset et l'oraison, puis vn <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour demander de la pluye (dont nous ne pusmes rien entendre) le Pseaume <foreign xml:lang="la" rend="underline">Laudate Dominum quoniam bonus est psalmus</foreign> &amp; ensuite encore d'vne <choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> pour demander de la pluye,</s>
+<s xml:id="o.j6.a1681.m06.s021">et en suitte <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé commença <foreign xml:lang="la" rend="underline">Aufer a nobis</foreign> &amp; poursuiuit les grandes Litanies auec les <foreign xml:lang="la" rend="underline">Miserere</foreign> et <foreign xml:lang="la" rend="underline">Exaudi</foreign>.</s>
+<s xml:id="o.j6.a1681.m06.s022">Ils sortirent de l'Eglise apres auoir dit <foreign xml:lang="la" rend="underline">Sancta Maria</foreign></s></p>
+<p><s xml:id="o.j6.a1681.m06.s023"><lb n="2"/>Le Mardy 17.e L'on recommença encore les processions au Jardin pour demander de la pluye.</s>
+<s xml:id="o.j6.a1681.m06.s024">C'estoit pour la 4.e fois</s>
+<s xml:id="o.j6.a1681.m06.s025">On y chanta les <foreign xml:lang="la" rend="underline">Miserere</foreign> et ce fut vn quart d'heure deuant Complies,</s>
+<s xml:id="o.j6.a1681.m06.s026">On n'en fit point le Mecredy a cause de celle de <choice><abbr>S.</abbr><expan>Saint</expan></choice> <unclear>Joseph</unclear>, Mais on continua le lendemain 19.e et le Vendredy 20.e pour la derniere fois.</s>
+<s xml:id="o.j6.a1681.m06.s027">Il plut assez considerablement le jour de la <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Jean, et depuis il fit encore des petites pluyes.</s>
+<s xml:id="o.j6.a1681.m06.s028">Auparauant cela et depuis plus de six semaines ou deux Mois il n'estoit pas tombé vne goute d'eau que le jour de la trinité qu'il auoit plu vn peu sans que cela eust serui de rien la secheresse estant trop grande</s></p>
+<p><s xml:id="o.j6.a1681.m06.s029"><lb n="3"/>Le Vendredy 27.e Apres Vespres que l'on auança d'vn quart d'heure l'on dit Vespres et les 3. Nocturnes des Morts sans chanter pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson mort le 9.e du mesme Mois apres auoir assisté a la mort plusieurs <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> de la <unclear>Joucherouse</unclear> dont il estoit Confesseur et qui moururent toutes en tres peu de jours.</s>
+<pb n="124v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f288.item"/><fw type="head" place="top-right">1681</fw></p>
+<p><s xml:id="o.j6.a1681.m06.s030"><lb n="1"/>Le Samedy 28.e Apres tierces l'on chanta Laudes, la Messe le <foreign xml:lang="la" rend="underline">Libera</foreign>.</s>
+<s xml:id="o.j6.a1681.m06.s031">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert qui offi<supplied reason="reliure">cia</supplied> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite Diacre, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Januier Sousdiacre</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1681.m06">
+<pb n="121v"/>
+<head><s xml:id="m.j6.a1681.m06.s001" corresp="#o.j6.a1681.m06.s001">Juin.</s></head>
+<p><s xml:id="m.j6.a1681.m06.s002" corresp="#o.j6.a1681.m06.s002">Le lundi 9 du mois, dans l'octave du Saint-Sacrement, le mardi 10 et le mercredi 11, on fit encore chaque jour une procession dans le jardin pour demander de la pluie, n'ayant point plu depuis le jour de la Trinité.</s>
+<s xml:id="m.j6.a1681.m06.s003" corresp="#o.j6.a1681.m06.s003">On y dit les sept psaumes avec les litanies des saints, et ce fut après complies.</s></p>
+<p><s xml:id="m.j6.a1681.m06.s004" corresp="#o.j6.a1681.m06.s004">Le jeudi 5, jour du Saint-Sacrement, M. de Beaupuis chanta la grand-messe et porta le Saint-Sacrement à la procession, M. de Saint-Benoist étant encore malade.</s>
+<s xml:id="m.j6.a1681.m06.s005" corresp="#o.j6.a1681.m06.s005">M. L'Hermite et M. Janvier furent diacre et sous-diacre, et portèrent le dais avec M. Valet, ecclésiastique qui demeurait alors à Magny, et M. de Courcelles, qui est de la connaissance de M. de Saint-Loup, lequel l'avait fait venir céans.</s>
+<s xml:id="m.j6.a1681.m06.s006" corresp="#o.j6.a1681.m06.s006">Il n'a que les quatre ordres mineurs.</s>
+<s xml:id="m.j6.a1681.m06.s007" corresp="#o.j6.a1681.m06.s007">Un ecclésiastique nommé M. Le Boyer encensa.</s>
+<s xml:id="m.j6.a1681.m06.s008" corresp="#o.j6.a1681.m06.s008">Il a été autrefois au Mont-Valérien et dit présentement les messes à Saint-Jacques-de-la-Boucherie.</s>
+<s xml:id="m.j6.a1681.m06.s009" corresp="#o.j6.a1681.m06.s009">C'était Mlle Cuvilier [?] qui l'avait adressé ici, croyant qu'il pourrait chanter et servir à cette fête du Saint-Sacrement et pendant l'octave.</s>
+<s xml:id="m.j6.a1681.m06.s010" corresp="#o.j6.a1681.m06.s010">Mais il dit en arrivant, la veille de la Trinité, qu'il ne savait point les cérémonies et ne chantait point.</s>
+<s xml:id="m.j6.a1681.m06.s011" corresp="#o.j6.a1681.m06.s011">Et il voulut s'en aller le lendemain de cette fête.</s>
+<s xml:id="m.j6.a1681.m06.s012" corresp="#o.j6.a1681.m06.s012">Outre les quatre qui portaient le dais, il n'y eut d'ecclésiastiques que M. Thiboust et M. de Montguibert, avec M. de Fosperthuis [?].</s></p>
+<p><s xml:id="m.j6.a1681.m06.s013" corresp="#o.j6.a1681.m06.s013">Le jeudi 12, jour de l'octave, ce fut encore M. de Beaupuis qui officia, M. L'Hermite et M. Janvier étant diacre et sous-diacre.</s>
+<s xml:id="m.j6.a1681.m06.s014" corresp="#o.j6.a1681.m06.s014">Ils portèrent le dais avec M. de Courcelles et M. Léonard, que M. de Saint-Loup avait aussi fait venir.</s>
+<s xml:id="m.j6.a1681.m06.s015" corresp="#o.j6.a1681.m06.s015">M. le curé de Saint-Lambert encensa, M. le curé de Magny et M. Thiboust portèrent des cierges, et M. de Montguibert servit d'acolyte.</s>
+<pb n="124r"/></p>
+<p><s xml:id="m.j6.a1681.m06.s016" corresp="#o.j6.a1681.m06.s016">Le dimanche 15, M. le curé de Saint-Lambert amena sa paroisse en procession dans notre église pour demander de la pluie.</s>
+<s xml:id="m.j6.a1681.m06.s017" corresp="#o.j6.a1681.m06.s017">La sécheresse était si grande dans toute la campagne que tous les villages d'alentour en faisaient de tous côtés, et quelques-uns allèrent jusqu'à Sainte-Geneviève, à Paris.</s>
+<s xml:id="m.j6.a1681.m06.s018" corresp="#o.j6.a1681.m06.s018">M. de Saint-Lambert arriva vers six heures du soir.</s>
+<s xml:id="m.j6.a1681.m06.s019" corresp="#o.j6.a1681.m06.s019">Ils avaient fait une lieue et furent deux heures en chemin.</s>
+<s xml:id="m.j6.a1681.m06.s020" corresp="#o.j6.a1681.m06.s020">Après être entrés dans notre église, ils chantèrent le répons du Saint-Sacrement Unus panis, le verset et l'oraison, puis un répons pour demander la pluie (dont nous ne pûmes rien entendre), le psaume Laudate Dominum quoniam bonus est psalmus, et ensuite encore une antienne pour demander la pluie ;</s>
+<s xml:id="m.j6.a1681.m06.s021" corresp="#o.j6.a1681.m06.s021">puis M. le curé commença Aufer a nobis et poursuivit les grandes litanies, avec le Miserere et l'Exaudi.</s>
+<s xml:id="m.j6.a1681.m06.s022" corresp="#o.j6.a1681.m06.s022">Ils sortirent de l'église après avoir dit Sancta Maria.</s></p>
+<p><s xml:id="m.j6.a1681.m06.s023" corresp="#o.j6.a1681.m06.s023">Le mardi 17, on recommença encore les processions au jardin pour demander la pluie.</s>
+<s xml:id="m.j6.a1681.m06.s024" corresp="#o.j6.a1681.m06.s024">C'était pour la quatrième fois.</s>
+<s xml:id="m.j6.a1681.m06.s025" corresp="#o.j6.a1681.m06.s025">On y chanta le Miserere, et ce fut un quart d'heure avant complies.</s>
+<s xml:id="m.j6.a1681.m06.s026" corresp="#o.j6.a1681.m06.s026">On n'en fit point le mercredi à cause de celle de Saint-Joseph [?], mais on continua le lendemain 19 et le vendredi 20, pour la dernière fois.</s>
+<s xml:id="m.j6.a1681.m06.s027" corresp="#o.j6.a1681.m06.s027">Il plut assez considérablement le jour de la Saint-Jean, et depuis il fit encore de petites pluies.</s>
+<s xml:id="m.j6.a1681.m06.s028" corresp="#o.j6.a1681.m06.s028">Auparavant, et depuis plus de six semaines ou deux mois, il n'était pas tombé une goutte d'eau, sauf le jour de la Trinité, où il avait plu un peu sans que cela eût servi à rien, la sécheresse étant trop grande.</s></p>
+<p><s xml:id="m.j6.a1681.m06.s029" corresp="#o.j6.a1681.m06.s029">Le vendredi 27, après vêpres, qu'on avança d'un quart d'heure, on dit les vêpres et les trois nocturnes des morts, sans chanter, pour M. de Boisbuisson, mort le 9 du même mois, après avoir assisté à la mort plusieurs religieuses de la Joucherouse [?], dont il était confesseur, et qui moururent toutes en très peu de jours.</s>
+<pb n="124v"/></p>
+<p><s xml:id="m.j6.a1681.m06.s030" corresp="#o.j6.a1681.m06.s030">Le samedi 28, après tierce, on chanta laudes, la messe et le Libera.</s>
+<s xml:id="m.j6.a1681.m06.s031" corresp="#o.j6.a1681.m06.s031">Ce fut M. le curé de Saint-Lambert qui officia, M. L'Hermite étant diacre et M. Janvier sous-diacre.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

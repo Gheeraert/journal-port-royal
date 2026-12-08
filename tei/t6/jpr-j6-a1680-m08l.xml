@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1680.m08l">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : août 1680, lettre à l'archevêque (fol. 102–103) (fol. 102r–103v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1680.m08l">
+<pb n="102r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f237.item"/>
+<fw type="folio" place="top-right">102</fw>
+<p><s xml:id="o.j6.a1680.m08l.s001"><lb n="1"/>Ce 6. Aoust 1680.</s></p>
+<p><s xml:id="o.j6.a1680.m08l.s002"><lb n="2"/><choice><abbr>M.gr</abbr><expan>Monseigneur</expan></choice></s></p>
+<p><s xml:id="o.j6.a1680.m08l.s003"><lb n="3"/>Je ne prendrois pas la liberté de vous interrompre de tant de grandes occupations inseparables de vostre charge si je ne sçauois que <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Grenet qui veut bien vous presenter cette lettre vous doit parler de nous &amp; que comme nous sommes vne petite partie de vostre troupeau vous sacrifierez <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> quelques momens de vostre application dans le temps <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> aura l'honneur de vous entretenir pour vous informer par luy de l'estat de cette Communauté <del rend="strikethrough">dont il sçaura</del> le sejour <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> a fait icy luy en a donné vne entiere connoissance &amp; je ne doute point <choice><abbr>Mons.</abbr><expan>Monseigneur</expan></choice> <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> ne vous temoigne combien il nous a trouuees sensibles a la reconnoissance que nous deuons auoir des marques que vous auez bien voulu nous donner de vostre equité &amp; de vostre bonté en deux occasions considerables.</s>
+<s xml:id="o.j6.a1680.m08l.s004"><del rend="strikethrough">Ne nous</del> Permettez <add place="above">nous</add> <del rend="strikethrough">vous</del> <unclear>par</unclear> Monseigneur de regarder ces premieres graces comme quelques gouttes d'eau qui tombent <add place="above">du Ciel</add> sur vne terre alteré<supplied reason="reliure">e</supplied> &amp; qui luy <del rend="strikethrough">font esperer vne pluye</del> apres vne longue secheresse vne pluye qui luy rendra la fecondité &amp; l'abondance.</s>
+<s xml:id="o.j6.a1680.m08l.s005">Vostre parole <add place="above"><choice><abbr>Mons.</abbr><expan>Monseigneur</expan></choice> a</add> <del rend="strikethrough">auroit</del> ce pouuoir <add place="above">elle a</add> <del rend="strikethrough">vous auez</del> fermé les nuees, <add place="above">elle peut</add> <del rend="strikethrough">vous</del> les <del rend="strikethrough">pouuez</del> rouurir, Mais de nostre part tout le merite que <supplied reason="reliure">nous</supplied> osons pretendre vient de nostre silence puis <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> est vn effet de nostre soumission.</s>
+<s xml:id="o.j6.a1680.m08l.s006">Vous nous auez fait sçauoir Monseigneur <del rend="strikethrough"><gap reason="illisible"/></del> <add place="above">lors que l'on</add> <del rend="strikethrough">on</del> vous <del rend="strikethrough">presenta nostre</del> <add place="above">dit que nous auions dessein de presenter</add> la Requeste qu'il n'estoit pas encore temps
+<pb n="102v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f238.item"/><lb n="1"/>de parler &amp; nous nous sommes teües <del rend="strikethrough">fort</del> religieusement jusques icy, Mais Monseigneur <add place="above">oserions nous vous demander</add> jusques a quand.</s>
+<s xml:id="o.j6.a1680.m08l.s007">Nous sommes si peu de chose <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> est aisé qu'on <add place="above">l'on</add> nous oublie, <add place="above">si nous ne parlons jamais</add> <del rend="strikethrough">si nous disons toujours mot</del> ne sera t'il point permis de vous <del rend="strikethrough">dire</del> exposer <add place="above">toujours</add> que <del rend="strikethrough">non seulement</del> il y a long temps que nous souffrons.</s>
+<s xml:id="o.j6.a1680.m08l.s008">Dieu nous <del rend="strikethrough">permet</del> <add place="above">accorde</add> bien <add place="above">la liberté</add> de nous en plaindre a luy mesme &amp; nous le faisons souuent parce <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> ne s'importune pas de nos larmes, aussy n'ont elles pas pour objet les biens temporels que l'on ne doit <del rend="strikethrough">point</del> <add place="above">n'y aymer ni regretter</add> mais les ames que <choice><abbr>J.C.</abbr><expan>Jesus Christ</expan></choice> a tant aymé<supplied reason="reliure">es</supplied> &amp; <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> veut que nous aymions.</s>
+<s xml:id="o.j6.a1680.m08l.s009">Il <del rend="strikethrough">n'en a commis le soin aussi qu'a</del> <add place="above">demande</add> des Pasteurs a qui il en commet la Conduitte <add place="above">qu'ils</add> l'ayment plus que les autres.</s>
+<s xml:id="o.j6.a1680.m08l.s010">Ainsy <choice><abbr>Monseig.</abbr><expan>Monseigneur</expan></choice> nous deuons presumer que le rang ou il vous a mis vous obligeant de l'aymer dauantage vous entrez aussy plus auant dans ses sentimens de tendresse <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> a pour ses brebis <del rend="strikethrough"><gap reason="illisible"/></del> dont il ne veut pas qu'aucune perisse; que vous rouurirez la porte de la bergerie a plusieurs d'entre elles que l'air du monde peut tuer si elles ne trouuent vne retraitte, &amp; que vous ne permettrez pas que celles qui y sont renfermees y manque<supplied reason="reliure">nt</supplied> de la nourriture spirituelle qui les doit fortifier &amp; engraisser.</s>
+<s xml:id="o.j6.a1680.m08l.s011">Car c'est vostre interest Monseigneur que l'augmentation de vostre troupeau &amp; vous perdriez vn grand sujet de confiance aupres de Dieu si vous fermiez la <del rend="strikethrough">p</del> bouche a plusieurs personnes qui pourr<supplied reason="reliure">oient</supplied> sans cesse le prier pour vous &amp; arroser
+<pb n="103r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f239.item"/><fw type="folio" place="top-right">103</fw><lb n="1"/>de leurs larmes tout le bien qui se fait dans vostre Diocese &amp; sous vos ordres.</s>
+<s xml:id="o.j6.a1680.m08l.s012">Car c'est a quoy sont obligees toutes les personnes de nostre profession &amp; <del rend="strikethrough">l'application</del> particulierement <add place="above">celles de</add> <del rend="strikethrough">celles dans</del> nostre Institut.</s>
+<s xml:id="o.j6.a1680.m08l.s013">Nous tascherons <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> de nous en acquitter sans cesse.</s>
+<s xml:id="o.j6.a1680.m08l.s014">Le Breuiaire nouueau que nous venons de receuoir de vostre main va contribuer a renouueller nostre deuotion &amp; nostre attention dans ces prieres publiques qui font la plus <del rend="strikethrough">ordinaire</del> <add place="above">continuelle</add> occupation de nostre vie</s>
+<s xml:id="o.j6.a1680.m08l.s015">Nous auons <del rend="strikethrough"><gap reason="illisible"/></del> prié <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Grenet de vous demander <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> a ce sujet la quelques permissions que nous tiendrons comme vne grande grace si vous nous faittes l'honneur de nous les accorder.</s>
+<s xml:id="o.j6.a1680.m08l.s016">Celle que je vous demande pour moy est d'oser me dire auec beaucoup de respect</s>
+<pb n="103v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f240.item"/></p>
+<p><s xml:id="o.j6.a1680.m08l.s017"><lb n="1"/>Lettre a <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'Archeuesque</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1680.m08l">
+<pb n="102r"/>
+<p><s xml:id="m.j6.a1680.m08l.s001" corresp="#o.j6.a1680.m08l.s001">Ce 6 août 1680.</s></p>
+<p><s xml:id="m.j6.a1680.m08l.s002" corresp="#o.j6.a1680.m08l.s002">Monseigneur,</s></p>
+<p><s xml:id="m.j6.a1680.m08l.s003" corresp="#o.j6.a1680.m08l.s003">Je ne prendrais pas la liberté de vous distraire de tant de grandes occupations inséparables de votre charge si je ne savais que M. Grenet, qui veut bien vous présenter cette lettre, doit vous parler de nous, et que, comme nous sommes une petite partie de votre troupeau, vous sacrifierez, Monseigneur, quelques moments de votre application, dans le temps où il aura l'honneur de vous entretenir, pour vous informer par lui de l'état de cette communauté ; le séjour qu'il a fait ici lui en a donné une entière connaissance, et je ne doute point, Monseigneur, qu'il ne vous témoigne combien il nous a trouvées sensibles à la reconnaissance que nous devons avoir des marques que vous avez bien voulu nous donner de votre équité et de votre bonté en deux occasions considérables.</s>
+<s xml:id="m.j6.a1680.m08l.s004" corresp="#o.j6.a1680.m08l.s004">Permettez-nous, Monseigneur, de regarder ces premières grâces comme quelques gouttes d'eau qui tombent du ciel sur une terre altérée, et qui lui font espérer, après une longue sécheresse, une pluie qui lui rendra la fécondité et l'abondance.</s>
+<s xml:id="m.j6.a1680.m08l.s005" corresp="#o.j6.a1680.m08l.s005">Votre parole, Monseigneur, a ce pouvoir : elle a fermé les nuées, elle peut les rouvrir ; mais de notre part, tout le mérite que nous osons prétendre vient de notre silence, puisqu'il est un effet de notre soumission.</s>
+<pb n="102v"/><s xml:id="m.j6.a1680.m08l.s006" corresp="#o.j6.a1680.m08l.s006">Vous nous avez fait savoir, Monseigneur, lorsqu'on vous dit que nous avions dessein de présenter la requête, qu'il n'était pas encore temps de parler, et nous nous sommes tues religieusement jusqu'ici ; mais, Monseigneur, oserions-nous vous demander : jusqu'à quand ?</s>
+<s xml:id="m.j6.a1680.m08l.s007" corresp="#o.j6.a1680.m08l.s007">Nous sommes si peu de chose qu'il est aisé qu'on nous oublie, si nous ne parlons jamais ; ne nous sera-t-il point permis de vous exposer toujours qu'il y a longtemps que nous souffrons ?</s>
+<s xml:id="m.j6.a1680.m08l.s008" corresp="#o.j6.a1680.m08l.s008">Dieu nous accorde bien la liberté de nous en plaindre à lui-même, et nous le faisons souvent, parce qu'il ne se lasse pas de nos larmes ; aussi n'ont-elles pas pour objet les biens temporels, que l'on ne doit ni aimer ni regretter, mais les âmes que Jésus-Christ a tant aimées et qu'il veut que nous aimions.</s>
+<s xml:id="m.j6.a1680.m08l.s009" corresp="#o.j6.a1680.m08l.s009">Il demande aux pasteurs à qui il en confie la conduite de les aimer plus que les autres.</s>
+<s xml:id="m.j6.a1680.m08l.s010" corresp="#o.j6.a1680.m08l.s010">Ainsi, Monseigneur, nous devons présumer que, le rang où il vous a mis vous obligeant à l'aimer davantage, vous entrez aussi plus avant dans les sentiments de tendresse qu'il a pour ses brebis, dont il ne veut pas qu'aucune périsse ; que vous rouvrirez la porte de la bergerie à plusieurs d'entre elles que l'air du monde peut tuer si elles ne trouvent une retraite, et que vous ne permettrez pas que celles qui y sont renfermées manquent de la nourriture spirituelle qui doit les fortifier et les engraisser.</s>
+<pb n="103r"/><s xml:id="m.j6.a1680.m08l.s011" corresp="#o.j6.a1680.m08l.s011">Car c'est votre intérêt, Monseigneur, que l'augmentation de votre troupeau, et vous perdriez un grand sujet de confiance auprès de Dieu si vous fermiez la bouche à plusieurs personnes qui pourraient sans cesse le prier pour vous et arroser de leurs larmes tout le bien qui se fait dans votre diocèse et sous vos ordres.</s>
+<s xml:id="m.j6.a1680.m08l.s012" corresp="#o.j6.a1680.m08l.s012">Car c'est à quoi sont obligées toutes les personnes de notre profession, et particulièrement celles de notre institut.</s>
+<s xml:id="m.j6.a1680.m08l.s013" corresp="#o.j6.a1680.m08l.s013">Nous tâcherons, Monseigneur, de nous en acquitter sans cesse.</s>
+<s xml:id="m.j6.a1680.m08l.s014" corresp="#o.j6.a1680.m08l.s014">Le nouveau bréviaire que nous venons de recevoir de votre main va contribuer à renouveler notre dévotion et notre attention dans ces prières publiques qui font l'occupation la plus continuelle de notre vie.</s>
+<s xml:id="m.j6.a1680.m08l.s015" corresp="#o.j6.a1680.m08l.s015">Nous avons prié M. Grenet de vous demander, Monseigneur, à ce sujet, quelques permissions, que nous tiendrons pour une grande grâce si vous nous faites l'honneur de nous les accorder.</s>
+<s xml:id="m.j6.a1680.m08l.s016" corresp="#o.j6.a1680.m08l.s016">Celle que je vous demande pour moi est d'oser me dire avec beaucoup de respect…</s>
+<pb n="103v"/></p>
+<p><s xml:id="m.j6.a1680.m08l.s017" corresp="#o.j6.a1680.m08l.s017">Lettre à M. l'archevêque.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

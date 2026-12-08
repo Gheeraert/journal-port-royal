@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1669.m03">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : mars 1669 (fol. 25r–29v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1669.m03">
+<pb n="25r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f53.item"/>
+<fw type="folio" place="top-right">25</fw>
+<fw type="head" place="top-right">1669 Mars</fw>
+<head><s xml:id="o.j5.a1669.m03.s001"><lb n="1"/>Mars.</s></head>
+<p><s xml:id="o.j5.a1669.m03.s002"><lb n="2"/>Le Samedy 2.d <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon temoigna desirer du conseil pour la
+<lb n="3"/>Mere Agnes qui estoit mal depuis quelques jours d'une palpitation de
+<lb n="4"/>coeur qui luy prenoit assez souvent et qui estoit accompagnée d'un
+<lb n="5"/>si mechant poulx qu'il aprehendoit qu'il en arrivast quelque accident.</s>
+<s xml:id="o.j5.a1669.m03.s003"><lb n="6"/>Ce qui fit resoudre d'envoyer expres a Paris pour avoir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <unclear>Fauré</unclear>
+<lb n="7"/>qui connoissoit fort la Mere l'ayant traittée dans d'autres maladies
+<lb n="8"/>Ou s'il n'y estoit pas <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Renauld ou <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Renaudot.</s>
+<s xml:id="o.j5.a1669.m03.s004">On
+<lb n="9"/>fit partir pour ce sujet en diligence <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Collé a qui on donna
+<lb n="10"/>ordre de louer un Carosse et d'amener ce jour la mesme s'il le
+<lb n="11"/>pouvoit l'un ou l'autre de ces Medecins.</s>
+<s xml:id="o.j5.a1669.m03.s005"><del rend="strikethrough">M</del> Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Angelique de
+<lb n="12"/><choice><abbr>S.t</abbr><expan>Saint</expan></choice> Jean ayant écrit par la mesme occasion a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld
+<lb n="13"/>qu'elle auroit esté bien aise qu'il eust esté de la partie il n'y perdit
+<lb n="14"/>point de temps, Et le Carosse estant loué il s'en vint icy avec
+<lb n="15"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <unclear>Fauré</unclear> a onze heures du soir.</s></p>
+<p><s xml:id="o.j5.a1669.m03.s006"><lb n="16"/>Le Dimanche de la Quinquagesime 3.e du Mois <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuis<lb n="17" break="no"/>son exposa le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement apres la premiere Messe pour commen<lb n="18" break="no"/>cer les prieres de 40 heures que l'on nous avoit fait signifier il y
+<lb n="19"/>avoit huit jours et qui se faisoient par tout pour le bon
+<lb n="20"/>succes de la guerre de Candie.</s></p>
+<p><s xml:id="o.j5.a1669.m03.s007"><lb n="21"/>Nous attendions ce jour la la Procession de Magny <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé
+<lb n="22"/>ayant desiré de visiter nostre Eglise et y chanter la grande Messe
+<lb n="23"/>pour temoigner la part qu'il prenoit a nostre restablissement, et
+<lb n="24"/>joindre ses actions de graces aux nostres, Et rien n'estoit plus
+<lb n="25"/>juste Car il luy appartenoit d'estre le premier a nous faire cet
+<lb n="26"/>honneur puisque peu de personnes avoient pris autant de part
+<lb n="27"/>que luy a nostre persecution et qu'il nous estoit demeuré si parfaitem<supplied reason="reliure">ent</supplied>
+<lb n="28"/>uny durant tout ce temps de nostre disgrace qu'encore qu'il sceust
+<pb n="25v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f54.item"/><fw type="head" place="top-right">1669. Mars</fw><lb n="1"/>assez qu'estant deja fort suspect par luy mesme il le deviendroit
+<lb n="2"/>encore d'avantage en faisant paroistre son estime et son approbat<supplied reason="reliure">ion</supplied>
+<lb n="3"/>pour nostre conduite il n'avoit pas laissé neantmoins d'en temoign<supplied reason="reliure">er</supplied>
+<lb n="4"/>en toutes rencontres sans craindre que la sienne en cela parut conda<lb n="5" break="no"/>ner celle des personnes qui en tenoient une bien differente.</s>
+<s xml:id="o.j5.a1669.m03.s008">Car il n'i<lb n="6" break="no"/>gnoroit pas ou plustost il estoit tres bien informé de la maniere dont
+<lb n="7"/>agissoient les Ecclesiastiques que M. de Paris avoit mis icy et le
+<lb n="8"/>refus qu'ils faisoient a toute heure de nous donner part aux
+<lb n="9"/>prieres de l'Eglise, Et cependant dans ce temps la mesme il ne se
+<lb n="10"/>contentoit pas de nous recommander tres souvent en public dans
+<lb n="11"/>ses Prosnes, <del rend="strikethrough">Mais</del><add place="above">Et</add> ce qui est <del rend="strikethrough">encore d'avantage</del><add place="above">beaucoup plus</add> sa charité &amp; son zele
+<lb n="12"/>luy avoit inspiré afin de supleer en quelque sorte a l'estrange
+<lb n="13"/>dureté de ces personnes de faire faire dans sa Paroisse un Service
+<lb n="14"/>solemnel a toutes celles de nos Soeurs qui mourroient privées des
+<lb n="15"/>Sacremens et pour qui l'on refusoit d'en faire dans nostre Eglise
+<lb n="16"/>Ce qu'il a continué jusqu'a nostre restablissement.</s></p>
+<p><s xml:id="o.j5.a1669.m03.s009"><lb n="17"/>Mais pour revenir a nostre sujet je n'ay dit cecy que par
+<lb n="18"/>occasion, <add place="above">comme</add> il nous avoit <del rend="strikethrough"><gap reason="illisible"/></del> promis de venir chanter nostre
+<lb n="19"/>grande Messe <del rend="strikethrough">et</del> cela empeschoit que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld <add place="above">dont nous n'avions pas</add> <del rend="strikethrough">ne la put</del>
+<lb n="20"/><add place="above">prevu l'arrivee ne la put</add> dire.</s>
+<s xml:id="o.j5.a1669.m03.s010">Afin neantmoins que la Communauté ne fut pas privée de la
+<lb n="21"/>benediction d'entendre <add place="above">aussy</add> la sienne comme elle le desiroit y ayant tant
+<lb n="22"/>d'années qu'il n'estoit entré dans nostre Eglise non plus que dans
+<lb n="23"/>nostre maison on le <del rend="strikethrough">pria</del><add place="above">suplia</add> de la dire Conventuelle a huit heures et
+<lb n="24"/>demie et de nous donner auparavant l'Eau beniste a la grande
+<lb n="25"/>grille du Choeur selon la coustume.</s>
+<s xml:id="o.j5.a1669.m03.s011">Ce qu'il fit, et ayant commen<lb n="26" break="no"/>cé la Messe immediatement apres lors qu'il en fut a la consecration
+<lb n="27"/>la Procession de Magny arriva dans nostre Eglise en chantant
+<lb n="28"/>ces paroles du dernier <choice><abbr>R.</abbr><expan>Repons</expan></choice> de Matines de la feste du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement
+<lb n="29"/><hi rend="underline"><foreign xml:lang="la" rend="underline">Omnes qui de uno pane &amp; de uno calice participamus.</foreign></hi></s>
+<s xml:id="o.j5.a1669.m03.s012"><pb n="26r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f55.item"/><fw type="folio" place="top-right">26</fw><fw type="head" place="top-right">1669. Mars</fw><lb n="1"/>Rien ne parut plus beau &amp; plus remarquable que la rencontre de
+<lb n="2"/>ces paroles et de ce Repons avec la reunion de tant de personnes
+<lb n="3"/>dont une si longue persecution n'avoit pû diviser le coeur ny les
+<lb n="4"/>sentimens, et cela arrivé a l'heure et dans l'action mesme du
+<lb n="5"/>premier sacrifice que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld offroit dans nostre Eglise.</s>
+<s xml:id="o.j5.a1669.m03.s013">Toutes
+<lb n="6"/>celles qui firent attention a ce qui se passoit en furent frappées, et
+<lb n="7"/>touchées de consolation, et d'un ressentiment de joye et de tendresse
+<lb n="8"/>que je n'entreprends pas d'exprimer icy, <del rend="strikethrough"><gap reason="illisible"/></del>
+<lb n="9"/><del rend="strikethrough"><gap reason="illisible"/></del>.</s>
+<s xml:id="o.j5.a1669.m03.s014">La Paroisse n'ayant point cessé le chant, mais pour<lb n="10" break="no"/>suivi durant l'Elevation le Verset <hi rend="underline"><foreign xml:lang="la" rend="underline">Parasti in dulcedine tua</foreign></hi>
+<lb n="11"/><hi rend="underline"><foreign xml:lang="la" rend="underline">pauperi Deus</foreign></hi> &amp;c. le Reponds ne fut entierement achevé qu'a
+<lb n="12"/>l'<hi rend="underline"><foreign xml:lang="la" rend="underline">Agnus Dei</foreign></hi> de la Messe, et il tint lieu d'<hi rend="underline"><foreign xml:lang="la" rend="underline">O salutaris</foreign></hi> que l'on
+<lb n="13"/>auroit dû chanter au dedans parce que cette Messe estoit
+<lb n="14"/>Conventuelle.</s></p>
+<p><s xml:id="o.j5.a1669.m03.s015"><lb n="15"/>Aussy tost qu'elle fut achevée l'on chanta Tierce et puis la
+<lb n="16"/>grande Messe qui fut ditte par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé avec Diacre &amp;
+<lb n="17"/>Sousdiacre, Et a l'Evangile il nous prescha</s></p>
+<p><s xml:id="o.j5.a1669.m03.s016"><lb n="18"/>Le soir apres Vespres <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld fit la reposition du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrem<supplied reason="reliure">ent</supplied></s>
+<s xml:id="o.j5.a1669.m03.s017"><lb n="19"/>Et le lendemain Lundy chanta la grande Messe quoy qu'il
+<lb n="20"/>fut ferie parce que le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement estoit exposé comme nous
+<lb n="21"/>l'avons dit pour les prieres de 40 heures.</s></p>
+<p><s xml:id="o.j5.a1669.m03.s018"><lb n="22"/>Le Mardy 5.e Les deux petites Demoiselles de Pomponne
+<lb n="23"/>entrerent ceans.</s>
+<s xml:id="o.j5.a1669.m03.s019">Ce sont les deux premieres pensionnaires
+<lb n="24"/>que l'on ait receues depuis le restablissement.</s></p>
+<p><s xml:id="o.j5.a1669.m03.s020"><lb n="25"/>Le Mecredy 6.e premier Jour de Caresme <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld fit
+<lb n="26"/>la benediction des cendres qu'il nous donna a toutes sur nos
+<lb n="27"/>grands voiles.</s>
+<s xml:id="o.j5.a1669.m03.s021">Il est remarquable que la premiere Ceremonie
+<lb n="28"/>de l'Eglise ou l'on nous ait donné part ait esté celle des
+<lb n="29"/>cendres, et que le jour de nostre restablissement se soit
+<pb n="26v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f56.item"/><fw type="head" place="top-right">1669 Mars</fw><lb n="1"/>rencontré le Lundy de la Septuagesime</s></p>
+<p><s xml:id="o.j5.a1669.m03.s022"><lb n="2"/>Ce mesme Jour l'on envoya a Paris expres louer un Carosse pour
+<lb n="3"/>amener <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Renaud que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon demandoit afin de le consul<lb n="4" break="no"/>ter pour Nostre Mere Abbesse qui estoit malade depuis quelques
+<lb n="5"/>jours sans que son mal se fut bien expliqué que la veille que la
+<lb n="6"/>rougeole avoit paru &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon la croyoit en peril.</s></p>
+<p><s xml:id="o.j5.a1669.m03.s023"><lb n="7"/>Le Jeudy 7.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld communia la Mere Agnes apres
+<lb n="8"/>Laudes dans son lit parce qu'elle n'estoit pas encore en estat d'aller
+<lb n="9"/>a l'Eglise.</s>
+<s xml:id="o.j5.a1669.m03.s024">Il dit la Messe en suite Et apres <foreign xml:lang="la" rend="underline">Pretiosa</foreign> il parla
+<lb n="10"/>a toute la Communauté a la grille du Choeur ou le dehors se
+<lb n="11"/>trouva aussy.</s>
+<s xml:id="o.j5.a1669.m03.s025">Il s'en retourna a Paris a une heure apres
+<lb n="12"/>Midy sans avoir veu Nostre Mere parce que l'on craignoit qu'il ne
+<lb n="13"/>gagnast son mal qui luy auroit esté mortelle a cause de sa me<lb n="14" break="no"/>chante poitrine.</s>
+<s xml:id="o.j5.a1669.m03.s026">Ce fut ce qui obligea de mander <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe
+<lb n="15"/>parce qu'elle desiroit de se confesser.</s>
+<s xml:id="o.j5.a1669.m03.s027">Il arriva le soir avec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<lb n="16"/>Renauld et c'est la premiere fois qu'il est venu depuis nostre
+<lb n="17"/>restablissement.</s></p>
+<p><s xml:id="o.j5.a1669.m03.s028"><lb n="18"/>Le Mardy 12. ou le Mecredy 13. <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire alla a Paris</s>
+<s xml:id="o.j5.a1669.m03.s029"><lb n="19"/>Il estoit mandé par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Meaux pour nos affaires qui
+<lb n="20"/>se devoient traitter a ce que l'on disoit cette Semaine, le Roy
+<lb n="21"/>ayant tousjours dit qu'il remettoit a la premiere Semaine de
+<lb n="22"/>Caresme a en faire la conclusion, Et l'on en avoit deja pris de si
+<lb n="23"/>belles esperances qu'on se promettoit <del rend="strikethrough">deja</del> que nous retournerions
+<lb n="24"/>a Paris a la my Caresme.</s>
+<s xml:id="o.j5.a1669.m03.s030">Cependant nous croyons que ce fut
+<lb n="25"/>des ce voyage que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire s'apperceut que l'on avoit dessein
+<lb n="26"/>de separer les deux Maisons, de laisser l'election a ce <choice><abbr>M.re</abbr><expan>Monastere</expan></choice> des
+<lb n="27"/>Champs et de mettre celuy de Paris a la nomination du Roy.</s>
+<s xml:id="o.j5.a1669.m03.s031"><lb n="28"/>Il en parla a M. de Meaux afin de l'engager a s'opposer a
+<lb n="29"/>cette division.</s>
+<s xml:id="o.j5.a1669.m03.s032">Et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Meaux en parla a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Tellier
+<pb n="27r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f57.item"/><fw type="folio" place="top-right">27</fw><fw type="head" place="top-right">1669 Mars</fw><lb n="1"/>qui luy dit que le Roy ne feroit assurement rien dans toute cette
+<lb n="2"/>affaire que ce que desireroit <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Paris et qu'a cause de cela il
+<lb n="3"/>estoit bon qu'une personne de consideration comme M. le Prince
+<lb n="4"/>le prevint &amp; luy parla pour nous le rendre favorables.</s>
+<pb n="27v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f58.item"/><fw type="head" place="top-right">1669 Mars</fw></p>
+<p><s xml:id="o.j5.a1669.m03.s033"><lb n="1"/>Le Dimanche 17.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire revint qui rapporta tout ce
+<lb n="2"/>que nous venons de dire et l'entretien de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Prince avec
+<lb n="3"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Archevesque.</s>
+<s xml:id="o.j5.a1669.m03.s034">Il dit aussy que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Paris devoit <supplied reason="reliure">voir</supplied>
+<lb n="4"/>le Roy le Mardy suivant jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Joseph pour traiter nos<supplied reason="reliure">tre</supplied>
+<lb n="5"/>affaire</s></p>
+<p><s xml:id="o.j5.a1669.m03.s035"><lb n="6"/>Le Mardy 19.e Il retourna a Paris pour sçavoir ce qui s'est<supplied reason="reliure">oit</supplied>
+<lb n="7"/>passé dans cette entrevue</s></p>
+<p><s xml:id="o.j5.a1669.m03.s036"><lb n="8"/>On le chargea par la mesme occasion d'une lettre que la Mere <unclear>A<supplied reason="reliure">gnes</supplied></unclear>
+<lb n="9"/>se donnoit l'honneur d'escrire a M le Prince pour luy rendre de<supplied reason="reliure">s</supplied>
+<lb n="10"/>humbles graces de la maniere dont il s'estoit employé pour nous
+<lb n="11"/>auprés de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Archevesque.</s>
+<s xml:id="o.j5.a1669.m03.s037">En voicy la copie</s></p>
+<p><s xml:id="o.j5.a1669.m03.s038"><lb n="12"/>Ce 19.e Mars 1669.</s></p>
+<p><s xml:id="o.j5.a1669.m03.s039"><lb n="13"/>Monseigneur</s></p>
+<p><s xml:id="o.j5.a1669.m03.s040"><lb n="14"/><hi rend="underline">Encore que le silence soit aussy naturel au profond respect que</hi>
+<lb n="15"/><hi rend="underline">nous avons pour vostre Altesse Serenissime qu'il l'est a nostre pro=</hi>
+<lb n="16"/><hi rend="underline">fession, nous avons douté s'il s'allieroit bien en cette rencontre avec</hi>
+<lb n="17"/><hi rend="underline">les devoirs d'une reconnoissance aussy extraordinaire qu'est celle</hi>
+<lb n="18"/><hi rend="underline">dont nous sommes comblées en apprenant <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> ce que Vostre A<supplied reason="reliure">ltesse</supplied></hi>
+<lb n="19"/><hi rend="underline">a daigné faire pour nous en consideration d'une personne dont <supplied reason="reliure">le</supplied></hi>
+<lb n="20"/><hi rend="underline">merite est si grand qu'il semble en donner aux personnes qui en</hi>
+<lb n="21"/><hi rend="underline">ont le moins, par la seule raison qu'elle les honore de sa bienveill<supplied reason="reliure">ance</supplied>.</hi></s>
+<s xml:id="o.j5.a1669.m03.s041"><lb n="22"/><hi rend="underline">Nous ozons dire neantmoins <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> que <choice><abbr>V.A.S.</abbr><expan>Vostre Altesse Serenissime</expan></choice> a autant travaill<supplied reason="reliure">é</supplied></hi>
+<lb n="23"/><hi rend="underline">pour sa <del rend="strikethrough">plus grande</del><add place="above">propre</add> gloire en se rabaissant ainsy par sa p<gap reason="illisible"/></hi>
+<lb n="24"/><hi rend="underline">qu'elle a eu de dessein de contribuer par la a l'affermissement</hi>
+<lb n="25"/><hi rend="underline">de la tranquilité de l'Eglise apres avoir pris tant de part a</hi>
+<lb n="26"/><hi rend="underline">procurer la paix dont elle commence de jouir; Car il n'y a</hi>
+<lb n="27"/><hi rend="underline">rien de plus certain dans nostre foy que c'est a des actions sem=</hi>
+<lb n="28"/><hi rend="underline">blables que Dieu donne un royaume eternel pour recompen<supplied reason="reliure">se</supplied></hi>
+<lb n="29"/><hi rend="underline">lors qu'on a cherché ce royaume et aimé sa justice en exerçant</hi>
+<pb n="28r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f59.item"/><fw type="folio" place="top-right">28</fw><fw type="head" place="top-right">1669 Mars</fw><lb n="1"/><hi rend="underline">ces oeuvres exterieures d'une pieté et d'une charité chrestienne.</hi></s>
+<s xml:id="o.j5.a1669.m03.s042"><lb n="2"/><hi rend="underline">Un des grands avantages <add place="above"><choice><abbr>M.gr</abbr><expan>Monseigneur</expan></choice></add> que nous pretendons tirer d'estre devenues</hi>
+<lb n="3"/><hi rend="underline">si extremement obligées a <choice><abbr>V.A.S.</abbr><expan>Vostre Altesse Serenissime</expan></choice> est que nous aurons plus droit de</hi>
+<lb n="4"/><hi rend="underline">faire plus de violence au Ciel comme <choice><abbr>J.C.</abbr><expan>Jesus Christ</expan></choice> nous le permet afin</hi>
+<lb n="5"/><hi rend="underline">d'obtenir par la perseverance et l'importunité de nos prieres que</hi>
+<lb n="6"/><hi rend="underline">Dieu recompence avec une magnificence digne de luy ce que <choice><abbr>V.A.S.</abbr><expan>Vostre Altesse Serenissime</expan></choice></hi>
+<lb n="7"/><hi rend="underline">a fait pour luy en protegeant des personnes qui luy appartiennent.</hi></s>
+<s xml:id="o.j5.a1669.m03.s043"><lb n="8"/><hi rend="underline">Elles s'en sentent <add place="above"><choice><abbr>M.gr</abbr><expan>Monseigneur</expan></choice></add> si redevables a l'extreme bonté de <choice><abbr>V.A.S.</abbr><expan>Vostre Altesse Serenissime</expan></choice> que</hi>
+<lb n="9"/><hi rend="underline">n'ayant point de paroles pour exprimer leur reconnoissance</hi>
+<lb n="10"/><hi rend="underline">elles sont contraintes de se contenter que Dieu la voye dans leur</hi>
+<lb n="11"/><hi rend="underline">coeur, et que j'en assure au nom d'elles toutes Vostre Altesse Sere=</hi>
+<lb n="12"/><hi rend="underline">nissime comme j'ose prendre la liberté de le faire, aussy bien que</hi>
+<lb n="13"/><hi rend="underline">celle de me dire avec un tres profond respect.</hi></s></p>
+<p><s xml:id="o.j5.a1669.m03.s044"><lb n="14"/><hi rend="underline">Monseigneur</hi></s></p>
+<p><s xml:id="o.j5.a1669.m03.s045"><lb n="15"/><hi rend="underline">De Vostre Altesse Serenissime</hi>
+<lb n="16"/><hi rend="underline">La tres humble &amp; tres obeissante servante</hi>
+<lb n="17"/><hi rend="underline"><choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Catherine Agnes de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Paul.</hi></s></p>
+<p><s xml:id="o.j5.a1669.m03.s046"><lb n="18"/>Le Mecredy 20.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire revint de Paris qui dit que
+<lb n="19"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<choice><abbr>Arch.</abbr><expan>Archevesque</expan></choice> n'avoit parlé au Roy que ce jour la 20.e Et qu'a
+<lb n="20"/>son retour il luy avoit dit qu'il avoit ce qu'il desiroit, que le
+<lb n="21"/>Roy feroit juger cette affaire par l'avis de son conseil et que
+<lb n="22"/>dans trois ou quatre jours on verroit comment les choses tourne<lb n="23" break="no"/>roient</s></p>
+<p><s xml:id="o.j5.a1669.m03.s047"><lb n="24"/>Le Jeudy 21 Le <choice><abbr>P.</abbr><expan>Pere</expan></choice> Bouchard arriva icy afin de confesser la
+<lb n="25"/>Communauté pour la feste de la Vierge</s></p>
+<p><s xml:id="o.j5.a1669.m03.s048"><lb n="26"/>L'apres disné <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire retourna a Paris</s></p>
+<p><s xml:id="o.j5.a1669.m03.s049"><lb n="27"/>Le Samedy 23.e le <choice><abbr>P.</abbr><expan>Pere</expan></choice> Bouchard s'y en retourna aussy apres
+<lb n="28"/>avoir confessé.</s>
+<pb n="28v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f60.item"/><fw type="head" place="top-right">1669 Mars</fw></p>
+<p><s xml:id="o.j5.a1669.m03.s050"><lb n="1"/>Et le mesme jour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire manda a nos Meres que
+<lb n="2"/>le Roy avoit enfin declaré qu'il vouloit separer les deux Mai<lb n="3" break="no"/>sons, qu'il se reservoit le droit de nommer a la Maison de P<supplied reason="reliure">aris</supplied>
+<lb n="4"/>et qu'il nous laisseroit icy avec la liberté d'elire nostre Abbess<supplied reason="reliure">e</supplied>.</s>
+<s xml:id="o.j5.a1669.m03.s051"><lb n="5"/>Qu'il n'avoit point du tout parlé de ce dessein a Messieurs le
+<lb n="6"/>Tellier et de Lionne.</s>
+<s xml:id="o.j5.a1669.m03.s052">Mais avoit seulement donné ordre a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<lb n="7"/>le Chancelier d'aviser avec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Colbert des moyens pour faire
+<lb n="8"/>cette division de maisons et de biens.</s></p>
+<p><s xml:id="o.j5.a1669.m03.s053"><lb n="9"/>Le Dimanche 24.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire apporta le projet d'un
+<lb n="10"/>placet que nos amis estoient d'avis de faire presenter au Roy au
+<lb n="11"/>nom de la Mere Agnes dont le principal sujet estoit de repre<supplied reason="reliure">sen</supplied><lb n="12" break="no"/>ter a sa Majesté que le droit d'election duquel nous estions en
+<lb n="13"/>possession depuis plus de 40. ans ne regardoit pas seulement l<supplied reason="reliure">a</supplied>
+<lb n="14"/>maison des champs, mais principalement celle de Paris ou il a
+<lb n="15"/>esté estably et sous qui toutes les filles se sont faittes Religieuses.</s></p>
+<p><s xml:id="o.j5.a1669.m03.s054"><lb n="16"/>Le Lundy 25.e La Mere Agnes escrivit a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Colbert une
+<lb n="17"/>lettre (dont voicy la copie) que l'on crut estre de devoir pour le
+<lb n="18"/>porter a nous estre favorable dans la conclusion de nostre
+<lb n="19"/>affaire ou il devoit avoir avoir beaucoup de part selon que
+<lb n="20"/>nous l'avions appris de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire</s></p>
+<p><s xml:id="o.j5.a1669.m03.s055"><lb n="21"/>Ce 25. Mars 1669</s></p>
+<p><s xml:id="o.j5.a1669.m03.s056"><lb n="22"/>Monseigneur</s></p>
+<p><s xml:id="o.j5.a1669.m03.s057"><lb n="23"/><hi rend="underline">Estant persuadée qu'un des principaux devoirs de nostre pieté</hi>
+<lb n="24"/><hi rend="underline">consiste dans la reconnoissance des bienfaits que nous recev<supplied reason="reliure">ons</supplied></hi>
+<lb n="25"/><hi rend="underline">de Dieu, nous croirions n'avoir pas assez satisfait a cette</hi>
+<lb n="26"/><hi rend="underline">importante obligation si nous n'avions soin de donner des mar=</hi>
+<lb n="27"/><hi rend="underline">ques de nostre gratitude a toutes les personnes qui ont contribu<supplied reason="reliure">é</supplied></hi>
+<lb n="28"/><hi rend="underline">a nous faire jouir de la paix qu'il a plu a Dieu de nous rendre</hi>
+<pb n="29r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f61.item"/><fw type="folio" place="top-right">29</fw><fw type="head" place="top-right">1669 Mars</fw><lb n="1"/></s>
+<s xml:id="o.j5.a1669.m03.s058"><hi rend="underline">Il suffit <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> de sçavoir le rang que vous tenez pour ne</hi>
+<lb n="2"/><hi rend="underline">pouvoir pas douter que vous n'y ayez eu beaucoup de part.</hi></s>
+<s xml:id="o.j5.a1669.m03.s059"><hi rend="underline">Et il</hi>
+<lb n="3"/><hi rend="underline">paroist bien que sa providence vouloit vous y en donner une parti=</hi>
+<lb n="4"/><hi rend="underline">culiere quand elle a permis que le premier exercice que vous ayez</hi>
+<lb n="5"/><hi rend="underline">fait de vostre nouvelle charge ait esté le commencement de nostre</hi>
+<lb n="6"/><hi rend="underline">liberté.</hi></s>
+<s xml:id="o.j5.a1669.m03.s060"><hi rend="underline">Nous n'avons pû voir vostre nom <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> dans cet ordre de</hi>
+<lb n="7"/><hi rend="underline">sa Majesté sans nous flatter que vous l'y aviez mis avec joye</hi>
+<lb n="8"/><hi rend="underline">estant persuadées que vostre pieté vous donne de la satisfaction de</hi>
+<lb n="9"/><hi rend="underline">voir restablir une maison consacrée a Dieu qui s'est trouvée si</hi>
+<lb n="10"/><hi rend="underline">proche de sa ruine.</hi></s>
+<s xml:id="o.j5.a1669.m03.s061"><hi rend="underline">Comme il manque <add place="above">encore</add> quelque chose a l'achevement</hi>
+<lb n="11"/><hi rend="underline">de cet ouvrage nous ozons nous promettre <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> que vous voudrez</hi>
+<lb n="12"/><hi rend="underline">bien contribuer a ne le pas laisser imparfait afin que Dieu vous</hi>
+<lb n="13"/><hi rend="underline">rende avec une mesure comble autant de benedictions que vous aurez</hi>
+<lb n="14"/><hi rend="underline">procuré de repos et de bonheur a des personnes qui sont a luy.</hi></s>
+<s xml:id="o.j5.a1669.m03.s062"><hi rend="underline">Elles</hi>
+<lb n="15"/><hi rend="underline">en ont deja <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> les ressentimens qu'elles doivent et que je prends la</hi>
+<lb n="16"/><hi rend="underline">liberté de vous temoigner de la part de toute nostre Communauté.</hi></s>
+<s xml:id="o.j5.a1669.m03.s063"><lb n="17"/><hi rend="underline">Nostre Mere Abbesse vouloit se donner l'honneur de vous en assurer</hi>
+<lb n="18"/><hi rend="underline">elle mesme si elle ne fut pas demeurée malade, Mais son indispo=</hi>
+<lb n="19"/><hi rend="underline">sition m'engage a le faire en sa place et c'est avec beaucoup de</hi>
+<lb n="20"/><hi rend="underline">joye que je rencontre une occasion de me dire..</hi></s></p>
+<p><s xml:id="o.j5.a1669.m03.s064"><lb n="21"/>Le Mardy 26.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire retourna a Paris ou l'on changea
+<lb n="22"/>de dessein pour le placet que l'on jugea devoir estre presenté au nom
+<lb n="23"/>de la Communauté.</s></p>
+<p><s xml:id="o.j5.a1669.m03.s065"><lb n="24"/>Le Mecredy 27.e Il manda a la Mere <choice><abbr>Prieur.e</abbr><expan>Prieure</expan></choice> qu'il n'y avoit encore
+<lb n="25"/>rien de reglé Mais que les Juges devoient s'assembler le lendemain a deux
+<lb n="26"/>heures apres Midy chez <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Chancelier lequel disoit que le Roy ne
+<lb n="27"/>leur avoit point donné de pouvoir pour examiner l'affaire a fond
+<lb n="28"/>mais seulement les moyens qu'il falloit tenir pour la conclure.</s></p>
+<p><s xml:id="o.j5.a1669.m03.s066"><lb n="29"/>2. Que le placet dont il envoyoit la copie avoit esté porté le matin
+<pb n="29v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f62.item"/><fw type="head" place="top-right">1669 Mars</fw><lb n="1"/>a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Lionne qu'il <add place="above">le</add> devoit presenter au Roy le lendemain a<supplied reason="reliure">u</supplied>
+<lb n="2"/>nom de la Communauté.</s>
+<s xml:id="o.j5.a1669.m03.s067">3. Que l'on avoit aussy dessein de prese<supplied reason="reliure">nter</supplied>
+<lb n="3"/>en mesme temps une Requeste a <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> du Conseil dont le princ<supplied reason="reliure">ipal</supplied>
+<lb n="4"/>sujet estoit de demander que l'on ne jugeast pas l'affaire sans av<supplied reason="reliure">oir</supplied>
+<lb n="5"/>entendu les raisons que nous avions a produire contre Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Dor<supplied reason="reliure">othée</supplied>.</s>
+<s xml:id="o.j5.a1669.m03.s068"><lb n="6"/>Ce qui estoit fort bien appuyé dans ladite Requeste ou l'on y in<supplied reason="reliure">strui</supplied><lb n="7" break="no"/>soit aussy amplement des principales choses qui regardoient le fo<supplied reason="reliure">nd</supplied>
+<lb n="8"/>de l'affaire.</s>
+<s xml:id="o.j5.a1669.m03.s069">4. Que les Juges estoient, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Chancelier prem<supplied reason="reliure">iere</supplied><lb n="9" break="no"/>ment, Et puis <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> le Tellier de Lionne, Colbert, Villeroy, d'Al<supplied reason="reliure">igre</supplied>,
+<lb n="10"/>de Seve, Poncet, Boucherat et Pussort.</s>
+<s xml:id="o.j5.a1669.m03.s070">5. Que l'on assu<supplied reason="reliure">roit</supplied>
+<lb n="11"/>que ce dernier seroit rapporteur de l'affaire.</s></p>
+<p><s xml:id="o.j5.a1669.m03.s071"><lb n="12"/>Le Vendredy 29.e Il revint de Paris et rapporta la maniere
+<lb n="13"/>dont le Roy avoit receu le placet qui avoit fait resoudre a ne
+<lb n="14"/>pas presenter la Requeste.</s>
+<s xml:id="o.j5.a1669.m03.s072">Il dit aussy que l'on commenco<supplied reason="reliure">it</supplied>
+<lb n="15"/>a faire courir le bruit qu'il n'estoit pas assuré qu'elle
+<lb n="16"/>maison ou nous <del rend="strikethrough">donneroit</del> laisseroit ou celle cy ou celle de Par<supplied reason="reliure">is</supplied>.</s>
+<s xml:id="o.j5.a1669.m03.s073"><lb n="17"/>Et que ce qui donnoit lieu de le <unclear>mettre</unclear> en doute estoit quelques
+<lb n="18"/>paroles <del rend="strikethrough">que M.r</del> qu'avoit dittes <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Chancelier en deux
+<lb n="19"/>occasions.</s></p>
+<p><s xml:id="o.j5.a1669.m03.s074"><lb n="20"/>Le Samedy 30.e Il retourna parce que les Juges se devoient
+<lb n="21"/>assembler le Lundy suivant.</s></p>
+<p><s xml:id="o.j5.a1669.m03.s075"><lb n="22"/><note place="margin">Toutes ces lettres se trouveront tout de suitte a la fin de cette Année 1669</note></s></p>
+<p><s xml:id="o.j5.a1669.m03.s076"><lb n="23"/><note place="margin">Et avec deux autres l'une a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> d'Alet et l'autre a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> d'Angers escrites dans le Mois de <del rend="strikethrough">Juin</del><add place="above">fevrier</add> par la Communauté.</note></s></p>
+<p><s xml:id="o.j5.a1669.m03.s077"><lb n="24"/><note place="margin">Il y a aussy les responces de <del rend="strikethrough">quel</del> <choice><abbr>M.grs</abbr><expan>Messeigneurs</expan></choice> ces Eves<supplied reason="reliure">ques</supplied>.</note></s></p>
+<p><s xml:id="o.j5.a1669.m03.s078"><lb n="25"/>Il faudra mettre a la fin de ce Mois une lettre de la Mere Agnes
+<lb n="26"/>a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sens du 22. Mars</s></p>
+<p><s xml:id="o.j5.a1669.m03.s079"><lb n="27"/>Une de la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> d'<unclear>Olone</unclear> du 14. Mars</s></p>
+<p><s xml:id="o.j5.a1669.m03.s080"><lb n="28"/>Une de la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Beauvais du 20. Mars.</s></p>
+<p><s xml:id="o.j5.a1669.m03.s081"><lb n="29"/>Une de la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Meaux du 17. Avril</s></p>
+<p><s xml:id="o.j5.a1669.m03.s082"><lb n="30"/>Une de la Mere Agnes a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> d'Alet du 12. May.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1669.m03">
+<pb n="25r"/>
+<head><s xml:id="m.j5.a1669.m03.s001" corresp="#o.j5.a1669.m03.s001">Mars.</s></head>
+<p><s xml:id="m.j5.a1669.m03.s002" corresp="#o.j5.a1669.m03.s002">Le samedi deux, Monsieur Hamon témoigna désirer une consultation pour la mère Agnès, qui était malade depuis quelques jours d'une palpitation de cœur qui la prenait assez souvent et qui était accompagnée d'un pouls si mauvais qu'il appréhendait qu'il n'en arrivât quelque accident.</s>
+<s xml:id="m.j5.a1669.m03.s003" corresp="#o.j5.a1669.m03.s003">Ce qui fit résoudre d'envoyer exprès à Paris pour faire venir Monsieur Fauré [lecture incertaine], qui connaissait bien la mère pour l'avoir soignée dans d'autres maladies, ou, s'il n'y était pas, Monsieur Renauld ou Monsieur Renaudot.</s>
+<s xml:id="m.j5.a1669.m03.s004" corresp="#o.j5.a1669.m03.s004">On fit partir pour cela en diligence Monsieur Collé, à qui l'on donna ordre de louer un carrosse et d'amener le jour même, s'il le pouvait, l'un ou l'autre de ces médecins.</s>
+<s xml:id="m.j5.a1669.m03.s005" corresp="#o.j5.a1669.m03.s005">Ma sœur Angélique de Saint-Jean ayant écrit par la même occasion à Monsieur Arnauld qu'elle aurait été bien aise qu'il fût de la partie, il ne perdit point de temps, et, le carrosse loué, il vint ici avec Monsieur Fauré à onze heures du soir.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s006" corresp="#o.j5.a1669.m03.s006">Le dimanche de la Quinquagésime, trois du mois, Monsieur de Boisbuisson exposa le Saint-Sacrement après la première messe pour commencer les prières des quarante heures, que l'on nous avait fait signifier huit jours auparavant et qui se faisaient partout pour le bon succès de la guerre de Candie.</s></p>
+<p><pb n="25v"/><s xml:id="m.j5.a1669.m03.s007" corresp="#o.j5.a1669.m03.s007">Nous attendions ce jour-là la procession de Magny, Monsieur le curé ayant désiré visiter notre église et y chanter la grand-messe pour témoigner la part qu'il prenait à notre rétablissement et joindre ses actions de grâces aux nôtres ; et rien n'était plus juste, car il lui appartenait d'être le premier à nous faire cet honneur, puisque peu de personnes avaient pris autant de part que lui à notre persécution, et qu'il nous était demeuré si parfaitement uni durant tout ce temps de notre disgrâce que, bien qu'il sût assez qu'étant déjà fort suspect par lui-même il le deviendrait encore davantage en faisant paraître son estime et son approbation pour notre conduite, il n'avait pas laissé néanmoins d'en témoigner en toutes rencontres, sans craindre que la sienne parût en cela condamner celle des personnes qui en tenaient une bien différente.</s>
+<s xml:id="m.j5.a1669.m03.s008" corresp="#o.j5.a1669.m03.s008">Car il n'ignorait pas, ou plutôt il était très bien informé de la manière dont agissaient les ecclésiastiques que Monsieur de Paris avait mis ici, et du refus qu'ils faisaient à toute heure de nous donner part aux prières de l'Église ; et cependant, dans ce temps-là même, il ne se contentait pas de nous recommander très souvent en public dans ses prônes : et, ce qui est beaucoup plus, sa charité et son zèle lui avaient inspiré, afin de suppléer en quelque sorte à l'étrange dureté de ces personnes, de faire célébrer dans sa paroisse un service solennel pour toutes celles de nos sœurs qui mourraient privées des sacrements et pour qui l'on refusait d'en faire dans notre église ; ce qu'il a continué jusqu'à notre rétablissement.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s009" corresp="#o.j5.a1669.m03.s009">Mais, pour revenir à notre sujet (je n'ai dit ceci qu'en passant), comme il nous avait promis de venir chanter notre grand-messe, cela empêchait que Monsieur Arnauld, dont nous n'avions pas prévu l'arrivée, ne pût la dire.</s>
+<s xml:id="m.j5.a1669.m03.s010" corresp="#o.j5.a1669.m03.s010">Afin néanmoins que la communauté ne fût pas privée de la bénédiction d'entendre aussi la sienne, comme elle le désirait, puisqu'il y avait tant d'années qu'il n'était entré dans notre église non plus que dans notre maison, on le supplia de la dire conventuelle à huit heures et demie, et de nous donner auparavant l'eau bénite à la grande grille du chœur, selon la coutume.</s>
+<s xml:id="m.j5.a1669.m03.s011" corresp="#o.j5.a1669.m03.s011">Ce qu'il fit ; et, ayant commencé la messe immédiatement après, lorsqu'il en fut à la consécration, la procession de Magny arriva dans notre église en chantant ces paroles du dernier répons des matines de la fête du Saint-Sacrement : « Omnes qui de uno pane et de uno calice participamus » [Nous tous qui participons à un seul pain et à un seul calice].</s>
+<pb n="26r"/><s xml:id="m.j5.a1669.m03.s012" corresp="#o.j5.a1669.m03.s012">Rien ne parut plus beau ni plus remarquable que la rencontre de ces paroles et de ce répons avec la réunion de tant de personnes dont une si longue persécution n'avait pu diviser le cœur ni les sentiments, et cela à l'heure et dans l'action même du premier sacrifice que Monsieur Arnauld offrait dans notre église.</s>
+<s xml:id="m.j5.a1669.m03.s013" corresp="#o.j5.a1669.m03.s013">Toutes celles qui firent attention à ce qui se passait en furent frappées et touchées de consolation, et d'un sentiment de joie et de tendresse que je n'entreprends pas d'exprimer ici.</s>
+<s xml:id="m.j5.a1669.m03.s014" corresp="#o.j5.a1669.m03.s014">La paroisse n'ayant point cessé le chant, mais ayant poursuivi durant l'élévation le verset « Parasti in dulcedine tua pauperi Deus » [Dans ta bonté, ô Dieu, tu as préparé pour le pauvre], etc., le répons ne fut entièrement achevé qu'à l'Agnus Dei de la messe, et il tint lieu de l'O salutaris que l'on aurait dû chanter à l'intérieur, parce que cette messe était conventuelle.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s015" corresp="#o.j5.a1669.m03.s015">Aussitôt qu'elle fut achevée, l'on chanta tierce, puis la grand-messe, qui fut dite par Monsieur le curé avec diacre et sous-diacre, et à l'évangile il nous prêcha.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s016" corresp="#o.j5.a1669.m03.s016">Le soir, après vêpres, Monsieur Arnauld fit la reposition du Saint-Sacrement.</s>
+<s xml:id="m.j5.a1669.m03.s017" corresp="#o.j5.a1669.m03.s017">Et le lendemain lundi, il chanta la grand-messe, quoique ce fût un jour de férie, parce que le Saint-Sacrement était exposé, comme nous l'avons dit, pour les prières des quarante heures.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s018" corresp="#o.j5.a1669.m03.s018">Le mardi cinq, les deux petites demoiselles de Pomponne entrèrent céans.</s>
+<s xml:id="m.j5.a1669.m03.s019" corresp="#o.j5.a1669.m03.s019">Ce sont les deux premières pensionnaires que l'on ait reçues depuis le rétablissement.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s020" corresp="#o.j5.a1669.m03.s020">Le mercredi six, premier jour de carême, Monsieur Arnauld fit la bénédiction des cendres, qu'il nous donna à toutes sur nos grands voiles.</s>
+<pb n="26v"/><s xml:id="m.j5.a1669.m03.s021" corresp="#o.j5.a1669.m03.s021">Il est remarquable que la première cérémonie de l'Église à laquelle on nous ait donné part ait été celle des cendres, et que le jour de notre rétablissement soit tombé le lundi de la Septuagésime.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s022" corresp="#o.j5.a1669.m03.s022">Ce même jour, l'on envoya exprès à Paris louer un carrosse pour amener Monsieur Renaud, que Monsieur Hamon demandait afin de le consulter pour notre mère abbesse, qui était malade depuis quelques jours sans que son mal se fût bien déclaré avant la veille, où la rougeole avait paru ; et Monsieur Hamon la croyait en péril.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s023" corresp="#o.j5.a1669.m03.s023">Le jeudi sept, Monsieur Arnauld donna la communion à la mère Agnès dans son lit, après laudes, parce qu'elle n'était pas encore en état d'aller à l'église.</s>
+<s xml:id="m.j5.a1669.m03.s024" corresp="#o.j5.a1669.m03.s024">Il dit ensuite la messe, et après le Pretiosa il parla à toute la communauté à la grille du chœur, où se trouvèrent aussi les personnes du dehors.</s>
+<s xml:id="m.j5.a1669.m03.s025" corresp="#o.j5.a1669.m03.s025">Il s'en retourna à Paris à une heure de l'après-midi sans avoir vu notre mère, parce que l'on craignait qu'il ne prît son mal, qui lui aurait été mortel à cause de sa mauvaise poitrine.</s>
+<s xml:id="m.j5.a1669.m03.s026" corresp="#o.j5.a1669.m03.s026">C'est ce qui obligea de faire venir Monsieur de Sainte-Marthe, parce qu'elle désirait se confesser.</s>
+<s xml:id="m.j5.a1669.m03.s027" corresp="#o.j5.a1669.m03.s027">Il arriva le soir avec Monsieur Renauld, et c'est la première fois qu'il est venu depuis notre rétablissement.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s028" corresp="#o.j5.a1669.m03.s028">Le mardi douze ou le mercredi treize, Monsieur Hilaire alla à Paris.</s>
+<s xml:id="m.j5.a1669.m03.s029" corresp="#o.j5.a1669.m03.s029">Il était appelé par Monsieur de Meaux pour nos affaires, qui devaient se traiter, disait-on, cette semaine-là, le roi ayant toujours dit qu'il remettait à la première semaine du carême d'en faire la conclusion ; et l'on en avait déjà conçu de si belles espérances qu'on se promettait que nous retournerions à Paris à la mi-carême.</s>
+<s xml:id="m.j5.a1669.m03.s030" corresp="#o.j5.a1669.m03.s030">Cependant nous croyons que ce fut dès ce voyage que Monsieur Hilaire s'aperçut que l'on avait dessein de séparer les deux maisons, de laisser l'élection à ce monastère des Champs et de mettre celui de Paris à la nomination du roi.</s>
+<s xml:id="m.j5.a1669.m03.s031" corresp="#o.j5.a1669.m03.s031">Il en parla à Monsieur de Meaux afin de l'engager à s'opposer à cette division.</s>
+<pb n="27r"/><s xml:id="m.j5.a1669.m03.s032" corresp="#o.j5.a1669.m03.s032">Et Monsieur de Meaux en parla à Monsieur Le Tellier, qui lui dit que le roi ne ferait assurément rien dans toute cette affaire que ce que désirerait Monsieur de Paris, et qu'à cause de cela il était bon qu'une personne de considération comme Monsieur le Prince le prévînt et lui parlât pour nous le rendre favorable.</s>
+<pb n="27v"/></p>
+<p><s xml:id="m.j5.a1669.m03.s033" corresp="#o.j5.a1669.m03.s033">Le dimanche dix-sept, Monsieur Hilaire revint ; il rapporta tout ce que nous venons de dire et l'entretien de Monsieur le Prince avec Monsieur l'archevêque.</s>
+<s xml:id="m.j5.a1669.m03.s034" corresp="#o.j5.a1669.m03.s034">Il dit aussi que Monsieur de Paris devait voir le roi le mardi suivant, jour de la Saint-Joseph, pour traiter notre affaire.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s035" corresp="#o.j5.a1669.m03.s035">Le mardi dix-neuf, il retourna à Paris pour savoir ce qui s'était passé dans cette entrevue.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s036" corresp="#o.j5.a1669.m03.s036">On le chargea par la même occasion d'une lettre que la mère [Agnès, nom en partie perdu dans la reliure] se donnait l'honneur d'écrire à Monsieur le Prince pour lui rendre de très humbles grâces de la manière dont il s'était employé pour nous auprès de Monsieur l'archevêque.</s>
+<s xml:id="m.j5.a1669.m03.s037" corresp="#o.j5.a1669.m03.s037">En voici la copie.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s038" corresp="#o.j5.a1669.m03.s038">Ce 19 mars 1669.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s039" corresp="#o.j5.a1669.m03.s039">Monseigneur,</s></p>
+<p><s xml:id="m.j5.a1669.m03.s040" corresp="#o.j5.a1669.m03.s040">Bien que le silence soit aussi naturel au profond respect que nous avons pour Votre Altesse Sérénissime qu'il l'est à notre profession, nous avons douté qu'il s'accordât bien, en cette rencontre, avec les devoirs d'une reconnaissance aussi extraordinaire que celle dont nous sommes comblées en apprenant, Monseigneur, ce que Votre Altesse a daigné faire pour nous en considération d'une personne dont le mérite est si grand qu'il semble en donner à ceux qui en ont le moins, par la seule raison qu'elle les honore de sa bienveillance.</s>
+<pb n="28r"/><s xml:id="m.j5.a1669.m03.s041" corresp="#o.j5.a1669.m03.s041">Nous osons dire néanmoins, Monseigneur, que Votre Altesse Sérénissime a autant travaillé pour sa propre gloire, en s'abaissant ainsi par sa piété [lecture incertaine], qu'elle a eu dessein de contribuer par là à l'affermissement de la tranquillité de l'Église, après avoir pris tant de part à procurer la paix dont elle commence à jouir ; car il n'y a rien de plus certain dans notre foi que c'est à des actions semblables que Dieu donne un royaume éternel pour récompense, lorsqu'on a cherché ce royaume et aimé sa justice en exerçant ces œuvres extérieures d'une piété et d'une charité chrétiennes.</s>
+<s xml:id="m.j5.a1669.m03.s042" corresp="#o.j5.a1669.m03.s042">L'un des grands avantages, Monseigneur, que nous prétendons tirer d'être devenues si extrêmement obligées à Votre Altesse Sérénissime est que nous aurons plus de droit de faire violence au ciel, comme Jésus-Christ nous le permet, afin d'obtenir par la persévérance et l'importunité de nos prières que Dieu récompense avec une magnificence digne de lui ce que Votre Altesse Sérénissime a fait pour lui en protégeant des personnes qui lui appartiennent.</s>
+<s xml:id="m.j5.a1669.m03.s043" corresp="#o.j5.a1669.m03.s043">Elles s'en sentent, Monseigneur, si redevables à l'extrême bonté de Votre Altesse Sérénissime que, n'ayant point de paroles pour exprimer leur reconnaissance, elles sont contraintes de se contenter que Dieu la voie dans leur cœur, et que j'en assure en leur nom à toutes Votre Altesse Sérénissime, comme j'ose prendre la liberté de le faire, aussi bien que celle de me dire avec un très profond respect,</s></p>
+<p><s xml:id="m.j5.a1669.m03.s044" corresp="#o.j5.a1669.m03.s044">Monseigneur,</s></p>
+<p><s xml:id="m.j5.a1669.m03.s045" corresp="#o.j5.a1669.m03.s045">de Votre Altesse Sérénissime la très humble et très obéissante servante, sœur Catherine-Agnès de Saint-Paul.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s046" corresp="#o.j5.a1669.m03.s046">Le mercredi vingt, Monsieur Hilaire revint de Paris ; il dit que Monsieur l'archevêque n'avait parlé au roi que ce jour-là, le vingt, et qu'à son retour il lui avait dit qu'il avait ce qu'il désirait, que le roi ferait juger cette affaire sur l'avis de son conseil, et que dans trois ou quatre jours on verrait comment les choses tourneraient.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s047" corresp="#o.j5.a1669.m03.s047">Le jeudi vingt et un, le père Bouchard arriva ici afin de confesser la communauté pour la fête de la Vierge.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s048" corresp="#o.j5.a1669.m03.s048">L'après-dînée, Monsieur Hilaire retourna à Paris.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s049" corresp="#o.j5.a1669.m03.s049">Le samedi vingt-trois, le père Bouchard s'en retourna aussi, après avoir confessé.</s>
+<pb n="28v"/></p>
+<p><s xml:id="m.j5.a1669.m03.s050" corresp="#o.j5.a1669.m03.s050">Et le même jour, Monsieur Hilaire fit savoir à nos mères que le roi avait enfin déclaré qu'il voulait séparer les deux maisons, qu'il se réservait le droit de nommer à la maison de Paris, et qu'il nous laisserait ici la liberté d'élire notre abbesse.</s>
+<s xml:id="m.j5.a1669.m03.s051" corresp="#o.j5.a1669.m03.s051">Qu'il n'avait point du tout parlé de ce dessein à Messieurs Le Tellier et de Lionne.</s>
+<s xml:id="m.j5.a1669.m03.s052" corresp="#o.j5.a1669.m03.s052">Mais il avait seulement donné ordre à Monsieur le chancelier d'examiner avec Monsieur Colbert les moyens de faire cette division des maisons et des biens.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s053" corresp="#o.j5.a1669.m03.s053">Le dimanche vingt-quatre, Monsieur Hilaire apporta le projet d'un placet que nos amis étaient d'avis de faire présenter au roi au nom de la mère Agnès, dont le principal objet était de représenter à Sa Majesté que le droit d'élection, dont nous étions en possession depuis plus de quarante ans, ne regardait pas seulement la maison des Champs, mais principalement celle de Paris, où il a été établi et sous lequel toutes les filles ont fait profession.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s054" corresp="#o.j5.a1669.m03.s054">Le lundi vingt-cinq, la mère Agnès écrivit à Monsieur Colbert une lettre (dont voici la copie) que l'on crut nécessaire pour le porter à nous être favorable dans la conclusion de notre affaire, où il devait avoir beaucoup de part, selon ce que nous avions appris de Monsieur Hilaire.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s055" corresp="#o.j5.a1669.m03.s055">Ce 25 mars 1669.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s056" corresp="#o.j5.a1669.m03.s056">Monseigneur,</s></p>
+<p><pb n="29r"/><s xml:id="m.j5.a1669.m03.s057" corresp="#o.j5.a1669.m03.s057">Étant persuadée que l'un des principaux devoirs de notre piété consiste dans la reconnaissance des bienfaits que nous recevons de Dieu, nous croirions n'avoir pas assez satisfait à cette importante obligation si nous n'avions soin de donner des marques de notre gratitude à toutes les personnes qui ont contribué à nous faire jouir de la paix qu'il a plu à Dieu de nous rendre.</s>
+<s xml:id="m.j5.a1669.m03.s058" corresp="#o.j5.a1669.m03.s058">Il suffit, Monseigneur, de savoir le rang que vous tenez pour ne pas pouvoir douter que vous n'y ayez eu beaucoup de part.</s>
+<s xml:id="m.j5.a1669.m03.s059" corresp="#o.j5.a1669.m03.s059">Et il paraît bien que sa providence voulait vous y en donner une particulière, quand elle a permis que le premier exercice que vous ayez fait de votre nouvelle charge ait été le commencement de notre liberté.</s>
+<s xml:id="m.j5.a1669.m03.s060" corresp="#o.j5.a1669.m03.s060">Nous n'avons pu voir votre nom, Monseigneur, dans cet ordre de Sa Majesté sans nous flatter que vous l'y aviez mis avec joie, persuadées que votre piété vous donne de la satisfaction à voir rétablir une maison consacrée à Dieu qui s'est trouvée si proche de sa ruine.</s>
+<s xml:id="m.j5.a1669.m03.s061" corresp="#o.j5.a1669.m03.s061">Comme il manque encore quelque chose à l'achèvement de cet ouvrage, nous osons nous promettre, Monseigneur, que vous voudrez bien contribuer à ne pas le laisser imparfait, afin que Dieu vous rende avec une mesure comble autant de bénédictions que vous aurez procuré de repos et de bonheur à des personnes qui sont à lui.</s>
+<s xml:id="m.j5.a1669.m03.s062" corresp="#o.j5.a1669.m03.s062">Elles en ont déjà, Monseigneur, la reconnaissance qu'elles doivent, et que je prends la liberté de vous témoigner de la part de toute notre communauté.</s>
+<s xml:id="m.j5.a1669.m03.s063" corresp="#o.j5.a1669.m03.s063">Notre mère abbesse voulait se donner l'honneur de vous en assurer elle-même si elle n'était pas restée malade ; mais son indisposition m'engage à le faire à sa place, et c'est avec beaucoup de joie que je trouve une occasion de me dire…</s></p>
+<p><s xml:id="m.j5.a1669.m03.s064" corresp="#o.j5.a1669.m03.s064">Le mardi vingt-six, Monsieur Hilaire retourna à Paris, où l'on changea de dessein pour le placet, que l'on jugea devoir être présenté au nom de la communauté.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s065" corresp="#o.j5.a1669.m03.s065">Le mercredi vingt-sept, il fit savoir à la mère prieure qu'il n'y avait encore rien de réglé, mais que les juges devaient s'assembler le lendemain à deux heures de l'après-midi chez Monsieur le chancelier, lequel disait que le roi ne leur avait point donné pouvoir d'examiner l'affaire à fond, mais seulement les moyens qu'il fallait prendre pour la conclure.</s></p>
+<p><pb n="29v"/><s xml:id="m.j5.a1669.m03.s066" corresp="#o.j5.a1669.m03.s066">2. Que le placet dont il envoyait la copie avait été porté le matin à Monsieur de Lionne, qui devait le présenter au roi le lendemain au nom de la communauté.</s>
+<s xml:id="m.j5.a1669.m03.s067" corresp="#o.j5.a1669.m03.s067">3. Que l'on avait aussi dessein de présenter en même temps une requête à Messieurs du Conseil, dont le principal objet était de demander que l'on ne jugeât pas l'affaire sans avoir entendu les raisons que nous avions à produire contre ma sœur Dorothée.</s>
+<s xml:id="m.j5.a1669.m03.s068" corresp="#o.j5.a1669.m03.s068">Ce qui était fort bien appuyé dans ladite requête, où l'on instruisait aussi amplement des principales choses qui regardaient le fond de l'affaire.</s>
+<s xml:id="m.j5.a1669.m03.s069" corresp="#o.j5.a1669.m03.s069">4. Que les juges étaient Monsieur le chancelier premièrement, puis Messieurs Le Tellier, de Lionne, Colbert, Villeroy, d'Aligre, de Sève, Poncet, Boucherat et Pussort.</s>
+<s xml:id="m.j5.a1669.m03.s070" corresp="#o.j5.a1669.m03.s070">5. Que l'on assurait que ce dernier serait rapporteur de l'affaire.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s071" corresp="#o.j5.a1669.m03.s071">Le vendredi vingt-neuf, il revint de Paris et rapporta la manière dont le roi avait reçu le placet, ce qui avait fait résoudre de ne pas présenter la requête.</s>
+<s xml:id="m.j5.a1669.m03.s072" corresp="#o.j5.a1669.m03.s072">Il dit aussi que l'on commençait à faire courir le bruit qu'il n'était pas assuré quelle maison l'on nous laisserait, celle-ci ou celle de Paris.</s>
+<s xml:id="m.j5.a1669.m03.s073" corresp="#o.j5.a1669.m03.s073">Et que ce qui donnait lieu de le mettre en doute étaient quelques paroles qu'avait dites Monsieur le chancelier en deux occasions.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s074" corresp="#o.j5.a1669.m03.s074">Le samedi trente, il retourna à Paris, parce que les juges devaient s'assembler le lundi suivant.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s075" corresp="#o.j5.a1669.m03.s075">[Note marginale :] Toutes ces lettres se trouveront à la suite à la fin de cette année 1669.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s076" corresp="#o.j5.a1669.m03.s076">[Note marginale :] Et avec deux autres, l'une à Monsieur d'Alet et l'autre à Monsieur d'Angers, écrites au mois de février par la communauté.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s077" corresp="#o.j5.a1669.m03.s077">[Note marginale :] Il y a aussi les réponses de nosseigneurs ces évêques.</s></p>
+<p><s xml:id="m.j5.a1669.m03.s078" corresp="#o.j5.a1669.m03.s078">Il faudra mettre à la fin de ce mois une lettre de la mère Agnès à Monsieur de Sens du 22 mars ;</s></p>
+<p><s xml:id="m.j5.a1669.m03.s079" corresp="#o.j5.a1669.m03.s079">une de la communauté à Monsieur d'Aulonne du 14 mars ;</s></p>
+<p><s xml:id="m.j5.a1669.m03.s080" corresp="#o.j5.a1669.m03.s080">une de la communauté à Monsieur de Beauvais du 20 mars ;</s></p>
+<p><s xml:id="m.j5.a1669.m03.s081" corresp="#o.j5.a1669.m03.s081">une de la communauté à Monsieur de Meaux du 17 avril ;</s></p>
+<p><s xml:id="m.j5.a1669.m03.s082" corresp="#o.j5.a1669.m03.s082">une de la mère Agnès à Monsieur d'Alet du 12 mai.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

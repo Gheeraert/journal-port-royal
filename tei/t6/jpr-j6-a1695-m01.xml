@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1695.m01">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : janvier 1695 : mort de Mme de la Virginité (fol. 362v–362v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1695.m01">
+<pb n="362v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f772.item"/>
+<fw type="head" place="top-right">1695.</fw>
+<p><s xml:id="o.j6.a1695.m01.s001"><lb n="1"/>Le Samedy 8.e Nostre Mere apprit la mort de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de la Virginité arriuée le 4. du Mois</s>
+<s xml:id="o.j6.a1695.m01.s002">Le lendemain elle la dit a la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1695.m01">
+<pb n="362v"/>
+<p><s xml:id="m.j6.a1695.m01.s001" corresp="#o.j6.a1695.m01.s001">Le samedi 8, notre mère apprit la mort de Mme de la Virginité, arrivée le 4 du mois.</s>
+<s xml:id="m.j6.a1695.m01.s002" corresp="#o.j6.a1695.m01.s002">Le lendemain, elle l'annonça à la communauté.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

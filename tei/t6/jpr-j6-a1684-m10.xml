@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1684.m10">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : octobre 1684 : mort de M. Taconnet et son service ; première messe de M. du Vallois (fol. 229v–230v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1684.m10">
+<pb n="229v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f502.item"/>
+<head><s xml:id="o.j6.a1684.m10.s001"><lb n="1"/>Octobre</s></head>
+<p><s xml:id="o.j6.a1684.m10.s002"><lb n="2"/>Le Lundy 2.e du Mois <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Lac enuoya expres pour faire sçauoir la mort de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Taconnet arriuée le Matin a trois heures</s>
+<s xml:id="o.j6.a1684.m10.s003">Ce fut deuant Vespres que l'on arriua,</s>
+<s xml:id="o.j6.a1684.m10.s004">On le croyoit bien mieux selon les nouuelles que l'on auoit receues la veille
+<pb n="230r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f503.item"/><fw type="head" place="top-right">1684. Octobre</fw><fw type="folio" place="top-right">230</fw><lb n="1"/>au soir</s>
+<s xml:id="o.j6.a1684.m10.s005">Il étoit malade du jour de la Nôtre Dame de Septembre</s>
+<s xml:id="o.j6.a1684.m10.s006">la fieure auoit été d'abord double tierce, puis tierce &amp; enfin continue.</s></p>
+<p><s xml:id="o.j6.a1684.m10.s007"><lb n="2"/>Le Jeudy 12.e <unclear>Apres tierces</unclear> on fit le seruice de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Taconnet</s>
+<s xml:id="o.j6.a1684.m10.s008">L'on fit l'Adoration a trois heures apres lesquelles on dit Vespres du jour sans chanter puis Vespres &amp; les Nocturnes des morts que l'on chanta entierement</s>
+<s xml:id="o.j6.a1684.m10.s009"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Boquilo <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Prieur de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Paul chanterent les leçons</s></p>
+<p><s xml:id="o.j6.a1684.m10.s010"><lb n="3"/>Le Vendredy 13. Apres tierces on chanta Laudes &amp; la Messe ou <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Prieur officia, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange fut Diacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <del rend="strikethrough">Boquilo</del> <add place="above">Boquillot</add> Sousdiacre</s>
+<s xml:id="o.j6.a1684.m10.s011">Apres la Messe on chanta <foreign xml:lang="la" rend="underline">Libera</foreign> sur la representation qui étoit au dehors auec les herses.</s></p>
+<p><s xml:id="o.j6.a1684.m10.s012"><lb n="4"/>Le Dimanche 29.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Vallois chanta sa premiere Messe ceans</s>
+<s xml:id="o.j6.a1684.m10.s013">Il étoit venu la veille pour ce sujet auec toute sa parenté.</s>
+<s xml:id="o.j6.a1684.m10.s014">Il fit l'eau beniste en suite de laquelle il commença le <foreign xml:lang="la" rend="underline">Veni Creator</foreign> en Chant &amp; dit l'oraison</s>
+<s xml:id="o.j6.a1684.m10.s015">Apres quoy on chanta la Messe du Dimanche a deux Chantres auec encensement a l'autel &amp; a la grille,</s>
+<s xml:id="o.j6.a1684.m10.s016"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Bourg prestre de la Paroisse de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Oportune porta la Chappe</s>
+<s xml:id="o.j6.a1684.m10.s017">Il auoit montré les Ceremonies au nouueau prestre</s>
+<s xml:id="o.j6.a1684.m10.s018"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <unclear>Rickard</unclear> Sousdiacre de la derniere ordination en fit l'office &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace de Diacre.</s>
+<s xml:id="o.j6.a1684.m10.s019">A la derniere benediction l'on ouurit la grille pour la receuoir</s>
+<s xml:id="o.j6.a1684.m10.s020">Apres le dernier Euangile <del rend="strikethrough">l'on</del> <add place="above">le nouueau</add> prestre commença le <foreign xml:lang="la" rend="underline">Te Deum</foreign> que l'on chanta tout du long au son des cloches pendant que les <del rend="strikethrough">Choeur fut rec</del> <add place="above">Soeurs</add> furent a la grille receuoir l'imposition des Mains,</s>
+<s xml:id="o.j6.a1684.m10.s021">Il donnoit auparauant a baiser
+<pb n="230v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f504.item"/><fw type="head" place="top-right">1684. Nouembre</fw><lb n="1"/>les doits qui consacrent,</s>
+<s xml:id="o.j6.a1684.m10.s022">On dit que c'est la coutume presentement &amp; de chanter ce <foreign xml:lang="la" rend="underline">Te Deum</foreign>.</s>
+<s xml:id="o.j6.a1684.m10.s023">On mit l'orn<supplied reason="reliure">ement</supplied> de velours rouge de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Longueuille</s></p>
+<p><s xml:id="o.j6.a1684.m10.s024"><lb n="2"/><note place="margin">Il est Aumonier de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <unclear>Rets</unclear></note></s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1684.m10">
+<pb n="229v"/>
+<head><s xml:id="m.j6.a1684.m10.s001" corresp="#o.j6.a1684.m10.s001">Octobre.</s></head>
+<p><s xml:id="m.j6.a1684.m10.s002" corresp="#o.j6.a1684.m10.s002">Le lundi 2 du mois, M. du Lac envoya exprès quelqu'un pour faire savoir la mort de M. Taconnet, arrivée le matin à trois heures.</s>
+<s xml:id="m.j6.a1684.m10.s003" corresp="#o.j6.a1684.m10.s003">Ce fut avant vêpres que le messager arriva.</s>
+<pb n="230r"/><s xml:id="m.j6.a1684.m10.s004" corresp="#o.j6.a1684.m10.s004">On le croyait bien mieux, d'après les nouvelles qu'on avait reçues la veille au soir.</s>
+<s xml:id="m.j6.a1684.m10.s005" corresp="#o.j6.a1684.m10.s005">Il était malade depuis le jour de la Notre-Dame de septembre.</s>
+<s xml:id="m.j6.a1684.m10.s006" corresp="#o.j6.a1684.m10.s006">La fièvre avait été d'abord double tierce, puis tierce, et enfin continue.</s></p>
+<p><s xml:id="m.j6.a1684.m10.s007" corresp="#o.j6.a1684.m10.s007">Le jeudi 12, on fit le service de M. Taconnet.</s>
+<s xml:id="m.j6.a1684.m10.s008" corresp="#o.j6.a1684.m10.s008">On fit l'adoration à trois heures, après quoi on dit sans chanter les vêpres du jour, puis les vêpres et les nocturnes des morts, que l'on chanta entièrement.</s>
+<s xml:id="m.j6.a1684.m10.s009" corresp="#o.j6.a1684.m10.s009">M. Bocquillot, M. de La Grange et M. le prieur de Saint-Paul chantèrent les leçons.</s></p>
+<p><s xml:id="m.j6.a1684.m10.s010" corresp="#o.j6.a1684.m10.s010">Le vendredi 13, après tierce, on chanta laudes et la messe, où M. le prieur officia ; M. de La Grange fut diacre et M. Bocquillot sous-diacre.</s>
+<s xml:id="m.j6.a1684.m10.s011" corresp="#o.j6.a1684.m10.s011">Après la messe, on chanta le Libera sur la représentation, qui était au-dehors avec les herses.</s></p>
+<p><s xml:id="m.j6.a1684.m10.s012" corresp="#o.j6.a1684.m10.s012">Le dimanche 29, M. du Vallois chanta sa première messe céans.</s>
+<s xml:id="m.j6.a1684.m10.s013" corresp="#o.j6.a1684.m10.s013">Il était venu la veille pour ce sujet avec toute sa parenté.</s>
+<s xml:id="m.j6.a1684.m10.s014" corresp="#o.j6.a1684.m10.s014">Il fit l'eau bénite, après quoi il entonna le Veni Creator en chant et dit l'oraison.</s>
+<s xml:id="m.j6.a1684.m10.s015" corresp="#o.j6.a1684.m10.s015">Après quoi on chanta la messe du dimanche à deux chantres, avec encensement à l'autel et à la grille.</s>
+<s xml:id="m.j6.a1684.m10.s016" corresp="#o.j6.a1684.m10.s016">M. du Bourg, prêtre de la paroisse Sainte-Opportune, porta la chape.</s>
+<s xml:id="m.j6.a1684.m10.s017" corresp="#o.j6.a1684.m10.s017">Il avait montré les cérémonies au nouveau prêtre.</s>
+<s xml:id="m.j6.a1684.m10.s018" corresp="#o.j6.a1684.m10.s018">M. Rickard [?], sous-diacre de la dernière ordination, en fit l'office, et M. Eustace celui de diacre.</s>
+<s xml:id="m.j6.a1684.m10.s019" corresp="#o.j6.a1684.m10.s019">À la dernière bénédiction, on ouvrit la grille pour la recevoir.</s>
+<s xml:id="m.j6.a1684.m10.s020" corresp="#o.j6.a1684.m10.s020">Après le dernier évangile, le nouveau prêtre entonna le Te Deum, que l'on chanta tout du long au son des cloches, pendant que les sœurs allèrent à la grille recevoir l'imposition des mains.</s>
+<pb n="230v"/><s xml:id="m.j6.a1684.m10.s021" corresp="#o.j6.a1684.m10.s021">Il leur donnait auparavant à baiser les doigts qui consacrent.</s>
+<s xml:id="m.j6.a1684.m10.s022" corresp="#o.j6.a1684.m10.s022">On dit que c'est la coutume à présent, ainsi que de chanter ce Te Deum.</s>
+<s xml:id="m.j6.a1684.m10.s023" corresp="#o.j6.a1684.m10.s023">On mit l'ornement de velours rouge de Mme de Longueville.</s></p>
+<p><s xml:id="m.j6.a1684.m10.s024" corresp="#o.j6.a1684.m10.s024">[En marge : Il est aumônier de M. de Rets [?].]</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

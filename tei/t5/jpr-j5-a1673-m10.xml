@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1673.m10">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : octobre 1673 (fol. 153v–153v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1673.m10">
+<pb n="153v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f308.item"/>
+<fw type="head" place="top-right">1673 Octobre</fw>
+<head><s xml:id="o.j5.a1673.m10.s001"><lb n="1"/>Octobre</s></head>
+<p><s xml:id="o.j5.a1673.m10.s002"><lb n="2"/>Le Vendredy 13.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld donna les Sacremens a <supplied reason="reliure">{Ma}</supplied> <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Françoise Louyse qui avoit souhaitté que ce fut luy e<supplied reason="reliure">t</supplied> qu'il fut accompagné de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy qui estoit aussy icy, e<supplied reason="reliure">t qui</supplied> pour ce sujet s'y trouva avec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Constant le Sacristin.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1673.m10">
+<pb n="153v"/>
+<head><s xml:id="m.j5.a1673.m10.s001" corresp="#o.j5.a1673.m10.s001">Octobre</s></head>
+<p><s xml:id="m.j5.a1673.m10.s002" corresp="#o.j5.a1673.m10.s002">Le vendredi 13, M. Arnauld donna les sacrements à ma sœur Françoise-Louise, qui avait souhaité que ce fût lui et qu'il fût accompagné de M. de Sacy, qui était aussi ici et qui s'y trouva pour cela avec M. Constant, le sacristain.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

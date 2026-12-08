@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1688.m10p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : octobre 1688 : billet d'instructions pour la vérification des reliques (feuillet non folioté, noté 277bis) (fol. 277bisr–277bisv)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1688.m10p">
+<pb n="277bisr" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f599.item"/>
+<head><s xml:id="o.j6.a1688.m10p.s001"><lb n="1"/>Mes Soeurs</s></head>
+<p><s xml:id="o.j6.a1688.m10p.s002"><lb n="2"/>L'on fera la verification des Reliques aujourd'huy apres None.</s>
+<s xml:id="o.j6.a1688.m10p.s003">Il faudra se ranger promptement dans l'aile de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Vierge comme a la Procession du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement les plus anciennes les plus proches de la porte des Sacremens les <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> du premier Choeur du côté de <supplied reason="reliure">l'</supplied>ormoire et celles du second du côté <supplied reason="reliure">d</supplied>es fenestres.</s>
+<s xml:id="o.j6.a1688.m10p.s004">L'on ne portera point <supplied reason="reliure">l</supplied>a Croix.</s>
+<s xml:id="o.j6.a1688.m10p.s005">Aussitost que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la <supplied reason="reliure">G</supplied>range sera entré l'on commencera <supplied reason="reliure">l'</supplied>hymne des premieres Vespres de la <supplied reason="reliure">T</supplied>oussaints &amp; les deux plus jeunes <supplied reason="reliure">c</supplied>ommenceront a marcher jusqu'a la <supplied reason="reliure">C</supplied>happelle des Reliques ou l'on s'arrestera</s>
+<s xml:id="o.j6.a1688.m10p.s006"><supplied reason="reliure">l</supplied>ors que l'hymne sera acheuée l'on y <supplied reason="reliure">c</supplied>hantera l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> <foreign xml:lang="la" rend="underline">Gaudent in coelis</foreign>, le <choice><abbr>vers.</abbr><expan>verset</expan></choice> &amp; <supplied reason="reliure">l'</supplied>oraison que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange dira.</s>
+<pb n="277bisv" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f600.item"/></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1688.m10p">
+<pb n="277bisr"/>
+<head><s xml:id="m.j6.a1688.m10p.s001" corresp="#o.j6.a1688.m10p.s001">Mes sœurs,</s></head>
+<p><s xml:id="m.j6.a1688.m10p.s002" corresp="#o.j6.a1688.m10p.s002">On fera la vérification des reliques aujourd'hui après none.</s>
+<s xml:id="m.j6.a1688.m10p.s003" corresp="#o.j6.a1688.m10p.s003">Il faudra se ranger promptement dans l'aile de la Sainte Vierge, comme à la procession du Saint-Sacrement, les plus anciennes le plus près de la porte des sacrements, les sœurs du premier chœur du côté de l'armoire et celles du second du côté des fenêtres.</s>
+<s xml:id="m.j6.a1688.m10p.s004" corresp="#o.j6.a1688.m10p.s004">On ne portera point la croix.</s>
+<s xml:id="m.j6.a1688.m10p.s005" corresp="#o.j6.a1688.m10p.s005">Aussitôt que M. de La Grange sera entré, on commencera l'hymne des premières vêpres de la Toussaint, et les deux plus jeunes commenceront à marcher jusqu'à la chapelle des reliques, où l'on s'arrêtera.</s>
+<s xml:id="m.j6.a1688.m10p.s006" corresp="#o.j6.a1688.m10p.s006">Lorsque l'hymne sera achevée, on y chantera l'antienne Gaudent in caelis, le verset et l'oraison, que M. de La Grange dira.</s>
+<pb n="277bisv"/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

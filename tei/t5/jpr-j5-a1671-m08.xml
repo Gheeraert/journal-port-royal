@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1671.m08">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : août 1671 (fol. 121v–122v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1671.m08">
+<pb n="121v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f244.item"/>
+<head><s xml:id="o.j5.a1671.m08.s001"><lb n="1"/>Aoust</s></head>
+<p><s xml:id="o.j5.a1671.m08.s002"><lb n="2"/>Le Samedy 1.er Jour du Mois.</s>
+<s xml:id="o.j5.a1671.m08.s003">L'on fit le Convoy apres la
+<lb n="3"/>premiere Messe</s>
+<s xml:id="o.j5.a1671.m08.s004">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe qui officia,</s>
+<s xml:id="o.j5.a1671.m08.s005"><lb n="4"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hilaire &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Guays avec deux de nos domestiques
+<lb n="5"/>entrerent pour lever le corps que l'on mit <del rend="strikethrough">a</del> comme a l'ordi<lb n="6" break="no"/>naire dans la Galerie &amp; ils le porterent en suitte au Choeur
+<lb n="7"/>les filles ne le pouvant pas a cause du cercueil de plomb</s>
+<s xml:id="o.j5.a1671.m08.s006"><lb n="8"/>A Neuf heures <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> de Beauvais &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> &amp; <choice><abbr>Mad.</abbr><expan>Madame</expan></choice> de
+<lb n="9"/>Buzanval avec <del rend="strikethrough">le</del> <add place="above"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> leur</add> fils &amp; <del rend="strikethrough">la</del> <add place="above"><choice><abbr>M.e</abbr><expan>Madame</expan></choice> leur</add> belle fille arriverent icy pour <supplied reason="reliure">le</supplied>
+<lb n="10"/>service,</s>
+<s xml:id="o.j5.a1671.m08.s007"><choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> de Beauvais dit d'abord une Messe basse o<supplied reason="reliure">u</supplied>
+<lb n="11"/>toute la Communauté assista,</s>
+<s xml:id="o.j5.a1671.m08.s008">Et en suitte de laquelle on com<lb n="12" break="no"/><note place="margin">Service pour Madame de Buzanval.</note>mença Laudes des Morts &amp; puis la Messe qui fut chantée
+<lb n="13"/>par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe qui estoit <del rend="strikethrough">son</del> <add place="above">le</add> Confesseur <add place="above">de la defunte</add> &amp; qui l'av<supplied reason="reliure">oit</supplied>
+<lb n="14"/>assistée a la mort.</s></p>
+<p><s xml:id="o.j5.a1671.m08.s009"><lb n="15"/>A trois heures et demie qui estoit l'heure destinée pour
+<lb n="16"/>emmener le corps toutes les Soeurs s'assemblerent au Choeur
+<lb n="17"/>avec des Cierges allumez &amp; la Chantre ayant commencé le
+<pb n="122r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f245.item"/><fw type="head" place="top-right">1671 Aoust</fw><fw type="folio" place="top-right">122</fw><lb n="1"/>grand <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi> elles sortirent toutes en procession &amp; se furent
+<lb n="2"/>ranger dans les bas costez de la Vierge les plus anciennes les
+<lb n="3"/>plus proches de la porte des Sacremens <del rend="strikethrough"><gap reason="illisible"/></del></s>
+<s xml:id="o.j5.a1671.m08.s010">Le corps esta<supplied reason="reliure">nt</supplied>
+<lb n="4"/>sorti &amp; ceux qui le portoient l'ayant posé dans l'Eglise de
+<lb n="5"/>dehors nous rentrasmes cependant dans nostre Choeur ou on
+<lb n="6"/>poursuivit le grand <foreign xml:lang="la" rend="underline">Libera</foreign> tout du long</s>
+<s xml:id="o.j5.a1671.m08.s011">A la fin duquel
+<lb n="7"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe dit une Oraison, puis on leva le corps
+<lb n="8"/>pour l'emmener</s></p>
+<p><s xml:id="o.j5.a1671.m08.s012"><lb n="9"/>Et en mesme temps <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe rentra au dedans
+<lb n="10"/>avec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson qui l'accompagnoit pour faire l'enter<lb n="11" break="no"/>rement du coeur qui se commenca par le <choice><abbr>℟</abbr><expan>Repons</expan></choice> <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera me <choice><abbr>Dne</abbr><expan>Domine</expan></choice></foreign></hi>
+<lb n="12"/><hi rend="underline"><foreign xml:lang="la" rend="underline">de viis inferni</foreign></hi>, durant lequel les Soeurs se rangerent dans le
+<lb n="13"/>bas costé de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Laurens ou on l'enterra a l'endroit ou est sa
+<lb n="14"/>tombe,</s>
+<s xml:id="o.j5.a1671.m08.s013">En suitte du <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe dit quelqu<supplied reason="reliure">es</supplied>
+<lb n="15"/>oraisons &amp; puis on chanta <hi rend="underline"><foreign xml:lang="la" rend="underline">Clementissime</foreign></hi> sans repetter 3 fois
+<lb n="16"/><hi rend="underline"><foreign xml:lang="la" rend="underline">Domine miserere</foreign></hi></s></p>
+<p><s xml:id="o.j5.a1671.m08.s014"><lb n="17"/>Le Lundy 3.e Apres Vespres on chanta Vespres &amp; les trois Noct.
+<lb n="18"/>des Morts avec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour achever son service qui avoit esté
+<lb n="19"/>commencé le Samedy precedent comme nous venons de dire</s></p>
+<p><s xml:id="o.j5.a1671.m08.s015"><lb n="20"/><note place="margin"><supplied reason="reliure">Interrogatoire pou</supplied>r la 2.de fois</note>Le Mardy 4.e Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Anthoinette Couturier fut interrogée
+<lb n="21"/>au Chapitre selon la Coutume</s></p>
+<p><s xml:id="o.j5.a1671.m08.s016"><lb n="22"/>Le Jeudy 6. Jour de la Transfiguration &amp; de la mort de la Mere
+<lb n="23"/>Angelique l'on fit apres Vespres la Ceremonie <add place="above">de l'enterrement</add> de son coeur,</s>
+<s xml:id="o.j5.a1671.m08.s017">Il avoit esté
+<lb n="24"/>gardé jusques la dans un coeur de cuivre doré</s>
+<s xml:id="o.j5.a1671.m08.s018">Mais depuis la mort
+<lb n="25"/>de la Mere Agnes dont la sepulture est dans nostre Choeur au bas de la
+<lb n="26"/>chaise de la Prieure avec un Epitaffe <del rend="strikethrough">de pierre</del> gravé sur une pierre
+<lb n="27"/>carrée on avoit pensé que le coeur de la Mere Angelique nous tenan<supplied reason="reliure">t</supplied>
+<lb n="28"/>lieu de son corps qui est demeuré a Paris il seroit mieux de l'enterre<supplied reason="reliure">r</supplied>
+<lb n="29"/>avec un epitaffe semblable de l'autre costé vis a vis qui est celuy
+<pb n="122v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f246.item"/><lb n="1"/>de l'Abbesse afin que l'une &amp; l'autre de ces deux Meres tins<supplied reason="reliure">s</supplied>ent encore en quelque sorte dans nostre Eglise la place qu'elles ont cha<supplied reason="reliure">cune</supplied> si longtemps &amp; si saintement remplie en exerçant les charges d'Abbesse et de Prieure de cette Maison, Et afin de faire cett<supplied reason="reliure">e</supplied> ceremonie en un jour remarquable &amp; propre a cela on y avoit destiné celuy cy de sa mort.</s>
+<s xml:id="o.j5.a1671.m08.s019">Toutes les Soeurs se rangerent donc <unclear>ap<supplied reason="reliure">res</supplied></unclear> l'Adoration dans les chaises d'en haut ou elles demeurerent avec cierges allumez pendant l'enterrement ou on chanta le <choice><abbr>R.</abbr><expan>Repons</expan></choice> <foreign xml:lang="la" rend="underline">Credo quod redemptor meus &amp;c</foreign>.</s></p>
+<p><s xml:id="o.j5.a1671.m08.s020"><lb n="2"/><note place="margin">On a gardé une petite partie que nous conservons, et que l'on porte tous les ans en procession le jour de sa mort apres Complies comme l'on faisoit lors que l'on avoit le coeur entier</note> Le coeur estoit au milieu de l'Eglise devant la grille sur une petite credence,</s>
+<s xml:id="o.j5.a1671.m08.s021">Apres les encensemens &amp; aspersions les Ecclesiastiques qui estoient presens scavoir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <supplied reason="reliure">{S.te|Sainte}</supplied> Marthe, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Borel <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bureau &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Giroust furent a la <supplied reason="reliure">place</supplied> destinée a le mettre a laquelle on repetta encore les mesmes cere<supplied reason="reliure">monies</supplied>.</s></p>
+<p><s xml:id="o.j5.a1671.m08.s022"><lb n="3"/><note place="margin">2.de fois</note> Le Vendredy 7 <choice><abbr>N.re</abbr><expan>Nostre</expan></choice> Mere fit venir au chapitre <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Françoise Paule &amp; <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> du Tronchoy</s></p>
+<p><s xml:id="o.j5.a1671.m08.s023"><lb n="4"/>Le Lundy 17 La petite Retart qui estoit malade du jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lau<supplied reason="reliure">rent</supplied> receut le Viatique &amp; l'extreme onction par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe le Medecin la jugeant en grand peril &amp; l'enfant estant en age de cela</s></p>
+<p><s xml:id="o.j5.a1671.m08.s024"><lb n="5"/>Le Mercredy 19.e <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Marie Anne <add place="above">Couturier</add> les receut aussy par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1671.m08">
+<pb n="121v"/>
+<head><s xml:id="m.j5.a1671.m08.s001" corresp="#o.j5.a1671.m08.s001">Août.</s></head>
+<p><s xml:id="m.j5.a1671.m08.s002" corresp="#o.j5.a1671.m08.s002">Le samedi 1er du mois.</s>
+<s xml:id="m.j5.a1671.m08.s003" corresp="#o.j5.a1671.m08.s003">On fit le convoi après la première messe.</s>
+<s xml:id="m.j5.a1671.m08.s004" corresp="#o.j5.a1671.m08.s004">Ce fut M. de Sainte-Marthe qui officia.</s>
+<s xml:id="m.j5.a1671.m08.s005" corresp="#o.j5.a1671.m08.s005">M. Hilaire et M. Guays, avec deux de nos domestiques, entrèrent pour lever le corps, que l'on mit comme à l'ordinaire dans la galerie, et ils le portèrent ensuite au chœur, les filles ne le pouvant pas à cause du cercueil de plomb.</s>
+<s xml:id="m.j5.a1671.m08.s006" corresp="#o.j5.a1671.m08.s006">À neuf heures, Monseigneur de Beauvais, M. et Madame de Buzanval, avec M. leur fils et Madame leur belle-fille, arrivèrent ici pour le service.</s>
+<s xml:id="m.j5.a1671.m08.s007" corresp="#o.j5.a1671.m08.s007">Monseigneur de Beauvais dit d'abord une messe basse, à laquelle toute la communauté assista.</s>
+<s xml:id="m.j5.a1671.m08.s008" corresp="#o.j5.a1671.m08.s008">Et ensuite on commença Laudes des morts [note marginale : Service pour Madame de Buzanval], puis la messe, qui fut chantée par M. de Sainte-Marthe, qui était le confesseur de la défunte et qui l'avait assistée à la mort.</s></p>
+<p><pb n="122r"/><s xml:id="m.j5.a1671.m08.s009" corresp="#o.j5.a1671.m08.s009">Après que la chantre eut commencé le grand Libera, elles sortirent toutes en procession et allèrent se ranger dans les bas-côtés de la Vierge, les plus anciennes au plus près de la porte des sacrements.</s>
+<s xml:id="m.j5.a1671.m08.s010" corresp="#o.j5.a1671.m08.s010">Le corps étant sorti, et ceux qui le portaient l'ayant posé dans l'église du dehors, nous rentrâmes cependant dans notre chœur, où l'on poursuivit le grand Libera tout du long.</s>
+<s xml:id="m.j5.a1671.m08.s011" corresp="#o.j5.a1671.m08.s011">À la fin de celui-ci, M. de Sainte-Marthe dit une oraison, puis on leva le corps pour l'emmener.</s></p>
+<p><s xml:id="m.j5.a1671.m08.s012" corresp="#o.j5.a1671.m08.s012">Et en même temps M. de Sainte-Marthe rentra au-dedans avec M. de Boisbuisson, qui l'accompagnait, pour faire l'enterrement du cœur, qui commença par le répons Libera me Domine de viis inferni, pendant lequel les sœurs se rangèrent dans le bas-côté de Saint-Laurent, où on l'enterra, à l'endroit où se trouve sa tombe.</s>
+<s xml:id="m.j5.a1671.m08.s013" corresp="#o.j5.a1671.m08.s013">Après le Libera, M. de Sainte-Marthe dit quelques oraisons, puis on chanta le Clementissime sans répéter trois fois Domine miserere.</s></p>
+<p><s xml:id="m.j5.a1671.m08.s014" corresp="#o.j5.a1671.m08.s014">Le lundi 3, après Vêpres, on chanta Vêpres et les trois nocturnes des morts avec les répons pour achever son service, qui avait été commencé le samedi précédent, comme nous venons de le dire.</s></p>
+<p><s xml:id="m.j5.a1671.m08.s015" corresp="#o.j5.a1671.m08.s015">[Note marginale : Interrogatoire pour la seconde fois.] Le mardi 4, ma sœur Antoinette Couturier fut interrogée au chapitre selon la coutume.</s></p>
+<p><s xml:id="m.j5.a1671.m08.s016" corresp="#o.j5.a1671.m08.s016">Le jeudi 6, jour de la Transfiguration et de la mort de la Mère Angélique, on fit après Vêpres la cérémonie de l'enterrement de son cœur.</s>
+<s xml:id="m.j5.a1671.m08.s017" corresp="#o.j5.a1671.m08.s017">Il avait été gardé jusque-là dans un cœur de cuivre doré.</s>
+<pb n="122v"/><s xml:id="m.j5.a1671.m08.s018" corresp="#o.j5.a1671.m08.s018">Mais depuis la mort de la Mère Agnès, dont la sépulture est dans notre chœur, on jugea qu'il serait mieux de l'enterrer avec une épitaphe semblable, de l'autre côté, vis-à-vis de celle de l'abbesse, afin que l'une et l'autre de ces deux Mères tiennent encore en quelque sorte dans notre église la place qu'elles ont chacune si longtemps et si saintement remplie en exerçant les charges d'abbesse et de prieure de cette maison ; et afin de faire cette cérémonie en un jour remarquable et propre à cela, on y avait destiné celui de sa mort.</s>
+<s xml:id="m.j5.a1671.m08.s019" corresp="#o.j5.a1671.m08.s019">Toutes les sœurs se rangèrent donc après l'Adoration dans les stalles hautes, où elles demeurèrent avec des cierges allumés pendant l'enterrement, où l'on chanta le répons Credo quod redemptor meus, etc.</s></p>
+<p><s xml:id="m.j5.a1671.m08.s020" corresp="#o.j5.a1671.m08.s020">[Note marginale : On en a gardé une petite partie que nous conservons, et que l'on porte tous les ans en procession le jour de sa mort après Complies, comme on le faisait lorsqu'on avait le cœur entier.] Le cœur était au milieu de l'église, devant la grille, sur une petite crédence.</s>
+<s xml:id="m.j5.a1671.m08.s021" corresp="#o.j5.a1671.m08.s021">Après les encensements et les aspersions, les ecclésiastiques présents, à savoir M. de Sainte-Marthe, M. Borel, M. Bureau et M. Giroust, se rendirent à la place destinée à le recevoir, où l'on répéta encore les mêmes cérémonies.</s></p>
+<p><s xml:id="m.j5.a1671.m08.s022" corresp="#o.j5.a1671.m08.s022">[Note marginale : Pour la seconde fois.] Le vendredi 7, notre Mère fit venir au chapitre ma sœur Françoise-Paule et ma sœur du Tronchoy.</s></p>
+<p><s xml:id="m.j5.a1671.m08.s023" corresp="#o.j5.a1671.m08.s023">Le lundi 17, la petite Retart, malade depuis la Saint-Laurent, reçut le viatique et l'extrême-onction de M. de Sainte-Marthe, le médecin la jugeant en grand péril et l'enfant étant en âge de les recevoir.</s></p>
+<p><s xml:id="m.j5.a1671.m08.s024" corresp="#o.j5.a1671.m08.s024">Le mercredi 19, ma sœur Marie-Anne Couturier les reçut aussi de M. de Sainte-Marthe.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

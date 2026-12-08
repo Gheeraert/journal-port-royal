@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1672.m08">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : août 1672 (fol. 141r–142r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1672.m08">
+<pb n="141r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f283.item"/>
+<fw type="head" place="top-right">1672 Aoust</fw>
+<fw type="folio" place="top-right">141</fw>
+<head><s xml:id="o.j5.a1672.m08.s001"><lb n="1"/>Aoust.</s></head>
+<p><s xml:id="o.j5.a1672.m08.s002"><lb n="2"/>Le Jeudy 11.e A Neuf heures du matin on nous apporta le coeur de <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> le Duc de Longueville.</s>
+<s xml:id="o.j5.a1672.m08.s003">On <add place="above">en</add> avoit esté averti auparavant et pour cela on fit une espace apres avoir dit tierces, Mais on ne croyoit pas neantmoins qu'il arriveroit si tost, De sorte que <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> les Ecclesiastiques qui devoient aller au devant jusques au bas de la butte selon que les mesures avoient esté prises, ne furent le recevoir qu'a la porte de la Cour de l'Abbaye portant tous des torches allumées.</s>
+<s xml:id="o.j5.a1672.m08.s004">Et par mesprise ils le conduisirent a la grande porte de Closture au lieu de celle des Sacremens,</s>
+<s xml:id="o.j5.a1672.m08.s005">Toute la Communauté s'y rendit avec la Croix, <del rend="strikethrough">&amp;</del> les chandeliers &amp; l'Eau beniste et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois <del rend="strikethrough">et</del> qui officioit entra <add place="above">par la</add> avec tous les Ecclesiastiques qui accompagnoient le coeur chantant le <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi> que les Soeurs poursuivirent en montant au Chapitre pour de la decendre au Cloistre ou on avoit preparé dans le costé que l'on appelle l'allée des Morts une table sur laquelle estoit un grand tapis noir pour poser le coeur, et en bas il y en avoit un autre a terre en tapis de pied.</s>
+<s xml:id="o.j5.a1672.m08.s006">L'on avoit resolu que la procession iroit d'abord dans l'allée au dessous du Dortoir et tourneroit en suitte dans celle du petit Dortoir de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist,</s>
+<s xml:id="o.j5.a1672.m08.s007">Mais comme il entra avec les Ecclesiastiques et par mesprise beaucoup de seculiers a quoy on ne s'attendoit pas, afin qu'ils ne demeurassent pas derriere les Soeurs, on fit passer la Communauté par l'allée de l'ancien pommier, et les Ecclesiastiques &amp; seculiers allerent par celle du Dortoir, Ce qui faisoit comme deux processions qui se rencontrerent devant la table preparée pour poser le coeur les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> estant devant vers le Vestibule, &amp; les personnes de dehors derriere.</s>
+<s xml:id="o.j5.a1672.m08.s008">L'officiant ayant dit les oraisons marquées dans
+<pb n="141v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f284.item"/><fw type="head" place="top-right">1672. Aoust</fw><lb n="1"/>le Ceremonial pour le Convoy qui furent les mesmes qu<supplied reason="reliure">'on</supplied> dit a celuy des <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> les Chantres reprirent le verset du <foreign xml:lang="la" rend="underline">Libe<supplied reason="reliure">ra</supplied></foreign> <supplied reason="reliure">qui</supplied> avoit esté interrompu scavoir <hi rend="underline"><foreign xml:lang="la" rend="underline">Vix justus</foreign></hi>, et on poursuiv<supplied reason="reliure">it le</supplied> reste du <choice><abbr>R.</abbr><expan>Repons</expan></choice> en allant au Choeur,</s>
+<s xml:id="o.j5.a1672.m08.s009">on monta par le degr<supplied reason="reliure">é du</supplied> Vestibule, les 4 grandes pensionnaires &amp; les douze p<supplied reason="reliure">etites</supplied> qui portoient chacune un Cierge sur un Chandelier m<supplied reason="reliure">archoient</supplied> apres les Soeurs, et en suite les Ecclesiastiques &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'<supplied reason="reliure">Aumos</supplied>nier du deffunt qui portoit le coeur sur un petit co<supplied reason="reliure">ussin</supplied> de velours noir.</s></p>
+<p><s xml:id="o.j5.a1672.m08.s010"><lb n="2"/>Les seculiers n'allerent pas plus avant que le Cloistre,</s>
+<s xml:id="o.j5.a1672.m08.s011"><supplied reason="reliure">on</supplied> les conduisit a la porte pour sortir lors que l'on comm<supplied reason="reliure">ença a</supplied> marcher pour aller au Choeur.</s></p>
+<p><s xml:id="o.j5.a1672.m08.s012"><lb n="3"/>L'on avoit preparé dans le Choeur une table autour de la<supplied reason="reliure">quelle</supplied> on avoit mis quatre petits bancs qui faisoient comme une <del rend="strikethrough">dessus</del> d'estrade et par dessus tout il y avoit le grand p<supplied reason="reliure">oisle</supplied> de velours noir,</s>
+<s xml:id="o.j5.a1672.m08.s013">On posa le coeur sur cette table, et les petites pensionnaires mirent a l'entour chacune le chan<supplied reason="reliure">delier</supplied> qu'elles portoient, et les quatre grandes poserent les leur<supplied reason="reliure">s aux</supplied> quatre coins du poesle,</s>
+<s xml:id="o.j5.a1672.m08.s014">En suitte les Ecclesiastiques <supplied reason="reliure">sortirent</supplied> du Choeur, et l'on chanta Laudes des Morts &amp; la gr<supplied reason="reliure">ande</supplied> Messe, Apres laquelle on fit l'Enterrement avec tou<supplied reason="reliure">tes les</supplied> mesmes Ceremonies qui se font aux Enterremens d<supplied reason="reliure">es</supplied> Religieuses</s>
+<s xml:id="o.j5.a1672.m08.s015">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Aubert Aumosnier de Madame de Longueville qui officia, Celuy du def<supplied reason="reliure">funt</supplied> luy ayant cedé.</s>
+<s xml:id="o.j5.a1672.m08.s016">Il porta seulement le coeur au lo<gap reason="illisible"/> &amp; le mit dans la fosse.</s></p>
+<p><s xml:id="o.j5.a1672.m08.s017"><lb n="4"/>Le Lundy 29.e Apres Vespres on chanta Vespres <supplied reason="reliure">et</supplied> un Nocturne des Morts avec les Repons pour le b<supplied reason="reliure">out</supplied> de l'an de Madame de Buzanval decedée le 30.e d<supplied reason="reliure">e</supplied>
+<pb n="142r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f285.item"/><fw type="head" place="top-right">1672. Aoust</fw><fw type="folio" place="top-right">142</fw><lb n="1"/>Mois l'année precedente</s></p>
+<p><s xml:id="o.j5.a1672.m08.s018"><lb n="2"/><note place="margin"><supplied reason="reliure">Bo</supplied>ut de l'an de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> <supplied reason="reliure">de</supplied> Buzanval</note>Le Mardy 30.e Apres tierces Laudes &amp; la Messe, puis le <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi>.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1672.m08">
+<pb n="141r"/>
+<head><s xml:id="m.j5.a1672.m08.s001" corresp="#o.j5.a1672.m08.s001">Août</s></head>
+<p><s xml:id="m.j5.a1672.m08.s002" corresp="#o.j5.a1672.m08.s002">Le jeudi 11, à neuf heures du matin, on nous apporta le cœur de Monseigneur le duc de Longueville.</s>
+<s xml:id="m.j5.a1672.m08.s003" corresp="#o.j5.a1672.m08.s003">On en avait été averti auparavant, et pour cela on fit un intervalle après avoir dit Tierce ; mais on ne croyait pas néanmoins qu'il arriverait si tôt, de sorte que MM. les ecclésiastiques, qui devaient aller au-devant jusqu'au bas de la butte selon les mesures prises, n'allèrent le recevoir qu'à la porte de la cour de l'abbaye, portant tous des torches allumées.</s>
+<s xml:id="m.j5.a1672.m08.s004" corresp="#o.j5.a1672.m08.s004">Et par méprise ils le conduisirent à la grande porte de clôture au lieu de celle des sacrements.</s>
+<s xml:id="m.j5.a1672.m08.s005" corresp="#o.j5.a1672.m08.s005">Toute la communauté s'y rendit avec la croix, les chandeliers et l'eau bénite, et M. Bourgeois, qui officiait, entra par là avec tous les ecclésiastiques qui accompagnaient le cœur, en chantant le Libera, que les sœurs poursuivirent en montant au chapitre pour descendre de là au cloître, où l'on avait préparé, dans le côté que l'on appelle l'allée des morts, une table couverte d'un grand tapis noir pour poser le cœur, et en bas, à terre, un autre tapis servant de tapis de pied.</s>
+<s xml:id="m.j5.a1672.m08.s006" corresp="#o.j5.a1672.m08.s006">On avait résolu que la procession irait d'abord dans l'allée au-dessous du dortoir et tournerait ensuite dans celle du petit dortoir de Saint-Benoît.</s>
+<s xml:id="m.j5.a1672.m08.s007" corresp="#o.j5.a1672.m08.s007">Mais comme il entra avec les ecclésiastiques, par méprise, beaucoup de séculiers, à quoi l'on ne s'attendait pas, on fit passer la communauté par l'allée de l'ancien pommier, afin qu'ils ne demeurassent pas derrière les sœurs, et les ecclésiastiques et séculiers allèrent par celle du dortoir : cela faisait comme deux processions, qui se rencontrèrent devant la table préparée pour poser le cœur, les religieuses étant devant, vers le vestibule, et les personnes du dehors derrière.</s>
+<pb n="141v"/><s xml:id="m.j5.a1672.m08.s008" corresp="#o.j5.a1672.m08.s008">L'officiant ayant dit les oraisons marquées dans le cérémonial pour le convoi, qui furent les mêmes que celles que l'on dit à celui des religieuses, les chantres reprirent le verset du Libera qui avait été interrompu, à savoir « Vix justus », et l'on poursuivit le reste du répons en allant au chœur.</s>
+<s xml:id="m.j5.a1672.m08.s009" corresp="#o.j5.a1672.m08.s009">On monta par le degré du vestibule ; les quatre grandes pensionnaires et les douze petites, qui portaient chacune un cierge sur un chandelier, marchaient après les sœurs, puis venaient les ecclésiastiques et M. l'aumônier du défunt, qui portait le cœur sur un petit coussin de velours noir.</s></p>
+<p><s xml:id="m.j5.a1672.m08.s010" corresp="#o.j5.a1672.m08.s010">Les séculiers n'allèrent pas plus avant que le cloître.</s>
+<s xml:id="m.j5.a1672.m08.s011" corresp="#o.j5.a1672.m08.s011">On les conduisit à la porte pour sortir lorsqu'on commença à marcher pour aller au chœur.</s></p>
+<p><s xml:id="m.j5.a1672.m08.s012" corresp="#o.j5.a1672.m08.s012">On avait préparé dans le chœur une table autour de laquelle on avait mis quatre petits bancs qui formaient comme une estrade, et par-dessus le tout il y avait le grand poêle de velours noir.</s>
+<s xml:id="m.j5.a1672.m08.s013" corresp="#o.j5.a1672.m08.s013">On posa le cœur sur cette table ; les petites pensionnaires mirent alentour chacune le chandelier qu'elles portaient, et les quatre grandes posèrent les leurs aux quatre coins du poêle.</s>
+<s xml:id="m.j5.a1672.m08.s014" corresp="#o.j5.a1672.m08.s014">Ensuite les ecclésiastiques sortirent du chœur, et l'on chanta les Laudes des morts et la grand-messe, après laquelle on fit l'enterrement avec toutes les mêmes cérémonies qui se font aux enterrements des religieuses.</s>
+<s xml:id="m.j5.a1672.m08.s015" corresp="#o.j5.a1672.m08.s015">Ce fut M. Aubert, aumônier de Mme de Longueville, qui officia, celui du défunt lui ayant cédé la place.</s>
+<s xml:id="m.j5.a1672.m08.s016" corresp="#o.j5.a1672.m08.s016">Il porta seulement le cœur au […] et le mit dans la fosse.</s></p>
+<p><pb n="142r"/><s xml:id="m.j5.a1672.m08.s017" corresp="#o.j5.a1672.m08.s017">Le lundi 29, après Vêpres, on chanta les Vêpres et un nocturne des morts avec les répons pour le bout de l'an de Mme de Buzanval, décédée le 30 de ce mois l'année précédente.</s></p>
+<p><s xml:id="m.j5.a1672.m08.s018" corresp="#o.j5.a1672.m08.s018">[Note marginale : Bout de l'an de Mme de Buzanval.] Le mardi 30, après Tierce, Laudes et la messe, puis le Libera.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

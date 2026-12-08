@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1671.m03">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : mars 1671 (fol. 113v–114v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1671.m03">
+<pb n="113v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f228.item"/>
+<fw type="head" place="top-right">1671. Mars</fw>
+<head><s xml:id="o.j5.a1671.m03.s001"><lb n="1"/>Mars.</s></head>
+<p><s xml:id="o.j5.a1671.m03.s002"><lb n="2"/>Le Samedy 7.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe donna les Sacre<supplied reason="reliure">mens</supplied>
+<lb n="3"/>a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Madeleine des Anges qui estoit malade dep<supplied reason="reliure">uis</supplied>
+<lb n="4"/>le Mois de Septembre d'une langueur accompagnée souve<supplied reason="reliure">nt</supplied>
+<lb n="5"/><note place="margin">de fievre de grand degoust et d'estouffement.</note></s></p>
+<p><s xml:id="o.j5.a1671.m03.s003"><lb n="6"/>Le Lundy 9.e On chanta Vespres et un Nocturne avec
+<lb n="7"/>les Repons pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Macquet.</s>
+<s xml:id="o.j5.a1671.m03.s004">C'est un bon Ecclesiastiq<supplied reason="reliure">ue</supplied>
+<lb n="8"/><del rend="strikethrough">qui estoit</del> Confesseur des Annonciades de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Jeanne a
+<lb n="9"/>Boulogne <del rend="strikethrough">et</del> a qui la Mere Angelique <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> affectionnoit
+<lb n="10"/>beaucoup et a qui il avoit grande confiance prenant me<supplied reason="reliure">sme</supplied>
+<lb n="11"/>quelque conduite d'elle <add place="above">par ses lettres</add> avoit promis de luy faire fai<supplied reason="reliure">re</supplied>
+<lb n="12"/>un service ceans apres sa mort.</s></p>
+<p><s xml:id="o.j5.a1671.m03.s005"><lb n="13"/><note place="margin">Service pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Macquet</note>Le Mardy 10.e Apres Tierces on chanta Laudes &amp; la M<supplied reason="reliure">esse</supplied>
+<lb n="14"/>et puis le <foreign xml:lang="la" rend="underline">Libera</foreign>.</s></p>
+<p><s xml:id="o.j5.a1671.m03.s006"><lb n="15"/>Le Lundy 16.e Apres Vespres Vespres et un Nocturne d<supplied reason="reliure">es</supplied>
+<lb n="16"/>Morts avec les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Imbert Apoticaire gra<supplied reason="reliure">nd</supplied>
+<lb n="17"/>amy de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon qui avoit demandé qu'on luy fit un servi<supplied reason="reliure">ce</supplied></s></p>
+<p><s xml:id="o.j5.a1671.m03.s007"><lb n="18"/><note place="margin">Service pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Imbert</note>Le Mardy 17.e Apres Tierces on chanta Laudes &amp; la Me<supplied reason="reliure">sse</supplied></s></p>
+<p><s xml:id="o.j5.a1671.m03.s008"><lb n="19"/>Le mesme jour apres Vespres, Vespres et un Nocturne des
+<lb n="20"/>Morts avec les Reponds pour le trentin de la Mere A<supplied reason="reliure">gnes</supplied></s></p>
+<p><s xml:id="o.j5.a1671.m03.s009"><lb n="21"/><note place="margin">Service pour le trentin de la Mere</note>Le Mecredy 18.e Apres Tierces Laudes &amp; la Messe &amp;
+<lb n="22"/>puis le <foreign xml:lang="la" rend="underline">Libera</foreign> pendant lequel toutes les Soeurs estant ran<lb n="23" break="no"/>gées dans leurs chaises avec des Cierges allumez tous
+<lb n="24"/>les Ecclesiastiques de ceans entrerent dans nostre Choeur
+<lb n="25"/>et furent au lieu de la Sepulture pour faire les
+<lb n="26"/>encensemens &amp; les aspersions ordinaires.</s></p>
+<p><s xml:id="o.j5.a1671.m03.s010"><lb n="27"/>Le Dimanche des Rameaux 22.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe f<supplied reason="reliure">it</supplied>
+<lb n="28"/>la Ceremonie &amp; chanta la Messe, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Borel la Passion &amp;
+<lb n="29"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Banlup l'Epistre</s>
+<pb n="114r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f229.item"/><fw type="head" place="top-right">1671 Mars</fw><fw type="folio" place="top-right">114</fw></p>
+<p><s xml:id="o.j5.a1671.m03.s011"><lb n="1"/>Le mesme Jour apres Vespres Nostre Mere fit assembler tout
+<lb n="2"/>le monde au Chapitre pour faire lecture de la Bulle du
+<lb n="3"/>Jubilé que le Pape Clement accordoit pour <gap reason="illisible"/></s></p>
+<p><s xml:id="o.j5.a1671.m03.s012"><lb n="4"/>Le Mecredy 25.e on commenca a faire les stations du Jubilé</s>
+<s xml:id="o.j5.a1671.m03.s013"><lb n="5"/>La premiere se fit dans le Choeur au <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement.</s>
+<s xml:id="o.j5.a1671.m03.s014">La seconde a
+<lb n="6"/>la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Espine dans la Chapelle des Reliques qui venoit d'estre
+<lb n="7"/>achevée et desquelles on avoit fait la translation ce jour la
+<lb n="8"/>a ce dessein.</s>
+<s xml:id="o.j5.a1671.m03.s015">La troisieme dans le Chapitre a Nostre Dam<supplied reason="reliure">e</supplied>
+<lb n="9"/>de Pitié.</s></p>
+<p><s xml:id="o.j5.a1671.m03.s016"><lb n="10"/>Le Jeudy Saint 26.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld officia au service, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<lb n="11"/>de Sacy servit de Diacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Banlup de Sousdiacre</s>
+<s xml:id="o.j5.a1671.m03.s017"><lb n="12"/>Ils demeurerent a la procession du reposoir aux deux costez
+<lb n="13"/>du Celebrant,</s>
+<s xml:id="o.j5.a1671.m03.s018"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Giroust encensa &amp; ce fut <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> de Bourg<supplied reason="reliure">is</supplied>
+<lb n="14"/>Borel Bureau, &amp; de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe qui porterent le daix.</s></p>
+<p><s xml:id="o.j5.a1671.m03.s019"><lb n="15"/>Le Vendredy Saint 27.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld officia</s>
+<s xml:id="o.j5.a1671.m03.s020"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de
+<lb n="16"/>Boisbuisson chanta la Passion, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Banlup <del rend="strikethrough">l'Epistre</del> fut
+<lb n="17"/>Sousdiacre.</s>
+<s xml:id="o.j5.a1671.m03.s021">Et pour la Procession du reposoir ce fut les mesmes
+<lb n="18"/>personnes que le jour precedent qui y servirent.</s></p>
+<p><s xml:id="o.j5.a1671.m03.s022"><lb n="19"/>L'on fit ce jour cy les Stations du Jubilé aux mesmes lieux que
+<lb n="20"/>le Mecredy, excepté que la premiere se fit au reposoir devant
+<lb n="21"/>le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement, Celle de l'Autel des Reliques fut a la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Croix
+<lb n="22"/>et celle du Chapitre a Jesus Christ.</s></p>
+<p><s xml:id="o.j5.a1671.m03.s023"><lb n="23"/>Le Samedy Saint 28.e Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy qui officia</s>
+<s xml:id="o.j5.a1671.m03.s024"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de
+<lb n="24"/>Bourgis servit de Diacre et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Banlup de Sousdiacre.</s>
+<s xml:id="o.j5.a1671.m03.s025"><lb n="25"/>Les Stations se firent encore aux mesmes lieux, la premiere au
+<lb n="26"/>Reposoir, Celle de l'Autel des Reliques devant le tableau de la
+<lb n="27"/>Sepulture et celle du Chapitre</s></p>
+<p><s xml:id="o.j5.a1671.m03.s026"><lb n="28"/>Le Jour de Pasques 29.e On gaigna le Jubilé</s>
+<s xml:id="o.j5.a1671.m03.s027">Les Jeusnes &amp; les
+<lb n="29"/>Stations ayant esté faits le Mecredy Vendredy &amp; Samedy saint.</s>
+<s xml:id="o.j5.a1671.m03.s028"><pb n="114v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f230.item"/><fw type="head" place="top-right">1671. Mars</fw><lb n="1"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld chanta la grande Messe <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy
+<lb n="2"/>fut Diacre et <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe Sousdiacre.</s>
+<s xml:id="o.j5.a1671.m03.s029"><lb n="3"/>Nous n'eusmes point de Procession les festes de Pasque</s>
+<s xml:id="o.j5.a1671.m03.s030"><lb n="4"/>Je pense que c'est le mauvais temps qui les empescha
+<lb n="5"/>de venir.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1671.m03">
+<pb n="113v"/>
+<head><s xml:id="m.j5.a1671.m03.s001" corresp="#o.j5.a1671.m03.s001">Mars.</s></head>
+<p><s xml:id="m.j5.a1671.m03.s002" corresp="#o.j5.a1671.m03.s002">Le samedi 7, M. de Sainte-Marthe donna les sacrements à ma sœur Madeleine des Anges, qui était malade depuis le mois de septembre d'une langueur souvent accompagnée [note marginale : de fièvre, d'un grand dégoût et d'étouffements].</s></p>
+<p><s xml:id="m.j5.a1671.m03.s003" corresp="#o.j5.a1671.m03.s003">Le lundi 9, on chanta Vêpres et un nocturne avec les répons pour M. Macquet.</s>
+<s xml:id="m.j5.a1671.m03.s004" corresp="#o.j5.a1671.m03.s004">C'est un bon ecclésiastique, confesseur des Annonciades de Sainte-Jeanne à Boulogne, à qui la Mère Angélique, qu'il affectionnait beaucoup et en qui il avait grande confiance, recevant même d'elle quelque direction par ses lettres, avait promis de lui faire faire un service céans après sa mort.</s></p>
+<p><s xml:id="m.j5.a1671.m03.s005" corresp="#o.j5.a1671.m03.s005">[Note marginale : Service pour M. Macquet.] Le mardi 10, après Tierce, on chanta Laudes et la messe, puis le Libera.</s></p>
+<p><s xml:id="m.j5.a1671.m03.s006" corresp="#o.j5.a1671.m03.s006">Le lundi 16, après Vêpres, Vêpres et un nocturne des morts avec les répons pour M. Imbert, apothicaire, grand ami de M. Hamon, qui avait demandé qu'on lui fît un service.</s></p>
+<p><s xml:id="m.j5.a1671.m03.s007" corresp="#o.j5.a1671.m03.s007">[Note marginale : Service pour M. Imbert.] Le mardi 17, après Tierce, on chanta Laudes et la messe.</s></p>
+<p><s xml:id="m.j5.a1671.m03.s008" corresp="#o.j5.a1671.m03.s008">Le même jour, après Vêpres, Vêpres et un nocturne des morts avec les répons pour le trentain de la Mère Agnès.</s></p>
+<p><s xml:id="m.j5.a1671.m03.s009" corresp="#o.j5.a1671.m03.s009">[Note marginale : Service pour le trentain de la Mère.] Le mercredi 18, après Tierce, Laudes et la messe, puis le Libera, pendant lequel, toutes les sœurs étant rangées dans leurs stalles avec des cierges allumés, tous les ecclésiastiques de céans entrèrent dans notre chœur et se rendirent au lieu de la sépulture pour faire les encensements et les aspersions ordinaires.</s></p>
+<p><s xml:id="m.j5.a1671.m03.s010" corresp="#o.j5.a1671.m03.s010">Le dimanche des Rameaux, 22, M. de Sainte-Marthe fit la cérémonie et chanta la messe, M. Borel la Passion et M. Banlup l'Épître.</s>
+<pb n="114r"/></p>
+<p><s xml:id="m.j5.a1671.m03.s011" corresp="#o.j5.a1671.m03.s011">Le même jour, après Vêpres, notre Mère fit assembler tout le monde au chapitre pour faire la lecture de la bulle du jubilé que le pape Clément accordait pour […].</s></p>
+<p><s xml:id="m.j5.a1671.m03.s012" corresp="#o.j5.a1671.m03.s012">Le mercredi 25, on commença à faire les stations du jubilé.</s>
+<s xml:id="m.j5.a1671.m03.s013" corresp="#o.j5.a1671.m03.s013">La première se fit dans le chœur, devant le saint sacrement.</s>
+<s xml:id="m.j5.a1671.m03.s014" corresp="#o.j5.a1671.m03.s014">La seconde devant la sainte Épine, dans la chapelle des reliques, qui venait d'être achevée et où l'on avait fait ce jour-là la translation des reliques à cette intention.</s>
+<s xml:id="m.j5.a1671.m03.s015" corresp="#o.j5.a1671.m03.s015">La troisième dans le chapitre, devant Notre-Dame de Pitié.</s></p>
+<p><s xml:id="m.j5.a1671.m03.s016" corresp="#o.j5.a1671.m03.s016">Le Jeudi saint, 26, M. Arnauld officia au service ; M. de Sacy servit de diacre et M. Banlup de sous-diacre.</s>
+<s xml:id="m.j5.a1671.m03.s017" corresp="#o.j5.a1671.m03.s017">Ils demeurèrent, à la procession du reposoir, aux deux côtés du célébrant.</s>
+<s xml:id="m.j5.a1671.m03.s018" corresp="#o.j5.a1671.m03.s018">M. Giroust encensa, et ce furent MM. de Bourgis, Borel, Bureau et de Sainte-Marthe qui portèrent le dais.</s></p>
+<p><s xml:id="m.j5.a1671.m03.s019" corresp="#o.j5.a1671.m03.s019">Le Vendredi saint, 27, M. Arnauld officia.</s>
+<s xml:id="m.j5.a1671.m03.s020" corresp="#o.j5.a1671.m03.s020">M. de Boisbuisson chanta la Passion, M. Banlup fut sous-diacre.</s>
+<s xml:id="m.j5.a1671.m03.s021" corresp="#o.j5.a1671.m03.s021">Et pour la procession du reposoir, ce furent les mêmes personnes que la veille qui y servirent.</s></p>
+<p><s xml:id="m.j5.a1671.m03.s022" corresp="#o.j5.a1671.m03.s022">On fit ce jour-là les stations du jubilé aux mêmes lieux que le mercredi, excepté que la première se fit au reposoir, devant le saint sacrement ; celle de l'autel des reliques se fit devant la sainte Croix, et celle du chapitre devant Jésus-Christ.</s></p>
+<p><s xml:id="m.j5.a1671.m03.s023" corresp="#o.j5.a1671.m03.s023">Le Samedi saint, 28, ce fut M. de Sacy qui officia.</s>
+<s xml:id="m.j5.a1671.m03.s024" corresp="#o.j5.a1671.m03.s024">M. de Bourgis servit de diacre et M. Banlup de sous-diacre.</s>
+<s xml:id="m.j5.a1671.m03.s025" corresp="#o.j5.a1671.m03.s025">Les stations se firent encore aux mêmes lieux : la première au reposoir, celle de l'autel des reliques devant le tableau de la Sépulture, et celle du chapitre.</s></p>
+<p><s xml:id="m.j5.a1671.m03.s026" corresp="#o.j5.a1671.m03.s026">Le jour de Pâques, 29, on gagna le jubilé.</s>
+<s xml:id="m.j5.a1671.m03.s027" corresp="#o.j5.a1671.m03.s027">Les jeûnes et les stations avaient été faits le mercredi, le vendredi et le samedi saints.</s>
+<pb n="114v"/><s xml:id="m.j5.a1671.m03.s028" corresp="#o.j5.a1671.m03.s028">M. Arnauld chanta la grand-messe ; M. de Sacy fut diacre et M. de Sainte-Marthe sous-diacre.</s>
+<s xml:id="m.j5.a1671.m03.s029" corresp="#o.j5.a1671.m03.s029">Nous n'eûmes point de processions aux fêtes de Pâques.</s>
+<s xml:id="m.j5.a1671.m03.s030" corresp="#o.j5.a1671.m03.s030">Je pense que c'est le mauvais temps qui les empêcha de venir.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

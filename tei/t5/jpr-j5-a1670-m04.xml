@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1670.m04">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : avril 1670 (fol. 92v–94r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1670.m04">
+<pb n="92v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f186.item"/>
+<fw type="head" place="top-right">1670. Avril</fw>
+<head><s xml:id="o.j5.a1670.m04.s001"><lb n="1"/>Avril</s></head>
+<p><s xml:id="o.j5.a1670.m04.s002"><lb n="2"/>Le Jeudy <choice><abbr>S.t</abbr><expan>Saint</expan></choice> 3.e du Mois <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld officia a tout le serv<supplied reason="reliure">ice</supplied></s>
+<s xml:id="o.j5.a1670.m04.s003"><lb n="3"/>Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe qui fut Diacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuiss<supplied reason="reliure">on</supplied>
+<lb n="4"/>Sousdiacre.</s>
+<s xml:id="o.j5.a1670.m04.s004"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy encensa a la Procession du Rep<supplied reason="reliure">osoir</supplied></s>
+<s xml:id="o.j5.a1670.m04.s005"><lb n="5"/>Et le daix fut porté par le Diacre &amp; le Sousdiacre avec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice>
+<lb n="6"/>Borel et un autre en surplis.</s></p>
+<p><s xml:id="o.j5.a1670.m04.s006"><lb n="7"/>Le Vendredy <choice><abbr>S.t</abbr><expan>Saint</expan></choice> 4.e Ce fut encore <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld qui officia<supplied reason="reliure">.</supplied></s>
+<s xml:id="o.j5.a1670.m04.s007"><lb n="8"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Borel chanta la Passion &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Burlugay servit de So<supplied reason="reliure">usdia</supplied><lb n="9" break="no"/>cre.</s>
+<s xml:id="o.j5.a1670.m04.s008">Ils porterent le daix l'un et l'autre avec deux seculiers<supplied reason="reliure">.</supplied></s>
+<s xml:id="o.j5.a1670.m04.s009"><lb n="10"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy encensa.</s></p>
+<p><s xml:id="o.j5.a1670.m04.s010"><lb n="11"/>Le Samedy <choice><abbr>S.t</abbr><expan>Saint</expan></choice> 5.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld fit encore le service &amp;
+<lb n="12"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson fut Diacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Burlugay Sousdiacr<supplied reason="reliure">e</supplied></s></p>
+<p><s xml:id="o.j5.a1670.m04.s011"><lb n="13"/>Le Dimanche de Pasques 6.e du Mois <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld
+<lb n="14"/>chanta l'Eaubeniste &amp; la grande Messe, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Ma<supplied reason="reliure">rthe</supplied>
+<lb n="15"/>l'Evangile &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson l'Epistre</s></p>
+<p><s xml:id="o.j5.a1670.m04.s012"><lb n="16"/>Le Mardy de Pasques 8.e du Mois <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de Magny <supplied reason="reliure">vint</supplied>
+<lb n="17"/>en Procession ceans avec sa Paroisse et y chanta la <choice><abbr>g.de</abbr><expan>grande</expan></choice> Messe selon
+<lb n="18"/>coutume,</s>
+<s xml:id="o.j5.a1670.m04.s013">Mais il ne prescha point parce qu'il se trouvoit mal.</s>
+<s xml:id="o.j5.a1670.m04.s014"><lb n="19"/>La Procession s'en retourna en chantant les Litanies de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Vierg<supplied reason="reliure">e</supplied></s></p>
+<p><s xml:id="o.j5.a1670.m04.s015"><lb n="20"/>Le Dimanche de Quasimodo 13.e la Procession de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert ar<supplied reason="reliure">riva</supplied>
+<lb n="21"/>a deux heures et un quart en chantant le <choice><abbr>℟</abbr><expan>Repons</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Laurens</s>
+<s xml:id="o.j5.a1670.m04.s016"><lb n="22"/>Ils chanterent en suitte celuy du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement <hi rend="underline"><foreign xml:lang="la" rend="underline">Immolabit hoedum</foreign></hi>
+<lb n="23"/>&amp; puis Complies apres lesquelles ils s'en retournerent <del rend="strikethrough">aussy</del>
+<lb n="24"/>chantant <add place="above">aussy</add> les Litanies de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Vierge</s></p>
+<p><s xml:id="o.j5.a1670.m04.s017"><lb n="25"/>Le Mardy 22.e Apres Vespres du jour qui avoient esté chanté<supplied reason="reliure">es</supplied>
+<lb n="26"/>de l'Invention de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Denis l'on chanta celles des Morts avec l<supplied reason="reliure">es</supplied>
+<lb n="27"/>trois Nocturnes excepté les <choice><abbr>R.ons</abbr><expan>Repons</expan></choice> pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <unclear>la Pardin</unclear>.</s></p>
+<p><s xml:id="o.j5.a1670.m04.s018"><lb n="28"/><note place="margin">Service pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <unclear>la Pardin</unclear></note>Le Mecredy 23.e Apres Tierces Laudes &amp; la Messe puis <foreign xml:lang="la" rend="underline">Libera</foreign>
+<pb n="93r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f187.item"/><fw type="head" place="top-right">1670. Avril</fw><fw type="folio" place="top-right">93</fw><lb n="1"/></s>
+<s xml:id="o.j5.a1670.m04.s019">¶Ce fut dans ce temps qu'ayant appris que Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Flavie estoit malade
+<lb n="2"/>a l'extremité, cette nouvelle fit souhaitter beaucoup d'en sçavoir de sa
+<lb n="3"/>disposition, &amp; pour cela de tenter s'il n'y avoit point lieu de luy donner
+<lb n="4"/>occasion de temoigner ses sentimens au cas qu'il eut plû a Dieu de
+<lb n="5"/>changer ceux qu'elle avoit eus jusques la a nostre sujet.</s>
+<s xml:id="o.j5.a1670.m04.s020">On crût le
+<lb n="6"/>pouvoir peut estre par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Dessaux son Neveu et dans ce dessein
+<lb n="7"/>il fit un voyage a Port Royal de Paris ou il parla a la Soeur le
+<lb n="8"/>Prevost sa Cousine &amp; Religieuse de Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Dorothée laquelle il pria
+<lb n="9"/>d'aller trouver Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Flavie de sa part &amp; de luy dire qu'il venoit
+<lb n="10"/>d'arriver expres pour sçavoir de ses nouvelles &amp; si elle n'avoit rien
+<lb n="11"/>a luy dire dans l'estat ou elle estoit.</s>
+<s xml:id="o.j5.a1670.m04.s021">Cette fille l'ayant quitté <del rend="strikethrough">la laissa</del>
+<lb n="12"/>en luy promettant de satisfaire a sa commission elle revint peu de
+<lb n="13"/>temps apres avec Ma soeur Nicole qui servoit a l'Infirmerie &amp; qui
+<lb n="14"/>apres avoir fait les complimens de Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Flavie ajouta que la malade
+<lb n="15"/>le suplioit de dire a la Mere Agnes qu'elle se jettoit a ses pieds et luy
+<lb n="16"/>demandoit <choice><abbr>tr.h.</abbr><expan>tres humblement</expan></choice> pardon de tout ce qui s'estoit passé et <choice><abbr>q.le</abbr><expan>qu'elle</expan></choice> estoit sa <choice><abbr>tr.h.</abbr><expan>tres humble</expan></choice>
+<lb n="17"/>servante.</s>
+<s xml:id="o.j5.a1670.m04.s022">Cette reponce qui apparemment estoit plustost de celle qui
+<lb n="18"/>la faisoit que de la malade ne laissa pas de donner de grandes espe<lb n="19" break="no"/>rances a celles qui aimoient mieux se tromper <del rend="strikethrough">m</del> croyant du bien ou
+<lb n="20"/>il n'y en avoit point, que d'estre trop soupconneuses et trop deffiantes en
+<lb n="21"/>une chose qu'elles n'avoient ny certitude ny assurance d'estre fausse</s>
+<s xml:id="o.j5.a1670.m04.s023"><lb n="22"/>Ainsy elles crurent <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> en pouvoit estre quelque chose et que s'il estoit vray
+<lb n="23"/><choice><abbr>q.le</abbr><expan>qu'elle</expan></choice> eut <choice><abbr>qq.</abbr><expan>quelque</expan></choice> petit mouvement de regret et de repentir une lettre de la
+<lb n="24"/>Mere Agnes pour qui elle avoit eu autre fois tant de confiance pour<lb n="25" break="no"/>roit servir a l'augmenter s'il plaisoit a Dieu de donner benediction
+<lb n="26"/>a ses paroles.</s>
+<s xml:id="o.j5.a1670.m04.s024">Ou que si elle n'en estoit pas la ce seroit au moins
+<lb n="27"/>satisfaire a sa conscience en allant au devant d'elle &amp; luy temoi<lb n="28" break="no"/>gnant estre preste d'oublier tout le passé pourveu <choice><abbr>q.le</abbr><expan>qu'elle</expan></choice> l'avoua &amp;
+<lb n="29"/>se reconnut devant Dieu.</s>
+<s xml:id="o.j5.a1670.m04.s025">La Mere ecrivit donc &amp; voicy la copie
+<pb n="93v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f188.item"/><fw type="head" place="top-right">1670 avril</fw><lb n="1"/>de sa lettre.</s></p>
+<head><s xml:id="o.j5.a1670.m04.s026"><lb n="2"/><hi rend="underline">Ce 25. Avril 1670.</hi></s></head>
+<p><s xml:id="o.j5.a1670.m04.s027"><lb n="3"/><hi rend="underline">Je n'ay pû apprendre, Ma tres chere Soeur, l'extremité ou vou<supplied reason="reliure">s estes</supplied></hi>
+<lb n="4"/><hi rend="underline">sans estre penetrée d'une douleur tres sensible.</hi></s>
+<s xml:id="o.j5.a1670.m04.s028"><hi rend="underline">Je me souvien<supplied reason="reliure">s de</supplied></hi>
+<lb n="5"/><hi rend="underline">vous avoir veue autrefois quasy dans ce mesme estat, neantmo<supplied reason="reliure">ins le</supplied></hi>
+<lb n="6"/><hi rend="underline">regret que j'avois alors de vous perdre estoit adoucy par la con<supplied reason="reliure">solation</supplied></hi>
+<lb n="7"/><hi rend="underline">que donne la foy dans ces rencontres en ce qu'elle nous persua<supplied reason="reliure">de que</supplied></hi>
+<lb n="8"/><hi rend="underline">la mort mesme ne rompt point l'union que la charité a faite <supplied reason="reliure">entre</supplied></hi>
+<lb n="9"/><hi rend="underline">les personnes qui s'aiment pour Dieu.</hi></s>
+<s xml:id="o.j5.a1670.m04.s029"><hi rend="underline">Mais ce que la m<supplied reason="reliure">ort</supplied></hi>
+<lb n="10"/><hi rend="underline">n'eust <add place="above">pas</add> pû faire en ce temps la de malheureuses rencontres de<supplied reason="reliure">puis</supplied></hi>
+<lb n="11"/><hi rend="underline">l'ont fait a present.</hi></s>
+<s xml:id="o.j5.a1670.m04.s030"><hi rend="underline">Et je vous avoue, Ma tres chere soeur, qu<supplied reason="reliure">e la</supplied></hi>
+<lb n="12"/><hi rend="underline">desunion qui vous separe <add place="above">d'avec nous</add> depuis tant d'années me perce le c<supplied reason="reliure">oeur</supplied></hi>
+<lb n="13"/><hi rend="underline">sensiblement sur tout en vous sçachant dans l'estat ou vous es<supplied reason="reliure">tes</supplied></hi>
+<lb n="14"/><hi rend="underline">que me persuadant bien que quand mesme vous voudriez a ce<supplied reason="reliure">tte</supplied></hi>
+<lb n="15"/><hi rend="underline">heure nous temoigner d'autres sentimens vous n'en rencontrer<supplied reason="reliure">iez</supplied></hi>
+<lb n="16"/><hi rend="underline">peut estre pas l'occasion, J'ay crû devoir tenter celle cy pour a<supplied reason="reliure">ller</supplied></hi>
+<lb n="17"/><hi rend="underline">autant que je puis au devant de vous Ma tres chere Soeur, e<supplied reason="reliure">t vous</supplied></hi>
+<lb n="18"/><hi rend="underline">temoigner en vous embrassant de tout mon coeur et en mes<supplied reason="reliure">lant</supplied></hi>
+<lb n="19"/><hi rend="underline">mes larmes avec celles qu'une sincere penitence vous doit faire re<supplied reason="reliure">pan=</supplied></hi>
+<lb n="20"/><hi rend="underline">dre devant Dieu, que c'est avec une plenitude toute entiere d<supplied reason="reliure">e coeur</supplied></hi>
+<lb n="21"/><hi rend="underline">que je vous remets de ma part tout ce que vous me pouvez d<supplied reason="reliure">evoir</supplied></hi>
+<lb n="22"/><hi rend="underline">et que je vous donnerois mesme si j'avois quelques merites de<supplied reason="reliure">quoy</supplied></hi>
+<lb n="23"/><hi rend="underline">vous aider a vous acquitter envers Dieu, afin que vous puissiez <supplied reason="reliure">a</supplied></hi>
+<lb n="24"/><hi rend="underline">cette heure qui est si proche obtenir sa misericorde eternelle.</hi></s>
+<s xml:id="o.j5.a1670.m04.s031"><hi rend="underline">To<supplied reason="reliure">ut ce</supplied></hi>
+<lb n="25"/><hi rend="underline">que je vous temoigne icy de mes sentimens je puis vous le dire <supplied reason="reliure">de la</supplied></hi>
+<lb n="26"/><hi rend="underline">part de Nostre Mere Abbesse et de nos Soeurs qui demandent <supplied reason="reliure">a Dieu</supplied></hi>
+<lb n="27"/><hi rend="underline">par des prieres continuelles qu'il ne se souvienne point dans s<supplied reason="reliure">on</supplied></hi>
+<lb n="28"/><hi rend="underline">jugement de toutes les choses qu'elles mesmes veulent oublier <supplied reason="reliure">et</supplied></hi>
+<lb n="29"/><hi rend="underline">avec regret <choice><abbr>q.les</abbr><expan>qu'elles</expan></choice> soient arrivées.</hi></s>
+<s xml:id="o.j5.a1670.m04.s032"><hi rend="underline">C'est une des qualitez <supplied reason="reliure">que</supplied></hi>
+<pb n="94r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f189.item"/><fw type="head" place="top-right">1670 Avril</fw><fw type="folio" place="top-right">94</fw><lb n="1"/><hi rend="underline">l'Ecriture attribue a Dieu d'estre facile a appaiser quand</hi>
+<lb n="2"/><hi rend="underline">nostre humilité &amp; un regret sincere de l'avoir offencé nous fait</hi>
+<lb n="3"/><hi rend="underline">avoir recours a sa misericorde.</hi></s>
+<s xml:id="o.j5.a1670.m04.s033"><hi rend="underline">Dittes luy donc Ma tres chere</hi>
+<lb n="4"/><hi rend="underline">Soeur, ces paroles si courtes mais si efficaces quand elles partent</hi>
+<lb n="5"/><hi rend="underline">d'un coeur humilié et egalement rempli de douleur et de con=</hi>
+<lb n="6"/><hi rend="underline">fiance,</hi> <hi rend="underline">Mon Pere j'ay peché contre le Ciel et contre vous je ne</hi>
+<lb n="7"/><hi rend="underline">suis plus digne d'estre mise au rang de vos enfans.</hi></s>
+<s xml:id="o.j5.a1670.m04.s034"><hi rend="underline">Il n'en faudra</hi>
+<lb n="8"/><hi rend="underline">pas d'avantage pour attendrir le coeur d'un pere si bon et si porté</hi>
+<lb n="9"/><hi rend="underline">a la compassion <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> n'est appellé le pere des misericordes.</hi></s>
+<s xml:id="o.j5.a1670.m04.s035"><hi rend="underline">J'ay crû,</hi>
+<lb n="10"/><hi rend="underline">Ma tres chere Soeur, qu'ayant eu autrefois tant de confiance pour</hi>
+<lb n="11"/><hi rend="underline">moy vous prendriez en bonne part ces avis que je vous donne et que</hi>
+<lb n="12"/><hi rend="underline">vous ne devez attribuer qu'a la charité qui me presse de vous</hi>
+<lb n="13"/><hi rend="underline">laisser ces dernieres marques de mon zele pour vostre salut.</hi></s>
+<s xml:id="o.j5.a1670.m04.s036"><hi rend="underline">Voila</hi>
+<lb n="14"/><hi rend="underline">le juge qui est a la porte, vous luy ouvrirez avec confiance si vous</hi>
+<lb n="15"/><hi rend="underline">vous estes auparavant accordée avec la verité qui est nostre ad=</hi>
+<lb n="16"/><hi rend="underline">versaire <del rend="strikethrough">tort</del> <add place="above">tant</add> qu'elle nous accuse et que nous nous deffendons, Au lieu</hi>
+<lb n="17"/><hi rend="underline">que c'est elle mesme qui nous delivre de la justice de Dieu quand</hi>
+<lb n="18"/><hi rend="underline">nous luy confessons nos fautes et ne mettons nostre esperance qu'en</hi>
+<lb n="19"/><hi rend="underline"><del rend="strikethrough">luy</del> <add place="above">sa</add> seule misericorde.</hi></s>
+<s xml:id="o.j5.a1670.m04.s037"><hi rend="underline">Je vous suplie de croire que je ne cesseray</hi>
+<lb n="20"/><hi rend="underline">point de l'implorer pour vous desirant autant que jamais d'estre</hi>
+<lb n="21"/><hi rend="underline">a vous et que vous soyez eternellement a Dieu.</hi></s>
+<s xml:id="o.j5.a1670.m04.s038"><hi rend="underline">C'est</hi>
+<lb n="22"/><hi rend="underline">Ma tres chere Soeur</hi>
+<lb n="23"/><hi rend="underline">Vostre tres humble &amp; tres affectionnée Soeur et</hi>
+<lb n="24"/><hi rend="underline">Servante Soeur Catherine Agnes de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Paul <choice><abbr>R.se</abbr><expan>Religieuse</expan></choice> <choice><abbr>Ind.</abbr><expan>Indigne</expan></choice></hi></s></p>
+<p><s xml:id="o.j5.a1670.m04.s039"><lb n="25"/>Le Samedy 26.e du Mois Cette lettre fut portée a Port Royal de P<supplied reason="reliure">aris</supplied></s></p>
+<p><s xml:id="o.j5.a1670.m04.s040"><lb n="26"/>Le Mecredy 30.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson donna les Sacremens a Ma
+<lb n="27"/><choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marie Marthe qui estoit demeurée fort malade d'une pluresie
+<lb n="28"/>le Lundy de la mesme semaine a 4. heures du Matin.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1670.m04">
+<pb n="92v"/>
+<head><s xml:id="m.j5.a1670.m04.s001" corresp="#o.j5.a1670.m04.s001">Avril.</s></head>
+<p><s xml:id="m.j5.a1670.m04.s002" corresp="#o.j5.a1670.m04.s002">Le Jeudi saint, 3 du mois, M. Arnauld officia à tout le service.</s>
+<s xml:id="m.j5.a1670.m04.s003" corresp="#o.j5.a1670.m04.s003">M. de Sainte-Marthe fut diacre et M. de Boisbuisson sous-diacre.</s>
+<s xml:id="m.j5.a1670.m04.s004" corresp="#o.j5.a1670.m04.s004">M. de Sacy encensa à la procession du reposoir.</s>
+<s xml:id="m.j5.a1670.m04.s005" corresp="#o.j5.a1670.m04.s005">Et le dais fut porté par le diacre et le sous-diacre, avec M. Borel et un autre en surplis.</s></p>
+<p><s xml:id="m.j5.a1670.m04.s006" corresp="#o.j5.a1670.m04.s006">Le Vendredi saint, 4, ce fut encore M. Arnauld qui officia.</s>
+<s xml:id="m.j5.a1670.m04.s007" corresp="#o.j5.a1670.m04.s007">M. Borel chanta la Passion et M. Burlugay servit de sous-diacre.</s>
+<s xml:id="m.j5.a1670.m04.s008" corresp="#o.j5.a1670.m04.s008">Ils portèrent le dais, l'un et l'autre, avec deux séculiers.</s>
+<s xml:id="m.j5.a1670.m04.s009" corresp="#o.j5.a1670.m04.s009">M. de Sacy encensa.</s></p>
+<p><s xml:id="m.j5.a1670.m04.s010" corresp="#o.j5.a1670.m04.s010">Le Samedi saint, 5, M. Arnauld fit encore le service ; M. de Boisbuisson fut diacre et M. Burlugay sous-diacre.</s></p>
+<p><s xml:id="m.j5.a1670.m04.s011" corresp="#o.j5.a1670.m04.s011">Le dimanche de Pâques, 6 du mois, M. Arnauld chanta l'eau bénite et la grand-messe, M. de Sainte-Marthe l'Évangile et M. de Boisbuisson l'Épître.</s></p>
+<p><s xml:id="m.j5.a1670.m04.s012" corresp="#o.j5.a1670.m04.s012">Le mardi de Pâques, 8 du mois, M. le curé de Magny vint en procession céans avec sa paroisse et y chanta la grand-messe selon la coutume.</s>
+<s xml:id="m.j5.a1670.m04.s013" corresp="#o.j5.a1670.m04.s013">Mais il ne prêcha point, parce qu'il se trouvait mal.</s>
+<s xml:id="m.j5.a1670.m04.s014" corresp="#o.j5.a1670.m04.s014">La procession s'en retourna en chantant les litanies de la sainte Vierge.</s></p>
+<p><s xml:id="m.j5.a1670.m04.s015" corresp="#o.j5.a1670.m04.s015">Le dimanche de Quasimodo, 13, la procession de Saint-Lambert arriva à deux heures et quart en chantant le répons de saint Laurent.</s>
+<s xml:id="m.j5.a1670.m04.s016" corresp="#o.j5.a1670.m04.s016">Ils chantèrent ensuite celui du saint sacrement, Immolabit haedum, puis Complies, après lesquelles ils s'en retournèrent en chantant aussi les litanies de la sainte Vierge.</s></p>
+<p><s xml:id="m.j5.a1670.m04.s017" corresp="#o.j5.a1670.m04.s017">Le mardi 22, après les Vêpres du jour, qui avaient été chantées de l'Invention de saint Denis, on chanta celles des morts avec les trois nocturnes, excepté les répons, pour M. de la Pardin [lecture incertaine].</s></p>
+<p><pb n="93r"/><s xml:id="m.j5.a1670.m04.s018" corresp="#o.j5.a1670.m04.s018">[Note marginale : Service pour M. de la Pardin.] Le mercredi 23, après Tierce, Laudes et la messe, puis le Libera.</s>
+<s xml:id="m.j5.a1670.m04.s019" corresp="#o.j5.a1670.m04.s019">Ce fut en ce temps-là qu'ayant appris que ma sœur Flavie était malade à l'extrémité, on souhaita beaucoup, à cette nouvelle, d'en savoir davantage sur sa disposition, et pour cela de tenter s'il n'y avait pas lieu de lui donner l'occasion de témoigner ses sentiments, au cas où il eût plu à Dieu de changer ceux qu'elle avait eus jusque-là à notre sujet.</s>
+<s xml:id="m.j5.a1670.m04.s020" corresp="#o.j5.a1670.m04.s020">On crut peut-être le pouvoir par M. Dessaux, son neveu ; dans ce dessein, il fit un voyage à Port-Royal de Paris, où il parla à la sœur Le Prévost, sa cousine et religieuse de ma sœur Dorothée, qu'il pria d'aller trouver ma sœur Flavie de sa part et de lui dire qu'il venait d'arriver exprès pour savoir de ses nouvelles, et si elle n'avait rien à lui dire dans l'état où elle était.</s>
+<s xml:id="m.j5.a1670.m04.s021" corresp="#o.j5.a1670.m04.s021">Cette fille l'ayant quitté en lui promettant de s'acquitter de sa commission, elle revint peu de temps après avec ma sœur Nicole, qui servait à l'infirmerie et qui, après avoir fait les compliments de ma sœur Flavie, ajouta que la malade le suppliait de dire à la Mère Agnès qu'elle se jetait à ses pieds, lui demandait très humblement pardon de tout ce qui s'était passé, et qu'elle était sa très humble servante.</s>
+<s xml:id="m.j5.a1670.m04.s022" corresp="#o.j5.a1670.m04.s022">Cette réponse, qui venait apparemment plutôt de celle qui la faisait que de la malade, ne laissa pas de donner de grandes espérances à celles qui aimaient mieux se tromper en croyant du bien où il n'y en avait point que d'être trop soupçonneuses et trop défiantes en une chose dont elles n'avaient ni certitude ni assurance qu'elle fût fausse.</s>
+<s xml:id="m.j5.a1670.m04.s023" corresp="#o.j5.a1670.m04.s023">Ainsi elles crurent qu'il en pouvait être quelque chose, et que, s'il était vrai qu'elle eût quelque petit mouvement de regret et de repentir, une lettre de la Mère Agnès, en qui elle avait eu autrefois tant de confiance, pourrait servir à l'augmenter, s'il plaisait à Dieu de bénir ses paroles.</s>
+<s xml:id="m.j5.a1670.m04.s024" corresp="#o.j5.a1670.m04.s024">Ou que, si elle n'en était pas là, ce serait au moins satisfaire à sa conscience que d'aller au-devant d'elle et de lui témoigner qu'elle était prête à oublier tout le passé, pourvu qu'elle l'avouât et se reconnût devant Dieu.</s>
+<pb n="93v"/><s xml:id="m.j5.a1670.m04.s025" corresp="#o.j5.a1670.m04.s025">La Mère écrivit donc, et voici la copie de sa lettre.</s></p>
+<head><s xml:id="m.j5.a1670.m04.s026" corresp="#o.j5.a1670.m04.s026">Ce 25 avril 1670.</s></head>
+<p><s xml:id="m.j5.a1670.m04.s027" corresp="#o.j5.a1670.m04.s027">« Je n'ai pu apprendre, ma très chère sœur, l'extrémité où vous êtes sans être pénétrée d'une douleur très sensible.</s>
+<s xml:id="m.j5.a1670.m04.s028" corresp="#o.j5.a1670.m04.s028">Je me souviens de vous avoir vue autrefois presque dans ce même état ; néanmoins le regret que j'avais alors de vous perdre était adouci par la consolation que donne la foi dans ces rencontres, en ce qu'elle nous persuade que la mort même ne rompt point l'union que la charité a faite entre les personnes qui s'aiment pour Dieu.</s>
+<s xml:id="m.j5.a1670.m04.s029" corresp="#o.j5.a1670.m04.s029">Mais ce que la mort n'eût pas pu faire en ce temps-là, de malheureuses rencontres l'ont fait depuis.</s>
+<s xml:id="m.j5.a1670.m04.s030" corresp="#o.j5.a1670.m04.s030">Et je vous avoue, ma très chère sœur, que la désunion qui vous sépare de nous depuis tant d'années me perce le cœur, surtout en vous sachant dans l'état où vous êtes ; et que, me persuadant bien que, quand même vous voudriez à cette heure nous témoigner d'autres sentiments, vous n'en rencontreriez peut-être pas l'occasion, j'ai cru devoir tenter celle-ci pour aller autant que je le puis au-devant de vous, ma très chère sœur, et vous témoigner, en vous embrassant de tout mon cœur et en mêlant mes larmes à celles qu'une sincère pénitence doit vous faire répandre devant Dieu, que c'est avec une plénitude de cœur tout entière que je vous remets de ma part tout ce que vous pouvez me devoir, et que je vous donnerais même, si j'avais quelques mérites, de quoi vous aider à vous acquitter envers Dieu, afin que vous puissiez, à cette heure qui est si proche, obtenir sa miséricorde éternelle.</s>
+<s xml:id="m.j5.a1670.m04.s031" corresp="#o.j5.a1670.m04.s031">Tout ce que je vous témoigne ici de mes sentiments, je puis vous le dire de la part de notre Mère abbesse et de nos sœurs, qui demandent à Dieu par des prières continuelles qu'il ne se souvienne point dans son jugement de toutes les choses qu'elles-mêmes veulent oublier et regrettent qu'elles soient arrivées.</s>
+<pb n="94r"/><s xml:id="m.j5.a1670.m04.s032" corresp="#o.j5.a1670.m04.s032">C'est une des qualités que l'Écriture attribue à Dieu, d'être facile à apaiser quand notre humilité et un regret sincère de l'avoir offensé nous font avoir recours à sa miséricorde.</s>
+<s xml:id="m.j5.a1670.m04.s033" corresp="#o.j5.a1670.m04.s033">Dites-lui donc, ma très chère sœur, ces paroles si courtes, mais si efficaces quand elles partent d'un cœur humilié et également rempli de douleur et de confiance : « Mon Père, j'ai péché contre le ciel et contre vous ; je ne suis plus digne d'être mise au rang de vos enfants. »</s>
+<s xml:id="m.j5.a1670.m04.s034" corresp="#o.j5.a1670.m04.s034">Il n'en faudra pas davantage pour attendrir le cœur d'un père si bon et si porté à la compassion qu'il est appelé le Père des miséricordes.</s>
+<s xml:id="m.j5.a1670.m04.s035" corresp="#o.j5.a1670.m04.s035">J'ai cru, ma très chère sœur, qu'ayant eu autrefois tant de confiance en moi, vous prendriez en bonne part ces avis que je vous donne, et que vous ne devez attribuer qu'à la charité qui me presse de vous laisser ces dernières marques de mon zèle pour votre salut.</s>
+<s xml:id="m.j5.a1670.m04.s036" corresp="#o.j5.a1670.m04.s036">Voilà le juge qui est à la porte : vous lui ouvrirez avec confiance si vous vous êtes auparavant accordée avec la vérité, qui est notre adversaire tant qu'elle nous accuse et que nous nous défendons, au lieu que c'est elle-même qui nous délivre de la justice de Dieu quand nous lui confessons nos fautes et ne mettons notre espérance qu'en sa seule miséricorde.</s>
+<s xml:id="m.j5.a1670.m04.s037" corresp="#o.j5.a1670.m04.s037">Je vous supplie de croire que je ne cesserai point de l'implorer pour vous, désirant autant que jamais d'être à vous et que vous soyez éternellement à Dieu.</s>
+<s xml:id="m.j5.a1670.m04.s038" corresp="#o.j5.a1670.m04.s038">Je suis, ma très chère sœur, votre très humble et très affectionnée sœur et servante, sœur Catherine-Agnès de Saint-Paul, religieuse indigne. »</s></p>
+<p><s xml:id="m.j5.a1670.m04.s039" corresp="#o.j5.a1670.m04.s039">Le samedi 26 du mois, cette lettre fut portée à Port-Royal de Paris.</s></p>
+<p><s xml:id="m.j5.a1670.m04.s040" corresp="#o.j5.a1670.m04.s040">Le mercredi 30, M. de Boisbuisson donna les sacrements à ma sœur Marie-Marthe, qui était tombée gravement malade d'une pleurésie le lundi de la même semaine, à quatre heures du matin.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1669.m09">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : septembre 1669 (fol. 52r–53r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1669.m09">
+<pb n="52r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f105.item"/>
+<fw type="folio" place="top-right">52</fw>
+<fw type="head" place="top-right">1669</fw>
+<head><s xml:id="o.j5.a1669.m09.s001"><lb n="1"/>Septembre</s></head>
+<p><s xml:id="o.j5.a1669.m09.s002"><lb n="2"/><note place="margin"><supplied reason="reliure">La Messe avoi</supplied>t deja chantée pour <supplied reason="reliure">Ma S.r Marg.</supplied> Gertrude comme on l'a <supplied reason="reliure">dit</supplied> et on avoit dessein de <supplied reason="reliure">faire de</supplied> mesme pour toutes <supplied reason="reliure">celles mortes</supplied> dans le temps de <supplied reason="reliure">la persecution</supplied>.</note></s></p>
+<p><s xml:id="o.j5.a1669.m09.s003"><lb n="3"/><note place="margin"><supplied reason="reliure">Messe</supplied> de <foreign xml:lang="la" rend="underline">Requiem</foreign> pour <supplied reason="reliure">Ma S.r Anne</supplied> Eugenie morte <supplied reason="reliure">en … 16</supplied>67.</note></s></p>
+<p><s xml:id="o.j5.a1669.m09.s004"><lb n="4"/>Le Samedy 7.e Jour de la Mort de Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Francoise Lutgarde
+<lb n="5"/>l'on ne pust chanter la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> qui se devoit dire pour elle
+<lb n="6"/>(<del rend="strikethrough">selon le dessein que l'on avoit pris de la chanter cette année le jour de</del>
+<lb n="7"/><del rend="strikethrough">la mort de chacune de nos cinq Soeurs mortes durant la persecution</del>)
+<lb n="8"/>parce que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> d'Espinoy estant arrivé ceans la veille au soir l'on
+<lb n="9"/>crût devoir avancer celle de Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Anne Eugenie sa Mere afin <choice><abbr>ql</abbr><expan>qu'il</expan></choice>
+<lb n="10"/>eut la consolation d'y assister.</s>
+<s xml:id="o.j5.a1669.m09.s005">Ainsy elle fut chantée pour elle apres
+<lb n="11"/>Tierces, et ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld qui se rencontra lors icy</s>
+<s xml:id="o.j5.a1669.m09.s006">Apres <choice><abbr>qlle</abbr><expan>qu'elle</expan></choice>
+<lb n="12"/>fut achevée il entra avec ses assistans pendant que le choeur chan<lb n="13" break="no"/>toit <foreign xml:lang="la" rend="underline">Libera</foreign> pour benir <add place="above">et encenser</add> sa fosse qui est dans les bas costez ou tout
+<lb n="14"/>le monde fut en procession.</s></p>
+<p><s xml:id="o.j5.a1669.m09.s007"><lb n="15"/>Le Dimanche 15.e Nostre Mere proposa aux Soeurs du Chap<supplied reason="reliure">itre</supplied>
+<lb n="16"/>de donner l'habit a cinq filles dont trois avoient deja esté Novices
+<lb n="17"/>auparavant la persecution, sçavoir, Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Benoise <choice><abbr>M.dlle</abbr><expan>Mademoiselle</expan></choice>
+<lb n="18"/>Bazin &amp; Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> <unclear>Ralier</unclear> &amp; les deux autres qui estoient Ma
+<lb n="19"/><choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Cuillier &amp; Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> le Vavasseur estoient venues <del rend="strikethrough">postulantes</del>
+<lb n="20"/>depuis le restablissement pour estre postulantes avec ces trois qui
+<lb n="21"/>avoient esté obligées de quitter leur habit pendant la persecution
+<lb n="22"/>comme on le sçait.</s></p>
+<p><s xml:id="o.j5.a1669.m09.s008"><lb n="23"/>Le Mecredy 18.e Elle les fit venir au Chapitre pour leur
+<lb n="24"/>dire leur reception.</s></p>
+<p><s xml:id="o.j5.a1669.m09.s009"><lb n="25"/>Le Samedy 21.e Jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Mathieu <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Savreux le libraire
+<lb n="26"/>venant de Paris icy avec trois Peres de l'Oratoire qui desiroient
+<lb n="27"/>de voir la maison, le Carosse versa a la Montagne de Jouy en deça
+<lb n="28"/>et il se blessa a mort sans qu'il parut rien a l'exterieur.</s>
+<s xml:id="o.j5.a1669.m09.s010">Ils ne laisse<lb n="29" break="no"/>rent pas d'achever le<add place="above">ur</add> voyage et estant arrivez icy a une heure apres
+<lb n="30"/>Midy il fallut le decendre du carosse et le porter a quatre en une
+<pb n="52v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f106.item"/><fw type="head" place="top-right">1669 Septembre</fw><lb n="1"/>Chambre basse n'ayant aucun mouvement de pas un de ses memb<supplied reason="reliure">res</supplied></s>
+<s xml:id="o.j5.a1669.m09.s011"><lb n="2"/>Il demeura tout le reste du jour dans cet estat qui empiroit d'heu<supplied reason="reliure">re</supplied>
+<lb n="3"/>en autre, De sorte que le soir apres Vespres l'on se crût obligé de l<supplied reason="reliure">uy</supplied>
+<lb n="4"/>parler de se confesser et de mettre ordre a ses affaires.</s>
+<s xml:id="o.j5.a1669.m09.s012">Ce qu'il fit
+<lb n="5"/>avec toute la liberté de son esprit n'ayant <del rend="strikethrough">pas</del><add place="above">point</add> la teste attaquée.</s></p>
+<p><s xml:id="o.j5.a1669.m09.s013"><lb n="6"/>Le Dimanche 22.e L'on envoya querir <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Guillard le Chirur<lb n="7" break="no"/>gien par un Carosse qui alloit a Paris remener <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld et qu<supplied reason="reliure">i</supplied>
+<lb n="8"/>devoit revenir le soir au cas qu'il fust en estat de venir voir le
+<lb n="9"/>malade.</s>
+<s xml:id="o.j5.a1669.m09.s014">Madame Savreux ayant esté avertie par cette occas<supplied reason="reliure">ion</supplied>
+<lb n="10"/>de l'estat de son mary elle se mit dans le Carosse et arriva icy le
+<lb n="11"/>soir avec <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Guillard qui trouva la cheute mortelle et jugea
+<lb n="12"/>aussy tost que les vertebres d'en haut estoient demises et qu'ainsy il
+<lb n="13"/>n'y avoit rien a esperer pour la vie.</s>
+<s xml:id="o.j5.a1669.m09.s015">Il ne laissa pas neantmoins
+<lb n="14"/>de le frotter de plusieurs drogues &amp; huiles.</s>
+<s xml:id="o.j5.a1669.m09.s016">Et apres cela ne croyan<supplied reason="reliure">t</supplied>
+<lb n="15"/>pas encore le mal si pressé qu'il estoit, tout le monde se retira pour
+<lb n="16"/>luy donner du repos le malade mesme ayant temoigné le desirer
+<lb n="17"/>et il ne demeura aupres de luy que <choice><abbr>M.d</abbr><expan>Madame</expan></choice> Savreux &amp; un de nos
+<lb n="18"/>gens qui devoit faire avec elle la premiere veille,</s>
+<s xml:id="o.j5.a1669.m09.s017"><note place="margin">Nicolas le Cordonnier</note>
+<lb n="19"/><del rend="strikethrough">Une demie heure apres</del> Sur les dix heures environ, &amp; n'y ayant gueres plus
+<lb n="20"/>d'une demie heure que l'on l'avoit quitté <choice><abbr>M.d</abbr><expan>Madame</expan></choice> Savreux <del rend="strikethrough"><gap reason="illisible"/></del>
+<lb n="21"/>dit a ce garcon qu'il luy sembloit qu'elle ne l'entendoit plus respirer</s>
+<s xml:id="o.j5.a1669.m09.s018"><lb n="22"/>Ils voulurent s'en assurer, &amp; ayant pris de la chandelle pour
+<lb n="23"/>le regarder ils le trouverent mort.</s>
+<s xml:id="o.j5.a1669.m09.s019">Quelque surprise que fut <choice><abbr>M.d</abbr><expan>Madame</expan></choice>
+<lb n="24"/>Savreux d'une mort aussy impreveue que celle la elle la port<supplied reason="reliure">a</supplied>
+<lb n="25"/>avec la constance &amp; la fermeté que luy donnoit sa vertu &amp; elle
+<lb n="26"/>passa la nuit aupres de luy sans faire paroistre aucun exces
+<lb n="27"/>de tristesse et de douleur, &amp; nos Meres l'ayant fait entrer de<supplied reason="reliure">s le</supplied>
+<lb n="28"/>lendemain <add place="above">matin</add> nous fusmes estonnées de sa tranquilité et de sa paix
+<lb n="29"/>dans un tel accident dont nous estions nous mesmes toutes transp<supplied reason="reliure">ortées</supplied>
+<pb n="53r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f107.item"/><fw type="folio" place="top-right">53</fw><fw type="head" place="top-right">1669. Septembre</fw><lb n="1"/></s>
+<s xml:id="o.j5.a1669.m09.s020">¶Le Lundy 23.e A l'heure de la lecture de Complies On fit le
+<lb n="2"/>Convoy qui fut chanté par les Messieurs de dehors qui y assis<lb n="3" break="no"/>terent tous, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Aristé &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Brousse s'y trouverent aussy
+<lb n="4"/>estant lors icy.</s>
+<s xml:id="o.j5.a1669.m09.s021">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe qui officia</s></p>
+<p><s xml:id="o.j5.a1669.m09.s022"><lb n="5"/>Je ne sçay si l'on dit Vespres des Morts a cette heure la ny quand
+<lb n="6"/>ce fut que l'on dit Vigiles.</s>
+<s xml:id="o.j5.a1669.m09.s023">Le corps demeura toute la nuit dans
+<lb n="7"/>l'Eglise</s></p>
+<p><s xml:id="o.j5.a1669.m09.s024"><lb n="8"/>Le Mardy 24.e Apres Prime &amp; <foreign xml:lang="la" rend="underline">Pretiosa</foreign> l'on chanta Laudes
+<lb n="9"/>des Morts &amp; la grande Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> &amp; puis l'Enterre<lb n="10" break="no"/>ment.</s>
+<s xml:id="o.j5.a1669.m09.s025">Ce fut les Religieuses qui le chanterent la grille ouverte
+<lb n="11"/>&amp; leurs grands voiles baissez.</s>
+<s xml:id="o.j5.a1669.m09.s026">L'on y chanta <hi rend="underline"><foreign xml:lang="la" rend="underline">Clementissime</foreign></hi>
+<lb n="12"/>a la fin, le reste de l'enterrement fut comme celuy des seculiers.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1669.m09">
+<pb n="52r"/>
+<head><s xml:id="m.j5.a1669.m09.s001" corresp="#o.j5.a1669.m09.s001">Septembre.</s></head>
+<p><s xml:id="m.j5.a1669.m09.s002" corresp="#o.j5.a1669.m09.s002">[Note marginale, en partie perdue dans la reliure :] La messe avait déjà été chantée pour ma sœur Marguerite-Gertrude, comme on l'a dit, et on avait dessein de faire de même pour toutes celles qui étaient mortes au temps de la persécution.</s></p>
+<p><s xml:id="m.j5.a1669.m09.s003" corresp="#o.j5.a1669.m09.s003">[Note marginale, en partie perdue :] Messe de requiem pour ma sœur Anne-Eugénie, morte en 1667.</s></p>
+<p><s xml:id="m.j5.a1669.m09.s004" corresp="#o.j5.a1669.m09.s004">Le samedi sept, jour de la mort de ma sœur Françoise-Lutgarde, l'on ne put chanter la messe de requiem qui devait se dire pour elle, parce que Monsieur d'Espinoy, étant arrivé céans la veille au soir, l'on crut devoir avancer celle de ma sœur Anne-Eugénie, sa mère, afin qu'il eût la consolation d'y assister.</s>
+<s xml:id="m.j5.a1669.m09.s005" corresp="#o.j5.a1669.m09.s005">Ainsi elle fut chantée pour elle après tierce, et ce fut Monsieur Arnauld, qui se trouvait alors ici.</s>
+<s xml:id="m.j5.a1669.m09.s006" corresp="#o.j5.a1669.m09.s006">Après qu'elle fut achevée, il entra avec ses assistants, pendant que le chœur chantait le Libera, pour bénir et encenser sa fosse, qui est dans les bas-côtés, où tout le monde alla en procession.</s></p>
+<p><s xml:id="m.j5.a1669.m09.s007" corresp="#o.j5.a1669.m09.s007">Le dimanche quinze, notre mère proposa aux sœurs du chapitre de donner l'habit à cinq filles, dont trois avaient déjà été novices avant la persécution, à savoir ma sœur Benoise, Mademoiselle Bazin et ma sœur Ralier [ou Ratier] ; les deux autres, ma sœur Cuillier et ma sœur Le Vavasseur, étaient venues depuis le rétablissement pour être postulantes avec ces trois, qui avaient été obligées de quitter leur habit pendant la persécution, comme on le sait.</s></p>
+<p><s xml:id="m.j5.a1669.m09.s008" corresp="#o.j5.a1669.m09.s008">Le mercredi dix-huit, elle les fit venir au chapitre pour leur annoncer leur réception.</s></p>
+<p><s xml:id="m.j5.a1669.m09.s009" corresp="#o.j5.a1669.m09.s009">Le samedi vingt et un, jour de saint Matthieu, Monsieur Savreux, le libraire, venant de Paris ici avec trois pères de l'Oratoire qui désiraient voir la maison, le carrosse versa à la montagne de Jouy, en deçà, et il se blessa à mort sans que rien parût à l'extérieur.</s>
+<pb n="52v"/><s xml:id="m.j5.a1669.m09.s010" corresp="#o.j5.a1669.m09.s010">Ils ne laissèrent pas d'achever leur voyage et, étant arrivés ici à une heure de l'après-midi, il fallut le descendre du carrosse et le porter à quatre dans une chambre basse, sans qu'il pût remuer aucun de ses membres.</s>
+<s xml:id="m.j5.a1669.m09.s011" corresp="#o.j5.a1669.m09.s011">Il demeura tout le reste du jour dans cet état, qui empirait d'heure en heure, de sorte que le soir, après vêpres, l'on se crut obligé de lui parler de se confesser et de mettre ordre à ses affaires.</s>
+<s xml:id="m.j5.a1669.m09.s012" corresp="#o.j5.a1669.m09.s012">Ce qu'il fit avec toute la liberté de son esprit, n'ayant point la tête atteinte.</s></p>
+<p><s xml:id="m.j5.a1669.m09.s013" corresp="#o.j5.a1669.m09.s013">Le dimanche vingt-deux, l'on envoya chercher Monsieur Guillard, le chirurgien, par un carrosse qui allait à Paris ramener Monsieur Arnauld et qui devait revenir le soir, au cas où il serait en état de venir voir le malade.</s>
+<s xml:id="m.j5.a1669.m09.s014" corresp="#o.j5.a1669.m09.s014">Madame Savreux, ayant été avertie par cette occasion de l'état de son mari, monta dans le carrosse et arriva ici le soir avec Monsieur Guillard, qui trouva la chute mortelle et jugea aussitôt que les vertèbres du haut étaient démises, et qu'ainsi il n'y avait rien à espérer pour sa vie.</s>
+<s xml:id="m.j5.a1669.m09.s015" corresp="#o.j5.a1669.m09.s015">Il ne laissa pas néanmoins de le frotter de plusieurs drogues et huiles.</s>
+<s xml:id="m.j5.a1669.m09.s016" corresp="#o.j5.a1669.m09.s016">Et après cela, ne croyant pas encore le mal aussi pressant qu'il l'était, tout le monde se retira pour lui laisser du repos, le malade même ayant témoigné le désirer, et il ne demeura auprès de lui que Madame Savreux et l'un de nos gens [en marge : Nicolas le cordonnier], qui devait faire avec elle la première veille.</s>
+<s xml:id="m.j5.a1669.m09.s017" corresp="#o.j5.a1669.m09.s017">Vers dix heures environ, alors qu'il n'y avait guère plus d'une demi-heure qu'on l'avait quitté, Madame Savreux dit à ce garçon qu'il lui semblait qu'elle ne l'entendait plus respirer.</s>
+<s xml:id="m.j5.a1669.m09.s018" corresp="#o.j5.a1669.m09.s018">Ils voulurent s'en assurer et, ayant pris une chandelle pour le regarder, ils le trouvèrent mort.</s>
+<pb n="53r"/><s xml:id="m.j5.a1669.m09.s019" corresp="#o.j5.a1669.m09.s019">Quelque surprise que fût Madame Savreux d'une mort aussi imprévue, elle la supporta avec la constance et la fermeté que lui donnait sa vertu, et passa la nuit auprès de lui sans faire paraître aucun excès de tristesse ni de douleur ; et nos mères l'ayant fait entrer dès le lendemain matin, nous fûmes étonnées de sa tranquillité et de sa paix dans un tel accident, dont nous étions nous-mêmes toutes bouleversées.</s>
+<s xml:id="m.j5.a1669.m09.s020" corresp="#o.j5.a1669.m09.s020">Le lundi vingt-trois, à l'heure de la lecture de complies, on fit le convoi, qui fut chanté par les messieurs du dehors, qui y assistèrent tous ; Monsieur Aristé et Monsieur Brousse s'y trouvèrent aussi, étant alors ici.</s>
+<s xml:id="m.j5.a1669.m09.s021" corresp="#o.j5.a1669.m09.s021">Ce fut Monsieur de Sainte-Marthe qui officia.</s></p>
+<p><s xml:id="m.j5.a1669.m09.s022" corresp="#o.j5.a1669.m09.s022">Je ne sais si l'on dit vêpres des morts à cette heure-là, ni quand on dit les vigiles.</s>
+<s xml:id="m.j5.a1669.m09.s023" corresp="#o.j5.a1669.m09.s023">Le corps demeura toute la nuit dans l'église.</s></p>
+<p><s xml:id="m.j5.a1669.m09.s024" corresp="#o.j5.a1669.m09.s024">Le mardi vingt-quatre, après prime et le Pretiosa, l'on chanta laudes des morts et la grand-messe de requiem, puis l'enterrement.</s>
+<s xml:id="m.j5.a1669.m09.s025" corresp="#o.j5.a1669.m09.s025">Ce furent les religieuses qui le chantèrent, la grille ouverte et leurs grands voiles baissés.</s>
+<s xml:id="m.j5.a1669.m09.s026" corresp="#o.j5.a1669.m09.s026">L'on y chanta le Clementissime à la fin ; le reste de l'enterrement fut comme celui des séculiers.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

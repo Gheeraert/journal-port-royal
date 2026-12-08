@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1690.m05p">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mai 1690 : « Stations du Jubilé », feuille exposée au chœur (fol. 296r–296v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1690.m05p">
+<pb n="296r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f637.item"/>
+<fw type="folio" place="top-right">296</fw>
+<head><s xml:id="o.j6.a1690.m05p.s001"><lb n="1"/>Stations du Jubilé. 1690</s></head>
+<head><s xml:id="o.j6.a1690.m05p.s002"><lb n="2"/>Mecredy</s></head>
+<p type="piece"><s xml:id="o.j6.a1690.m05p.s003"><lb n="3"/>L'on sonnera a deux heures None, Apres lesquelles l'on commencera les Stations.</s>
+<s xml:id="o.j6.a1690.m05p.s004">La premiere se fera deuant la grille au S. Sacrement de l'Autel.</s>
+<s xml:id="o.j6.a1690.m05p.s005">L'on chantera l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> <foreign xml:lang="la" rend="underline">Quam bonus panis</foreign>. <choice><abbr>Vers.</abbr><expan>Verset</expan></choice> <foreign xml:lang="la" rend="underline">Satiauit Dominus</foreign>. 1.ere Oraison <foreign xml:lang="la" rend="underline">Deus qui nos per diuinissimi</foreign>. 2.de <foreign xml:lang="la" rend="underline">Ecclesiae</foreign>. 3.me Pour le Pape.</s>
+<s xml:id="o.j6.a1690.m05p.s006">Puis 5. <foreign xml:lang="la" rend="underline">Pater</foreign> et 5. <foreign xml:lang="la" rend="underline">Aue</foreign>.</s></p>
+<p type="piece"><s xml:id="o.j6.a1690.m05p.s007"><lb n="4"/>En suite on ira par le bas du Choeur a la Chappelle de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Vierge en disant le <choice><abbr>Ps.</abbr><expan>Pseaume</expan></choice> <foreign xml:lang="la" rend="underline">Eructauit</foreign>.</s>
+<s xml:id="o.j6.a1690.m05p.s008">Nostre Mere marchera la premiere.</s>
+<s xml:id="o.j6.a1690.m05p.s009">Il faudra faire l'inclination deuant la grille a la place ordinaire.</s>
+<s xml:id="o.j6.a1690.m05p.s010">L'on chantera a cette Station <foreign xml:lang="la" rend="underline">Monstra te esse</foreign> &amp; les versets qui suiuent.</s>
+<s xml:id="o.j6.a1690.m05p.s011">Puis l'Antienne des <choice><abbr>S.tes</abbr><expan>Saintes</expan></choice> Vierges <foreign xml:lang="la" rend="underline">In coelis</foreign> &amp; le Verset <foreign xml:lang="la" rend="underline">Dignare</foreign>. 1.ere Oraison <foreign xml:lang="la" rend="underline">Deus qui virginalem</foreign> 2.de <foreign xml:lang="la" rend="underline">Da nobis quaesumus</foreign>. 3.e pour <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> l'Archeuêque 5. <foreign xml:lang="la" rend="underline">Pater</foreign> et 5. <foreign xml:lang="la" rend="underline">Aue</foreign></s></p>
+<p type="piece"><s xml:id="o.j6.a1690.m05p.s012"><lb n="5"/>De la l'on ira au petit Choeur et l'on trauersera l'Eglise sans faire d'inclination en passant.</s>
+<s xml:id="o.j6.a1690.m05p.s013">L'on dira en allant le <choice><abbr>Ps.</abbr><expan>Pseaume</expan></choice> <foreign xml:lang="la" rend="underline">Miserere</foreign> et <foreign xml:lang="la" rend="underline">Ad te leuaui</foreign>.</s>
+<s xml:id="o.j6.a1690.m05p.s014">L'on y chantera l'hymne de S. Jean Baptiste <foreign xml:lang="la" rend="underline">O nimis foelix</foreign>, Et l'<choice><abbr>Ant.</abbr><expan>Antienne</expan></choice> de S. Laurens <foreign xml:lang="la" rend="underline">Beatus Laurentius</foreign>. <choice><abbr>V.</abbr><expan>Verset</expan></choice> <foreign xml:lang="la" rend="underline">Inter natos</foreign>. 1.ere Oraison <foreign xml:lang="la" rend="underline">Praesta</foreign>. 2.de celle de S. Laurens 3.e pour le Roy 5. <foreign xml:lang="la" rend="underline">Pater</foreign> et 5. <foreign xml:lang="la" rend="underline">Aue</foreign>.</s></p>
+<head><s xml:id="o.j6.a1690.m05p.s015"><lb n="6"/>Vendredy</s></head>
+<p type="piece"><s xml:id="o.j6.a1690.m05p.s016"><lb n="7"/>La 1.ere Station se fera au Choeur comme le Mecredy.</s>
+<s xml:id="o.j6.a1690.m05p.s017">L'on y chantera <del rend="strikethrough">Vexilla</del> deuant la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Croix &amp; la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Espine qui seront exposées l'himne <foreign xml:lang="la" rend="underline">Vexilla</foreign> repetant deux fois <foreign xml:lang="la" rend="underline">O Crux</foreign> <choice><abbr>V.</abbr><expan>Verset</expan></choice> <foreign xml:lang="la" rend="underline">Dicite in nationibus</foreign> 1.ere Oraison <foreign xml:lang="la" rend="underline">Deus qui pro nobis filium</foreign>. 2.de pour le Pape, 3.me <foreign xml:lang="la" rend="underline">Deus a quo sancta</foreign>. 5. <foreign xml:lang="la" rend="underline">Pater</foreign> et 5. <foreign xml:lang="la" rend="underline">Aue</foreign>.</s></p>
+<p type="piece"><s xml:id="o.j6.a1690.m05p.s018"><lb n="8"/>En suite l'on ira au Chapitre disant le <choice><abbr>Ps.</abbr><expan>Pseaume</expan></choice> <foreign xml:lang="la" rend="underline">Deus Deus meus respice</foreign>.</s>
+<s xml:id="o.j6.a1690.m05p.s019">L'on y chantera le <choice><abbr>R.</abbr><expan>Repons</expan></choice> <foreign xml:lang="la" rend="underline">Ecce vidimus</foreign> et deux fois le versel <hi rend="underline"><unclear>O Passionis mutuae</unclear></hi>. <choice><abbr>V.</abbr><expan>Verset</expan></choice> <foreign xml:lang="la" rend="underline">Protector noster</foreign>. 1.ere Oraison <foreign xml:lang="la" rend="underline">Deus qui vt peccatorum</foreign>. 2.de <foreign xml:lang="la" rend="underline">Interueniat</foreign> 3.e <foreign xml:lang="la" rend="underline">Omnipotens sempiterne Deus martyrum</foreign> &amp;c 5. <foreign xml:lang="la" rend="underline">Pater</foreign> et 5. <foreign xml:lang="la" rend="underline">Aue</foreign></s></p>
+<p type="piece"><s xml:id="o.j6.a1690.m05p.s020"><lb n="9"/>L'on ira apres par le <del rend="strikethrough">Chapit.</del> Cloistre a la Chappelle des Reliques disant <foreign xml:lang="la" rend="underline">Deus Deus meus ad te</foreign> et <foreign xml:lang="la" rend="underline">Deus misereatur</foreign>.</s>
+<s xml:id="o.j6.a1690.m05p.s021">L'on y chantera <foreign xml:lang="la" rend="underline">Sancta Maria</foreign> &amp; les derniers versets de l'hymne des <choice><abbr>S.tes</abbr><expan>Saintes</expan></choice> Reliques <choice><abbr>V.</abbr><expan>Verset</expan></choice> <foreign xml:lang="la" rend="underline">Ora pro nobis</foreign>. 1.ere Oraison <foreign xml:lang="la" rend="underline">Protege Domine familiam tuam</foreign>. 2.de <foreign xml:lang="la" rend="underline">Propitiare</foreign>. 3. pour <choice><abbr>M.</abbr><expan>Monseigneur</expan></choice> l'Archeuêque. 5. <foreign xml:lang="la" rend="underline">Pater</foreign> et 5. <foreign xml:lang="la" rend="underline">Aue</foreign>.</s></p>
+<head><s xml:id="o.j6.a1690.m05p.s022"><lb n="10"/>Samedy</s></head>
+<p type="piece"><s xml:id="o.j6.a1690.m05p.s023"><lb n="11"/>L'on ira a la sepulture disant <del rend="strikethrough"><foreign xml:lang="la" rend="underline">Domine ne in furore</foreign></del> <add place="above"><foreign xml:lang="la" rend="underline">Notus in Judaea</foreign> &amp;c.</add> <add place="above">puis on commencera les 7. pseau<supplied reason="reliure">mes</supplied> que l'on interompera a chaque station</add></s>
+<s xml:id="o.j6.a1690.m05p.s024">L'on y chantera les 3. derniers <choice><abbr>vers.</abbr><expan>versets</expan></choice> de l'hymne de Laudes des 5. Playes 1.ere Oraison <foreign xml:lang="la" rend="underline">Deus qui vulnera</foreign> 2.de a S. Pierre et a S. Paul. 3.me pour le Pape. 5. <foreign xml:lang="la" rend="underline">Pater</foreign> et 5. <foreign xml:lang="la" rend="underline">Aue</foreign>.</s></p>
+<p type="piece"><s xml:id="o.j6.a1690.m05p.s025"><lb n="12"/>En suite l'on ira au Cimetiere de S. Bernard en disant <del rend="strikethrough"><foreign xml:lang="la" rend="underline">Domine exaudi orationem</foreign></del></s>
+<s xml:id="o.j6.a1690.m05p.s026"><supplied reason="reliure">L'o</supplied>n y chantera <foreign xml:lang="la" rend="underline">Sub tuum</foreign>. <foreign xml:lang="la" rend="underline">Isti sunt duae oliuae</foreign>. <choice><abbr>V.</abbr><expan>Verset</expan></choice> <foreign xml:lang="la" rend="underline">Ora pro nobis</foreign>. 1.ere Oraison <foreign xml:lang="la" rend="underline">Famulorum</foreign> 2.de <foreign xml:lang="la" rend="underline">Excita</foreign> a S. Benoist et S. Bernard 3.me <foreign xml:lang="la" rend="underline">Custodi Domine quaesumus Ecclesiam</foreign>. 5. <foreign xml:lang="la" rend="underline">Pater</foreign></s></p>
+<p type="piece"><s xml:id="o.j6.a1690.m05p.s027"><lb n="13"/>L'on remontera apres au Choeur par le degré du Chapitre et l'on ira par l'aile de la Vierge <supplied reason="reliure">a la</supplied> Chappelle des Reliques ou l'on chantera <foreign xml:lang="la" rend="underline">Saluator mundi</foreign>. <choice><abbr>V.</abbr><expan>Verset</expan></choice> <foreign xml:lang="la" rend="underline">Sancti &amp; Justi</foreign>. 1.ere Oraison <foreign xml:lang="la" rend="underline">Majes<supplied reason="reliure">tatem</supplied> tuam</foreign>. 2.de pour le Roy. 3.e pour la Paix.</s>
+<s xml:id="o.j6.a1690.m05p.s028">L'on finira par le Tract <foreign xml:lang="la" rend="underline">Domine non <supplied reason="reliure">se</supplied>cundum</foreign> sans le chanter 5. <foreign xml:lang="la" rend="underline">Pater</foreign> &amp; 5. <foreign xml:lang="la" rend="underline">Aue</foreign>.</s>
+<pb n="296v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f638.item"/></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1690.m05p">
+<pb n="296r"/>
+<head><s xml:id="m.j6.a1690.m05p.s001" corresp="#o.j6.a1690.m05p.s001">Stations du Jubilé. 1690.</s></head>
+<head><s xml:id="m.j6.a1690.m05p.s002" corresp="#o.j6.a1690.m05p.s002">Mercredi.</s></head>
+<p type="piece"><s xml:id="m.j6.a1690.m05p.s003" corresp="#o.j6.a1690.m05p.s003">On sonnera none à deux heures, après laquelle on commencera les stations.</s>
+<s xml:id="m.j6.a1690.m05p.s004" corresp="#o.j6.a1690.m05p.s004">La première se fera devant la grille, au saint sacrement de l'autel.</s>
+<s xml:id="m.j6.a1690.m05p.s005" corresp="#o.j6.a1690.m05p.s005">On chantera l'antienne Quam bonus panis [?], verset Satiavit Dominus ; première oraison Deus qui nos per divinissimi, deuxième Ecclesiae, troisième pour le pape.</s>
+<s xml:id="m.j6.a1690.m05p.s006" corresp="#o.j6.a1690.m05p.s006">Puis cinq Pater et cinq Ave.</s></p>
+<p type="piece"><s xml:id="m.j6.a1690.m05p.s007" corresp="#o.j6.a1690.m05p.s007">Ensuite on ira par le bas du chœur à la chapelle de la Sainte Vierge en disant le psaume Eructavit.</s>
+<s xml:id="m.j6.a1690.m05p.s008" corresp="#o.j6.a1690.m05p.s008">Notre mère marchera la première.</s>
+<s xml:id="m.j6.a1690.m05p.s009" corresp="#o.j6.a1690.m05p.s009">Il faudra faire l'inclination devant la grille, à la place ordinaire.</s>
+<s xml:id="m.j6.a1690.m05p.s010" corresp="#o.j6.a1690.m05p.s010">On chantera à cette station Monstra te esse et les versets qui suivent.</s>
+<s xml:id="m.j6.a1690.m05p.s011" corresp="#o.j6.a1690.m05p.s011">Puis l'antienne des saintes vierges In caelis et le verset Dignare ; première oraison Deus qui virginalem, deuxième Da nobis quaesumus, troisième pour Monseigneur l'archevêque ; cinq Pater et cinq Ave.</s></p>
+<p type="piece"><s xml:id="m.j6.a1690.m05p.s012" corresp="#o.j6.a1690.m05p.s012">De là on ira au petit chœur, et on traversera l'église sans faire d'inclination en passant.</s>
+<s xml:id="m.j6.a1690.m05p.s013" corresp="#o.j6.a1690.m05p.s013">On dira en allant les psaumes Miserere et Ad te levavi.</s>
+<s xml:id="m.j6.a1690.m05p.s014" corresp="#o.j6.a1690.m05p.s014">On y chantera l'hymne de saint Jean-Baptiste O nimis felix, et l'antienne de saint Laurent Beatus Laurentius, verset Inter natos ; première oraison Praesta, deuxième celle de saint Laurent, troisième pour le roi ; cinq Pater et cinq Ave.</s></p>
+<head><s xml:id="m.j6.a1690.m05p.s015" corresp="#o.j6.a1690.m05p.s015">Vendredi.</s></head>
+<p type="piece"><s xml:id="m.j6.a1690.m05p.s016" corresp="#o.j6.a1690.m05p.s016">La première station se fera au chœur comme le mercredi.</s>
+<s xml:id="m.j6.a1690.m05p.s017" corresp="#o.j6.a1690.m05p.s017">On y chantera, devant la sainte croix et la sainte épine, qui seront exposées, l'hymne Vexilla, en répétant deux fois O Crux, verset Dicite in nationibus ; première oraison Deus qui pro nobis Filium, deuxième pour le pape, troisième Deus a quo sancta ; cinq Pater et cinq Ave.</s></p>
+<p type="piece"><s xml:id="m.j6.a1690.m05p.s018" corresp="#o.j6.a1690.m05p.s018">Ensuite on ira au chapitre en disant le psaume Deus, Deus meus, respice.</s>
+<s xml:id="m.j6.a1690.m05p.s019" corresp="#o.j6.a1690.m05p.s019">On y chantera le répons Ecce vidimus et deux fois le verset O passionis… [?], verset Protector noster ; première oraison Deus qui ut peccatorum, deuxième Interveniat, troisième Omnipotens sempiterne Deus martyrum, etc. ; cinq Pater et cinq Ave.</s></p>
+<p type="piece"><s xml:id="m.j6.a1690.m05p.s020" corresp="#o.j6.a1690.m05p.s020">On ira ensuite par le cloître à la chapelle des reliques en disant Deus, Deus meus, ad te et Deus misereatur.</s>
+<s xml:id="m.j6.a1690.m05p.s021" corresp="#o.j6.a1690.m05p.s021">On y chantera Sancta Maria et les derniers versets de l'hymne des saintes reliques, verset Ora pro nobis ; première oraison Protege, Domine, familiam tuam, deuxième Propitiare, troisième pour Monseigneur l'archevêque ; cinq Pater et cinq Ave.</s></p>
+<head><s xml:id="m.j6.a1690.m05p.s022" corresp="#o.j6.a1690.m05p.s022">Samedi.</s></head>
+<p type="piece"><s xml:id="m.j6.a1690.m05p.s023" corresp="#o.j6.a1690.m05p.s023">On ira à la sépulture en disant Notus in Judaea, etc., puis on commencera les sept psaumes, qu'on interrompra à chaque station.</s>
+<s xml:id="m.j6.a1690.m05p.s024" corresp="#o.j6.a1690.m05p.s024">On y chantera les trois derniers versets de l'hymne de laudes des Cinq Plaies ; première oraison Deus qui vulnera, deuxième à saint Pierre et à saint Paul, troisième pour le pape ; cinq Pater et cinq Ave.</s></p>
+<p type="piece"><s xml:id="m.j6.a1690.m05p.s025" corresp="#o.j6.a1690.m05p.s025">Ensuite on ira au cimetière de Saint-Bernard en disant [les psaumes].</s>
+<s xml:id="m.j6.a1690.m05p.s026" corresp="#o.j6.a1690.m05p.s026">On y chantera Sub tuum, Isti sunt duae olivae, verset Ora pro nobis ; première oraison Famulorum, deuxième Excita, à saint Benoît et à saint Bernard, troisième Custodi, Domine, quaesumus, Ecclesiam ; cinq Pater.</s></p>
+<p type="piece"><s xml:id="m.j6.a1690.m05p.s027" corresp="#o.j6.a1690.m05p.s027">On remontera ensuite au chœur par le degré du chapitre, et on ira par l'aile de la Vierge à la chapelle des reliques, où l'on chantera Salvator mundi, verset Sancti et justi ; première oraison Majestatem tuam, deuxième pour le roi, troisième pour la paix.</s>
+<s xml:id="m.j6.a1690.m05p.s028" corresp="#o.j6.a1690.m05p.s028">On finira par le trait Domine, non secundum, sans le chanter ; cinq Pater et cinq Ave.</s>
+<pb n="296v"/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

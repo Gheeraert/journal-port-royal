@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1683.m08l">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : 5 août 1683 : lettre de l'abbesse à l'archevêque de Paris pour le remercier d'avoir approuvé M. Eustace et lui demander de pouvoir honorer les reliques (fol. 202r–202v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1683.m08l">
+<pb n="202r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f447.item"/>
+<fw type="folio" place="top-right">202</fw>
+<p><s xml:id="o.j6.a1683.m08l.s001"><lb n="1"/>Ce 5 Aoust 1683.</s></p>
+<p><s xml:id="o.j6.a1683.m08l.s002"><lb n="2"/><choice><abbr>Monseig.r</abbr><expan>Monseigneur</expan></choice></s></p>
+<p><s xml:id="o.j6.a1683.m08l.s003"><lb n="3"/>Si nous pouuions vous donner d'autres marques de nostre reconnoissance qu'vn tres humble remerciement dans vne lettre je supprimerois par respect a vos importantes occupations celuy que nous nous trouuons obligées de vous rendre en cette maniere pour la grace que vous nous auez bien voulu accorder en donnant vostre approbation <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> a l'Ecclesiastique que <choice><abbr>v.s</abbr><expan>vous</expan></choice> <choice><abbr>n.s</abbr><expan>nous</expan></choice> auez permis de vous presenter.</s>
+<s xml:id="o.j6.a1683.m08l.s004">Ce deuoir dont nous nous acquitons vous est, <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> fort inutile,</s>
+<s xml:id="o.j6.a1683.m08l.s005">c'est a nous qu'il est extremement auantageux que <choice><abbr>v.s</abbr><expan>vous</expan></choice> soyez persuadé de la sincerité de nostre reconnoissance</s>
+<s xml:id="o.j6.a1683.m08l.s006">Et nous sommes fort obligées a la personne qui veut par affection se charger de vous rendre cette lettre de ce qu'elle nous assure qu'elle ajoustera son temoignage pour appuyer la protestation que nous vous y faisons <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> de nostre parfaitte reconnoissance non seulement de cette grace, mais de <choice><abbr>q.ques</abbr><expan>quelques</expan></choice> autres applications <choice><abbr>q.</abbr><expan>que</expan></choice> <choice><abbr>v.s</abbr><expan>vous</expan></choice> auez bien voulu donner a vne affaire qui nous estoit importante, &amp; dans laquelle on cherchoit a nous inquieter de nouueau quoy qu'elle soit terminée par vn Arrest.</s>
+<s xml:id="o.j6.a1683.m08l.s007">J'aurois encore, <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> d'autres obligations a marquer icy si elles n'estoient mieux placées dans nostre cœur qu'elles ne le seroient dans vne <del rend="strikethrough">&amp;</del> lettre.</s>
+<s xml:id="o.j6.a1683.m08l.s008">Mais comme vostre bonté ne s'epuise pas en donnant, nous prenons
+<pb n="202v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f448.item"/><lb n="1"/>la confiance de luy demander encore non pas de grandes graces qu'elle sçait assez que nous desirons &amp; que nous attendons toujours, mais vne permission qui n'a rapport qu'a la pieté &amp; a honorer Dieu dans ses Saints.</s>
+<s xml:id="o.j6.a1683.m08l.s009">Vous verrez <choice><abbr>Monseig.r</abbr><expan>Monseigneur</expan></choice> dequoy il s'agit, s'il vous plaist de jetter la veue sur le memoire que j'ay joint icy.</s>
+<s xml:id="o.j6.a1683.m08l.s010">Si les Saints agreent le desir que <choice><abbr>n.s</abbr><expan>nous</expan></choice> auons de les honorer &amp; qu'il vous plaise de nous le permettre, nous les prierons de vous obtenir <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> l'abondance des benedictions du Ciel, que nous demandons <del rend="strikethrough">a Dieu</del> pour vous a Dieu tous les jours.</s>
+<s xml:id="o.j6.a1683.m08l.s011">Je porte icy la parole pour toute nostre Communauté qui vous presente <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> ses tres humbles respects &amp; vous assure de sa parfaitte obeissance, mais je me dis auec vne obligation particuliere</s></p>
+<p><s xml:id="o.j6.a1683.m08l.s012"><lb n="2"/><choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice></s></p>
+<p><s xml:id="o.j6.a1683.m08l.s013"><lb n="3"/>Vostre</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1683.m08l">
+<pb n="202r"/>
+<p><s xml:id="m.j6.a1683.m08l.s001" corresp="#o.j6.a1683.m08l.s001">Ce 5 août 1683.</s></p>
+<p><s xml:id="m.j6.a1683.m08l.s002" corresp="#o.j6.a1683.m08l.s002">Monseigneur,</s></p>
+<p><s xml:id="m.j6.a1683.m08l.s003" corresp="#o.j6.a1683.m08l.s003">Si nous pouvions vous donner d'autres marques de notre reconnaissance qu'un très humble remerciement dans une lettre, je supprimerais, par respect pour vos importantes occupations, celui que nous nous trouvons obligées de vous rendre de cette manière pour la grâce que vous avez bien voulu nous accorder en donnant, Monseigneur, votre approbation à l'ecclésiastique que vous nous avez permis de vous présenter.</s>
+<s xml:id="m.j6.a1683.m08l.s004" corresp="#o.j6.a1683.m08l.s004">Ce devoir dont nous nous acquittons vous est, Monseigneur, fort inutile.</s>
+<s xml:id="m.j6.a1683.m08l.s005" corresp="#o.j6.a1683.m08l.s005">C'est à nous qu'il est extrêmement avantageux que vous soyez persuadé de la sincérité de notre reconnaissance.</s>
+<s xml:id="m.j6.a1683.m08l.s006" corresp="#o.j6.a1683.m08l.s006">Et nous sommes fort obligées à la personne qui veut bien, par affection, se charger de vous remettre cette lettre, de ce qu'elle nous assure qu'elle y ajoutera son témoignage pour appuyer la protestation que nous vous y faisons, Monseigneur, de notre parfaite reconnaissance, non seulement de cette grâce, mais aussi de l'attention que vous avez bien voulu donner à une affaire qui nous était importante, et dans laquelle on cherchait à nous inquiéter de nouveau, quoiqu'elle soit terminée par un arrêt.</s>
+<s xml:id="m.j6.a1683.m08l.s007" corresp="#o.j6.a1683.m08l.s007">J'aurais encore, Monseigneur, d'autres obligations à marquer ici, si elles n'étaient mieux placées dans notre cœur qu'elles ne le seraient dans une lettre.</s>
+<pb n="202v"/><s xml:id="m.j6.a1683.m08l.s008" corresp="#o.j6.a1683.m08l.s008">Mais comme votre bonté ne s'épuise pas en donnant, nous prenons la confiance de lui demander encore, non pas de grandes grâces, qu'elle sait assez que nous désirons et que nous attendons toujours, mais une permission qui n'a rapport qu'à la piété et à honorer Dieu dans ses saints.</s>
+<s xml:id="m.j6.a1683.m08l.s009" corresp="#o.j6.a1683.m08l.s009">Vous verrez, Monseigneur, de quoi il s'agit, s'il vous plaît de jeter la vue sur le mémoire que j'ai joint ici.</s>
+<s xml:id="m.j6.a1683.m08l.s010" corresp="#o.j6.a1683.m08l.s010">Si les saints agréent le désir que nous avons de les honorer, et qu'il vous plaise de nous le permettre, nous les prierons de vous obtenir, Monseigneur, l'abondance des bénédictions du ciel, que nous demandons pour vous à Dieu tous les jours.</s>
+<s xml:id="m.j6.a1683.m08l.s011" corresp="#o.j6.a1683.m08l.s011">Je porte ici la parole pour toute notre communauté, qui vous présente, Monseigneur, ses très humbles respects et vous assure de sa parfaite obéissance ; mais je me dis, avec une obligation particulière,</s></p>
+<p><s xml:id="m.j6.a1683.m08l.s012" corresp="#o.j6.a1683.m08l.s012">Monseigneur,</s></p>
+<p><s xml:id="m.j6.a1683.m08l.s013" corresp="#o.j6.a1683.m08l.s013">Votre…</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

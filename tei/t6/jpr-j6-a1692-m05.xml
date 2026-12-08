@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1692.m05">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : mai 1692 : les Rogations ; prières des quarante heures pour le roi et son armée (fol. 323v–324r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1692.m05">
+<pb n="323v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f694.item"/>
+<fw type="head" place="top-right">May 1692</fw>
+<head><s xml:id="o.j6.a1692.m05.s001"><lb n="1"/>May</s></head>
+<p><s xml:id="o.j6.a1692.m05.s002"><lb n="2"/>Le Lundy des Rogations 12.e du Mois.</s>
+<s xml:id="o.j6.a1692.m05.s003">L'on ne put aller au Jardin parce qu'il pleuuoit.</s>
+<s xml:id="o.j6.a1692.m05.s004">La procession se fit apres la grande Messe au Cloitre, L'on y ajouta le tour de l'Eglise en la maniere que l'on le fait aux petites processions ou l'on ne decend point au Cloistre</s></p>
+<p><s xml:id="o.j6.a1692.m05.s005"><lb n="3"/>Le Mardy 13.e L'on la fit au Jardin apres la grande Messe ne faisant point chaud et le temps étant assez beau.</s>
+<s xml:id="o.j6.a1692.m05.s006">L'on fut a la Croix comme on auroit dû faire la veille.</s></p>
+<p><s xml:id="o.j6.a1692.m05.s007"><lb n="4"/>Le Mecredy 14.e L'on ne fit encore la Procession qu'apres la grande Messe</s>
+<s xml:id="o.j6.a1692.m05.s008">Ce fut chez <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Longueville.</s>
+<s xml:id="o.j6.a1692.m05.s009">La Procession de Montigny étoit venue le matin a six heures chantant le <choice><abbr>R.</abbr><expan>Repons</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Laurens, l'oraison du saint et puis Regina</s>
+<s xml:id="o.j6.a1692.m05.s010">Apres quoy l'on dit Prime &amp; le Vicaire dit la Messe qui fut conuentuelle.</s>
+<s xml:id="o.j6.a1692.m05.s011">Durant Pretiosa que l'on dit au Chapitre la Procession s'en retourna chantant les Litanies des Saints, &amp; apres auoir dit <foreign xml:lang="la" rend="underline">Sancte Laurenti</foreign> deuant que de dire <foreign xml:lang="la" rend="underline">Sancte Michael</foreign></s></p>
+<p><s xml:id="o.j6.a1692.m05.s012"><lb n="5"/>Le Samedy 17.e L'on fit la Procession de <choice><abbr>N.D.</abbr><expan>Notre Dame</expan></choice> de Montserrat qui n'auoit point esté faite le 13. a cause des Rogations.</s>
+<s xml:id="o.j6.a1692.m05.s013">Ce fut apres la premiere Messe, et au Jardin ou l'on fit le chemin ordinaire pour la 3.e Procession des Rogations.</s>
+<s xml:id="o.j6.a1692.m05.s014">L'on y chanta les Litanies de la Vierge, <foreign xml:lang="la" rend="underline">Aue Maris stella</foreign>, <foreign xml:lang="la" rend="underline">O quam glorifica</foreign>, <foreign xml:lang="la" rend="underline">Virgo Dei genitrix</foreign>,
+<pb n="324r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f695.item"/><fw type="head" place="top-right">May 1692</fw><fw type="folio" place="top-right">324</fw><lb n="1"/>les Pseaume <foreign xml:lang="la" rend="underline">Domine Dominus noster</foreign> &amp;c <foreign xml:lang="la" rend="underline">Coeli enarrant</foreign>, <foreign xml:lang="la" rend="underline">Eructauit</foreign> <add place="above">sans chanter</add>, puis Regina en chant</s></p>
+<p><s xml:id="o.j6.a1692.m05.s015"><lb n="2"/>Le Dimanche 25. May Jour de la Pentecoste L'on commenca les prieres de 40 heures ordonnées par <choice><abbr>Mg.r</abbr><expan>Monseigneur</expan></choice> <choice><abbr>l'Arch.</abbr><expan>l'Archeuesque</expan></choice> pour le Roy &amp; son armée.</s>
+<s xml:id="o.j6.a1692.m05.s016">Elles auoient esté faites a Paris le Dimanche precedent &amp; les deux jours suiuans.</s>
+<s xml:id="o.j6.a1692.m05.s017"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner qui chanta la <choice><abbr>g.de</abbr><expan>grande</expan></choice> Messe ce jour cy, leut le Mandement au Prosne <del rend="strikethrough">et</del> apres auoir exhorté nos domestiques de se trouuer a l'office aux Adorations et de prendre quelque heure les vns apres les autres pour venir adorer le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement leur donnant ordre de le venir trouuer affin <choice><abbr>q.l</abbr><expan>qu'il</expan></choice> les marquast sur vne liste qu'ils trouueroient dans la Chapelle de la Vierge.</s></p>
+<p><s xml:id="o.j6.a1692.m05.s018"><lb n="3"/>Apres la Messe l'on exposa le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement et l'on fit l'Adoration a l'ordinaire omettant seulement le <foreign xml:lang="la" rend="underline">Veni Sancte</foreign> qui auoit esté dit a la Messe.</s>
+<s xml:id="o.j6.a1692.m05.s019">L'on continua les deux festes suiuantes a faire ainsi l'exposition apres la Messe de tierces &amp; la reposition le soir apres Complies.</s>
+<s xml:id="o.j6.a1692.m05.s020">L'on ne fit point les Processions marquées pour les festes &amp; <choice><abbr>Dim.</abbr><expan>Dimanche</expan></choice> ayant appris que l'on ne les auoit point faites <unclear>a l'heureuse</unclear> pendant ces 40. heures.</s>
+<s xml:id="o.j6.a1692.m05.s021">On <del rend="strikethrough">en fit</del> commenca le Jour de la trinité a les faire.</s>
+<s xml:id="o.j6.a1692.m05.s022">Ce fut au Cloitre apres Vespres.</s></p>
+<p><s xml:id="o.j6.a1692.m05.s023"><lb n="4"/>Le Mardy 27.e Entre vne &amp; deux heures apres Midy la Procession de Poissy vint dans notre Eglise</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1692.m05">
+<pb n="323v"/>
+<head><s xml:id="m.j6.a1692.m05.s001" corresp="#o.j6.a1692.m05.s001">Mai.</s></head>
+<p><s xml:id="m.j6.a1692.m05.s002" corresp="#o.j6.a1692.m05.s002">Le lundi des Rogations, 12 du mois.</s>
+<s xml:id="m.j6.a1692.m05.s003" corresp="#o.j6.a1692.m05.s003">On ne put aller au jardin parce qu'il pleuvait.</s>
+<s xml:id="m.j6.a1692.m05.s004" corresp="#o.j6.a1692.m05.s004">La procession se fit après la grand-messe au cloître ; on y ajouta le tour de l'église, de la manière qu'on le fait aux petites processions, où l'on ne descend point au cloître.</s></p>
+<p><s xml:id="m.j6.a1692.m05.s005" corresp="#o.j6.a1692.m05.s005">Le mardi 13, on la fit au jardin après la grand-messe, ne faisant point chaud et le temps étant assez beau.</s>
+<s xml:id="m.j6.a1692.m05.s006" corresp="#o.j6.a1692.m05.s006">On alla à la croix, comme on aurait dû le faire la veille.</s></p>
+<p><s xml:id="m.j6.a1692.m05.s007" corresp="#o.j6.a1692.m05.s007">Le mercredi 14, on ne fit encore la procession qu'après la grand-messe.</s>
+<s xml:id="m.j6.a1692.m05.s008" corresp="#o.j6.a1692.m05.s008">Ce fut chez Madame de Longueville.</s>
+<s xml:id="m.j6.a1692.m05.s009" corresp="#o.j6.a1692.m05.s009">La procession de Montigny était venue le matin à six heures, chantant le répons de saint Laurent, l'oraison du saint, et puis Regina.</s>
+<s xml:id="m.j6.a1692.m05.s010" corresp="#o.j6.a1692.m05.s010">Après quoi on dit prime, et le vicaire dit la messe, qui fut conventuelle.</s>
+<s xml:id="m.j6.a1692.m05.s011" corresp="#o.j6.a1692.m05.s011">Durant Pretiosa, qu'on dit au chapitre, la procession s'en retourna en chantant les litanies des saints, après avoir dit Sancte Laurenti avant de dire Sancte Michael.</s></p>
+<p><s xml:id="m.j6.a1692.m05.s012" corresp="#o.j6.a1692.m05.s012">Le samedi 17, on fit la procession de Notre-Dame de Montserrat, qui n'avait point été faite le 13 à cause des Rogations.</s>
+<s xml:id="m.j6.a1692.m05.s013" corresp="#o.j6.a1692.m05.s013">Ce fut après la première messe, et au jardin, où l'on fit le chemin ordinaire de la troisième procession des Rogations.</s>
+<pb n="324r"/><s xml:id="m.j6.a1692.m05.s014" corresp="#o.j6.a1692.m05.s014">On y chanta les litanies de la Vierge, Ave maris stella, O quam glorifica, Virgo Dei genitrix, les psaumes Domine Dominus noster, etc., Caeli enarrant, Eructavit sans chanter, puis Regina en chant.</s></p>
+<p><s xml:id="m.j6.a1692.m05.s015" corresp="#o.j6.a1692.m05.s015">Le dimanche 25 mai, jour de la Pentecôte, on commença les prières des quarante heures ordonnées par Monseigneur l'archevêque pour le roi et son armée.</s>
+<s xml:id="m.j6.a1692.m05.s016" corresp="#o.j6.a1692.m05.s016">Elles avaient été faites à Paris le dimanche précédent et les deux jours suivants.</s>
+<s xml:id="m.j6.a1692.m05.s017" corresp="#o.j6.a1692.m05.s017">M. Marignier, qui chanta la grand-messe ce jour-ci, lut le mandement au prône, après avoir exhorté nos domestiques à se trouver à l'office aux adorations et à prendre quelque heure, les uns après les autres, pour venir adorer le Saint-Sacrement, leur donnant ordre de le venir trouver afin qu'il les marquât sur une liste qu'ils trouveraient dans la chapelle de la Vierge.</s></p>
+<p><s xml:id="m.j6.a1692.m05.s018" corresp="#o.j6.a1692.m05.s018">Après la messe, on exposa le Saint-Sacrement et on fit l'adoration à l'ordinaire, omettant seulement le Veni Sancte, qui avait été dit à la messe.</s>
+<s xml:id="m.j6.a1692.m05.s019" corresp="#o.j6.a1692.m05.s019">On continua les deux fêtes suivantes à faire ainsi l'exposition après la messe de tierce et la reposition le soir après complies.</s>
+<s xml:id="m.j6.a1692.m05.s020" corresp="#o.j6.a1692.m05.s020">On ne fit point les processions marquées pour les fêtes et le dimanche, ayant appris qu'on ne les avait point faites à l'heureuse [?] pendant ces quarante heures.</s>
+<s xml:id="m.j6.a1692.m05.s021" corresp="#o.j6.a1692.m05.s021">On commença le jour de la Trinité à les faire.</s>
+<s xml:id="m.j6.a1692.m05.s022" corresp="#o.j6.a1692.m05.s022">Ce fut au cloître, après vêpres.</s></p>
+<p><s xml:id="m.j6.a1692.m05.s023" corresp="#o.j6.a1692.m05.s023">Le mardi 27, entre une et deux heures après midi, la procession de Poissy vint dans notre église.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

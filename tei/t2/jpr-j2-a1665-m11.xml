@@ -1,0 +1,714 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j2.a1665.m11">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. II : novembre 1665 (fol. 227–242)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17775</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509408j</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j2.a1665.m11">
+<pb n="227" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509408j/f269.item"/>
+<fw type="folio" place="top-right">135.</fw>
+<p><lb n="1"/><note place="margin">1. Novembre</note></p>
+<head><s xml:id="o.j2.a1665.m11.s001"><lb n="2"/>Novembre</s></head>
+<p><s xml:id="o.j2.a1665.m11.s002"><lb n="3"/>Le Dimanche <choice><abbr>1<hi rend="sup">er</hi></abbr><expan>premier</expan></choice> Jour de la Toussaints l'on chanta Matines
+<lb n="4"/>et Laudes entieres dans le Chapitre a<del rend="strikethrough">u</del> l'exception des Repons</s>
+<s xml:id="o.j2.a1665.m11.s003"><lb n="5"/>Le reste de l'office se dit au Chœur a l'ordinaire.</s></p>
+<p><s xml:id="o.j2.a1665.m11.s004"><lb n="6"/>L'apres disnée a une heure l'on sonna pour assembler les <choice><abbr>S<hi rend="sup">rs</hi></abbr><expan>Sœurs</expan></choice> a la
+<lb n="7"/><choice><abbr>Chamb.</abbr><expan>Chambre</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Bernard ou la Mere Agnes parla a la Communauté
+<lb n="8"/>sur la feste environ demie heure apres que l'on eust chanté le grand
+<lb n="9"/><hi rend="underline"><foreign xml:lang="la" rend="underline">Veni Sancte</foreign></hi> comme on fait devant le sermon.</s></p>
+<p><s xml:id="o.j2.a1665.m11.s005"><lb n="10"/>A trois heures l'on revint au mesme lieu chanter les <choice><abbr>2<hi rend="sup">des</hi></abbr><expan>secondes</expan></choice> Vespres
+<lb n="11"/>de la feste.</s>
+<s xml:id="o.j2.a1665.m11.s006">Et a quatre heures l'on les fut dire au Chœur.</s></p>
+<p><s xml:id="o.j2.a1665.m11.s007"><lb n="12"/>Apres l'Adoration que l'on fit au Chapitre selon que l'on avoit accou<lb n="13" break="no"/>tumé toutes les festes &amp; Dimanches apres Vespres, l'on y chanta
+<lb n="14"/>encore Vespres des Morts tout du long.</s></p>
+<p><s xml:id="o.j2.a1665.m11.s008"><lb n="15"/>Le Soir a six heures Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Jeanne <unclear>fare</unclear> demanda a la <choice><abbr>2<hi rend="sup">de</hi></abbr><expan>seconde</expan></choice>
+<lb n="16"/>touriere de dehors pourquoy on ne sonnoit pas la grosse cloche
+<lb n="17"/>et si ces <choice><abbr>M<hi rend="sup">rs</hi></abbr><expan>Messieurs</expan></choice> les Ecclesiastiques ne sçavoient point qu'il falloit sonner
+<lb n="18"/>ce jour la pour les Morts.</s>
+<s xml:id="o.j2.a1665.m11.s009">En mesme temps elle s'enquit s'il n'y avoit point
+<lb n="19"/>la quelqu'un de nos gens.</s>
+<s xml:id="o.j2.a1665.m11.s010">Cette fille luy en nomma un.</s>
+<s xml:id="o.j2.a1665.m11.s011">Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Jeanne
+<lb n="20"/>luy dit de l'envoyer a l'instant a l'Eglise pour sonner</s>
+<s xml:id="o.j2.a1665.m11.s012">Ce qu'elle fit,
+<lb n="21"/>Mais <choice><abbr>M<hi rend="sup">e</hi></abbr><expan>Madame</expan></choice> Hottelette l'en empescha &amp; courut a <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> du Saugey ou apres
+<lb n="22"/>estre demeurée pres de demy quart elle revint dire tout en riant
+<lb n="23"/>qu'il falloit aller demander a <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de Paris pourquoy on ne sonnoit
+<lb n="24"/>pas.</s>
+<s xml:id="o.j2.a1665.m11.s013">Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Jeanne luy demanda si c'est que <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de Paris avoit
+<lb n="25"/>deffendu de sonner pour les morts.</s>
+<s xml:id="o.j2.a1665.m11.s014">Je ne sçaurois que vous dire
+<lb n="26"/>Ma chere Sœur, luy repondit cette femme, Mais on m'a dit qu'il falloit
+<lb n="27"/>aller demander a <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de <choice><abbr>P.</abbr><expan>Paris</expan></choice> pourquoy on ne sonnoit pas.</s>
+<s xml:id="o.j2.a1665.m11.s015">Qui est ce qui
+<lb n="28"/>dit cela? repliqua Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Jeanne,</s>
+<s xml:id="o.j2.a1665.m11.s016">Elle avoua que c'estoit <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> du
+<lb n="29"/>Saugey, ajoutant qu'il disoit que cela ne dependoit pas de luy
+<pb n="228" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509408j/f270.item"/><lb n="1"/><note place="margin">1. 2. <del rend="strikethrough">Octobre</del> <choice><abbr>Nov.</abbr><expan>Novembre</expan></choice></note>
+<lb n="2"/>Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> repartit qu'elle estoit bien aise de sçavoir ce que c'estoit
+<lb n="3"/><choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> du Saugey qui avoit fait cette reponce, <del rend="strikethrough">et</del> qui empeschoit
+<lb n="4"/>qu'on ne sonnast pour les morts, qu'elle n'en vouloit pas sçavoir
+<lb n="5"/>d'avantage, Mais qu'il n'avoit qu'a lire la Sentence de <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de
+<lb n="6"/>Paris, et qu'il verroit bien s'il y deffend de sonner.</s>
+<s xml:id="o.j2.a1665.m11.s017">La touriere
+<lb n="7"/>retourna apparemment a luy la dessus, Car elle revint <choice><abbr>incontinam<hi rend="sup">t</hi></abbr><expan>incontinant</expan></choice>
+<lb n="8"/>apres dire que <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> du Saugey mandoit qu'il <del rend="strikethrough">y</del> avoit ecrit a <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>
+<lb n="9"/><choice><abbr>l'Arch.</abbr><expan>l'Archevesque</expan></choice> il y avoit trois Semaines pour sçavoir s'il falloit sonner
+<lb n="10"/>et pour d'autres choses et qu'il n'en avoit point encore eu de reponce</s>
+<s xml:id="o.j2.a1665.m11.s018"><lb n="11"/>Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Jeanne repliqua qu'il n'estoit point besoin d'ecrire a <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice>
+<lb n="12"/><choice><abbr>l'Arch.</abbr><expan>l'Archevesque</expan></choice> pour cela puisqu'il ne l'avoit point deffendu, Mais
+<lb n="13"/>que l'on voyoit bien que c'estoit luy seul qui faisoit tout cela, et
+<lb n="14"/>qu'il ne cherchoit qu'a amplifier les ordres.</s></p>
+<p><s xml:id="o.j2.a1665.m11.s019"><lb n="15"/>On se resolut la dessus de ne pas parler d'avantage de cette
+<lb n="16"/>sonnerie puisque ce seroit inutilement, &amp; l'on se contenta de
+<lb n="17"/>sonner nos deux petites cloches dans cette espace, &amp; le lendemain
+<lb n="18"/>a toutes les heures ou l'on doit sonner pour les Morts.</s></p>
+<p><s xml:id="o.j2.a1665.m11.s020"><lb n="19"/>Le Lundy <choice><abbr>2<hi rend="sup">e</hi></abbr><expan>second</expan></choice> Jour des Morts on chanta Matines &amp; Laudes
+<lb n="20"/>entieres au Chapitre comme le jour precedent.</s></p>
+<p><s xml:id="o.j2.a1665.m11.s021"><lb n="21"/>Apres la grande Messe l'on fit la Procession a l'entour du Chœur
+<lb n="22"/>en la maniere que l'on a accoutumé ce jour la, Mais en silence et
+<lb n="23"/>sans chant ny psalmodie, jusqu'a ce que l'on eust fait le tour des
+<lb n="24"/>bas costez que l'on commença les sept pseaumes sur le ton ordi<lb n="25" break="no"/>naire en decendant le degré du Chapitre qui va au Cimetiere,
+<lb n="26"/>ou estant arrivées <add place="above">toutes les Sœurs</add> <del rend="strikethrough">toutes les <choice><abbr>S<hi rend="sup">rs</hi></abbr><expan>Sœurs</expan></choice></del> se rangerent <add place="above">elles</add> dans le quarré qui
+<lb n="27"/>est beny dont trois costez estoient entierement remplis.</s>
+<s xml:id="o.j2.a1665.m11.s022">Au 3.
+<lb n="28"/>ou <choice><abbr>4<hi rend="sup">e</hi></abbr><expan>quatriesme</expan></choice> pseaume la procession commença a marcher pour s'en
+<lb n="29"/>retourner, l'on passa par l'ancien Chapitre ou il y a plusieurs
+<lb n="30"/>corps enterrez &amp; de la l'on entra dans la Cour pour gagner le
+<pb n="229" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509408j/f271.item"/><fw type="folio" place="top-right">136.</fw><lb n="1"/><note place="margin">3. 4. Novembre</note>
+<lb n="2"/>Chapitre par le petit degré qui y monte.</s>
+<s xml:id="o.j2.a1665.m11.s023">L'on acheva
+<lb n="3"/>la les sept pseaumes a genoux les deux Chœurs tournez l'un
+<lb n="4"/>devant l'autre, &amp; puis l'on chanta le <choice><abbr>R.</abbr><expan>Repons</expan></choice> <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera me</foreign></hi>
+<lb n="5"/><hi rend="underline"><foreign xml:lang="la" rend="underline">Domine de viis inferni</foreign></hi> &amp;c</s></p>
+<p><s xml:id="o.j2.a1665.m11.s024"><lb n="6"/>Apres None l'on chanta la Prose <hi rend="underline"><foreign xml:lang="la" rend="underline">Dies iræ dies illa</foreign></hi> &amp;c
+<lb n="7"/>dans la grande Galerie</s></p>
+<p><s xml:id="o.j2.a1665.m11.s025"><lb n="8"/>Le Mardy <choice><abbr>3<hi rend="sup">e</hi></abbr><expan>troisiesme</expan></choice> Jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Marceau l'on chanta Vespres
+<lb n="9"/>a la Chambre de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Joseph parce que la Mere Agnes se
+<lb n="10"/>trouvoit mal.</s>
+<s xml:id="o.j2.a1665.m11.s026">Et l'on etablit qu'a l'avenir on les chanteroit
+<lb n="11"/>tous les Dimanches &amp; toutes les festes soit en ce lieu soit a la
+<lb n="12"/>Chambre de la Mere Agnes.</s></p>
+<head><s xml:id="o.j2.a1665.m11.s027"><lb n="13"/>Lettre de la Mere Angelique de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jean <choice><abbr>Soup.</abbr><expan>Souprieure</expan></choice></s></head>
+<p type="piece"><s xml:id="o.j2.a1665.m11.s028"><lb n="14"/>Ce 4. Novembre <choice><orig>1664</orig><reg>1665</reg></choice>.</s></p>
+<p type="piece"><s xml:id="o.j2.a1665.m11.s029"><lb n="15"/>Je me derobe pour ecrire un mot car sous le pretexte d'une
+<lb n="16"/>petite maladie qui n'est qu'un grand rhume avec fievre on me
+<lb n="17"/>garde comme si j'estois tout a fait malade, et cependant je la
+<lb n="18"/>serois d'avantage si on m'ostoit la liberté de temoigner a <add place="above">N.</add> a quel
+<lb n="19"/>point nous ressentons la nouvelle obligation qu'on nous a appris
+<lb n="20"/>que nous luy avions de ce qu'il veille avec une charité et une
+<lb n="21"/>application continuelle a detourner tous les pieges qu'on nous
+<lb n="22"/>pourroit tendre sous les pretextes specieux d'accommodement.</s>
+<s xml:id="o.j2.a1665.m11.s030"><lb n="23"/>Nous avons tiré un grand avantage de nostre longue epreuve
+<lb n="24"/>en ce qu'elle nous a appris a connoistre Dieu et a connoistre les
+<pb n="230" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509408j/f272.item"/><lb n="1"/><note place="margin">5. Novembre</note>
+<lb n="2"/>hommes, en sorte que nous dirions de tout nostre cœur a Dieu
+<lb n="3"/>quand le Prophete ne nous l'auroit pas appris, <hi rend="underline"><foreign xml:lang="la" rend="underline">Da nobis auxi=</foreign></hi>
+<lb n="4"/><hi rend="underline"><foreign xml:lang="la" rend="underline">lium de tribulatione quia vana salus hominis</foreign></hi>.</s>
+<s xml:id="o.j2.a1665.m11.s031">Car nous n'a<lb n="5" break="no"/>vons plus d'autre opinion de toutes les propositions que les hom<lb n="6" break="no"/>mes font pour nostre salut, sinon qu'elles sont ou vaines ou trom<lb n="7" break="no"/>peuses parce que nous n'attendons de salut que du Sauveur, et
+<lb n="8"/>que nous sommes plus persuadées que jamais qu'il ne nous veut
+<lb n="9"/>point delivrer qu'en delivrant sa verité, et qu'estant captives
+<lb n="10"/>pour elle nous ne devons point attendre de liberté qu'avec elle
+<lb n="11"/>autrement nous nous croirions malheureuses qu'on nous procurast
+<lb n="12"/>quelque paix qui ne luy fust pas glorieuse.</s>
+<s xml:id="o.j2.a1665.m11.s032">Et il est impossible de
+<lb n="13"/>nous pouvoir plus resoudre a donner jamais quoy que ce soit pour
+<lb n="14"/>l'achetter apres avoir tant dit et que les autres l'ont tant dit pour
+<lb n="15"/>nous que nous estions epuisées dans les soumissions que nous avons
+<lb n="16"/>deja rendues.</s>
+<s xml:id="o.j2.a1665.m11.s033">Cela est si vray que tous ceux qui ont <del rend="strikethrough">de</del> la bonté
+<lb n="17"/>de porter nos interests ne sçauroient jamais exceder a en assurer
+<lb n="18"/>tous ceux qui en voudroient esperer quelque <del rend="strikethrough">ch</del> autre chose, &amp;
+<lb n="19"/>si ce sont des amis ils doivent croire que le plus grand bien <choice><abbr>q<hi rend="sup">ls</hi></abbr><expan>qu'ils</expan></choice>
+<lb n="20"/>nous puissent procurer est de nous conserver la paix veritable
+<lb n="21"/>de nostre conscience qui n'est nullement troublée par les menaces
+<lb n="22"/><del rend="strikethrough">ny</del> de la continuation ou de l'augmentation de nos peines, mais
+<lb n="23"/>qui le seroit etrangement s'il falloit qu'on nous demandast encore
+<lb n="24"/>quelque chose dans l'impuissance ou nous sommes d'avancer
+<lb n="25"/>encore un seul pas en ne voyant plus a nos pieds que des preci<lb n="26" break="no"/>pices.</s>
+<s xml:id="o.j2.a1665.m11.s034">Je parle en plurier parce que nous sçavons bien les <choice><abbr>sentim<hi rend="sup">s</hi></abbr><expan>sentimens</expan></choice>
+<lb n="27"/>de celles mesmes qui ne sçavent pas que l'on pense a quelque chose,
+<lb n="28"/>et que pour les quatre que nous sommes qui le sçavons nous
+<lb n="29"/>n'avons toutes que la mesme pensée.</s>
+<s xml:id="o.j2.a1665.m11.s035">Si Dieu nous a mises dans
+<lb n="30"/>l'epreuve de nostre foy, comme ces <choice><abbr>S<hi rend="sup">tes</hi></abbr><expan>Saintes</expan></choice> Vierges des premiers
+<pb n="231" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509408j/f273.item"/><fw type="folio" place="top-right">137.</fw><lb n="1"/><note place="margin">5. 6. Novembre</note>
+<lb n="2"/>siecles il faut tascher d'y imiter leur conduite, et quand ce seroit
+<lb n="3"/>un Apostre qui voudroit appliquer des remedes humains pour
+<lb n="4"/>guerir nos maux, nous aurions sujet de luy dire comme <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice>
+<lb n="5"/>Agathe, <hi rend="underline"><foreign xml:lang="la" rend="underline">habeo Dominum Jesum Christum qui solo sermone</foreign></hi>
+<lb n="6"/><hi rend="underline"><foreign xml:lang="la" rend="underline">restaurat universa</foreign></hi></s>
+<s xml:id="o.j2.a1665.m11.s036">Quand ce sera sa seule parole qui est la
+<lb n="7"/>verité mesme sans aucun melange d'equivoque et de deguisement
+<lb n="8"/>qui rompra nos chaisnes nous le benirons de nostre liberté, sinon
+<lb n="9"/>nous nous contenterons de le benir dans nostre captivité qui a
+<lb n="10"/>peut estre des avantages plus solides que nous n'en trouverions dans
+<lb n="11"/>un autre estat.</s>
+<s xml:id="o.j2.a1665.m11.s037">Priez seulement bien Dieu pour nous qu'il nous
+<lb n="12"/>fasse la grace d'en proffiter, et faittes nous celle de nous procurer
+<lb n="13"/>les prieres de tous les amis.</s></p>
+<head><s xml:id="o.j2.a1665.m11.s038"><lb n="14"/>Extrait d'un billet de la Mere Marie de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice> Madeleine Prieure. Sur le mesme sujet.</s></head>
+<p type="piece"><s xml:id="o.j2.a1665.m11.s039"><lb n="15"/>Du 6. Novembre <choice><orig>1664</orig><reg>1665</reg></choice>.</s></p>
+<p type="piece"><s xml:id="o.j2.a1665.m11.s040"><lb n="16"/>Toute la Communauté est dans la disposition de porter autant
+<lb n="17"/>qu'il plaira a Dieu l'estat ou nous sommes, et toutes les suites qu'il
+<lb n="18"/>pourra avoir, la paix et la joie qui se trouvent parmi nous sont
+<lb n="19"/>telles qu'elles nous etonnent quelques fois, et il n'y a rien de plus
+<lb n="20"/>capable de nous persuader que c'est pour la verité que nous souffrons
+<lb n="21"/>et que nous ne devons point desirer d'estre delivrées que par elle et
+<lb n="22"/>avec elle.</s>
+<s xml:id="o.j2.a1665.m11.s041">Je ne voy rien qui soit capable de troubler nostre paix
+<lb n="23"/>que les nouvelles propositions d'accommodement.</s>
+<s xml:id="o.j2.a1665.m11.s042">C'est ce qui me fait
+<lb n="24"/>prendre la liberté de temoigner a N. combien nous luy sommes
+<lb n="25"/>obligées de la grace qu'il nous a faitte de vouloir bien nous delivrer
+<lb n="26"/>de prendre part dans tous les traitez qui se pourroient faire a
+<lb n="27"/>l'avenir.</s>
+<s xml:id="o.j2.a1665.m11.s043">J'ay un si grand ressentiment de la charité qu'il nous
+<lb n="28"/>a faitte en cette occasion que je voudrois luy pouvoir ouvrir mon
+<pb n="232" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509408j/f274.item"/><lb n="1"/><note place="margin">12. 16. 17. <choice><abbr>Novemb.</abbr><expan>Novembre</expan></choice></note>
+<lb n="2"/>cœur pour luy faire voir la reconnoissance que j'y conserveray
+<lb n="3"/>toute ma vie pour une si grande faveur.</s>
+<s xml:id="o.j2.a1665.m11.s044">Je me recommande
+<lb n="4"/><choice><abbr>th.</abbr><expan>tres humblement</expan></choice> a ses prieres, &amp; a celles de nos autres amis &amp;c</s></p>
+<p><s xml:id="o.j2.a1665.m11.s045"><lb n="5"/>Le Jeudy <choice><abbr>12<hi rend="sup">e</hi></abbr><expan>douziesme</expan></choice> <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> Hilaire revint de Paris qui dit a La Mere
+<lb n="6"/>Prieure qu'il avoit veu <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Arch.</abbr><expan>l'Archevesque</expan></choice> a qui il avoit fait ses plaintes
+<lb n="7"/>de ce que la <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Dorothée n'envoyoit rien icy de tout ce qu'on deman<lb n="8" break="no"/>doit, &amp; ne luy vouloit point donner d'argent quoy qu'il eust
+<lb n="9"/>fait plusieurs voyages expres a Paris pour luy en aller demander</s>
+<s xml:id="o.j2.a1665.m11.s046"><lb n="10"/>A quoy <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Arch.</abbr><expan>l'Archevesque</expan></choice> avoit repondu qu'on alloit conclure les affaires
+<lb n="11"/>de <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> que toutes choses seroient resolues dans la Semaine, et
+<lb n="12"/>qu'apres cela il le reverroit et donneroit ordre aux choses.</s></p>
+<p><s xml:id="o.j2.a1665.m11.s047"><lb n="13"/>Le Lundy <choice><abbr>16<hi rend="sup">e</hi></abbr><expan>seiziesme</expan></choice> La touriere dit a Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> francoise Ludgarde qu'elle
+<lb n="14"/>venoit d'apprendre une bonne nouvelle qu'elle la prioit d'aller dire
+<lb n="15"/>a Madame la Mere Prieure (c'est comme elle la nommoit toujours)</s>
+<s xml:id="o.j2.a1665.m11.s048"><lb n="16"/>Que l'on venoit de lire une lettre dans laquelle on mandoit que le
+<lb n="17"/>Roy avoit enfin desisté de vouloir donner une Abbesse et avoit
+<lb n="18"/>ordonné de faire election.</s>
+<s xml:id="o.j2.a1665.m11.s049">Ce sont ces termes, et tout ce que l'on
+<lb n="19"/>en pust apprendre ce soir ne l'en ayant pas voulu interroger
+<lb n="20"/>d'avantage.</s></p>
+<p><s xml:id="o.j2.a1665.m11.s050"><lb n="21"/>Le Mardy <choice><abbr>17<hi rend="sup">e</hi></abbr><expan>dixseptiesme</expan></choice> Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Angelique de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice> Jean fut au tour
+<lb n="22"/>parler a <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> Hilaire (la <choice><abbr>M.</abbr><expan>Mere</expan></choice> Prieure se trouvoit mal) pour sçavoir
+<lb n="23"/>la verité de cette nouvelle.</s>
+<s xml:id="o.j2.a1665.m11.s051"><choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> Hilaire luy <add place="above">dit</add> qu'il estoit vray que
+<lb n="24"/>la <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Dorothée luy avoit ecrit un billet le soir precedent datté
+<lb n="25"/>du mesme jour a dix heures du matin par lequel elle luy man<lb n="26" break="no"/>doit que le Roy avoit enfin desisté de vouloir donner une Abbesse
+<lb n="27"/>et qu'il leur avoit commandé de faire election entre elles
+<pb n="233" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509408j/f275.item"/><fw type="folio" place="top-right">138.</fw><lb n="1"/><note place="margin">17. Novembre</note>
+<lb n="2"/>A quoy Monseigneur alloit travailler incessamment.</s>
+<s xml:id="o.j2.a1665.m11.s052">Je ne sçay si
+<lb n="3"/>ce sont les propres termes car nous ne les avons retenus que de me<lb n="4" break="no"/>moire n'ayant point veu ce billet.</s>
+<s xml:id="o.j2.a1665.m11.s053">Que depuis cette premiere nouvelle
+<lb n="5"/>son garçon a luy Sieur Hilaire estoit encore revenu de Paris fort
+<lb n="6"/>tard qui avoit rapporté de bouche qu'il avoit appris dans le faux<lb n="7" break="no"/>bourg qu'il y avoit ce jour la grande Ceremonie a Port Royal, que
+<lb n="8"/><choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'Archevesque y chantoit la grande Messe et y faisoit faire
+<lb n="9"/>l'election, et que la bonne femme Blesine luy avoit dit que c'estoit
+<lb n="10"/>la <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Dorothée qui estoit Abbesse, qu'elle mesme l'avoit veue a l'Eglise</s>
+<s xml:id="o.j2.a1665.m11.s054"><lb n="11"/><choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Laurent qui estoit present fit l'ignorant de cette election
+<lb n="12"/>et dit qu'il y avoit peu d'apparence que cette nouvelle fut vraie
+<lb n="13"/>puis que le billet de la <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Dorothée n'en disoit rien quoy qu'il fut
+<lb n="14"/>datté de dix heures du matin.</s>
+<s xml:id="o.j2.a1665.m11.s055">Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Angelique repondit qu'il
+<lb n="15"/>estoit fort faisable qu'elle eust ecrit ce billet en attendant <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> <choice><abbr>l'Arch.</abbr><expan>l'Archevesque</expan></choice>
+<lb n="16"/>et qu'ayant mandé qu'il alloit travailler incessamment a cette
+<lb n="17"/>election, il n'auroit eu besoin <del rend="strikethrough">n'y</del> <add place="above">de</add> beaucoup de temps ny de beaucoup
+<lb n="18"/>de peine pour recevoir les suffrages de neuf filles qui entreprenoient
+<lb n="19"/>de faire seules une election.</s>
+<s xml:id="o.j2.a1665.m11.s056">Il dit que c'estoit assurement un fort
+<lb n="20"/>grand avantage pour nostre Maison que le Roy eust desisté de
+<lb n="21"/>vouloir nommer une Abbesse, et qu'on estoit fort obligé a <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de
+<lb n="22"/>Paris de s'estre employé pour cela de tout son pouvoir.</s>
+<s xml:id="o.j2.a1665.m11.s057">Elle repondit
+<lb n="23"/>que c'estoit en effet un mal que Dieu avoit detourné.</s></p>
+<p><s xml:id="o.j2.a1665.m11.s058"><lb n="24"/>En suite de cela la touriere entra pour accompagner une charette
+<lb n="25"/>comme elle fait toujours.</s>
+<s xml:id="o.j2.a1665.m11.s059">Aussi tost qu'elle vit Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Angelique
+<lb n="26"/>elle luy temoigna qu'elle estoit bien surprise que la bonne nouvelle
+<lb n="27"/>qu'elle nous avoit mandée la veille fut suivie d'une autre qui
+<lb n="28"/>ne nous plairoit pas tant.</s>
+<s xml:id="o.j2.a1665.m11.s060">Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Angelique repondit qu'au moins
+<lb n="29"/>elle ne nous surprenoit pas trop, parce que nous avions bien cru que
+<lb n="30"/>les choses en pourroient venir la, et que nous les avions preveues &amp;
+<pb n="234" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509408j/f276.item"/><lb n="1"/><note place="margin">17. 19. 21. Novembre</note>
+<lb n="2"/>prevenues il y avoit longtemps par une protestation que nous
+<lb n="3"/><del rend="strikethrough">luy</del> avions faittes et signée et qu'il y <add place="above">avoit</add> <del rend="strikethrough">a</del> plus d'un an qui estoit
+<lb n="4"/>entre les mains de tout le monde par laquelle nous nous oppo<lb n="5" break="no"/>sions toutes d'un accord par avance a une telle election et a ses
+<lb n="6"/>suittes, Et que la <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Dorothée aussi bien que celles qui l'avoient
+<lb n="7"/>eleue y avoit signé comme nous et avoient desavoué des lors
+<lb n="8"/>tout ce qu'elles font a present.</s>
+<s xml:id="o.j2.a1665.m11.s061">Cela surprit cette femme qui dit
+<lb n="9"/>avec etonnement. Mais que dittes vous donc de la <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Dorothée
+<lb n="10"/>apres cela?</s>
+<s xml:id="o.j2.a1665.m11.s062">Je dis qu'elle fait grand pitié qu'elle se charge d'une
+<lb n="11"/>fort mechante affaire, et que la pauvre fille sans qu'elle y pense
+<lb n="12"/>est excommuniée selon les Canons d'entrer de la sorte par une
+<lb n="13"/>election illegitime dans une charge qui ne luy appartient pas.</s>
+<s xml:id="o.j2.a1665.m11.s063"><lb n="14"/>Que l'injustice est si visible dans toute cette affaire &amp; les moyens <add place="above">qu'on</add>
+<lb n="15"/><add place="margin">y employe</add> si irreguliers que s'il venoit un meilleur temps nostre cause
+<lb n="16"/>seroit bien tost jugée.</s>
+<s xml:id="o.j2.a1665.m11.s064">Cela fut dit a dessein que cette femme
+<lb n="17"/>si elle vouloit en rendit conte a <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> du Saugey quand il seroit
+<lb n="18"/>de retour de Paris ou il estoit allé la veille.</s></p>
+<p><s xml:id="o.j2.a1665.m11.s065"><lb n="19"/>Un de nos Gardes qui en revint ce jour la confirma encore
+<lb n="20"/>la nouvelle, Mais ce ne fut qu'a nos gens et non pas a nous.</s>
+<s xml:id="o.j2.a1665.m11.s066">Il fut
+<lb n="21"/>dire a nos Jardiniers de se rejouir, qu'ils avoient une Abbesse</s>
+<s xml:id="o.j2.a1665.m11.s067"><lb n="22"/><del rend="strikethrough">A quoy</del> Ils repondirent fort bien qu'elle n'estoit pas pour eux et
+<lb n="23"/>qu'ils ne pensoient pas qu'elle pretendit jamais venir ceans.</s></p>
+<p><s xml:id="o.j2.a1665.m11.s068"><lb n="24"/>Le Joudy 19. <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> du Saugey revint de Paris qui rap<lb n="25" break="no"/>porta les mesmes choses touchant l'election de la <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Dorothée,
+<lb n="26"/>et qu'il y avoit deja sept filles receues dans la maison et
+<lb n="27"/>plusieurs autres qu'on recevroit bien tost.<note place="margin">La <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Dorothée ecrivit aussi elle mesme a <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> Hilaire et luy manda que le sort estoit tombé sur la plus chetive de toutes</note></s></p>
+<p><s xml:id="o.j2.a1665.m11.s069"><lb n="28"/>Le Samedy <choice><abbr>21<hi rend="sup">e</hi></abbr><expan>vingt et uniesme</expan></choice> <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Laurens en revint aussy.</s>
+<s xml:id="o.j2.a1665.m11.s070">Il passa
+<lb n="29"/>au tour la reponce de la Mere Eugenie a une lettre que Ma <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice>
+<lb n="30"/><choice><abbr>Marg.</abbr><expan>Marguerite</expan></choice> Angelique luy avoit ecrite le <choice><abbr>24<hi rend="sup">e</hi></abbr><expan>vingt quatriesme</expan></choice> Septembre &amp; envoyée
+<pb n="235" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509408j/f277.item"/><fw type="folio" place="top-right">139.</fw><lb n="1"/><note place="margin">21. Novembre</note>
+<lb n="2"/>par un Garde le 29. du mesme Mois comme il a esté dit en
+<lb n="3"/>son lieu.</s>
+<s xml:id="o.j2.a1665.m11.s071">Voicy la reponce de la Mere Eugenie.</s></p>
+<p type="piece"><s xml:id="o.j2.a1665.m11.s072"><lb n="4"/><hi rend="underline">Vive Jesus</hi></s></p>
+<p type="piece"><s xml:id="o.j2.a1665.m11.s073"><lb n="5"/>Ma tres chere Sœur De Port Royal de Paris Ce 13. Novembre <choice><orig>1664</orig><reg>1665</reg></choice>.</s></p>
+<p type="piece"><s xml:id="o.j2.a1665.m11.s074"><lb n="6"/>Pour repondre aux principales choses que vous avez pris la
+<lb n="7"/>peine de m'ecrire je vous envoye un Memoire de ce que vous avez
+<lb n="8"/>receu a <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> des Champs dans lequel l'on peut remarquer
+<lb n="9"/>qu'assurement nos bonnes Sœurs flavie et Dorothée n'ont
+<lb n="10"/>point manqué de charité dans le partage qu'elles ont fait des
+<lb n="11"/>hardes et des biens de la maison, et elles peuvent dire avec
+<lb n="12"/>verité que si elles <add place="above">ont</add> pris la meilleure part c'est quand elles se
+<lb n="13"/>sont soumises a l'Eglise, et qu'elles ont obey, c'est un bien qui vous
+<lb n="14"/>a esté offert et dont elles vous ont souvent souhaitté la jouissance
+<lb n="15"/>aussi bien que celle qui est de toute son affection</s></p>
+<p type="piece"><s xml:id="o.j2.a1665.m11.s075"><lb n="16"/>Ma tres chere Sœur Vostre tres humble &amp; affectionnée Servante en <choice><abbr>N.S.</abbr><expan>Nostre Seigneur</expan></choice> <choice><abbr>S<hi rend="sup">r</hi></abbr><expan>Sœur</expan></choice> Louyse Eugenie De fontaines Dieu soit beny.</s></p>
+<p type="piece"><s xml:id="o.j2.a1665.m11.s076"><lb n="17"/>Nous avons receu vostre lettre en datte du 24. Septembre que
+<lb n="18"/>plus d'un mois apres,</s>
+<s xml:id="o.j2.a1665.m11.s077">Cela a empesché que nostre reponce n'ait
+<lb n="19"/>esté plustost faite ayant aussy esté obligée d'attendre le
+<lb n="20"/>Memoire qui y est joint.</s></p>
+<p><s xml:id="o.j2.a1665.m11.s078"><lb n="21"/>Il n'y avoit point de dessus au Memoire, Mais sur la
+<lb n="22"/>lettre estoit ecrit. A Ma tres chere Sœur en <choice><abbr>N<hi rend="sup">re</hi></abbr><expan>Nostre</expan></choice> Seigneur
+<lb n="23"/>Ma chere Sœur Marguerite Angelique du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Esprit.</s>
+<pb n="236" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509408j/f278.item"/><lb n="1"/><note place="margin">21. Novembre</note></p>
+<head><s xml:id="o.j2.a1665.m11.s079"><lb n="2"/>Memoire des hardes que nous avons envoyées a Port Royal des Champs depuis le <choice><abbr>4<hi rend="sup">e</hi></abbr><expan>quatriesme</expan></choice> Juillet dernier que nos Sœurs y ont esté transferées.</s></head>
+<head><s xml:id="o.j2.a1665.m11.s080"><lb n="3"/>Premierement</s></head>
+<list>
+<item><s xml:id="o.j2.a1665.m11.s081"><lb n="4"/>Cent quatre vint dix huit Couvertures.</s></item>
+<item><s xml:id="o.j2.a1665.m11.s082"><lb n="5"/>Plus vint Matelats</s></item>
+<item><s xml:id="o.j2.a1665.m11.s083"><lb n="6"/>Plus trente quatre paillaces</s></item>
+<item><s xml:id="o.j2.a1665.m11.s084"><lb n="7"/>Plus cinquante deux blanchets</s></item>
+<item><s xml:id="o.j2.a1665.m11.s085"><lb n="8"/>Plus cinquante huit oreillers de plume</s></item>
+<item><s xml:id="o.j2.a1665.m11.s086"><lb n="9"/>Plus seize chevets de plume</s></item>
+<item><s xml:id="o.j2.a1665.m11.s087"><lb n="10"/>Plus quarente chevets de paille</s></item>
+<item><s xml:id="o.j2.a1665.m11.s088"><lb n="11"/>Plus sept bois de lit</s></item>
+<item><s xml:id="o.j2.a1665.m11.s089"><lb n="12"/>Plus vint six bois de lits de Cellules</s></item>
+<item><s xml:id="o.j2.a1665.m11.s090"><lb n="13"/>Plus six tours de lit</s></item>
+<item><s xml:id="o.j2.a1665.m11.s091"><lb n="14"/>Plus une douzaine de tables de Cellules</s></item>
+<item><s xml:id="o.j2.a1665.m11.s092"><lb n="15"/>Plus une douzaine de chaises.</s></item>
+</list>
+<head><s xml:id="o.j2.a1665.m11.s093"><lb n="16"/>Linge</s></head>
+<list>
+<item><s xml:id="o.j2.a1665.m11.s094"><lb n="17"/>Cinquante six Draps</s></item>
+<item><s xml:id="o.j2.a1665.m11.s095"><lb n="18"/>Plus quarente douzaine de chemises</s></item>
+<item><s xml:id="o.j2.a1665.m11.s096"><lb n="19"/>Plus quarente trois douzaines de toeques</s></item>
+<item><s xml:id="o.j2.a1665.m11.s097"><lb n="20"/>Plus soixante douzaine de Mouchoirs</s></item>
+<item><s xml:id="o.j2.a1665.m11.s098"><lb n="21"/>Plus vint six douzaine de Cornettes</s></item>
+<item><s xml:id="o.j2.a1665.m11.s099"><lb n="22"/>Plus cinquante six douzaine de bandeaux</s></item>
+<item><s xml:id="o.j2.a1665.m11.s100"><lb n="23"/>Plus deux douzaines de tayes d'oreiller</s></item>
+<item><s xml:id="o.j2.a1665.m11.s101"><lb n="24"/>Plus trois douzaines de Chauffoirs</s></item>
+<item><s xml:id="o.j2.a1665.m11.s102"><lb n="25"/>Plus six Nappes</s></item>
+<item><s xml:id="o.j2.a1665.m11.s103"><lb n="26"/>Plus quinze douzaines de Serviettes</s></item>
+<item><s xml:id="o.j2.a1665.m11.s104"><lb n="27"/>Plus une douzaine de tabliers.</s></item>
+</list>
+<p type="piece"><s xml:id="o.j2.a1665.m11.s105"><lb n="28"/>Voila cy dessus ce que nous avons pû nombrer des hardes
+<pb n="237" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509408j/f279.item"/><fw type="folio" place="top-right">140.</fw><lb n="1"/><note place="margin">21. Novembre</note>
+<lb n="2"/>qui ont esté envoyées a Port Royal qui n'est qu'une partie de
+<lb n="3"/>ce qui y a esté porté;</s>
+<s xml:id="o.j2.a1665.m11.s106">Car outre qu'il n'est pas sorti six Religieuses
+<lb n="4"/>de toutes celles qui y sont allées qui ne fussent chargées de telle sorte
+<lb n="5"/>tout autour d'elles qu'elles ne se pouvoient presque remuer, jusqu'a
+<lb n="6"/>des habits les uns sur les autres, Ce qu'on a fort bien sceu &amp; veu,
+<lb n="7"/>elles avoient outre cela de grands sacs en leurs mains tous pleins
+<lb n="8"/>de ce qu'il leur a plu;</s>
+<s xml:id="o.j2.a1665.m11.s107">Et de plus une grande partie avoient encore
+<lb n="9"/>des pacquets sous leurs bras, de linge de livres et autres choses
+<lb n="10"/>dont nous ne sçavons ny le conte ny la qualité que par soupçon.</s>
+<s xml:id="o.j2.a1665.m11.s108"><lb n="11"/>Et puis elles font courir des Inventaires de ce qu'elles disent avoir
+<lb n="12"/>laissé, apres l'avoir peut estre emporté dans cette confusion qui est
+<lb n="13"/>cause qu'on ne trouve qu'une partie de tout ce qu'elles disent:</s>
+<s xml:id="o.j2.a1665.m11.s109"><lb n="14"/>Et les Coffres du nombre de ceux qu'on avoit marquez pour
+<lb n="15"/>envoyer, et qui n'ont pas esté envoyez sont dans la maison d'ou
+<lb n="16"/>rien n'a esté osté de nostre part et tout ce qui est demeuré
+<lb n="17"/>se trouvera.</s></p>
+<p type="piece"><s xml:id="o.j2.a1665.m11.s110"><lb n="18"/>Outre ce qu'elles emporterent donc ainsy sur elles chacune d'elles
+<lb n="19"/>avoit encore fait un gros pacquet de tout ce qui luy avoit plu, <choice><abbr>come</abbr><expan>comme</expan></choice>
+<lb n="20"/>de tout l'emmeublement de sa Cellule et d'une multitude de
+<lb n="21"/>toutes sortes de petites commoditez que nous n'avons pas pu
+<lb n="22"/>marquer ny nombrer parce qu'on nous pressoit incessamment
+<lb n="23"/>d'envoyer ces hardes.</s>
+<s xml:id="o.j2.a1665.m11.s111">Incontinent apres leur depart on leur a
+<lb n="24"/>envoyé dix Chariots chargez &amp; six Charettes qui peuvent
+<lb n="25"/>faire comprendre qu'on ne leur a pas envoyé peu de chose.</s>
+<s xml:id="o.j2.a1665.m11.s112">Le
+<lb n="26"/>jour qu'elles partirent &amp; le lendemain 4. &amp; 5. de Juillet on
+<lb n="27"/>leur envoya vint &amp; un gros pacquets qu'elles avoient aussy
+<lb n="28"/>fait et que nous ne visitasmes point parce qu'on ne nous l'avoit
+<lb n="29"/>pas encore ordonné, et une partie estoit presque chacun de la
+<lb n="30"/>charge de deux hommes.</s>
+<s xml:id="o.j2.a1665.m11.s113">A present elles ne font pas memoire
+<pb n="238" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509408j/f280.item"/><lb n="1"/><note place="margin">21. Novembre</note>
+<lb n="2"/>de tout cela sur cet Inventaire qu'elles font courir,</s>
+<s xml:id="o.j2.a1665.m11.s114">Mais nous
+<lb n="3"/>pouvons juger de la quantité de hardes qui estoient dans ces
+<lb n="4"/>pacquets non visitez, parce que nous avons veu dans tous les
+<lb n="5"/>autres que nous avons visitez depuis ceux la, et qu'elles avoient
+<lb n="6"/>fait en mesme temps ou il y avoit une grande quantité de hardes
+<lb n="7"/>et de toutes sortes d'accommodemens desquels nous avons osté
+<lb n="8"/>ce qu'on nous a ordonné, comme certains livres et Ecrits et
+<lb n="9"/>autres choses qui estoient en abondance et superfluité, ainsy
+<lb n="10"/>que du fil de toutes façons, parce que nous sçavions qu'elles
+<lb n="11"/>alloient en lieu qui n'en estoit pas degarny et qu'elles ne nous en
+<lb n="12"/>laissoient point du tout.</s>
+<s xml:id="o.j2.a1665.m11.s115">Il faut <del rend="strikethrough">encore</del> ajouter avec cela
+<lb n="13"/>qu'on leur a encore envoyé jusqu'a huit ou neuf Coffres que <choice><abbr>g<hi rend="sup">des</hi></abbr><expan>grandes</expan></choice>
+<lb n="14"/>Cassettes pleines dont on n'a visité qu'une partie avec plusieurs
+<lb n="15"/>petites Cassettes.</s>
+<s xml:id="o.j2.a1665.m11.s116">Comme aussi presque toute la Roberie dont il
+<lb n="16"/>n'est quasi rien demeuré, et il n'y a gueres de <choice><abbr>R<hi rend="sup">ses</hi></abbr><expan>Religieuses</expan></choice> qui n'ayent
+<lb n="17"/>chacune trois paires d'habits et la plus grande partie tous neufs.</s>
+<s xml:id="o.j2.a1665.m11.s117"><lb n="18"/>L'on a aussi envoyé plus de vint cinq douzaines de chemises
+<lb n="19"/>de serge pour celles qui en portent, et il faut bien aussi qu'elles
+<lb n="20"/>aient emporté le tour de lit de la Mere Madeleine de <choice><abbr>S<hi rend="sup">te</hi></abbr><expan>Sainte</expan></choice>
+<lb n="21"/>Agnes car on ne l'a jamais pû trouver non plus que son
+<lb n="22"/>lit d'esté de petite toile grise, et nous l'avons certainement
+<lb n="23"/>renvoyé,</s>
+<s xml:id="o.j2.a1665.m11.s118">Mais l'on en renvoyera neantmoins un autre
+<lb n="24"/>d'estoffe.</s></p>
+<p><s xml:id="o.j2.a1665.m11.s119"><lb n="25"/>Sans toutes ces hardes que nous venons de marquer et
+<lb n="26"/>toutes les autres qui suivent apres l'on sçait bien assurement
+<lb n="27"/>qu'on avoit osté grande quantité de hardes de la Maison de
+<lb n="28"/>toutes les natures longtemps auparavant le depart de
+<lb n="29"/>celles qui ont esté envoyées en d'autres <choice><abbr>M<hi rend="sup">res</hi></abbr><expan>Monasteres</expan></choice> et qu'on a
+<lb n="30"/>confiées dans des maisons d'amis dont l'on a a present
+<pb n="239" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509408j/f281.item"/><fw type="folio" place="top-right">141.</fw><lb n="1"/><note place="margin">21. Novembre</note>
+<lb n="2"/>ramené une partie a <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> des Champs:</s>
+<s xml:id="o.j2.a1665.m11.s120">Et l'on a remené
+<lb n="3"/>a ce qu'on nous assure huit ou dix chariots de plusieurs
+<lb n="4"/>endroits sans ce qui est encore demeuré dans ces maisons
+<lb n="5"/>d'amis.</s>
+<s xml:id="o.j2.a1665.m11.s121">Et c'est ce qui donne lieu de ne s'inquietter pas tant
+<lb n="6"/>des plaintes que l'on fait de dire que l'on manque de tant
+<lb n="7"/>de choses puisqu'on a trop bien preveu a cela en <del rend="strikethrough">tant de</del><add place="above">toutes</add>
+<lb n="8"/>manieres dans le temps qu'on l'a pû, et que l'on prevoyoit
+<lb n="9"/>l'estat ou l'on s'est voulu reduire a present.</s></p>
+<p><s xml:id="o.j2.a1665.m11.s122"><lb n="10"/>Nous n'avons point trouvé ces quantitez de voiles teints
+<lb n="11"/>et a teindre que l'on mande dans le Memoire que l'on a
+<lb n="12"/>envoyé a la <choice><abbr>R<hi rend="sup">de</hi></abbr><expan>Reverende</expan></choice> Mere Eugenie quoy qu'il y en ait.</s>
+<s xml:id="o.j2.a1665.m11.s123">Mais
+<lb n="13"/>comme nous ne sçavons pas la teinture, et que nous n'avons
+<lb n="14"/>pas le temps de nous y amuser l'on fera achetter de la toile
+<lb n="15"/>et de la teinture pour envoyer a <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> ou les <choice><abbr>R<hi rend="sup">ses</hi></abbr><expan>Religieuses</expan></choice> sont en plus
+<lb n="16"/>grand nombre, et ou elles peuvent plus commodement les
+<lb n="17"/>faire et les teindre.</s>
+<s xml:id="o.j2.a1665.m11.s124">L'on dit la mesme chose pour les souliers
+<lb n="18"/>et il n'y <add place="above">en</add> a pas icy la moitié de ce que l'on mande,</s>
+<s xml:id="o.j2.a1665.m11.s125">Mais l'on
+<lb n="19"/>a deux Cordonniers a <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> avec le cuir et tout ce qu'il faut
+<lb n="20"/>pour en faire de neufs, &amp; <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> Hilaire est la qui pourvoit
+<lb n="21"/>a tout ce qui pourroit manquer pour ce regard, comme il
+<lb n="22"/>fait pour toutes les autres choses necessaires de la maison.</s></p>
+<p><s xml:id="o.j2.a1665.m11.s126"><lb n="23"/>L'on avoue bien qu'on n'a pas envoyé plusieurs choses a
+<lb n="24"/>proportion des personnes qui sont allées a <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> comme des
+<lb n="25"/>bois de lit, des tables, des chaises et quelques autres choses.</s>
+<s xml:id="o.j2.a1665.m11.s127"><lb n="26"/>La raison est qu'on n'a pas voulu degarnir entierement cette
+<lb n="27"/>maison de toutes ces choses, d'autant qu'elle n'est pas pour
+<lb n="28"/>demeurer vuide et que l'on sçait que <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> estoit garny d'une
+<lb n="29"/>grande partie de tout cela, et que pour y suppléer si l'on
+<lb n="30"/>en manquoit l'on a mandé au Menuisier qui y demeure de
+<pb n="240" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509408j/f282.item"/><lb n="1"/><note place="margin">21. Novembre</note>
+<lb n="2"/>faire des bois de lits de Cellules s'il en falloit encore,</s>
+<s xml:id="o.j2.a1665.m11.s128"><lb n="3"/>Car pour des chaises il y en a apparemment plus qu'il
+<lb n="4"/>n'en faut de reste du grand nombre de personnes tant <choice><abbr>R<hi rend="sup">ses</hi></abbr><expan>Religieuses</expan></choice>
+<lb n="5"/>que pensionnaires qui y ont esté et qui n'ont pas emporté
+<lb n="6"/>les chaises.</s></p>
+<p><s xml:id="o.j2.a1665.m11.s129"><lb n="7"/>Nous avons envoyé quarente aulnes de toile pour faire
+<lb n="8"/>des paillaces s'il en manquoit, ou autre gros linge de Cuisine.</s>
+<s xml:id="o.j2.a1665.m11.s130"><lb n="9"/>Outre plus de quarente aulnes <add place="above">que nos <choice><abbr>S<hi rend="sup">rs</hi></abbr><expan>Sœurs</expan></choice></add> avoient emportées avec
+<lb n="10"/>leurs hardes quoy que l'on sçache bien que <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> est assez gar<lb n="11" break="no"/>ny encore que l'on veuille faire croire le contraire.</s></p>
+<p><s xml:id="o.j2.a1665.m11.s131"><lb n="12"/>Nous avons aussy envoyé de la vaisselle d'estain, et l'on en
+<lb n="13"/>pourra dire le nombre quand on aura retrouvé le Memoire
+<lb n="14"/>qui a esté egaré ou plusieurs autres choses sont encore marquées,
+<lb n="15"/>et dont nous ne parlons pas icy parce qu'on ne le peut faire
+<lb n="16"/>avec certitude.</s></p>
+<p><s xml:id="o.j2.a1665.m11.s132"><lb n="17"/>Les lanternes que nous avons envoyées et qu'on a receues
+<lb n="18"/>comme une insulte de nostre part, ont esté envoyées sans nul
+<lb n="19"/>autre dessein que sur ce qu'on a demandé plusieurs fois les
+<lb n="20"/>lanternes qui estoient demeurées dans les Cellules:</s>
+<s xml:id="o.j2.a1665.m11.s133">On les a
+<lb n="21"/>cherchées et fait nettoyer, et envoyées fort simplement pour sa<lb n="22" break="no"/>tisfaire a ce que l'on demandoit;</s>
+<s xml:id="o.j2.a1665.m11.s134">Mais pour les neuves qu'on <choice><abbr>n<hi rend="sup">s</hi></abbr><expan>nous</expan></choice>
+<lb n="23"/>reproche tant on n'en a pas trouvé la quantité qu'on dit, mais
+<lb n="24"/>tres peu.</s>
+<s xml:id="o.j2.a1665.m11.s135">Il est vray que l'on s'est resolu de les garder n'ayant
+<lb n="25"/>plus de personnes icy qui les puissent faire, et qu'on n'en a pas
+<lb n="26"/>le temps, joint que plusieurs les sçavent faire a <choice><abbr>P.R.</abbr><expan>Port Royal</expan></choice> ou l'on a
+<lb n="27"/>des mestiers pour cela et ou l'on en peut encore envoyer comme
+<lb n="28"/><choice><abbr>Ma S<hi rend="sup">r</hi></abbr><expan>Ma Sœur</expan></choice> <choice><abbr>Ang.</abbr><expan>Angelique</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Alexis a temoigné en desirer.</s>
+<s xml:id="o.j2.a1665.m11.s136">Mais la perte
+<lb n="29"/>de son Memoire qu'on ne sçait ce qu'il est devenu est cause
+<lb n="30"/>qu'on a differé jusqu'a present, et il y a assez longtemps
+<pb n="241" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509408j/f283.item"/><fw type="folio" place="top-right">142.</fw><lb n="1"/><note place="margin">21. Novembre</note>
+<lb n="2"/>qu'on a mandé par <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> Hilaire qu'on en renvoyast un autre,
+<lb n="3"/>Ce qu'on n'a pas encore fait.</s></p>
+<p><s xml:id="o.j2.a1665.m11.s137"><lb n="4"/>L'on est dans le dessein d'envoyer la plus grande partie de tous
+<lb n="5"/>les Mestiers pour faire divers ouvrages, dequoy nous avons demandé
+<lb n="6"/>permission pour leur accommodement et leur satisfaction, parce
+<lb n="7"/>qu'on aime a s'exercer au travail et qu'on en a besoin pour l'utilité
+<lb n="8"/>de plusieurs choses.</s></p>
+<p><s xml:id="o.j2.a1665.m11.s138"><lb n="9"/>L'on s'attend bien encore qu'apres qu'on aura pû voir et conter
+<lb n="10"/>tout ce qui reste dans la Maison si l'on trouve autant de linge que
+<lb n="11"/>nos <choice><abbr>S<hi rend="sup">rs</hi></abbr><expan>Sœurs</expan></choice> en ont marqué dans leur <del rend="strikethrough">liste</del> lettre a la <add place="above"><choice><abbr>R<hi rend="sup">de</hi></abbr><expan>Reverende</expan></choice></add> Mere Eugenie qu'on
+<lb n="12"/>en envoyera encore et d'autres choses de mesme si elles se trouvent.</s>
+<s xml:id="o.j2.a1665.m11.s139"><lb n="13"/>On n'a pas encore eu le temps de tout voir ny de tout considerer
+<lb n="14"/>ayant toujours esté surchargées d'affaires depuis leur depart a
+<lb n="15"/>cause du peu que nous sommes et des observances et offices ou il
+<lb n="16"/>faut assister continuellement,</s>
+<s xml:id="o.j2.a1665.m11.s140">Ce qu'elles sçavent bien &amp; qui nous
+<lb n="17"/>devroit servir <add place="above">de veritable</add> <del rend="strikethrough">d'</del>excuse de ce que nous sommes un peu longues a
+<lb n="18"/>envoyer si elles avoient encore quelque bonté pour nous, sçachant
+<lb n="19"/>comme elles font l'extreme embarras ou elles nous ont laissées,
+<lb n="20"/>ayant fermé toutes choses Coffres, Ormoires et lieux ou les choses
+<lb n="21"/>sont renfermées sans avoir laissé ny enseigné les clefs.</s>
+<s xml:id="o.j2.a1665.m11.s141">Ce qui
+<lb n="22"/>nous a donné des peines et des embarras incroyables, et bien de la
+<lb n="23"/>depence.</s>
+<s xml:id="o.j2.a1665.m11.s142">Et fait faire contre la Closture ce a quoy elles nous ont
+<lb n="24"/>obligées estant contraintes de faire souvent entrer le Serrurier
+<lb n="25"/>au dedans pour lever les serrures &amp; faire des clefs neuves.</s></p>
+<p><s xml:id="o.j2.a1665.m11.s143"><lb n="26"/>Toute la maniere si rude qu'elles tiennent encore avec nous
+<lb n="27"/>ny tous les libelles diffamatoires contre nous ne nous obligent
+<lb n="28"/>pas moins selon le precepte et l'exemple de <choice><abbr>N.S.J.C.</abbr><expan>Nostre Seigneur Jesus Christ</expan></choice> a les aimer
+<lb n="29"/>et a prier Dieu continuellement qu'il les mette dans un estat
+<lb n="30"/>qui luy soit agreable, et a nous remettre dans la paix l'union
+<lb n="31"/>et la charité ou il faut estre en cette vie pour esperer le Ciel ou
+<lb n="32"/>nous supplions la bonté divine de nous faire arriver par les
+<lb n="33"/>merites de <choice><abbr>N.S.J.C.</abbr><expan>Nostre Seigneur Jesus Christ</expan></choice>.</s>
+<pb n="242" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509408j/f284.item"/><lb n="1"/><note place="margin">22. Novembre</note></p>
+<p><s xml:id="o.j2.a1665.m11.s144"><lb n="2"/>Le Dimanche <choice><abbr>22<hi rend="sup">e</hi></abbr><expan>vint deuxiesme</expan></choice> La Mere Prieure s'enquit de <choice><abbr>M<hi rend="sup">r</hi></abbr><expan>Monsieur</expan></choice> de <choice><abbr>S<hi rend="sup">t</hi></abbr><expan>Saint</expan></choice>
+<lb n="3"/>Laurens s'il avoit receu par nos <choice><abbr>S<hi rend="sup">rs</hi></abbr><expan>Sœurs</expan></choice> de Paris le pacquet qu'il avoit
+<lb n="4"/><unclear>passé</unclear> le soir.</s>
+<s xml:id="o.j2.a1665.m11.s145">Il repondit qu'il y avoit huit jours qu'il avoit esté
+<lb n="5"/>apporté par un des Chartiers, Mais qu'il n'avoit osé le donner sans
+<lb n="6"/>sçavoir auparavant ce qu'il avoit a faire et si on vouloit qu'il nous
+<lb n="7"/>fut rendu, que c'avoit esté en partie le sujet de son voyage.</s>
+<s xml:id="o.j2.a1665.m11.s146"><lb n="8"/>La Mere repliqua qu'il estoit de la nature des choses qui passoient
+<lb n="9"/>parce qu'il n'estoit bon qu'a nous donner de la peine.</s>
+<s xml:id="o.j2.a1665.m11.s147">Qu'il contenoit
+<lb n="10"/>un Memoire si rempli de faussetez qu'il y avoit sujet de douter
+<lb n="11"/>qu'il vint de nos Sœurs, que l'on leur vouloit faire la justice de
+<lb n="12"/>croire qu'elles n'y avoient point de part, puisqu'il n'estoit pas
+<lb n="13"/>seulement signé comme il l'auroit dû estre au moins de quel<lb n="14" break="no"/>qu'une d'elle,</s>
+<s xml:id="o.j2.a1665.m11.s148">Que luy mesme (Sieur de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Laurens) pouvoit
+<lb n="15"/>estre temoin d'une partie des faussetez qu'il contenoit puisqu'il
+<lb n="16"/>sçavoit bien s'il estoit venu leans d'autres Chariots que de ceux
+<lb n="17"/>de la maison, et si l'on nous avoit envoyé de Paris tout ce qui
+<lb n="18"/>estoit marqué sur ce Memoire.</s>
+<s xml:id="o.j2.a1665.m11.s149">Il parut embarassé, et ne
+<lb n="19"/>voulant pas nous donner l'avantage il dit a la Mere qu'il ne
+<lb n="20"/>se meloit point de cela, que cela ne le regardoit point.</s>
+<s xml:id="o.j2.a1665.m11.s150">Elle le
+<lb n="21"/>voulut encore presser,</s>
+<s xml:id="o.j2.a1665.m11.s151">Mais il ne voulut point repondre autrement
+<lb n="22"/>qu'en disant qu'il sçavoit bien qu'il estoit venu leans plusieurs
+<lb n="23"/>Chariots chargez de meubles, et qu'il ne sçavoit pas d'ou
+<lb n="24"/>ils venoient.</s></p>
+<p><s xml:id="o.j2.a1665.m11.s152"><lb n="25"/>Il temoigna depuis a la Touriere qu'il estoit bien fasché
+<lb n="26"/>de cette brouillerie, et que s'il l'avoit preveue il auroit fait
+<lb n="27"/>inventaire de tout ce que l'on avoit amené.</s>
+<fw type="catch" place="bottom">Decembre</fw></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j2.a1665.m11">
+<pb n="227"/>
+<p></p>
+<head><s xml:id="m.j2.a1665.m11.s001" corresp="#o.j2.a1665.m11.s001">Novembre</s></head>
+<p><s xml:id="m.j2.a1665.m11.s002" corresp="#o.j2.a1665.m11.s002">Le dimanche 1er, jour de la Toussaint, on chanta les matines et les laudes entières dans le chapitre, à l'exception des répons.</s>
+<s xml:id="m.j2.a1665.m11.s003" corresp="#o.j2.a1665.m11.s003">Le reste de l'office se dit au chœur à l'ordinaire.</s></p>
+<p><s xml:id="m.j2.a1665.m11.s004" corresp="#o.j2.a1665.m11.s004">L'après-dînée, à une heure, on sonna pour assembler les sœurs dans la chambre de Saint-Bernard, où la Mère Agnès parla à la communauté sur la fête pendant environ une demi-heure, après qu'on eut chanté le grand Veni Sancte, comme on fait avant le sermon.</s></p>
+<p><s xml:id="m.j2.a1665.m11.s005" corresp="#o.j2.a1665.m11.s005">À trois heures, on revint au même lieu chanter les secondes vêpres de la fête.</s>
+<s xml:id="m.j2.a1665.m11.s006" corresp="#o.j2.a1665.m11.s006">Et à quatre heures on alla les dire au chœur.</s></p>
+<p><s xml:id="m.j2.a1665.m11.s007" corresp="#o.j2.a1665.m11.s007">Après l'adoration que l'on fit au chapitre, comme on avait accoutumé de le faire toutes les fêtes et tous les dimanches après vêpres, on y chanta encore tout du long les vêpres des morts.</s></p>
+<p><s xml:id="m.j2.a1665.m11.s008" corresp="#o.j2.a1665.m11.s008">Le soir, à six heures, ma sœur Jeanne Fare [?] demanda à la seconde tourière du dehors pourquoi on ne sonnait pas la grosse cloche, et si ces messieurs les ecclésiastiques ne savaient point qu'il fallait sonner ce jour-là pour les morts.</s>
+<s xml:id="m.j2.a1665.m11.s009" corresp="#o.j2.a1665.m11.s009">En même temps elle s'enquit s'il n'y avait point là quelqu'un de nos gens.</s>
+<s xml:id="m.j2.a1665.m11.s010" corresp="#o.j2.a1665.m11.s010">Cette fille lui en nomma un.</s>
+<s xml:id="m.j2.a1665.m11.s011" corresp="#o.j2.a1665.m11.s011">Ma sœur Jeanne lui dit de l'envoyer à l'instant à l'église pour sonner.</s>
+<s xml:id="m.j2.a1665.m11.s012" corresp="#o.j2.a1665.m11.s012">Ce qu'elle fit ; mais Mme Hottelette l'en empêcha et courut chez M. du Saugey, d'où, après être demeurée près d'un demi-quart d'heure, elle revint dire tout en riant qu'il fallait aller demander à M. de Paris pourquoi on ne sonnait pas.</s>
+<s xml:id="m.j2.a1665.m11.s013" corresp="#o.j2.a1665.m11.s013">Ma sœur Jeanne lui demanda si c'était que M. de Paris avait défendu de sonner pour les morts.</s>
+<s xml:id="m.j2.a1665.m11.s014" corresp="#o.j2.a1665.m11.s014">« Je ne saurais que vous dire, ma chère sœur, lui répondit cette femme ; mais on m'a dit qu'il fallait aller demander à M. de Paris pourquoi on ne sonnait pas. »</s>
+<s xml:id="m.j2.a1665.m11.s015" corresp="#o.j2.a1665.m11.s015">« Qui est-ce qui dit cela ? » répliqua ma sœur Jeanne.</s>
+<pb n="228"/><s xml:id="m.j2.a1665.m11.s016" corresp="#o.j2.a1665.m11.s016">Elle avoua que c'était M. du Saugey, ajoutant qu'il disait que cela ne dépendait pas de lui. Ma sœur repartit qu'elle était bien aise de savoir que c'était M. du Saugey qui avait fait cette réponse et qui empêchait qu'on ne sonnât pour les morts, qu'elle ne voulait pas en savoir davantage, mais qu'il n'avait qu'à lire la sentence de M. de Paris, et qu'il verrait bien s'il y défend de sonner.</s>
+<s xml:id="m.j2.a1665.m11.s017" corresp="#o.j2.a1665.m11.s017">La tourière retourna apparemment chez lui là-dessus, car elle revint incontinent après dire que M. du Saugey mandait qu'il avait écrit à M. l'Archevêque, il y avait trois semaines, pour savoir s'il fallait sonner, et pour d'autres choses, et qu'il n'en avait point encore eu de réponse.</s>
+<s xml:id="m.j2.a1665.m11.s018" corresp="#o.j2.a1665.m11.s018">Ma sœur Jeanne répliqua qu'il n'était point besoin d'écrire à M. l'Archevêque pour cela, puisqu'il ne l'avait point défendu, mais que l'on voyait bien que c'était lui seul qui faisait tout cela, et qu'il ne cherchait qu'à amplifier les ordres.</s></p>
+<p><s xml:id="m.j2.a1665.m11.s019" corresp="#o.j2.a1665.m11.s019">On résolut là-dessus de ne pas parler davantage de cette sonnerie, puisque ce serait inutilement, et l'on se contenta de sonner nos deux petites cloches dans cet intervalle, et le lendemain, à toutes les heures où l'on doit sonner pour les morts.</s></p>
+<p><s xml:id="m.j2.a1665.m11.s020" corresp="#o.j2.a1665.m11.s020">Le lundi 2, jour des Morts, on chanta les matines et les laudes entières au chapitre, comme la veille.</s></p>
+<p><s xml:id="m.j2.a1665.m11.s021" corresp="#o.j2.a1665.m11.s021">Après la grand-messe, on fit la procession autour du chœur, de la manière accoutumée ce jour-là, mais en silence, sans chant ni psalmodie, jusqu'à ce qu'on eût fait le tour des bas-côtés ; alors on commença les sept psaumes sur le ton ordinaire, en descendant l'escalier du chapitre qui va au cimetière, où, étant arrivées, toutes les sœurs se rangèrent dans le carré qui est béni, dont trois côtés étaient entièrement remplis.</s>
+<pb n="229"/><s xml:id="m.j2.a1665.m11.s022" corresp="#o.j2.a1665.m11.s022">Au troisième ou quatrième psaume, la procession commença à marcher pour s'en retourner ; on passa par l'ancien chapitre, où il y a plusieurs corps enterrés, et de là on entra dans la cour pour gagner le chapitre par le petit escalier qui y monte.</s>
+<s xml:id="m.j2.a1665.m11.s023" corresp="#o.j2.a1665.m11.s023">On acheva là les sept psaumes à genoux, les deux chœurs tournés l'un vers l'autre, et puis on chanta le répons Libera me, Domine, de viis inferni, etc.</s></p>
+<p><s xml:id="m.j2.a1665.m11.s024" corresp="#o.j2.a1665.m11.s024">Après none, on chanta la prose Dies iræ, dies illa, etc., dans la grande galerie.</s></p>
+<p><s xml:id="m.j2.a1665.m11.s025" corresp="#o.j2.a1665.m11.s025">Le mardi 3, jour de saint Marceau, on chanta vêpres dans la chambre de Saint-Joseph, parce que la Mère Agnès se trouvait mal.</s>
+<s xml:id="m.j2.a1665.m11.s026" corresp="#o.j2.a1665.m11.s026">Et l'on établit qu'à l'avenir on les chanterait tous les dimanches et toutes les fêtes, soit en ce lieu, soit dans la chambre de la Mère Agnès.</s></p>
+<head><s xml:id="m.j2.a1665.m11.s027" corresp="#o.j2.a1665.m11.s027">Lettre de la Mère Angélique de Saint-Jean, sous-prieure</s></head>
+<p type="piece"><s xml:id="m.j2.a1665.m11.s028" corresp="#o.j2.a1665.m11.s028">Ce 4 novembre 1665.</s></p>
+<p type="piece"><s xml:id="m.j2.a1665.m11.s029" corresp="#o.j2.a1665.m11.s029">Je me dérobe pour écrire un mot, car sous le prétexte d'une petite maladie, qui n'est qu'un gros rhume avec fièvre, on me garde comme si j'étais tout à fait malade ; et cependant je le serais davantage si on m'ôtait la liberté de témoigner à N. à quel point nous ressentons la nouvelle obligation que nous lui avons, à ce qu'on nous a appris, de ce qu'il veille avec une charité et une application continuelles à détourner tous les pièges qu'on pourrait nous tendre sous les prétextes spécieux d'accommodement.</s>
+<pb n="230"/><s xml:id="m.j2.a1665.m11.s030" corresp="#o.j2.a1665.m11.s030">Nous avons tiré un grand avantage de notre longue épreuve, en ce qu'elle nous a appris à connaître Dieu et à connaître les hommes, en sorte que nous dirions de tout notre cœur à Dieu, quand même le prophète ne nous l'aurait pas appris : Da nobis auxilium de tribulatione, quia vana salus hominis.</s>
+<s xml:id="m.j2.a1665.m11.s031" corresp="#o.j2.a1665.m11.s031">Car nous n'avons plus d'autre opinion de toutes les propositions que les hommes font pour notre salut, sinon qu'elles sont ou vaines ou trompeuses, parce que nous n'attendons de salut que du Sauveur, et que nous sommes plus persuadées que jamais qu'il ne veut point nous délivrer autrement qu'en délivrant sa vérité, et qu'étant captives pour elle, nous ne devons point attendre de liberté qu'avec elle ; autrement nous nous croirions malheureuses qu'on nous procurât quelque paix qui ne lui fût pas glorieuse.</s>
+<s xml:id="m.j2.a1665.m11.s032" corresp="#o.j2.a1665.m11.s032">Et il est impossible que nous puissions jamais plus nous résoudre à donner quoi que ce soit pour l'acheter, après avoir tant dit, et après que les autres l'ont tant dit pour nous, que nous étions épuisées par les soumissions que nous avons déjà rendues.</s>
+<s xml:id="m.j2.a1665.m11.s033" corresp="#o.j2.a1665.m11.s033">Cela est si vrai que tous ceux qui ont la bonté de soutenir nos intérêts ne sauraient jamais trop en assurer tous ceux qui voudraient en espérer quelque autre chose ; et si ce sont des amis, ils doivent croire que le plus grand bien qu'ils puissent nous procurer est de nous conserver la paix véritable de notre conscience, qui n'est nullement troublée par les menaces de la continuation ou de l'augmentation de nos peines, mais qui le serait étrangement s'il fallait qu'on nous demandât encore quelque chose, dans l'impuissance où nous sommes d'avancer encore un seul pas, ne voyant plus à nos pieds que des précipices.</s>
+<s xml:id="m.j2.a1665.m11.s034" corresp="#o.j2.a1665.m11.s034">Je parle au pluriel parce que nous savons bien les sentiments de celles mêmes qui ne savent pas qu'on pense à quelque chose, et que, pour les quatre que nous sommes à le savoir, nous n'avons toutes que la même pensée.</s>
+<pb n="231"/><s xml:id="m.j2.a1665.m11.s035" corresp="#o.j2.a1665.m11.s035">Si Dieu nous a mises à l'épreuve de notre foi, comme ces saintes vierges des premiers siècles, il faut tâcher d'y imiter leur conduite ; et quand ce serait un apôtre qui voudrait appliquer des remèdes humains pour guérir nos maux, nous aurions sujet de lui dire, comme sainte Agathe : Habeo Dominum Jesum Christum, qui solo sermone restaurat universa.</s>
+<s xml:id="m.j2.a1665.m11.s036" corresp="#o.j2.a1665.m11.s036">Quand ce sera sa seule parole, qui est la vérité même, sans aucun mélange d'équivoque et de déguisement, qui rompra nos chaînes, nous le bénirons de notre liberté ; sinon nous nous contenterons de le bénir dans notre captivité, qui a peut-être des avantages plus solides que nous n'en trouverions dans un autre état.</s>
+<s xml:id="m.j2.a1665.m11.s037" corresp="#o.j2.a1665.m11.s037">Priez seulement bien Dieu pour nous, qu'il nous fasse la grâce d'en profiter, et faites-nous celle de nous procurer les prières de tous les amis.</s></p>
+<head><s xml:id="m.j2.a1665.m11.s038" corresp="#o.j2.a1665.m11.s038">Extrait d'un billet de la Mère Marie de Sainte-Madeleine, prieure, sur le même sujet.</s></head>
+<p type="piece"><s xml:id="m.j2.a1665.m11.s039" corresp="#o.j2.a1665.m11.s039">Du 6 novembre 1665.</s></p>
+<p type="piece"><s xml:id="m.j2.a1665.m11.s040" corresp="#o.j2.a1665.m11.s040">Toute la communauté est disposée à porter autant qu'il plaira à Dieu l'état où nous sommes, et toutes les suites qu'il pourra avoir ; la paix et la joie qui se trouvent parmi nous sont telles qu'elles nous étonnent quelquefois, et rien n'est plus capable de nous persuader que c'est pour la vérité que nous souffrons, et que nous ne devons point désirer d'être délivrées autrement que par elle et avec elle.</s>
+<s xml:id="m.j2.a1665.m11.s041" corresp="#o.j2.a1665.m11.s041">Je ne vois rien qui soit capable de troubler notre paix, sinon les nouvelles propositions d'accommodement.</s>
+<s xml:id="m.j2.a1665.m11.s042" corresp="#o.j2.a1665.m11.s042">C'est ce qui me fait prendre la liberté de témoigner à N. combien nous lui sommes obligées de la grâce qu'il nous a faite de vouloir bien nous dispenser de prendre part à tous les traités qui pourraient se faire à l'avenir.</s>
+<pb n="232"/><s xml:id="m.j2.a1665.m11.s043" corresp="#o.j2.a1665.m11.s043">J'ai un si grand ressentiment de la charité qu'il nous a faite en cette occasion que je voudrais pouvoir lui ouvrir mon cœur, pour lui faire voir la reconnaissance que j'y conserverai toute ma vie pour une si grande faveur.</s>
+<s xml:id="m.j2.a1665.m11.s044" corresp="#o.j2.a1665.m11.s044">Je me recommande très humblement à ses prières, et à celles de nos autres amis, etc.</s></p>
+<p><s xml:id="m.j2.a1665.m11.s045" corresp="#o.j2.a1665.m11.s045">Le jeudi 12, M. Hilaire revint de Paris ; il dit à la Mère prieure qu'il avait vu M. l'Archevêque, à qui il s'était plaint de ce que la sœur Dorothée n'envoyait rien ici de tout ce qu'on demandait, et ne voulait point lui donner d'argent, quoiqu'il eût fait plusieurs voyages exprès à Paris pour aller lui en demander.</s>
+<s xml:id="m.j2.a1665.m11.s046" corresp="#o.j2.a1665.m11.s046">À quoi M. l'Archevêque avait répondu qu'on allait conclure les affaires de Port-Royal, que toutes choses seraient résolues dans la semaine, et qu'après cela il le reverrait et mettrait ordre aux choses.</s></p>
+<p><s xml:id="m.j2.a1665.m11.s047" corresp="#o.j2.a1665.m11.s047">Le lundi 16, la tourière dit à ma sœur Françoise-Lutgarde qu'elle venait d'apprendre une bonne nouvelle, qu'elle la priait d'aller dire à Madame la Mère prieure (c'est ainsi qu'elle la nommait toujours).</s>
+<s xml:id="m.j2.a1665.m11.s048" corresp="#o.j2.a1665.m11.s048">Que l'on venait de lire une lettre dans laquelle on mandait que le roi avait enfin renoncé à vouloir donner une abbesse, et avait ordonné de faire l'élection.</s>
+<s xml:id="m.j2.a1665.m11.s049" corresp="#o.j2.a1665.m11.s049">Ce sont ses termes, et tout ce qu'on put en apprendre ce soir-là, ne l'ayant pas voulu interroger davantage.</s></p>
+<p><s xml:id="m.j2.a1665.m11.s050" corresp="#o.j2.a1665.m11.s050">Le mardi 17, ma sœur Angélique de Saint-Jean alla au tour parler à M. Hilaire (la Mère prieure se trouvait mal) pour savoir la vérité de cette nouvelle.</s>
+<pb n="233"/><s xml:id="m.j2.a1665.m11.s051" corresp="#o.j2.a1665.m11.s051">M. Hilaire lui dit qu'il était vrai que la sœur Dorothée lui avait écrit la veille au soir un billet daté du même jour à dix heures du matin, par lequel elle lui mandait que le roi avait enfin renoncé à vouloir donner une abbesse, et qu'il leur avait commandé de faire l'élection entre elles, à quoi Monseigneur allait travailler incessamment.</s>
+<s xml:id="m.j2.a1665.m11.s052" corresp="#o.j2.a1665.m11.s052">Je ne sais si ce sont les propres termes, car nous ne les avons retenus que de mémoire, n'ayant point vu ce billet.</s>
+<s xml:id="m.j2.a1665.m11.s053" corresp="#o.j2.a1665.m11.s053">Que depuis cette première nouvelle, son garçon, à lui sieur Hilaire, était encore revenu de Paris fort tard, et avait rapporté de bouche qu'il avait appris dans le faubourg qu'il y avait ce jour-là grande cérémonie à Port-Royal, que M. l'Archevêque y chantait la grand-messe et y faisait faire l'élection, et que la bonne femme Blesine lui avait dit que c'était la sœur Dorothée qui était abbesse, et qu'elle-même l'avait vue à l'église.</s>
+<s xml:id="m.j2.a1665.m11.s054" corresp="#o.j2.a1665.m11.s054">M. de Saint-Laurens, qui était présent, fit l'ignorant au sujet de cette élection, et dit qu'il y avait peu d'apparence que cette nouvelle fût vraie, puisque le billet de la sœur Dorothée n'en disait rien, quoiqu'il fût daté de dix heures du matin.</s>
+<s xml:id="m.j2.a1665.m11.s055" corresp="#o.j2.a1665.m11.s055">Ma sœur Angélique répondit qu'il était fort possible qu'elle eût écrit ce billet en attendant M. l'Archevêque, et que, puisqu'il avait mandé qu'il allait travailler incessamment à cette élection, il n'aurait eu besoin ni de beaucoup de temps ni de beaucoup de peine pour recevoir les suffrages de neuf filles qui entreprenaient de faire seules une élection.</s>
+<s xml:id="m.j2.a1665.m11.s056" corresp="#o.j2.a1665.m11.s056">Il dit que c'était assurément un fort grand avantage pour notre maison que le roi eût renoncé à vouloir nommer une abbesse, et qu'on était fort obligé à M. de Paris de s'y être employé de tout son pouvoir.</s>
+<s xml:id="m.j2.a1665.m11.s057" corresp="#o.j2.a1665.m11.s057">Elle répondit que c'était en effet un mal que Dieu avait détourné.</s></p>
+<p><s xml:id="m.j2.a1665.m11.s058" corresp="#o.j2.a1665.m11.s058">Ensuite de cela la tourière entra pour accompagner une charrette, comme elle le fait toujours.</s>
+<s xml:id="m.j2.a1665.m11.s059" corresp="#o.j2.a1665.m11.s059">Aussitôt qu'elle vit ma sœur Angélique, elle lui témoigna qu'elle était bien surprise que la bonne nouvelle qu'elle nous avait mandée la veille fût suivie d'une autre qui ne nous plairait pas tant.</s>
+<pb n="234"/><s xml:id="m.j2.a1665.m11.s060" corresp="#o.j2.a1665.m11.s060">Ma sœur Angélique répondit qu'au moins elle ne nous surprenait pas trop, parce que nous avions bien cru que les choses pourraient en venir là, et que nous les avions prévues et prévenues il y avait longtemps par une protestation que nous avions faite et signée, et qui était depuis plus d'un an entre les mains de tout le monde, par laquelle nous nous opposions toutes d'un commun accord, par avance, à une telle élection et à ses suites ; et que la sœur Dorothée, aussi bien que celles qui l'avaient élue, l'avait signée comme nous, et avaient désavoué dès lors tout ce qu'elles font à présent.</s>
+<s xml:id="m.j2.a1665.m11.s061" corresp="#o.j2.a1665.m11.s061">Cela surprit cette femme, qui dit avec étonnement : « Mais que dites-vous donc de la sœur Dorothée après cela ? »</s>
+<s xml:id="m.j2.a1665.m11.s062" corresp="#o.j2.a1665.m11.s062">« Je dis qu'elle fait grand-pitié, qu'elle se charge d'une fort méchante affaire, et que la pauvre fille, sans qu'elle y pense, est excommuniée selon les canons, pour entrer de la sorte par une élection illégitime dans une charge qui ne lui appartient pas.</s>
+<s xml:id="m.j2.a1665.m11.s063" corresp="#o.j2.a1665.m11.s063">Que l'injustice est si visible dans toute cette affaire, et les moyens qu'on y emploie si irréguliers, que s'il venait un meilleur temps notre cause serait bientôt jugée. »</s>
+<s xml:id="m.j2.a1665.m11.s064" corresp="#o.j2.a1665.m11.s064">Cela fut dit à dessein que cette femme, si elle le voulait, en rendît compte à M. du Saugey quand il serait de retour de Paris, où il était allé la veille.</s></p>
+<p><s xml:id="m.j2.a1665.m11.s065" corresp="#o.j2.a1665.m11.s065">Un de nos gardes, qui en revint ce jour-là, confirma encore la nouvelle, mais ce ne fut qu'à nos gens, et non pas à nous.</s>
+<s xml:id="m.j2.a1665.m11.s066" corresp="#o.j2.a1665.m11.s066">Il alla dire à nos jardiniers de se réjouir, qu'ils avaient une abbesse.</s>
+<s xml:id="m.j2.a1665.m11.s067" corresp="#o.j2.a1665.m11.s067">Ils répondirent fort bien qu'elle n'était pas pour eux, et qu'ils ne pensaient pas qu'elle prétendît jamais venir céans.</s></p>
+<p><s xml:id="m.j2.a1665.m11.s068" corresp="#o.j2.a1665.m11.s068">Le jeudi 19, M. du Saugey revint de Paris ; il rapporta les mêmes choses touchant l'élection de la sœur Dorothée, et qu'il y avait déjà sept filles reçues dans la maison, et plusieurs autres qu'on recevrait bientôt. [Note marginale : La sœur Dorothée écrivit aussi elle-même à M. Hilaire, et lui manda que le sort était tombé sur la plus chétive de toutes.]</s></p>
+<p><s xml:id="m.j2.a1665.m11.s069" corresp="#o.j2.a1665.m11.s069">Le samedi 21, M. de Saint-Laurens en revint aussi.</s>
+<pb n="235"/><s xml:id="m.j2.a1665.m11.s070" corresp="#o.j2.a1665.m11.s070">Il passa au tour la réponse de la Mère Eugénie à une lettre que ma sœur Marguerite-Angélique lui avait écrite le 24 septembre, et envoyée par un garde le 29 du même mois, comme il a été dit en son lieu.</s>
+<s xml:id="m.j2.a1665.m11.s071" corresp="#o.j2.a1665.m11.s071">Voici la réponse de la Mère Eugénie.</s></p>
+<p type="piece"><s xml:id="m.j2.a1665.m11.s072" corresp="#o.j2.a1665.m11.s072">Vive Jésus</s></p>
+<p type="piece"><s xml:id="m.j2.a1665.m11.s073" corresp="#o.j2.a1665.m11.s073">Ma très chère sœur. De Port-Royal de Paris, ce 13 novembre 1665.</s></p>
+<p type="piece"><s xml:id="m.j2.a1665.m11.s074" corresp="#o.j2.a1665.m11.s074">Pour répondre aux principales choses que vous avez pris la peine de m'écrire, je vous envoie un mémoire de ce que vous avez reçu à Port-Royal des Champs, dans lequel on peut remarquer qu'assurément nos bonnes sœurs Flavie et Dorothée n'ont point manqué de charité dans le partage qu'elles ont fait des hardes et des biens de la maison ; et elles peuvent dire avec vérité que si elles ont pris la meilleure part, c'est quand elles se sont soumises à l'Église et qu'elles ont obéi : c'est un bien qui vous a été offert, et dont elles vous ont souvent souhaité la jouissance, aussi bien que celle qui est de toute son affection,</s></p>
+<p type="piece"><s xml:id="m.j2.a1665.m11.s075" corresp="#o.j2.a1665.m11.s075">Ma très chère sœur, votre très humble et affectionnée servante en Notre-Seigneur, sœur Louise-Eugénie de Fontaines. Dieu soit béni.</s></p>
+<p type="piece"><s xml:id="m.j2.a1665.m11.s076" corresp="#o.j2.a1665.m11.s076">Nous n'avons reçu votre lettre datée du 24 septembre que plus d'un mois après.</s>
+<s xml:id="m.j2.a1665.m11.s077" corresp="#o.j2.a1665.m11.s077">Cela a empêché que notre réponse n'ait été faite plus tôt, ayant aussi été obligée d'attendre le mémoire qui y est joint.</s></p>
+<p><s xml:id="m.j2.a1665.m11.s078" corresp="#o.j2.a1665.m11.s078">Il n'y avait point d'adresse sur le mémoire, mais sur la lettre était écrit : « À ma très chère sœur en Notre-Seigneur, ma chère sœur Marguerite-Angélique du Saint-Esprit. »</s>
+<pb n="236"/></p>
+<head><s xml:id="m.j2.a1665.m11.s079" corresp="#o.j2.a1665.m11.s079">Mémoire des hardes que nous avons envoyées à Port-Royal des Champs depuis le 4 juillet dernier, où nos sœurs y ont été transférées.</s></head>
+<head><s xml:id="m.j2.a1665.m11.s080" corresp="#o.j2.a1665.m11.s080">Premièrement</s></head>
+<list>
+<item><s xml:id="m.j2.a1665.m11.s081" corresp="#o.j2.a1665.m11.s081">Cent quatre-vingt-dix-huit couvertures.</s></item>
+<item><s xml:id="m.j2.a1665.m11.s082" corresp="#o.j2.a1665.m11.s082">Plus vingt matelas.</s></item>
+<item><s xml:id="m.j2.a1665.m11.s083" corresp="#o.j2.a1665.m11.s083">Plus trente-quatre paillasses.</s></item>
+<item><s xml:id="m.j2.a1665.m11.s084" corresp="#o.j2.a1665.m11.s084">Plus cinquante-deux blanchets.</s></item>
+<item><s xml:id="m.j2.a1665.m11.s085" corresp="#o.j2.a1665.m11.s085">Plus cinquante-huit oreillers de plume.</s></item>
+<item><s xml:id="m.j2.a1665.m11.s086" corresp="#o.j2.a1665.m11.s086">Plus seize chevets de plume.</s></item>
+<item><s xml:id="m.j2.a1665.m11.s087" corresp="#o.j2.a1665.m11.s087">Plus quarante chevets de paille.</s></item>
+<item><s xml:id="m.j2.a1665.m11.s088" corresp="#o.j2.a1665.m11.s088">Plus sept bois de lit.</s></item>
+<item><s xml:id="m.j2.a1665.m11.s089" corresp="#o.j2.a1665.m11.s089">Plus vingt-six bois de lit de cellule.</s></item>
+<item><s xml:id="m.j2.a1665.m11.s090" corresp="#o.j2.a1665.m11.s090">Plus six tours de lit.</s></item>
+<item><s xml:id="m.j2.a1665.m11.s091" corresp="#o.j2.a1665.m11.s091">Plus une douzaine de tables de cellule.</s></item>
+<item><s xml:id="m.j2.a1665.m11.s092" corresp="#o.j2.a1665.m11.s092">Plus une douzaine de chaises.</s></item>
+</list>
+<head><s xml:id="m.j2.a1665.m11.s093" corresp="#o.j2.a1665.m11.s093">Linge</s></head>
+<list>
+<item><s xml:id="m.j2.a1665.m11.s094" corresp="#o.j2.a1665.m11.s094">Cinquante-six draps.</s></item>
+<item><s xml:id="m.j2.a1665.m11.s095" corresp="#o.j2.a1665.m11.s095">Plus quarante douzaines de chemises.</s></item>
+<item><s xml:id="m.j2.a1665.m11.s096" corresp="#o.j2.a1665.m11.s096">Plus quarante-trois douzaines de toques.</s></item>
+<item><s xml:id="m.j2.a1665.m11.s097" corresp="#o.j2.a1665.m11.s097">Plus soixante douzaines de mouchoirs.</s></item>
+<item><s xml:id="m.j2.a1665.m11.s098" corresp="#o.j2.a1665.m11.s098">Plus vingt-six douzaines de cornettes.</s></item>
+<item><s xml:id="m.j2.a1665.m11.s099" corresp="#o.j2.a1665.m11.s099">Plus cinquante-six douzaines de bandeaux.</s></item>
+<item><s xml:id="m.j2.a1665.m11.s100" corresp="#o.j2.a1665.m11.s100">Plus deux douzaines de taies d'oreiller.</s></item>
+<item><s xml:id="m.j2.a1665.m11.s101" corresp="#o.j2.a1665.m11.s101">Plus trois douzaines de chauffoirs.</s></item>
+<item><s xml:id="m.j2.a1665.m11.s102" corresp="#o.j2.a1665.m11.s102">Plus six nappes.</s></item>
+<item><s xml:id="m.j2.a1665.m11.s103" corresp="#o.j2.a1665.m11.s103">Plus quinze douzaines de serviettes.</s></item>
+<item><s xml:id="m.j2.a1665.m11.s104" corresp="#o.j2.a1665.m11.s104">Plus une douzaine de tabliers.</s></item>
+</list>
+<p type="piece"><pb n="237"/><s xml:id="m.j2.a1665.m11.s105" corresp="#o.j2.a1665.m11.s105">Voilà ci-dessus ce que nous avons pu dénombrer des hardes qui ont été envoyées à Port-Royal, qui n'est qu'une partie de ce qui y a été porté.</s>
+<s xml:id="m.j2.a1665.m11.s106" corresp="#o.j2.a1665.m11.s106">Car, outre qu'il n'est pas sorti six religieuses, de toutes celles qui y sont allées, qui ne fussent chargées de telle sorte tout autour d'elles qu'elles ne pouvaient presque se remuer, jusqu'à porter des habits les uns sur les autres, ce qu'on a fort bien su et vu, elles avaient outre cela dans leurs mains de grands sacs tout pleins de ce qu'il leur a plu.</s>
+<s xml:id="m.j2.a1665.m11.s107" corresp="#o.j2.a1665.m11.s107">Et de plus, une grande partie avaient encore sous le bras des paquets de linge, de livres et d'autres choses, dont nous ne savons ni le compte ni la qualité que par soupçon.</s>
+<s xml:id="m.j2.a1665.m11.s108" corresp="#o.j2.a1665.m11.s108">Et puis elles font courir des inventaires de ce qu'elles disent avoir laissé, après l'avoir peut-être emporté dans cette confusion, qui est cause qu'on ne trouve qu'une partie de tout ce qu'elles disent.</s>
+<s xml:id="m.j2.a1665.m11.s109" corresp="#o.j2.a1665.m11.s109">Et les coffres du nombre de ceux qu'on avait marqués pour être envoyés, et qui ne l'ont pas été, sont dans la maison, d'où rien n'a été ôté de notre part, et tout ce qui est demeuré se trouvera.</s></p>
+<p type="piece"><s xml:id="m.j2.a1665.m11.s110" corresp="#o.j2.a1665.m11.s110">Outre ce qu'elles emportèrent donc ainsi sur elles, chacune d'elles avait encore fait un gros paquet de tout ce qui lui avait plu, comme de tout l'ameublement de sa cellule et d'une multitude de petites commodités de toute sorte, que nous n'avons pu ni marquer ni dénombrer, parce qu'on nous pressait sans cesse d'envoyer ces hardes.</s>
+<s xml:id="m.j2.a1665.m11.s111" corresp="#o.j2.a1665.m11.s111">Incontinent après leur départ, on leur a envoyé dix chariots chargés et six charrettes, ce qui peut faire comprendre qu'on ne leur a pas envoyé peu de chose.</s>
+<s xml:id="m.j2.a1665.m11.s112" corresp="#o.j2.a1665.m11.s112">Le jour où elles partirent et le lendemain, 4 et 5 juillet, on leur envoya vingt et un gros paquets qu'elles avaient aussi faits, et que nous ne visitâmes point, parce qu'on ne nous l'avait pas encore ordonné ; et une partie était presque chacun la charge de deux hommes.</s>
+<pb n="238"/><s xml:id="m.j2.a1665.m11.s113" corresp="#o.j2.a1665.m11.s113">À présent, elles ne font pas mention de tout cela dans cet inventaire qu'elles font courir.</s>
+<s xml:id="m.j2.a1665.m11.s114" corresp="#o.j2.a1665.m11.s114">Mais nous pouvons juger de la quantité de hardes qui étaient dans ces paquets non visités, parce que nous avons vu, dans tous les autres qu'elles avaient faits en même temps et que nous avons visités depuis ceux-là, qu'il y avait une grande quantité de hardes et de toutes sortes de commodités, dont nous avons ôté ce qu'on nous a ordonné, comme certains livres et écrits, et d'autres choses qui étaient en abondance et superflues, ainsi que du fil de toutes façons, parce que nous savions qu'elles allaient en un lieu qui n'en était pas dégarni et qu'elles ne nous en laissaient point du tout.</s>
+<s xml:id="m.j2.a1665.m11.s115" corresp="#o.j2.a1665.m11.s115">Il faut ajouter à cela qu'on leur a encore envoyé jusqu'à huit ou neuf coffres ou grandes cassettes pleines, dont on n'a visité qu'une partie, avec plusieurs petites cassettes.</s>
+<s xml:id="m.j2.a1665.m11.s116" corresp="#o.j2.a1665.m11.s116">Comme aussi presque toute la roberie, dont il n'est quasi rien demeuré ; et il n'y a guère de religieuses qui n'aient chacune trois paires d'habits, la plupart tout neufs.</s>
+<s xml:id="m.j2.a1665.m11.s117" corresp="#o.j2.a1665.m11.s117">On a aussi envoyé plus de vingt-cinq douzaines de chemises de serge pour celles qui en portent ; et il faut bien aussi qu'elles aient emporté le tour de lit de la Mère Madeleine de Sainte-Agnès, car on n'a jamais pu le trouver, non plus que son lit d'été de petite toile grise, et nous l'avons certainement renvoyé.</s>
+<s xml:id="m.j2.a1665.m11.s118" corresp="#o.j2.a1665.m11.s118">Mais on en renverra néanmoins un autre, d'étoffe.</s></p>
+<p><pb n="239"/><s xml:id="m.j2.a1665.m11.s119" corresp="#o.j2.a1665.m11.s119">Sans compter toutes ces hardes que nous venons de marquer et toutes les autres qui suivent, on sait bien assurément qu'on avait ôté de la maison une grande quantité de hardes de toute nature longtemps avant le départ de celles qui ont été envoyées dans d'autres monastères, et qu'on les a confiées à des maisons amies, dont on a à présent ramené une partie à Port-Royal des Champs.</s>
+<s xml:id="m.j2.a1665.m11.s120" corresp="#o.j2.a1665.m11.s120">Et l'on en a ramené, à ce qu'on nous assure, huit ou dix chariots de plusieurs endroits, sans ce qui est encore demeuré dans ces maisons amies.</s>
+<s xml:id="m.j2.a1665.m11.s121" corresp="#o.j2.a1665.m11.s121">Et c'est ce qui donne lieu de ne pas tant s'inquiéter des plaintes de ceux qui disent que l'on manque de tant de choses, puisqu'on a trop bien pourvu à cela, de toutes manières, dans le temps où on l'a pu, et que l'on prévoyait l'état où l'on a voulu se réduire à présent.</s></p>
+<p><s xml:id="m.j2.a1665.m11.s122" corresp="#o.j2.a1665.m11.s122">Nous n'avons point trouvé ces quantités de voiles teints et à teindre que l'on réclame dans le mémoire envoyé à la Révérende Mère Eugénie, quoiqu'il y en ait.</s>
+<s xml:id="m.j2.a1665.m11.s123" corresp="#o.j2.a1665.m11.s123">Mais comme nous ne savons pas teindre, et que nous n'avons pas le temps de nous y amuser, on fera acheter de la toile et de la teinture pour les envoyer à Port-Royal, où les religieuses sont en plus grand nombre et où elles peuvent plus commodément les faire et les teindre.</s>
+<s xml:id="m.j2.a1665.m11.s124" corresp="#o.j2.a1665.m11.s124">On dit la même chose pour les souliers : il n'y en a pas ici la moitié de ce que l'on demande.</s>
+<s xml:id="m.j2.a1665.m11.s125" corresp="#o.j2.a1665.m11.s125">Mais il y a deux cordonniers à Port-Royal, avec le cuir et tout ce qu'il faut pour en faire de neufs, et M. Hilaire est là, qui pourvoit à tout ce qui pourrait manquer à cet égard, comme il le fait pour toutes les autres choses nécessaires à la maison.</s></p>
+<p><s xml:id="m.j2.a1665.m11.s126" corresp="#o.j2.a1665.m11.s126">On avoue bien qu'on n'a pas envoyé plusieurs choses en proportion des personnes qui sont allées à Port-Royal, comme des bois de lit, des tables, des chaises et quelques autres choses.</s>
+<pb n="240"/><s xml:id="m.j2.a1665.m11.s127" corresp="#o.j2.a1665.m11.s127">qu'on leur fasse des bois de lit de cellule, s'il en fallait encore.</s>
+<s xml:id="m.j2.a1665.m11.s128" corresp="#o.j2.a1665.m11.s128">Car pour les chaises, il y en a apparemment plus qu'il n'en faut, de reste du grand nombre de personnes, tant religieuses que pensionnaires, qui y ont été et qui n'ont pas emporté les chaises.</s></p>
+<p><s xml:id="m.j2.a1665.m11.s129" corresp="#o.j2.a1665.m11.s129">Nous avons envoyé quarante aunes de toile pour faire des paillasses, s'il en manquait, ou d'autre gros linge de cuisine.</s>
+<s xml:id="m.j2.a1665.m11.s130" corresp="#o.j2.a1665.m11.s130">Outre plus de quarante aunes que nos sœurs avaient emportées avec leurs hardes, quoique l'on sache bien que Port-Royal est encore assez garni, bien que l'on veuille faire croire le contraire.</s></p>
+<p><s xml:id="m.j2.a1665.m11.s131" corresp="#o.j2.a1665.m11.s131">Nous avons aussi envoyé de la vaisselle d'étain, et l'on en pourra dire le nombre quand on aura retrouvé le mémoire qui a été égaré, où plusieurs autres choses sont encore marquées, et dont nous ne parlons pas ici parce qu'on ne peut le faire avec certitude.</s></p>
+<p><s xml:id="m.j2.a1665.m11.s132" corresp="#o.j2.a1665.m11.s132">Les lanternes que nous avons envoyées, et qu'on a reçues comme une insulte de notre part, ont été envoyées sans nul autre dessein que celui de répondre à ce qu'on avait demandé plusieurs fois, les lanternes qui étaient demeurées dans les cellules.</s>
+<s xml:id="m.j2.a1665.m11.s133" corresp="#o.j2.a1665.m11.s133">On les a cherchées, fait nettoyer et envoyées fort simplement, pour satisfaire à ce que l'on demandait.</s>
+<s xml:id="m.j2.a1665.m11.s134" corresp="#o.j2.a1665.m11.s134">Mais quant aux neuves qu'on nous reproche tant, on n'en a pas trouvé la quantité qu'on dit, mais très peu.</s>
+<s xml:id="m.j2.a1665.m11.s135" corresp="#o.j2.a1665.m11.s135">Il est vrai que l'on s'est résolu à les garder, n'ayant plus ici personne qui puisse en faire, et qu'on n'en a pas le temps ; outre que plusieurs les savent faire à Port-Royal, où l'on a des métiers pour cela, et où l'on peut encore en envoyer, comme ma sœur Angélique de Saint-Alexis a témoigné le désirer.</s>
+<pb n="241"/><s xml:id="m.j2.a1665.m11.s136" corresp="#o.j2.a1665.m11.s136">Mais la perte de son mémoire, dont on ne sait ce qu'il est devenu, est cause qu'on a différé jusqu'à présent ; et il y a assez longtemps qu'on a fait savoir par M. Hilaire qu'on en renvoyât un autre, ce qu'on n'a pas encore fait.</s></p>
+<p><s xml:id="m.j2.a1665.m11.s137" corresp="#o.j2.a1665.m11.s137">On a le dessein d'envoyer la plus grande partie de tous les métiers pour faire divers ouvrages, ce dont nous avons demandé la permission, pour leur commodité et leur satisfaction, parce qu'on aime à s'exercer au travail et qu'on en a besoin pour l'utilité de plusieurs choses.</s></p>
+<p><s xml:id="m.j2.a1665.m11.s138" corresp="#o.j2.a1665.m11.s138">On s'attend bien encore à ce que, après qu'on aura pu voir et compter tout ce qui reste dans la maison, si l'on trouve autant de linge que nos sœurs en ont marqué dans leur lettre à la Révérende Mère Eugénie, on en envoie encore, et d'autres choses de même, si elles se trouvent.</s>
+<s xml:id="m.j2.a1665.m11.s139" corresp="#o.j2.a1665.m11.s139">On n'a pas encore eu le temps de tout voir ni de tout considérer, ayant toujours été surchargées d'affaires depuis leur départ, à cause du petit nombre que nous sommes et des observances et offices auxquels il faut assister continuellement.</s>
+<s xml:id="m.j2.a1665.m11.s140" corresp="#o.j2.a1665.m11.s140">Ce qu'elles savent bien, et qui devrait nous servir de véritable excuse pour la lenteur de nos envois, si elles avaient encore quelque bonté pour nous, sachant comme elles le savent l'extrême embarras où elles nous ont laissées, ayant fermé toutes choses, coffres, armoires et lieux où les choses sont renfermées, sans avoir laissé ni indiqué les clefs.</s>
+<s xml:id="m.j2.a1665.m11.s141" corresp="#o.j2.a1665.m11.s141">Ce qui nous a donné des peines et des embarras incroyables, et bien de la dépense.</s>
+<s xml:id="m.j2.a1665.m11.s142" corresp="#o.j2.a1665.m11.s142">Et nous a fait faire contre la clôture ce à quoi elles nous ont obligées, étant contraintes de faire souvent entrer le serrurier au-dedans pour lever les serrures et faire des clefs neuves.</s></p>
+<p><s xml:id="m.j2.a1665.m11.s143" corresp="#o.j2.a1665.m11.s143">Toute la manière si rude qu'elles ont encore avec nous, ni tous les libelles diffamatoires contre nous, ne nous obligent pas moins, selon le précepte et l'exemple de Notre-Seigneur Jésus-Christ, à les aimer et à prier Dieu continuellement qu'il les mette dans un état qui lui soit agréable, et qu'il nous remette dans la paix, l'union et la charité où il faut être en cette vie pour espérer le Ciel, où nous supplions la bonté divine de nous faire arriver par les mérites de Notre-Seigneur Jésus-Christ.</s>
+<pb n="242"/></p>
+<p><s xml:id="m.j2.a1665.m11.s144" corresp="#o.j2.a1665.m11.s144">Le dimanche 22, la Mère Prieure demanda à M. de Saint-Laurens s'il avait reçu, par nos sœurs de Paris, le paquet qu'il avait [passé ?] le soir.</s>
+<s xml:id="m.j2.a1665.m11.s145" corresp="#o.j2.a1665.m11.s145">Il répondit qu'il y avait huit jours qu'il avait été apporté par un des charretiers, mais qu'il n'avait osé le donner sans savoir auparavant ce qu'il avait à faire et si l'on voulait qu'il nous fût rendu, et que c'avait été en partie le sujet de son voyage.</s>
+<s xml:id="m.j2.a1665.m11.s146" corresp="#o.j2.a1665.m11.s146">La Mère répliqua qu'il était de la nature des choses qui passaient, parce qu'il n'était bon qu'à nous donner de la peine.</s>
+<s xml:id="m.j2.a1665.m11.s147" corresp="#o.j2.a1665.m11.s147">Qu'il contenait un mémoire si rempli de faussetés qu'il y avait lieu de douter qu'il vînt de nos sœurs, à qui l'on voulait bien faire la justice de croire qu'elles n'y avaient point de part, puisqu'il n'était pas même signé, comme il aurait dû l'être au moins par l'une d'elles.</s>
+<s xml:id="m.j2.a1665.m11.s148" corresp="#o.j2.a1665.m11.s148">Que lui-même (le sieur de Saint-Laurens) pouvait être témoin d'une partie des faussetés qu'il contenait, puisqu'il savait bien s'il était venu céans d'autres chariots que ceux de la maison, et si l'on nous avait envoyé de Paris tout ce qui était marqué sur ce mémoire.</s>
+<s xml:id="m.j2.a1665.m11.s149" corresp="#o.j2.a1665.m11.s149">Il parut embarrassé et, ne voulant pas nous donner l'avantage, il dit à la Mère qu'il ne se mêlait point de cela, que cela ne le regardait point.</s>
+<s xml:id="m.j2.a1665.m11.s150" corresp="#o.j2.a1665.m11.s150">Elle voulut encore le presser.</s>
+<s xml:id="m.j2.a1665.m11.s151" corresp="#o.j2.a1665.m11.s151">Mais il ne voulut point répondre autrement qu'en disant qu'il savait bien qu'il était venu céans plusieurs chariots chargés de meubles, et qu'il ne savait pas d'où ils venaient.</s></p>
+<p><s xml:id="m.j2.a1665.m11.s152" corresp="#o.j2.a1665.m11.s152">Il témoigna depuis à la tourière qu'il était bien fâché de cette brouillerie, et que, s'il l'avait prévue, il aurait fait l'inventaire de tout ce que l'on avait amené.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

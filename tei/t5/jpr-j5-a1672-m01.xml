@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1672.m01">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : janvier 1672 (fol. 127r–127v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1672.m01">
+<pb n="127r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f255.item"/>
+<fw type="head" place="top-right">1672 Janvier</fw>
+<fw type="folio" place="top-right">127</fw>
+<head><s xml:id="o.j5.a1672.m01.s001"><lb n="1"/>Année 1672</s></head>
+<head><s xml:id="o.j5.a1672.m01.s002"><lb n="2"/>Janvier</s></head>
+<p><s xml:id="o.j5.a1672.m01.s003"><lb n="3"/>Le Lundy 4.e Nostre Mere proposa au Chapitre de faire Novices Converses Mes <choice><abbr>S.rs</abbr><expan>Soeurs</expan></choice> Anne Ursule, Anne Lidie, Anne Marine &amp; Elizabeth Ludgarde</s></p>
+<p><s xml:id="o.j5.a1672.m01.s004"><lb n="4"/><note place="margin"><choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Anthoinette fut differée a cause de sa maladie</note>Le Mecredy 6.e Jour des Roys <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Françoise Paule fit Profession,</s>
+<s xml:id="o.j5.a1672.m01.s005"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist officia &amp; la receut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Bourgis servit de Diacre, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Borel de Soudiacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois prescha</s></p>
+<p><s xml:id="o.j5.a1672.m01.s006"><lb n="5"/>Le Vendredy 8.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist donna l'habit a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Madeleine Victoire &amp; a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Françoise Madelein<supplied reason="reliure">e</supplied></s>
+<s xml:id="o.j5.a1672.m01.s007">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <unclear>Ariste</unclear> qui les prescha,</s>
+<s xml:id="o.j5.a1672.m01.s008"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Borel &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bureau furent Diacre &amp; Soudiacre</s></p>
+<p><s xml:id="o.j5.a1672.m01.s009"><lb n="6"/>Le Mardy 12.e Nostre Mere fit venir au Chapitre Mes Soeurs Anne Ursule &amp; Anne Lidie pour leur dire leur reception</s></p>
+<p><s xml:id="o.j5.a1672.m01.s010"><lb n="7"/>Le Mecredy 13.e Elle y fit venir <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Anne Marine &amp; <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Elizabeth Ludgarde pour le mesme sujet</s></p>
+<p><s xml:id="o.j5.a1672.m01.s011"><lb n="8"/>Le Lundy 25.e Jour de la Conversion de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Paul Elle leur donna l'hab<supplied reason="reliure">it</supplied> a toutes quatre</s>
+<s xml:id="o.j5.a1672.m01.s012">La Ceremonie se fit derriere le Choeur dans la Chapelle des Religieuses</s></p>
+<p><s xml:id="o.j5.a1672.m01.s013"><lb n="9"/>Le Mecredy 27.e A 4 heures du Matin <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Bourgis donna les Sacremens a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Charlote de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Bernard qui estoit ma<supplied reason="reliure">la</supplied>de depuis longtemps Mais fort empirée depuis la nuit ou elle avoit pensé mourir.</s></p>
+<p><s xml:id="o.j5.a1672.m01.s014"><lb n="10"/>Le Samedy 30.e On appella la Communauté a deux heures pour faire les prieres de l'agonie qui furent suivies de plusieurs autres e<supplied reason="reliure">t</supplied> de la Passion <del rend="strikethrough">n'est</del> ayant encore duré jusques a trois heures et demy environ qu'elle mourut assistée de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson</s>
+<s xml:id="o.j5.a1672.m01.s015">La Commu<supplied reason="reliure">nauté</supplied>
+<pb n="127v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f256.item"/><fw type="head" place="top-right">1672. Janvier</fw><lb n="1"/>fut en suitte dire Matines au Choeur.</s></p>
+<p><s xml:id="o.j5.a1672.m01.s016"><lb n="2"/><note place="margin">Service pour <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Charlote de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Bernard</note>Apres Tierces la defunte n'estant pas encore habillée l'on chanta premierement Laudes des Morts &amp; puis le Convoy &amp; la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> sur le Corps</s>
+<s xml:id="o.j5.a1672.m01.s017">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson qui officia a tout.</s></p>
+<p><s xml:id="o.j5.a1672.m01.s018"><lb n="3"/>Apres None que l'on sonna a l'heure ordinaire on chanta Vespres &amp; les trois Nocturnes sans les <choice><abbr>R.</abbr><expan>Repons</expan></choice> &amp; puis l'enterrement qui dura jusqu'a plus de cinq heures,</s>
+<s xml:id="o.j5.a1672.m01.s019">De sorte qu'estant si tard on ne chanta point Vespres du Samedy.</s>
+<s xml:id="o.j5.a1672.m01.s020"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson l'enterra accompagné de <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> Borel Bureau &amp; Giroust</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1672.m01">
+<pb n="127r"/>
+<head><s xml:id="m.j5.a1672.m01.s001" corresp="#o.j5.a1672.m01.s001">Année 1672</s></head>
+<head><s xml:id="m.j5.a1672.m01.s002" corresp="#o.j5.a1672.m01.s002">Janvier</s></head>
+<p><s xml:id="m.j5.a1672.m01.s003" corresp="#o.j5.a1672.m01.s003">Le lundi 4, notre Mère proposa au chapitre de faire novices converses mes sœurs Anne-Ursule, Anne-Lydie, Anne-Marine et Élisabeth-Ludgarde.</s></p>
+<p><s xml:id="m.j5.a1672.m01.s004" corresp="#o.j5.a1672.m01.s004">[Note marginale : Ma sœur Antoinette fut différée à cause de sa maladie.] Le mercredi 6, jour des Rois, ma sœur Françoise-Paule fit profession.</s>
+<s xml:id="m.j5.a1672.m01.s005" corresp="#o.j5.a1672.m01.s005">M. de Saint-Benoist officia et la reçut ; M. de Bourgis servit de diacre, M. Borel de sous-diacre, et M. Bourgeois prêcha.</s></p>
+<p><s xml:id="m.j5.a1672.m01.s006" corresp="#o.j5.a1672.m01.s006">Le vendredi 8, M. de Saint-Benoist donna l'habit à ma sœur Madeleine-Victoire et à ma sœur Françoise-Madeleine.</s>
+<s xml:id="m.j5.a1672.m01.s007" corresp="#o.j5.a1672.m01.s007">Ce fut M. Ariste [lecture incertaine] qui leur prêcha.</s>
+<s xml:id="m.j5.a1672.m01.s008" corresp="#o.j5.a1672.m01.s008">M. Borel et M. Bureau furent diacre et sous-diacre.</s></p>
+<p><s xml:id="m.j5.a1672.m01.s009" corresp="#o.j5.a1672.m01.s009">Le mardi 12, notre Mère fit venir au chapitre mes sœurs Anne-Ursule et Anne-Lydie pour leur annoncer leur réception.</s></p>
+<p><s xml:id="m.j5.a1672.m01.s010" corresp="#o.j5.a1672.m01.s010">Le mercredi 13, elle y fit venir ma sœur Anne-Marine et ma sœur Élisabeth-Ludgarde pour le même sujet.</s></p>
+<p><s xml:id="m.j5.a1672.m01.s011" corresp="#o.j5.a1672.m01.s011">Le lundi 25, jour de la Conversion de saint Paul, elle leur donna l'habit à toutes quatre.</s>
+<s xml:id="m.j5.a1672.m01.s012" corresp="#o.j5.a1672.m01.s012">La cérémonie se fit derrière le chœur, dans la chapelle des religieuses.</s></p>
+<p><s xml:id="m.j5.a1672.m01.s013" corresp="#o.j5.a1672.m01.s013">Le mercredi 27, à 4 heures du matin, M. de Bourgis donna les sacrements à ma sœur Charlotte de Saint-Bernard, malade depuis longtemps mais qui avait fort empiré depuis la nuit, où elle avait failli mourir.</s></p>
+<p><s xml:id="m.j5.a1672.m01.s014" corresp="#o.j5.a1672.m01.s014">Le samedi 30, on appela la communauté à deux heures pour faire les prières de l'agonie, suivies de plusieurs autres et de la Passion, l'agonie ayant encore duré jusque vers trois heures et demie, quand elle mourut, assistée de M. de Boisbuisson.</s>
+<pb n="127v"/><s xml:id="m.j5.a1672.m01.s015" corresp="#o.j5.a1672.m01.s015">La communauté alla ensuite dire Matines au chœur.</s></p>
+<p><s xml:id="m.j5.a1672.m01.s016" corresp="#o.j5.a1672.m01.s016">[Note marginale : Service pour ma sœur Charlotte de Saint-Bernard.] Après Tierce, la défunte n'étant pas encore habillée, on chanta d'abord les Laudes des morts, puis le convoi et la messe de Requiem sur le corps.</s>
+<s xml:id="m.j5.a1672.m01.s017" corresp="#o.j5.a1672.m01.s017">Ce fut M. de Boisbuisson qui officia pour tout.</s></p>
+<p><s xml:id="m.j5.a1672.m01.s018" corresp="#o.j5.a1672.m01.s018">Après None, que l'on sonna à l'heure ordinaire, on chanta les Vêpres et les trois nocturnes sans les répons, puis l'enterrement, qui dura jusqu'à plus de cinq heures.</s>
+<s xml:id="m.j5.a1672.m01.s019" corresp="#o.j5.a1672.m01.s019">De sorte que, comme il était si tard, on ne chanta pas les Vêpres du samedi.</s>
+<s xml:id="m.j5.a1672.m01.s020" corresp="#o.j5.a1672.m01.s020">M. de Boisbuisson l'enterra, accompagné de MM. Borel, Bureau et Giroust.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

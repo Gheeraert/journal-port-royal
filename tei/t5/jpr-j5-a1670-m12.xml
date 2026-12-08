@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1670.m12">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : décembre 1670 (fol. 107v–107v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1670.m12">
+<pb n="107v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f216.item"/>
+<fw type="head" place="top-right">1670. Decembre</fw>
+<head><s xml:id="o.j5.a1670.m12.s001"><lb n="1"/>Decembre.</s></head>
+<p><s xml:id="o.j5.a1670.m12.s002"><lb n="2"/>Le Mardy 2.d Apres Vespres l'on chanta Vespres et un No<supplied reason="reliure">cturne</supplied>
+<lb n="3"/>des Morts sans les <choice><abbr>R.</abbr><expan>Repons</expan></choice> pour le bout de l'an de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <unclear>Hucqu<supplied reason="reliure">eville</supplied></unclear></s></p>
+<p><s xml:id="o.j5.a1670.m12.s003"><lb n="4"/><note place="margin">Service pour le bout de l'an de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <unclear>Hucqueville</unclear></note>Le Mecredy 3.e Apres Tierces Laudes la Messe et le <foreign xml:lang="la" rend="underline">Libera</foreign></s></p>
+<p><s xml:id="o.j5.a1670.m12.s004"><lb n="5"/>Le Mecredy 10.e Apres Vespres on chanta Vespres et un <supplied reason="reliure">Nocturne</supplied>
+<lb n="6"/>avec les Reponds pour l'obiit que l'on a fait voeu de fa<supplied reason="reliure">ire</supplied>
+<lb n="7"/>cinq ans durant pour nos affaires.</s></p>
+<p><s xml:id="o.j5.a1670.m12.s005"><lb n="8"/><note place="margin">3.e Année de l'obiit pour nos affaires.</note>Le Jeudy 11.e Apres Tierces on chanta Laudes et la Me<supplied reason="reliure">sse</supplied></s></p>
+<p><s xml:id="o.j5.a1670.m12.s006"><lb n="9"/>Le Mardy 16.e Apres Vespres la Mere de Morice Relig<supplied reason="reliure">ieuse</supplied>
+<lb n="10"/>professe de Xaintes arriva ceans</s>
+<s xml:id="o.j5.a1670.m12.s007">Elle avoit souhaitté <supplied reason="reliure">d'y</supplied>
+<lb n="11"/>estre quelque temps auparavant que d'aller a <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Mar<supplied reason="reliure">tin</supplied>
+<lb n="12"/>dont elle estoit Prieure ayant toutes ses provisions, et ce<supplied reason="reliure">lle</supplied>
+<lb n="13"/>qui l'estoit s'estant demise volontairement.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1670.m12">
+<pb n="107v"/>
+<head><s xml:id="m.j5.a1670.m12.s001" corresp="#o.j5.a1670.m12.s001">Décembre.</s></head>
+<p><s xml:id="m.j5.a1670.m12.s002" corresp="#o.j5.a1670.m12.s002">Le mardi 2, après Vêpres, on chanta Vêpres et un nocturne des morts, sans les répons, pour le bout de l'an de M. Hucqueville [lecture incertaine].</s></p>
+<p><s xml:id="m.j5.a1670.m12.s003" corresp="#o.j5.a1670.m12.s003">[Note marginale : Service pour le bout de l'an de M. Hucqueville.] Le mercredi 3, après Tierce, Laudes, la messe et le Libera.</s></p>
+<p><s xml:id="m.j5.a1670.m12.s004" corresp="#o.j5.a1670.m12.s004">Le mercredi 10, après Vêpres, on chanta Vêpres et un nocturne avec les répons pour l'obit que l'on a fait vœu de faire pendant cinq ans pour nos affaires.</s></p>
+<p><s xml:id="m.j5.a1670.m12.s005" corresp="#o.j5.a1670.m12.s005">[Note marginale : Troisième année de l'obit pour nos affaires.] Le jeudi 11, après Tierce, on chanta Laudes et la messe.</s></p>
+<p><s xml:id="m.j5.a1670.m12.s006" corresp="#o.j5.a1670.m12.s006">Le mardi 16, après Vêpres, la Mère de Morice, religieuse professe de Saintes, arriva céans.</s>
+<s xml:id="m.j5.a1670.m12.s007" corresp="#o.j5.a1670.m12.s007">Elle avait souhaité y séjourner quelque temps avant d'aller à Saint-Martin, dont elle était prieure, ayant toutes ses provisions, celle qui l'était s'étant démise volontairement.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

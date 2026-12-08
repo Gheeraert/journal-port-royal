@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1670.m08">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : août 1670 (fol. 101r–101v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1670.m08">
+<pb n="101r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f203.item"/>
+<fw type="head" place="top-right">1670. Aoust</fw>
+<fw type="folio" place="top-right">101</fw>
+<head><s xml:id="o.j5.a1670.m08.s001"><lb n="1"/>Aoust</s></head>
+<p><s xml:id="o.j5.a1670.m08.s002"><lb n="2"/>Le Vendredy 1.er du Mois pendant Matines l'on appella les Soeurs qui
+<lb n="3"/>estoient demeurées au Dortoir, et en mesme temps l'on fit entrer <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de
+<lb n="4"/>Boisbuisson pour faire les prieres aupres de <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> Bourneau qui estoit
+<lb n="5"/>a l'agonie et qui mourut a trois heures et demie comme celles qui
+<lb n="6"/>avoient esté a Matines en revenoient et entroient dans sa Chambre.</s></p>
+<p><s xml:id="o.j5.a1670.m08.s003"><lb n="7"/>Le mesme Jour apres Vespres <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson fit le Convoy &amp; puis
+<lb n="8"/>l'on chanta Vespres et deux Nocturnes des Morts sans les reponds.</s>
+<s xml:id="o.j5.a1670.m08.s004"><lb n="9"/>Apres Complies on chanta le 3.e et en suitte l'enterrement qui se fit avec
+<lb n="10"/>toutes les mesmes Ceremonies que les Religieuses, c'est a dire les encense<lb n="11" break="no"/>mens les Reponds et tout le reste, De sorte qu'il estoit nuit quand l'on en
+<lb n="12"/>revint.</s></p>
+<p><s xml:id="o.j5.a1670.m08.s005"><lb n="13"/>Le Samedy 2.d apres Tierces on chanta Laudes et la Messe</s></p>
+<p><s xml:id="o.j5.a1670.m08.s006"><lb n="14"/>Le Mecredy 6.e L'on recommença a travailler aux arcades du premier
+<lb n="15"/>costé du Cloistre qui avoient esté interrompues parce que l'on deliberoit
+<lb n="16"/>de la maniere de les faire et si elles seroient de briques, ou de pierres
+<lb n="17"/>meulieres.</s>
+<s xml:id="o.j5.a1670.m08.s007">On continua celles qui appuyent le Dortoir &amp; les autres
+<lb n="18"/>qui font le 2.d costé du Cloistre.</s>
+<s xml:id="o.j5.a1670.m08.s008">Et en mesme temps on commença
+<lb n="19"/>les fondations du 3.e qui estoit enfin resolu apres beaucoup de
+<lb n="20"/>deliberations, le premier dessein n'ayant esté que de faire les deux
+<lb n="21"/>qui menent de l'Eglise au Reffectoir, &amp; du Reffectoir au bastiment
+<lb n="22"/>des Enfans.</s></p>
+<p><s xml:id="o.j5.a1670.m08.s009"><lb n="23"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist qui estoit icy ce jour la fut prié de benir la 1.ere
+<lb n="24"/>pierre de ce 3.e costé.</s>
+<s xml:id="o.j5.a1670.m08.s010">Ce qu'il fit le soir apres Complies quand les ouvriers
+<lb n="25"/>furent retirez, toute la maison assista a cette Ceremonie &amp; les <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice>
+<lb n="26"/>aussy, l'on ferma pour ce sujet la grande porte de la Cour afin
+<lb n="27"/>de nous mettre en quelque sorte de closture.</s>
+<s xml:id="o.j5.a1670.m08.s011">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sevigné
+<lb n="28"/>qui mist <add place="above">la</add> <del rend="strikethrough">la premiere pierre de ce 3.e costé</del> &amp; elle fut posée au bout du
+<pb n="101v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f204.item"/><fw type="head" place="top-right">1670 Aoust</fw><lb n="1"/>costé de l'Eglise.</s></p>
+<p><s xml:id="o.j5.a1670.m08.s012"><lb n="2"/>Pour ce qui est du 4.e costé qui tient a l'Eglise et ou l'on travailla
+<lb n="3"/>en suitte, on ne fit point de Ceremonie parce que l'on s'est servi d<supplied reason="reliure">e</supplied>
+<lb n="4"/>l'ancienne fondation qui estoit bonne.</s></p>
+<p><s xml:id="o.j5.a1670.m08.s013"><lb n="5"/>En revenant de celle cy <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist parla a la Communa<supplied reason="reliure">uté</supplied>
+<lb n="6"/>dans le Chapitre pour l'assurer de son affection et de son sou<supplied reason="reliure">venir</supplied>
+<lb n="7"/>dans ses prieres,</s>
+<s xml:id="o.j5.a1670.m08.s014">Et en suitte il dit qu'il avoit veu <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Arch<supplied reason="reliure">evesque</supplied>
+<lb n="8"/>le Vendredy d'auparavant a qui il avoit demandé luy disant q<supplied reason="reliure">u'il</supplied>
+<lb n="9"/>venoit icy He bien, Monsieur, estes vous content de nos filles, q<supplied reason="reliure">ue</supplied>
+<lb n="10"/>leur diray je de vostre part</s>
+<s xml:id="o.j5.a1670.m08.s015">Et que la dessus <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> de Paris luy
+<lb n="11"/>avoit repondu en propres termes Ouy Monsieur j'en suis tres conte<supplied reason="reliure">nt</supplied>
+<lb n="12"/>et fort edifié, faittes moy la grace de les en assurer.</s></p>
+<p><s xml:id="o.j5.a1670.m08.s016"><lb n="13"/>Le Mardy 12.e Jour de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Claire Nous commencasmes les
+<lb n="14"/>Processions ordonnées par <choice><abbr>M.</abbr><expan>Monsieur</expan></choice> l'Archevesque dans tout Paris pou<supplied reason="reliure">r</supplied>
+<lb n="15"/>reparer l'outrage fait au <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement dans l'Eglise de Nostre Dam<supplied reason="reliure">e</supplied>
+<lb n="16"/>le Dimanche 3.e du Mois jour de la susception de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Croix.</s>
+<s xml:id="o.j5.a1670.m08.s017"><lb n="17"/>On en sçait l'histoire, C'est pourquoy je ne la mets point icy.</s></p>
+<p><s xml:id="o.j5.a1670.m08.s018"><lb n="18"/>Le Mecredy 13.e On fit la seconde procession</s></p>
+<p><s xml:id="o.j5.a1670.m08.s019"><lb n="19"/>Le Jeudy 14.e la troisiesme,</s>
+<s xml:id="o.j5.a1670.m08.s020">Et l'on jeusna a cette intention le
+<lb n="20"/>Mecredy Jeudy &amp; Samedy comme il estoit porté dans l'ordon<lb n="21" break="no"/>nance qui marquoit trois processions et trois jeusnes.</s></p>
+<p><s xml:id="o.j5.a1670.m08.s021"><lb n="22"/>Le <del rend="strikethrough">Dimanche</del> <add place="above">Mardy</add> 19.e Madame de Buzanval eut une attaqu<supplied reason="reliure">e</supplied>
+<lb n="23"/>d'apoplexie entre une &amp; deux heures apres Midy qui obligea de luy
+<lb n="24"/>donner le <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Viatique le soir apres Complies craignant que cet
+<lb n="25"/>accident ne luy reprit</s></p>
+<p><s xml:id="o.j5.a1670.m08.s022"><lb n="26"/>Le Vendredy 29.e Nostre Mere avertit les Soeurs du Chapitre q<supplied reason="reliure">ue</supplied>
+<lb n="27"/>le temps expiroit de prendre les voix pour les 4. Novices (Ma <supplied reason="reliure">{S.r|Soeur}</supplied>
+<lb n="28"/>Anastasie estoit sortie) et que ce seroit dans huit jours que l'on
+<lb n="29"/>s'assembleroit pour cela.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1670.m08">
+<pb n="101r"/>
+<head><s xml:id="m.j5.a1670.m08.s001" corresp="#o.j5.a1670.m08.s001">Août.</s></head>
+<p><s xml:id="m.j5.a1670.m08.s002" corresp="#o.j5.a1670.m08.s002">Le vendredi 1er du mois, pendant Matines, on appela les sœurs qui étaient restées au dortoir, et en même temps on fit entrer M. de Boisbuisson pour faire les prières auprès de Mlle Bourneau, qui était à l'agonie et qui mourut à trois heures et demie, au moment où celles qui avaient été à Matines en revenaient et entraient dans sa chambre.</s></p>
+<p><s xml:id="m.j5.a1670.m08.s003" corresp="#o.j5.a1670.m08.s003">Le même jour, après Vêpres, M. de Boisbuisson fit le convoi, puis on chanta Vêpres et deux nocturnes des morts sans les répons.</s>
+<s xml:id="m.j5.a1670.m08.s004" corresp="#o.j5.a1670.m08.s004">Après Complies, on chanta le troisième, et ensuite l'enterrement, qui se fit avec toutes les mêmes cérémonies que pour les religieuses, c'est-à-dire les encensements, les répons et tout le reste, de sorte qu'il faisait nuit quand on en revint.</s></p>
+<p><s xml:id="m.j5.a1670.m08.s005" corresp="#o.j5.a1670.m08.s005">Le samedi 2, après Tierce, on chanta Laudes et la messe.</s></p>
+<p><s xml:id="m.j5.a1670.m08.s006" corresp="#o.j5.a1670.m08.s006">Le mercredi 6, on recommença à travailler aux arcades du premier côté du cloître, qui avaient été interrompues parce qu'on délibérait de la manière de les faire, et si elles seraient de briques ou de pierres meulières.</s>
+<s xml:id="m.j5.a1670.m08.s007" corresp="#o.j5.a1670.m08.s007">On continua celles qui soutiennent le dortoir, et les autres qui forment le deuxième côté du cloître.</s>
+<s xml:id="m.j5.a1670.m08.s008" corresp="#o.j5.a1670.m08.s008">Et en même temps on commença les fondations du troisième, qui était enfin résolu après beaucoup de délibérations, le premier dessein n'ayant été que de faire les deux qui mènent de l'église au réfectoire et du réfectoire au bâtiment des enfants.</s></p>
+<p><s xml:id="m.j5.a1670.m08.s009" corresp="#o.j5.a1670.m08.s009">M. de Saint-Benoît, qui était ici ce jour-là, fut prié de bénir la première pierre de ce troisième côté.</s>
+<s xml:id="m.j5.a1670.m08.s010" corresp="#o.j5.a1670.m08.s010">Ce qu'il fit le soir après Complies, quand les ouvriers se furent retirés ; toute la maison assista à cette cérémonie, et ces messieurs aussi ; on ferma pour cela la grande porte de la cour, afin de nous mettre en quelque sorte en clôture.</s>
+<pb n="101v"/><s xml:id="m.j5.a1670.m08.s011" corresp="#o.j5.a1670.m08.s011">Ce fut M. de Sévigné qui posa la pierre, et elle fut placée au bout du côté de l'église.</s></p>
+<p><s xml:id="m.j5.a1670.m08.s012" corresp="#o.j5.a1670.m08.s012">Quant au quatrième côté, qui touche à l'église et auquel on travailla ensuite, on ne fit point de cérémonie, parce qu'on s'est servi de l'ancienne fondation, qui était bonne.</s></p>
+<p><s xml:id="m.j5.a1670.m08.s013" corresp="#o.j5.a1670.m08.s013">En revenant de celle-ci, M. de Saint-Benoît parla à la communauté dans le chapitre pour l'assurer de son affection et de son souvenir dans ses prières.</s>
+<s xml:id="m.j5.a1670.m08.s014" corresp="#o.j5.a1670.m08.s014">Et ensuite il dit qu'il avait vu M. l'Archevêque le vendredi précédent, à qui il avait demandé, en lui disant qu'il venait ici : « Eh bien, Monsieur, êtes-vous content de nos filles ? Que leur dirai-je de votre part ? »</s>
+<s xml:id="m.j5.a1670.m08.s015" corresp="#o.j5.a1670.m08.s015">Et que là-dessus M. de Paris lui avait répondu en propres termes : « Oui, Monsieur, j'en suis très content et fort édifié ; faites-moi la grâce de les en assurer. »</s></p>
+<p><s xml:id="m.j5.a1670.m08.s016" corresp="#o.j5.a1670.m08.s016">Le mardi 12, jour de sainte Claire, nous commençâmes les processions ordonnées par M. l'Archevêque dans tout Paris pour réparer l'outrage fait au saint sacrement dans l'église Notre-Dame le dimanche 3 du mois, jour de la Susception de la sainte Croix.</s>
+<s xml:id="m.j5.a1670.m08.s017" corresp="#o.j5.a1670.m08.s017">On en connaît l'histoire ; c'est pourquoi je ne la mets point ici.</s></p>
+<p><s xml:id="m.j5.a1670.m08.s018" corresp="#o.j5.a1670.m08.s018">Le mercredi 13, on fit la seconde procession.</s></p>
+<p><s xml:id="m.j5.a1670.m08.s019" corresp="#o.j5.a1670.m08.s019">Le jeudi 14, la troisième.</s>
+<s xml:id="m.j5.a1670.m08.s020" corresp="#o.j5.a1670.m08.s020">Et l'on jeûna à cette intention le mercredi, le jeudi et le samedi, comme il était porté dans l'ordonnance, qui prescrivait trois processions et trois jeûnes.</s></p>
+<p><s xml:id="m.j5.a1670.m08.s021" corresp="#o.j5.a1670.m08.s021">Le mardi 19, Madame de Buzanval eut une attaque d'apoplexie entre une et deux heures de l'après-midi, ce qui obligea à lui donner le saint viatique le soir après Complies, de crainte que cet accident ne la reprît.</s></p>
+<p><s xml:id="m.j5.a1670.m08.s022" corresp="#o.j5.a1670.m08.s022">Le vendredi 29, notre Mère avertit les sœurs du chapitre que le temps expirait de prendre les voix pour les quatre novices (ma sœur Anastasie était sortie), et que ce serait dans huit jours qu'on s'assemblerait pour cela.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

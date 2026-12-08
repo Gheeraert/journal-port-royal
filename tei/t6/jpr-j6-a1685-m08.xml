@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1685.m08">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : août 1685 : processions pour le beau temps ; un ouvrier noyé dans l'étang en voulant ramener le cerf de la chasse du Roi ; Saint-Bernard (fol. 240v–242r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1685.m08">
+<pb n="240v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f524.item"/>
+<head><s xml:id="o.j6.a1685.m08.s001"><lb n="1"/>Aoust</s></head>
+<p><s xml:id="o.j6.a1685.m08.s002"><lb n="2"/>Le Jeudy 2.e d'Aoust A l'heure de la lecture <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustache donna le Viatique a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Victoire tombée malade du Lundy.</s></p>
+<p><s xml:id="o.j6.a1685.m08.s003"><lb n="3"/>La même semaine l'on fit 3. Processions en disant les sept pseaumes &amp; d'autres prieres pour demander a Dieu du beau temps dont on auoit vn extreme besoin ne pouuant auancer la recolte a cause des pluyes.</s>
+<s xml:id="o.j6.a1685.m08.s004">La semaine suiuante il fit beau</s></p>
+<p><s xml:id="o.j6.a1685.m08.s005"><lb n="4"/>Le Mardy 14.e Veille de l'Assomption La chasse du Roy <del rend="strikethrough">étant venue</del> <add place="above">vint comme il étoit ordinaire</add> courir le cerf jusques icy a nôtre Etang ou il se jetta a la nage &amp; les chiens apres qui enfin l'abbatirent vers les quatre heures apres Midy,</s>
+<s xml:id="o.j6.a1685.m08.s006">Comme il fut mort vn des gens de la suite de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Rochepozay qui auoit chassé &amp; s'en étoit <del rend="strikethrough">deja</del> retourné lors que le cerf auoit été dans l'eau dit a <del rend="strikethrough">trois</del> <add place="above">quatre</add> hommes qui passoient et qui <del rend="strikethrough">faisant</del> <add place="above">venant d'acheuer</add> leur Août proche d'icy s'étoient <del rend="strikethrough">arrestez</del> a regarder la chasse qu'il <del rend="strikethrough">celuy qui</del> <add place="above">promettoit</add> vn écu blanc a celuy qui rameneroit le cerf
+<pb n="241r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f525.item"/><fw type="head" place="top-right">1685. Aoust</fw><fw type="folio" place="top-right">241</fw><lb n="1"/>a bord,</s>
+<s xml:id="o.j6.a1685.m08.s007">Vn de ces gens <del rend="strikethrough">se jetta</del> <add place="above"><unclear>deuôt</unclear></add> aussi tôt <del rend="strikethrough">dans l'eau a</del> et se jetta dans l'eau ou il nagea vn peu de temps a la veue de tout le monde qui le regardoit sans <del rend="strikethrough">qu'il eut</del> que personne se fut auisé d'offrir le bateau que l'on a donné en d'autres rencontres &amp; que l'on s'attendoit au dedans que l'on dût demander ayant donné pour cet effet les clefs <del rend="strikethrough">du mur</del> de la porte du mur de la Chaussée a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Fontenelle <del rend="strikethrough">comme nous</del> <add place="above">en</add> allant a Vespres.</s>
+<s xml:id="o.j6.a1685.m08.s008">Le pauure homme ayant été du temps au tour de cette beste qu'il vouloit tâcher de pousser au bord ce qui étoit bien difficile a cause de la quantité de roseaux,</s>
+<s xml:id="o.j6.a1685.m08.s009">il voulut enfin luy même gagner le bord sentant qu'il n'en pouuoit plus,</s>
+<s xml:id="o.j6.a1685.m08.s010">Car l'on l'auoit vû pâlir presque aussi tôt qu'il étoit entré,</s>
+<s xml:id="o.j6.a1685.m08.s011">Mais il n'en eut pas la force &amp; on le vit perir sans luy pouuoir donner d'assistance &amp; aller a fond apres estre reuenu trois fois sur l'eau.</s>
+<s xml:id="o.j6.a1685.m08.s012">L'on vint auertir de cet accident pendant Vespres &amp; <choice><abbr>N.M.</abbr><expan>Nostre Mere</expan></choice> en ayant été auertie l'on se trouua embarassé de ce que l'on deuoit faire</s>
+<s xml:id="o.j6.a1685.m08.s013">les vns croyant qu'il n'y auoit rien a faire et que la justice deuoit leuer le corps, &amp; les autres qu'ayant droit de justice l'on étoit en pouuoir de <del rend="strikethrough">leuer</del> <add place="above">faire</add> sans cette formalité.</s>
+<s xml:id="o.j6.a1685.m08.s014"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange qui étoit lors icy n'ayant point d'experience sur ces sortes de cas étoit prest de suiure la resolution que l'on prendroit.</s>
+<s xml:id="o.j6.a1685.m08.s015"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Charles qui ne pût decendre étant fort empêché a son <unclear>Aueu</unclear> asseuroit qu'il n'y auoit pas la moindre difficulté,</s>
+<s xml:id="o.j6.a1685.m08.s016">Mais <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bocquilot y <del rend="strikethrough">étant</del> <add place="above">étoit</add> <del rend="strikethrough">vrd</del> fort contraire n'ayant pas assez de connoissance des droits de ce terrin,</s>
+<s xml:id="o.j6.a1685.m08.s017">toute la soirée se passa en auis differens.</s>
+<s xml:id="o.j6.a1685.m08.s018">Cependant cela on <del rend="strikethrough">auança</del> enuoya <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Fontenelle a Cheureuse vers <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Valet <add place="above"><unclear>le maistre</unclear></add> Notaire pour auoir son auis en amy.</s>
+<s xml:id="o.j6.a1685.m08.s019">Il en auertit le Procureur fiscal &amp; fit dire que c'étoit vn office d'humanité <del rend="strikethrough">de leuer</del>
+<pb n="241v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f526.item"/><fw type="head" place="top-right">1685. Aoust</fw><lb n="1"/>de tirer le corps de l'eau,</s>
+<s xml:id="o.j6.a1685.m08.s020">Que si on le trouuoit on pouuoit leur mander &amp; qu'ils viendroient faire leur <del rend="strikethrough">reponse</del> procés verbal.</s>
+<s xml:id="o.j6.a1685.m08.s021">En attendant la reponce on s'étoit mis en deuoir de tirer auec le bateau <del rend="strikethrough">l'homme le cerf</del> l'homme &amp; le cerf,</s>
+<s xml:id="o.j6.a1685.m08.s022">le cerf fut bientôt <del rend="strikethrough">trouué</del> au même endroit ou on auoit veu perir l'vn et l'autre</s>
+<s xml:id="o.j6.a1685.m08.s023">Mais les gens qui cherchoient <del rend="strikethrough">n'étoient</del> <add place="above">n'étant</add> pas bien habiles a cela c'étoit les compagnons de celuy qui auoit été noyé &amp; Simonin aussi tôt que l'on <del rend="strikethrough">l'os</del> changea &amp; <del rend="strikethrough">que le Chartier &amp; le serrurier</del> deux <add place="above">autres</add> de nos gens <add place="margin">le chartier &amp; serrurier</add> y entrerent pour l'accompagner <add place="above">Simonin</add> &amp; luy aiderent</s>
+<s xml:id="o.j6.a1685.m08.s024">l'on trouua ce pauure homme a fond au même endroit ou il s'étoit noyé &amp; on le tira sur le bord.</s>
+<s xml:id="o.j6.a1685.m08.s025">On disoit alors Complies &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Fontenelle ne reuint qu'apres Complies</s>
+<s xml:id="o.j6.a1685.m08.s026"><del rend="strikethrough">Sa</del> La reponce embarassa encore d'auantage parce que l'on se trouuoit engagé par la a se mettre entre les mains de la justice.</s>
+<s xml:id="o.j6.a1685.m08.s027">On ne sçauoit aussi que faire de ce corps que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange vouloit leuer &amp; l'apporter dans la <choice><abbr>Ch.</abbr><expan>Chambre</expan></choice> rouge pour y estre veillé</s>
+<s xml:id="o.j6.a1685.m08.s028">Mais d'autres s'imaginoient que l'on ne le pouuoit sans <del rend="strikethrough"><gap reason="illisible"/></del> nous porter prejudice.</s>
+<s xml:id="o.j6.a1685.m08.s029">La dessus on renuoya a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Charles qui se mocqua de ces difficultez &amp; dit a celuy qui y alla qu'il n'y auoit pas la moindre difficulté.</s>
+<s xml:id="o.j6.a1685.m08.s030">C'étoit <unclear>Queriuet</unclear> qui sur la parole de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Charles vouloit l'apporter luy deuxieme a la <choice><abbr>Chamb.</abbr><expan>Chambre</expan></choice></s>
+<s xml:id="o.j6.a1685.m08.s031">Mais comme il n'y auoit point d'apparence de leur laisser faire ce que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange n'auoit osé entreprendre a cause de la repugnance des autres <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> on resolut de mettre le corps dans le batteau en vn endroit ou les bestes non plus que les chiens ne pouuoient aller, &amp; de parler a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Charles soy même lors qu'il viendroit a Matines
+<pb n="242r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f527.item"/><fw type="head" place="top-right">1685. Sept.</fw><fw type="folio" place="top-right">242</fw><lb n="1"/>afin de prendre des mesures pour enterrer cet homme auparauant que le monde vint</s>
+<s xml:id="o.j6.a1685.m08.s032">de quoy il demeura fort d'auis &amp; qu'il le falloit faire apres Matines ce qui fut fait.</s>
+<s xml:id="o.j6.a1685.m08.s033"><add place="above"><unclear>ensuite l'office acheué</unclear></add> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange fut leuer le corps accompagné de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson</s>
+<s xml:id="o.j6.a1685.m08.s034">on l'apporta a l'Eglise chantant <foreign xml:lang="la" rend="underline">Libera</foreign> assez bas, <del rend="strikethrough">Et comme six heures</del></s>
+<s xml:id="o.j6.a1685.m08.s035">Apres lequel <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange dit vne Oraison &amp; ensuite <foreign xml:lang="la" rend="underline">Qui Lazarum</foreign> pendant lequel on l'emmena de l'Eglise au Cimetiere.</s>
+<s xml:id="o.j6.a1685.m08.s036">Primes sonnoient comme on sortoit de l'Eglise.</s>
+<s xml:id="o.j6.a1685.m08.s037">On ne sonna rien de tout cela</s>
+<s xml:id="o.j6.a1685.m08.s038">Notre Mere souhaitta que la <choice><abbr>Com.te</abbr><expan>Communauté</expan></choice> luy fit vn seruice.</s>
+<s xml:id="o.j6.a1685.m08.s039">Le lendemain Jeudy 16.e A l'heure de la lecture on dit Vespres &amp; vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts a voix basse &amp; le lendemain apres Prime Laudes &amp; la Messe sans chanter</s>
+<s xml:id="o.j6.a1685.m08.s040">Elle fut Conuentuelle</s>
+<s xml:id="o.j6.a1685.m08.s041">Cet homme n'étoit venu que depuis enuiron vn an en ce pais</s>
+<s xml:id="o.j6.a1685.m08.s042">Il s'appelloit Pierre &amp; étoit de Champagne.</s>
+<s xml:id="o.j6.a1685.m08.s043"><del rend="strikethrough">Il auoit</del> Ces gens l'auoient veu a la Messe le Dimanche precedent &amp; ne le connoissoient point autrement que parce qu'il trauailloit auec eux.</s></p>
+<p><s xml:id="o.j6.a1685.m08.s044"><lb n="2"/>Le Mecredy <add place="above">20.e</add> jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Bernard <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange officia</s>
+<s xml:id="o.j6.a1685.m08.s045"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Paul fut Diacre &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Santeul Soudiacre</s>
+<s xml:id="o.j6.a1685.m08.s046"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <gap reason="illisible"/> prescha</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1685.m08">
+<pb n="240v"/>
+<head><s xml:id="m.j6.a1685.m08.s001" corresp="#o.j6.a1685.m08.s001">Août.</s></head>
+<p><s xml:id="m.j6.a1685.m08.s002" corresp="#o.j6.a1685.m08.s002">Le jeudi 2 août, à l'heure de la lecture, M. Eustace donna le viatique à ma sœur Victoire, tombée malade le lundi.</s></p>
+<p><s xml:id="m.j6.a1685.m08.s003" corresp="#o.j6.a1685.m08.s003">La même semaine, on fit trois processions en disant les sept psaumes et d'autres prières pour demander à Dieu du beau temps, dont on avait un extrême besoin, ne pouvant avancer la récolte à cause des pluies.</s>
+<s xml:id="m.j6.a1685.m08.s004" corresp="#o.j6.a1685.m08.s004">La semaine suivante, il fit beau.</s></p>
+<p><s xml:id="m.j6.a1685.m08.s005" corresp="#o.j6.a1685.m08.s005">Le mardi 14, veille de l'Assomption, la chasse du Roi vint, comme d'ordinaire, courre le cerf jusqu'ici, à notre étang, où il se jeta à la nage, et les chiens après lui, qui enfin l'abattirent vers les quatre heures après midi.</s>
+<pb n="241r"/><s xml:id="m.j6.a1685.m08.s006" corresp="#o.j6.a1685.m08.s006">Quand il fut mort, un des gens de la suite de M. de La Rochepozay, qui avait chassé et s'en était retourné lorsque le cerf était dans l'eau, dit à quatre hommes qui passaient et qui, venant d'achever leur moisson près d'ici, s'étaient arrêtés à regarder la chasse, qu'il promettait un écu blanc à celui qui ramènerait le cerf au bord.</s>
+<s xml:id="m.j6.a1685.m08.s007" corresp="#o.j6.a1685.m08.s007">Un de ces gens, aussitôt, se jeta dans l'eau, où il nagea un peu de temps à la vue de tout le monde qui le regardait, sans que personne se fût avisé d'offrir le bateau que l'on a prêté en d'autres rencontres, et que l'on s'attendait au dedans qu'on dût demander, ayant donné pour cela les clefs de la porte du mur de la chaussée à M. Fontenelle en allant à vêpres.</s>
+<s xml:id="m.j6.a1685.m08.s008" corresp="#o.j6.a1685.m08.s008">Le pauvre homme, ayant été un temps autour de cette bête qu'il voulait tâcher de pousser au bord, ce qui était bien difficile à cause de la quantité de roseaux,</s>
+<s xml:id="m.j6.a1685.m08.s009" corresp="#o.j6.a1685.m08.s009">voulut enfin gagner lui-même le bord, sentant qu'il n'en pouvait plus.</s>
+<s xml:id="m.j6.a1685.m08.s010" corresp="#o.j6.a1685.m08.s010">Car on l'avait vu pâlir presque aussitôt qu'il était entré.</s>
+<s xml:id="m.j6.a1685.m08.s011" corresp="#o.j6.a1685.m08.s011">Mais il n'en eut pas la force, et on le vit périr sans pouvoir lui porter secours, et aller au fond après être revenu trois fois sur l'eau.</s>
+<s xml:id="m.j6.a1685.m08.s012" corresp="#o.j6.a1685.m08.s012">On vint avertir de cet accident pendant vêpres, et notre Mère en ayant été avertie, on se trouva embarrassé de ce qu'on devait faire.</s>
+<s xml:id="m.j6.a1685.m08.s013" corresp="#o.j6.a1685.m08.s013">Les uns croyaient qu'il n'y avait rien à faire et que la justice devait lever le corps, les autres qu'ayant droit de justice, on était en pouvoir de le faire sans cette formalité.</s>
+<s xml:id="m.j6.a1685.m08.s014" corresp="#o.j6.a1685.m08.s014">M. de La Grange, qui était alors ici, n'ayant point d'expérience de ces sortes de cas, était prêt à suivre la résolution que l'on prendrait.</s>
+<s xml:id="m.j6.a1685.m08.s015" corresp="#o.j6.a1685.m08.s015">M. Charles, qui ne put descendre, étant fort occupé à son aveu [?], assurait qu'il n'y avait pas la moindre difficulté.</s>
+<s xml:id="m.j6.a1685.m08.s016" corresp="#o.j6.a1685.m08.s016">Mais M. Bocquillot y était fort contraire, n'ayant pas assez de connaissance des droits de ce terrain.</s>
+<s xml:id="m.j6.a1685.m08.s017" corresp="#o.j6.a1685.m08.s017">Toute la soirée se passa en avis différents.</s>
+<s xml:id="m.j6.a1685.m08.s018" corresp="#o.j6.a1685.m08.s018">Cependant on envoya M. Fontenelle à Chevreuse vers M. Valet, notaire, pour avoir son avis en ami.</s>
+<pb n="241v"/><s xml:id="m.j6.a1685.m08.s019" corresp="#o.j6.a1685.m08.s019">Il en avertit le procureur fiscal, et fit dire que c'était un office d'humanité de tirer le corps de l'eau.</s>
+<s xml:id="m.j6.a1685.m08.s020" corresp="#o.j6.a1685.m08.s020">Que si on le trouvait, on pouvait le leur mander, et qu'ils viendraient faire leur procès-verbal.</s>
+<s xml:id="m.j6.a1685.m08.s021" corresp="#o.j6.a1685.m08.s021">En attendant la réponse, on s'était mis en devoir de tirer avec le bateau l'homme et le cerf.</s>
+<s xml:id="m.j6.a1685.m08.s022" corresp="#o.j6.a1685.m08.s022">Le cerf fut bientôt trouvé, au même endroit où l'on avait vu périr l'un et l'autre.</s>
+<s xml:id="m.j6.a1685.m08.s023" corresp="#o.j6.a1685.m08.s023">Mais les gens qui cherchaient n'étant pas bien habiles à cela, c'étaient les compagnons de celui qui avait été noyé, on changea Simonin aussitôt, et deux autres de nos gens [en marge : le charretier et le serrurier] y entrèrent pour accompagner Simonin et l'aidèrent.</s>
+<s xml:id="m.j6.a1685.m08.s024" corresp="#o.j6.a1685.m08.s024">On trouva ce pauvre homme au fond, au même endroit où il s'était noyé, et on le tira sur le bord.</s>
+<s xml:id="m.j6.a1685.m08.s025" corresp="#o.j6.a1685.m08.s025">On disait alors complies, et M. Fontenelle ne revint qu'après complies.</s>
+<s xml:id="m.j6.a1685.m08.s026" corresp="#o.j6.a1685.m08.s026">La réponse embarrassa encore davantage, parce qu'on se trouvait engagé par là à se mettre entre les mains de la justice.</s>
+<s xml:id="m.j6.a1685.m08.s027" corresp="#o.j6.a1685.m08.s027">On ne savait pas non plus que faire de ce corps, que M. de La Grange voulait lever et apporter dans la chambre rouge pour y être veillé.</s>
+<s xml:id="m.j6.a1685.m08.s028" corresp="#o.j6.a1685.m08.s028">Mais d'autres s'imaginaient qu'on ne le pouvait sans nous porter préjudice.</s>
+<s xml:id="m.j6.a1685.m08.s029" corresp="#o.j6.a1685.m08.s029">Là-dessus on renvoya à M. Charles, qui se moqua de ces difficultés et dit à celui qui y alla qu'il n'y avait pas la moindre difficulté.</s>
+<s xml:id="m.j6.a1685.m08.s030" corresp="#o.j6.a1685.m08.s030">C'était Querivet [?], qui sur la parole de M. Charles voulait l'apporter lui deuxième à la chambre.</s>
+<pb n="242r"/><s xml:id="m.j6.a1685.m08.s031" corresp="#o.j6.a1685.m08.s031">Mais comme il n'y avait point d'apparence de leur laisser faire ce que M. de La Grange n'avait osé entreprendre à cause de la répugnance des autres messieurs, on résolut de mettre le corps dans le bateau, en un endroit où les bêtes, non plus que les chiens, ne pouvaient aller, et de parler à M. Charles lui-même quand il viendrait à matines, afin de prendre des mesures pour enterrer cet homme avant que le monde vînt.</s>
+<s xml:id="m.j6.a1685.m08.s032" corresp="#o.j6.a1685.m08.s032">Il fut tout à fait de cet avis, et qu'il fallait le faire après matines, ce qui fut fait.</s>
+<s xml:id="m.j6.a1685.m08.s033" corresp="#o.j6.a1685.m08.s033">Aussitôt l'office achevé [?], M. de La Grange alla lever le corps, accompagné de M. Sanson.</s>
+<s xml:id="m.j6.a1685.m08.s034" corresp="#o.j6.a1685.m08.s034">On l'apporta à l'église en chantant le Libera assez bas.</s>
+<s xml:id="m.j6.a1685.m08.s035" corresp="#o.j6.a1685.m08.s035">Après quoi M. de La Grange dit une oraison, et ensuite le Qui Lazarum, pendant lequel on l'emmena de l'église au cimetière.</s>
+<s xml:id="m.j6.a1685.m08.s036" corresp="#o.j6.a1685.m08.s036">Prime sonnait comme on sortait de l'église.</s>
+<s xml:id="m.j6.a1685.m08.s037" corresp="#o.j6.a1685.m08.s037">On ne sonna rien pour tout cela.</s>
+<s xml:id="m.j6.a1685.m08.s038" corresp="#o.j6.a1685.m08.s038">Notre Mère souhaita que la communauté lui fît un service.</s>
+<s xml:id="m.j6.a1685.m08.s039" corresp="#o.j6.a1685.m08.s039">Le lendemain, jeudi 16, à l'heure de la lecture, on dit à voix basse les vêpres et un nocturne des morts, et le lendemain, après prime, laudes et la messe sans chanter.</s>
+<s xml:id="m.j6.a1685.m08.s040" corresp="#o.j6.a1685.m08.s040">Elle fut conventuelle.</s>
+<s xml:id="m.j6.a1685.m08.s041" corresp="#o.j6.a1685.m08.s041">Cet homme n'était venu en ce pays que depuis environ un an.</s>
+<s xml:id="m.j6.a1685.m08.s042" corresp="#o.j6.a1685.m08.s042">Il s'appelait Pierre et était de Champagne.</s>
+<s xml:id="m.j6.a1685.m08.s043" corresp="#o.j6.a1685.m08.s043">Ces gens l'avaient vu à la messe le dimanche précédent et ne le connaissaient point autrement que parce qu'il travaillait avec eux.</s></p>
+<p><s xml:id="m.j6.a1685.m08.s044" corresp="#o.j6.a1685.m08.s044">Le mercredi [en réalité lundi] 20, jour de saint Bernard, M. de La Grange officia.</s>
+<s xml:id="m.j6.a1685.m08.s045" corresp="#o.j6.a1685.m08.s045">M. de Saint-Paul fut diacre et M. de Santeul sous-diacre.</s>
+<s xml:id="m.j6.a1685.m08.s046" corresp="#o.j6.a1685.m08.s046">M. […] prêcha.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

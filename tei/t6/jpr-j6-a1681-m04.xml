@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1681.m04">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : avril 1681 (fol. 116v–117r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1681.m04">
+<pb n="116v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f272.item"/>
+<fw type="head" place="top-right">1681. Auril</fw>
+<head><s xml:id="o.j6.a1681.m04.s001"><lb n="1"/>Auril</s></head>
+<p><s xml:id="o.j6.a1681.m04.s002"><lb n="2"/>Le Mecredy <add place="above">Saint</add> 2.d <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Benoist fit au Chapitre l'excommunication qui a accoutumé de se prononcer tous les ans.</s>
+<s xml:id="o.j6.a1681.m04.s003">Il ne fut accompagné de personne.</s>
+<s xml:id="o.j6.a1681.m04.s004">Il estoit venu depuis deux jours dans le dessein de demeurer quelque temps ceans ou il ne restoit plus que <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite</s></p>
+<p><s xml:id="o.j6.a1681.m04.s005"><lb n="3"/>Le Jeudy <choice><abbr>S.t</abbr><expan>Saint</expan></choice> 3.e Il officia, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite Diacre &amp; le jeune Ecclesiastique de paris dont j'ay parlé seruit de Sousdiacre,</s>
+<s xml:id="o.j6.a1681.m04.s006"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> hamon, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> francois <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> fontenelle &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <gap reason="illisible"/> porterent le daix a la procession du reposoir,</s>
+<s xml:id="o.j6.a1681.m04.s007"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Charles n'estoit pas encore en estat de le faire ayant esté malade vne partie du Caresme.</s></p>
+<p><s xml:id="o.j6.a1681.m04.s008"><lb n="4"/>Le Vendredy <choice><abbr>S.t</abbr><expan>Saint</expan></choice> 4. Ce fut la mesme chose pour les officians.</s>
+<s xml:id="o.j6.a1681.m04.s009">On chanta au dedans les <foreign xml:lang="la" rend="underline">Agios</foreign> &amp; les reproches n'y ayant point d'Ecclesiastiques pour le faire.</s>
+<s xml:id="o.j6.a1681.m04.s010"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> hubert son fils &amp; son neueu porterent le daix</s></p>
+<p><s xml:id="o.j6.a1681.m04.s011"><lb n="5"/>Le Samedy Saint 5.e Ce fut encore les mesmes personnes qui officierent</s></p>
+<p><s xml:id="o.j6.a1681.m04.s012"><lb n="6"/>Le Lundy de pasques 7.e La procession de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert arriua entre trois &amp; 4. heures apres Midy chantant le <choice><abbr>R.</abbr><expan>Repons</expan></choice> <foreign xml:lang="la" rend="underline">Felix namque es</foreign> &amp; apres le verset &amp; l'oraison ils chanterent celuy du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement <foreign xml:lang="la" rend="underline">Vnus panis</foreign> &amp; le verset &amp; l'oraison.</s>
+<s xml:id="o.j6.a1681.m04.s013">Puis <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé commença les Litanies de la Vierge pour s'en retourner.</s>
+<pb n="117r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f273.item"/><fw type="head" place="top-right">1681 Auril</fw><fw type="folio" place="top-right">117</fw></p>
+<p><s xml:id="o.j6.a1681.m04.s014"><lb n="1"/>Le Mardy de Pasques 8.e Celle de Magny arriua a huit heures &amp; demie comme on commençoit tierces par vne mesprise ayant pris la volée qui se doit sonner pour la procession pour tierces,</s>
+<s xml:id="o.j6.a1681.m04.s015">On les cessa pendant qu'ils acheuerent de chanter <foreign xml:lang="la" rend="underline">Regina</foreign>.</s>
+<s xml:id="o.j6.a1681.m04.s016"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé chanta la grande Messe selon sa coutume &amp; prescha a l'Euangile de la Messe.</s>
+<s xml:id="o.j6.a1681.m04.s017">La procession s'en retourna en suitte chantant les grandes Litanies des saints.</s></p>
+<p><s xml:id="o.j6.a1681.m04.s018"><lb n="2"/>Le Lundy d'apres quasimodo 14.e du Mois On <del rend="strikethrough">chanta</del> <add place="above">dit</add> apres Vespres Vespres et vn <choice><abbr>Noct.</abbr><expan>Nocturne</expan></choice> des Morts <del rend="strikethrough">auec les</del> <add place="above">sans chanter</add> <choice><abbr>℟</abbr><expan>Repons</expan></choice> pour l'Obijt de <choice><abbr>M.e</abbr><expan>Madame</expan></choice> de Longueuille</s></p>
+<p><s xml:id="o.j6.a1681.m04.s019"><lb n="3"/>Le Mardy 15.e propre jour de sa mort on chanta apres tierces Laudes &amp; la messe sans le <foreign xml:lang="la" rend="underline">Libera</foreign>.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1681.m04">
+<pb n="116v"/>
+<head><s xml:id="m.j6.a1681.m04.s001" corresp="#o.j6.a1681.m04.s001">Avril.</s></head>
+<p><s xml:id="m.j6.a1681.m04.s002" corresp="#o.j6.a1681.m04.s002">Le mercredi saint, 2, M. de Saint-Benoist fit au chapitre l'excommunication qu'on a coutume de prononcer tous les ans.</s>
+<s xml:id="m.j6.a1681.m04.s003" corresp="#o.j6.a1681.m04.s003">Il ne fut accompagné de personne.</s>
+<s xml:id="m.j6.a1681.m04.s004" corresp="#o.j6.a1681.m04.s004">Il était venu depuis deux jours, dans le dessein de demeurer quelque temps céans, où il ne restait plus que M. L'Hermite.</s></p>
+<p><s xml:id="m.j6.a1681.m04.s005" corresp="#o.j6.a1681.m04.s005">Le jeudi saint, 3, il officia ; M. L'Hermite fut diacre, et le jeune ecclésiastique de Paris dont j'ai parlé servit de sous-diacre.</s>
+<s xml:id="m.j6.a1681.m04.s006" corresp="#o.j6.a1681.m04.s006">M. Hamon, M. François, M. Fontenelle et M. […] portèrent le dais à la procession du reposoir.</s>
+<s xml:id="m.j6.a1681.m04.s007" corresp="#o.j6.a1681.m04.s007">M. Charles n'était pas encore en état de le faire, ayant été malade une partie du carême.</s></p>
+<p><s xml:id="m.j6.a1681.m04.s008" corresp="#o.j6.a1681.m04.s008">Le vendredi saint, 4, ce furent les mêmes officiants.</s>
+<s xml:id="m.j6.a1681.m04.s009" corresp="#o.j6.a1681.m04.s009">On chanta au dedans les Agios et les impropères, n'y ayant point d'ecclésiastiques pour le faire.</s>
+<s xml:id="m.j6.a1681.m04.s010" corresp="#o.j6.a1681.m04.s010">M. Hubert, son fils et son neveu portèrent le dais.</s></p>
+<p><s xml:id="m.j6.a1681.m04.s011" corresp="#o.j6.a1681.m04.s011">Le samedi saint, 5, ce furent encore les mêmes personnes qui officièrent.</s></p>
+<p><s xml:id="m.j6.a1681.m04.s012" corresp="#o.j6.a1681.m04.s012">Le lundi de Pâques, 7, la procession de Saint-Lambert arriva entre trois et quatre heures de l'après-midi, en chantant le répons Felix namque es ; après le verset et l'oraison, ils chantèrent celui du Saint-Sacrement, Unus panis, avec le verset et l'oraison.</s>
+<s xml:id="m.j6.a1681.m04.s013" corresp="#o.j6.a1681.m04.s013">Puis M. le curé commença les litanies de la Vierge pour s'en retourner.</s>
+<pb n="117r"/></p>
+<p><s xml:id="m.j6.a1681.m04.s014" corresp="#o.j6.a1681.m04.s014">Le mardi de Pâques, 8, celle de Magny arriva à huit heures et demie, comme on commençait tierce par méprise, ayant pris la volée qui doit se sonner pour la procession pour la cloche de tierce.</s>
+<s xml:id="m.j6.a1681.m04.s015" corresp="#o.j6.a1681.m04.s015">On cessa l'office pendant qu'ils achevaient de chanter le Regina.</s>
+<s xml:id="m.j6.a1681.m04.s016" corresp="#o.j6.a1681.m04.s016">M. le curé chanta la grand-messe selon sa coutume et prêcha à l'évangile de la messe.</s>
+<s xml:id="m.j6.a1681.m04.s017" corresp="#o.j6.a1681.m04.s017">La procession s'en retourna ensuite en chantant les grandes litanies des saints.</s></p>
+<p><s xml:id="m.j6.a1681.m04.s018" corresp="#o.j6.a1681.m04.s018">Le lundi d'après la Quasimodo, 14 du mois, on dit après vêpres les vêpres et un nocturne des morts, sans chanter les répons, pour l'obit de Mme de Longueville.</s></p>
+<p><s xml:id="m.j6.a1681.m04.s019" corresp="#o.j6.a1681.m04.s019">Le mardi 15, jour anniversaire de sa mort, on chanta après tierce laudes et la messe, sans le Libera.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

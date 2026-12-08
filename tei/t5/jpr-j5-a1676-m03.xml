@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1676.m03">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : mars 1676 (fol. 204r–205r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1676.m03">
+<pb n="204r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f409.item"/>
+<fw type="head" place="top-right">1676. Mars.</fw>
+<fw type="folio" place="top-right">204</fw>
+<head><s xml:id="o.j5.a1676.m03.s001"><lb n="1"/>Mars</s></head>
+<p><s xml:id="o.j5.a1676.m03.s002"><lb n="2"/>Le Dimanche 1.er Jour du Mois &amp; le 2.d <add place="above">Dimanche</add> de Caresme Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Maxime fit profession.</s>
+<s xml:id="o.j5.a1676.m03.s003">L'on dit Laudes en suitte de Matines Prime a six heures et un quart suivie de la Messe, Puis <foreign xml:lang="la" rend="underline">Pretiosa</foreign> et la Ceremonie qui obligea a retarder Tierces jusqu'a Neuf heures et un quart.</s></p>
+<p><s xml:id="o.j5.a1676.m03.s004"><lb n="3"/>Le Lundy 2.d <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy donna les Sacremens a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sevigné entre huit et neuf du matin.</s>
+<s xml:id="o.j5.a1676.m03.s005">Il estoit malade du Vendredy precedent que la fievre luy avoit pris avec un mal de costé qui le fit juger aussy tost en peril.</s></p>
+<p><s xml:id="o.j5.a1676.m03.s006"><lb n="4"/>Le Vendredy 13.e que l'on faisoit l'office de la Commemoration du 1.er miracle de la <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Epine <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'Evesque de Tournay confirma apres tierces Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> de Pomponne &amp; Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> de Boisbuisson.</s>
+<s xml:id="o.j5.a1676.m03.s007"><choice><abbr>N.M.</abbr><expan>Nostre Mere</expan></choice> nomma celle cy, &amp; la Mere Prieure sa Niece</s></p>
+<p><s xml:id="o.j5.a1676.m03.s008"><lb n="5"/>Le Lundy 16.e <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sevigné demeura tout d'un coup le matin sans connoissance &amp; sa parole.</s>
+<s xml:id="o.j5.a1676.m03.s009">Il passa tout le jour dans cet estat jusqu'a un quart devant onze heures du soir qu'il mourut.</s>
+<s xml:id="o.j5.a1676.m03.s010">On reveilla les Soeurs au Dortoir a la mesme heure pour aller a l'Eglise faire les prieres.</s>
+<s xml:id="o.j5.a1676.m03.s011">Comme on les achevoit on vint avertir de sa mort.</s>
+<s xml:id="o.j5.a1676.m03.s012">On dit <hi rend="underline"><foreign xml:lang="la" rend="underline">Subvenite</foreign></hi> &amp; le reste des prieres et on se retira.</s></p>
+<p><s xml:id="o.j5.a1676.m03.s013"><lb n="6"/>Le Mardy 17.e Apres None on chanta Vespres et deux <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> avec les Reponds.</s>
+<s xml:id="o.j5.a1676.m03.s014">Le Soir a six heures trois quarts les <choice><abbr>M.rs</abbr><expan>Messieurs</expan></choice> firent le Convoy ou il assista dix Ecclesiastiques en surplis</s>
+<s xml:id="o.j5.a1676.m03.s015">Apres qu'ils l'eurent achevé &amp; que le Corps fut posé dans l'Eglise de dehors, les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> chanterent le 3.e Nocturne avec les Reponds.</s>
+<pb n="204v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f410.item"/><fw type="head" place="top-right">1676. Mars.</fw></p>
+<p><s xml:id="o.j5.a1676.m03.s016"><lb n="1"/>Le Mecredy 18.e Apres tierces on chanta Laudes des Morts <supplied reason="reliure">la</supplied> Messe, &amp; puis l'Enterrement qui se fit comme celuy des <supplied reason="reliure">Religieuses</supplied> avec trois Reponds &amp; trois encensemens.</s>
+<s xml:id="o.j5.a1676.m03.s017">A la fin du dern<supplied reason="reliure">ier</supplied> on commenca aussy de mesme le Pseaume <hi rend="underline"><foreign xml:lang="la" rend="underline">In exitu</foreign></hi> &amp;c sou<supplied reason="reliure">s l'{Ant.|Antienne}</supplied> <hi rend="underline"><foreign xml:lang="la" rend="underline">Chorus Angelorum</foreign></hi> &amp;c pendant quoy Nostre Mere la M<supplied reason="reliure">ere Prieure</supplied> &amp; 6. Anciennes furent a la porte des Sacremens pour re<supplied reason="reliure">cevoir</supplied> le Corps avec la Croix &amp; les Chandeliers,</s>
+<s xml:id="o.j5.a1676.m03.s018">Le reste des <supplied reason="reliure">Soeurs</supplied> demeura dans le Choeur rangées dans les chaises d'embas <supplied reason="reliure">avec</supplied> leurs grands voiles et des Cierges allumez.</s>
+<s xml:id="o.j5.a1676.m03.s019">Le Corps estan<supplied reason="reliure">t</supplied> entré la Croix rentra dans le Choeur qu'elle traversa &amp; s<supplied reason="reliure">ortit</supplied> a l'ordinaire par la porte d'embas pour decendre au Cloistre <supplied reason="reliure">qui</supplied> estoit le lieu de la Sepulture le deffunt l'ayant choisi.</s>
+<s xml:id="o.j5.a1676.m03.s020">La <supplied reason="reliure">Communauté</supplied> suivit en procession, &amp; estant arrivée au Cloistre les plu<supplied reason="reliure">s</supplied> jeunes s'arresterent au bout de cette premiere allée que l'o<supplied reason="reliure">n a</supplied>pelle l'allée des Morts, de sorte que de cette maniere les an<supplied reason="reliure">ciennes</supplied> se trouverent proches de la fosse qui estoit justement dans <supplied reason="reliure">le</supplied> milieu de laditte allée au dessous de la Croix comme il l'a<supplied reason="reliure">voit</supplied> ordonné &amp; vis avis de l'arcade par ou on decend au le<gap reason="illisible"/></s>
+<s xml:id="o.j5.a1676.m03.s021">Les Soeurs Converses les Enfans, &amp; le reste qui suivoit le Cor<supplied reason="reliure">ps</supplied> demeurerent au dessous, dans le reste de cette allée rangées, <supplied reason="reliure">au</supplied> Vestibule &amp; sur le degré mesme, tout estant plein.</s></p>
+<p><s xml:id="o.j5.a1676.m03.s022"><lb n="2"/>Apres le Pseaume <hi rend="underline"><foreign xml:lang="la" rend="underline">In exitu</foreign></hi> &amp;c on dit les <del rend="strikethrough">xx</del> oraisons &amp; les au<supplied reason="reliure">tres</supplied> prieres qui se disent aux <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> &amp; <hi rend="underline"><foreign xml:lang="la" rend="underline">Clementissime</foreign></hi> a la fin.</s>
+<s xml:id="o.j5.a1676.m03.s023"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy officia a tout, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Tillemont &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Chardon <supplied reason="reliure">furent</supplied> Diacre &amp; Sousdiacre &amp; il y avoit outre cela en surplis <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Bourgeois, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Borel, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> le Curé de <supplied reason="reliure">{S.|Saint}</supplied> Lambert <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustache <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Constant.</s></p>
+<p><s xml:id="o.j5.a1676.m03.s024"><lb n="3"/>Le Corps estoit porté par <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Luzancy, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Charles <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de<gap reason="illisible"/> <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Dessaux, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Poncet, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Francois &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Olivier
+<lb n="4"/><supplied reason="reliure">qui avoient servi</supplied>
+<pb n="205r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f411.item"/><fw type="head" place="top-right">1676. Mars</fw><fw type="folio" place="top-right">205</fw><lb n="1"/>de Valet de Chambre au deffunt.</s>
+<s xml:id="o.j5.a1676.m03.s025">Ils demeurerent au dedans tout du long de l'enterrement et ne sortirent qu'avec les Ecclesiast<supplied reason="reliure">iques</supplied>.</s></p>
+<p><s xml:id="o.j5.a1676.m03.s026"><lb n="2"/>L'on retourna au Choeur en procession comme a l'ordinaire, la Croix qui estoit demeurée au pied de la fosse pendant l'enterrement traversa le haut de l'allée ou estoit les Soeurs, et estant au bout tourna dans l'autre costé du Cloistre qui est au dessous du petit Dortoir de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist pour entrer dans le Cimetiere par l'Arcade du milieu qui sert de porte, &amp; gagner en procession celle qui est vis a vis par ou l'on a accoutumé de revenir des Enterremens.</s>
+<s xml:id="o.j5.a1676.m03.s027">Le chemin estant beaucoup plus long qu'a l'ordinaire le <choice><abbr>R.</abbr><expan>Repons</expan></choice> <hi rend="underline"><foreign xml:lang="la" rend="underline">Qui</foreign></hi>
+<lb n="3"/><hi rend="underline"><foreign xml:lang="la" rend="underline">Lazarum</foreign></hi> n'y suffit pas il fallut encore ajouster, <hi rend="underline"><foreign xml:lang="la" rend="underline">Credo quod</foreign></hi>
+<lb n="4"/><hi rend="underline"><foreign xml:lang="la" rend="underline">Redemptor</foreign></hi> &amp;c tout entier.</s></p>
+<p><s xml:id="o.j5.a1676.m03.s028"><lb n="5"/>Apres None on dit les Sept pseaumes prosternées.</s></p>
+<p><s xml:id="o.j5.a1676.m03.s029"><lb n="6"/>Le Samedy des quatre temps 21.e du Mois, Jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Benoist on chanta apres Tierces le <hi rend="underline"><foreign xml:lang="la" rend="underline">Veni Creator</foreign></hi> pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Tillemont qui recevoit l'ordre de prestrise ce jour la</s></p>
+<p><s xml:id="o.j5.a1676.m03.s030"><lb n="7"/>Le Lundy 23.e Apres tierces On chanta une Messe de <hi rend="underline"><foreign xml:lang="la" rend="underline">Requiem</foreign></hi> avec la Prose &amp; le <hi rend="underline"><foreign xml:lang="la" rend="underline">Libera</foreign></hi> en suitte, pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> du Plessis de Guenegaud dont on avoit appris la mort depuis peu de jours.</s></p>
+<p><s xml:id="o.j5.a1676.m03.s031"><lb n="8"/>On ne dit que cela pour luy en public et en particulier les Vigiles.</s></p>
+<p><s xml:id="o.j5.a1676.m03.s032"><lb n="9"/>Le Mecredy 25.e Apres Prime les pensionnaires &amp; les voiles blancs chanterent une grande Messe a la Chappelle de la Vierge dediée a cette feste dont il y a un tableau a l'Autel.</s></p>
+<p><s xml:id="o.j5.a1676.m03.s033"><lb n="10"/>Le Jeudy 26. <choice><abbr>N.M.</abbr><expan>Nostre Mere</expan></choice> parla au <choice><abbr>Chap.</abbr><expan>Chapitre</expan></choice> a Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe pour la premiere fois.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1676.m03">
+<pb n="204r"/>
+<head><s xml:id="m.j5.a1676.m03.s001" corresp="#o.j5.a1676.m03.s001">Mars.</s></head>
+<p><s xml:id="m.j5.a1676.m03.s002" corresp="#o.j5.a1676.m03.s002">Le dimanche 1er du mois, deuxième dimanche de carême, ma sœur Maxime fit profession.</s>
+<s xml:id="m.j5.a1676.m03.s003" corresp="#o.j5.a1676.m03.s003">On dit Laudes à la suite de Matines, Prime à six heures et quart, suivie de la messe, puis le Pretiosa et la cérémonie, ce qui obligea à retarder Tierce jusqu'à neuf heures et quart.</s></p>
+<p><s xml:id="m.j5.a1676.m03.s004" corresp="#o.j5.a1676.m03.s004">Le lundi 2, M. de Sacy donna les sacrements à M. de Sévigné, entre huit et neuf heures du matin.</s>
+<s xml:id="m.j5.a1676.m03.s005" corresp="#o.j5.a1676.m03.s005">Il était malade depuis le vendredi précédent, où la fièvre l'avait pris avec un mal de côté qui le fit juger aussitôt en péril.</s></p>
+<p><s xml:id="m.j5.a1676.m03.s006" corresp="#o.j5.a1676.m03.s006">Le vendredi 13, où l'on faisait l'office de la commémoration du premier miracle de la Sainte-Épine, M. l'évêque de Tournai confirma après Tierce ma sœur de Pomponne et ma sœur de Boisbuisson.</s>
+<s xml:id="m.j5.a1676.m03.s007" corresp="#o.j5.a1676.m03.s007">Notre Mère nomma cette dernière, et la Mère prieure sa nièce.</s></p>
+<p><s xml:id="m.j5.a1676.m03.s008" corresp="#o.j5.a1676.m03.s008">Le lundi 16, M. de Sévigné perdit tout d'un coup, le matin, la connaissance et la parole.</s>
+<s xml:id="m.j5.a1676.m03.s009" corresp="#o.j5.a1676.m03.s009">Il passa toute la journée dans cet état, jusqu'à un quart d'heure avant onze heures du soir, où il mourut.</s>
+<s xml:id="m.j5.a1676.m03.s010" corresp="#o.j5.a1676.m03.s010">On réveilla les sœurs au dortoir à cette même heure pour aller à l'église faire les prières.</s>
+<s xml:id="m.j5.a1676.m03.s011" corresp="#o.j5.a1676.m03.s011">Comme on les achevait, on vint annoncer sa mort.</s>
+<s xml:id="m.j5.a1676.m03.s012" corresp="#o.j5.a1676.m03.s012">On dit le Subvenite et le reste des prières, puis on se retira.</s></p>
+<p><s xml:id="m.j5.a1676.m03.s013" corresp="#o.j5.a1676.m03.s013">Le mardi 17, après None, on chanta les Vêpres et deux nocturnes avec les répons.</s>
+<s xml:id="m.j5.a1676.m03.s014" corresp="#o.j5.a1676.m03.s014">Le soir, à sept heures moins le quart, les Messieurs firent le convoi, auquel assistèrent dix ecclésiastiques en surplis.</s>
+<s xml:id="m.j5.a1676.m03.s015" corresp="#o.j5.a1676.m03.s015">Après qu'ils l'eurent achevé et que le corps eut été posé dans l'église du dehors, les religieuses chantèrent le troisième nocturne avec les répons.</s>
+<pb n="204v"/></p>
+<p><s xml:id="m.j5.a1676.m03.s016" corresp="#o.j5.a1676.m03.s016">Le mercredi 18, après Tierce, on chanta les Laudes des morts, la messe, puis l'enterrement, qui se fit comme celui des religieuses, avec trois répons et trois encensements.</s>
+<s xml:id="m.j5.a1676.m03.s017" corresp="#o.j5.a1676.m03.s017">À la fin du dernier, on commença de même le psaume In exitu, etc., sous l'antienne Chorus Angelorum, etc., pendant que notre Mère, la Mère prieure et six anciennes allèrent à la porte des sacrements recevoir le corps avec la croix et les chandeliers.</s>
+<s xml:id="m.j5.a1676.m03.s018" corresp="#o.j5.a1676.m03.s018">Le reste des sœurs demeura au chœur, rangées dans les stalles basses, avec leurs grands voiles et des cierges allumés.</s>
+<s xml:id="m.j5.a1676.m03.s019" corresp="#o.j5.a1676.m03.s019">Le corps étant entré, la croix rentra dans le chœur, qu'elle traversa, et sortit comme d'ordinaire par la porte d'en bas pour descendre au cloître, qui était le lieu de la sépulture, le défunt l'ayant choisi.</s>
+<s xml:id="m.j5.a1676.m03.s020" corresp="#o.j5.a1676.m03.s020">La communauté suivit en procession ; arrivées au cloître, les plus jeunes s'arrêtèrent au bout de cette première allée que l'on appelle l'allée des morts, de sorte que les anciennes se trouvèrent ainsi près de la fosse, qui était juste au milieu de ladite allée, au-dessous de la croix, comme il l'avait ordonné, et vis-à-vis de l'arcade par où l'on descend au [...].</s>
+<s xml:id="m.j5.a1676.m03.s021" corresp="#o.j5.a1676.m03.s021">Les sœurs converses, les enfants et le reste de ceux qui suivaient le corps restèrent plus bas, rangés dans le reste de cette allée, dans le vestibule et jusque sur l'escalier, tout étant plein.</s></p>
+<p><s xml:id="m.j5.a1676.m03.s022" corresp="#o.j5.a1676.m03.s022">Après le psaume In exitu, etc., on dit les oraisons et les autres prières qui se disent pour les religieuses, et le Clementissime à la fin.</s>
+<s xml:id="m.j5.a1676.m03.s023" corresp="#o.j5.a1676.m03.s023">M. de Sacy officia en tout ; M. de Tillemont et M. Chardon furent diacre et sous-diacre, et il y avait en outre en surplis M. Bourgeois, M. de Sainte-Marthe, M. Borel, M. le curé de Saint-Lambert, M. Eustache et M. Constant.</s></p>
+<p><pb n="205r"/><s xml:id="m.j5.a1676.m03.s024" corresp="#o.j5.a1676.m03.s024">Le corps était porté par M. de Luzancy, M. Charles, M. de [...], M. Dessaux, M. Poncet, M. François et M. Olivier, qui avaient servi de valets de chambre au défunt.</s>
+<s xml:id="m.j5.a1676.m03.s025" corresp="#o.j5.a1676.m03.s025">Ils restèrent au-dedans pendant tout l'enterrement et ne sortirent qu'avec les ecclésiastiques.</s></p>
+<p><s xml:id="m.j5.a1676.m03.s026" corresp="#o.j5.a1676.m03.s026">On retourna au chœur en procession comme d'ordinaire ; la croix, restée au pied de la fosse pendant l'enterrement, traversa le haut de l'allée où étaient les sœurs, et, arrivée au bout, tourna dans l'autre côté du cloître, qui est au-dessous du petit dortoir de Saint-Benoît, pour entrer dans le cimetière par l'arcade du milieu, qui sert de porte, et gagner en procession celle d'en face, par où l'on a coutume de revenir des enterrements.</s>
+<s xml:id="m.j5.a1676.m03.s027" corresp="#o.j5.a1676.m03.s027">Le chemin étant beaucoup plus long que d'ordinaire, le répons Qui Lazarum n'y suffit pas : il fallut ajouter encore le Credo quod Redemptor, etc., tout entier.</s></p>
+<p><s xml:id="m.j5.a1676.m03.s028" corresp="#o.j5.a1676.m03.s028">Après None, on dit les sept psaumes, prosternées.</s></p>
+<p><s xml:id="m.j5.a1676.m03.s029" corresp="#o.j5.a1676.m03.s029">Le samedi des Quatre-Temps, 21 du mois, jour de saint Benoît, on chanta après Tierce le Veni Creator pour M. de Tillemont, qui recevait ce jour-là l'ordre de prêtrise.</s></p>
+<p><s xml:id="m.j5.a1676.m03.s030" corresp="#o.j5.a1676.m03.s030">Le lundi 23, après Tierce, on chanta une messe de Requiem avec la prose, suivie du Libera, pour M. du Plessis de Guénégaud, dont on avait appris la mort depuis peu de jours.</s></p>
+<p><s xml:id="m.j5.a1676.m03.s031" corresp="#o.j5.a1676.m03.s031">On ne dit que cela pour lui en public, et en particulier les vigiles.</s></p>
+<p><s xml:id="m.j5.a1676.m03.s032" corresp="#o.j5.a1676.m03.s032">Le mercredi 25, après Prime, les pensionnaires et les voiles blancs chantèrent une grand-messe à la chapelle de la Vierge consacrée à cette fête, dont il y a un tableau à l'autel.</s></p>
+<p><s xml:id="m.j5.a1676.m03.s033" corresp="#o.j5.a1676.m03.s033">Le jeudi 26, notre Mère parla au chapitre à ma sœur de Sainte-Marthe pour la première fois.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1670.m02">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : février 1670 (fol. 85v–86r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1670.m02">
+<pb n="85v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f172.item"/>
+<fw type="head" place="top-right">1670. Fevrier</fw>
+<head><s xml:id="o.j5.a1670.m02.s001"><lb n="1"/>Fevrier</s></head>
+<p><s xml:id="o.j5.a1670.m02.s002"><lb n="2"/>Le Lundy 3.d Nous receusmes le coeur de <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> d'Avauc<supplied reason="reliure">our</supplied>
+<lb n="3"/>que <choice><abbr>M.lle</abbr><expan>Mademoiselle</expan></choice> de Vertu avoit desiré que l'on enterra ceans
+<lb n="4"/>afin qu'il le fut au mesme lieu ou elle avoit elle mesme
+<lb n="5"/>choisi sa sepulture.</s>
+<s xml:id="o.j5.a1670.m02.s003"><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy qui l'avoit apporté
+<lb n="6"/>en venant icy le passa a la grille du Choeur ou toutes le<supplied reason="reliure">s</supplied>
+<lb n="7"/>Soeurs s'assemblerent apres Prime pour le recevoir avec
+<lb n="8"/>leurs manteaux et des cierges allumez.</s>
+<s xml:id="o.j5.a1670.m02.s004">Je ne me souviens
+<lb n="9"/>pas de ce que l'on chanta.</s>
+<s xml:id="o.j5.a1670.m02.s005">Mais apres que l'on l'eust receu
+<lb n="10"/>&amp; posé sur une petite credence on dit Laudes des Morts
+<lb n="11"/><note place="margin">Service pour <choice><abbr>Mons.r</abbr><expan>Monsieur</expan></choice> d'Avaucour</note> en psalmodiant seulement &amp; puis <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy chanta la
+<lb n="12"/>grande Messe &amp; l'enterrement en suitte ou les <choice><abbr>R.ses</abbr><expan>Religieuses</expan></choice> chanteren<supplied reason="reliure">t</supplied>
+<lb n="13"/>le <foreign xml:lang="la" rend="underline">Libera</foreign> <hi rend="underline"><foreign xml:lang="la" rend="underline">De profundis</foreign></hi> &amp; <hi rend="underline"><foreign xml:lang="la" rend="underline">Clementissime</foreign></hi>.</s>
+<s xml:id="o.j5.a1670.m02.s006">Le coeur fut
+<lb n="14"/>enterré devant l'Autel des <choice><abbr>S.tes</abbr><expan>Saintes</expan></choice> Reliques au dessous de celu<supplied reason="reliure">y</supplied>
+<lb n="15"/>de Madame d'Aumont.</s>
+<note place="margin">Elles ont esté depuis transportées derriere le choeur ou elles sont a present.</note></p>
+<p><s xml:id="o.j5.a1670.m02.s007"><lb n="16"/>L'apresdinée apres None on chanta Vespres &amp; un Nocturne des
+<lb n="17"/>Morts avec les Repons pour achever son service.</s></p>
+<p><s xml:id="o.j5.a1670.m02.s008"><lb n="18"/>Le Vendredy 7.e Apres Vespres on dit Vespres &amp; les 3 Noctur<supplied reason="reliure">nes</supplied>
+<lb n="19"/>sans chanter pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Collé qui estoit mort le 6.e Novembre de
+<lb n="20"/>l'Année precedente 1669.</s></p>
+<p><s xml:id="o.j5.a1670.m02.s009"><lb n="21"/><note place="margin">Service pour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Collé</note></s></p>
+<p><s xml:id="o.j5.a1670.m02.s010"><lb n="22"/>Le Samedy 8.e Apres tierces on chanta Laudes &amp; la Messe Ce fu<supplied reason="reliure">t</supplied>
+<lb n="23"/><choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Arnauld.</s></p>
+<p><s xml:id="o.j5.a1670.m02.s011"><lb n="24"/><note place="margin">Je ne suis pas assurée si c'estoit ce Dimanche ou le suivant 16.e du Mois.</note></s></p>
+<p><s xml:id="o.j5.a1670.m02.s012"><lb n="25"/>Le Dimanche 9.e Apres la grande Messe <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson
+<lb n="26"/>donna le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Viatique a un Maistre Charpentier que l'on couchoit
+<lb n="27"/>ceans depuis <choice><abbr>qq.s</abbr><expan>quelques</expan></choice> mois parce qu'il avoit entrepris la charpente d<supplied reason="reliure">u</supplied>
+<lb n="28"/>bastiment ou est a present les Enfans et l'Infirmerie</s>
+<s xml:id="o.j5.a1670.m02.s013">Il n'estoit
+<lb n="29"/>allicté que depuis le Vendredy quoy qu'il se fut trouvé mal des <supplied reason="reliure">le</supplied>
+<lb n="30"/>Lundy.</s>
+<s xml:id="o.j5.a1670.m02.s014">Le soir apres Vespres le mesme Ecclesiastique luy donna
+<pb n="86r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f173.item"/><fw type="head" place="top-right">1670. Fevrier</fw><fw type="folio" place="top-right">86</fw><lb n="1"/>l'extreme onction.</s>
+<s xml:id="o.j5.a1670.m02.s015">Son mal qui estoit une inflammation de
+<lb n="2"/>paulmon fort violente faisant craindre qu'il ne dura pas long
+<lb n="3"/>temps comme il arriva, Car,
+<lb n="4"/><note place="margin"><supplied reason="reliure">S'il</supplied> receut ses Sacremens <supplied reason="reliure">le 16</supplied>.e il faudra conter <supplied reason="reliure">qu'il m</supplied>ourut le 17.e Car elle <supplied reason="reliure">fut</supplied> assurement le <supplied reason="reliure">lend</supplied>emain</note>Le Lundy 10.e qui estoit le lendemain il mourut a quatre heures
+<lb n="5"/>du matin Et cette matinée mesme son corps fut mené en charrette
+<lb n="6"/>par ses parens a Montigny sa Paroisse</s></p>
+<p><s xml:id="o.j5.a1670.m02.s016"><lb n="7"/>Le Mardy de la Quinquagesime 18.e du Mois l'on fit ceans une
+<lb n="8"/>Memoire solennelle de nostre restablissement arrivé l'Année passée a
+<lb n="9"/>pareil jour.</s>
+<s xml:id="o.j5.a1670.m02.s017">La Messe fut chantée a deux Chantres &amp; d'action de
+<lb n="10"/>grace l'on y presenta le pain beny &amp; l'on encensa comme en une
+<lb n="11"/>grande feste.</s>
+<s xml:id="o.j5.a1670.m02.s018">La Communion fut generale &amp; le soir apres Vespres
+<lb n="12"/>on fit l'Adoration du <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement</s></p>
+<p><s xml:id="o.j5.a1670.m02.s019"><lb n="13"/>Le Mecredy 19.e Premier Jour de Caresme <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Boisbuisson
+<lb n="14"/>fit la Ceremonie des Cendres que nous receusmes toutes sur nos grands
+<lb n="15"/>voiles.</s></p>
+<p><s xml:id="o.j5.a1670.m02.s020"><lb n="16"/><note place="margin"><supplied reason="reliure">1.</supplied>re interrogatoire des <supplied reason="reliure">No</supplied>vices</note>Le Jeudy 20.e Nostre Mere fit venir Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Demetriade au Chapitre
+<lb n="17"/>pour l'interroger selon que la Regle ordonne que l'on le fera trois
+<lb n="18"/>fois aux Novices pendant leur année d'epreuve</s></p>
+<p><s xml:id="o.j5.a1670.m02.s021"><lb n="19"/>Le mesme Jour <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de <choice><abbr>S.te</abbr><expan>Sainte</expan></choice> Marthe porta les Sacremens a un Charier
+<lb n="20"/><note place="margin"><supplied reason="reliure">Il</supplied> en est guery.</note>de Changarnier qui estoit <del rend="strikethrough">ma</del> fort malade depuis quelques jours d'une
+<lb n="21"/>perte de sang par le nez et par la bouche qu'on ne pouvoit arrester par
+<lb n="22"/>aucun remede.</s>
+<s xml:id="o.j5.a1670.m02.s022">Ç'auroit esté a <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> <del rend="strikethrough">le Curé</del> de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert qui <add place="above">Curé</add> est de
+<lb n="23"/>de cette ferme, Mais il refusa d'y aller &amp; pria que l'on <add place="above">les</add> luy donna
+<lb n="24"/>de ceans</s></p>
+<p><s xml:id="o.j5.a1670.m02.s023"><lb n="25"/><note place="margin"><supplied reason="reliure">..</supplied>re Interrogatoire</note>Le Samedy 22.e Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Perpetue &amp; Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Anastasie furent
+<lb n="26"/>au Chapitre pour le mesme sujet que nous l'avons dit de Ma
+<lb n="27"/>Soeur Demetriade.</s></p>
+<p><s xml:id="o.j5.a1670.m02.s024"><lb n="28"/>Et la Semaine suivante je ne sçay pas le jour ce fut Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice>
+<lb n="29"/>Marie Eugenie et Ma <choice><abbr>S.r</abbr><expan>Soeur</expan></choice> Marie Michelle</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1670.m02">
+<pb n="85v"/>
+<head><s xml:id="m.j5.a1670.m02.s001" corresp="#o.j5.a1670.m02.s001">Février.</s></head>
+<p><s xml:id="m.j5.a1670.m02.s002" corresp="#o.j5.a1670.m02.s002">Le lundi 3, nous reçûmes le cœur de M. d'Avaucour, que Mlle de Vertus avait désiré qu'on enterrât céans, afin qu'il le fût au même lieu où elle avait elle-même choisi sa sépulture.</s>
+<s xml:id="m.j5.a1670.m02.s003" corresp="#o.j5.a1670.m02.s003">M. de Sacy, qui l'avait apporté en venant ici, le passa à la grille du chœur, où toutes les sœurs s'assemblèrent après Prime pour le recevoir avec leurs manteaux et des cierges allumés.</s>
+<s xml:id="m.j5.a1670.m02.s004" corresp="#o.j5.a1670.m02.s004">Je ne me souviens pas de ce que l'on chanta.</s>
+<s xml:id="m.j5.a1670.m02.s005" corresp="#o.j5.a1670.m02.s005">Mais après qu'on l'eut reçu et posé sur une petite crédence, on dit Laudes des morts [Note marginale : Service pour M. d'Avaucour] en psalmodiant seulement, puis M. de Sacy chanta la grand-messe et l'enterrement ensuite, où les religieuses chantèrent le Libera, le De profundis et le Clementissime.</s>
+<s xml:id="m.j5.a1670.m02.s006" corresp="#o.j5.a1670.m02.s006">Le cœur fut enterré devant l'autel des saintes reliques, au-dessous de celui de Madame d'Aumont. [Note marginale : Ils ont été transportés depuis derrière le chœur, où ils sont à présent.]</s></p>
+<p><s xml:id="m.j5.a1670.m02.s007" corresp="#o.j5.a1670.m02.s007">L'après-dînée, après None, on chanta Vêpres et un nocturne des morts avec les répons pour achever son service.</s></p>
+<p><s xml:id="m.j5.a1670.m02.s008" corresp="#o.j5.a1670.m02.s008">Le vendredi 7, après Vêpres, on dit Vêpres et les trois nocturnes sans chant pour M. Collé, qui était mort le 6 novembre de l'année précédente 1669.</s></p>
+<p><s xml:id="m.j5.a1670.m02.s009" corresp="#o.j5.a1670.m02.s009">[Note marginale :] Service pour M. Collé.</s></p>
+<p><s xml:id="m.j5.a1670.m02.s010" corresp="#o.j5.a1670.m02.s010">Le samedi 8, après Tierce, on chanta Laudes et la messe ; ce fut M. Arnauld qui la dit.</s></p>
+<p><s xml:id="m.j5.a1670.m02.s011" corresp="#o.j5.a1670.m02.s011">[Note marginale :] Je ne suis pas assurée si c'était ce dimanche-là ou le suivant, 16 du mois.</s></p>
+<p><s xml:id="m.j5.a1670.m02.s012" corresp="#o.j5.a1670.m02.s012">Le dimanche 9, après la grand-messe, M. de Boisbuisson donna le saint viatique à un maître charpentier que l'on couchait céans depuis quelques mois parce qu'il avait entrepris la charpente du bâtiment où se trouvent à présent les enfants et l'infirmerie.</s>
+<s xml:id="m.j5.a1670.m02.s013" corresp="#o.j5.a1670.m02.s013">Il n'était alité que depuis le vendredi, quoiqu'il se fût trouvé mal dès le lundi.</s>
+<pb n="86r"/><s xml:id="m.j5.a1670.m02.s014" corresp="#o.j5.a1670.m02.s014">Le soir, après Vêpres, le même ecclésiastique lui donna l'extrême-onction.</s>
+<s xml:id="m.j5.a1670.m02.s015" corresp="#o.j5.a1670.m02.s015">Son mal, qui était une inflammation de poumon fort violente, faisait craindre qu'il ne durât pas longtemps, comme il arriva ; car, [Note marginale : S'il reçut ses sacrements le 16, il faudra compter qu'il mourut le 17, car ce fut assurément le lendemain] le lundi 10, qui était le lendemain, il mourut à quatre heures du matin, et cette matinée même son corps fut emmené en charrette par ses parents à Montigny, sa paroisse.</s></p>
+<p><s xml:id="m.j5.a1670.m02.s016" corresp="#o.j5.a1670.m02.s016">Le mardi de la Quinquagésime, 18 du mois, on fit céans une mémoire solennelle de notre rétablissement, arrivé l'année passée à pareil jour.</s>
+<s xml:id="m.j5.a1670.m02.s017" corresp="#o.j5.a1670.m02.s017">La messe d'action de grâces fut chantée à deux chantres ; on y présenta le pain bénit et l'on encensa comme pour une grande fête.</s>
+<s xml:id="m.j5.a1670.m02.s018" corresp="#o.j5.a1670.m02.s018">La communion fut générale, et le soir, après Vêpres, on fit l'adoration du saint sacrement.</s></p>
+<p><s xml:id="m.j5.a1670.m02.s019" corresp="#o.j5.a1670.m02.s019">Le mercredi 19, premier jour de carême, M. de Boisbuisson fit la cérémonie des Cendres, que nous reçûmes toutes sur nos grands voiles.</s></p>
+<p><s xml:id="m.j5.a1670.m02.s020" corresp="#o.j5.a1670.m02.s020">[Note marginale : Premier interrogatoire des novices.] Le jeudi 20, notre Mère fit venir ma sœur Démétriade au chapitre pour l'interroger, selon que la Règle ordonne de le faire trois fois pour les novices pendant leur année d'épreuve.</s></p>
+<p><s xml:id="m.j5.a1670.m02.s021" corresp="#o.j5.a1670.m02.s021">Le même jour, M. de Sainte-Marthe porta les sacrements à un charretier de Champgarnier [Note marginale : Il en est guéri], qui était fort malade depuis quelques jours d'une perte de sang par le nez et par la bouche qu'on ne pouvait arrêter par aucun remède.</s>
+<s xml:id="m.j5.a1670.m02.s022" corresp="#o.j5.a1670.m02.s022">C'eût été à M. de Saint-Lambert, qui est curé de cette ferme, de le faire ; mais il refusa d'y aller et pria qu'on les lui donnât d'ici.</s></p>
+<p><s xml:id="m.j5.a1670.m02.s023" corresp="#o.j5.a1670.m02.s023">[Note marginale : Interrogatoire.] Le samedi 22, ma sœur Perpétue et ma sœur Anastasie furent au chapitre pour le même sujet que nous l'avons dit de ma sœur Démétriade.</s></p>
+<p><s xml:id="m.j5.a1670.m02.s024" corresp="#o.j5.a1670.m02.s024">Et la semaine suivante, je ne sais pas quel jour, ce fut le tour de ma sœur Marie-Eugénie et de ma sœur Marie-Michelle.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

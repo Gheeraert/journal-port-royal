@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j5.a1673.m07">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. V : juillet 1673 (fol. 152r–152r)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17778</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509431n</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j5.a1673.m07">
+<pb n="152r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509431n/f305.item"/>
+<fw type="head" place="top-right">1673. Juillet</fw>
+<fw type="folio" place="top-right">152</fw>
+<head><s xml:id="o.j5.a1673.m07.s001"><lb n="1"/>Juillet.</s></head>
+<p><s xml:id="o.j5.a1673.m07.s002"><lb n="2"/>Le Lundy 3.e que nous faisions l'office de la Visitation de la Vierge qui avoit esté remise a cause de la Dedicace, on chanta apres la grande Messe <hi rend="underline"><foreign xml:lang="la" rend="underline">Congregavit</foreign></hi> selon la coutume en memoire de nostre reunion arrivée ce jour la 3.me du Mois</s></p>
+<p><s xml:id="o.j5.a1673.m07.s003"><lb n="3"/>Le Lundy 31.e Apres la grande Messe <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy donna les Sacremens a <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Angelique de <choice><abbr>S.t</abbr><expan>Saint</expan></choice> Alexis qui estoit tombée malade le Samedy precedent d'un grand <del rend="strikethrough">fievre</del> frisson suivy de fievre qui avoit esté continue depuis avec oppression,</s>
+<s xml:id="o.j5.a1673.m07.s004">Et comme il y avoit plusieurs années qu'elle trainoit, <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Hamon <del rend="strikethrough">jugea</del><add place="above">crut</add> aussy tost cette maladie perilleuse pour elle,</s>
+<s xml:id="o.j5.a1673.m07.s005">Madame de Longueville assista a ces Sacremens, &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Canu &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Tillemont qui accompagnerent <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de Sacy.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j5.a1673.m07">
+<pb n="152r"/>
+<head><s xml:id="m.j5.a1673.m07.s001" corresp="#o.j5.a1673.m07.s001">Juillet</s></head>
+<p><s xml:id="m.j5.a1673.m07.s002" corresp="#o.j5.a1673.m07.s002">Le lundi 3, jour où nous faisions l'office de la Visitation de la Vierge, qui avait été remis à cause de la Dédicace, on chanta après la grand-messe le Congregavit, selon la coutume, en mémoire de notre réunion, survenue ce jour-là, le 3 du mois.</s></p>
+<p><s xml:id="m.j5.a1673.m07.s003" corresp="#o.j5.a1673.m07.s003">Le lundi 31, après la grand-messe, M. de Sacy donna les sacrements à ma sœur Angélique de Saint-Alexis, tombée malade le samedi précédent d'un grand frisson suivi d'une fièvre restée continue depuis, avec oppression.</s>
+<s xml:id="m.j5.a1673.m07.s004" corresp="#o.j5.a1673.m07.s004">Et comme elle traînait depuis plusieurs années, M. Hamon jugea aussitôt cette maladie périlleuse pour elle.</s>
+<s xml:id="m.j5.a1673.m07.s005" corresp="#o.j5.a1673.m07.s005">Mme de Longueville assista à ces sacrements, ainsi que M. Canu et M. de Tillemont, qui accompagnèrent M. de Sacy.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>

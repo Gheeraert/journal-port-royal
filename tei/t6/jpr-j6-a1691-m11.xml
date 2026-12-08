@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="j6.a1691.m11">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Journal de l'abbaye de Port-Royal, t. VI : novembre 1691 : mort de ma sœur Suzanne-Thérèse ; sacrements à la maîtresse d'école de Saint-Lambert (fol. 316r–316v)</title>
+        <respStmt><resp>direction scientifique</resp><persName>Tony Gheeraert</persName></respStmt>
+        <respStmt><resp>transcription assistée par l'IA, encodage, version modernisée (non révisées)</resp><name>Claude (Anthropic)</name></respStmt>
+      </titleStmt>
+      <editionStmt><edition n="0.1">Transcription non révisée</edition></editionStmt>
+      <publicationStmt>
+        <publisher>Tony Gheeraert</publisher>
+        <availability><licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence></availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement>Paris</settlement>
+            <repository>Bibliothèque nationale de France, département des Manuscrits</repository>
+            <idno>Français 17779</idno>
+            <altIdentifier><idno type="ark">ark:/12148/btv1b52509783r</idno></altIdentifier>
+          </msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc><p>Conventions : voir edition/METHODE.md. Couches original/modernise alignées par s/@corresp.</p></encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="edition" subtype="original" xml:lang="fr" xml:id="o.j6.a1691.m11">
+<pb n="316r" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f679.item"/>
+<fw type="head" place="top-right">Nouemb. 1691.</fw>
+<fw type="folio" place="top-right">316</fw>
+<head><s xml:id="o.j6.a1691.m11.s001"><lb n="1"/>Nouembre</s></head>
+<p><s xml:id="o.j6.a1691.m11.s002"><lb n="2"/>Le Mardy 6.e Vers onze heures et demie <add place="above">de la nuit</add> <choice><abbr>Ma S.r</abbr><expan>Ma Soeur</expan></choice> Susanne Therese tourna tout a fait a la mort.</s>
+<s xml:id="o.j6.a1691.m11.s003">Elle n'auoit point échauffé depuis l'apres dinée et ayant demandé qu'on la chauffast et qu'on luy donnast vn bouillon se sentant <unclear>perir l'ame</unclear> on fut pour luy donner on vit son visage changer.</s>
+<s xml:id="o.j6.a1691.m11.s004">On l'auertit qu'elle approchoit de sa fin et qu'il falloit qu'elle dit son In manus, Elle le dit et incontinent perdit la parole.</s>
+<s xml:id="o.j6.a1691.m11.s005">On fut aussi tôt appeller la Communauté, Mais il n'y eut que les premieres qui la virent mourir ayant fort peu duré apres.</s>
+<s xml:id="o.j6.a1691.m11.s006">On n'appella point d'Ecclesiastique <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Eustace n'étant point en état de venir, &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner qui étoit a Paris et que l'on étoit allé querir ce jour la n'étant pas arriué.</s></p>
+<p><s xml:id="o.j6.a1691.m11.s007"><lb n="3"/>Le Mecredy 7.e Apres Vespres que l'on dit a trois heures et demie l'on fit le Conuoy ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite et en suite l'on dit Vespres &amp; les trois <choice><abbr>Noct.</abbr><expan>Nocturnes</expan></choice> sans chanter.</s></p>
+<p><s xml:id="o.j6.a1691.m11.s008"><lb n="4"/>Le Jeudy 8.e Jour de l'octaue Apres <del rend="strikethrough">la gra</del> Tierces l'on dit Laudes des Morts suiuie de la Messe de <foreign xml:lang="la" rend="underline">Requiem</foreign> et de l'enterrement.</s>
+<s xml:id="o.j6.a1691.m11.s009">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> l'hermite qui officia <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner Diacre, &amp; <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Sanson Acolite.</s>
+<s xml:id="o.j6.a1691.m11.s010">L'on auroit du faire cet <choice><abbr>enterrem.t</abbr><expan>enterrement</expan></choice> le matin apres Prime a cause de la feste Mais le froid obligea a differer craignant d'incommoder
+<pb n="316v" facs="https://gallica.bnf.fr/ark:/12148/btv1b52509783r/f680.item"/><fw type="head" place="top-right">Nouemb. 1691</fw><lb n="1"/>trop les Ecclesiastiques et la Communauté</s>
+<s xml:id="o.j6.a1691.m11.s011">Aussi tôt apres l'enterrement on exposa le <choice><abbr>S.</abbr><expan>Saint</expan></choice> Sacrement comme a l'ordinaire des Jeudis, et on remit les 7. pseaumes a l'heure de la lecture de Complies</s></p>
+<p><s xml:id="o.j6.a1691.m11.s012"><lb n="2"/>La defunte auoit communié le Dimanche 28.e Octobre jour de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Simon et <choice><abbr>S.</abbr><expan>Saint</expan></choice> Jude a l'heure de Matines auec d'autres malades</s>
+<s xml:id="o.j6.a1691.m11.s013">Ce fut <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> de la Grange qui étoit alors icy et a qui elle se confessa.</s></p>
+<p><s xml:id="o.j6.a1691.m11.s014"><lb n="3"/>Le Mecredy 14.e apres None <choice><abbr>M.r</abbr><expan>Monsieur</expan></choice> Marigner donna les <choice><abbr>SS.</abbr><expan>Sacremens</expan></choice> a la Maistresse d'école de <choice><abbr>S.</abbr><expan>Saint</expan></choice> Lambert a qui l'on auoit fait vne operation la veille de la toussaints et qui en étoit fort mal.</s></p>
+      </div>
+      <div type="edition" subtype="modernise" xml:lang="fr" xml:id="m.j6.a1691.m11">
+<pb n="316r"/>
+<head><s xml:id="m.j6.a1691.m11.s001" corresp="#o.j6.a1691.m11.s001">Novembre.</s></head>
+<p><s xml:id="m.j6.a1691.m11.s002" corresp="#o.j6.a1691.m11.s002">Le mardi 6, vers onze heures et demie du soir, ma sœur Suzanne-Thérèse tourna tout à fait à la mort.</s>
+<s xml:id="m.j6.a1691.m11.s003" corresp="#o.j6.a1691.m11.s003">Elle ne s'était point réchauffée depuis l'après-dînée et, comme elle avait demandé qu'on la chauffât et qu'on lui donnât un bouillon, se sentant défaillir [?], quand on alla le lui donner on vit son visage changer.</s>
+<s xml:id="m.j6.a1691.m11.s004" corresp="#o.j6.a1691.m11.s004">On l'avertit qu'elle approchait de sa fin et qu'il fallait qu'elle dît son In manus ; elle le dit, et aussitôt perdit la parole.</s>
+<s xml:id="m.j6.a1691.m11.s005" corresp="#o.j6.a1691.m11.s005">On alla aussitôt appeler la communauté, mais il n'y eut que les premières qui la virent mourir, n'ayant que fort peu duré après.</s>
+<s xml:id="m.j6.a1691.m11.s006" corresp="#o.j6.a1691.m11.s006">On n'appela point d'ecclésiastique, M. Eustace n'étant point en état de venir, et M. Marignier, qui était à Paris et qu'on était allé quérir ce jour-là, n'étant pas arrivé.</s></p>
+<p><s xml:id="m.j6.a1691.m11.s007" corresp="#o.j6.a1691.m11.s007">Le mercredi 7, après vêpres, qu'on dit à trois heures et demie, on fit le convoi ; ce fut M. L'Hermite [qui officia] ; et ensuite on dit les vêpres et les trois nocturnes sans chanter.</s></p>
+<p><s xml:id="m.j6.a1691.m11.s008" corresp="#o.j6.a1691.m11.s008">Le jeudi 8, jour de l'octave, après tierce, on dit les laudes des morts, suivies de la messe de Requiem et de l'enterrement.</s>
+<s xml:id="m.j6.a1691.m11.s009" corresp="#o.j6.a1691.m11.s009">Ce fut M. L'Hermite qui officia, M. Marignier diacre et M. Sanson acolyte.</s>
+<pb n="316v"/><s xml:id="m.j6.a1691.m11.s010" corresp="#o.j6.a1691.m11.s010">On aurait dû faire cet enterrement le matin après prime, à cause de la fête, mais le froid obligea à différer, de peur d'incommoder trop les ecclésiastiques et la communauté.</s>
+<s xml:id="m.j6.a1691.m11.s011" corresp="#o.j6.a1691.m11.s011">Aussitôt après l'enterrement, on exposa le Saint-Sacrement comme à l'ordinaire des jeudis, et on remit les sept psaumes à l'heure de la lecture de complies.</s></p>
+<p><s xml:id="m.j6.a1691.m11.s012" corresp="#o.j6.a1691.m11.s012">La défunte avait communié le dimanche 28 octobre, jour de saint Simon et saint Jude, à l'heure de matines, avec d'autres malades.</s>
+<s xml:id="m.j6.a1691.m11.s013" corresp="#o.j6.a1691.m11.s013">Ce fut M. de La Grange, qui était alors ici, et à qui elle se confessa.</s></p>
+<p><s xml:id="m.j6.a1691.m11.s014" corresp="#o.j6.a1691.m11.s014">Le mercredi 14, après none, M. Marignier donna les sacrements à la maîtresse d'école de Saint-Lambert, à qui l'on avait fait une opération la veille de la Toussaint et qui en était fort mal.</s></p>
+      </div>
+    </body>
+  </text>
+</TEI>
