@@ -2,7 +2,8 @@
 
 Édition numérique du *Journal de l'abbaye de Port-Royal* (BnF, département des Manuscrits, Français 17774-17779), d'avril 1661 à mars 1696 : transcription originale et version modernisée, alignées phrase à phrase, encodées en XML-TEI.
 
-Édition établie par Tony Gheeraert. Version 0.1, provisoire : la transcription n'a pas encore été relue sur les manuscrits.
+Direction scientifique: Tony Gheeraert. Version 0.1, provisoire : la transcription n'a pas encore été relue sur les manuscrits.
+Transcription et édition: Claude (Anthropic), modèle opus 5.5, level 'high'.
 
 Site : https://gheeraert.github.io/journal-port-royal/
 
